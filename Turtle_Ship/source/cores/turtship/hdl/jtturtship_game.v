@@ -1,0 +1,211 @@
+/* SPDX-FileCopyrightText: 2026 Jose Tejada Gomez
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ * Date: 2-8-2020 */
+
+module jtturtship_game(
+    `include "jtframe_game_ports.inc" // see $JTFRAME/hdl/inc/jtframe_game_ports.inc
+);
+
+localparam [25:0] MAP_START  = `MAP_START,
+                  SCR_START  = `SCR_START;
+
+wire [ 8:0] V, H;
+wire [13:0] nc;
+wire [12:0] cpu_AB;
+wire [ 7:0] cpu_dout, char_dout, scr_dout,
+            dipsw_a, dipsw_b, dipsw_c;
+wire        char_cs, blue_cs, redgreen_cs,
+            eres_n, wrerr_n,
+            flip, star_hscan, star_vscan, rd, cpu_cen,
+            char_wait, star_fix_n, is_obj, is_scr,
+            CHON, SCRON, STARON, OBJON;
+
+assign dip_flip           = flip;
+assign star_fix_n         = status[13];
+assign {dipsw_b, dipsw_a} = dipsw[15:0];
+assign dipsw_c = 8'hff; // Only the freeze is contained here, and users often get
+    // confused with it, so I'd rather leave it fixed and hidden
+
+wire rd_n, wr_n;
+// sound
+wire sres_b;
+wire [7:0] snd_latch;
+// OBJ
+wire OKOUT, blcnten, bus_req, bus_ack;
+wire [12:0] obj_AB;
+wire [ 7:0] main_ram;
+
+wire        scr_cs;
+wire [15:0] scr_hpos, scr_vpos;
+
+assign is_obj  = prog_ba==3 && ioctl_addr<MAP_START;
+assign is_scr  = prog_ba==2 && ioctl_addr>SCR_START;
+
+always @* begin
+    post_addr = prog_addr;
+    if(is_obj) post_addr[5:1] = { prog_addr[4:1],prog_addr[5]} ;
+    if(is_scr) post_addr[7:1] = { prog_addr[5:1],prog_addr[7:6]} ;
+end
+
+bzturtship_main #(.GAME(2)) u_main(
+    .rst        ( rst           ),
+    .clk        ( clk           ),
+    .cpu_cen    ( pxl_cen       ),
+    // Timing
+    .flip       ( flip          ),
+    .V          ( V             ),
+    .LVBL       ( LVBL          ),
+    // sound
+    .sres_b     ( sres_b        ),
+    .snd_latch  ( snd_latch     ),
+    // Side Arms has no MCU
+    .mcu_din    ( 8'd0          ),
+    .mcu_dout   (               ),
+    .mcu_rd     (               ),
+    .mcu_wr     (               ),
+    // Palette
+    .redgreen_cs( redgreen_cs   ),
+    .blue_cs    ( blue_cs       ),
+    .eres_n     ( eres_n        ),
+    .wrerr_n    ( wrerr_n       ),
+    // CHAR
+    .char_dout  ( char_dout     ),
+    .cpu_dout   ( cpu_dout      ),
+    .char_cs    ( char_cs       ),
+    .char_wait  ( char_wait     ),
+    .CHON       ( CHON          ),
+    // SCROLL
+    .scr1posh   ( scr_hpos      ),
+    .scrposv    ( scr_vpos      ),
+    .SC1ON      ( SCRON         ),
+    .SC2ON      ( STARON        ),
+    // Star Field
+    .scr2posh   ( { nc, star_hscan, star_vscan } ),
+    // OBJ - bus sharing
+    .obj_AB     ( obj_AB        ),
+    .cpu_AB     ( cpu_AB        ),
+    .ram_dout   ( main_ram      ),
+    .OKOUT      ( OKOUT         ),
+    .blcnten    ( blcnten       ),
+    .bus_req    ( bus_req       ),
+    .bus_ack    ( bus_ack       ),
+    .OBJON      ( OBJON         ),
+    // ROM
+    .rom_cs     ( main_cs       ),
+    .rom_addr   ( main_addr     ),
+    .rom_data   ( main_data     ),
+    .rom_ok     ( main_ok       ),
+    // Cabinet input
+    .cab_1p     ( cab_1p[1:0]   ),
+    .coin       ( coin[1:0]     ),
+    .service    ( service       ),
+    .joystick1  ( joystick1     ),
+    .joystick2  ( joystick2     ),
+
+    .rd_n       ( rd_n          ),
+    .wr_n       ( wr_n          ),
+    // DIP switches
+    .dip_pause  ( dip_pause     ),
+    .dipsw_a    ( dipsw_a       ),
+    .dipsw_b    ( dipsw_b       ),
+    .dipsw_c    ( dipsw_c       ),
+    // unused
+    .coin_cnt   (               )
+);
+
+bzturtship_sound #(.LAYOUT(11)) u_sound (
+    .rst            ( rst            ),
+    .clk            ( clk            ),
+    .cen3           ( cen4           ),
+    .cen1p5         (                ),
+    // Interface with main CPU
+    .sres_b         ( sres_b         ),
+    .snd_latch      ( snd_latch      ),
+    .snd2_latch     (                ),
+    .snd_int        (                ),
+    // ROM
+    .rom_addr       ( snd_addr       ),
+    .rom_data       ( snd_data       ),
+    .rom_cs         ( snd_cs         ),
+    .rom_ok         ( snd_ok         ),
+    // sound output
+    .fm0            ( fm0            ),
+    .fm1            ( fm1            ),
+    .psg0           ( psg0           ),
+    .psg1           ( psg1           ),
+    .debug_bus      ( 8'd0           ),
+    .debug_view     ( debug_view     ),
+    // Unused
+    .mcu_sdin       ( 8'd0           ),
+    .mcu_srd        (                )
+);
+
+bzturtship_video #(.SCRW(18)) u_video(
+    .rst        ( rst           ),
+    .clk        ( clk           ),
+    .pxl2_cen   ( pxl2_cen      ),
+    .pxl_cen    ( pxl_cen       ),
+    .cpu_cen    ( pxl_cen       ),
+    .cpu_AB     ( cpu_AB[11:0]  ),
+    .V          ( V             ),
+    .H          ( H             ),
+    .RnW        ( wr_n          ),
+    .flip       ( flip          ),
+    .cpu_dout   ( cpu_dout      ),
+    // Palette
+    .blue_cs    ( blue_cs       ),
+    .redgreen_cs( redgreen_cs   ),
+    .eres_n     ( eres_n        ),
+    .wrerr_n    ( wrerr_n       ),
+    // CHAR
+    .char_cs    ( char_cs       ),
+    .char_dout  ( char_dout     ),
+    .char_addr  ( char_addr     ),
+    .char_data  ( char_data     ),
+    .char_busy  ( char_wait     ),
+    .char_ok    ( char_ok       ),
+    .CHON       ( CHON          ),
+    // SCROLL - ROM
+    .scr_addr   ( scr_addr      ),
+    .scr_data   ( scr_data      ),
+    .scr_hpos   ( scr_hpos      ),
+    .scr_vpos   ( scr_vpos      ),
+    .scr_ok     ( scr_ok        ),
+    .map_addr   ( map_addr      ), // 32kB in 8 bits or 16kW in 16 bits
+    .map_data   ( map_data      ),
+    .map_cs     ( map_cs        ),
+    .map_ok     ( map_ok        ),
+    .SCRON      ( SCRON         ),
+    // STAR FIELD
+    .star_hscan ( star_hscan    ),
+    .star_vscan ( star_vscan    ),
+    .star_addr  (               ),
+    .star_data  ( 8'h00         ),
+    .star_ok    ( 1'b1          ),
+    .star_fix_n ( star_fix_n    ),
+    .STARON     ( 1'b0          ),
+    // OBJ
+    .obj_AB     ( obj_AB        ),
+    .main_ram   ( main_ram      ),
+    .obj_addr   ( obj_addr      ),
+    .obj_data   ( obj_data      ),
+    .obj_ok     ( obj_ok        ),
+    .OKOUT      ( OKOUT         ),
+    .bus_req    ( bus_req       ), // Request bus
+    .bus_ack    ( bus_ack       ), // bus acknowledge
+    .blcnten    ( blcnten       ), // bus line counter enable
+    .OBJON      ( OBJON         ),
+    // Color Mix
+    .LHBL       ( LHBL          ),
+    .LVBL       ( LVBL          ),
+    .HS         ( HS            ),
+    .VS         ( VS            ),
+    .gfx_en     ( gfx_en        ),
+    .debug_bus  ( debug_bus     ),
+    // Pixel Output
+    .red        ( red           ),
+    .green      ( green         ),
+    .blue       ( blue          )
+);
+
+endmodule

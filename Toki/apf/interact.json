@@ -1,0 +1,337 @@
+{
+  "interact": {
+    "magic": "APF_VER_1",
+    "variables": [
+      {
+        "name": "Autofire",
+        "id": 1,
+        "type": "list",
+        "enabled": true,
+        "persist": false,
+        "address": "0x11000000",
+        "defaultval": 0,
+        "options": [
+          {
+            "name": "Off",
+            "value": 0
+          },
+          {
+            "name": "5 Hz",
+            "value": 1
+          },
+          {
+            "name": "8 Hz",
+            "value": 2
+          },
+          {
+            "name": "10 Hz",
+            "value": 3
+          },
+          {
+            "name": "12 Hz",
+            "value": 4
+          },
+          {
+            "name": "15 Hz",
+            "value": 5
+          },
+          {
+            "name": "20 Hz",
+            "value": 6
+          },
+          {
+            "name": "30 Hz",
+            "value": 7
+          }
+        ]
+      },
+      {
+        "name": "Always Have Weapon",
+        "id": 2,
+        "type": "list",
+        "enabled": true,
+        "persist": false,
+        "address": "0x11000004",
+        "defaultval": 0,
+        "options": [
+          {
+            "name": "Off",
+            "value": 0
+          },
+          {
+            "name": "Normal Shot",
+            "value": 1
+          },
+          {
+            "name": "Big Balls",
+            "value": 2
+          },
+          {
+            "name": "Whirler",
+            "value": 3
+          },
+          {
+            "name": "Flamer",
+            "value": 4
+          },
+          {
+            "name": "Lava",
+            "value": 5
+          },
+          {
+            "name": "Three-Way Shot",
+            "value": 6
+          }
+        ]
+      },
+      {
+        "name": "Infinite Lives (PCB)",
+        "id": 3,
+        "type": "check",
+        "enabled": true,
+        "persist": false,
+        "address": "0x11000008",
+        "defaultval": 0,
+        "value": 1,
+        "value_off": 0
+      },
+      {
+        "name": "Starting Level",
+        "id": 4,
+        "type": "list",
+        "enabled": true,
+        "persist": false,
+        "address": "0x1100000c",
+        "defaultval": 0,
+        "options": [
+          {
+            "name": "Original (Stage 1)",
+            "value": 0
+          },
+          {
+            "name": "Stage 2",
+            "value": 1
+          },
+          {
+            "name": "Stage 3",
+            "value": 2
+          },
+          {
+            "name": "Stage 4",
+            "value": 3
+          },
+          {
+            "name": "Stage 5",
+            "value": 4
+          },
+          {
+            "name": "Stage 6",
+            "value": 5
+          }
+        ]
+      },
+      {
+        "name": "Sneakers",
+        "id": 5,
+        "type": "check",
+        "enabled": true,
+        "persist": false,
+        "address": "0x11000010",
+        "defaultval": 0,
+        "value": 1,
+        "value_off": 0
+      },
+      {
+        "name": "Helmet",
+        "id": 6,
+        "type": "check",
+        "enabled": true,
+        "persist": false,
+        "address": "0x11000014",
+        "defaultval": 0,
+        "value": 1,
+        "value_off": 0
+      },
+      {
+        "name": "Invincibility (No Pits)",
+        "id": 7,
+        "type": "check",
+        "enabled": true,
+        "persist": false,
+        "address": "0x11000018",
+        "defaultval": 0,
+        "value": 1,
+        "value_off": 0
+      },
+      {
+        "name": "Freeze Stage Timer",
+        "id": 8,
+        "type": "check",
+        "enabled": true,
+        "persist": false,
+        "address": "0x1100001c",
+        "defaultval": 0,
+        "value": 1,
+        "value_off": 0
+      },
+      {
+        "name": "Disable Flying Skulls",
+        "id": 9,
+        "type": "check",
+        "enabled": true,
+        "persist": false,
+        "address": "0x11000020",
+        "defaultval": 0,
+        "value": 1,
+        "value_off": 0
+      },
+      {
+        "name": "Early Toki",
+        "id": 10,
+        "type": "check",
+        "enabled": true,
+        "persist": true,
+        "address": "0x11000024",
+        "defaultval": 0,
+        "value": 1,
+        "value_off": 0
+      },
+      {
+        "name": "Title Screen",
+        "id": 11,
+        "type": "list",
+        "enabled": true,
+        "persist": true,
+        "address": "0x11000028",
+        "defaultval": 0,
+        "options": [
+          {
+            "name": "Toki",
+            "value": 0
+          },
+          {
+            "name": "JuJu Densetsu",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "name": "Weight Artwork",
+        "id": 12,
+        "type": "list",
+        "enabled": true,
+        "persist": true,
+        "address": "0x1100002c",
+        "defaultval": 0,
+        "options": [
+          {
+            "name": "Original",
+            "value": 0
+          },
+          {
+            "name": "Unused Pink",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "name": "Ice Platform",
+        "id": 13,
+        "type": "list",
+        "enabled": true,
+        "persist": true,
+        "address": "0x11000030",
+        "defaultval": 0,
+        "options": [
+          {
+            "name": "Original",
+            "value": 0
+          },
+          {
+            "name": "Alternate A",
+            "value": 1
+          },
+          {
+            "name": "Alternate B",
+            "value": 2
+          }
+        ]
+      },
+      {
+        "name": "Blastums Attacks",
+        "id": 14,
+        "type": "list",
+        "enabled": true,
+        "persist": true,
+        "address": "0x11000034",
+        "defaultval": 0,
+        "options": [
+          {
+            "name": "Original",
+            "value": 0
+          },
+          {
+            "name": "Vertical",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "name": "Victory Animations",
+        "id": 15,
+        "type": "list",
+        "enabled": true,
+        "persist": true,
+        "address": "0x11000038",
+        "defaultval": 0,
+        "options": [
+          {
+            "name": "Original",
+            "value": 0
+          },
+          {
+            "name": "Stage Specific",
+            "value": 1
+          },
+          {
+            "name": "Default",
+            "value": 2
+          },
+          {
+            "name": "Alternate 1",
+            "value": 3
+          },
+          {
+            "name": "Alternate 2",
+            "value": 4
+          },
+          {
+            "name": "Alternate 3",
+            "value": 5
+          },
+          {
+            "name": "Alternate 4",
+            "value": 6
+          },
+          {
+            "name": "Alternate 5",
+            "value": 7
+          },
+          {
+            "name": "Alternate 6",
+            "value": 8
+          }
+        ]
+      },
+      {
+        "name": "Reset Game",
+        "id": 16,
+        "type": "action",
+        "enabled": true,
+        "address": "0x1100003c",
+        "value": 1
+      }
+    ],
+    "messages": []
+  }
+}

@@ -1,0 +1,33 @@
+# Turtle Ship candidate from JTSARMS; MUST validate MRA and actual ROM pixel layout before distribution.
+[global]
+author=["BAZSET; based on Jotego JTSARMS (GPL-3.0-or-later)"]
+[parse]
+sourcefile=[ "sidearms.cpp" ]
+skip.Setnames=[
+  "sidearms", "sidearmsu", "sidearmsur1", "sidearmsj",
+  "dyger", "dygera", "twinfalc", "whizz"
+]
+# b01r3 3-action MAME Philko: 0x10 Gun, 0x20 Missile, 0x40 Thunder.
+# JTFRAME_BUTTONS=3: START_BIT=7, COIN_BIT=8, PAUSE_BIT=9.
+# MRA joystick layout after DPad: Gun,Missile,Thunder,Start,Coin,Pause.
+[buttons]
+core=3
+names=[
+ { machine="turtship", names="Gun,Missile,Thunder", map="ABX" }
+]
+[dipsw]
+bitcnt=19
+defaults=[
+  { value="bd,eb,ff" }
+]
+[rom]
+regions=[
+  { name="maincpu" },
+  { name="audiocpu", start="JTFRAME_BA1_START" },
+  { name="gfx1", start="JTFRAME_BA2_START", reverse=true, rom_len=0x4000, sequence=[1], no_offset=true, len=0x4000 },
+  { name="gfx2", start="SCR_START", reverse=true, width=16, sequence=[3,0,4,1,5,2,4,1], no_offset=true, len=0x80000 },
+  { name="gfx3", start="JTFRAME_BA3_START", reverse=true, width=16, sequence=[2,0,3,1], no_offset=true, len=0x40000 },
+  { name="gfx4", start="MAP_START", reverse=true },
+  { name="proms", start="JTFRAME_PROM_START" },
+]
+order=["maincpu","audiocpu","gfx1","gfx2","gfx3","gfx4","proms"]

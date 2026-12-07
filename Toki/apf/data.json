@@ -1,0 +1,32 @@
+{
+  "data": {
+    "magic": "APF_VER_1",
+    "data_slots": [
+      {
+        "name": "Toki ROM image",
+        "id": 0,
+        "required": true,
+        "parameters": 8,
+        "extensions": [
+          "bin"
+        ],
+        "size_exact": 2949632,
+        "size_maximum": 2949632,
+        "address": "0x00000000"
+      },
+      {
+        "name": "High Scores",
+        "id": 1,
+        "required": false,
+        "parameters": 38,
+        "nonvolatile": true,
+        "extensions": [
+          "hi"
+        ],
+        "size_exact": 200,
+        "size_maximum": 200,
+        "address": "0x12000000"
+      }
+    ]
+  }
+}

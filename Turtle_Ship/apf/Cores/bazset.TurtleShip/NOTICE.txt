@@ -1,0 +1,3 @@
+Turtle Ship Analogue Pocket port by BAZSET.
+Based on Jotego / JTFRAME and upstream contributors.
+See LICENSE and associated upstream source notices.

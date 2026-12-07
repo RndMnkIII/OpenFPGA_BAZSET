@@ -1,2 +1,17 @@
-# OpenFPGA_BAZSET
-BAZSET FPGA arcade cores for the Analogue Pocket. Source code only; no game ROMs.
+# BAZSET - openFPGA Arcade Cores
+
+FPGA recreations of classic arcade hardware for the Analogue Pocket.
+
+| Core | Arcade developer | Source |
+| --- | --- | --- |
+| [Chack'n Pop](Chack_n_Pop) | Taito | Pocket core |
+| [Turtle Ship](Turtle_Ship) | Philko | Pocket B01 lineage |
+| [Toki](Toki) | TAD Corporation | Pocket P024 development baseline |
+
+Each folder contains the FPGA source, project configuration, required dependencies and build instructions. No game ROMs or compiled bitstreams are distributed here. Users must supply their own lawful game ROMs.
+
+Individual upstream licenses and notices apply to their respective components. See each core's documentation.
+
+[Patreon](https://www.patreon.com/c/bazset) | [X - @bazset_](https://x.com/bazset_)
+
+**Happy Gaming!**

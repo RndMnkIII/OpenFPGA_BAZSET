@@ -1,0 +1,63 @@
+{
+  "game": "Turtle Ship",
+  "publisher": "Philko, 1988",
+  "core_version": "B01",
+  "mame_version": "0.289",
+  "asset_directory": "Assets/turtship/common",
+  "variants": [
+    {
+      "title": "Turtle Ship (North America)",
+      "output": "turtship.rom",
+      "archives": [
+        "turtship.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"turtship.zip\" md5=\"None\">\n        \n        <part name=\"t-3.5g\" crc=\"b73ed7f2\" />\n        <part name=\"t-2.3g\" crc=\"2327b35a\" />\n        <part name=\"t-1.3e\" crc=\"a258ffec\" />\n        \n        \n        <part name=\"t-4.8a\" crc=\"1cbe48e8\" />\n        \n        \n        <interleave output=\"16\">\n            <part name=\"t-5.8k\" crc=\"35c3dbc5\" map=\"12\" length=\"0x4000\" />\n        </interleave>\n        \n        \n                <interleave output=\"16\">\n            <part name=\"t-6.1a\" crc=\"45ce41ad\" map=\"01\" />\n            <part name=\"t-8.1d\" crc=\"30a857f0\" map=\"10\" />\n        </interleave>\n\n                <interleave output=\"16\">\n            <part name=\"t-7.1c\" crc=\"3ccf11b9\" map=\"01\" />\n            <part name=\"t-10.3c\" crc=\"76bb73bb\" map=\"10\" />\n        </interleave>\n\n                <interleave output=\"16\">\n            <part name=\"t-9.3a\" crc=\"44762916\" map=\"01\" />\n            <part name=\"t-11.3d\" crc=\"53da6cb1\" map=\"10\" />\n        </interleave>\n\n                <interleave output=\"16\">\n            <part name=\"t-7.1c\" crc=\"3ccf11b9\" map=\"01\" />\n            <part name=\"t-10.3c\" crc=\"76bb73bb\" map=\"10\" />\n        </interleave>\n\n        \n        \n        \n        \n        \n        \n                <interleave output=\"16\">\n            <part name=\"t-12.1g\" crc=\"fb54cd33\" map=\"01\" />\n            <part name=\"t-13.1i\" crc=\"599f5246\" map=\"10\" />\n        </interleave>\n\n                <interleave output=\"16\">\n            <part name=\"t-14.3g\" crc=\"1b67b674\" map=\"01\" />\n            <part name=\"t-15.3i\" crc=\"6489b7b4\" map=\"10\" />\n        </interleave>\n\n        \n        \n        \n        \n        <interleave output=\"16\">\n            <part name=\"t-16.9f\" crc=\"1a5a45d7\" map=\"12\" />\n        </interleave>\n        \n        \n        <part name=\"82s129.11p\" crc=\"75af3553\" />\n        <part name=\"82s129.11r\" crc=\"c47c182a\" />\n        <part name=\"82s123.9e\" crc=\"c5817816\" />\n        \n    </rom>\n    ",
+      "size": 967200,
+      "sha256": "46c280902688585567b8df22baca530e481fab0cec9bddf15a091d9de415e957"
+    },
+    {
+      "title": "Turtle Ship (Japan)",
+      "output": "turtshipj.rom",
+      "archives": [
+        "turtshipj.zip",
+        "turtship.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"turtshipj.zip|turtship.zip\" md5=\"None\">\n        \n        <part name=\"t-3.5g\" crc=\"0863fc1c\" />\n        <part name=\"t-2.3g\" crc=\"2327b35a\" />\n        <part name=\"t-1.3e\" crc=\"845a9ab0\" />\n        \n        \n        <part name=\"t-4.8a\" crc=\"1cbe48e8\" />\n        \n        \n        <interleave output=\"16\">\n            <part name=\"t-5.8k\" crc=\"35c3dbc5\" map=\"12\" length=\"0x4000\" />\n        </interleave>\n        \n        \n                <interleave output=\"16\">\n            <part name=\"t-6.1a\" crc=\"45ce41ad\" map=\"01\" />\n            <part name=\"t-8.1d\" crc=\"30a857f0\" map=\"10\" />\n        </interleave>\n\n                <interleave output=\"16\">\n            <part name=\"t-7.1c\" crc=\"3ccf11b9\" map=\"01\" />\n            <part name=\"t-10.3c\" crc=\"76bb73bb\" map=\"10\" />\n        </interleave>\n\n                <interleave output=\"16\">\n            <part name=\"t-9.3a\" crc=\"44762916\" map=\"01\" />\n            <part name=\"t-11.3d\" crc=\"53da6cb1\" map=\"10\" />\n        </interleave>\n\n                <interleave output=\"16\">\n            <part name=\"t-7.1c\" crc=\"3ccf11b9\" map=\"01\" />\n            <part name=\"t-10.3c\" crc=\"76bb73bb\" map=\"10\" />\n        </interleave>\n\n        \n        \n        \n        \n        \n        \n                <interleave output=\"16\">\n            <part name=\"t-12.1g\" crc=\"fb54cd33\" map=\"01\" />\n            <part name=\"t-13.1i\" crc=\"599f5246\" map=\"10\" />\n        </interleave>\n\n                <interleave output=\"16\">\n            <part name=\"t-14.3g\" crc=\"d636873c\" map=\"01\" />\n            <part name=\"t-15.3i\" crc=\"f30cfa90\" map=\"10\" />\n        </interleave>\n\n        \n        \n        \n        \n        <interleave output=\"16\">\n            <part name=\"t-16.9f\" crc=\"1a5a45d7\" map=\"12\" />\n        </interleave>\n        \n        \n        <part name=\"82s129.11p\" crc=\"75af3553\" />\n        <part name=\"82s129.11r\" crc=\"c47c182a\" />\n        <part name=\"82s123.9e\" crc=\"c5817816\" />\n        \n    </rom>\n    ",
+      "size": 967200,
+      "sha256": "67b3ce5b7f659728dc84ea1e2b45da6e8e9b626fcfa736dbe600ee96ecc4a1e0"
+    },
+    {
+      "title": "Turtle Ship (Korea)",
+      "output": "turtshipk.rom",
+      "archives": [
+        "turtshipk.zip",
+        "turtship.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"turtshipk.zip|turtship.zip\" md5=\"None\">\n        \n        <part name=\"turtship.003\" crc=\"e7a7fc2e\" />\n        <part name=\"turtship.002\" crc=\"e576f482\" />\n        <part name=\"turtship.001\" crc=\"a9b64240\" />\n        \n        \n        <part name=\"t-4.8a\" crc=\"1cbe48e8\" />\n        \n        \n        <interleave output=\"16\">\n            <part name=\"turtship.005\" crc=\"651fef75\" map=\"12\" length=\"0x4000\" />\n        </interleave>\n        \n        \n                <interleave output=\"16\">\n            <part name=\"turtship.006\" crc=\"a7cce654\" map=\"01\" />\n            <part name=\"turtship.008\" crc=\"e0658469\" map=\"10\" />\n        </interleave>\n\n                <interleave output=\"16\">\n            <part name=\"t-7.1c\" crc=\"3ccf11b9\" map=\"01\" />\n            <part name=\"t-10.3c\" crc=\"76bb73bb\" map=\"10\" />\n        </interleave>\n\n                <interleave output=\"16\">\n            <part name=\"t-9.3a\" crc=\"44762916\" map=\"01\" />\n            <part name=\"t-11.3d\" crc=\"53da6cb1\" map=\"10\" />\n        </interleave>\n\n                <interleave output=\"16\">\n            <part name=\"t-7.1c\" crc=\"3ccf11b9\" map=\"01\" />\n            <part name=\"t-10.3c\" crc=\"76bb73bb\" map=\"10\" />\n        </interleave>\n\n        \n        \n        \n        \n        \n        \n                <interleave output=\"16\">\n            <part name=\"t-12.1g\" crc=\"fb54cd33\" map=\"01\" />\n            <part name=\"t-13.1i\" crc=\"599f5246\" map=\"10\" />\n        </interleave>\n\n                <interleave output=\"16\">\n            <part name=\"turtship.014\" crc=\"b3ea74a3\" map=\"01\" />\n            <part name=\"turtship.015\" crc=\"69fd202f\" map=\"10\" />\n        </interleave>\n\n        \n        \n        \n        \n        <interleave output=\"16\">\n            <part name=\"turtship.016\" crc=\"affd51dd\" map=\"12\" />\n        </interleave>\n        \n        \n        <part name=\"82s129.11p\" crc=\"75af3553\" />\n        <part name=\"82s129.11r\" crc=\"c47c182a\" />\n        <part name=\"82s123.9e\" crc=\"c5817816\" />\n        \n    </rom>\n    ",
+      "size": 967200,
+      "sha256": "9fbd6b77db7f4b65bb545060de0fa2f026a9f524ecd893b23006d33888009e08"
+    },
+    {
+      "title": "Turtle Ship (Korea, 88-9)",
+      "output": "turtshipkn.rom",
+      "archives": [
+        "turtshipkn.zip",
+        "turtship.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"turtshipkn.zip|turtship.zip\" md5=\"None\">\n        \n        <part name=\"t-3.g5\" crc=\"529b091c\" />\n        <part name=\"t-2.g3\" crc=\"d2f30195\" />\n        <part name=\"t-1.e3\" crc=\"2d02da90\" />\n        \n        \n        <part name=\"t-4.a8\" crc=\"1cbe48e8\" />\n        \n        \n        <interleave output=\"16\">\n            <part name=\"t-5.k8\" crc=\"5c2ee02d\" map=\"12\" length=\"0x4000\" />\n        </interleave>\n        \n        \n                <interleave output=\"16\">\n            <part name=\"t-6.a1\" crc=\"a7cce654\" map=\"01\" />\n            <part name=\"t-8.d1\" crc=\"2f0b2336\" map=\"10\" />\n        </interleave>\n\n                <interleave output=\"16\">\n            <part name=\"t-7.c1\" crc=\"90dd8415\" map=\"01\" />\n            <part name=\"t-10.c3\" crc=\"6a0072f4\" map=\"10\" />\n        </interleave>\n\n                <interleave output=\"16\">\n            <part name=\"t-9.a3\" crc=\"44762916\" map=\"01\" />\n            <part name=\"t-11.d3\" crc=\"53da6cb1\" map=\"10\" />\n        </interleave>\n\n                <interleave output=\"16\">\n            <part name=\"t-7.c1\" crc=\"90dd8415\" map=\"01\" />\n            <part name=\"t-10.c3\" crc=\"6a0072f4\" map=\"10\" />\n        </interleave>\n\n        \n        \n        \n        \n        \n        \n                <interleave output=\"16\">\n            <part name=\"t-12.g1\" crc=\"57783312\" map=\"01\" />\n            <part name=\"t-13.i1\" crc=\"1cc87f50\" map=\"10\" />\n        </interleave>\n\n                <interleave output=\"16\">\n            <part name=\"t-14.g3\" crc=\"ee162dc0\" map=\"01\" />\n            <part name=\"t-15.i3\" crc=\"3bf91fb8\" map=\"10\" />\n        </interleave>\n\n        \n        \n        \n        \n        <interleave output=\"16\">\n            <part name=\"t-16.f9\" crc=\"9b377277\" map=\"12\" />\n        </interleave>\n        \n        \n        <part name=\"82s129.11p\" crc=\"75af3553\" />\n        <part name=\"82s129.11r\" crc=\"c47c182a\" />\n        <part name=\"82s123.9e\" crc=\"c5817816\" />\n        \n    </rom>\n    ",
+      "size": 967200,
+      "sha256": "228d867c5a6a911f45c18ca0d9fbc2904b98b21cc1020ff5653ebfb7de1a17dc"
+    },
+    {
+      "title": "Turtle Ship (Korea, older)",
+      "output": "turtshipko.rom",
+      "archives": [
+        "turtshipko.zip",
+        "turtship.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"turtshipko.zip|turtship.zip\" md5=\"None\">\n        \n        <part name=\"t-3.g5\" crc=\"cd789535\" />\n        <part name=\"t-2.g3\" crc=\"253678c0\" />\n        <part name=\"t-1.e3\" crc=\"d6fdc376\" />\n        \n        \n        <part name=\"t-4.a8\" crc=\"1cbe48e8\" />\n        \n        \n        <interleave output=\"16\">\n            <part name=\"t-5.k8\" crc=\"35c3dbc5\" map=\"12\" length=\"0x4000\" />\n        </interleave>\n        \n        \n                <interleave output=\"16\">\n            <part name=\"t-6.a1\" crc=\"a7cce654\" map=\"01\" />\n            <part name=\"t-8.d1\" crc=\"2f0b2336\" map=\"10\" />\n        </interleave>\n\n                <interleave output=\"16\">\n            <part name=\"t-7.c1\" crc=\"90dd8415\" map=\"01\" />\n            <part name=\"t-10.c3\" crc=\"6a0072f4\" map=\"10\" />\n        </interleave>\n\n                <interleave output=\"16\">\n            <part name=\"t-9.a3\" crc=\"44762916\" map=\"01\" />\n            <part name=\"t-11.d3\" crc=\"53da6cb1\" map=\"10\" />\n        </interleave>\n\n                <interleave output=\"16\">\n            <part name=\"t-7.c1\" crc=\"90dd8415\" map=\"01\" />\n            <part name=\"t-10.c3\" crc=\"6a0072f4\" map=\"10\" />\n        </interleave>\n\n        \n        \n        \n        \n        \n        \n                <interleave output=\"16\">\n            <part name=\"t-12.g1\" crc=\"57783312\" map=\"01\" />\n            <part name=\"t-13.i1\" crc=\"1cc87f50\" map=\"10\" />\n        </interleave>\n\n                <interleave output=\"16\">\n            <part name=\"t-14.g3\" crc=\"a30e3346\" map=\"01\" />\n            <part name=\"t-15.i3\" crc=\"775ee5d9\" map=\"10\" />\n        </interleave>\n\n        \n        \n        \n        \n        <interleave output=\"16\">\n            <part name=\"t-16.f9\" crc=\"9b377277\" map=\"12\" />\n        </interleave>\n        \n        \n        <part name=\"82s129.11p\" crc=\"75af3553\" />\n        <part name=\"82s129.11r\" crc=\"c47c182a\" />\n        <part name=\"82s123.9e\" crc=\"c5817816\" />\n        \n    </rom>\n    ",
+      "size": 967200,
+      "sha256": "62c6af85f58862e21c35fe744dbbacec57235b51f6b7d1e916c2bc5d821d68fd"
+    }
+  ]
+}

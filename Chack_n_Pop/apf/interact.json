@@ -1,0 +1,439 @@
+{
+  "interact": {
+    "magic": "APF_VER_1",
+    "variables": [
+      {
+        "name": "Coin A",
+        "id": 1,
+        "type": "list",
+        "enabled": true,
+        "persist": false,
+        "address": "0x11000000",
+        "defaultval": 0,
+        "options": [
+          {
+            "name": "1C 1C",
+            "value": 0
+          },
+          {
+            "name": "1C 2C",
+            "value": 1
+          },
+          {
+            "name": "1C 3C",
+            "value": 2
+          },
+          {
+            "name": "1C 4C",
+            "value": 3
+          },
+          {
+            "name": "1C 5C",
+            "value": 4
+          },
+          {
+            "name": "1C 6C",
+            "value": 5
+          },
+          {
+            "name": "1C 7C",
+            "value": 6
+          },
+          {
+            "name": "1C 8C",
+            "value": 7
+          },
+          {
+            "name": "2C 1C",
+            "value": 8
+          },
+          {
+            "name": "3C 1C",
+            "value": 9
+          },
+          {
+            "name": "4C 1C",
+            "value": 10
+          },
+          {
+            "name": "5C 1C",
+            "value": 11
+          },
+          {
+            "name": "6C 1C",
+            "value": 12
+          },
+          {
+            "name": "7C 1C",
+            "value": 13
+          },
+          {
+            "name": "8C 1C",
+            "value": 14
+          },
+          {
+            "name": "9C 1C",
+            "value": 15
+          }
+        ]
+      },
+      {
+        "name": "Coin B",
+        "id": 2,
+        "type": "list",
+        "enabled": true,
+        "persist": false,
+        "address": "0x11000004",
+        "defaultval": 0,
+        "options": [
+          {
+            "name": "1C 1C",
+            "value": 0
+          },
+          {
+            "name": "1C 2C",
+            "value": 1
+          },
+          {
+            "name": "1C 3C",
+            "value": 2
+          },
+          {
+            "name": "1C 4C",
+            "value": 3
+          },
+          {
+            "name": "1C 5C",
+            "value": 4
+          },
+          {
+            "name": "1C 6C",
+            "value": 5
+          },
+          {
+            "name": "1C 7C",
+            "value": 6
+          },
+          {
+            "name": "1C 8C",
+            "value": 7
+          },
+          {
+            "name": "2C 1C",
+            "value": 8
+          },
+          {
+            "name": "3C 1C",
+            "value": 9
+          },
+          {
+            "name": "4C 1C",
+            "value": 10
+          },
+          {
+            "name": "5C 1C",
+            "value": 11
+          },
+          {
+            "name": "6C 1C",
+            "value": 12
+          },
+          {
+            "name": "7C 1C",
+            "value": 13
+          },
+          {
+            "name": "8C 1C",
+            "value": 14
+          },
+          {
+            "name": "9C 1C",
+            "value": 15
+          }
+        ]
+      },
+      {
+        "name": "Bonus Life",
+        "id": 3,
+        "type": "list",
+        "enabled": true,
+        "persist": false,
+        "address": "0x11000008",
+        "defaultval": 3,
+        "options": [
+          {
+            "name": "80K/100K",
+            "value": 0
+          },
+          {
+            "name": "60K/100K",
+            "value": 1
+          },
+          {
+            "name": "40K/100K",
+            "value": 2
+          },
+          {
+            "name": "20K/100K",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "name": "Free Play",
+        "id": 4,
+        "type": "list",
+        "enabled": true,
+        "persist": false,
+        "address": "0x1100000C",
+        "defaultval": 1,
+        "options": [
+          {
+            "name": "On",
+            "value": 0
+          },
+          {
+            "name": "Off",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "name": "Lives",
+        "id": 5,
+        "type": "list",
+        "enabled": true,
+        "persist": false,
+        "address": "0x11000010",
+        "defaultval": 1,
+        "options": [
+          {
+            "name": "6",
+            "value": 0
+          },
+          {
+            "name": "3",
+            "value": 1
+          },
+          {
+            "name": "2",
+            "value": 2
+          },
+          {
+            "name": "1",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "name": "Training",
+        "id": 6,
+        "type": "list",
+        "enabled": true,
+        "persist": false,
+        "address": "0x11000014",
+        "defaultval": 0,
+        "options": [
+          {
+            "name": "On",
+            "value": 0
+          },
+          {
+            "name": "Off",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "name": "Flip Screen",
+        "id": 7,
+        "type": "list",
+        "enabled": true,
+        "persist": false,
+        "address": "0x11000018",
+        "defaultval": 1,
+        "options": [
+          {
+            "name": "On",
+            "value": 0
+          },
+          {
+            "name": "Off",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "name": "Cabinet",
+        "id": 8,
+        "type": "list",
+        "enabled": true,
+        "persist": false,
+        "address": "0x1100001C",
+        "defaultval": 0,
+        "options": [
+          {
+            "name": "Upright",
+            "value": 0
+          },
+          {
+            "name": "Cocktail",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "name": "Language",
+        "id": 9,
+        "type": "list",
+        "enabled": true,
+        "persist": false,
+        "address": "0x11000020",
+        "defaultval": 1,
+        "options": [
+          {
+            "name": "English",
+            "value": 0
+          },
+          {
+            "name": "Japanese",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "name": "Demo Sounds",
+        "id": 10,
+        "type": "list",
+        "enabled": true,
+        "persist": false,
+        "address": "0x11000024",
+        "defaultval": 0,
+        "options": [
+          {
+            "name": "On",
+            "value": 0
+          },
+          {
+            "name": "Off",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "name": "Super Chack'n",
+        "id": 11,
+        "type": "list",
+        "enabled": true,
+        "persist": false,
+        "address": "0x11000028",
+        "defaultval": 1,
+        "options": [
+          {
+            "name": "1st Chance",
+            "value": 0
+          },
+          {
+            "name": "pi",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "name": "Endless (Cheat)",
+        "id": 12,
+        "type": "list",
+        "enabled": true,
+        "persist": false,
+        "address": "0x1100002C",
+        "defaultval": 1,
+        "options": [
+          {
+            "name": "On",
+            "value": 0
+          },
+          {
+            "name": "Off",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "name": "Credit Info",
+        "id": 13,
+        "type": "list",
+        "enabled": true,
+        "persist": false,
+        "address": "0x11000030",
+        "defaultval": 1,
+        "options": [
+          {
+            "name": "Off",
+            "value": 0
+          },
+          {
+            "name": "On",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "name": "Show Year",
+        "id": 14,
+        "type": "list",
+        "enabled": true,
+        "persist": false,
+        "address": "0x11000034",
+        "defaultval": 1,
+        "options": [
+          {
+            "name": "Off",
+            "value": 0
+          },
+          {
+            "name": "On",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "name": "Infinite (Cheat)",
+        "id": 15,
+        "type": "list",
+        "enabled": true,
+        "persist": false,
+        "address": "0x11000038",
+        "defaultval": 1,
+        "options": [
+          {
+            "name": "On",
+            "value": 0
+          },
+          {
+            "name": "Off",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "name": "Coinage",
+        "id": 16,
+        "type": "list",
+        "enabled": true,
+        "persist": false,
+        "address": "0x1100003C",
+        "defaultval": 0,
+        "options": [
+          {
+            "name": "1 Way",
+            "value": 0
+          },
+          {
+            "name": "2 Way",
+            "value": 1
+          }
+        ]
+      }
+    ]
+  }
+}

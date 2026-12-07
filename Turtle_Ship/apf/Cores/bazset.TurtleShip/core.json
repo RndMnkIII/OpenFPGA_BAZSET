@@ -1,0 +1,36 @@
+{
+  "core": {
+    "magic": "APF_VER_1",
+    "metadata": {
+      "platform_ids": [
+        "turtship"
+      ],
+      "shortname": "TurtleShip",
+      "description": "BAZSET Turtle Ship - Arcade",
+      "author": "bazset",
+      "url": "https://github.com/bazset",
+      "version": "B01",
+      "date_release": "2026-12-06"
+    },
+    "framework": {
+      "target_product": "Analogue Pocket",
+      "version_required": "1.1",
+      "sleep_supported": false,
+      "dock": {
+        "supported": true,
+        "analog_output": false
+      },
+      "hardware": {
+        "link_port": false,
+        "cartridge_adapter": 0
+      }
+    },
+    "cores": [
+      {
+        "name": "Turtle Ship",
+        "id": 0,
+        "filename": "bitstream.rbf_r"
+      }
+    ]
+  }
+}

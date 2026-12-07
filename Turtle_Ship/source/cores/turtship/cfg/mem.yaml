@@ -1,0 +1,48 @@
+# Turtle Ship (Philko) candidate SDRAM map; full JTFRAME build/MRA validation pending.
+params:
+  - { name: SCR_OFFSET, value: "(`SCR_START -`JTFRAME_BA2_START)>>1" }
+  - { name: MAP_OFFSET, value: "(`MAP_START -`JTFRAME_BA3_START)>>1" }
+clocks:
+  clk:
+    - name: fm
+      freq: 4M
+      outputs:
+        - cen4
+audio:
+  rsum: 200k
+  channels:
+    - { name: psg0, module: jt03_psg, rsum: 56k }
+    - { name: psg1, module: jt03_psg, rsum: 56k }
+    - { name: fm0,  module: jt03_fm,  rsum: 56k, rc: [ { r: 1rout, c: 1n } ] }
+    - { name: fm1,  module: jt03_fm,  rsum: 56k, rc: [ { r: 1rout, c: 1n } ] }
+download:
+  post_addr: true
+sdram:
+  banks:
+    - buses:
+      - name: main
+        addr_width: 18
+        data_width: 8
+    - buses:
+      - name: snd
+        addr_width: 15
+        data_width: 8
+    - buses:
+      - name: char
+        addr_width: 15
+        data_width: 16
+        cs: LVBL
+      - name: scr
+        addr_width: 19  # 512 KiB / 16-bit = 262144 words, requires 18 word bits
+        data_width: 16
+        offset: SCR_OFFSET
+        cs: LVBL
+    - buses:
+      - name: obj
+        addr_width: 18
+        data_width: 16
+        cs: 1'b1
+      - name: map
+        addr_width: 15
+        data_width: 16
+        offset: MAP_OFFSET

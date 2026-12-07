@@ -1,0 +1,30 @@
+# Turtle Ship candidate from JTSARMS; MUST validate MRA and actual ROM pixel layout before distribution.
+[global]
+author=["BAZSET; based on Jotego JTSARMS (GPL-3.0-or-later)"]
+[parse]
+sourcefile=[ "sidearms.cpp" ]
+skip.Setnames=[
+  "sidearms", "sidearmsu", "sidearmsur1", "sidearmsj",
+  "dyger", "dygera", "twinfalc", "whizz"
+]
+[buttons]
+core=3
+names=[
+ { machine="turtship", names="Fire-1,Fire-2,Power", map="YAB" }
+]
+[dipsw]
+bitcnt=19
+defaults=[
+  { value="bd,eb,ff" }
+]
+[rom]
+regions=[
+  { name="maincpu" },
+  { name="audiocpu", start="JTFRAME_BA1_START" },
+  { name="fgtiles", start="JTFRAME_BA2_START", reverse=true },
+  { name="bgtiles", start="SCR_START", reverse=true },
+  { name="sprites", start="JTFRAME_BA3_START", reverse=true },
+  { name="bgtiles2", start="MAP_START", reverse=true },
+  { name="proms", start="JTFRAME_PROM_START" },
+]
+order=["maincpu","audiocpu","fgtiles","bgtiles","sprites","bgtiles2","proms"]
