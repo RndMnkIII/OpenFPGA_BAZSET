@@ -2,7 +2,7 @@
 
 **Status: Work in progress — not released**
 
-BAZSET is actively developing an openFPGA port of the Capcom CP System III arcade hardware for Analogue Pocket.
+BAZSET is actively developing an Analogue Pocket openFPGA port based on the original open-source CPS-3 core by [javi-ivaj](https://github.com/javi-ivaj).
 
 ## Current development focus
 
@@ -28,7 +28,11 @@ No game ROMs, compiled bitstreams or private test packages are provided in this 
 
 ## Credits and license
 
-Pocket adaptation and diagnostics: BAZSET. Thanks to the open-source CPS III hardware projects and contributors, [Jotego's JTFRAME](https://github.com/jotego/jtcores), and Analogue's openFPGA developer framework. Upstream notices and licenses will be preserved for their respective components.
+Original CPS-3 core: [javi-ivaj](https://github.com/javi-ivaj).
+
+Analogue Pocket adaptation and diagnostics: BAZSET.
+
+JTFRAME and Analogue's openFPGA developer framework are acknowledged separately as upstream framework components, not as the authors of the original CPS-3 core. Upstream notices and licenses will be preserved for their respective components.
 
 The included source preview is covered by the project's [GNU GPL v3 license](LICENSE).
 
