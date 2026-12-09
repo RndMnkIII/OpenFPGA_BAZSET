@@ -2,7 +2,7 @@
 
 **Status: Work in progress — not released**
 
-BAZSET is actively developing an Analogue Pocket openFPGA port based on the original open-source CPS-3 core by [javi-ivaj](https://github.com/javi-ivaj).
+BAZSET is actively developing an Analogue Pocket openFPGA port based on the original open-source CPS-3 core by [javi-ivaj — CPS3-FPGA](https://github.com/javi-ivaj/cps3-fpga).
 
 ## Current development focus
 
@@ -28,7 +28,7 @@ No game ROMs, compiled bitstreams or private test packages are provided in this 
 
 ## Credits and license
 
-Original CPS-3 core: [javi-ivaj](https://github.com/javi-ivaj).
+Original CPS-3 core: [javi-ivaj — CPS3-FPGA](https://github.com/javi-ivaj/cps3-fpga).
 
 Analogue Pocket adaptation and diagnostics: BAZSET.
 
