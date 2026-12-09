@@ -10,6 +10,8 @@ FPGA recreations of classic arcade hardware for the Analogue Pocket.
 
 Each folder contains the FPGA source, project configuration, required dependencies and build instructions. No game ROMs or compiled bitstreams are distributed here. Users must supply their own lawful game ROMs.
 
+Release maintainers: follow the [BAZSET openFPGA release and library submission rules](AGENTS.md) before packaging or submitting a core.
+
 Individual upstream licenses and notices apply to their respective components. See each core's documentation.
 
 [Patreon](https://www.patreon.com/c/bazset) | [X - @bazset_](https://x.com/bazset_)
