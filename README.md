@@ -9,7 +9,7 @@ FPGA recreations of classic arcade hardware for the Analogue Pocket.
 | [Toki](Toki) | TAD Corporation | Pocket P024 development baseline |
 | [Capcom CPS III](CPS3) | Capcom | Work in progress — source preview |
 
-Established core folders contain FPGA source, project configuration, required dependencies and build instructions. Work-in-progress folders may contain a partial source preview only. No game ROMs or compiled bitstreams are distributed here. Users must supply their own lawful game ROMs.
+Established core folders contain FPGA source, project configuration, required dependencies and build instructions. Work-in-progress folders may contain a partial source preview only. No game ROMs are distributed here. Validated core packages may include compiled bitstreams. Users must supply their own lawful game ROMs.
 
 Release maintainers: follow the [BAZSET openFPGA release and library submission rules](AGENTS.md) before packaging or submitting a core.
 

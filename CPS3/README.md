@@ -24,7 +24,9 @@ The current development priorities are:
 - Validate changes in simulation before hardware testing.
 - Publish the complete core when it is ready for release qualification.
 
-No game ROMs, compiled bitstreams or private test packages are provided in this folder or the P066 snapshot. Users will need to supply their own lawful game ROMs when a release becomes available.
+## Download the historical preview
+
+[Download P066 Pocket preview ZIP](CPS3_Pocket.zip) ? includes the original P066 bitstream and matching Windows ROM builder. The preview is experimental, not timing closed. Only New Generation and Red Earth have been played in private hardware testing; other titles are unqualified. No game ROMs or private test packages are included. Supply your own lawful game ROMs. The latest development build remains separate.
 
 ## Credits and license
 
