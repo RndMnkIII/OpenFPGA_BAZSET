@@ -1,0 +1,36 @@
+{
+  "core": {
+    "magic": "APF_VER_1",
+    "metadata": {
+      "platform_ids": [
+        "cps3"
+      ],
+      "shortname": "CPS3",
+      "description": "Capcom CPS 3",
+      "author": "bazset",
+      "url": "https://github.com/bazset",
+      "version": "0.66.0",
+      "date_release": "2026-12-07"
+    },
+    "framework": {
+      "target_product": "Analogue Pocket",
+      "version_required": "2.1",
+      "sleep_supported": false,
+      "dock": {
+        "supported": false,
+        "analog_output": false
+      },
+      "hardware": {
+        "link_port": false,
+        "cartridge_adapter": "0x80000000"
+      }
+    },
+    "cores": [
+      {
+        "name": "default",
+        "id": 0,
+        "filename": "bitstream.rbf_r"
+      }
+    ]
+  }
+}

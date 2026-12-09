@@ -1,0 +1,19 @@
+{
+  "data": {
+    "magic": "APF_VER_1",
+    "data_slots": [
+      {
+        "name": "CPS3 ROM",
+        "id": 0,
+        "required": true,
+        "parameters": 8,
+        "extensions": [
+          "rom"
+        ],
+        "size_exact": 0,
+        "size_maximum": 67633184,
+        "address": "0x00000000"
+      }
+    ]
+  }
+}

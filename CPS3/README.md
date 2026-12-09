@@ -15,7 +15,7 @@ Additional CPS III titles are not yet qualified for this Pocket port.
 
 ## What is available here?
 
-This is an initial **source preview**, not a complete buildable core. The included [diagnostic recorder RTL](rtl/p373_recorder.sv) is a passive, standalone SystemVerilog module used to investigate rendering deadlines, CPU stalls and memory waits. It does not contain game code, graphics, sound, or ROM data.
+The current development line remains a **source preview**, not a complete buildable core. The [P066 historical source snapshot](P066) is now available, including its original Quartus project, source dependencies, and build instructions. The included [diagnostic recorder RTL](rtl/p373_recorder.sv) is a passive, standalone SystemVerilog module used to investigate rendering deadlines, CPU stalls and memory waits. It does not contain game code, graphics, sound, or ROM data.
 
 The current development priorities are:
 
@@ -24,7 +24,7 @@ The current development priorities are:
 - Validate changes in simulation before hardware testing.
 - Publish the complete core when it is ready for release qualification.
 
-No game ROMs, compiled bitstreams or private test packages are provided in this folder. Users will need to supply their own lawful game ROMs when a release becomes available.
+No game ROMs, compiled bitstreams or private test packages are provided in this folder or the P066 snapshot. Users will need to supply their own lawful game ROMs when a release becomes available.
 
 ## Credits and license
 
