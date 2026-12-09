@@ -22,7 +22,7 @@
       },
       "hardware": {
         "link_port": false,
-        "cartridge_adapter": "0x80000000"
+        "cartridge_adapter": -1
       }
     },
     "cores": [
