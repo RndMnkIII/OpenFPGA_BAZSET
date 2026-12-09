@@ -1,0 +1,20 @@
+# Game data and build artifacts — never include in the source preview.
+*.rom
+*.rbf
+*.rbf_r
+*.sof
+*.pof
+*.zip
+*.7z
+*.chd
+*.bin
+*.mif
+*.hex
+*.exe
+*.log
+Assets/
+Saves/
+Debug/
+db/
+incremental_db/
+output_files/
