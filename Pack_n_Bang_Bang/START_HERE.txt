@@ -1,0 +1,20 @@
+BAZSET - Pack'n Bang Bang (Kaneko, 1994) | Analogue Pocket B02 (v1.0.1)
+
+INSTALLATION
+Extract this ZIP and copy Cores, Platforms and Assets to the root of your Pocket SD card. Keep existing ROMs and saves. If needed, run the included branded ROM Builder on Windows with your own packbang.zip. Select the SD root. The builder creates and verifies Assets/packbang/common/packbang.rom (6,422,528 bytes).
+Launch openFPGA > Arcade > Pack'n Bang Bang.
+
+CONTROLS
+A: Throw Bomb (working native bomb input)
+B: Jump
+D-pad: Move
+Start: Start
+Select: Coin
+L: Pause
+R: Service Credit
+
+B02 keeps B01 controls, branding, ROM and all unrelated RTL intact. It registers external SRAM strobes, increases timing margin, checks two settled reads, and verifies each write before acknowledgement with bounded retry. Simulated actual CPU recovered an injected lost pointer write that faults on B01. Owner-approved on Analogue Pocket. Please report any issues.
+No game ROMs included.
+Patreon: https://www.patreon.com/bazset
+X: https://x.com/bazset_
+Happy Gaming!

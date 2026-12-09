@@ -1,0 +1,72 @@
+{
+  "input": {
+    "magic": "APF_VER_1",
+    "controllers": [
+      {
+        "type": "default",
+        "mappings": [
+          {
+            "id": 0,
+            "name": "Throw Bomb",
+            "key": "pad_btn_a"
+          },
+          {
+            "id": 1,
+            "name": "Jump",
+            "key": "pad_btn_b"
+          },
+          {
+            "id": 6,
+            "name": "Start",
+            "key": "pad_btn_start"
+          },
+          {
+            "id": 7,
+            "name": "Coin",
+            "key": "pad_btn_select"
+          },
+          {
+            "id": 4,
+            "name": "Pause",
+            "key": "pad_trig_l"
+          },
+          {
+            "id": 5,
+            "name": "Service Credit",
+            "key": "pad_trig_r"
+          }
+        ]
+      },
+      {
+        "type": "default",
+        "mappings": [
+          {
+            "id": 0,
+            "name": "Throw Bomb",
+            "key": "pad_btn_a"
+          },
+          {
+            "id": 1,
+            "name": "Jump",
+            "key": "pad_btn_b"
+          },
+          {
+            "id": 6,
+            "name": "Start",
+            "key": "pad_btn_start"
+          },
+          {
+            "id": 7,
+            "name": "Coin",
+            "key": "pad_btn_select"
+          },
+          {
+            "id": 4,
+            "name": "Pause",
+            "key": "pad_trig_l"
+          }
+        ]
+      }
+    ]
+  }
+}

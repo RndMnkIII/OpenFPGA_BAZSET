@@ -7,6 +7,7 @@ FPGA recreations of classic arcade hardware for the Analogue Pocket.
 | [Chack'n Pop](Chack_n_Pop) | Taito | Pocket core |
 | [Turtle Ship](Turtle_Ship) | Philko | Pocket B01 lineage |
 | [Toki](Toki) | TAD Corporation | Pocket P024 development baseline |
+| [Pack 'n Bang Bang](Pack_n_Bang_Bang) | Kaneko | Pocket B02 |
 | [Capcom CPS III](CPS3) | Capcom | Work in progress — source preview |
 
 Established core folders contain FPGA source, project configuration, required dependencies and build instructions. Work-in-progress folders may contain a partial source preview only. No game ROMs are distributed here. Validated core packages may include compiled bitstreams. Users must supply their own lawful game ROMs.
