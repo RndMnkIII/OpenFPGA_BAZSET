@@ -1,0 +1,95 @@
+{
+  "interact": {
+    "magic": "APF_VER_1",
+    "variables": [
+      {
+        "name": "Difficulty",
+        "id": 1,
+        "type": "list",
+        "enabled": true,
+        "persist": true,
+        "address": "0x10000100",
+        "defaultval": 0,
+        "options": [
+          {
+            "name": "Normal",
+            "value": 0
+          },
+          {
+            "name": "Easy",
+            "value": 1
+          },
+          {
+            "name": "Hard",
+            "value": 2
+          },
+          {
+            "name": "Very Hard",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "name": "Players",
+        "id": 2,
+        "type": "list",
+        "enabled": true,
+        "persist": true,
+        "address": "0x10000104",
+        "defaultval": 0,
+        "options": [
+          {
+            "name": "3",
+            "value": 0
+          },
+          {
+            "name": "2",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "name": "Coin Slots",
+        "id": 3,
+        "type": "list",
+        "enabled": true,
+        "persist": true,
+        "address": "0x10000108",
+        "defaultval": 0,
+        "options": [
+          {
+            "name": "Separate Coins",
+            "value": 0
+          },
+          {
+            "name": "Shared Coins",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "name": "Service Mode",
+        "id": 4,
+        "type": "check",
+        "enabled": true,
+        "persist": false,
+        "address": "0x1000010C",
+        "defaultval": 0,
+        "value": 1,
+        "value_off": 0
+      },
+      {
+        "name": "Switch Test",
+        "id": 5,
+        "type": "check",
+        "enabled": true,
+        "persist": false,
+        "address": "0x10000110",
+        "defaultval": 0,
+        "value": 1,
+        "value_off": 0
+      }
+    ],
+    "messages": []
+  }
+}

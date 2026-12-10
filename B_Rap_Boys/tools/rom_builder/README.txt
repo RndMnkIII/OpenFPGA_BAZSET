@@ -1,0 +1,1 @@
+Run the BAZSET ROM Builder with your own World brapboys.zip and choose your Pocket SD card root. It verifies chips by CRC, exact output length and write readback; the final SHA-256 is reported, not compared to an independently verified World ROM hash. No ROM included.

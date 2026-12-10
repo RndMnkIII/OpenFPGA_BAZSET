@@ -1,0 +1,13 @@
+{
+  "game_derived_inputs_not_distributed": {
+    "sim/roms/calc3_decrypted.hex": "769bd3598b806139386435f030d606c9ce4350f662ba2a95ed26ec47d0429099",
+    "sim/roms/calc3_decrypted_meta.hex": "01068d5fc93012f790d32a06e58409985cfcc7971622074fd685ee54dad08277",
+    "rtl/io/brapboys_eeprom.hex": "c74f2a89b7947e934c3c1f73a4dc018246fcec960ff5cdd064197ce5e9cf369a"
+  },
+  "mame_source_reference": {
+    "path": "docs/mame/kaneko_calc3.cpp",
+    "sha256": "1830f0202b0d6e4c71a1b01b27a0a09f9e8958618315c5aa267121e7b3decb68",
+    "license": "BSD-3-Clause",
+    "upstream": "https://github.com/mamedev/mame/blob/master/src/mame/kaneko/kaneko_calc3.cpp"
+  }
+}

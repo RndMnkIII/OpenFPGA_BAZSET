@@ -1,0 +1,19 @@
+{
+    "game":  "B.Rap Boys",
+    "publisher":  "Kaneko, 1992",
+    "core_version":  "P001",
+    "mame_version":  "World / donor MRA",
+    "asset_directory":  "Assets/brapboys/common",
+    "variants":  [
+                     {
+                         "title":  "B.Rap Boys (World)",
+                         "output":  "brapboys.rom",
+                         "archives":  [
+                                          "brapboys.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"brapboys.zip\"\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart crc=\"ccbe9a53\" name=\"rb-030.01.u61\" map=\"01\" /\u003e\u003cpart crc=\"c72b8dda\" name=\"rb-031.01.u62\" map=\"10\" /\u003e\u003c/interleave\u003e\u003cpart crc=\"757c6e19\" name=\"rb-040.00.u33\" /\u003e\u003cpart crc=\"ffd73f87\" name=\"rb-010.u65\" /\u003e\u003cpart crc=\"d9325f78\" name=\"rb-011.u66\" /\u003e\u003cpart crc=\"bfdbe0d1\" name=\"rb-012.u67\" /\u003e\u003cpart crc=\"28c37fe8\" name=\"rb-013.u68\" /\u003e\u003cpart crc=\"58ad1a62\" name=\"rb-000.u43\" /\u003e\u003cpart crc=\"2cac25d7\" name=\"rb-003.00.u101\" /\u003e\u003cpart crc=\"7cf774b3\" name=\"rb-001.u44\" /\u003e\u003cpart crc=\"e4b30444\" name=\"rb-002.u45\" /\u003e\u003cpart crc=\"ce220d38\" name=\"rb-020.u100\" /\u003e\u003cpart crc=\"74001407\" name=\"rb-021.u76\" /\u003e\u003cpart crc=\"cb3f42dc\" name=\"rb-022.u77\" /\u003e\u003cpart crc=\"0e6530c5\" name=\"rb-023.u78\" /\u003e\u003cpart crc=\"65fa6447\" name=\"rb-024.u79\" /\u003e\u003cpart crc=\"65fa6447\" name=\"rb-024.u79\" /\u003e\u003cpart crc=\"36cd6b90\" name=\"rb-025.01.u80\" /\u003e\u003cpart repeat=\"2883584\"\u003e00\u003c/part\u003e\u003c/rom\u003e",
+                         "size":  16121856,
+                         "sha256":  null
+                     }
+                 ]
+}

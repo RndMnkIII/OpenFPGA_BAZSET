@@ -1,0 +1,19 @@
+{
+  "data": {
+    "magic": "APF_VER_1",
+    "data_slots": [
+      {
+        "name": "B.Rap Boys ROM",
+        "id": 0,
+        "required": true,
+        "parameters": 8,
+        "extensions": [
+          "rom"
+        ],
+        "size_maximum": 16121856,
+        "address": "0x00000000",
+        "size_exact": 16121856
+      }
+    ]
+  }
+}

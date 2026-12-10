@@ -1,0 +1,8 @@
+BAZSET B.Rap Boys Pocket M14 (source release 0.1.0)
+Original arcade hardware: Kaneko, 1992.
+FPGA implementation and Analogue Pocket port: bazset / BAZSET, with upstream contributors.
+FX68K (Jorge Cwik), JT49, JT51, JT6295 and JTFRAME (Jose Tejada Gomez), and the Kaneko modules retain their original source notices. Applicable GPL texts are included; component-specific source notices govern.
+Analogue Pocket Framework files retain Analogue Enterprises Limited's original license notices and referenced EULA.
+CPU micro/nanorom tables and JT6295 filter coefficient tables are implementation dependencies, not arcade ROM dumps.
+CALC3 local generator references the upstream MAME BSD-3-Clause driver (Luca Elia and David Haywood); the driver must be obtained separately.
+No game program, graphics, sample, MCU or EEPROM dump, game-derived initialization file, or compiled FPGA bitstream is distributed here.
