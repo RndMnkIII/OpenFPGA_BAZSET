@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="../Chack_n_Pop/tools/rom_builder/logo.jpg" alt="BAZSET" width="220">
+<img src="../docs/assets/bazset-logo-transparent.png" alt="BAZSET" width="220">
 
-<h3>BAZSET • ARCADE FPGA COLLECTION</h3>
+<h3>OpenFPGA COLLECTION</h3>
 
 <img src="https://images.launchbox-app.com/b4bf3398-7fdc-4495-a755-4aecca20a8f5.jpg" alt="B.Rap Boys reference artwork" width="520">
 

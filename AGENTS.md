@@ -69,7 +69,7 @@ After creation, report the issue link, inspect the New Core Issue Actions run an
 
 The owner-approved [Chack'n Pop README](Chack_n_Pop/README.md) is the canonical visual baseline for every BAZSET Pocket game page. Apply it when adding a core or refreshing documentation, and update the main [illustrated catalogue](README.md).
 
-- Use the existing BAZSET logo, consistent arcade collection header, original game title, developer/publisher and year, openFPGA/platform and accurate version/status badges.
+- Use the shared transparent BAZSET chip logo at `docs/assets/bazset-logo-transparent.png` (documentation only), the header **OpenFPGA COLLECTION**, original game title, developer/publisher and year, openFPGA/platform and accurate version/status badges.
 - Place a prominent direct ZIP download link near the top when an installable package exists; for source-only projects link to the source. Label historical, experimental or public previews honestly and retain all qualification caveats.
 - Include a short, engaging gameplay introduction, historical arcade artwork and at least two relevant reference images when available (prefer the owner's actual hardware captures). Credit image sources, distinguish reference images from actual Pocket captures and never distribute game ROMs.
 - Add three or four sourced game-specific fun facts and a game/hardware information table. Verify obscure facts; don't invent them.

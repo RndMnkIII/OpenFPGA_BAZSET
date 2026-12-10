@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="../Chack_n_Pop/tools/rom_builder/logo.jpg" alt="BAZSET" width="220">
+<img src="../docs/assets/bazset-logo-transparent.png" alt="BAZSET" width="220">
 
-<h3>BAZSET • ARCADE FPGA COLLECTION</h3>
+<h3>OpenFPGA COLLECTION</h3>
 
-<img src="https://flyers.arcade-museum.com/videogame-flyers/5/packin-bang-bang-05185-01.jpg" alt="Pack 'n Bang Bang reference artwork" width="520">
+<img src="https://data.spludlow.co.uk/mame/machine/packbang.png" alt="Pack 'n Bang Bang arcade reference" width="320">
 
 # Pack 'n Bang Bang
 
@@ -31,11 +31,11 @@ A brightly coloured blast from Kaneko's arcade catalogue. Jump across platforms,
 <table>
 <tr>
 <td align="center" width="50%"><img src="https://data.spludlow.co.uk/mame/machine/packbang.png" alt="Arcade game reference" width="320"><br><b>Arcade game reference</b></td>
-<td align="center" width="50%"><img src="https://flyers.arcade-museum.com/videogame-flyers/5/packin-bang-bang-05185-01.jpg" alt="Original flyer and arcade screenshots" width="320"><br><b>Original flyer and arcade screenshots</b></td>
+<td align="center" width="50%"><img src="https://data.spludlow.co.uk/mame/machine/packbangp.png" alt="Prototype arcade gameplay" width="320"><br><b>Prototype arcade gameplay</b></td>
 </tr>
 </table>
 
-*Historical game and artwork references, not captures from the BAZSET Pocket core. Image sources: [MAME data / Spludlow](https://data.spludlow.co.uk/mame/machine/packbang) and [Arcade Museum](https://www.arcade-museum.com/Videogame/packin-bang-bang). Game imagery belongs to its respective rights holders.*
+*Historical game and artwork references, not captures from the BAZSET Pocket core. [View the original promotional flyer at the Arcade Museum](https://www.arcade-museum.com/Videogame/packin-bang-bang). Image sources: [MAME data / Spludlow](https://data.spludlow.co.uk/mame/machine/packbang) and [Arcade Museum](https://www.arcade-museum.com/Videogame/packin-bang-bang). Game imagery belongs to its respective rights holders.*
 
 ## 💡 Did you know?
 

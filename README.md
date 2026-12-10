@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="Chack_n_Pop/tools/rom_builder/logo.jpg" alt="BAZSET" width="240">
+<img src="docs/assets/bazset-logo-transparent.png" alt="BAZSET" width="240">
 
-# BAZSET — openFPGA Arcade Collection
+# OpenFPGA COLLECTION
 
 **Classic arcade hardware • Recreated in FPGA • Analogue Pocket**
 

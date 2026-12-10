@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="../Chack_n_Pop/tools/rom_builder/logo.jpg" alt="BAZSET" width="220">
+<img src="../docs/assets/bazset-logo-transparent.png" alt="BAZSET" width="220">
 
-<h3>BAZSET • ARCADE FPGA COLLECTION</h3>
+<h3>OpenFPGA COLLECTION</h3>
 
 <img src="https://cdn.capcom-unity.com/2022/02/Screenshot-%E2%80%93-Red-Earth-1024x576.jpg" alt="Capcom CPS III reference artwork" width="520">
 

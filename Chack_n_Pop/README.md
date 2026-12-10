@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="tools/rom_builder/logo.jpg" alt="BAZSET" width="220">
+<img src="../docs/assets/bazset-logo-transparent.png" alt="BAZSET" width="220">
 
-<h3>BAZSET • ARCADE FPGA COLLECTION</h3>
+<h3>OpenFPGA COLLECTION</h3>
 
 <img src="https://cdn.antstream.com/drupal-files/styles/cover_fullsize/aspublic/game/chackn-pop_taito_arcade_game-image.jpg" alt="Chack'n Pop arcade artwork" width="520">
 
