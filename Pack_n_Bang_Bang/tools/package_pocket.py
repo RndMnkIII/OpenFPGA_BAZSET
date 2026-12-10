@@ -4,7 +4,7 @@ R=Path(__file__).resolve().parent.parent; S=R/'source'; M=S/'metadata'
 rbf,exe,out=map(Path,sys.argv[1:4]); assert rbf.is_file() and exe.is_file()
 prefix='Cores/bazset.PackNBangBang/'
 rev=bytes(int(f'{n:08b}'[::-1],2) for n in range(256))
-assert json.loads((M/'core.json').read_text())['core']['framework']['hardware']['cartridge_adapter']==-1
+assert json.loads((M/'core.json').read_text())['core']['framework']['hardware']['cartridge_adapter']==0
 files={prefix+n:(M/n).read_bytes() for n in ('core.json','data.json','input.json','interact.json','video.json','audio.json','variants.json','info.txt','icon.bin')}
 files[prefix+'bitstream.rbf_r']=rbf.read_bytes().translate(rev)
 files[prefix+'LICENSE']=(R/'LICENSE').read_bytes()

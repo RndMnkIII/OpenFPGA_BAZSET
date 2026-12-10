@@ -3,7 +3,8 @@
     "magic": "APF_VER_1",
     "metadata": {
       "platform_ids": [
-        "turtship"
+        "turtship",
+        "jtpatreon"
       ],
       "shortname": "TurtleShip",
       "description": "BAZSET Turtle Ship - Arcade",

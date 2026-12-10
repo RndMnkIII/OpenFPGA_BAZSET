@@ -30,6 +30,7 @@ module brap_pocket_game(
  input wire f_wr_ack,
  output wire rom_loaded, ldr_overflow,
  output wire CLK_VIDEO, CE_PIXEL, VGA_HS, VGA_VS, VGA_DE,
+ output wire VGA_HB, VGA_VB, // Analogizer: same two-cycle alignment as VGA_DE
  output wire [7:0] VGA_R, VGA_G, VGA_B,
  output wire [15:0] AUDIO_L, AUDIO_R
 );
@@ -2556,6 +2557,15 @@ always @(posedge clk_sys) begin
 	end
 end
 
+
+// Analogizer export only: hblank/vblank delayed exactly like hs/vs/de above.
+reg [1:0] ana_hb_d, ana_vb_d;
+always @(posedge clk_sys) begin
+	if(rst_sys) begin ana_hb_d <= 2'b00; ana_vb_d <= 2'b00; end
+	else begin ana_hb_d <= {ana_hb_d[0], hb}; ana_vb_d <= {ana_vb_d[0], vb}; end
+end
+assign VGA_HB = ana_hb_d[1];
+assign VGA_VB = ana_vb_d[1];
 
 assign CLK_VIDEO = clk_sys;
 assign CE_PIXEL = cep_d[1];

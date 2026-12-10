@@ -63,3 +63,17 @@ rtl/video/kaneko_bonk_spr_buffer_compact.sv
 rtl/sound/bw_audio_p009_candidate.sv
 rtl/sound/gp2_pocket_okicache_p009.sv
 rtl/sound/gp2_oki_payload_mlab_p009.sv
+../../common/analogizer/bazset_analogizer.sv
+../../common/analogizer/rtl/openFPGA_Pocket_Analogizer.v
+../../common/analogizer/rtl/openFPGA_Pocket_Analogizer_SNAC.sv
+../../common/analogizer/rtl/vga_out_sw.v
+../../common/analogizer/rtl/yc_out_legacy.sv
+../../common/analogizer/rtl/scandoubler_2.v
+../../common/analogizer/rtl/hq2x.sv
+../../common/analogizer/rtl/scanlines_analogizer.v
+../../common/analogizer/rtl/clock_divider_fract.v
+../../common/analogizer/rtl/serlatch_gc.v
+../../common/analogizer/rtl/pcengine_gc.v
+../../common/analogizer/rtl/pcengine_game_controller_multitap.v
+../../common/analogizer/rtl/dualshock_controller.v
+../../common/analogizer/rtl/analogizer_psx.sv

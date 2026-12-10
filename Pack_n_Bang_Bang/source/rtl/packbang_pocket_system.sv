@@ -13,7 +13,9 @@ module packbang_pocket_system(
  output wire [12:0] dram_a,output wire [1:0] dram_ba,dram_dqm,
  inout wire [15:0] dram_dq,output wire dram_clk,dram_cke,dram_ras_n,dram_cas_n,dram_we_n,
  output wire [23:0] video_rgb,output wire video_de,video_skip,video_hs,video_vs,
- output wire audio_lrck,audio_dac
+ output wire audio_lrck,audio_dac,
+ // Analogizer-only analog video tap (see packbang_analogizer_video.sv).
+ output wire ana_ce,ana_hs,ana_vs,ana_hblank,ana_vblank,output wire [23:0] ana_rgb
 );
  wire host_reset,sys_reset,audio_reset;
  // The raw POR/lock-loss signal enters only local reset conditioners.
@@ -84,6 +86,9 @@ module packbang_pocket_system(
   .source_de(pde),.rgb_ready(!game_reset),.source_x(px),.source_y(py),.source_rgb(prgb),
   .rgb(video_rgb),.de(video_de),.skip(video_skip),.hs(video_hs),.vs(video_vs),
   .locked(video_locked),.frame_started(frame_started),.alignment_fault(video_fault));
+ packbang_analogizer_video ana_video(.clk_sys(clk_sys),.reset(sys_reset),.source_valid(pv),
+  .source_de(pde),.rgb_ready(!game_reset),.source_x(px),.source_y(py),.source_rgb(prgb),
+  .ce(ana_ce),.hs(ana_hs),.vs(ana_vs),.hblank(ana_hblank),.vblank(ana_vblank),.rgb(ana_rgb));
  wire [15:0] audio_sample;
  packbang_pocket_mailbox #(.W(16)) pcm_mail(.src_clk(clk_sys),.dst_clk(clk_audio),.reset(config_reset),
   .src_data((game_reset||paused)?16'd0:pcm),.dst_data(audio_sample));

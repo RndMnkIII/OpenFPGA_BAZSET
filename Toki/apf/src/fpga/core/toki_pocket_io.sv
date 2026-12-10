@@ -229,7 +229,10 @@ module toki_pocket_io(
  output wire [1:0] dram_dqm,output wire dram_clk,dram_cke,dram_ras_n,dram_cas_n,dram_we_n,
  output wire [23:0] video_rgb,output wire video_rgb_clock,video_rgb_clock_90,
  output wire video_de,video_skip,video_hs,video_vs,
- output wire audio_mclk,audio_lrck,audio_dac
+ output wire audio_mclk,audio_lrck,audio_dac,
+ // Analogizer export: native raster in the game clock (60 MHz).
+ output wire ana_clk,ana_locked,ana_ce,ana_hs,ana_vs,ana_hblank,ana_vblank,
+ output wire [23:0] ana_rgb
 );
  wire sysclk,locked,game_ready,game_error,download,byte_wr,byte_wait,drained,host_error;
  wire [26:0] byte_addr;wire [7:0] byte_data;
@@ -318,6 +321,8 @@ module toki_pocket_io(
   .pocket_wait(byte_wait),.pocket_ready(game_ready),.pocket_error(game_error),
   .pocket_locked(locked),.pocket_sysclk(sysclk),.pocket_vidclk(video_rgb_clock),.pocket_vidclk90(video_rgb_clock_90),
   .pocket_pixel_toggle(px_toggle),.pocket_x(px_x),.pocket_y(px_y),.pocket_rgb(px_rgb),.pocket_de(px_de),
+  .pocket_ana_ce(ana_ce),.pocket_ana_hs(ana_hs),.pocket_ana_vs(ana_vs),
+  .pocket_ana_hblank(ana_hblank),.pocket_ana_vblank(ana_vblank),.pocket_ana_rgb(ana_rgb),
   .SDRAM_A(dram_a),.SDRAM_BA(dram_ba),.SDRAM_DQ(dram_dq),.SDRAM_DQML(dram_dqm[0]),.SDRAM_DQMH(dram_dqm[1]),
   .SDRAM_CLK(dram_clk),.SDRAM_CKE(dram_cke),.SDRAM_nRAS(dram_ras_n),.SDRAM_nCAS(dram_cas_n),.SDRAM_nWE(dram_we_n),
   .AUDIO_L(audio),.DDRAM_BUSY(1'b1),.DDRAM_DOUT_READY(1'b0),.DDRAM_DOUT(64'b0),
@@ -330,6 +335,8 @@ module toki_pocket_io(
   .pocket_score_snapshot_valid(score_snapshot_valid),.pocket_score_completed(score_completed),.pocket_score_restored(score_restored),
   .pocket_score_region_known(score_known),.pocket_score_japan(score_japan),.pocket_score_failed(score_failed),
   .T895_HOST_AUDIO(8'd0),.T896_AUDIO_OBSERVE(32'd0));
+ assign ana_clk=sysclk;
+ assign ana_locked=locked;
  wire [23:0] menu_rgb;
  toki_pocket_menu_video menu_osd(
   .clk(video_rgb_clock),.pixel_toggle(px_toggle),.de(px_de),.x(px_x),.y(px_y),

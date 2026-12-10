@@ -17,6 +17,7 @@ module bloodwar_pocket_game(
  output wire SDRAM_DQMH,SDRAM_DQML,input wire [15:0] SDRAM_DQ_IN,
  output wire [15:0] SDRAM_DQ_OUT,output wire SDRAM_DQ_OE,
  output wire video_ce,video_hs,video_vs,video_de,
+ output wire video_hblank,video_vblank, // Analogizer: same two-cycle alignment as video_de
  output wire [23:0] video_rgb,output wire [15:0] AUDIO_L,AUDIO_R
 );
 wire sys_epoch_reset,sdram_epoch_reset;
@@ -190,6 +191,10 @@ bw_audio_p009_candidate #(.SDR_AW(SDR_AW),.BASE0(25'h1080000),.BASE1(25'h1100000
  .q0(oki_q0),.q1(oki_q1),.mono(audio_mono),.sdr_req(aud_req),.sdr_addr(aud_addr),.sdr_ack(aud_ack),.sdr_dout(aud_dout));
 assign AUDIO_L=audio_mono;assign AUDIO_R=audio_mono;
 reg [1:0] ce_d,de_d,hs_d,vs_d;always @(posedge clk_sys)begin if(rst_sys)begin ce_d<=0;de_d<=0;hs_d<=0;vs_d<=0;end else begin ce_d<={ce_d[0],ce_pix};de_d<={de_d[0],de};hs_d<={hs_d[0],hs};vs_d<={vs_d[0],vs};end end
+// Analogizer export only: hblank/vblank delayed exactly like de/hs/vs above.
+reg [1:0] ana_hb_d,ana_vb_d;always @(posedge clk_sys)begin if(rst_sys)begin ana_hb_d<=0;ana_vb_d<=0;end else begin ana_hb_d<={ana_hb_d[0],hb};ana_vb_d<={ana_vb_d[0],vb};end end
+assign video_hblank=ana_hb_d[1];
+assign video_vblank=ana_vb_d[1];
 assign video_ce=ce_d[1];
 wire [4:0] pg=vpalq[14:10],pr=vpalq[9:5],pb=vpalq[4:0];
 assign video_rgb=display_enable?{pr,pr[4:2],pg,pg[4:2],pb,pb[4:2]}:24'd0;

@@ -8,7 +8,7 @@ assert exe.is_file()
 files={x.relative_to(p/'metadata').as_posix():x.read_bytes() for x in (p/'metadata').rglob('*') if x.is_file()}
 assert not any(x.lower().endswith(('.rom','.zip','.nv','.eep')) for x in files)
 core='Cores/bazset.BloodWarrior'
-assert json.loads(files[core+'/core.json'])['core']['framework']['hardware']['cartridge_adapter']==-1
+assert json.loads(files[core+'/core.json'])['core']['framework']['hardware']['cartridge_adapter']==0
 files[core+'/bitstream.rbf_r']=q.read_bytes().translate(bytes(int(f'{i:08b}'[::-1],2) for i in range(256)))
 files[exe.name]=exe.read_bytes()
 files['START_HERE.txt']=(p/'START_HERE.txt').read_bytes()

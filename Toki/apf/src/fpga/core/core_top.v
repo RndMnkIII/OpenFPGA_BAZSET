@@ -233,21 +233,7 @@ assign port_ir_rx_disable = 1;
 // bridge endianness
 assign bridge_endian_little = 0;
 
-// cart is unused, so set all level translators accordingly
-// directions are 0:IN, 1:OUT
-assign cart_tran_bank3 = 8'hzz;
-assign cart_tran_bank3_dir = 1'b0;
-assign cart_tran_bank2 = 8'hzz;
-assign cart_tran_bank2_dir = 1'b0;
-assign cart_tran_bank1 = 8'hzz;
-assign cart_tran_bank1_dir = 1'b0;
-assign cart_tran_bank0 = 4'hf;
-assign cart_tran_bank0_dir = 1'b1;
-assign cart_tran_pin30 = 1'b0;      // reset or cs2, we let the hw control it by itself
-assign cart_tran_pin30_dir = 1'bz;
-assign cart_pin30_pwroff_reset = 1'b0;  // hardware can control this
-assign cart_tran_pin31 = 1'bz;      // input
-assign cart_tran_pin31_dir = 1'b0;  // input
+// Cartridge port: driven by the Analogizer adapter (bazset_analogizer below).
 
 // link port is unused, set to input only to be safe
 // each bit may be bidirectional in some applications
@@ -297,6 +283,16 @@ assign aux_scl = 1'bZ;
 assign vpll_feed = 1'bZ;
 
 
+// Analogizer: bridge read-back window, data-slot router and SNAC pad mix.
+wire ana_bridge_hit;
+wire [31:0] ana_bridge_rd_data;
+wire loader_slot_req,loader_slot_ack,loader_slot_ok;
+wire [31:0] cont1_key_ana,cont2_key_ana;
+wire ana_pocket_blank;
+wire [23:0] video_rgb_core;
+wire ana_clk,ana_locked,ana_ce,ana_hs,ana_vs,ana_hblank,ana_vblank;
+wire [23:0] ana_rgb;
+
 // for bridge write data, we just broadcast it to all bus devices
 // for bridge read data, we have to mux it
 // add your own devices here
@@ -314,6 +310,7 @@ always @(*) begin
         bridge_rd_data <= pocket_options;
     end
     32'h12xxxxxx: bridge_rd_data <= score_bridge_read;
+    32'hF7xxxxxx: bridge_rd_data <= ana_bridge_rd_data;
     32'hF8xxxxxx: begin
         bridge_rd_data <= cmd_bridge_rd_data;
     end
@@ -346,10 +343,12 @@ end
     wire            pocket_slot_admitted;
     wire            boot_write_ack,boot_write_ok,score_load_ok,score_read_ok,score_read_ack;
     wire [31:0] score_bridge_read;
-    assign dataslot_requestwrite_ack=dataslot_requestwrite_id==1 ? dataslot_requestwrite : boot_write_ack;
-    assign dataslot_requestwrite_ok=dataslot_requestwrite_id==1 ? score_load_ok : boot_write_ok;
+    // Analogizer: analogizer.bin (slot 10) is answered by bazset_analogizer;
+    // every other request reaches the original slot handlers unchanged.
+    assign loader_slot_ack=dataslot_requestwrite_id==1 ? loader_slot_req : boot_write_ack;
+    assign loader_slot_ok=dataslot_requestwrite_id==1 ? score_load_ok : boot_write_ok;
     toki_pocket_slot_guard boot_slot(.clk(clk_74a),.boot_ready(pocket_boot),
-        .host_running(reset_n),.failed(pocket_error),.request(dataslot_requestwrite),
+        .host_running(reset_n),.failed(pocket_error),.request(loader_slot_req),
         .slot_id(dataslot_requestwrite_id),.slot_size(dataslot_requestwrite_size),
         .ack(boot_write_ack),.ok(boot_write_ok),.admitted(pocket_slot_admitted));
 
@@ -509,17 +508,51 @@ toki_pocket_io io (
  .host_clk(clk_74a), .host_reset_n(reset_n), .bridge_addr(bridge_addr),
  .option_wr(bridge_wr),.option_read(pocket_options),.score_file_ready(score_file_ready),
  .bridge_wr(bridge_wr && pocket_slot_admitted), .bridge_data(bridge_wr_data), .allcomplete(dataslot_allcomplete && pocket_slot_admitted),
- .score_load_req(dataslot_requestwrite&&dataslot_requestwrite_id==1),.score_load_size(dataslot_requestwrite_size),.score_load_ok(score_load_ok),
+ .score_load_req(loader_slot_req&&dataslot_requestwrite_id==1),.score_load_size(dataslot_requestwrite_size),.score_load_ok(score_load_ok),
  .score_read_req(dataslot_requestread&&dataslot_requestread_id==1),.score_read_ok(score_read_ok),.score_read_ack(score_read_ack),
  .score_allcomplete(dataslot_allcomplete),.score_bridge_wr(bridge_wr),.score_bridge_read(score_bridge_read),
- .pad1(cont1_key),.pad2(cont2_key),
+ .pad1(cont1_key_ana),.pad2(cont2_key_ana),
  .boot_done(pocket_boot),.setup_done(pocket_setup),.error(pocket_error),.debug_data(pocket_debug),
  .dram_a(dram_a),.dram_ba(dram_ba),.dram_dq(dram_dq),.dram_dqm(dram_dqm),
  .dram_clk(dram_clk),.dram_cke(dram_cke),.dram_ras_n(dram_ras_n),.dram_cas_n(dram_cas_n),.dram_we_n(dram_we_n),
- .video_rgb(video_rgb),.video_rgb_clock(video_rgb_clock),.video_rgb_clock_90(video_rgb_clock_90),
+ .video_rgb(video_rgb_core),.video_rgb_clock(video_rgb_clock),.video_rgb_clock_90(video_rgb_clock_90),
  .video_de(video_de),.video_skip(video_skip),.video_hs(video_hs),.video_vs(video_vs),
- .audio_mclk(audio_mclk),.audio_lrck(audio_lrck),.audio_dac(audio_dac)
+ .audio_mclk(audio_mclk),.audio_lrck(audio_lrck),.audio_dac(audio_dac),
+ .ana_clk(ana_clk),.ana_locked(ana_locked),.ana_ce(ana_ce),.ana_hs(ana_hs),.ana_vs(ana_vs),
+ .ana_hblank(ana_hblank),.ana_vblank(ana_vblank),.ana_rgb(ana_rgb)
 );
+
+// ---------------------------------------------------------------------------
+// Analogizer (always on). Native ~6 MHz raster exported from toki_pocket_game (clk_sys
+// 60 MHz, 390x258 total), 256 visible pixels per line.
+// Pocket video is untouched except for the optional "blank Pocket screen"
+// setting, which only zeroes active-area pixels (APF control words kept).
+// ---------------------------------------------------------------------------
+assign video_rgb=(ana_pocket_blank&&video_de)?24'd0:video_rgb_core;
+
+bazset_analogizer #(
+ .MASTER_CLK_FREQ(60_000_000),.LINE_LENGTH(256),
+ .NTSC_PHASE_INC(40'd65595864157),.PAL_PHASE_INC(40'd81246922813),
+ .COLORBURST_RANGE({7'd50,10'd250,10'd300})
+) analogizer_if(
+ .clk_74a(clk_74a),.reset_n(reset_n),.pll_locked(ana_locked),
+ .bridge_endian_little(bridge_endian_little),.bridge_addr(bridge_addr),.bridge_rd(bridge_rd),
+ .bridge_wr(bridge_wr),.bridge_wr_data(bridge_wr_data),
+ .bridge_rd_hit(ana_bridge_hit),.bridge_rd_data(ana_bridge_rd_data),
+ .slot_req(dataslot_requestwrite),.slot_id(dataslot_requestwrite_id),
+ .core_slot_req(loader_slot_req),.core_slot_ack(loader_slot_ack),.core_slot_ok(loader_slot_ok),
+ .slot_ack(dataslot_requestwrite_ack),.slot_ok(dataslot_requestwrite_ok),
+ .cont1_key_in(cont1_key),.cont2_key_in(cont2_key),.cont1_key_out(cont1_key_ana),.cont2_key_out(cont2_key_ana),
+ .clk_vid(ana_clk),.ce_pix(ana_ce),.r(ana_rgb[23:16]),.g(ana_rgb[15:8]),.b(ana_rgb[7:0]),
+ .hs(ana_hs),.vs(ana_vs),.hblank(ana_hblank),.vblank(ana_vblank),
+ .pocket_blank_screen(ana_pocket_blank),
+ .cart_tran_bank2(cart_tran_bank2),.cart_tran_bank2_dir(cart_tran_bank2_dir),
+ .cart_tran_bank3(cart_tran_bank3),.cart_tran_bank3_dir(cart_tran_bank3_dir),
+ .cart_tran_bank1(cart_tran_bank1),.cart_tran_bank1_dir(cart_tran_bank1_dir),
+ .cart_tran_bank0(cart_tran_bank0),.cart_tran_bank0_dir(cart_tran_bank0_dir),
+ .cart_tran_pin30(cart_tran_pin30),.cart_tran_pin30_dir(cart_tran_pin30_dir),
+ .cart_pin30_pwroff_reset(cart_pin30_pwroff_reset),
+ .cart_tran_pin31(cart_tran_pin31),.cart_tran_pin31_dir(cart_tran_pin31_dir));
 assign savestate_supported=0; assign savestate_addr=0; assign savestate_size=0;
 assign savestate_maxloadsize=0; assign savestate_start_ack=0; assign savestate_start_busy=0;
 assign savestate_start_ok=0; assign savestate_start_err=1;

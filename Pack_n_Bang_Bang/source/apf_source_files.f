@@ -80,6 +80,7 @@ rtl/packbang_pocket_wram.sv
 rtl/packbang_pocket_video.sv
 rtl/packbang_pocket_loader.sv
 rtl/packbang_pocket_controls.sv
+rtl/packbang_analogizer_video.sv
 rtl/packbang_pocket_system.sv
 core/core_top.sv
 core/core_bridge_cmd.v
@@ -90,3 +91,17 @@ apf/io_bridge_peripheral.v
 apf/io_pad_controller.v
 apf/mf_datatable.v
 apf/mf_ddio_bidir_12.v
+../../common/analogizer/bazset_analogizer.sv
+../../common/analogizer/rtl/openFPGA_Pocket_Analogizer.v
+../../common/analogizer/rtl/openFPGA_Pocket_Analogizer_SNAC.sv
+../../common/analogizer/rtl/vga_out_sw.v
+../../common/analogizer/rtl/yc_out_legacy.sv
+../../common/analogizer/rtl/scandoubler_2.v
+../../common/analogizer/rtl/hq2x.sv
+../../common/analogizer/rtl/scanlines_analogizer.v
+../../common/analogizer/rtl/clock_divider_fract.v
+../../common/analogizer/rtl/serlatch_gc.v
+../../common/analogizer/rtl/pcengine_gc.v
+../../common/analogizer/rtl/pcengine_game_controller_multitap.v
+../../common/analogizer/rtl/dualshock_controller.v
+../../common/analogizer/rtl/analogizer_psx.sv

@@ -3,7 +3,8 @@
     "magic": "APF_VER_1",
     "metadata": {
       "platform_ids": [
-        "toki"
+        "toki",
+        "analogizer"
       ],
       "shortname": "Toki",
       "description": "BAZSET Toki arcade hardware port (P012 development)",
@@ -22,7 +23,7 @@
       },
       "hardware": {
         "link_port": false,
-        "cartridge_adapter": "0x80000000"
+        "cartridge_adapter": 0
       }
     },
     "cores": [

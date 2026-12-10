@@ -26,6 +26,7 @@ module bloodwar_pocket_native_boot(
  output wire [15:0] SDRAM_DQ_OUT,
  output wire SDRAM_DQ_OE,
  output wire video_ce,video_hs,video_vs,video_de,
+ output wire video_hblank,video_vblank, // Analogizer export
  output wire [23:0] video_rgb,
  output wire [15:0] audio_l,audio_r
 );
@@ -65,6 +66,7 @@ module bloodwar_pocket_native_boot(
   .SDRAM_DQMH(SDRAM_DQMH),.SDRAM_DQML(SDRAM_DQML),.SDRAM_DQ_IN(SDRAM_DQ_IN),
   .SDRAM_DQ_OUT(SDRAM_DQ_OUT),.SDRAM_DQ_OE(SDRAM_DQ_OE),
   .video_ce(video_ce),.video_hs(video_hs),.video_vs(video_vs),.video_de(video_de),
+  .video_hblank(video_hblank),.video_vblank(video_vblank),
   .video_rgb(native_rgb),.AUDIO_L(native_audio_l),.AUDIO_R(native_audio_r)
  );
 endmodule

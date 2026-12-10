@@ -172,7 +172,10 @@ module chack_pocket_glue(
  output wire boot_done,setup_done,error,output wire [31:0] debug_data,dip_read_data,
  output wire [23:0] video_rgb,output wire video_rgb_clock,video_rgb_clock_90,
  output wire video_de,video_skip,video_hs,video_vs,
- output wire audio_mclk,audio_lrck,audio_dac
+ output wire audio_mclk,audio_lrck,audio_dac,
+ // Analogizer export: native raster in sys_clk (48 MHz), 6 MHz pixel enable.
+ output wire ana_clk,ana_locked,ana_ce,ana_hs,ana_vs,ana_hblank,ana_vblank,
+ output wire [23:0] ana_rgb
 );
  localparam integer ROM_BYTES=77824;
  wire sys_clk,locked;
@@ -256,6 +259,17 @@ module chack_pocket_glue(
  chack_pocket_video vid(.sys_clk(sys_clk),.video_clk(video_rgb_clock),.ce_pixel(ce_pixel),.game_reset(game_reset),
   .de(de),.x(x),.y(y),.rgb({red,green,blue}),.video_rgb(video_rgb),.video_de(video_de),
   .video_skip(video_skip),.video_hs(video_hs),.video_vs(video_vs));
+ // Analogizer export only. Blanks split chack_native_timing's own
+ // de=(hpos<256 && vpos>=16 && vpos<240) into its horizontal and vertical
+ // terms; sync/RGB are the board's native signals, as sampled by the Pocket path.
+ assign ana_clk=sys_clk;
+ assign ana_locked=locked;
+ assign ana_ce=ce_pixel;
+ assign ana_hs=hs;
+ assign ana_vs=vs;
+ assign ana_hblank=(x>=9'd256);
+ assign ana_vblank=(y<8'd16)||(y>=8'd240);
+ assign ana_rgb=game_reset?24'd0:{red,green,blue};
  // First-pass unsigned-to-positive signed amplitude mapping, never wrap sign.
  // Real PCM capture, gain and DC validation remain mandatory.
  wire [15:0] aud_pcm;

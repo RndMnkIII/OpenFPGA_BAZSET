@@ -24,6 +24,9 @@ module toki_pocket_game (
  ,output reg [8:0] pocket_x=0,output reg [8:0] pocket_y=0
  ,output reg [23:0] pocket_rgb=0
  ,output reg pocket_de=0
+ // Analogizer export: native raster in clk_sys (pocket_sysclk), native pixel CE.
+ ,output wire pocket_ana_ce,pocket_ana_hs,pocket_ana_vs,pocket_ana_hblank,pocket_ana_vblank
+ ,output wire [23:0] pocket_ana_rgb
  ,input wire pocket_score_save,pocket_score_pending,pocket_score_restore_valid
  ,input wire [7:0] pocket_score_restore_byte,pocket_score_snapshot_index
  ,output wire [7:0] pocket_score_restore_index,pocket_score_snapshot_byte
@@ -1613,6 +1616,15 @@ assign VGA_HS=t544_crt_on ? t544_crt_hs : t946_output_hs;
 // Output-side vertical positioning is phase-qualified and slews by one line/frame.
 assign VGA_VS=t946_shifted_vs;
 assign VGA_DE=t544_crt_on ? !(t544_crt_hblank||t544_crt_vblank) : t946_rot_de;
+
+// Analogizer export only: the same native CE/RGB the Pocket path samples
+// below, with toki_raster_counters' blanks and the native T544 syncs.
+assign pocket_ana_ce=t544_native_ce;
+assign pocket_ana_hs=t544_native_hs;
+assign pocket_ana_vs=t544_native_vs;
+assign pocket_ana_hblank=hblank;
+assign pocket_ana_vblank=vblank;
+assign pocket_ana_rgb=video_de?{t581_out_r,t581_out_g,t581_out_b}:24'd0;
 
 assign LED_USER=rom_ready && cpu_progress && !rom_error && !rom_fetch_invalid;
 

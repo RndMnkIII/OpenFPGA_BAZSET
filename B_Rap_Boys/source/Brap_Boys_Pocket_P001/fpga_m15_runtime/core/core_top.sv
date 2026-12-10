@@ -233,21 +233,7 @@ assign port_ir_rx_disable = 1;
 // bridge endianness
 assign bridge_endian_little = 0;
 
-// cart is unused, so set all level translators accordingly
-// directions are 0:IN, 1:OUT
-assign cart_tran_bank3 = 8'hzz;
-assign cart_tran_bank3_dir = 1'b0;
-assign cart_tran_bank2 = 8'hzz;
-assign cart_tran_bank2_dir = 1'b0;
-assign cart_tran_bank1 = 8'hzz;
-assign cart_tran_bank1_dir = 1'b0;
-assign cart_tran_bank0 = 4'hf;
-assign cart_tran_bank0_dir = 1'b1;
-assign cart_tran_pin30 = 1'b0;      // reset or cs2, we let the hw control it by itself
-assign cart_tran_pin30_dir = 1'bz;
-assign cart_pin30_pwroff_reset = 1'b0;  // hardware can control this
-assign cart_tran_pin31 = 1'bz;      // input
-assign cart_tran_pin31_dir = 1'b0;  // input
+// Cartridge port: driven by the Analogizer adapter (bazset_analogizer below).
 
 // link port is unused, set to input only to be safe
 // each bit may be bidirectional in some applications
@@ -355,6 +341,13 @@ wire savestate_start,savestate_load;
 wire target_dataslot_ack,target_dataslot_done;
 wire [2:0] target_dataslot_err;
 wire [31:0] datatable_q;
+// Analogizer: bridge read-back window, data-slot router and SNAC pad mix.
+wire ana_bridge_hit;
+wire [31:0] ana_bridge_rd_data;
+wire loader_slot_req,loader_slot_ack,loader_slot_ok;
+wire [31:0] cont1_key_ana,cont2_key_ana;
+wire ana_pocket_blank;
+wire [23:0] video_rgb_core;
 always @* begin
  bridge_rd_data=32'd0;
  if(bridge_addr[31:24]==8'hf8)bridge_rd_data=cmd_bridge_rd_data;
@@ -362,6 +355,7 @@ always @* begin
  else if(bridge_addr==32'h10000004)bridge_rd_data={6'd0,accepted_bytes};
  else if(bridge_addr==32'h10000008)bridge_rd_data=admitted_bytes;
  else if(bridge_addr==32'h10000000)bridge_rd_data={24'd0,status_running,setup_ready,play_h[1],drained,host_error,admitted,boot_h[1],pll_locked};
+ else if(ana_bridge_hit)bridge_rd_data=ana_bridge_rd_data;
 end
 core_bridge_cmd icb(
  .clk(clk_74a),.reset_n(reset_n),.bridge_endian_little(bridge_endian_little),
@@ -389,17 +383,17 @@ core_bridge_cmd icb(
 );
 gp2_pocket_apf_loader #(.AW(8)) loader(
  .host_clk(clk_74a),.sys_clk(clk_sys),.reset(!pll_locked),.boot_ready(status_boot_done),.host_running(reset_n),
- .slot_request(dataslot_requestwrite),.slot_id(dataslot_requestwrite_id),.slot_size(dataslot_requestwrite_size),
+ .slot_request(loader_slot_req),.slot_id(dataslot_requestwrite_id),.slot_size(dataslot_requestwrite_size),
  .bridge_addr(bridge_addr),.bridge_data(bridge_wr_data),.bridge_wr(bridge_wr),
  .allcomplete(dataslot_allcomplete),.begin_ready(begin_ready),.in_ready(in_ready),
  .transfer_complete(transfer_complete),.transfer_failed(transfer_failed),
- .slot_ack(dataslot_requestwrite_ack),.slot_ok(dataslot_requestwrite_ok),.admitted(admitted),
+ .slot_ack(loader_slot_ack),.slot_ok(loader_slot_ok),.admitted(admitted),
  .host_error(host_error),.drained(drained),.begin_load(begin_load),.asset_bytes(asset_bytes),
  .accepted_bytes(accepted_bytes),.admitted_bytes(admitted_bytes),
  .in_valid(in_valid),.in_last(in_last),.abort_load(abort_load),.in_word(in_word));
 wire [15:0] joystick_0,joystick_1,joystick_2;
 wire [1:0] buttons;
-wire native_ce,native_hs,native_vs,native_de,video_running;
+wire native_ce,native_hs,native_vs,native_de,native_hb,native_vb,video_running;
 wire [23:0] native_rgb;
 wire [15:0] native_audio_l,native_audio_r;
 wire [15:0] dq_in,dq_out;
@@ -423,15 +417,48 @@ brap_pocket_native native(
  .SDRAM_BA(dram_ba),.SDRAM_A(dram_a),.SDRAM_DQM(dram_dqm),
  .SDRAM_DQ_IN(dq_in),.SDRAM_DQ_OUT(dq_out),.SDRAM_DQ_OE(dq_oe),
  .video_running(video_running),.video_ce(native_ce),.video_hs(native_hs),.video_vs(native_vs),.video_de(native_de),.video_rgb(native_rgb),
+ .video_hblank(native_hb),.video_vblank(native_vb),
  .audio_l(native_audio_l),.audio_r(native_audio_r));
 gp2_pocket_sdram_phy_p012 phy(.clk_fast(clk_sdram),.clk_capture(clk_capture),.pll_locked(pll_locked),
  .dq_out(dq_out),.dq_oe(dq_oe),.dram_dq(dram_dq),.dram_clk(dram_clk),.dq_in(dq_in));
 gp2_pocket_av_p012 av(.host_clk(clk_74a),.clk_sys(clk_sys),.reset(!pll_locked),.audio_mclk(audio_mclk),
- .video_running(video_running),.audio_locked(audio_locked),.pad1(cont1_key),.pad2(cont2_key),.pad3(cont3_key),
+ .video_running(video_running),.audio_locked(audio_locked),.pad1(cont1_key_ana),.pad2(cont2_key_ana),.pad3(cont3_key),
  .native_ce(native_ce),.native_hs(native_hs),.native_vs(native_vs),.native_de(native_de),.native_rgb(native_rgb),
  .native_audio_l(native_audio_l),.native_audio_r(native_audio_r),
  .joystick_0(joystick_0),.joystick_1(joystick_1),.joystick_2(joystick_2),.buttons(buttons),
- .video_rgb(video_rgb),.video_de(video_de),.video_skip(video_skip),.video_hs(video_hs),.video_vs(video_vs),
+ .video_rgb(video_rgb_core),.video_de(video_de),.video_skip(video_skip),.video_hs(video_hs),.video_vs(video_vs),
  .audio_lrck(audio_lrck),.audio_dac(audio_dac));
+
+// ---------------------------------------------------------------------------
+// Analogizer (always on). Native 6 MHz raster in clk_sys (48 MHz). LINE_LENGTH 320
+// covers both kaneko_gamecfg windows (256 and 320 visible pixels).
+// Pocket video is untouched except for the optional "blank Pocket screen"
+// setting, which only zeroes active-area pixels (APF control words kept).
+// ---------------------------------------------------------------------------
+assign video_rgb=(ana_pocket_blank&&video_de)?24'd0:video_rgb_core;
+
+bazset_analogizer #(
+ .MASTER_CLK_FREQ(48_000_000),.LINE_LENGTH(320),
+ .NTSC_PHASE_INC(40'd81994830196),.PAL_PHASE_INC(40'd101558653516),
+ .COLORBURST_RANGE({7'd40,10'd200,10'd240})
+) analogizer_if(
+ .clk_74a(clk_74a),.reset_n(reset_n),.pll_locked(pll_locked),
+ .bridge_endian_little(bridge_endian_little),.bridge_addr(bridge_addr),.bridge_rd(bridge_rd),
+ .bridge_wr(bridge_wr),.bridge_wr_data(bridge_wr_data),
+ .bridge_rd_hit(ana_bridge_hit),.bridge_rd_data(ana_bridge_rd_data),
+ .slot_req(dataslot_requestwrite),.slot_id(dataslot_requestwrite_id),
+ .core_slot_req(loader_slot_req),.core_slot_ack(loader_slot_ack),.core_slot_ok(loader_slot_ok),
+ .slot_ack(dataslot_requestwrite_ack),.slot_ok(dataslot_requestwrite_ok),
+ .cont1_key_in(cont1_key),.cont2_key_in(cont2_key),.cont1_key_out(cont1_key_ana),.cont2_key_out(cont2_key_ana),
+ .clk_vid(clk_sys),.ce_pix(native_ce),.r(native_rgb[23:16]),.g(native_rgb[15:8]),.b(native_rgb[7:0]),
+ .hs(native_hs),.vs(native_vs),.hblank(native_hb),.vblank(native_vb),
+ .pocket_blank_screen(ana_pocket_blank),
+ .cart_tran_bank2(cart_tran_bank2),.cart_tran_bank2_dir(cart_tran_bank2_dir),
+ .cart_tran_bank3(cart_tran_bank3),.cart_tran_bank3_dir(cart_tran_bank3_dir),
+ .cart_tran_bank1(cart_tran_bank1),.cart_tran_bank1_dir(cart_tran_bank1_dir),
+ .cart_tran_bank0(cart_tran_bank0),.cart_tran_bank0_dir(cart_tran_bank0_dir),
+ .cart_tran_pin30(cart_tran_pin30),.cart_tran_pin30_dir(cart_tran_pin30_dir),
+ .cart_pin30_pwroff_reset(cart_pin30_pwroff_reset),
+ .cart_tran_pin31(cart_tran_pin31),.cart_tran_pin31_dir(cart_tran_pin31_dir));
 endmodule
 `default_nettype wire

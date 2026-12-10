@@ -14,6 +14,18 @@
         "size_maximum": 77824,
         "address": "0x00000000",
         "filename": "chaknpop.rom"
+      },
+      {
+        "name": "Analogizer config",
+        "id": 10,
+        "required": false,
+        "parameters": 16777216,
+        "filename": "analogizer.bin",
+        "extensions": [
+          "bin"
+        ],
+        "address": "0xF7000000",
+        "nonvolatile": false
       }
     ]
   }

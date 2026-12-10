@@ -22,6 +22,7 @@ module brap_pocket_native(
  output wire SDRAM_DQ_OE,
  output wire video_running,
  output wire video_ce,video_hs,video_vs,video_de,
+ output wire video_hblank,video_vblank, // Analogizer export
  output wire [23:0] video_rgb,
  output wire [15:0] audio_l,audio_r
 );
@@ -106,6 +107,7 @@ module brap_pocket_native(
   .f_wr_req(wr_req),.f_wr_addr(wr_addr),.f_wr_din(wr_din),.f_wr_be(wr_be),.f_wr_ack(wr_ack),
   .rom_loaded(rom_loaded),.ldr_overflow(overflow),.CLK_VIDEO(),
   .CE_PIXEL(video_ce),.VGA_HS(video_hs),.VGA_VS(video_vs),.VGA_DE(video_de),
+  .VGA_HB(video_hblank),.VGA_VB(video_vblank),
   .VGA_R(rgb_raw[23:16]),.VGA_G(rgb_raw[15:8]),.VGA_B(rgb_raw[7:0]),.AUDIO_L(al),.AUDIO_R(ar));
  kaneko_sdram #(.COL_BITS(10),.NP(10),.T_REFI(700),
   .URGENT(10'b1100111111),.AUDIO_CRIT(10'b1000100000)) memory(

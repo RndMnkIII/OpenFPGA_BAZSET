@@ -732,6 +732,7 @@ set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to port_ir_rx
 # end ENTITY(mf_pllbase_0002)
 # ---------------------------
 set_global_assignment -name QIP_FILE apf/apf.qip
+set_global_assignment -name QIP_FILE ../../../../common/analogizer/analogizer.qip
 set_global_assignment -name SYSTEMVERILOG_FILE core/core_top.v
 set_global_assignment -name VERILOG_FILE core/core_bridge_cmd.v
 
