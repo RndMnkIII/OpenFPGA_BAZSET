@@ -31,11 +31,11 @@ An ancient turtle warship becomes a futuristic flying machine! Blast your way th
 <table>
 <tr>
 <td align="center" width="50%"><img src="https://data.spludlow.co.uk/mame/machine/turtship.png" alt="Arcade gameplay reference" width="320"><br><b>Arcade gameplay reference</b></td>
-<td align="center" width="50%"><img src="https://flyers.arcade-museum.com/videogame-flyers/1/turtle-ship-01190-01.jpg" alt="Original promotional flyer" width="320"><br><b>Original promotional flyer</b></td>
+<td align="center" width="50%"><img src="https://data.spludlow.co.uk/mame/machine/turtshipj.png" alt="Japanese arcade version — gameplay" width="320"><br><b>Japanese arcade version — gameplay</b></td>
 </tr>
 </table>
 
-*Historical game and artwork references, not captures from the BAZSET Pocket core. Image sources: [MAME data / Spludlow](https://data.spludlow.co.uk/mame/machine/turtship), [Arcade Flyer Archive](https://flyers.arcade-museum.com/arcades/show/1190) and LaunchBox marquee imagery. Game imagery belongs to its respective rights holders.*
+*Historical game and artwork references, not captures from the BAZSET Pocket core. [View the original promotional flyer at the Arcade Flyer Archive](https://flyers.arcade-museum.com/arcades/show/1190). Image sources: [MAME data / Spludlow](https://data.spludlow.co.uk/mame/machine/turtship), [Arcade Flyer Archive](https://flyers.arcade-museum.com/arcades/show/1190) and LaunchBox marquee imagery. Game imagery belongs to its respective rights holders.*
 
 ## 💡 Did you know?
 
