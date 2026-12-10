@@ -12,11 +12,11 @@
 
 ![CORE](https://img.shields.io/badge/CORE-M15%20(0.1.0--m15)-8b5cf6?style=for-the-badge)
 ![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge)
-![STATUS](https://img.shields.io/badge/STATUS-Public%20preview-d97706?style=for-the-badge)
+![STATUS](https://img.shields.io/badge/STATUS-Full%20release-2ea44f?style=for-the-badge)
 
-[![Download](https://img.shields.io/badge/DOWNLOAD-Experimental_Preview-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/B_Rap_Boys/BRapBoys_Pocket.zip)
+[![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_Core-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/B_Rap_Boys/BRapBoys_Pocket.zip)
 
-[Patreon](https://www.patreon.com/c/bazset) • [X / Twitter](https://x.com/bazset_) • [All BAZSET Cores](../)
+[Game post on Patreon](https://www.patreon.com/bazset/posts/b-rap-boys-1992-177829797) • [Follow BAZSET](https://www.patreon.com/c/bazset) • [X / Twitter](https://x.com/bazset_) • [All BAZSET Cores](../)
 
 </div>
 
@@ -25,6 +25,12 @@
 ## 🕹️ Welcome to B.Rap Boys!
 
 Turn up the volume and hit the streets. Kaneko's hip-hop-flavoured beat ’em up lets the crew fight their way through urban mayhem on wheels, with rap music and sampled voices.
+
+## 🎬 BAZSET gameplay & release post
+
+[![Watch the BAZSET Patreon post](https://img.shields.io/badge/BAZSET-Patreon_gameplay_post-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/bazset/posts/b-rap-boys-1992-177829797)
+
+View the original BAZSET post for gameplay footage and release information. Patreon may require sign-in to view the media.
 
 ## 📸 Screenshots & arcade history
 
@@ -58,11 +64,11 @@ Turn up the volume and hit the streets. Kaneko's hip-hop-flavoured beat ’em up
 | Core platform | Analogue Pocket |
 | Pocket port | BAZSET |
 | Core snapshot | M15 (0.1.0-m15) |
-| Status | Public preview |
+| Status | Full public release |
 
 ## ⚙️ Developer information & release notes
 
-Kaneko, 1992 | Analogue Pocket | M15 (0.1.0-m15) public preview
+Kaneko, 1992 | Analogue Pocket | M15 (0.1.0-m15) full public release
 
 ### Download
 
@@ -81,9 +87,7 @@ M15 initializes those memories at runtime from the user-generated asset.
 The Windows consent workflow and ROM conversion were verified, including Yes/No, pinned SHA-256,
 cache reuse and manual fallback. The portable conversion was verified on Windows; native macOS GUI
 testing remains outstanding. The exact ZIP passed openFPGA Library validator 0.7.0 (exit 0).
-The M15 bitstream is unchanged from the private test. Static timing is not closed (minimum reported
-slack -1.204 ns), and full gameplay/hardware qualification is outstanding. This is a public preview,
-not a timing-closed release.
+The M15 bitstream is unchanged from the private test. The original M15 qualification record reported static timing slack of -1.204 ns and incomplete full gameplay/hardware qualification. BAZSET has since designated M15 a full public release; this does not assert new static timing closure or change the recorded test results.
 
 ### Controls
 

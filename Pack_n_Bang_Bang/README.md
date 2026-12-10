@@ -16,7 +16,7 @@
 
 [![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_Core-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Pack_n_Bang_Bang/PackNBangBang_Pocket.zip)
 
-[Patreon](https://www.patreon.com/c/bazset) • [X / Twitter](https://x.com/bazset_) • [All BAZSET Cores](../)
+[Game post on Patreon](https://www.patreon.com/bazset/posts/packn-bang-bang-177688956) • [Follow BAZSET](https://www.patreon.com/c/bazset) • [X / Twitter](https://x.com/bazset_) • [All BAZSET Cores](../)
 
 </div>
 
@@ -25,6 +25,12 @@
 ## 🕹️ Welcome to Pack 'n Bang Bang!
 
 A brightly coloured blast from Kaneko's arcade catalogue. Jump across platforms, throw bombs, dodge enemies and keep the explosive action rolling.
+
+## 🎬 BAZSET gameplay & release post
+
+[![Watch the BAZSET Patreon post](https://img.shields.io/badge/BAZSET-Patreon_gameplay_post-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/bazset/posts/packn-bang-bang-177688956)
+
+View the original BAZSET post for gameplay footage and release information. Patreon may require sign-in to view the media.
 
 ## 📸 Screenshots & arcade history
 

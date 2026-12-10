@@ -16,7 +16,7 @@
 
 [![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_Core-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Blood_Warrior/BloodWarrior_Pocket.zip)
 
-[Patreon](https://www.patreon.com/c/bazset) • [X / Twitter](https://x.com/bazset_) • [All BAZSET Cores](../)
+[Game post on Patreon](https://www.patreon.com/bazset/posts/blood-warrior-177836765) • [Follow BAZSET](https://www.patreon.com/c/bazset) • [X / Twitter](https://x.com/bazset_) • [All BAZSET Cores](../)
 
 </div>
 
@@ -25,6 +25,12 @@
 ## 🕹️ Welcome to Blood Warrior!
 
 Martial arts warriors face off in this dramatic one-on-one arcade fighter from Kaneko. Time your attacks, mix punches and kicks, and outmanoeuvre your opponent in the game's historical fantasy setting.
+
+## 🎬 BAZSET gameplay & release post
+
+[![Watch the BAZSET Patreon post](https://img.shields.io/badge/BAZSET-Patreon_gameplay_post-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/bazset/posts/blood-warrior-177836765)
+
+View the original BAZSET post for gameplay footage and release information. Patreon may require sign-in to view the media.
 
 ## 📸 Screenshots & arcade history
 

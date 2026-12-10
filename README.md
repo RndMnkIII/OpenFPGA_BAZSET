@@ -23,7 +23,7 @@
 
 ## 🕹️ Browse the arcade
 
-Choose your next arcade adventure. Open a game page to discover its history, screenshots, fun facts, controls and installation guide.
+Choose your next arcade adventure. Open a game page to discover its history, screenshots, fun facts, controls and installation guide. The Patreon post buttons lead to BAZSET's matching gameplay and release posts; Patreon may require sign-in.
 
 <table>
 <tr>
@@ -35,6 +35,7 @@ Rescue stolen hearts in a charming maze adventure.<br><br>
 <img src="https://img.shields.io/badge/CORE-B01-2ea44f?style=flat-square" alt="B01"><br><br>
 <a href="Chack_n_Pop/"><img src="https://img.shields.io/badge/VIEW-GAME%20PAGE-395f9f?style=flat-square" alt="View game page"></a>
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Chack_n_Pop/ChacknPop_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Chack'n Pop"></a>
+<br><a href="https://www.patreon.com/bazset/posts/chackn-pop-taito-177447582"><img src="https://img.shields.io/badge/PLAY-Patreon_post-181818?style=flat-square&logo=patreon&logoColor=white" alt="BAZSET Patreon gameplay and release post"></a>
 </td>
 <td align="center" width="50%">
 <a href="Turtle_Ship/"><img src="https://data.spludlow.co.uk/mame/machine/turtship.png" alt="Turtle Ship arcade reference" width="250"></a><br>
@@ -44,6 +45,7 @@ Take to the skies in this rare scrolling arcade shooter.<br><br>
 <img src="https://img.shields.io/badge/CORE-B01-2ea44f?style=flat-square" alt="B01"><br><br>
 <a href="Turtle_Ship/"><img src="https://img.shields.io/badge/VIEW-GAME%20PAGE-395f9f?style=flat-square" alt="View game page"></a>
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Turtle_Ship/TurtleShip_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Turtle Ship"></a>
+<br><a href="https://www.patreon.com/bazset/posts/turtle-ship-1988-177458428"><img src="https://img.shields.io/badge/PLAY-Patreon_post-181818?style=flat-square&logo=patreon&logoColor=white" alt="BAZSET Patreon gameplay and release post"></a>
 </td>
 </tr>
 <tr>
@@ -55,6 +57,7 @@ Jump, dodge and unleash explosive mayhem.<br><br>
 <img src="https://img.shields.io/badge/CORE-B02-2ea44f?style=flat-square" alt="B02"><br><br>
 <a href="Pack_n_Bang_Bang/"><img src="https://img.shields.io/badge/VIEW-GAME%20PAGE-395f9f?style=flat-square" alt="View game page"></a>
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Pack_n_Bang_Bang/PackNBangBang_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Pack 'n Bang Bang"></a>
+<br><a href="https://www.patreon.com/bazset/posts/packn-bang-bang-177688956"><img src="https://img.shields.io/badge/PLAY-Patreon_post-181818?style=flat-square&logo=patreon&logoColor=white" alt="BAZSET Patreon gameplay and release post"></a>
 </td>
 <td align="center" width="50%">
 <a href="Blood_Warrior/"><img src="https://data.spludlow.co.uk/mame/machine/bloodwar.png" alt="Blood Warrior arcade reference" width="250"></a><br>
@@ -64,25 +67,30 @@ Digitized martial artists clash in a historic arcade fighter.<br><br>
 <img src="https://img.shields.io/badge/CORE-R16%20Hardware%20tested-2ea44f?style=flat-square" alt="R16 Hardware tested"><br><br>
 <a href="Blood_Warrior/"><img src="https://img.shields.io/badge/VIEW-GAME%20PAGE-395f9f?style=flat-square" alt="View game page"></a>
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Blood_Warrior/BloodWarrior_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Blood Warrior"></a>
+<br><a href="https://www.patreon.com/bazset/posts/blood-warrior-177836765"><img src="https://img.shields.io/badge/PLAY-Patreon_post-181818?style=flat-square&logo=patreon&logoColor=white" alt="BAZSET Patreon gameplay and release post"></a>
 </td>
 </tr>
-</table>
-
-## 🧪 Development lab
-
-Follow the projects in development. Public and historical previews may have known issues; source previews are not installable releases.
-
-<table>
 <tr>
 <td align="center" width="50%">
 <a href="B_Rap_Boys/"><img src="https://rh-handhelds-content.nyc3.cdn.digitaloceanspaces.com/2025/07/brapboys-2.png" alt="B.Rap Boys arcade reference" width="250"></a><br>
 <h3><a href="B_Rap_Boys/">B.Rap Boys</a></h3>
 <strong>Kaneko · 1992</strong><br>
 Roll into a hip-hop street brawl.<br><br>
-<img src="https://img.shields.io/badge/CORE-M15%20Public%20preview-d97706?style=flat-square" alt="M15 Public preview"><br><br>
+<img src="https://img.shields.io/badge/CORE-M15%20Full%20release-2ea44f?style=flat-square" alt="M15 Full release"><br><br>
 <a href="B_Rap_Boys/"><img src="https://img.shields.io/badge/VIEW-GAME%20PAGE-395f9f?style=flat-square" alt="View game page"></a>
-<a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/B_Rap_Boys/BRapBoys_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Preview%20ZIP-d97706?style=flat-square" alt="Download B.Rap Boys"></a>
+<a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/B_Rap_Boys/BRapBoys_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download B.Rap Boys"></a>
+<br><a href="https://www.patreon.com/bazset/posts/b-rap-boys-1992-177829797"><img src="https://img.shields.io/badge/PLAY-Patreon_post-181818?style=flat-square&logo=patreon&logoColor=white" alt="BAZSET Patreon gameplay and release post"></a>
 </td>
+<td align="center" width="50%"><img src="docs/assets/bazset-logo-transparent.png" width="150" alt="BAZSET"><br><strong>More arcade releases coming</strong><br>Follow BAZSET for updates.</td>
+</tr>
+</table>
+
+## 🧪 Development lab
+
+Follow the projects in development. Historical previews may have known issues; source previews are not installable releases.
+
+<table>
+<tr>
 <td align="center" width="50%">
 <a href="Toki/"><img src="https://i.blogs.es/094490/180719-mejores1989-19/450_1000.webp" alt="Toki arcade reference" width="250"></a><br>
 <h3><a href="Toki/">Toki</a></h3>
@@ -92,8 +100,6 @@ A magic-spitting ape on a quest to rescue Miho.<br><br>
 <a href="Toki/"><img src="https://img.shields.io/badge/VIEW-GAME%20PAGE-395f9f?style=flat-square" alt="View game page"></a>
 
 </td>
-</tr>
-<tr>
 <td align="center" width="50%">
 <a href="CPS3/"><img src="https://cdn.capcom-unity.com/2022/02/Screenshot-%E2%80%93-Red-Earth-1024x576.jpg" alt="Capcom CPS III arcade reference" width="250"></a><br>
 <h3><a href="CPS3/">Capcom CPS III</a></h3>
@@ -102,8 +108,8 @@ Six legendary fighters, one ambitious FPGA project.<br><br>
 <img src="https://img.shields.io/badge/CORE-P066%20Historical%20experimental%20preview-d97706?style=flat-square" alt="P066 Historical experimental preview"><br><br>
 <a href="CPS3/"><img src="https://img.shields.io/badge/VIEW-GAME%20PAGE-395f9f?style=flat-square" alt="View game page"></a>
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/CPS3/CPS3_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Historical%20ZIP-d97706?style=flat-square" alt="Download Capcom CPS III"></a>
+<br><a href="https://www.patreon.com/bazset/posts/cps-3-system-177444858"><img src="https://img.shields.io/badge/PLAY-Patreon_post-181818?style=flat-square&logo=patreon&logoColor=white" alt="BAZSET Patreon gameplay and release post"></a>
 </td>
-<td align="center" width="50%"><img src="docs/assets/bazset-logo-transparent.png" width="150" alt="BAZSET"><br><strong>More arcade projects in development</strong><br>Follow BAZSET for updates.</td>
 </tr>
 </table>
 
@@ -127,6 +133,8 @@ Established core folders contain FPGA source, project configuration, required de
 Release maintainers: follow the [BAZSET openFPGA release and library submission rules](AGENTS.md) before packaging or submitting a core, including the [documentation standard](AGENTS.md#4-arcade-collection-documentation-standard).
 
 Individual upstream licenses and notices apply to their respective components. See each core's documentation.
+
+[![Browse files and source](https://img.shields.io/badge/BROWSE-Repository_files-395f9f?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/tree/main)
 
 ---
 

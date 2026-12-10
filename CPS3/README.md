@@ -16,7 +16,7 @@
 
 [![Download](https://img.shields.io/badge/DOWNLOAD-Experimental_Preview-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/CPS3/CPS3_Pocket.zip)
 
-[Patreon](https://www.patreon.com/c/bazset) • [X / Twitter](https://x.com/bazset_) • [All BAZSET Cores](../)
+[Game post on Patreon](https://www.patreon.com/bazset/posts/cps-3-system-177444858) • [Follow BAZSET](https://www.patreon.com/c/bazset) • [X / Twitter](https://x.com/bazset_) • [All BAZSET Cores](../)
 
 </div>
 
@@ -25,6 +25,12 @@
 ## 🕹️ Welcome to Capcom CPS III!
 
 Capcom's final in-house arcade platform is renowned for expressive hand-drawn fighting-game animation. BAZSET's ongoing Pocket adaptation aims to preserve the original hardware's look and feel within the handheld FPGA's constraints.
+
+## 🎬 BAZSET gameplay & release post
+
+[![Watch the BAZSET Patreon post](https://img.shields.io/badge/BAZSET-Patreon_gameplay_post-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/bazset/posts/cps-3-system-177444858)
+
+View the original BAZSET post for gameplay footage and release information. Patreon may require sign-in to view the media.
 
 ## 📸 Screenshots & arcade history
 

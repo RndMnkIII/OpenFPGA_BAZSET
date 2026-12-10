@@ -16,7 +16,7 @@
 
 [![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_Core-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Turtle_Ship/TurtleShip_Pocket.zip)
 
-[Patreon](https://www.patreon.com/c/bazset) • [X / Twitter](https://x.com/bazset_) • [All BAZSET Cores](../)
+[Game post on Patreon](https://www.patreon.com/bazset/posts/turtle-ship-1988-177458428) • [Follow BAZSET](https://www.patreon.com/c/bazset) • [X / Twitter](https://x.com/bazset_) • [All BAZSET Cores](../)
 
 </div>
 
@@ -25,6 +25,12 @@
 ## 🕹️ Welcome to Turtle Ship!
 
 An ancient turtle warship becomes a futuristic flying machine! Blast your way through Philko's colourful horizontal shooter, collecting power-ups and taking on waves of enemy craft.
+
+## 🎬 BAZSET gameplay & release post
+
+[![Watch the BAZSET Patreon post](https://img.shields.io/badge/BAZSET-Patreon_gameplay_post-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/bazset/posts/turtle-ship-1988-177458428)
+
+View the original BAZSET post for gameplay footage and release information. Patreon may require sign-in to view the media.
 
 ## 📸 Screenshots & arcade history
 
