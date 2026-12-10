@@ -1,6 +1,6 @@
 # Blood Warrior (Kaneko, 1994) - Analogue Pocket
 
-BAZSET openFPGA core. Public R16 is based on the hardware-tested R14 graphics fix, with the game-derived Toybox descriptor tables removed from FPGA initialization. R16 also shortens the SDRAM arbitration path while preserving its cycle timing. R16 reads descriptors directly from the user's own original MCU ROM. The original ROM layout and checksum are unchanged. R16 is a source-level and FPGA-validated public preview; direct R16 hardware verification is pending.
+BAZSET openFPGA core. Public R16 is based on the hardware-tested R14 graphics fix, with the game-derived Toybox descriptor tables removed from FPGA initialization. R16 also shortens the SDRAM arbitration path while preserving its cycle timing. R16 reads descriptors directly from the user's own original MCU ROM. The original ROM layout and checksum are unchanged. R16 passed FPGA timing, package validation, and a successful hands-on Analogue Pocket test by BAZSET.
 
 ## Install
 
