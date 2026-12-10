@@ -1,0 +1,411 @@
+{
+  "schema": "BAZSET Blood Warrior Pocket raw-v1",
+  "set": "bloodwar",
+  "source_tag": "mame0289",
+  "source_commit": "d0b7160e54874fa58f553614db373d73100d5ecb",
+  "original_zip_sha256": "d580ba6df3bf525540bc9c066a2879959387d7b7d3709a55ae98ec5ae7e42175",
+  "total_bytes": 36831232,
+  "roms": [
+    {
+      "name": "ofp0f3.514",
+      "crc": "0c93da15",
+      "sha1": "65b6b1b4acfc32c551ae4fbe6a13f7f2b8554dbf",
+      "size": 524288
+    },
+    {
+      "name": "ofp1f3.513",
+      "crc": "894ecbe5",
+      "sha1": "bf403d19e6315266114ac742a08cac903e7b54b5",
+      "size": 524288
+    },
+    {
+      "name": "ofd0x3.124",
+      "crc": "399f2005",
+      "sha1": "ff0370724770c35963953fd9596d9f808ba87d8f",
+      "size": 131072
+    },
+    {
+      "name": "of-200-0201.8",
+      "crc": "bba63025",
+      "sha1": "daec5285469ee953f6f838fe3cb3903524e9ac39",
+      "size": 2097152
+    },
+    {
+      "name": "of-201-0202.9",
+      "crc": "4ffd9ddc",
+      "sha1": "62bc8c0ed2efab407fc2956c514c3e732bcc47ee",
+      "size": 2097152
+    },
+    {
+      "name": "of-202-0203.10",
+      "crc": "fbcc5363",
+      "sha1": "9eff48c29d5c887d39e4db442c6ee51ec879521e",
+      "size": 2097152
+    },
+    {
+      "name": "of-203-0204.11",
+      "crc": "8e818ce9",
+      "sha1": "bc37d35247edfc563400cd67459d455b1fea6eab",
+      "size": 2097152
+    },
+    {
+      "name": "of-204-0205.12",
+      "crc": "70c4a76b",
+      "sha1": "01b17bda156f2e6f480bdc976927c8bba47c1186",
+      "size": 2097152
+    },
+    {
+      "name": "of-205-0206.13",
+      "crc": "80c667bb",
+      "sha1": "7edf33c713c8448ff73fa84b9f7684dd4d46eed1",
+      "size": 2097152
+    },
+    {
+      "name": "of-206-0207.14",
+      "crc": "c2028c97",
+      "sha1": "ac3b73ff34f84015432ceb22cf9c57ab0ff07a70",
+      "size": 2097152
+    },
+    {
+      "name": "of-207-0208.15",
+      "crc": "b1f30c61",
+      "sha1": "2ae010c10b7a2ae09df904f7ea81425e80389622",
+      "size": 2097152
+    },
+    {
+      "name": "of-208-0209.28",
+      "crc": "a8f29545",
+      "sha1": "5d018147aa71207f679909343104deaa0f08fd9d",
+      "size": 2097152
+    },
+    {
+      "name": "of-209e-0210.16",
+      "crc": "93018468",
+      "sha1": "d156f408a78fbd736048ce33e44c0b1e10403b0e",
+      "size": 1048576
+    },
+    {
+      "name": "of-2090-2011.17",
+      "crc": "3fb226a1",
+      "sha1": "efba54f82fb9914559faad5fba92aa108ec039d5",
+      "size": 1048576
+    },
+    {
+      "name": "of-210e-0212.18",
+      "crc": "80f3fa1b",
+      "sha1": "ca0e84cb47228ef5ac3b94238a33c3ebc3c2f528",
+      "size": 1048576
+    },
+    {
+      "name": "of-2100-0213.19",
+      "crc": "8ca3a3d6",
+      "sha1": "b6f3876f987ce6828bfa26ca492ff6ca2d282d80",
+      "size": 1048576
+    },
+    {
+      "name": "of-211e-0214.20",
+      "crc": "8d3d96f7",
+      "sha1": "0a7c459f02938f86d53979498647c73837eb9e51",
+      "size": 1048576
+    },
+    {
+      "name": "of-2110-0215.21",
+      "crc": "78268230",
+      "sha1": "63fbf88551f6fde833222ae6a4382891e1bf5b39",
+      "size": 1048576
+    },
+    {
+      "name": "of-212e-0216.22",
+      "crc": "5a013d99",
+      "sha1": "c4af944c8f0b33a93b4bb083e32e2901c5607a39",
+      "size": 1048576
+    },
+    {
+      "name": "of-2120-0217.23",
+      "crc": "84ed25bd",
+      "sha1": "ddff811d326586eb7353230e74db37867af075eb",
+      "size": 1048576
+    },
+    {
+      "name": "of-213e-0218.24",
+      "crc": "861bc5b1",
+      "sha1": "a85936781a56b5406bee2e4f36fadcb5b9f43b05",
+      "size": 1048576
+    },
+    {
+      "name": "of-2130-0219.25",
+      "crc": "a79b8119",
+      "sha1": "62e3fb28fd3a538a8191a51242dbed7e88c62a54",
+      "size": 1048576
+    },
+    {
+      "name": "of-214e-0220.26",
+      "crc": "43c622de",
+      "sha1": "73efe57233f056127e2d34590c624f39d1c0ab79",
+      "size": 1048576
+    },
+    {
+      "name": "of-2140-0221.27",
+      "crc": "d10bf03c",
+      "sha1": "a81d6b7df7382fc8d50614c1332611e0c202b805",
+      "size": 1048576
+    },
+    {
+      "name": "of-300-0225.51",
+      "crc": "fbc3c08a",
+      "sha1": "0ba52b381e7a10fb1513244b394438b440950af3",
+      "size": 1048576
+    },
+    {
+      "name": "of-301-0226.55",
+      "crc": "fcf215de",
+      "sha1": "83015f10e62b917efd6e3edfbd45fb8f9b35db2b",
+      "size": 1048576
+    },
+    {
+      "name": "of-101-f-0223.101",
+      "crc": "295f3c93",
+      "sha1": "558698f1d04b23dd2a73e2eae5ecce598defb228",
+      "size": 1048576
+    },
+    {
+      "name": "of-100-0222.99",
+      "crc": "42b12269",
+      "sha1": "f9d9c42057e176710f09e8db0bfcbf603c15ca11",
+      "size": 1048576
+    }
+  ],
+  "regions": [
+    {
+      "name": "maincpu",
+      "size": 1048576,
+      "fill": 0,
+      "sha256": "e69ba10a263dbfe06ff79cf9cb2777d1a4d828c040b767d41f1a869a466f0afd",
+      "operations": [
+        {
+          "macro": "ROM_LOAD16_BYTE",
+          "name": "ofp0f3.514",
+          "offset": 0,
+          "size": 524288
+        },
+        {
+          "macro": "ROM_LOAD16_BYTE",
+          "name": "ofp1f3.513",
+          "offset": 1,
+          "size": 524288
+        }
+      ],
+      "base_byte": 0
+    },
+    {
+      "name": "view2_0",
+      "size": 1048576,
+      "fill": 0,
+      "sha256": "f8bef9649ce4ba6cdb2ce06c378b97e3f28763b970afd68d4b97365dae9de63c",
+      "operations": [
+        {
+          "macro": "ROM_LOAD",
+          "name": "of-300-0225.51",
+          "offset": 0,
+          "size": 1048576
+        }
+      ],
+      "base_byte": 1048576
+    },
+    {
+      "name": "view2_1",
+      "size": 1048576,
+      "fill": 0,
+      "sha256": "aa1f62c01f0fa5ac901a7c70d1e8ec018dcbea622dd4054fc19813edef857c48",
+      "operations": [
+        {
+          "macro": "ROM_LOAD",
+          "name": "of-301-0226.55",
+          "offset": 0,
+          "size": 1048576
+        }
+      ],
+      "base_byte": 2097152
+    },
+    {
+      "name": "kan_spr",
+      "size": 31457280,
+      "fill": 0,
+      "sha256": "8dc05c6f08be31c43f0ae9ff3525bd4374aec3f7ec8a7fe212969e2a384d49a1",
+      "operations": [
+        {
+          "macro": "ROM_LOAD",
+          "name": "of-200-0201.8",
+          "offset": 0,
+          "size": 2097152
+        },
+        {
+          "macro": "ROM_LOAD",
+          "name": "of-201-0202.9",
+          "offset": 2097152,
+          "size": 2097152
+        },
+        {
+          "macro": "ROM_LOAD",
+          "name": "of-202-0203.10",
+          "offset": 4194304,
+          "size": 2097152
+        },
+        {
+          "macro": "ROM_LOAD",
+          "name": "of-203-0204.11",
+          "offset": 6291456,
+          "size": 2097152
+        },
+        {
+          "macro": "ROM_LOAD",
+          "name": "of-204-0205.12",
+          "offset": 8388608,
+          "size": 2097152
+        },
+        {
+          "macro": "ROM_LOAD",
+          "name": "of-205-0206.13",
+          "offset": 10485760,
+          "size": 2097152
+        },
+        {
+          "macro": "ROM_LOAD",
+          "name": "of-206-0207.14",
+          "offset": 12582912,
+          "size": 2097152
+        },
+        {
+          "macro": "ROM_LOAD",
+          "name": "of-207-0208.15",
+          "offset": 14680064,
+          "size": 2097152
+        },
+        {
+          "macro": "ROM_LOAD",
+          "name": "of-208-0209.28",
+          "offset": 16777216,
+          "size": 2097152
+        },
+        {
+          "macro": "ROM_LOAD16_BYTE",
+          "name": "of-209e-0210.16",
+          "offset": 18874368,
+          "size": 1048576
+        },
+        {
+          "macro": "ROM_LOAD16_BYTE",
+          "name": "of-2090-2011.17",
+          "offset": 18874369,
+          "size": 1048576
+        },
+        {
+          "macro": "ROM_LOAD16_BYTE",
+          "name": "of-210e-0212.18",
+          "offset": 20971520,
+          "size": 1048576
+        },
+        {
+          "macro": "ROM_LOAD16_BYTE",
+          "name": "of-2100-0213.19",
+          "offset": 20971521,
+          "size": 1048576
+        },
+        {
+          "macro": "ROM_LOAD16_BYTE",
+          "name": "of-211e-0214.20",
+          "offset": 23068672,
+          "size": 1048576
+        },
+        {
+          "macro": "ROM_LOAD16_BYTE",
+          "name": "of-2110-0215.21",
+          "offset": 23068673,
+          "size": 1048576
+        },
+        {
+          "macro": "ROM_LOAD16_BYTE",
+          "name": "of-212e-0216.22",
+          "offset": 25165824,
+          "size": 1048576
+        },
+        {
+          "macro": "ROM_LOAD16_BYTE",
+          "name": "of-2120-0217.23",
+          "offset": 25165825,
+          "size": 1048576
+        },
+        {
+          "macro": "ROM_LOAD16_BYTE",
+          "name": "of-213e-0218.24",
+          "offset": 27262976,
+          "size": 1048576
+        },
+        {
+          "macro": "ROM_LOAD16_BYTE",
+          "name": "of-2130-0219.25",
+          "offset": 27262977,
+          "size": 1048576
+        },
+        {
+          "macro": "ROM_LOAD16_BYTE",
+          "name": "of-214e-0220.26",
+          "offset": 29360128,
+          "size": 1048576
+        },
+        {
+          "macro": "ROM_LOAD16_BYTE",
+          "name": "of-2140-0221.27",
+          "offset": 29360129,
+          "size": 1048576
+        }
+      ],
+      "base_byte": 3145728
+    },
+    {
+      "name": "oki1",
+      "size": 1048576,
+      "fill": 0,
+      "sha256": "9432d6629c18f4386c8e988d91c22b3ad48731ee2cccc0a682d267f68ff8a30e",
+      "operations": [
+        {
+          "macro": "ROM_LOAD",
+          "name": "of-101-f-0223.101",
+          "offset": 0,
+          "size": 1048576
+        }
+      ],
+      "base_byte": 34603008
+    },
+    {
+      "name": "oki2",
+      "size": 1048576,
+      "fill": 0,
+      "sha256": "ff95d5e007a3dbfd8ca5eab6bf037e5e387b5a8ec33b9309c8b16e0be5f3dacf",
+      "operations": [
+        {
+          "macro": "ROM_LOAD",
+          "name": "of-100-0222.99",
+          "offset": 0,
+          "size": 1048576
+        }
+      ],
+      "base_byte": 35651584
+    },
+    {
+      "name": "mcudata",
+      "size": 131072,
+      "fill": 0,
+      "sha256": "13ddebcde212134f454c35fc4508167731f2d41f0c66d5d8a0ddfa63dc56a26c",
+      "operations": [
+        {
+          "macro": "ROM_LOAD16_WORD_SWAP",
+          "name": "ofd0x3.124",
+          "offset": 0,
+          "size": 131072
+        }
+      ],
+      "base_byte": 36700160
+    }
+  ]
+}

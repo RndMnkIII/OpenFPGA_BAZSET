@@ -1,0 +1,87 @@
+{
+  "input": {
+    "magic": "APF_VER_1",
+    "controllers": [
+      {
+        "type": "default",
+        "mappings": [
+          {
+            "id": 0,
+            "name": "Weak Punch",
+            "key": "pad_btn_a"
+          },
+          {
+            "id": 1,
+            "name": "Weak Kick",
+            "key": "pad_btn_b"
+          },
+          {
+            "id": 2,
+            "name": "Strong Punch",
+            "key": "pad_btn_x"
+          },
+          {
+            "id": 3,
+            "name": "Strong Kick",
+            "key": "pad_btn_y"
+          },
+          {
+            "id": 4,
+            "name": "Pause",
+            "key": "pad_trig_l"
+          },
+          {
+            "id": 6,
+            "name": "Start",
+            "key": "pad_btn_start"
+          },
+          {
+            "id": 7,
+            "name": "Coin",
+            "key": "pad_btn_select"
+          }
+        ]
+      },
+      {
+        "type": "default",
+        "mappings": [
+          {
+            "id": 0,
+            "name": "Weak Punch",
+            "key": "pad_btn_a"
+          },
+          {
+            "id": 1,
+            "name": "Weak Kick",
+            "key": "pad_btn_b"
+          },
+          {
+            "id": 2,
+            "name": "Strong Punch",
+            "key": "pad_btn_x"
+          },
+          {
+            "id": 3,
+            "name": "Strong Kick",
+            "key": "pad_btn_y"
+          },
+          {
+            "id": 4,
+            "name": "Pause",
+            "key": "pad_trig_l"
+          },
+          {
+            "id": 6,
+            "name": "Start",
+            "key": "pad_btn_start"
+          },
+          {
+            "id": 7,
+            "name": "Coin",
+            "key": "pad_btn_select"
+          }
+        ]
+      }
+    ]
+  }
+}

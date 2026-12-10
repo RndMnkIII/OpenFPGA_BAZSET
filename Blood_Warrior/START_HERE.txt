@@ -1,0 +1,10 @@
+BAZSET - Blood Warrior (Kaneko, 1994)
+1. Extract Cores, Platforms and Assets to the root of your Analogue Pocket SD card.
+2. Run BAZSET_BloodWarrior_ROM_Builder.exe on Windows. At startup, approve the download of the two pinned official MAME C++ references, or select verified local copies manually. The tool downloads source code only; no ROMs are downloaded or uploaded.
+3. Choose your own bloodwar.zip and SD card root, then VERIFY & BUILD ROM.
+4. The output is Assets/bloodwar/common/bloodwar.rom. Previously verified R14 ROMs have identical format and checksum and can be reused.
+5. Insert SD in Pocket, choose Blood Warrior, select bloodwar.rom.
+The EXE stays on your PC. Game ROMs are not included.
+Patreon: https://www.patreon.com/bazset
+X: https://x.com/bazset_
+Happy Gaming!

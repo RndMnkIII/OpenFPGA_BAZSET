@@ -1,0 +1,13 @@
+{
+  "release": "R16",
+  "hardware_status": "R14 confirmed on hardware; R16 direct hardware test pending",
+  "source_lock_sha256": "90c55b81c9b94b77ec731c3de0912fb35282afd19d1182312d105dab963af0ab",
+  "zip_sha256": "b15ec234ee3cac6150dbb53e5eb145c6b8b35d4eb529745738379dcde034bbd2",
+  "zip_bytes": 718038,
+  "validator_version": "0.7.0",
+  "validator_exit": 0,
+  "timing_min_slack_ns": 0.122,
+  "builder_sha256": "874eb9a88561a63773f2efff5e840965cf7e088e65c628d8174360d0f21a850f",
+  "rom_free": true,
+  "rom_format_unchanged": true
+}

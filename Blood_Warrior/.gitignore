@@ -1,0 +1,9 @@
+source/db/
+source/incremental_db/
+source/output_files/
+*.rom
+*.nv
+*.eep
+*.vvp
+*.exe
+__pycache__/
