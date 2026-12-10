@@ -64,3 +64,16 @@ After creation, report the issue link, inspect the New Core Issue Actions run an
 - Library inventory updater: https://github.com/openfpga-library/analogue-pocket/blob/main/.github/workflows/update-library.yml
 
 **BAZSET standard: validate the package first, upload second, submit only on request, and verify the outcome from the actual logs. Happy Gaming!**
+
+## 4. Arcade collection documentation standard
+
+The owner-approved [Chack'n Pop README](Chack_n_Pop/README.md) is the canonical visual baseline for every BAZSET Pocket game page. Apply it when adding a core or refreshing documentation, and update the main [illustrated catalogue](README.md).
+
+- Use the existing BAZSET logo, consistent arcade collection header, original game title, developer/publisher and year, openFPGA/platform and accurate version/status badges.
+- Place a prominent direct ZIP download link near the top when an installable package exists; for source-only projects link to the source. Label historical, experimental or public previews honestly and retain all qualification caveats.
+- Include a short, engaging gameplay introduction, historical arcade artwork and at least two relevant reference images when available (prefer the owner's actual hardware captures). Credit image sources, distinguish reference images from actual Pocket captures and never distribute game ROMs.
+- Add three or four sourced game-specific fun facts and a game/hardware information table. Verify obscure facts; don't invent them.
+- Document the actual mapped controls, ROM Builder workflow, exact asset location and installation steps from the checked-in configuration and manifest. If mappings or packaging are unverified, say so rather than guessing.
+- Retain every current technical detail, build instructions, release qualifications, known limitations, licenses and upstream provenance. Documentation changes must not change the core, ROM builder, source or ZIP.
+- End with **Follow BAZSET** and links to Patreon (https://www.patreon.com/c/bazset) and X (https://x.com/bazset_). Do not include fundraising, donation, paid membership, or financial-support appeals. End with **Happy Gaming!**
+- Use GitHub-compatible Markdown, simple HTML tables/images and descriptive alt text; verify links and current repository paths.
