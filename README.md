@@ -1,44 +1,115 @@
 <div align="center">
 
-<img src="docs/assets/bazset-logo-transparent.png" alt="BAZSET" width="240">
+<img src="docs/assets/bazset-logo-transparent.png" alt="BAZSET" width="280">
 
 # OpenFPGA COLLECTION
 
-**Classic arcade hardware • Recreated in FPGA • Analogue Pocket**
+### THE ARCADE. IN YOUR POCKET.
 
-![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-8b5cf6?style=for-the-badge)
-![OpenFPGA](https://img.shields.io/badge/FPGA-openFPGA-555?style=for-the-badge)
+**Discover classic arcade hardware, faithfully pursued in FPGA — one game at a time.**
 
-[Follow on Patreon](https://www.patreon.com/c/bazset) • [Follow on X](https://x.com/bazset_)
+![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge)
+![Projects](https://img.shields.io/badge/PROJECTS-7-eab308?style=for-the-badge)
+![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
+
+[![Patreon](https://img.shields.io/badge/FOLLOW-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset)
+[![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
+
+[🕹️ Browse the arcade](#-browse-the-arcade) · [🧪 Development lab](#-development-lab) · [📥 Getting started](#-getting-started) · [⚙️ Developer information](#-developer-information)
 
 </div>
 
 ---
 
-## 🕹️ Choose your arcade adventure
+## 🕹️ Browse the arcade
 
-Explore the collection. Every game page contains arcade history, screenshots, fun facts, available downloads, installation guidance and developer information.
+Choose your next arcade adventure. Open a game page to discover its history, screenshots, fun facts, controls and installation guide.
 
 <table>
 <tr>
-<td align="center" width="50%"><a href="Chack_n_Pop/"><img src="https://cdn.antstream.com/drupal-files/styles/cover_fullsize/aspublic/game/chackn-pop_taito_arcade_game-image.jpg" alt="Chack'n Pop" width="240"><br><strong>Chack'n Pop</strong></a><br>Taito · 1983<br>Maze / puzzle<br><strong>B01 — download available</strong><br><a href="Chack_n_Pop/">Game page</a> · <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Chack_n_Pop/ChacknPop_Pocket.zip">Download</a></td>
-<td align="center" width="50%"><a href="Turtle_Ship/"><img src="https://images.launchbox-app.com/69abae97-6e89-4a1a-a41e-4c07edbb8e7e.jpg" alt="Turtle Ship" width="240"><br><strong>Turtle Ship</strong></a><br>Philko · 1988<br>Horizontal shooter<br><strong>B01 — download available</strong><br><a href="Turtle_Ship/">Game page</a> · <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Turtle_Ship/TurtleShip_Pocket.zip">Download</a></td>
+<td align="center" width="50%">
+<a href="Chack_n_Pop/"><img src="https://cdn.antstream.com/drupal-files/styles/cover_fullsize/aspublic/game/chackn-pop_taito_arcade_game-image.jpg" alt="Chack'n Pop arcade reference" width="250"></a><br>
+<h3><a href="Chack_n_Pop/">Chack'n Pop</a></h3>
+<strong>Taito · 1983</strong><br>
+Rescue stolen hearts in a charming maze adventure.<br><br>
+<img src="https://img.shields.io/badge/CORE-B01-2ea44f?style=flat-square" alt="B01"><br><br>
+<a href="Chack_n_Pop/"><img src="https://img.shields.io/badge/VIEW-GAME%20PAGE-395f9f?style=flat-square" alt="View game page"></a>
+<a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Chack_n_Pop/ChacknPop_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Chack'n Pop"></a>
+</td>
+<td align="center" width="50%">
+<a href="Turtle_Ship/"><img src="https://data.spludlow.co.uk/mame/machine/turtship.png" alt="Turtle Ship arcade reference" width="250"></a><br>
+<h3><a href="Turtle_Ship/">Turtle Ship</a></h3>
+<strong>Philko · 1988</strong><br>
+Take to the skies in this rare scrolling arcade shooter.<br><br>
+<img src="https://img.shields.io/badge/CORE-B01-2ea44f?style=flat-square" alt="B01"><br><br>
+<a href="Turtle_Ship/"><img src="https://img.shields.io/badge/VIEW-GAME%20PAGE-395f9f?style=flat-square" alt="View game page"></a>
+<a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Turtle_Ship/TurtleShip_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Turtle Ship"></a>
+</td>
 </tr>
 <tr>
-<td align="center" width="50%"><a href="Toki/"><img src="https://i.blogs.es/094490/180719-mejores1989-19/450_1000.webp" alt="Toki" width="240"><br><strong>Toki</strong></a><br>TAD Corporation · 1989<br>Action platformer<br><strong>P024 — development source</strong><br><a href="Toki/">View source preview</a></td>
-<td align="center" width="50%"><a href="Pack_n_Bang_Bang/"><img src="https://data.spludlow.co.uk/mame/machine/packbang.png" alt="Pack 'n Bang Bang" width="240"><br><strong>Pack 'n Bang Bang</strong></a><br>Kaneko · 1994<br>Action / puzzle platformer<br><strong>B02 — download available</strong><br><a href="Pack_n_Bang_Bang/">Game page</a> · <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Pack_n_Bang_Bang/PackNBangBang_Pocket.zip">Download</a></td>
-</tr>
-<tr>
-<td align="center" width="50%"><a href="B_Rap_Boys/"><img src="https://hyperspin-fe.com/siteuploads/downloads/screenshots/monthly_06_2015/e2b2c8bfa464ea56838ac1e5f8f0b60f-brapboys.png" alt="B.Rap Boys" width="240"><br><strong>B.Rap Boys</strong></a><br>Kaneko · 1992<br>Scrolling beat ’em up<br><strong>M15 — public preview</strong><br><a href="B_Rap_Boys/">Game page</a> · <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/B_Rap_Boys/BRapBoys_Pocket.zip">Download</a></td>
-<td align="center" width="50%"><a href="Blood_Warrior/"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co65af.jpg" alt="Blood Warrior" width="240"><br><strong>Blood Warrior</strong></a><br>Kaneko · 1994<br>One-on-one fighting<br><strong>R16 — hardware tested</strong><br><a href="Blood_Warrior/">Game page</a> · <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Blood_Warrior/BloodWarrior_Pocket.zip">Download</a></td>
-</tr>
-<tr>
-<td align="center" width="50%"><a href="CPS3/"><img src="https://cdn.capcom-unity.com/2022/02/Screenshot-%E2%80%93-Red-Earth-1024x576.jpg" alt="Capcom CPS III" width="240"><br><strong>Capcom CPS III</strong></a><br>Capcom · 1996–1999<br>2D fighting hardware<br><strong>P066 — historical experimental preview; current development WIP</strong><br><a href="CPS3/">Game page</a> · <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/CPS3/CPS3_Pocket.zip">Historical download</a></td>
-<td></td>
+<td align="center" width="50%">
+<a href="Pack_n_Bang_Bang/"><img src="https://data.spludlow.co.uk/mame/machine/packbang.png" alt="Pack 'n Bang Bang arcade reference" width="250"></a><br>
+<h3><a href="Pack_n_Bang_Bang/">Pack 'n Bang Bang</a></h3>
+<strong>Kaneko · 1994</strong><br>
+Jump, dodge and unleash explosive mayhem.<br><br>
+<img src="https://img.shields.io/badge/CORE-B02-2ea44f?style=flat-square" alt="B02"><br><br>
+<a href="Pack_n_Bang_Bang/"><img src="https://img.shields.io/badge/VIEW-GAME%20PAGE-395f9f?style=flat-square" alt="View game page"></a>
+<a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Pack_n_Bang_Bang/PackNBangBang_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Pack 'n Bang Bang"></a>
+</td>
+<td align="center" width="50%">
+<a href="Blood_Warrior/"><img src="https://data.spludlow.co.uk/mame/machine/bloodwar.png" alt="Blood Warrior arcade reference" width="250"></a><br>
+<h3><a href="Blood_Warrior/">Blood Warrior</a></h3>
+<strong>Kaneko · 1994</strong><br>
+Digitized martial artists clash in a historic arcade fighter.<br><br>
+<img src="https://img.shields.io/badge/CORE-R16%20Hardware%20tested-2ea44f?style=flat-square" alt="R16 Hardware tested"><br><br>
+<a href="Blood_Warrior/"><img src="https://img.shields.io/badge/VIEW-GAME%20PAGE-395f9f?style=flat-square" alt="View game page"></a>
+<a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Blood_Warrior/BloodWarrior_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Blood Warrior"></a>
+</td>
 </tr>
 </table>
 
-*Illustrations and game images are historical references, not claims of captures from the Pocket cores. Individual game pages provide attribution.*
+## 🧪 Development lab
+
+Follow the projects in development. Public and historical previews may have known issues; source previews are not installable releases.
+
+<table>
+<tr>
+<td align="center" width="50%">
+<a href="B_Rap_Boys/"><img src="https://rh-handhelds-content.nyc3.cdn.digitaloceanspaces.com/2025/07/brapboys-2.png" alt="B.Rap Boys arcade reference" width="250"></a><br>
+<h3><a href="B_Rap_Boys/">B.Rap Boys</a></h3>
+<strong>Kaneko · 1992</strong><br>
+Roll into a hip-hop street brawl.<br><br>
+<img src="https://img.shields.io/badge/CORE-M15%20Public%20preview-d97706?style=flat-square" alt="M15 Public preview"><br><br>
+<a href="B_Rap_Boys/"><img src="https://img.shields.io/badge/VIEW-GAME%20PAGE-395f9f?style=flat-square" alt="View game page"></a>
+<a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/B_Rap_Boys/BRapBoys_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Preview%20ZIP-d97706?style=flat-square" alt="Download B.Rap Boys"></a>
+</td>
+<td align="center" width="50%">
+<a href="Toki/"><img src="https://i.blogs.es/094490/180719-mejores1989-19/450_1000.webp" alt="Toki arcade reference" width="250"></a><br>
+<h3><a href="Toki/">Toki</a></h3>
+<strong>TAD Corporation · 1989</strong><br>
+A magic-spitting ape on a quest to rescue Miho.<br><br>
+<img src="https://img.shields.io/badge/CORE-P024%20Source%20preview-d97706?style=flat-square" alt="P024 Source preview"><br><br>
+<a href="Toki/"><img src="https://img.shields.io/badge/VIEW-GAME%20PAGE-395f9f?style=flat-square" alt="View game page"></a>
+
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<a href="CPS3/"><img src="https://cdn.capcom-unity.com/2022/02/Screenshot-%E2%80%93-Red-Earth-1024x576.jpg" alt="Capcom CPS III arcade reference" width="250"></a><br>
+<h3><a href="CPS3/">Capcom CPS III</a></h3>
+<strong>Capcom · 1996–1999</strong><br>
+Six legendary fighters, one ambitious FPGA project.<br><br>
+<img src="https://img.shields.io/badge/CORE-P066%20Historical%20experimental%20preview-d97706?style=flat-square" alt="P066 Historical experimental preview"><br><br>
+<a href="CPS3/"><img src="https://img.shields.io/badge/VIEW-GAME%20PAGE-395f9f?style=flat-square" alt="View game page"></a>
+<a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/CPS3/CPS3_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Historical%20ZIP-d97706?style=flat-square" alt="Download Capcom CPS III"></a>
+</td>
+<td align="center" width="50%"><img src="docs/assets/bazset-logo-transparent.png" width="150" alt="BAZSET"><br><strong>More arcade projects in development</strong><br>Follow BAZSET for updates.</td>
+</tr>
+</table>
+
+*Game and artwork images are historical references, not claims of captures from the Pocket cores. Individual game pages provide attribution.*
+
+---
 
 ## 📥 Getting started
 
