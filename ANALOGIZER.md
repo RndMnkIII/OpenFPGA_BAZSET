@@ -45,19 +45,17 @@ every pixel.
 | Chack'n Pop | 48 MHz | 256 | `chack_pocket_glue` exports CE/HS/VS and splits the existing DE equation into HBlank/VBlank | `cartridge_adapter` −1 → 0 |
 | Toki | 60 MHz | 256 | `emu.sv` exports CE/HBlank/VBlank/RGB from `toki_raster_counters`; HS/VS are rebuilt from the same counters because the Pocket build ties `VGA_HS/VS` to 0 | `cartridge_adapter` string `"0x80000000"` → integer 0 |
 | Pack'n Bang Bang | 49.21875 MHz | 256 | New `rtl/packbang_analogizer_video.sv` observes the native pixel stream (fractional 4.9152 MHz CE, 320×256 total) | **Provisional sync**: the core defines no HS/VS, so the module places HS at h=272–295 and VS at lines 244–246 inside the existing blanking. `SOURCE_LOCK.json` rehashed; `package_pocket.py` expects 0 |
-| Turtle Ship | jtframe | — | jtframe's own Analogizer path (`jtframe_analogizer`, `jtframe_pocket_anavideo`) | `JTFRAME_NO_ANALOGIZER` removed. Configured by **`crtcfg.bin`** in data slot **18** (`Assets/jtpatreon/common/`), as in the JT cores; platform `jtpatreon` added |
+| Turtle Ship | — | — | Not integrated | Left as in `main` (jtframe core, `JTFRAME_NO_ANALOGIZER` kept) |
 | CPS3 | — | — | Not integrated | Out of scope for this branch |
 
-Every Analogizer core has `"analogizer"` (or `"jtpatreon"` for Turtle Ship) as its second
-platform id. `cartridge_adapter` is integer 0 in all of them, because the Analogizer needs
+Every Analogizer core has `"analogizer"` as its second platform id. `cartridge_adapter` is integer 0 in all of them, because the Analogizer needs
 cartridge-port power.
 
 ## User setup
 
 1. Generate `analogizer.bin` with the Analogizer configuration utility (Pupdate / Analogizer
    tools) and place it in `Assets/analogizer/common/`.
-2. For Turtle Ship, place `crtcfg.bin` (JT core configurator) in `Assets/jtpatreon/common/`.
-3. With these cores the cartridge port is driven by the Analogizer interface. Use the
+2. With these cores the cartridge port is driven by the Analogizer interface. Use the
    Analogizer adapter, not a game cartridge.
 
 ## Verification done
@@ -65,12 +63,10 @@ cartridge-port power.
 - Verilator lint/elaboration of every modified `core_top` (vendor IP stubbed). The only errors
   left are the known upstream `BLKANDNBLK` constructs in the Analogizer SNAC module and in
   `fx68k`; Quartus accepts both.
-- For Turtle Ship, `jtframe_analogizer` and `jtframe_pocket_anavideo` elaborate with the
-  Analogizer enabled.
 - `Blood_Warrior/verify_sources.py` and `B_Rap_Boys/verify_local_inputs.py` pass.
 - `openfpga-validator@0.7.0` exits 0 on test ZIPs. Each test ZIP is the published release
-  ZIP with only `core.json`/`data.json` replaced, for Blood Warrior, B.Rap Boys, Chack'n Pop,
-  Pack'n Bang Bang and Turtle Ship. This checks metadata only; it is not a release
+  ZIP with only `core.json`/`data.json` replaced, for Blood Warrior, B.Rap Boys, Chack'n Pop
+  and Pack'n Bang Bang (Toki has no release ZIP in the repository). This checks metadata only; it is not a release
   validation, because the bitstreams are the old ones.
 
 ## Not done / to check before release
@@ -79,8 +75,5 @@ cartridge-port power.
   0.122 ns, and the Kaneko cores are large.
 - Hardware test of every video mode and SNAC type, especially the provisional Pack'n Bang
   Bang sync and Chack'n Pop's sync, which its source calls provisional.
-- Turtle Ship: `build/` does not contain the jtframe-generated `jtframe_game_instance.v`
-  included by `jtframe_pocket_top.v`. This predates this branch, and the file must be
-  regenerated with the jtframe tool before Quartus can compile.
 - Version numbers, release ZIPs and `RELEASE_VALIDATION.json` records are unchanged; they
   describe the pre-Analogizer builds.
