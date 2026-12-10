@@ -31,11 +31,11 @@ Martial arts warriors face off in this dramatic one-on-one arcade fighter from K
 <table>
 <tr>
 <td align="center" width="50%"><img src="https://3.bp.blogspot.com/--Hs_9QJsXE8/TnIrGMC_0_I/AAAAAAAAJA0/kh0G5WhXIv0/s1600/Blood_Warrior_%2528Arcade%2529_18.png" alt="Arcade match reference" width="320"><br><b>Arcade match reference</b></td>
-<td align="center" width="50%"><img src="https://www.spriters-resource.com/media/assets/114/117166.png?updated=1755478729" alt="Versus and victory portraits" width="320"><br><b>Versus and victory portraits</b></td>
+<td align="center" width="50%"><img src="https://data.spludlow.co.uk/mame/machine/bloodwar.png" alt="Arcade combat — Ninjataro vs. Kappa" width="320"><br><b>Arcade combat — Ninjataro vs. Kappa</b></td>
 </tr>
 </table>
 
-*Historical game and artwork references, not captures from the BAZSET Pocket core. Image sources: IGDB cover reference, Blogger arcade screenshot and The Spriters Resource portrait reference. Game imagery belongs to its respective rights holders.*
+*Historical game and artwork references, not captures from the BAZSET Pocket core. Image sources: IGDB cover reference, Blogger arcade screenshot and [MAME data / Spludlow](https://data.spludlow.co.uk/mame/machine/bloodwar) arcade screenshot. Game imagery belongs to its respective rights holders.*
 
 ## 💡 Did you know?
 
