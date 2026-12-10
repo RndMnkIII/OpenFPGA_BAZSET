@@ -1,0 +1,15 @@
+PASS Windows builder compiled
+PASS actual Windows startup permission dialog appeared
+PASS actual No response leaves fresh cache untouched
+PASS actual Yes response downloaded both files from official pinned URLs
+PASS Windows downloaded kaneko_calc3.cpp SHA256 1830f0202b0d6e4c71a1b01b27a0a09f9e8958618315c5aa267121e7b3decb68
+PASS Windows downloaded kaneko16.cpp SHA256 14ff4de4cefb8bc081603911ddc86ef85403069b2144909f583503b8c08b29ac
+PASS Windows no-consent gate, explicit approval CLI, verified cache reuse, manual fallback, GUI smoke
+PASS Portable no-consent gate, explicit approval, verified cache reuse
+PASS Portable real download events: kaneko_calc3.cpp 104481 bytes; kaneko16.cpp 235815 bytes; both SHA256 verified
+PASS Windows synthetic assembly, corrupt CRC rejection, overwrite refusal and unrelated ZIP rejection
+PASS Both implementations real World ROM parity: 912b5399c7c67c7f94f1c097d94539988e7f6ec53a2b7baa69f23d95d395dca0 16156724 bytes
+PASS Windows builder SHA256 689bfbedcdff26611126040c4155c8b21b2bbae29d6088fad26b7f8d19eed850
+PASS Portable builder SHA256 a16a2de8126c3208b1984cfe4e804c7dba5927aedf97ad9cfdf56329ef2ed6de
+Portable Python verified on Windows; native macOS GUI not hardware-tested.
+Unchanged M15 bitstream; hardware qualification remains pending.

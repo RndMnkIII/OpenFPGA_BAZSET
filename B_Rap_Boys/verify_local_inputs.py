@@ -1,12 +1,7 @@
 from pathlib import Path
-import hashlib,json,sys
+import hashlib,json
 root=Path(__file__).resolve().parent
-donor=root/'source/B.Rap Boys'
-manifest=json.loads((root/'LOCAL_INPUTS.json').read_text())
-expected=dict(manifest['game_derived_inputs_not_distributed'])
-for rel,value in expected.items():
-    f=donor/rel
-    if not f.is_file() or hashlib.sha256(f.read_bytes()).hexdigest()!=value:
-        sys.exit('Missing or incorrect local initialization: '+rel)
-    print('PASS',rel)
-print('Local M14 initialization identities match. No content is uploaded.')
+for rel,expected in json.loads((root/"M15_SOURCE_SHA256.json").read_text()).items():
+    p=root/rel
+    assert p.is_file() and hashlib.sha256(p.read_bytes()).hexdigest()==expected, "Missing or modified source: "+rel
+print("PASS M15 active HDL and implementation dependency identities; no game inputs required.")

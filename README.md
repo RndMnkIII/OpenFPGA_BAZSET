@@ -8,7 +8,7 @@ FPGA recreations of classic arcade hardware for the Analogue Pocket.
 | [Turtle Ship](Turtle_Ship) | Philko | Pocket B01 lineage |
 | [Toki](Toki) | TAD Corporation | Pocket P024 development baseline |
 | [Pack 'n Bang Bang](Pack_n_Bang_Bang) | Kaneko | Pocket B02 |
-| [B.Rap Boys](B_Rap_Boys) | Kaneko | Pocket M14 hardware-tested source |
+| [B.Rap Boys](B_Rap_Boys) | Kaneko | Pocket M15 public preview ([download](B_Rap_Boys/BRapBoys_Pocket.zip)) |
 | [Capcom CPS III](CPS3) | Capcom | Work in progress — source preview |
 
 Established core folders contain FPGA source, project configuration, required dependencies and build instructions. Work-in-progress folders may contain a partial source preview only. No game ROMs are distributed here. Validated core packages may include compiled bitstreams. Users must supply their own lawful game ROMs.

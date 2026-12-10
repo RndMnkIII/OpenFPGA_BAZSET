@@ -1,13 +1,12 @@
 {
-  "game_derived_inputs_not_distributed": {
-    "sim/roms/calc3_decrypted.hex": "769bd3598b806139386435f030d606c9ce4350f662ba2a95ed26ec47d0429099",
-    "sim/roms/calc3_decrypted_meta.hex": "01068d5fc93012f790d32a06e58409985cfcc7971622074fd685ee54dad08277",
-    "rtl/io/brapboys_eeprom.hex": "c74f2a89b7947e934c3c1f73a4dc018246fcec960ff5cdd064197ce5e9cf369a"
-  },
-  "mame_source_reference": {
-    "path": "docs/mame/kaneko_calc3.cpp",
-    "sha256": "1830f0202b0d6e4c71a1b01b27a0a09f9e8958618315c5aa267121e7b3decb68",
-    "license": "BSD-3-Clause",
-    "upstream": "https://github.com/mamedev/mame/blob/master/src/mame/kaneko/kaneko_calc3.cpp"
+  "fpga_build_game_inputs_required": false,
+  "user_runtime_archive": "brapboys.zip (World)",
+  "generated_asset": "Assets/brapboys/common/brapboys.rom",
+  "asset_size": 16156724,
+  "asset_sha256": "912b5399c7c67c7f94f1c097d94539988e7f6ec53a2b7baa69f23d95d395dca0",
+  "mame_reference_revision": "ff00703ad65a44f4f4a5762bf5495f78423fdf56",
+  "source_references": {
+    "kaneko_calc3.cpp": "1830f0202b0d6e4c71a1b01b27a0a09f9e8958618315c5aa267121e7b3decb68",
+    "kaneko16.cpp": "14ff4de4cefb8bc081603911ddc86ef85403069b2144909f583503b8c08b29ac"
   }
 }

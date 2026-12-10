@@ -1,56 +1,29 @@
-# Build the hardware-tested M14 source locally
+# Build M15 from source
 
-## Prerequisites
+- Intel Quartus Prime 17.0.2 Lite with Cyclone V support (5CEBA4F23C8).
+- Python 3.10+ for local packaging and verification.
 
-- Intel Quartus Prime 17.0.2 Lite Edition with Cyclone V support (5CEBA4F23C8).
-- Python 3.10+ for verification and local packaging.
-- Your own legally obtained World-version game data, including the original CALC3 MCU ROM and the exact EEPROM initialization listed in LOCAL_INPUTS.json. These are intentionally not distributed.
-- Keep both source directories at their existing relative locations; Quartus uses the donor directory as a search path.
+This M15 project uses runtime CALC3 and EEPROM initialization. No game data or MAME references
+are required to compile the FPGA. The supplied CPU micro/nanorom tables, filter coefficients
+and generic APF build ID are implementation dependencies, not arcade ROM dumps.
 
-## Local initialization
+Verify the active source and project identities with python verify_local_inputs.py (no ROM required).
+Keep the existing directory structure and original upstream license notices.
 
-From the B_Rap_Boys folder, put your own CALC3 input at `source/B.Rap Boys/sim/roms/calc3_rom.bin`. Obtain the matching BSD-3-Clause MAME kaneko_calc3.cpp from its upstream project (see LOCAL_INPUTS.json) and put it at `source/B.Rap Boys/docs/mame/kaneko_calc3.cpp`. Use the pinned SHA-256 to identify the matching source. Run:
+From a Quartus-enabled shell:
 
-```powershell
-python "source/B.Rap Boys/scripts/gen_calc3_decrypted_image.py"
-```
+    cd source/Brap_Boys_Pocket_P001/fpga_m15_runtime
+    quartus_sh --flow compile brap_pocket
 
-Place the separately obtained matching EEPROM initialization at `source/B.Rap Boys/rtl/io/brapboys_eeprom.hex`. Verify the three local initialization files with:
+Review Map/Fit/STA/Assembly reports; the distributed preview has negative minimum slack and
+is not timing-qualified. The RBF must be compressed. Run python package_local.py from the core
+folder to package a local build with the same metadata and builder. Do not publish unvalidated builds.
 
-```powershell
-python verify_local_inputs.py
-```
+The older M14 source baseline remains in repository history at
+860324a6893d04a06fbabec2ef73fca8a62e99d0; the active M15 project is
+fpga_m15_runtime, not the old fpga_m14_oe project.
 
-The CPU microcode tables and JT6295 filter coefficients are provided as HDL implementation dependencies, not game ROMs.
+## Rebuild the builder
 
-## Compile
-
-Open `source/Brap_Boys_Pocket_P001/fpga_m14_oe/brap_pocket.qpf` in Quartus 17.0.2 Lite and compile the brap_pocket revision. Alternatively, from a Quartus-enabled shell:
-
-```powershell
-cd source/Brap_Boys_Pocket_P001/fpga_m14_oe
-quartus_sh --flow compile brap_pocket
-```
-
-Check the fitter and STA results. M14 was owner-tested on hardware, but hold timing was not closed, so do not represent the compiled output as timing-qualified. Generate a raw binary configuration file (`output_files/brap_pocket.rbf`) using the project assembler settings.
-
-## Local installation
-
-After a successful compile, from the B_Rap_Boys folder run:
-
-```powershell
-python package_local.py
-```
-
-The script makes a local-only ZIP with the Pocket metadata, byte-bit-reversed configuration and ROM Builder. Extract it to your Pocket SD card root. Then use your own World ROM archive with the builder. **Do not publish the resulting ZIP**: this hardware baseline embeds locally derived protection initialization. Neither this source preview nor the local ZIP is an approved openFPGA Library release.
-
-## Rebuild the Windows ROM Builder
-
-In a Windows PowerShell shell:
-
-```powershell
-cd tools/rom_builder
-.\build.ps1
-```
-
-The checked-in executable matches the M14 owner-tested package byte for byte. Rebuilding may produce a different PE hash even from identical sources.
+On Windows run tools/rom_builder/build.ps1 in PowerShell. The portable Python/Tkinter builder
+does not need compilation; see its README. Runtime ROMs and downloaded MAME files stay local.

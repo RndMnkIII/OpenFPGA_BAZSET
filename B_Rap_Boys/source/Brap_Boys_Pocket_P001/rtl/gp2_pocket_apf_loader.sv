@@ -6,9 +6,9 @@
 // Only physical PLL/reset epoch controls reset, NOT APF Reset Enter/Exit.
 module gp2_pocket_apf_loader #(
  parameter integer AW=10,
- parameter [31:0] BYTES0=32'h00f60000,
- parameter [31:0] BYTES1=32'h00f60000,
- parameter [31:0] BYTES2=32'h00f60000
+ parameter [31:0] BYTES0=32'h00f68834,
+ parameter [31:0] BYTES1=32'h00f68834,
+ parameter [31:0] BYTES2=32'h00f68834
 )(
  input wire host_clk,sys_clk,reset,boot_ready,host_running,slot_request,
  input wire [15:0] slot_id,

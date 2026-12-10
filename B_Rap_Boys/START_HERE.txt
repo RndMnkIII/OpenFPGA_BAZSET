@@ -1,3 +1,3 @@
-BAZSET B.Rap Boys Pocket
+BAZSET B.Rap Boys Pocket M15
 
-See README.md for source release status, BUILD.md for local build instructions, and tools/rom_builder for the Windows ROM Builder. No game ROMs or compiled bitstream are distributed.
+Download BRapBoys_Pocket.zip, extract the Pocket SD folders and run the included consent-based ROM Builder using your own World brapboys.zip. See README.md and BUILD.md for details. No game ROMs are included.

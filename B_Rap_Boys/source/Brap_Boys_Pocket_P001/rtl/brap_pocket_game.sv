@@ -184,10 +184,31 @@ kaneko_gamecfg #(.SDR_AW(SDR_AW), .DEFAULT_GAME_ID(8'd5)) u_gamecfg
 wire        c3_ee_rd_en, c3_ee_wr_en;
 wire [5:0]  c3_ee_rd_addr, c3_ee_wr_addr;
 wire [15:0] c3_ee_wr_data;
-wire [5:0]  bk_addr_hps = ioctl_addr[6:1];
-wire [5:0]  bk_addr = c3_ee_rd_en ? c3_ee_rd_addr : bk_addr_hps;
+ // M15 single required asset: unchanged SDRAM prefix followed by local init words.
+localparam [26:0] M15_ROM_END = 27'h0f60000;
+localparam [26:0] M15_META_END = 27'h0f687b2;
+localparam [26:0] M15_EE_END = 27'h0f68832;
+wire m15_stream = ioctl_download && (ioctl_index == 16'd0);
+wire m15_tail_write = m15_stream && ioctl_wr && !ioctl_addr[0];
+wire m15_dma_write = m15_tail_write && ioctl_addr >= M15_ROM_END && ioctl_addr < M15_META_END;
+wire m15_ee_write = m15_tail_write && ioctl_addr >= M15_META_END && ioctl_addr < M15_EE_END;
+wire [15:0] m15_dma_addr = ioctl_addr[15:0] - M15_ROM_END[15:0];
+wire [6:0] m15_ee_addr = ioctl_addr[6:0] - M15_META_END[6:0];
+reg [15:0] m15_mcu_checksum = 16'd0;
+reg m15_tail_complete = 1'b0;
+always @(posedge clk_sys) begin
+    if (!pll_locked) begin
+        m15_mcu_checksum <= 16'd0;
+        m15_tail_complete <= 1'b0;
+    end else if (m15_tail_write && ioctl_addr == M15_EE_END) begin
+        m15_mcu_checksum <= ioctl_dout;
+        m15_tail_complete <= 1'b1;
+    end
+end
+wire [5:0] bk_addr_hps = m15_ee_write ? m15_ee_addr[6:1] : ioctl_addr[6:1];
+wire [5:0]  bk_addr = (c3_ee_rd_en && !m15_ee_write) ? c3_ee_rd_addr : bk_addr_hps;
 wire [15:0] bk_din  = ioctl_dout;
-wire        bk_we   = ioctl_download && ioctl_wr && nv_sel;
+wire        bk_we   = (ioctl_download && ioctl_wr && nv_sel) || m15_ee_write;
 wire [15:0] bk_q;
 
 // Driven only during an upload; hps_io ignores it otherwise, and gating it
@@ -356,15 +377,17 @@ kaneko_sdram_x2 #(.NP(NPORTS), .AW(SDR_AW)) u_sdr_x2
 	.f_wr_be(f_wr_be),   .f_wr_ack(f_wr_ack)
 );
 
+wire m15_prefix_loaded;
+assign rom_loaded = m15_prefix_loaded && m15_tail_complete;
 brap_pocket_rom_loader_seq_candidate #(.SDR_AW(SDR_AW), .FIFO_DEPTH(64), .WAIT_MARGIN(32)) u_loader
 (
 	.clk(clk_sys), .rst(~pll_locked), .mem_ready(mem_ready),
-	.ioctl_download(ioctl_download), .ioctl_index(ioctl_index),
+	.ioctl_download(ioctl_download && (!m15_stream || ioctl_addr < M15_ROM_END)), .ioctl_index(ioctl_index),
 	.ioctl_wr(ioctl_wr), .ioctl_addr(ioctl_addr), .ioctl_dout(ioctl_dout),
 	.ioctl_wait(ioctl_wait),
 	.sdr_wr_req(ldr_wr_req), .sdr_wr_addr(ldr_wr_addr),
 	.sdr_wr_din(ldr_wr_din), .sdr_wr_be(ldr_wr_be), .sdr_wr_ack(ldr_wr_ack),
-	.rom_loaded(rom_loaded), .overflow(ldr_overflow)
+	.rom_loaded(m15_prefix_loaded), .overflow(ldr_overflow)
 );
 
 // -------------------------------------------------------------------- CPU
@@ -814,31 +837,14 @@ always_ff @(posedge clk_sys) begin
 end
 
 wire c3_init_done, c3_xfer_valid, c3_dma_ready, c3_ee_save_start, c3_ee_save_done, c3_ee_save_busy;
-// Select ROM-derived CALC3 data at compile time. A Special MRA alone cannot
-// change the protection table embedded in FPGA logic.
-`ifdef BRAPBOYSP_SPECIAL
-localparam C3_DATA_HEX = "sim/roms/calc3_special_decrypted.hex";
-localparam C3_META_HEX = "sim/roms/calc3_special_decrypted_meta.hex";
-localparam integer C3_DATA_BYTES = 37014;
-localparam integer C3_TABLES = 46;
-localparam [15:0] C3_ROM_CHECKSUM = 16'h7a13;
-`else
-`ifdef BRAP_PACKED_CALC3
-localparam C3_DATA_HEX = "generated/calc3_packed/calc3_decrypted_packed40.hex";
-localparam C3_META_HEX = "generated/calc3_packed/calc3_decrypted_meta_packed40.hex";
-`else
-localparam C3_DATA_HEX = "sim/roms/calc3_decrypted.hex";
-localparam C3_META_HEX = "sim/roms/calc3_decrypted_meta.hex";
-`endif
+// M15 World runtime data: no game-derived initialization in the bitstream.
 localparam integer C3_DATA_BYTES = 34474;
 localparam integer C3_TABLES = 44;
-localparam [15:0] C3_ROM_CHECKSUM = 16'h9ed2;
-`endif
 wire [7:0] c3_xfer_table, c3_xfer_unk;
 wire [15:0] c3_xfer_addr, c3_dsw, c3_ee, c3_cmd_off, c3_poll, c3_crc_addr;
 wire [31:0] c3_write_addr, c3_dma_write_addr;
 kaneko_calc3_cmd u_calc3_cmd (
-	.clk(clk_sys), .reset(cpu_rst), .com_strobe(calc3_strobe), .run_tick(c3_run_tick), .mcu_crc(C3_ROM_CHECKSUM),
+	.clk(clk_sys), .reset(cpu_rst), .com_strobe(calc3_strobe), .run_tick(c3_run_tick), .mcu_crc(m15_mcu_checksum),
 	// MAME CALC3 writes ~DSW1 each service. B.Rap's physical SW1 is:
 	// b0 Flip Screen, b1 Service, b2 Switch Test, b4 Coin Slots, b5 Players,
 	// b7:6 Difficulty. The MCU wants the INVERTED physical DSW byte, so an OSD
@@ -860,15 +866,10 @@ kaneko_calc3_cmd u_calc3_cmd (
 logic c3_init_seen;
 always_ff @(posedge clk_sys) if(cpu_rst) c3_init_seen <= 1'b0; else if(!pause) c3_init_seen <= c3_init_done;
 wire c3_init_pulse = c3_init_done & ~c3_init_seen;
-`ifdef BRAP_PACKED_CALC3
-brap_pocket_calc3_dma_packed_candidate #(
-`else
-brap_pocket_calc3_dma_sync #(
-`endif
-  .DATA_HEX(C3_DATA_HEX), .META_HEX(C3_META_HEX),
-  .DATA_BYTES(C3_DATA_BYTES), .TABLES(C3_TABLES)
+brap_pocket_calc3_dma_sync #(.DATA_BYTES(C3_DATA_BYTES), .TABLES(C3_TABLES)
 ) u_calc3_dma (
-	.clk(clk_sys), .reset(cpu_rst), .pause(pause), .init_load(c3_init_pulse), .init_write_addr(c3_write_addr),
+	    .clk(clk_sys), .reset(cpu_rst), .pause(pause), .init_load(c3_init_pulse), .init_write_addr(c3_write_addr),
+    .init_we(m15_dma_write), .init_addr(m15_dma_addr), .init_data(ioctl_dout),
 	.desc_valid(c3_xfer_valid), .desc_ready(c3_dma_ready), .table_id(c3_xfer_table),
 	.unk(c3_xfer_unk), .command_addr(c3_xfer_addr),
 	.ram_en(c3_dma_ram_en), .ram_we(c3_dma_ram_we), .ram_addr(c3_dma_ram_addr),

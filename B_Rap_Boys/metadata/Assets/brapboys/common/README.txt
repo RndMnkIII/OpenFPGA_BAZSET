@@ -1,1 +1,1 @@
-Place your own verified World B.Rap Boys .rom (16121856 bytes) in this directory. No ROM included.
+M15 requires a newly built World B.Rap Boys ROM asset of exactly 16,156,724 bytes (0xF68834). Use the included M15 BAZSET ROM Builder with your own legally obtained inputs. M14 assets are incompatible. No ROM is included.

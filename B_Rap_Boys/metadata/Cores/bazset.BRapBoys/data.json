@@ -10,9 +10,9 @@
         "extensions": [
           "rom"
         ],
-        "size_maximum": 16121856,
+        "size_maximum": 16156724,
         "address": "0x00000000",
-        "size_exact": 16121856
+        "size_exact": 16156724
       }
     ]
   }

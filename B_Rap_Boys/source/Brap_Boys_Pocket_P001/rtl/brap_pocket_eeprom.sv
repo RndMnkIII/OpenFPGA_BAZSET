@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-only
 // Pocket-specific CALC3 direct EEPROM path, based on the donor Kaneko core.
-// B.Rap hardwires serial CS low. Pocket currently never writes through the
-// backup port, but it is retained for future save/restore integration.
+// B.Rap hardwires serial CS low. M15 loads user-supplied factory data
+// through the backup port before CPU release.
 // INVARIANT: bk_we and int_we do not overlap at different addresses.
 // Same-address overlap preserves donor internal-write priority.
 module brap_pocket_eeprom (
@@ -19,7 +19,7 @@ module brap_pocket_eeprom (
     (* ramstyle = "M10K" *) logic [15:0] mem [0:63];
     initial begin
         for (int k=0; k<64; k++) mem[k]=16'hffff;
-        $readmemh("rtl/io/brapboys_eeprom.hex", mem);
+        // M15: factory EEPROM words are loaded through bk_we before CPU release.
     end
     wire we = bk_we | int_we;
     wire [5:0] waddr = int_we ? int_addr : bk_addr;

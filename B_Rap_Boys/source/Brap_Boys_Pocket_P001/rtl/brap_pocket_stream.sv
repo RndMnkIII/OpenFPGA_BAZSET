@@ -1,6 +1,6 @@
 // Platform-neutral validated word-stream adapter. No game data included.
 module brap_pocket_stream #(
- parameter [31:0] EXPECTED_BYTES=32'h00f60000
+ parameter [31:0] EXPECTED_BYTES=32'h00f68834
 )(
  input wire clk, reset, begin_load, abort_load,
  input wire [31:0] asset_bytes,
