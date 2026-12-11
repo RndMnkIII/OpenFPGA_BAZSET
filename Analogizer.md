@@ -156,6 +156,7 @@ Date of all changes below: **2026-12-10**, by Javier (RndMnkIII). This list, tog
 | | `tools/package_pocket.py` | Asserts `cartridge_adapter == 0`. |
 | | `source/metadata/core.json`, `data.json` | Analogizer platform id, `cartridge_adapter` 0, config data slot. |
 | | `source/SOURCE_LOCK.json` | Hashes updated. |
+| | `tools/report_failing_paths.tcl`, `tools/TIMING.md` | **New.** Diagnostic script that dumps the failing timing paths of a finished compile, and how to run it. Not part of the core or the release ZIP. |
 | All cores | `common/analogizer/` | **New directory.** Shared wrapper, constraints and Analogizer RTL. On 2026-12-11 `bazset_analogizer.sv` was revised: the reset (`rst_apf`) no longer uses an asynchronous clear from `pll_locked`; both reset inputs go through `synch_3` (see [Quartus results](#quartus-results)). The three source manifests that list this file were re-hashed. |
 
 SignalTap was switched off in the Quartus projects of Toki and Pack 'n Bang Bang (it was on in both); it is a build setting, not a logic change. Compiled bitstreams, ROM builders and release ZIPs were not changed.
@@ -210,7 +211,7 @@ These are the rules the original author documents in this repository ([AGENTS.md
 
 ## Quartus results
 
-**Pack 'n Bang Bang, first compile, 2026-12-11** (Quartus Prime Lite 17.1.0 Build 590, which differs from the 17.0.x the core documents). Analysis and synthesis, fitting and assembly succeeded; 8,863 of 18,480 ALMs (48 %), 288 of 308 RAM blocks (94 %), pins 224 of 224. Timing was **not** met in the slow-corner analysis: setup slack −10.363 ns on `clk_74a`, −3.543 ns on the 49.22 MHz game clock, and recovery slack −4.484 ns (a single endpoint). The single recovery endpoint is most likely the wrapper's old asynchronous reset (`rst_apf`), which was changed on 2026-12-11 but has not been recompiled. The setup and hold violations are not yet attributed to specific paths: the exported timing report contains only summaries. The source and report files were not added to the repository.
+**Pack 'n Bang Bang, first compile, 2026-12-11** (Quartus Prime Lite 17.1.0 Build 590, which differs from the 17.0.x the core documents). Analysis and synthesis, fitting and assembly succeeded; 8,863 of 18,480 ALMs (48 %), 288 of 308 RAM blocks (94 %), pins 224 of 224. Timing was **not** met in the slow-corner analysis: setup slack −10.363 ns on `clk_74a`, −3.543 ns on the 49.22 MHz game clock, and recovery slack −4.484 ns (a single endpoint). The single recovery endpoint is most likely the wrapper's old asynchronous reset (`rst_apf`), which was changed on 2026-12-11 but has not been recompiled. The setup and hold violations are not yet attributed to specific paths: the exported timing report contains only summaries. To see the failing paths, run [`Pack_n_Bang_Bang/tools/report_failing_paths.tcl`](Pack_n_Bang_Bang/tools/TIMING.md) after a compile. The Quartus report files themselves were not added to the repository.
 
 ---
 
