@@ -22,7 +22,8 @@
 // (clk_vid with a one-cycle pixel enable). No game timing is altered.
 //
 // Clock-domain crossings (clk_74a <-> clk_vid) only go through synch_3
-// stages; analogizer.sdc cuts the timing to their first stage, because the
+// stages (including the reset and PLL-lock inputs, with no asynchronous
+// clear); analogizer.sdc cuts the timing to their first stage, because the
 // BAZSET constraints time clk_74a and the game PLL clocks as related.
 //
 `default_nettype none
@@ -99,15 +100,19 @@ module bazset_analogizer #(
 // while the video PLL is unlocked. The configuration registers themselves are
 // written by the bridge regardless of reset, so analogizer.bin loaded during
 // the APF reset phase is kept.
+//
+// Both inputs are asynchronous to clk_vid (pll_locked is derived from the
+// clk_74a power-on counter and the PLL lock flags), so each goes through a
+// synch_3 and rst_apf is a plain synchronous register. An asynchronous clear
+// here would add a recovery/removal check between clk_74a and the game clock
+// that the core constraints do not cut.
 // ---------------------------------------------------------------------------
-wire reset_n_vid;
-synch_3 rst_s(.i(reset_n), .o(reset_n_vid), .clk(clk_vid), .rise(), .fall());
+wire reset_n_vid, pll_locked_vid;
+synch_3 rst_s (.i(reset_n),    .o(reset_n_vid),    .clk(clk_vid), .rise(), .fall());
+synch_3 lock_s(.i(pll_locked), .o(pll_locked_vid), .clk(clk_vid), .rise(), .fall());
 
 reg rst_apf = 1'b1;
-always @(posedge clk_vid or negedge pll_locked) begin
-    if (!pll_locked) rst_apf <= 1'b1;
-    else             rst_apf <= ~reset_n_vid;
-end
+always @(posedge clk_vid) rst_apf <= ~reset_n_vid | ~pll_locked_vid;
 
 // ---------------------------------------------------------------------------
 // Data slot router

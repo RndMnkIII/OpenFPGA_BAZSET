@@ -22,7 +22,7 @@
 
 This branch adds [Analogizer](https://github.com/RndMnkIII/Analogizer/wiki) support to five BAZSET cores. The game logic of every core is untouched: the changes are top-level wiring, Analogizer-only video taps that only observe existing signals, build-file entries and Pocket metadata. Every modified source file carries a dated modification notice, and every change is listed in [Changes made to each core](#changes-made-to-each-core).
 
-**Source integration only.** No core has been rebuilt in Quartus, fitted, timed or tested on hardware for this change. The release ZIPs and bitstreams in the repository are still the pre-Analogizer builds, and the release versions, qualifications and `RELEASE_VALIDATION.json` records still describe those builds. Do not treat any Analogizer build as a qualified release until it has its own Quartus timing check, hardware test and validated ZIP (see [Adding or changing core code](#adding-or-changing-core-code)).
+**Source integration only.** Only Pack 'n Bang Bang has been compiled so far (see [Quartus results](#quartus-results)), and it did not meet timing. No core has been timing-qualified or tested on hardware for this change. The release ZIPs and bitstreams in the repository are still the pre-Analogizer builds, and the release versions, qualifications and `RELEASE_VALIDATION.json` records still describe those builds. Do not treat any Analogizer build as a qualified release until it has its own Quartus timing check, hardware test and validated ZIP (see [Adding or changing core code](#adding-or-changing-core-code)).
 
 ## Where to learn more
 
@@ -156,7 +156,7 @@ Date of all changes below: **2026-12-10**, by Javier (RndMnkIII). This list, tog
 | | `tools/package_pocket.py` | Asserts `cartridge_adapter == 0`. |
 | | `source/metadata/core.json`, `data.json` | Analogizer platform id, `cartridge_adapter` 0, config data slot. |
 | | `source/SOURCE_LOCK.json` | Hashes updated. |
-| All cores | `common/analogizer/` | **New directory.** Shared wrapper, constraints and Analogizer RTL. |
+| All cores | `common/analogizer/` | **New directory.** Shared wrapper, constraints and Analogizer RTL. On 2026-12-11 `bazset_analogizer.sv` was revised: the reset (`rst_apf`) no longer uses an asynchronous clear from `pll_locked`; both reset inputs go through `synch_3` (see [Quartus results](#quartus-results)). The three source manifests that list this file were re-hashed. |
 
 SignalTap was switched off in the Quartus projects of Toki and Pack 'n Bang Bang (it was on in both); it is a build setting, not a logic change. Compiled bitstreams, ROM builders and release ZIPs were not changed.
 
@@ -206,7 +206,11 @@ These are the rules the original author documents in this repository ([AGENTS.md
 - `python verify_sources.py` (Blood Warrior), `python verify_local_inputs.py` (B.Rap Boys) and the Pack 'n Bang Bang `SOURCE_LOCK.json` comparison pass after the notices were added.
 - `openfpga-validator@0.7.0` exited 0 on test ZIPs for Blood Warrior, B.Rap Boys, Chack'n Pop and Pack 'n Bang Bang. Each test ZIP is the published release ZIP with only `core.json` and `data.json` replaced, so this checks metadata only and is not a release validation. Toki has no release ZIP in the repository.
 
-**Not done:** Quartus build, fit and timing for every core, and hardware tests of every video mode and SNAC type, especially the provisional Pack 'n Bang Bang and Chack'n Pop sync.
+**Not done:** Quartus build, fit and timing for Blood Warrior, B.Rap Boys, Chack'n Pop and Toki; a timing-clean build of Pack 'n Bang Bang; and hardware tests of every video mode and SNAC type, especially the provisional Pack 'n Bang Bang and Chack'n Pop sync.
+
+## Quartus results
+
+**Pack 'n Bang Bang, first compile, 2026-12-11** (Quartus Prime Lite 17.1.0 Build 590, which differs from the 17.0.x the core documents). Analysis and synthesis, fitting and assembly succeeded; 8,863 of 18,480 ALMs (48 %), 288 of 308 RAM blocks (94 %), pins 224 of 224. Timing was **not** met in the slow-corner analysis: setup slack −10.363 ns on `clk_74a`, −3.543 ns on the 49.22 MHz game clock, and recovery slack −4.484 ns (a single endpoint). The single recovery endpoint is most likely the wrapper's old asynchronous reset (`rst_apf`), which was changed on 2026-12-11 but has not been recompiled. The setup and hold violations are not yet attributed to specific paths: the exported timing report contains only summaries. The source and report files were not added to the repository.
 
 ---
 

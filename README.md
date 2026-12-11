@@ -130,7 +130,7 @@ Five cores in this collection can drive the [Analogizer](https://github.com/RndM
 | [Pack 'n Bang Bang](Pack_n_Bang_Bang/) | Source integration, provisional sync |
 | [Toki](Toki/) | Source integration (development preview) |
 
-**Status:** source integration only. These changes have not yet been rebuilt in Quartus, timed or tested on hardware, and the downloadable ZIPs are still the previous builds. [Turtle Ship](Turtle_Ship/) and [Capcom CPS III](CPS3/) are not included.
+**Status:** source integration only. Pack 'n Bang Bang has been compiled once and did not yet meet timing; the other cores have not been rebuilt, and none has been tested on hardware, and the downloadable ZIPs are still the previous builds. [Turtle Ship](Turtle_Ship/) and [Capcom CPS III](CPS3/) are not included.
 
 Read [Analogizer.md](Analogizer.md) for per-core details, the `analogizer.bin` setup, the list of changed files and how to change core code. See also the [Analogizer wiki](https://github.com/RndMnkIII/Analogizer/wiki), its [supported cores and configuration page](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them) and follow its author, RndMnkIII, on [X](https://x.com/RndMnkIII).
 
