@@ -120,7 +120,7 @@ Six legendary fighters, one ambitious FPGA project.<br><br>
 
 ## 🎛️ Analogizer support
 
-Five cores in this collection can drive the [Analogizer](https://github.com/RndMnkIII/Analogizer) adapter on the Pocket's cartridge port for analog video (RGBS, RGsB, YPbPr, Y/C and scandoubler modes) and original SNAC controllers. The game logic of every core is unchanged.
+Five cores in this collection can drive the [Analogizer](https://github.com/RndMnkIII/Analogizer/wiki) adapter on the Pocket's cartridge port for analog video (RGBS, RGsB, YPbPr, Y/C and scandoubler modes) and original SNAC controllers. The game logic of every core is unchanged.
 
 | Core | Analogizer support |
 |---|---|
@@ -132,7 +132,7 @@ Five cores in this collection can drive the [Analogizer](https://github.com/RndM
 
 **Status:** source integration only. These changes have not yet been rebuilt in Quartus, timed or tested on hardware, and the downloadable ZIPs are still the previous builds. [Turtle Ship](Turtle_Ship/) and [Capcom CPS III](CPS3/) are not included.
 
-Read [Analogizer.md](Analogizer.md) for per-core details, the `analogizer.bin` setup, the list of changed files and how to change core code. See also the [Analogizer wiki](https://github.com/RndMnkIII/Analogizer/wiki), its [supported cores and configuration page](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them) and the [Analogizer online store](https://www.analogizer-fpga.com).
+Read [Analogizer.md](Analogizer.md) for per-core details, the `analogizer.bin` setup, the list of changed files and how to change core code. See also the [Analogizer wiki](https://github.com/RndMnkIII/Analogizer/wiki), its [supported cores and configuration page](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them) and follow its author, RndMnkIII, on [X](https://x.com/RndMnkIII).
 
 ---
 

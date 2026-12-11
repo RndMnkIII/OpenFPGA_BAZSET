@@ -12,7 +12,7 @@
 ![Analogizer](https://img.shields.io/badge/ANALOGIZER-Source_integration-d97706?style=for-the-badge)
 ![Hardware](https://img.shields.io/badge/BUILD_%26_HARDWARE_TEST-Pending-555?style=for-the-badge)
 
-[📚 Analogizer wiki](https://github.com/RndMnkIII/Analogizer/wiki) · [🧾 Supported cores and configuration](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them) · [🛒 Analogizer online store](https://www.analogizer-fpga.com) · [💻 Analogizer repository](https://github.com/RndMnkIII/Analogizer)
+[📚 Analogizer wiki](https://github.com/RndMnkIII/Analogizer/wiki) · [🧾 Supported cores and configuration](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them) · [RndMnkIII on X](https://x.com/RndMnkIII)
 
 </div>
 
@@ -20,7 +20,7 @@
 
 ## Status
 
-This branch adds [Analogizer](https://github.com/RndMnkIII/Analogizer) support to five BAZSET cores. The game logic of every core is untouched: the changes are top-level wiring, Analogizer-only video taps that only observe existing signals, build-file entries and Pocket metadata. Every modified source file carries a dated modification notice, and every change is listed in [Changes made to each core](#changes-made-to-each-core).
+This branch adds [Analogizer](https://github.com/RndMnkIII/Analogizer/wiki) support to five BAZSET cores. The game logic of every core is untouched: the changes are top-level wiring, Analogizer-only video taps that only observe existing signals, build-file entries and Pocket metadata. Every modified source file carries a dated modification notice, and every change is listed in [Changes made to each core](#changes-made-to-each-core).
 
 **Source integration only.** No core has been rebuilt in Quartus, fitted, timed or tested on hardware for this change. The release ZIPs and bitstreams in the repository are still the pre-Analogizer builds, and the release versions, qualifications and `RELEASE_VALIDATION.json` records still describe those builds. Do not treat any Analogizer build as a qualified release until it has its own Quartus timing check, hardware test and validated ZIP (see [Adding or changing core code](#adding-or-changing-core-code)).
 
@@ -30,8 +30,7 @@ This branch adds [Analogizer](https://github.com/RndMnkIII/Analogizer) support t
 |---|---|
 | Analogizer wiki (setup, adapters, configuration) | [github.com/RndMnkIII/Analogizer/wiki](https://github.com/RndMnkIII/Analogizer/wiki) |
 | Supported cores, compatible SNAC controllers, video outputs and the three configuration methods | [Supported Cores and How to Configure Them](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them) |
-| Analogizer adapters, cable harnesses and bundles | [Analogizer online store](https://www.analogizer-fpga.com) |
-| Analogizer source, documentation and compatibility table | [github.com/RndMnkIII/Analogizer](https://github.com/RndMnkIII/Analogizer) |
+| News and updates from the Analogizer author | [RndMnkIII on X](https://x.com/RndMnkIII) |
 
 The wiki is the authoritative reference for the adapter itself. This page documents only what the BAZSET cores implement.
 
@@ -88,7 +87,7 @@ Every Analogizer core lists `"analogizer"` as its second platform id and uses th
 
 ## What you need
 
-1. An Analogizer adapter on the Pocket's cartridge port. See the [online store](https://www.analogizer-fpga.com) and the [wiki](https://github.com/RndMnkIII/Analogizer/wiki). A game cartridge cannot be used at the same time.
+1. An Analogizer adapter on the Pocket's cartridge port. See the [wiki](https://github.com/RndMnkIII/Analogizer/wiki) for details of the adapter. A game cartridge cannot be used at the same time.
 2. An `analogizer.bin` configuration file made with **Pupdate**, placed on the SD card in `Assets/analogizer/common/`. The [wiki page on supported cores](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them) explains this and the other configuration methods.
 3. Your own lawful game ROMs, prepared with the core's ROM Builder as before. No game ROMs are distributed here.
 
@@ -199,7 +198,7 @@ These are the rules the original author documents in this repository ([AGENTS.md
 - Each core keeps its own license files and notices. Nothing in this branch changes them. The Blood Warrior, B.Rap Boys and Chack'n Pop folders carry a GNU GPL version 2 license text, Pack 'n Bang Bang carries version 3, and individual source files carry their own SPDX identifiers. Toki has no top-level license file for the BAZSET code; its upstream component licenses and provenance notes (for example the `PROVENANCE.md` files under `game/vendor/`) apply.
 - `common/analogizer/bazset_analogizer.sv` and `analogizer.qip` are marked `GPL-3.0-or-later`.
 - The Analogizer RTL in `common/analogizer/rtl/` is by RndMnkIII and incorporates components from other authors (for example MiSTer scandoubler, HQ2x and Y/C modules, whose GPL notices remain in their files). Their notices are retained unchanged.
-- The Analogizer adapter and its repository are published at [github.com/RndMnkIII/Analogizer](https://github.com/RndMnkIII/Analogizer).
+- The Analogizer adapter and its documentation are by RndMnkIII; see the wiki linked above.
 
 ## Verification performed on this branch
 
