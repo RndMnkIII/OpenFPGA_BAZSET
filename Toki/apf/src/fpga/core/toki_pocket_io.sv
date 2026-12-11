@@ -1,3 +1,4 @@
+// Modified 2026-12-10 by Javier (RndMnkIII): Exports video signals for the Analogizer video path. Analogizer support only; core logic unchanged. See Analogizer.md.
 // BAZSET Pocket P001: APF bus-to-existing Toki loader, native scaler and I2S.
 // The bridge has no backpressure: excess/malformed writes fail closed.
 module toki_pocket_loader #(parameter integer BYTES=2949632, AW=10)(

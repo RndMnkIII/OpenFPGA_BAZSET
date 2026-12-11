@@ -1,3 +1,4 @@
+// Modified 2026-12-10 by Javier (RndMnkIII): Exports native video timing for the Analogizer video path. Analogizer support only; core logic unchanged. See Analogizer.md.
 // BAZSET APF transport from Toki P024 generic loader, adapted for Chack'n Pop.
 // The bridge has no backpressure: excess/malformed writes fail closed.
 module chack_pocket_loader #(parameter integer BYTES=77824, AW=10, BYTE_INTERVAL=1)(

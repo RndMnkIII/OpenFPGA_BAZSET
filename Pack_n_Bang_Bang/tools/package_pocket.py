@@ -1,3 +1,4 @@
+# Modified 2026-12-10 by Javier (RndMnkIII): Packaging asserts cartridge_adapter == 0 (Analogizer drives the cartridge port). Analogizer support only; core logic unchanged. See Analogizer.md.
 from pathlib import Path
 import sys,zipfile,json,hashlib
 R=Path(__file__).resolve().parent.parent; S=R/'source'; M=S/'metadata'

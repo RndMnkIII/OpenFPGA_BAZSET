@@ -1,3 +1,4 @@
+// Modified 2026-12-10 by Javier (RndMnkIII): Exports blanking signals to the Analogizer video path. Analogizer support only; core logic unchanged. See Analogizer.md.
 // Blood Warrior Pocket portable game boundary, derived from standalone b01.
 module bloodwar_pocket_game(
  input wire clk_sys,clk_sdram,pll_locked,RESET,

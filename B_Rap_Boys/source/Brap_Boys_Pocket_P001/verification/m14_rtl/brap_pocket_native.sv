@@ -1,3 +1,4 @@
+// Modified 2026-12-10 by Javier (RndMnkIII): Passes blanking signals through to the Analogizer video path. Analogizer support only; core logic unchanged. See Analogizer.md.
 // P001 Pocket native boundary: fail-closed pre-load scratch SDRAM training.
 // Physical IO timing and cold-boot tests remain release gates.
 module brap_pocket_native(

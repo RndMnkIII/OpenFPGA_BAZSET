@@ -1,3 +1,4 @@
+// Modified 2026-12-10 by Javier (RndMnkIII): Passes blanking signals through to the Analogizer video path. Analogizer support only; core logic unchanged. See Analogizer.md.
 // Board-neutral GP2 native boot integration, NOT Pocket APF or a memory PHY.
 // Host must issue begin_load only while begin_ready and obey word ready/valid.
 // A platform reset or lost SDRAM/PLL epoch discards the stream.

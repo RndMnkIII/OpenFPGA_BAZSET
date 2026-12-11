@@ -1,3 +1,4 @@
+# Modified 2026-12-10 by Javier (RndMnkIII): Adds common/analogizer/analogizer.qip; SignalTap disabled. Analogizer support only; core logic unchanged. See Analogizer.md.
 # -------------------------------------------------------------------------- #
 #
 # Copyright (C) 2019  Intel Corporation. All rights reserved.

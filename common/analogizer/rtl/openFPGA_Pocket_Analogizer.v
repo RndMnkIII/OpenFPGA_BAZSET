@@ -1,3 +1,4 @@
+// Modified 2026-12-10 by Javier (RndMnkIII): Generic HS/VS/blanking sampling restored for the multi-core wrapper. Analogizer support only; core logic unchanged. See Analogizer.md.
 //This module encapsulates all Analogizer adapter signals
 // Original work by @RndMnkIII. With code modules from @MikeSimonson, @Mist-Project, @RandyS, @jotego, Scott Larson,  @tomasz and others.
 // Releases: 

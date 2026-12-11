@@ -1,3 +1,4 @@
+# Modified 2026-12-10 by Javier (RndMnkIII): Adds analogizer.qip and the new packbang_analogizer_video.sv; SignalTap disabled (missing stp1.stp references removed). Build settings only; core logic unchanged. See Analogizer.md.
 # -------------------------------------------------------------------------- #
 #
 # Copyright (C) 2019  Intel Corporation. All rights reserved.

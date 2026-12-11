@@ -1,3 +1,4 @@
+// Modified 2026-12-10 by Javier (RndMnkIII): Exports video signals to the new packbang_analogizer_video module. Analogizer support only; core logic unchanged. See Analogizer.md.
 // SPDX-License-Identifier: GPL-3.0-only
 // Pocket game integration, separated from board PLL/APF physical shell.
 module packbang_pocket_system(

@@ -1,0 +1,225 @@
+<div align="center">
+
+<img src="docs/assets/bazset-logo-transparent.png" alt="BAZSET" width="200">
+
+# OpenFPGA COLLECTION
+
+### Analogizer support
+
+**Analog video and original-controller (SNAC) support for the BAZSET Analogue Pocket arcade cores.**
+
+![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge)
+![Analogizer](https://img.shields.io/badge/ANALOGIZER-Source_integration-d97706?style=for-the-badge)
+![Hardware](https://img.shields.io/badge/BUILD_%26_HARDWARE_TEST-Pending-555?style=for-the-badge)
+
+[📚 Analogizer wiki](https://github.com/RndMnkIII/Analogizer/wiki) · [🧾 Supported cores and configuration](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them) · [🛒 Analogizer online store](https://www.analogizer-fpga.com) · [💻 Analogizer repository](https://github.com/RndMnkIII/Analogizer)
+
+</div>
+
+---
+
+## Status
+
+This branch adds [Analogizer](https://github.com/RndMnkIII/Analogizer) support to five BAZSET cores. The game logic of every core is untouched: the changes are top-level wiring, Analogizer-only video taps that only observe existing signals, build-file entries and Pocket metadata. Every modified source file carries a dated modification notice, and every change is listed in [Changes made to each core](#changes-made-to-each-core).
+
+**Source integration only.** No core has been rebuilt in Quartus, fitted, timed or tested on hardware for this change. The release ZIPs and bitstreams in the repository are still the pre-Analogizer builds, and the release versions, qualifications and `RELEASE_VALIDATION.json` records still describe those builds. Do not treat any Analogizer build as a qualified release until it has its own Quartus timing check, hardware test and validated ZIP (see [Adding or changing core code](#adding-or-changing-core-code)).
+
+## Where to learn more
+
+| Resource | Link |
+|---|---|
+| Analogizer wiki (setup, adapters, configuration) | [github.com/RndMnkIII/Analogizer/wiki](https://github.com/RndMnkIII/Analogizer/wiki) |
+| Supported cores, compatible SNAC controllers, video outputs and the three configuration methods | [Supported Cores and How to Configure Them](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them) |
+| Analogizer adapters, cable harnesses and bundles | [Analogizer online store](https://www.analogizer-fpga.com) |
+| Analogizer source, documentation and compatibility table | [github.com/RndMnkIII/Analogizer](https://github.com/RndMnkIII/Analogizer) |
+
+The wiki is the authoritative reference for the adapter itself. This page documents only what the BAZSET cores implement.
+
+## Supported cores
+
+<table>
+<tr>
+<th align="left">Core</th>
+<th align="left">Video clock</th>
+<th align="left">Visible pixels</th>
+<th align="left">Analogizer video source</th>
+<th align="left">Notes</th>
+</tr>
+<tr>
+<td><a href="Blood_Warrior/">Blood Warrior</a></td>
+<td>48 MHz</td>
+<td>320</td>
+<td>Native pixel enable, RGB, HS and VS. HBlank and VBlank are exported with the same two-clock delay as the existing DE path.</td>
+<td>Last recorded setup slack of the R16 release: 0.122 ns, so the rebuilt design needs a careful timing check. <code>SOURCE_SHA256.json</code> re-hashed.</td>
+</tr>
+<tr>
+<td><a href="B_Rap_Boys/">B.Rap Boys</a></td>
+<td>48 MHz</td>
+<td>320</td>
+<td>Same pattern as Blood Warrior (M15 runtime project).</td>
+<td>The distributed M15 preview already has negative minimum slack and is not timing-qualified. <code>M15_SOURCE_SHA256.json</code> re-hashed.</td>
+</tr>
+<tr>
+<td><a href="Chack_n_Pop/">Chack'n Pop</a></td>
+<td>48 MHz</td>
+<td>256</td>
+<td><code>chack_pocket_glue</code> exports the pixel enable, HS and VS, and splits the existing DE equation into HBlank and VBlank.</td>
+<td>Sync timing is the one the core source itself calls provisional. <code>cartridge_adapter</code> changed from −1 to 0.</td>
+</tr>
+<tr>
+<td><a href="Toki/">Toki</a></td>
+<td>60 MHz</td>
+<td>256</td>
+<td><code>emu.sv</code> exports the pixel enable, HBlank, VBlank and RGB from <code>toki_raster_counters</code>, with the native T544 syncs.</td>
+<td>Development source preview, no release ZIP. <code>cartridge_adapter</code> changed from the string <code>"0x80000000"</code> to integer 0.</td>
+</tr>
+<tr>
+<td><a href="Pack_n_Bang_Bang/">Pack 'n Bang Bang</a></td>
+<td>49.21875 MHz</td>
+<td>256</td>
+<td>New <code>rtl/packbang_analogizer_video.sv</code> observes the native pixel stream (fractional 4.9152 MHz enable, 320 × 256 total).</td>
+<td><strong>Provisional sync.</strong> The core defines no HS or VS, so the module places HS at h = 272–295 and VS at lines 244–246 inside the existing blanking. <code>SOURCE_LOCK.json</code> re-hashed.</td>
+</tr>
+</table>
+
+**Not included in this branch:** [Turtle Ship](Turtle_Ship/) (a jtframe core, left exactly as in `main`) and [Capcom CPS III](CPS3/) (out of scope).
+
+Every Analogizer core lists `"analogizer"` as its second platform id and uses the integer `0` for `core.framework.hardware.cartridge_adapter`, because the Analogizer needs cartridge-port power. This follows the [BAZSET release rules](AGENTS.md).
+
+## What you need
+
+1. An Analogizer adapter on the Pocket's cartridge port. See the [online store](https://www.analogizer-fpga.com) and the [wiki](https://github.com/RndMnkIII/Analogizer/wiki). A game cartridge cannot be used at the same time.
+2. An `analogizer.bin` configuration file made with **Pupdate**, placed on the SD card in `Assets/analogizer/common/`. The [wiki page on supported cores](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them) explains this and the other configuration methods.
+3. Your own lawful game ROMs, prepared with the core's ROM Builder as before. No game ROMs are distributed here.
+
+Without `analogizer.bin` the Analogizer configuration register stays at 0 and the core behaves as a normal Pocket core. There is no build macro: the support is always compiled in.
+
+## Video outputs and controllers
+
+The Analogizer RTL v1.4 in `common/analogizer/rtl/` implements these options. The wiki lists which of them a given adapter revision supports.
+
+| Setting in `analogizer.bin` | Values implemented |
+|---|---|
+| Video type | RGBS, RGsB, YPbPr, Y/C (NTSC and PAL), and scandoubler modes: none, scanlines 25 %, 50 %, 75 %, and HQ2x |
+| Pocket screen | Optional blanking of the Pocket display (only active-area pixels are zeroed; the APF video control words are preserved) |
+| SNAC controller | Disabled, DB15 (normal and fast), NES, SNES (and swapped), PC Engine 2-button, 6-button and multitap, PlayStation (125 kHz and 250 kHz, digital and analog) |
+| Controller assignment | SNAC P1 → P1, SNAC P1 → P2, SNAC P1 and P2, swapped |
+
+PS/2 keyboard and mouse support in the Analogizer RTL is not connected by the BAZSET wrapper; only gamepad words are mixed. Analog sticks map to the D-pad.
+
+## Shared layer: `common/analogizer/`
+
+| File | Purpose |
+|---|---|
+| `bazset_analogizer.sv` | Wrapper instantiated once in each `core_top`. Answers the Analogizer configuration data slot, exposes the `0xF7` bridge read window, merges SNAC pads into `cont1_key` and `cont2_key`, and drives the cartridge port. |
+| `rtl/` | Analogizer RTL v1.4 (`openFPGA_Pocket_Analogizer` and its video and SNAC modules) by RndMnkIII, with the upstream component notices in each file. |
+| `analogizer.qip` | Adds the wrapper and RTL to a Quartus project (one `QIP_FILE` line per core). |
+| `analogizer.sdc` | False paths for the Analogizer clock-domain synchronisers. The BAZSET SDC files only cut the APF clocks. |
+
+How the wrapper behaves:
+
+- **Configuration slot.** `analogizer.bin` loads through data slot 10 at address `0xF7000000` (parameters `0x1000000`). The wrapper acknowledges that slot itself and hides it from each core's own loader. No core uses slot 10, and the loaders reject any other slot.
+- **Controller type.** When the Pocket reports no controller type, the wrapper reports a gamepad (type 2) so the SNAC pads are seen.
+- **Y/C constants.** They are computed per core clock as `round(f_sc · 2^40 / f_clk)`, with the burst window scaled from the 48 MHz reference.
+- **One edit to the upstream RTL.** `openFPGA_Pocket_Analogizer.v` uses the generic MiSTer-style HS/VS and HBlank/VBlank sampling, because the copy written for the Xain'd Sleena core samples on every pixel.
+
+## Changes made to each core
+
+Date of all changes below: **2026-12-10**, by Javier (RndMnkIII). This list, together with the one-line notice at the top of each changed source file, is the modification record that the licenses of these cores ask for (GNU GPL §2(a) in the version 2 license texts, §5(a) in version 3). Files whose format has no comments (JSON, hash manifests) are recorded here only.
+
+| Core | Changed file | Change |
+|---|---|---|
+| Blood Warrior | `source/core/core_top.sv` | Instantiates `bazset_analogizer`. |
+| | `source/core/bloodwar_pocket_game.sv`, `bloodwar_pocket_native_boot.sv` | Export HBlank and VBlank for the Analogizer video path. |
+| | `source/bloodwar_pocket.qsf` | Adds `common/analogizer/analogizer.qip`. |
+| | `source/sources.f` | Adds the `common/analogizer` source files to the simulation and lint list. |
+| | `package_local.py` | Asserts `cartridge_adapter == 0`. |
+| | `metadata/Cores/bazset.BloodWarrior/core.json`, `data.json` | Analogizer platform id, `cartridge_adapter` 0, config data slot. |
+| | `SOURCE_SHA256.json` | Hashes updated. |
+| B.Rap Boys | `source/Brap_Boys_Pocket_P001/fpga_m15_runtime/core/core_top.sv` | Instantiates `bazset_analogizer`. |
+| | `source/Brap_Boys_Pocket_P001/rtl/brap_pocket_game.sv`, `verification/m14_rtl/brap_pocket_native.sv` | Export HBlank and VBlank for the Analogizer video path. |
+| | `source/Brap_Boys_Pocket_P001/fpga_m15_runtime/brap_pocket.qsf` | Adds `analogizer.qip`. |
+| | `metadata/Cores/bazset.BRapBoys/core.json`, `data.json` | Analogizer platform id, `cartridge_adapter` 0, config data slot. |
+| | `M15_SOURCE_SHA256.json` | Hashes updated. |
+| Chack'n Pop | `apf/src/fpga/core/core_top.v` | Instantiates `bazset_analogizer`. |
+| | `apf/src/fpga/core/chack_pocket_glue.sv` | Exports native video timing and RGB for the Analogizer video path. |
+| | `apf/src/fpga/ap_core.qsf` | Adds `analogizer.qip`. |
+| | `apf/core.json`, `apf/data.json` | Analogizer platform id, `cartridge_adapter` −1 → 0, config data slot. |
+| Toki | `apf/src/fpga/core/core_top.v` | Instantiates `bazset_analogizer`. |
+| | `apf/src/fpga/core/toki_pocket_io.sv`, `game/hardware/T1357_FAST_ROM_RESTART_SAFE/emu.sv` | Export native video timing and RGB for the Analogizer video path. |
+| | `apf/src/fpga/ap_core.qsf` | Adds `analogizer.qip`; SignalTap disabled. |
+| | `apf/core.json`, `apf/data.json` | Analogizer platform id, `cartridge_adapter` `"0x80000000"` → 0, config data slot. |
+| Pack 'n Bang Bang | `source/core/core_top.sv` | Instantiates `bazset_analogizer`. |
+| | `source/rtl/packbang_pocket_system.sv` | Exports video signals to the new module. |
+| | `source/rtl/packbang_analogizer_video.sv` | **New file.** Derives CE, HS, VS, HBlank and VBlank from the native pixel stream. |
+| | `source/ap_core.qsf` | Adds `analogizer.qip` and the new module; SignalTap disabled and the `stp1.stp` references removed (that file is not in the repository). |
+| | `source/apf_source_files.f` | Adds the new module and the `common/analogizer` source files to the file list. |
+| | `tools/package_pocket.py` | Asserts `cartridge_adapter == 0`. |
+| | `source/metadata/core.json`, `data.json` | Analogizer platform id, `cartridge_adapter` 0, config data slot. |
+| | `source/SOURCE_LOCK.json` | Hashes updated. |
+| All cores | `common/analogizer/` | **New directory.** Shared wrapper, constraints and Analogizer RTL. |
+
+SignalTap was switched off in the Quartus projects of Toki and Pack 'n Bang Bang (it was on in both); it is a build setting, not a logic change. Compiled bitstreams, ROM builders and release ZIPs were not changed.
+
+## Adding or changing core code
+
+These are the rules the original author documents in this repository ([AGENTS.md](AGENTS.md), each core's `BUILD.md` and `LICENSE`). Follow them for any change to a core, Analogizer-related or not.
+
+1. **Keep the structure and every notice.** Keep the existing directory layout and all upstream license notices, provenance files and `NOTICE.txt` content. Do not remove or rewrite another author's header.
+2. **Mark every change.** The core licenses require that modified files carry a prominent notice that you changed them and the date. Put one comment line at the top of the file, like the ones already in the Analogizer changes, and add the change to the table above for files that cannot hold comments:
+
+   ```systemverilog
+   // Modified 2026-12-10 by Javier (RndMnkIII): <what changed>. See Analogizer.md.
+   ```
+
+3. **Update the source identity records and re-verify.** Re-hash the changed files in the core's manifest, then run its check:
+
+   | Core | Record | Check |
+   |---|---|---|
+   | Blood Warrior | `SOURCE_SHA256.json` | `python verify_sources.py` in `Blood_Warrior/` |
+   | B.Rap Boys | `M15_SOURCE_SHA256.json` | `python verify_local_inputs.py` in `B_Rap_Boys/` |
+   | Pack 'n Bang Bang | `source/SOURCE_LOCK.json` | Compare each listed SHA-256 with the file |
+   | Chack'n Pop, Toki | None | Follow the core's README |
+
+   The hash manifests of Blood Warrior and B.Rap Boys describe the frozen release source, so a legitimate change must be re-hashed, not worked around.
+4. **Build with Quartus Prime Lite 17.0.x** for the 5CEBA4F23C8 and follow the core's `BUILD.md` or README. Check the Map, Fit, STA and Assembly reports. Blood Warrior requires non-negative timing in all corners before assembly. A local build needs its own timing check: only a distributed release is bound to the Quartus receipt it shipped with, and a fresh compile can give a different placement.
+5. **Package.** Compress the RBF, reverse the bit order of every byte to make `bitstream.rbf_r`, and build the ZIP with the core's packaging script (it expects `cartridge_adapter` 0 for the Analogizer cores). Keep the SD-card layout at the ZIP root.
+6. **Validate the exact ZIP** before using or sharing it:
+
+   ```sh
+   npx --yes openfpga-validator@0.7.0 check path/to/Core_Pocket.zip
+   ```
+
+   Require exit code 0, review warnings, and never report a pass that was not actually run. Do not publish unvalidated builds.
+7. **Test on hardware** when possible. A schema pass does not prove correct gameplay or video timing.
+8. **Documentation-only changes** must not alter the core, ROM builder, source or ZIP. No game ROMs may be added to the repository. Submission to the openFPGA Library is done only on the repository maintainer's request.
+
+## Licenses and provenance
+
+- Each core keeps its own license files and notices. Nothing in this branch changes them. The Blood Warrior, B.Rap Boys and Chack'n Pop folders carry a GNU GPL version 2 license text, Pack 'n Bang Bang carries version 3, and individual source files carry their own SPDX identifiers. Toki has no top-level license file for the BAZSET code; its upstream component licenses and provenance notes (for example the `PROVENANCE.md` files under `game/vendor/`) apply.
+- `common/analogizer/bazset_analogizer.sv` and `analogizer.qip` are marked `GPL-3.0-or-later`.
+- The Analogizer RTL in `common/analogizer/rtl/` is by RndMnkIII and incorporates components from other authors (for example MiSTer scandoubler, HQ2x and Y/C modules, whose GPL notices remain in their files). Their notices are retained unchanged.
+- The Analogizer adapter and its repository are published at [github.com/RndMnkIII/Analogizer](https://github.com/RndMnkIII/Analogizer).
+
+## Verification performed on this branch
+
+- Verilator elaboration of every modified `core_top` with vendor IP stubbed. The only errors left are the known upstream `BLKANDNBLK` constructs in the Analogizer SNAC module and in `fx68k`, which Quartus accepts.
+- `python verify_sources.py` (Blood Warrior), `python verify_local_inputs.py` (B.Rap Boys) and the Pack 'n Bang Bang `SOURCE_LOCK.json` comparison pass after the notices were added.
+- `openfpga-validator@0.7.0` exited 0 on test ZIPs for Blood Warrior, B.Rap Boys, Chack'n Pop and Pack 'n Bang Bang. Each test ZIP is the published release ZIP with only `core.json` and `data.json` replaced, so this checks metadata only and is not a release validation. Toki has no release ZIP in the repository.
+
+**Not done:** Quartus build, fit and timing for every core, and hardware tests of every video mode and SNAC type, especially the provisional Pack 'n Bang Bang and Chack'n Pop sync.
+
+---
+
+<div align="center">
+
+## Follow BAZSET
+
+Follow for new arcade cores, betas, development updates and community discussions.
+
+[![Patreon](https://img.shields.io/badge/FOLLOW-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset)
+[![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
+
+**Happy Gaming!**
+
+</div>

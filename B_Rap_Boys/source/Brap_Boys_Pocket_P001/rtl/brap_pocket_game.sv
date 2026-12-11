@@ -1,3 +1,4 @@
+// Modified 2026-12-10 by Javier (RndMnkIII): Exports blanking signals to the Analogizer video path. Analogizer support only; core logic unchanged. See Analogizer.md.
 // SPDX-License-Identifier: GPL-3.0-or-later
 // Derived from existing B.Rap Boys donor, copyright (C) 2026 alphanu1.
 // BAZSET P001 platform-neutral interface; no MiSTer shell or video overlays.

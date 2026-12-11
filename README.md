@@ -11,11 +11,12 @@
 ![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge)
 ![Projects](https://img.shields.io/badge/PROJECTS-7-eab308?style=for-the-badge)
 ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
+[![Analogizer](https://img.shields.io/badge/ANALOGIZER-Source_integration-d97706?style=for-the-badge)](Analogizer.md)
 
 [![Patreon](https://img.shields.io/badge/FOLLOW-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset)
 [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
 
-[🕹️ Browse the arcade](#-browse-the-arcade) · [🧪 Development lab](#-development-lab) · [📥 Getting started](#-getting-started) · [⚙️ Developer information](#-developer-information)
+[🕹️ Browse the arcade](#-browse-the-arcade) · [🧪 Development lab](#-development-lab) · [🎛️ Analogizer](#-analogizer-support) · [📥 Getting started](#-getting-started) · [⚙️ Developer information](#-developer-information)
 
 </div>
 
@@ -117,6 +118,24 @@ Six legendary fighters, one ambitious FPGA project.<br><br>
 
 ---
 
+## 🎛️ Analogizer support
+
+Five cores in this collection can drive the [Analogizer](https://github.com/RndMnkIII/Analogizer) adapter on the Pocket's cartridge port for analog video (RGBS, RGsB, YPbPr, Y/C and scandoubler modes) and original SNAC controllers. The game logic of every core is unchanged.
+
+| Core | Analogizer support |
+|---|---|
+| [Blood Warrior](Blood_Warrior/) | Source integration |
+| [B.Rap Boys](B_Rap_Boys/) | Source integration |
+| [Chack'n Pop](Chack_n_Pop/) | Source integration |
+| [Pack 'n Bang Bang](Pack_n_Bang_Bang/) | Source integration, provisional sync |
+| [Toki](Toki/) | Source integration (development preview) |
+
+**Status:** source integration only. These changes have not yet been rebuilt in Quartus, timed or tested on hardware, and the downloadable ZIPs are still the previous builds. [Turtle Ship](Turtle_Ship/) and [Capcom CPS III](CPS3/) are not included.
+
+Read [Analogizer.md](Analogizer.md) for per-core details, the `analogizer.bin` setup, the list of changed files and how to change core code. See also the [Analogizer wiki](https://github.com/RndMnkIII/Analogizer/wiki), its [supported cores and configuration page](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them) and the [Analogizer online store](https://www.analogizer-fpga.com).
+
+---
+
 ## 📥 Getting started
 
 - Choose a game and read its current release status.
@@ -133,6 +152,8 @@ Established core folders contain FPGA source, project configuration, required de
 Release maintainers: follow the [BAZSET openFPGA release and library submission rules](AGENTS.md) before packaging or submitting a core, including the [documentation standard](AGENTS.md#4-arcade-collection-documentation-standard).
 
 Individual upstream licenses and notices apply to their respective components. See each core's documentation.
+
+Changes that add Analogizer support are recorded file by file, with dates, in [Analogizer.md](Analogizer.md), which also describes how to change core code, update the source hash manifests and validate a package.
 
 [![Browse files and source](https://img.shields.io/badge/BROWSE-Repository_files-395f9f?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/tree/main)
 

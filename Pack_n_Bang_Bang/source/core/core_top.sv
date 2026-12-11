@@ -1,3 +1,4 @@
+// Modified 2026-12-10 by Javier (RndMnkIII): Instantiates bazset_analogizer (cartridge port, SNAC pads, analogizer.bin slot). Analogizer support only; core logic unchanged. See Analogizer.md.
 //
 // User core top-level
 //

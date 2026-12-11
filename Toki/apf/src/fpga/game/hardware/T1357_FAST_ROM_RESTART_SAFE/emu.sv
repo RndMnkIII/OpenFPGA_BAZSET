@@ -1,3 +1,4 @@
+// Modified 2026-12-10 by Javier (RndMnkIII): Exports video signals for the Analogizer video path. Analogizer support only; core logic unchanged. See Analogizer.md.
 `default_nettype wire
 // BAZSET Toki original TAD World ÃƒÆ’Ã‚Â¯Ãƒâ€šÃ‚Â¿Ãƒâ€šÃ‚Â½ T182 PRIVATE MiSTer hardware boot fixture.
 // NOT A PLAYABLE GAME OR PUBLIC RELEASE. Diagnostic color only, no game RGB.
