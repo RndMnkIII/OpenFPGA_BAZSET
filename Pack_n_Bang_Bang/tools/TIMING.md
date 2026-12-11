@@ -7,9 +7,23 @@ It was written for the first Analogizer build (Quartus Prime Lite 17.1.0), which
 ## Before you start
 
 1. Compile the project completely (**Processing → Start Compilation**), so that `Pack_n_Bang_Bang/source/db/` and `output_files/` exist. Use the same Quartus version as for the build you want to analyse.
-2. Quartus must be able to run `quartus_sta`. In Windows the Quartus install folder has to be on `PATH`, or call it with its full path (for 17.1 Lite normally `C:\intelFPGA_lite\17.1\quartus\bin64\quartus_sta.exe`).
 
 ## Run it
+
+### From the Quartus GUI (no command prompt)
+
+1. With `ap_core.qpf` open and the compile finished, choose **Tools → Timing Analyzer**. That window has its own Tcl console (the **Console** pane).
+2. In that console type, with forward slashes (the path is the one of your checkout):
+
+```
+source C:/githubrepos/OpenFPGA_BAZSET/Pack_n_Bang_Bang/tools/report_failing_paths.tcl
+```
+
+3. Wait for the final line `Done. Zip and send this folder: ...`. It gives the full path of `timing_dump/`, which is created in the console's current directory.
+
+The script drops the timing netlist that the window may have created, so recreate it from the Tasks pane if you want to keep browsing timing there.
+
+### From a command line
 
 Open a terminal **in `Pack_n_Bang_Bang/source`** (the folder with `ap_core.qpf`) and run:
 
@@ -17,7 +31,9 @@ Open a terminal **in `Pack_n_Bang_Bang/source`** (the folder with `ap_core.qpf`)
 quartus_sta -t ../tools/report_failing_paths.tcl
 ```
 
-An optional argument selects another revision name (the default is `ap_core`). It takes one to two minutes. It prints `Done.` at the end.
+If `quartus_sta` is not on the `PATH`, use its full path (for 17.1 Lite normally `C:\intelFPGA_lite\17.1\quartus\bin64\quartus_sta.exe`). An optional argument selects another revision name (the default is `ap_core`).
+
+Either way it takes one to two minutes and does not change the project.
 
 ## What it writes
 
@@ -50,4 +66,4 @@ Zip the whole `timing_dump/` folder (a few hundred kilobytes) and share it. **Do
 
 ## Limits
 
-The script has not been run against a Quartus install by its author. The clock names are the ones printed in the first report (`clk_74a` and `ic|clocks|game_pll|general[1].gpll~PLL_OUTPUT_COUNTER|divclk`). If the core's PLL hierarchy changes, edit `N74` and `NSYS` at the top of the script; if a clock is not found it stops with an error message that says so.
+The command-line route produced the complete set of files on the first Pack 'n Bang Bang compile (Quartus 17.1.0). The GUI route has not been confirmed by the author. The clock names are the ones printed in the first report (`clk_74a` and `ic|clocks|game_pll|general[1].gpll~PLL_OUTPUT_COUNTER|divclk`). If the core's PLL hierarchy changes, edit `N74` and `NSYS` at the top of the script; if a clock is not found it stops with an error message that says so.

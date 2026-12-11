@@ -5,19 +5,30 @@
 # Analogizer timing work on Pack 'n Bang Bang. See TIMING.md in this folder.
 #
 # Run it from the folder that holds ap_core.qpf and the db/ folder of the finished
-# compile (Pack_n_Bang_Bang/source):
+# compile (Pack_n_Bang_Bang/source), either from a command line:
 #
 #     quartus_sta -t ../tools/report_failing_paths.tcl            (revision ap_core)
 #     quartus_sta -t ../tools/report_failing_paths.tcl my_rev     (another revision)
 #
-# Output goes to ./timing_dump/ . The project is opened and never saved.
+# or from the Console of the Timing Analyzer window inside the Quartus GUI, where the
+# project is already open:
+#
+#     source C:/path/to/Pack_n_Bang_Bang/tools/report_failing_paths.tcl
+#
+# Output goes to ./timing_dump/ (relative to the current Tcl directory; the final
+# message prints the full path). The project is never saved.
 
 set rev ap_core
 if {[info exists quartus(args)] && [llength $quartus(args)] > 0} {
     set rev [lindex $quartus(args) 0]
 }
 
-project_open $rev -revision $rev
+# Inside the GUI the project is already open; only open it when running standalone.
+set opened_here 0
+if {![is_project_open]} {
+    project_open $rev -revision $rev
+    set opened_here 1
+}
 file mkdir timing_dump
 
 # Clock names as printed in ap_core.sta.rpt for this core.
@@ -26,6 +37,8 @@ set NSYS {ic|clocks|game_pll|general[1].gpll~PLL_OUTPUT_COUNTER|divclk}
 
 proc dump {tag model} {
     global N74 NSYS
+    # A netlist created earlier in the GUI session may exist; drop it first.
+    catch {delete_timing_netlist}
     create_timing_netlist -model $model
     read_sdc
     update_timing_netlist
@@ -66,5 +79,7 @@ proc dump {tag model} {
 dump slow85 slow
 dump fast0  fast
 
-project_close
-puts "Done. Zip and send the ./timing_dump/ folder."
+if {$opened_here} {
+    project_close
+}
+puts "Done. Zip and send this folder: [file normalize timing_dump]"

@@ -21,10 +21,14 @@
 // Video input: the core's native raster in its own system clock domain
 // (clk_vid with a one-cycle pixel enable). No game timing is altered.
 //
-// Clock-domain crossings (clk_74a <-> clk_vid) only go through synch_3
+// Clock-domain crossings (clk_74a <-> clk_vid) only go through bazset_sync
 // stages (including the reset and PLL-lock inputs, with no asynchronous
 // clear); analogizer.sdc cuts the timing to their first stage, because the
 // BAZSET constraints time clk_74a and the game PLL clocks as related.
+// bazset_sync is the APF synch_3 with Auto Shift Register Replacement turned
+// off: with synch_3, Quartus 17.1 moved the first stage of several of these
+// synchronizers into M10K shift-register RAM (altshift_taps), where the
+// register names that analogizer.sdc cuts no longer exist.
 //
 `default_nettype none
 
@@ -103,13 +107,13 @@ module bazset_analogizer #(
 //
 // Both inputs are asynchronous to clk_vid (pll_locked is derived from the
 // clk_74a power-on counter and the PLL lock flags), so each goes through a
-// synch_3 and rst_apf is a plain synchronous register. An asynchronous clear
+// bazset_sync and rst_apf is a plain synchronous register. An asynchronous clear
 // here would add a recovery/removal check between clk_74a and the game clock
 // that the core constraints do not cut.
 // ---------------------------------------------------------------------------
 wire reset_n_vid, pll_locked_vid;
-synch_3 rst_s (.i(reset_n),    .o(reset_n_vid),    .clk(clk_vid), .rise(), .fall());
-synch_3 lock_s(.i(pll_locked), .o(pll_locked_vid), .clk(clk_vid), .rise(), .fall());
+bazset_sync rst_s (.i(reset_n),    .o(reset_n_vid),    .clk(clk_vid), .rise(), .fall());
+bazset_sync lock_s(.i(pll_locked), .o(pll_locked_vid), .clk(clk_vid), .rise(), .fall());
 
 reg rst_apf = 1'b1;
 always @(posedge clk_vid) rst_apf <= ~reset_n_vid | ~pll_locked_vid;
@@ -241,11 +245,11 @@ wire [4:0]  cont_type_74;
 wire [3:0]  cont_assign_74;
 wire        ana_ena_74;
 
-synch_3 #(.WIDTH(16)) p1b_s (.i(p1_btn), .o(p1_btn_74), .clk(clk_74a), .rise(), .fall());
-synch_3 #(.WIDTH(16)) p2b_s (.i(p2_btn), .o(p2_btn_74), .clk(clk_74a), .rise(), .fall());
-synch_3 #(.WIDTH(32)) p1j_s (.i(p1_joy), .o(p1_joy_74), .clk(clk_74a), .rise(), .fall());
-synch_3 #(.WIDTH(32)) p2j_s (.i(p2_joy), .o(p2_joy_74), .clk(clk_74a), .rise(), .fall());
-synch_3 #(.WIDTH(10)) cfg_s (.i({analogizer_ena, snac_cont_assignment, snac_game_cont_type}),
+bazset_sync #(.WIDTH(16)) p1b_s (.i(p1_btn), .o(p1_btn_74), .clk(clk_74a), .rise(), .fall());
+bazset_sync #(.WIDTH(16)) p2b_s (.i(p2_btn), .o(p2_btn_74), .clk(clk_74a), .rise(), .fall());
+bazset_sync #(.WIDTH(32)) p1j_s (.i(p1_joy), .o(p1_joy_74), .clk(clk_74a), .rise(), .fall());
+bazset_sync #(.WIDTH(32)) p2j_s (.i(p2_joy), .o(p2_joy_74), .clk(clk_74a), .rise(), .fall());
+bazset_sync #(.WIDTH(10)) cfg_s (.i({analogizer_ena, snac_cont_assignment, snac_game_cont_type}),
                              .o({ana_ena_74, cont_assign_74, cont_type_74}), .clk(clk_74a), .rise(), .fall());
 
 wire snac_is_analog = (cont_type_74 == 5'h12) || (cont_type_74 == 5'h13);
@@ -302,3 +306,33 @@ end
 endmodule
 
 `default_nettype wire
+
+// ---------------------------------------------------------------------------
+// bazset_sync - 3-stage synchronizer, same ports and behavior as the APF
+// synch_3 (i -> stage_1 -> stage_2 -> o -> stage_3).
+// Auto Shift Register Replacement is turned off for this entity so that
+// stage_1/stage_2/stage_3 stay ordinary registers. Without it Quartus 17.1
+// merged chains of this kind into altshift_taps RAM blocks (first stage inside
+// an M10K input register), which hid the first stage from the constraints in
+// analogizer.sdc and left clk_74a <-> game-clock paths unconstrained.
+// ---------------------------------------------------------------------------
+(* altera_attribute = "-name AUTO_SHIFT_REGISTER_RECOGNITION OFF" *)
+module bazset_sync #(parameter WIDTH = 1) (
+    input  wire [WIDTH-1:0] i,
+    output reg  [WIDTH-1:0] o,
+    input  wire             clk,
+    output wire             rise,
+    output wire             fall
+);
+
+reg [WIDTH-1:0] stage_1;
+reg [WIDTH-1:0] stage_2;
+reg [WIDTH-1:0] stage_3;
+
+assign rise = (WIDTH == 1) ? (o & ~stage_3) : 1'b0;
+assign fall = (WIDTH == 1) ? (~o & stage_3) : 1'b0;
+
+always @(posedge clk)
+    {stage_3, o, stage_2, stage_1} <= {o, stage_2, stage_1, i};
+
+endmodule

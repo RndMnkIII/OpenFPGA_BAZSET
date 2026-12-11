@@ -110,10 +110,10 @@ PS/2 keyboard and mouse support in the Analogizer RTL is not connected by the BA
 
 | File | Purpose |
 |---|---|
-| `bazset_analogizer.sv` | Wrapper instantiated once in each `core_top`. Answers the Analogizer configuration data slot, exposes the `0xF7` bridge read window, merges SNAC pads into `cont1_key` and `cont2_key`, and drives the cartridge port. |
+| `bazset_analogizer.sv` | Wrapper instantiated once in each `core_top`. Answers the Analogizer configuration data slot, exposes the `0xF7` bridge read window, merges SNAC pads into `cont1_key` and `cont2_key`, and drives the cartridge port. It also defines `bazset_sync`, the 3-stage synchroniser used for every clock-domain crossing in the layer. |
 | `rtl/` | Analogizer RTL v1.4 (`openFPGA_Pocket_Analogizer` and its video and SNAC modules) by RndMnkIII, with the upstream component notices in each file. |
 | `analogizer.qip` | Adds the wrapper and RTL to a Quartus project (one `QIP_FILE` line per core). |
-| `analogizer.sdc` | False paths for the Analogizer clock-domain synchronisers. The BAZSET SDC files only cut the APF clocks. |
+| `analogizer.sdc` | False paths for the Analogizer clock-domain synchronisers (`bazset_sync` first stages). The BAZSET SDC files only cut the APF clocks. |
 
 How the wrapper behaves:
 
@@ -157,7 +157,7 @@ Date of all changes below: **2026-12-10**, by Javier (RndMnkIII). This list, tog
 | | `source/metadata/core.json`, `data.json` | Analogizer platform id, `cartridge_adapter` 0, config data slot. |
 | | `source/SOURCE_LOCK.json` | Hashes updated. |
 | | `tools/report_failing_paths.tcl`, `tools/TIMING.md` | **New.** Diagnostic script that dumps the failing timing paths of a finished compile, and how to run it. Not part of the core or the release ZIP. |
-| All cores | `common/analogizer/` | **New directory.** Shared wrapper, constraints and Analogizer RTL. On 2026-12-11 `bazset_analogizer.sv` was revised: the reset (`rst_apf`) no longer uses an asynchronous clear from `pll_locked`; both reset inputs go through `synch_3` (see [Quartus results](#quartus-results)). The three source manifests that list this file were re-hashed. |
+| All cores | `common/analogizer/` | **New directory.** Shared wrapper, constraints and Analogizer RTL. Revised on 2026-12-11 after the first Pack 'n Bang Bang timing report (see [Quartus results](#quartus-results)): (1) `bazset_analogizer.sv` defines `bazset_sync`, the APF `synch_3` with `AUTO_SHIFT_REGISTER_RECOGNITION OFF`, and uses it for all its crossings; `openFPGA_Pocket_Analogizer.v` uses it for the configuration synchroniser; (2) `rst_apf` no longer has an asynchronous clear from `pll_locked`, and both reset inputs go through `bazset_sync`; (3) `analogizer.sdc` and `analogizer.qip` follow the rename, so the layer no longer needs `synch_3` from the core. The three source manifests that list these files were re-hashed. |
 
 SignalTap was switched off in the Quartus projects of Toki and Pack 'n Bang Bang (it was on in both); it is a build setting, not a logic change. Compiled bitstreams, ROM builders and release ZIPs were not changed.
 
@@ -211,7 +211,17 @@ These are the rules the original author documents in this repository ([AGENTS.md
 
 ## Quartus results
 
-**Pack 'n Bang Bang, first compile, 2026-12-11** (Quartus Prime Lite 17.1.0 Build 590, which differs from the 17.0.x the core documents). Analysis and synthesis, fitting and assembly succeeded; 8,863 of 18,480 ALMs (48 %), 288 of 308 RAM blocks (94 %), pins 224 of 224. Timing was **not** met in the slow-corner analysis: setup slack −10.363 ns on `clk_74a`, −3.543 ns on the 49.22 MHz game clock, and recovery slack −4.484 ns (a single endpoint). The single recovery endpoint is most likely the wrapper's old asynchronous reset (`rst_apf`), which was changed on 2026-12-11 but has not been recompiled. The setup and hold violations are not yet attributed to specific paths: the exported timing report contains only summaries. To see the failing paths, run [`Pack_n_Bang_Bang/tools/report_failing_paths.tcl`](Pack_n_Bang_Bang/tools/TIMING.md) after a compile. The Quartus report files themselves were not added to the repository.
+**Pack 'n Bang Bang, first compile, 2026-12-11** (Quartus Prime Lite 17.1.0 Build 590, which differs from the 17.0.x the core documents). Analysis and synthesis, fitting and assembly succeeded; 8,863 of 18,480 ALMs (48 %), 288 of 308 RAM blocks (94 %), pins 224 of 224. Timing was **not** met in the slow-corner analysis: setup slack −10.363 ns on `clk_74a` (TNS −692), −3.543 ns on the 49.22 MHz game clock (TNS −105), hold −0.172 ns (fast 0 °C model) and recovery −4.484 ns (one endpoint).
+
+The path report (`report_failing_paths.tcl`, see [`Pack_n_Bang_Bang/tools/TIMING.md`](Pack_n_Bang_Bang/tools/TIMING.md)) showed that every failing path belongs to the Analogizer layer, none to the core:
+
+| Violation | Path | Cause |
+|---|---|---|
+| Setup into `clk_74a` (all of the TNS) and the hold failure | `snac_game_cont_type[*]` (game clock) to `synch_3:cfg_s` | Quartus 17.1 turned the first stage of this synchroniser into M10K shift-register RAM (`altshift_taps`). The register names that `analogizer.sdc` cuts no longer exist, so the crossing was left timed against a 0.04 ns clock relationship. |
+| Setup into the game clock (all of the TNS) | `analogizer_config[*]`, `i_busyr`, bridge `reset_n` (`clk_74a`) to the `scanlines_analogizer` shift-register RAM | The first stages of `analogizer_sync` and of the reset synchroniser were merged into the same kind of RAM, with the same result. |
+| Recovery | `por[2]` to `rst_apf` | The wrapper's asynchronous clear of `rst_apf` from `pll_locked`. |
+
+A RAM input register as first stage is also not a proper synchroniser, so this was a hardware risk as well as a timing report problem. The fixes are the three revisions listed in the change log for `common/analogizer/`. They are checked only by Verilator lint and by the source manifests; **the core has not been recompiled since**, so timing is still unconfirmed. The Quartus report files themselves were not added to the repository.
 
 ---
 

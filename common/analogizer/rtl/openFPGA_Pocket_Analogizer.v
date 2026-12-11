@@ -1,4 +1,4 @@
-// Modified 2026-12-10 by Javier (RndMnkIII): Generic HS/VS/blanking sampling restored for the multi-core wrapper. Analogizer support only; core logic unchanged. See Analogizer.md.
+// Modified 2026-12-10 and 2026-12-11 by Javier (RndMnkIII): Generic HS/VS/blanking sampling restored for the multi-core wrapper; the configuration synchronizer uses bazset_sync (no shift-register RAM inference). Analogizer support only; core logic unchanged. See Analogizer.md.
 //This module encapsulates all Analogizer adapter signals
 // Original work by @RndMnkIII. With code modules from @MikeSimonson, @Mist-Project, @RandyS, @jotego, Scott Larson,  @tomasz and others.
 // Releases: 
@@ -163,7 +163,7 @@ module openFPGA_Pocket_Analogizer #(parameter MASTER_CLK_FREQ=50_000_000, parame
 	wire [31:0] analogizer_config_s;
 	reg  [31:0] config_mem [16]; //configuration memory
 	
-	synch_3 #(.WIDTH(32)) analogizer_sync({i_busyr,analogizer_config[30:0]}, analogizer_config_s, i_clk);
+	bazset_sync #(.WIDTH(32)) analogizer_sync({i_busyr,analogizer_config[30:0]}, analogizer_config_s, i_clk);
 
 	wire [31:0] memory_out;
 	reg [3:0] word_cnt;
