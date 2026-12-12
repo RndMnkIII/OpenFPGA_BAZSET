@@ -4,11 +4,11 @@
 
 # OpenFPGA COLLECTION
 
-**[Explore the BAZSET arcade](https://bazset.github.io/OpenFPGA_BAZSET/)** &nbsp;·&nbsp; [Browse 24 releases](#-browse-the-arcade) &nbsp;·&nbsp; [Development lab](#-development-lab) &nbsp;·&nbsp; [First install](#-getting-started)
+**[Explore the BAZSET arcade](https://bazset.github.io/OpenFPGA_BAZSET/)** &nbsp;·&nbsp; [Browse 25 releases](#-browse-the-arcade) &nbsp;·&nbsp; [Development lab](#-development-lab) &nbsp;·&nbsp; [First install](#-getting-started)
 
 Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee for the game's story, controls and setup guide, or [search the full collection](https://bazset.github.io/OpenFPGA_BAZSET/).
 
-![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge) ![Projects](https://img.shields.io/badge/PROJECTS-29-eab308?style=for-the-badge) ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
+![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge) ![Projects](https://img.shields.io/badge/PROJECTS-31-eab308?style=for-the-badge) ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
 
 [![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK) [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
 
@@ -32,7 +32,7 @@ Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee f
 
 [Compatibility dashboard](docs/COMPATIBILITY.md) · [What's new](docs/WHATS_NEW.md) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
-**25 public releases · 4 development / experimental projects · 29 total**
+**25 public releases · 6 development / experimental projects · 31 total**
 
 [![Visit the arcade website](https://img.shields.io/badge/VISIT-BAZSET_ARCADE-f5bc2b?style=for-the-badge)](https://bazset.github.io/OpenFPGA_BAZSET/)
 
@@ -314,6 +314,10 @@ Enter a magical world in Data East’s fantasy gun game.<br><br>
 <a href="Gals_Panic_II/">Game page and known issues</a> · <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip">Experimental ZIP</a><br><br>
 <a href="Gals_Panic_II/#preview-issues">Known issues</a> · <a href="Gals_Panic_II/#play-controls">Controls</a> · <a href="docs/assets/gals-panic-ii-flyer.webp">Original art</a>
 </td>
+<td align="center" valign="top" width="50%"><a href="Kyugo_Arcade_Collection/"><img src="docs/assets/arcade/kyugo/marquee-color.png" alt="Kyugo Arcade Collection marquee" width="480"></a><br><h3><a href="Kyugo_Arcade_Collection/">Kyugo Arcade Collection</a></h3><strong>Kyugo / Orca - 1984-1987</strong><br><em>Awaiting permission from RodimusFVC</em><br><br><a href="https://github.com/bazset/Kyugo_Arcade_Collection_Pocket">Project page</a> &middot; <a href="https://github.com/MiSTer-devel/Arcade-Kyugo_MiSTer/issues/4">Permission request</a></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%"><a href="Qix/"><img src="docs/assets/arcade/qix/marquee-color.jpg" alt="Qix marquee" width="480"></a><br><h3><a href="Qix/">Qix</a></h3><strong>Taito - 1981</strong><br><em>Awaiting permission from RodimusFVC</em><br><br><a href="https://github.com/bazset/Qix_Pocket">Project page</a> &middot; <a href="https://github.com/MiSTer-devel/Arcade-Qix_MiSTer/issues/5">Permission request</a></td>
 <td align="center" valign="top" width="50%">
 <a href="Space_Gun/"><img src="docs/assets/readme/spacegun.jpg" alt="Space Gun arcade marquee" width="480"></a><br>
 <h3><a href="Space_Gun/">Space Gun</a></h3>

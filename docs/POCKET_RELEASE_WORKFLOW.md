@@ -17,3 +17,6 @@ For engineering, continue to apply Golden Rule 50 and the project-specific testi
 
 ## Owner reaffirmation (2026-12-12)
 Every release and update must mirror the existing BAZSET illustrated game README, main catalogue and public website cards, and update What's New, compatibility and ROM Builder guide together. Every ROM-free ZIP must include the tested standalone native Windows GUI ROM Builder EXE and START_HERE; scripts alone do not qualify. For authentic original game artwork matching the approved grayscale style, the owner has granted standing approval to use that style without seeking repeat approval, subject to permission to use the original source and the 521 x 165 grayscale/round-trip gate. Private test ROMs are never public. Validate and audit the final ZIP before publication.
+
+## Golden Rule 57 — permission first
+Before starting any new Pocket port, verify and record explicit redistribution rights for the modified HDL and compiled FPGA bitstream, including every incorporated component. Absent, TBD, ambiguous or incompatible terms require written upstream permission before port development, simulations or builds begin. Pending projects remain status-only; no HDL or bitstream uploads. See [Permission First](BAZSET_PERMISSION_FIRST_GOLDEN_RULE_57_20261212.md).

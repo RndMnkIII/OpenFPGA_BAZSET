@@ -3,6 +3,10 @@
 
 # What's new
 
+## December 12, 2026 - Permission-pending Pocket ports
+
+Qix and Kyugo Arcade Collection have owner-tested Pocket builds, but public distribution is on hold pending RodimusFVC redistribution permission. The new project placeholders and arcade catalogue show **Awaiting permission**; no source, bitstream or ROM downloads are offered. [Qix request](https://github.com/MiSTer-devel/Arcade-Qix_MiSTer/issues/5) / [Kyugo request](https://github.com/MiSTer-devel/Arcade-Kyugo_MiSTer/issues/4).
+
 ## December 12, 2026 - Six new Pocket marquees
 
 Irem M62, Mr. Do!, Nintendo 8080, Sega System E, Sunsoft and Taito L now have matching colour catalogue artwork and monochrome Pocket menu images. Each download keeps its original FPGA bitstream, ROM Builder and version number.
