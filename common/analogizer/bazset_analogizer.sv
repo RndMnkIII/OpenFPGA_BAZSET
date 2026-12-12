@@ -12,6 +12,9 @@
 //     never forwarded to the game loader: BAZSET loaders accept only their
 //     own slot ids (slot_ok=0 otherwise) and would abort the boot.
 //   * Bridge read-back of the configuration (bridge_rd_hit/bridge_rd_data).
+//   * N64 pads on the SNAC port (type 0x14, rtl/analogizer_n64.sv): up to four,
+//     polled one at a time; N64_PADS says how many the core uses. Players 3 and 4
+//     come out on snac_p3_key / snac_p4_key.
 //   * SNAC controllers merged into the Pocket controller words (clk_74a),
 //     before the core's own pad decoding, keeping bits [31:16] from the
 //     Pocket (type 0 is reported as a docked gamepad). Game input mapping is
@@ -39,7 +42,8 @@ module bazset_analogizer #(
     parameter [39:0]  PAL_PHASE_INC    = 40'd0,       // round(4433618.75 * 2^40 / MASTER_CLK_FREQ)
     parameter [26:0]  COLORBURST_RANGE = {7'd40, 10'd200, 10'd240}, // {start, NTSC end, PAL end} in clk_vid cycles
     parameter [15:0]  CONFIG_SLOT_ID   = 16'd10,      // data.json id of analogizer.bin
-    parameter [7:0]   CONFIG_ADDR      = 8'hF7        // data.json address 0xF7000000
+    parameter [7:0]   CONFIG_ADDR      = 8'hF7,       // data.json address 0xF7000000
+    parameter integer N64_PADS         = 2            // N64 pads (SNAC type 0x14) the core polls: 1..4 (ports above it are left alone)
 )(
     // ---------------------------------------------------------------- APF host
     input  wire        clk_74a,
@@ -68,6 +72,10 @@ module bazset_analogizer #(
     input  wire [31:0] cont2_key_in,
     output reg  [31:0] cont1_key_out,
     output reg  [31:0] cont2_key_out,
+    // SNAC players 3 and 4 as Pocket key words (clk_74a; same bit layout as the low 16 bits of a controller
+    // word). Only N64 pads (and a PC Engine multitap) fill them; a core with two players leaves them open.
+    output wire [15:0] snac_p3_key,
+    output wire [15:0] snac_p4_key,
 
     // ------------------------------------------------------- native video
     input  wire        clk_vid,
@@ -147,13 +155,14 @@ assign pocket_blank_screen = pocket_blank_screen_vid & analogizer_ena;
 // ---------------------------------------------------------------------------
 // Analogizer core
 // ---------------------------------------------------------------------------
-wire [15:0] p1_btn, p2_btn;
+wire [15:0] p1_btn, p2_btn, p3_btn, p4_btn;
 wire [31:0] p1_joy, p2_joy;
 
 openFPGA_Pocket_Analogizer #(
     .MASTER_CLK_FREQ           ( MASTER_CLK_FREQ ),
     .LINE_LENGTH               ( LINE_LENGTH     ),
-    .ADDRESS_ANALOGIZER_CONFIG ( CONFIG_ADDR     )
+    .ADDRESS_ANALOGIZER_CONFIG ( CONFIG_ADDR     ),
+    .N64_PADS                  ( N64_PADS        )
 ) analogizer (
     .clk_74a                   ( clk_74a               ),
     .i_clk                     ( clk_vid               ),
@@ -198,8 +207,8 @@ openFPGA_Pocket_Analogizer #(
     .p1_joy_state              ( p1_joy                ),
     .p2_btn_state              ( p2_btn                ),
     .p2_joy_state              ( p2_joy                ),
-    .p3_btn_state              (                       ),
-    .p4_btn_state              (                       ),
+    .p3_btn_state              ( p3_btn                ),
+    .p4_btn_state              ( p4_btn                ),
     .i_VIB_SW1                 ( 2'b00                 ),
     .i_VIB_DAT1                ( 8'h00                 ),
     .i_VIB_SW2                 ( 2'b00                 ),
@@ -239,7 +248,7 @@ openFPGA_Pocket_Analogizer #(
 //   2: SNAC P1/P2 -> P1/P2    3: SNAC P1/P2 -> P2/P1
 // PSX analog types (0x12, 0x13) drive the D-pad from the left stick.
 // ---------------------------------------------------------------------------
-wire [15:0] p1_btn_74, p2_btn_74;
+wire [15:0] p1_btn_74, p2_btn_74, p3_btn_74, p4_btn_74;
 wire [31:0] p1_joy_74, p2_joy_74;
 wire [4:0]  cont_type_74;
 wire [3:0]  cont_assign_74;
@@ -247,6 +256,8 @@ wire        ana_ena_74;
 
 bazset_sync #(.WIDTH(16)) p1b_s (.i(p1_btn), .o(p1_btn_74), .clk(clk_74a), .rise(), .fall());
 bazset_sync #(.WIDTH(16)) p2b_s (.i(p2_btn), .o(p2_btn_74), .clk(clk_74a), .rise(), .fall());
+bazset_sync #(.WIDTH(16)) p3b_s (.i(p3_btn), .o(p3_btn_74), .clk(clk_74a), .rise(), .fall());
+bazset_sync #(.WIDTH(16)) p4b_s (.i(p4_btn), .o(p4_btn_74), .clk(clk_74a), .rise(), .fall());
 bazset_sync #(.WIDTH(32)) p1j_s (.i(p1_joy), .o(p1_joy_74), .clk(clk_74a), .rise(), .fall());
 bazset_sync #(.WIDTH(32)) p2j_s (.i(p2_joy), .o(p2_joy_74), .clk(clk_74a), .rise(), .fall());
 bazset_sync #(.WIDTH(10)) cfg_s (.i({analogizer_ena, snac_cont_assignment, snac_game_cont_type}),
@@ -269,6 +280,10 @@ endfunction
 
 wire [15:0] snac_p1 = snac_pad(p1_btn_74, p1_joy_74, snac_is_analog);
 wire [15:0] snac_p2 = snac_pad(p2_btn_74, p2_joy_74, snac_is_analog);
+
+// Players 3 and 4 are not mixed with Pocket controllers (the Pocket has two): the SNAC words as they are.
+assign snac_p3_key = ana_ena_74 ? p3_btn_74 : 16'd0;
+assign snac_p4_key = ana_ena_74 ? p4_btn_74 : 16'd0;
 
 // A SNAC pad routed to a player with no Pocket controller attached would
 // arrive with controller type [31:28] = 0 ("none"), which BAZSET pad decoders

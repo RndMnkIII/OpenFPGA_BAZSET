@@ -105,3 +105,4 @@ apf/mf_ddio_bidir_12.v
 ../../common/analogizer/rtl/pcengine_game_controller_multitap.v
 ../../common/analogizer/rtl/dualshock_controller.v
 ../../common/analogizer/rtl/analogizer_psx.sv
+../../common/analogizer/rtl/analogizer_n64.sv

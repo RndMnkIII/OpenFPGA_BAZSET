@@ -1,4 +1,4 @@
-// Modified 2026-12-10 and 2026-12-11 by Javier (RndMnkIII): Generic HS/VS/blanking sampling restored for the multi-core wrapper; the configuration synchronizer uses bazset_sync (no shift-register RAM inference). Analogizer support only; core logic unchanged. See Analogizer.md.
+// Modified 2026-12-10 and 2026-12-11 by Javier (RndMnkIII): Generic HS/VS/blanking sampling restored for the multi-core wrapper; the configuration synchronizer uses bazset_sync (no shift-register RAM inference); N64_PADS parameter passed to the SNAC module (N64 Joybus pads). Analogizer support only; core logic unchanged. See Analogizer.md.
 //This module encapsulates all Analogizer adapter signals
 // Original work by @RndMnkIII. With code modules from @MikeSimonson, @Mist-Project, @RandyS, @jotego, Scott Larson,  @tomasz and others.
 // Releases: 
@@ -71,7 +71,7 @@
 `default_nettype none
 `timescale 1ns / 1ps
 
-module openFPGA_Pocket_Analogizer #(parameter MASTER_CLK_FREQ=50_000_000, parameter LINE_LENGTH, parameter ADDRESS_ANALOGIZER_CONFIG=8'hF7) (
+module openFPGA_Pocket_Analogizer #(parameter MASTER_CLK_FREQ=50_000_000, parameter LINE_LENGTH, parameter ADDRESS_ANALOGIZER_CONFIG=8'hF7, parameter N64_PADS=2) (
 	input  wire clk_74a,
 	input  wire i_clk,
 	input  wire i_rst_apf, //active High
@@ -253,7 +253,7 @@ assign analogizer_osd_out        = analogizer_osd_out2;
     wire CART_PIN31_IN ;
     wire CART_PIN31_DIR ;
 
-	openFPGA_Pocket_Analogizer_SNAC #(.MASTER_CLK_FREQ(MASTER_CLK_FREQ)) snac
+	openFPGA_Pocket_Analogizer_SNAC #(.MASTER_CLK_FREQ(MASTER_CLK_FREQ), .N64_PADS(N64_PADS)) snac
 	(
 		.i_clk(i_clk),
 		.i_rst(i_rst_apf),

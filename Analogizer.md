@@ -101,10 +101,41 @@ The Analogizer RTL v1.4 in `common/analogizer/rtl/` implements these options. Th
 |---|---|
 | Video type | RGBS, RGsB, YPbPr, Y/C (NTSC and PAL), and scandoubler modes: none, scanlines 25 %, 50 %, 75 %, and HQ2x |
 | Pocket screen | Optional blanking of the Pocket display (only active-area pixels are zeroed; the APF video control words are preserved) |
-| SNAC controller | Disabled, DB15 (normal and fast), NES, SNES (and swapped), PC Engine 2-button, 6-button and multitap, PlayStation (125 kHz and 250 kHz, digital and analog) |
+| SNAC controller | Disabled, DB15 (normal and fast), NES, SNES (and swapped), PC Engine 2-button, 6-button and multitap, PlayStation (125 kHz and 250 kHz, digital and analog), N64 pads (Joybus, up to four; see [N64 controllers](#n64-controllers-joybus)) |
 | Controller assignment | SNAC P1 → P1, SNAC P1 → P2, SNAC P1 and P2, swapped |
 
 PS/2 keyboard and mouse support in the Analogizer RTL is not connected by the BAZSET wrapper; only gamepad words are mixed. Analog sticks map to the D-pad.
+
+## N64 controllers (Joybus)
+
+Up to four Nintendo 64 controllers can be used on the SNAC port. They are one more SNAC controller type, value **`0x14`** in the SNAC controller type field of `analogizer.bin` (bits 4:0 of the first configuration word); a configuration tool has to offer that value before a user can select it. The engine is `common/analogizer/rtl/analogizer_n64.sv`; its bit timing and pin map are those of the N64 SNAC support in MIRLO64 (same author).
+
+**Hardware.** The N64 SNAC board with its cable harness, on adapter configuration A. The Joybus is one wire a pad, with a pull-up to 3.3 V on the board; the FPGA never drives a 1, it either pulls the line low or lets it go.
+
+| Port | Cartridge-port pin | SNAC signal | Direction control |
+|---|---|---|---|
+| 1 | `cart_tran_pin30` | IO5 | its own |
+| 2 | `cart_tran_pin31` | IO6 | its own |
+| 3 | `cart_tran_bank0[4]` | IO3 | bank 0 (one direction for its bits) |
+| 4 | `cart_tran_bank0[7]` | IN4 | bank 0 (one direction for its bits) |
+
+**How it reads them.** One port at a time, never two at once. Each port has a 250 µs slot, and a poll sends the controller-state command `0x01` and reads the 4-byte reply (a bit is a 4 µs cell: 1 = 1 µs low, 0 = 3 µs low; each reply bit is read 2 µs after its falling edge). A poll of a pad takes about 165 µs (its reply delay is a few µs) and 135 µs for an empty port, well inside the slot. While port 3 or 4 is pulled low, bank 0 is an output with the other bits held high (the level the pull-up gives); the rest of the time it is an input, so a controller's reply is never fought. A pad counts as present after one good reply and until 32 polls in a row have none; an absent pad reads as no buttons.
+
+**How many pads.** The core decides: the `N64_PADS` parameter of `bazset_analogizer` (1 to 4, default 2) is the number of ports polled. Ports above it are never driven or read, and a round is `N64_PADS` x 250 µs (500 µs for two players, so each pad is read about every half millisecond). Players 1 and 2 go through the usual assignment table into `cont1_key` and `cont2_key`. Players 3 and 4 come out as the 16-bit words `snac_p3_key` and `snac_p4_key` (clk_74a, same bit layout as the low half of a Pocket controller word); a two-player core leaves them unconnected. None of the five current cores uses them.
+
+**Mapping to the Pocket keys.** The stick counts as the D-pad beyond ±32 (its range is about ±80); `STICK_TH` in `analogizer_n64.sv` changes the threshold. The pad's reset flag (L + R + Start) is dropped. The unsigned stick words `p1_joy_state` and `p2_joy_state` are also filled, centred on `0x80`, for a core that wants the stick as such.
+
+| N64 | Pocket key |
+|---|---|
+| D-pad, or stick beyond ±32 | Up, Down, Left, Right |
+| A, B | A, B |
+| C-Up, C-Left | X, Y |
+| C-Down, C-Right | L2, R2 |
+| L, R | L1, R1 |
+| Z | Select (the coin input in the arcade cores) |
+| Start | Start |
+
+As with every SNAC type, a player taken by the SNAC assignment replaces the Pocket's own controls for that player; with no pad on that port the player gets no input.
 
 ## Shared layer: `common/analogizer/`
 
@@ -112,6 +143,8 @@ PS/2 keyboard and mouse support in the Analogizer RTL is not connected by the BA
 |---|---|
 | `bazset_analogizer.sv` | Wrapper instantiated once in each `core_top`. Answers the Analogizer configuration data slot, exposes the `0xF7` bridge read window, merges SNAC pads into `cont1_key` and `cont2_key`, and drives the cartridge port. It also defines `bazset_sync`, the 3-stage synchroniser used for every clock-domain crossing in the layer. |
 | `rtl/` | Analogizer RTL v1.4 (`openFPGA_Pocket_Analogizer` and its video and SNAC modules) by RndMnkIII, with the upstream component notices in each file. |
+| `rtl/analogizer_n64.sv` | N64 Joybus engine for up to four pads, called from the SNAC module for controller type `0x14` (see [N64 controllers](#n64-controllers-joybus)). |
+| `sim/n64/` | Verilator benches for the N64 engine and for its connection to the SNAC module (`run.sh`, `run_snac.sh`). Not part of any build. |
 | `analogizer.qip` | Adds the wrapper and RTL to a Quartus project (one `QIP_FILE` line per core). |
 | `analogizer.sdc` | False paths for the Analogizer clock-domain synchronisers (`bazset_sync` first stages). The BAZSET SDC files only cut the APF clocks. |
 
@@ -157,7 +190,7 @@ Date of all changes below: **2026-12-10**, by Javier (RndMnkIII). This list, tog
 | | `source/metadata/core.json`, `data.json` | Analogizer platform id, `cartridge_adapter` 0, config data slot. |
 | | `source/SOURCE_LOCK.json` | Hashes updated. |
 | | `tools/report_failing_paths.tcl`, `tools/TIMING.md` | **New.** Diagnostic script that dumps the failing timing paths of a finished compile, and how to run it. Not part of the core or the release ZIP. |
-| All cores | `common/analogizer/` | **New directory.** Shared wrapper, constraints and Analogizer RTL. Revised on 2026-12-11 after the first Pack 'n Bang Bang timing report (see [Quartus results](#quartus-results)): (1) `bazset_analogizer.sv` defines `bazset_sync`, the APF `synch_3` with `AUTO_SHIFT_REGISTER_RECOGNITION OFF`, and uses it for all its crossings; `openFPGA_Pocket_Analogizer.v` uses it for the configuration synchroniser; (2) `rst_apf` no longer has an asynchronous clear from `pll_locked`, and both reset inputs go through `bazset_sync`; (3) `analogizer.sdc` and `analogizer.qip` follow the rename, so the layer no longer needs `synch_3` from the core. The three source manifests that list these files were re-hashed. |
+| All cores | `common/analogizer/` | **New directory.** Shared wrapper, constraints and Analogizer RTL. Revised on 2026-12-11 after the first Pack 'n Bang Bang timing report (see [Quartus results](#quartus-results)): (1) `bazset_analogizer.sv` defines `bazset_sync`, the APF `synch_3` with `AUTO_SHIFT_REGISTER_RECOGNITION OFF`, and uses it for all its crossings; `openFPGA_Pocket_Analogizer.v` uses it for the configuration synchroniser; (2) `rst_apf` no longer has an asynchronous clear from `pll_locked`, and both reset inputs go through `bazset_sync`; (3) `analogizer.sdc` and `analogizer.qip` follow the rename, so the layer no longer needs `synch_3` from the core. The three source manifests that list these files were re-hashed. Added on 2026-12-11: (4) N64 controller type `0x14` (`rtl/analogizer_n64.sv`, a new `N64_PADS` parameter, outputs `snac_p3_key` and `snac_p4_key`); the two source lists that name the shared files (`Blood_Warrior/source/sources.f`, `Pack_n_Bang_Bang/source/apf_source_files.f`) and the three manifests were updated for it. |
 
 SignalTap was switched off in the Quartus projects of Toki and Pack 'n Bang Bang (it was on in both); it is a build setting, not a logic change. Compiled bitstreams, ROM builders and release ZIPs were not changed.
 
@@ -204,8 +237,11 @@ These are the rules the original author documents in this repository ([AGENTS.md
 ## Verification performed on this branch
 
 - Verilator elaboration of every modified `core_top` with vendor IP stubbed. The only errors left are the known upstream `BLKANDNBLK` constructs in the Analogizer SNAC module and in `fx68k`, which Quartus accepts.
+- Verilator benches of the N64 controller type (`common/analogizer/sim/n64/`): the engine against four bit-level controller models on pulled-up lines (command and cell timing measured on the wire, one line at a time, bank 0 never driving a 1 into a reply, every port polled once a round, buttons, stick threshold, pad taken out and put back, a line stuck low, reply delays of 2 to 90 µs, pad speeds of −4 % to +4 %) at 49.22, 50, 62.5 and 98.45 MHz with one to four ports, and the SNAC module with type `0x14` (pins and player words). Deliberately broken copies of the engine are caught by the benches.
 - `python verify_sources.py` (Blood Warrior), `python verify_local_inputs.py` (B.Rap Boys) and the Pack 'n Bang Bang `SOURCE_LOCK.json` comparison pass after the notices were added.
 - `openfpga-validator@0.7.0` exited 0 on test ZIPs for Blood Warrior, B.Rap Boys, Chack'n Pop and Pack 'n Bang Bang. Each test ZIP is the published release ZIP with only `core.json` and `data.json` replaced, so this checks metadata only and is not a release validation. Toki has no release ZIP in the repository.
+
+**Not done for the N64 controller type:** a Quartus compile with it (no core has been built with `analogizer_n64.sv` yet) and any test with a real N64 controller or SNAC board.
 
 **Not done:** Quartus build, fit and timing for Blood Warrior, B.Rap Boys, Chack'n Pop and Toki; a timing-clean build of Pack 'n Bang Bang; and hardware tests of every video mode and SNAC type, especially the provisional Pack 'n Bang Bang and Chack'n Pop sync.
 

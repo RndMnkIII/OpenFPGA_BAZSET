@@ -16,6 +16,7 @@ set_global_assignment -name VERILOG_FILE       [file join $::quartus(qip_path) r
 set_global_assignment -name VERILOG_FILE       [file join $::quartus(qip_path) rtl/pcengine_game_controller_multitap.v]
 set_global_assignment -name VERILOG_FILE       [file join $::quartus(qip_path) rtl/dualshock_controller.v]
 set_global_assignment -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) rtl/analogizer_psx.sv]
+set_global_assignment -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) rtl/analogizer_n64.sv]
 set_global_assignment -name VHDL_FILE          [file join $::quartus(qip_path) rtl/debounce.vhd]
 set_global_assignment -name VHDL_FILE          [file join $::quartus(qip_path) rtl/ps2_keyboard.vhd]
 set_global_assignment -name SDC_FILE           [file join $::quartus(qip_path) analogizer.sdc]

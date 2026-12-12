@@ -77,3 +77,4 @@ rtl/sound/gp2_oki_payload_mlab_p009.sv
 ../../common/analogizer/rtl/pcengine_game_controller_multitap.v
 ../../common/analogizer/rtl/dualshock_controller.v
 ../../common/analogizer/rtl/analogizer_psx.sv
+../../common/analogizer/rtl/analogizer_n64.sv
