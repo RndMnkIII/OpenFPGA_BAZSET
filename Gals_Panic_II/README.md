@@ -14,7 +14,7 @@
 
 **Experimental preview · P029 · Adult themes**
 
-**Pocket Library:** [Submission #2306](https://github.com/openfpga-library/analogue-pocket/issues/2306). Public experimental download is available; Library registration is pending until confirmed by the index.
+**Pocket Library:** [Submission #2306](https://github.com/openfpga-library/analogue-pocket/issues/2306). Public experimental download is available; the Library accepted the submission and merged the source-list update. Catalogue indexing is pending.
 
 P029 can crash and has known percentage and background issues. P029 can crash and has known percentage and background issues. [Read the known issues](#preview-issues) before downloading.
 
