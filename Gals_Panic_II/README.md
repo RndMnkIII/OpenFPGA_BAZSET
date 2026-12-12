@@ -14,6 +14,8 @@
 
 **Experimental preview · P029 · Adult themes**
 
+**Pocket Library:** [Submission #2306](https://github.com/openfpga-library/analogue-pocket/issues/2306). Public experimental download is available; Library registration is pending until confirmed by the index.
+
 P029 can crash and has known percentage and background issues. P029 can crash and has known percentage and background issues. [Read the known issues](#preview-issues) before downloading.
 
 [![Download](https://img.shields.io/badge/DOWNLOAD-Experimental_Pocket_ZIP-d97706?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip) [![How to install](https://img.shields.io/badge/START_HERE-ROM_Builder_Tutorial-f5bc2b?style=for-the-badge)](../docs/ROM_BUILDER_GUIDE.md)
