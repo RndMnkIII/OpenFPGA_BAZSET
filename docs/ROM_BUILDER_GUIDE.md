@@ -114,6 +114,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 | [Irem M62](../Irem_M62/) - 1.0.0 (P014) | ldrun.zip, ldrun2.zip, ldrun3.zip, ldrun4.zip, kungfum.zip, horizon.zip, battroad.zip, kidniki.zip, spelunkr.zip, spelunk2.zip, youjyudn.zip | Assets/iremm62/bazset.IremM62/roms/<set>.rom (657,700 bytes each) |
 | [Seicross Arcade Multi](../Seicross/) - 1.0.0 (P001) | seicross.zip, friskyt.zip, radrad.zip | Assets/seicross/bazset.Seicross/roms/&lt;set&gt;.rom (47,428 bytes each) |
 | [Sunsoft Arcade Collection](../Sunsoft_Arcade_Collection/) - 1.0.0 (P004) | ikki.zip, markham.zip, strnskil.zip, banbam.zip | Assets/ikkisunsoft/common/&lt;set&gt;.rom (176,648 bytes each) |
+| [Sega System E Arcade Multi](../Sega_System_E/) - 1.0.0 (P003) | fantzn2.zip, hangonjr.zip, megrescu.zip, opaopa.zip, ridleofp.zip, slapshtr.zip, tetrisse.zip, transfrm.zip | Assets/segasysteme/bazset.SegaSystemE/roms/&lt;set&gt;.rom (303,108 bytes each) |
 | [Solomon's Key](../Solomons_Key/) - 1.0.0 (P002) | solomon.zip (arcade) | Assets/solomon/common/solomon.rom |
 | [Mysterious Stones](../Mysterious_Stones/) | mystston.zip, myststono.zip, myststonoi.zip | Assets/mystston/common/<game>.rom |
 | [Universal Do! Castle Family](../Mr_Do_Castle_Family/) | docastle.zip, douni.zip, dorunrun.zip, dowild.zip, jjack.zip, kickridr.zip, idsoccer.zip, asoccer.zip, spiero.zip | Assets/docastlefamily/common/<game>.rom |

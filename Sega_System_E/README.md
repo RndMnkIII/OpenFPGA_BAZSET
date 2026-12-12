@@ -1,0 +1,131 @@
+<a name="cabinet"></a>
+<div align="center">
+
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/"><img src="../docs/assets/bazset-logo-transparent.png" width="68" alt="BAZSET" align="middle"></a> &nbsp; <strong><a href="https://bazset.github.io/OpenFPGA_BAZSET/">OpenFPGA COLLECTION</a></strong>
+
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/#sega_system_e"><img src="../docs/assets/marquees/segasysteme.png" alt="Sega System E collection marquee featuring Opa-Opa" width="800"></a>
+
+# Sega System E Arcade Multi
+
+**SEGA &middot; 1985-1988 &middot; ANALOGUE POCKET**
+
+![Core](https://img.shields.io/badge/CORE-1.0.0-8b5cf6?style=for-the-badge) ![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![Release](https://img.shields.io/badge/POCKET-Download_available-2ea44f?style=for-the-badge)
+
+[![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_Core_1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_E/Sega_System_E_Pocket.zip)
+
+[![ROM Builder EXE](https://img.shields.io/badge/DOWNLOAD-Windows_ROM_Builder_EXE-238636?style=for-the-badge&logo=windows)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_E/BAZSET_Sega_System_E_ROM_Builder.exe)
+
+[![How to install](https://img.shields.io/badge/START_HERE-ROM_Builder_Tutorial-f5bc2b?style=for-the-badge)](../docs/ROM_BUILDER_GUIDE.md)
+
+[Follow BAZSET](https://www.patreon.com/c/bazset) &middot; [FPGA Source](source/) &middot; [All BAZSET Cores](../)
+
+[Controls](#play-controls) &middot; [Setup](#pocket-setup) &middot; [Playing tips](#play-tips) &middot; [Hardware](#arcade-board) &middot; [Gallery](#arcade-gallery)
+
+</div>
+
+---
+
+## Welcome to Sega System E Arcade Multi!
+
+Eight arcade games, one Pocket core: the colorful worlds of Fantasy Zone II, Opa Opa's maze action, Hang-On Jr.'s racing, and classic puzzle and action games. BAZSET adapted the existing SMS_MiSTer System E FPGA implementation and confirmed P003 working on real Pocket hardware.
+
+## Supported games
+
+| Game | MAME input | Year (arcade) | Display |
+| --- | --- | --- | --- |
+| Fantasy Zone II | fantzn2.zip | 1988 | Horizontal |
+| Hang-On Jr. | hangonjr.zip | 1985 | Horizontal |
+| Megumi Rescue | megrescu.zip | 1987 | Vertical |
+| Opa Opa | opaopa.zip | 1987 | Horizontal |
+| Riddle of Pythagoras | ridleofp.zip | 1986 | Vertical |
+| Slap Shooter | slapshtr.zip | 1986 | Horizontal |
+| Tetris | tetrisse.zip | 1988 | Horizontal |
+| Transformer | transfrm.zip | 1986 | Horizontal |
+
+[Compatibility dashboard](../docs/COMPATIBILITY.md) &middot; [What's new](../docs/WHATS_NEW.md) &middot; [Report a core issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+
+<a name="arcade-gallery"></a>
+## Screenshots and arcade artwork
+
+<table><tr><td align="center"><img src="https://images.launchbox-app.com/r2_5c9ccf4e-1aa8-48da-858a-4a12efb35e82.png" alt="Fantasy Zone II gameplay reference" width="240"><br>Fantasy Zone II</td><td align="center"><img src="https://nicole.express/assets/img/spinny/mr-die.jpg" alt="Megumi Rescue arcade gameplay" width="180"><br>Megumi Rescue</td></tr></table>
+
+Historical references, not Pocket captures. [Fantasy Zone II gallery](https://www.mobygames.com/game/13332/fantasy-zone-ii/screenshots/) and [Megumi Rescue history](https://nicole.express/2023/megumi-rescue-thyself.html). The approved collection marquee includes original Opa-Opa artwork from [SEGA Forever](https://x.com/SEGAForever/status/1391123011017773057); original artwork and trademarks belong to their rights holders.
+
+## Did you know?
+
+- System E is closely related to the Master System, but uses two video processors and extra RAM.
+- The first games date from 1985; Hang-On Jr. brings Sega's motorcycle racing to this board.
+- Fantasy Zone II and Opa Opa use MC-8123 encrypted CPUs in the supported sets.
+- Megumi Rescue and Riddle of Pythagoras use vertical displays and specialized controls.
+
+Source: [MAME System E driver](https://github.com/mamedev/mame/blob/master/src/mame/sega/segae.cpp).
+
+<a name="play-tips"></a>
+## Playing tips
+
+- **Fantasy Zone II:** Fly, shoot and bomb.
+- **Hang-On Jr.:** Steer and accelerate.
+- **Megumi Rescue:** Move the rescue trampoline.
+- **Opa Opa:** Collect coins and navigate mazes.
+- **Riddle of Pythagoras:** Move the paddle.
+- **Slap Shooter:** Aim and shoot.
+- **Tetris:** Rotate and clear lines.
+- **Transformer:** Shoot and avoid hazards.
+
+<a name="arcade-board"></a>
+## Original arcade hardware
+
+| | Details |
+| --- | --- |
+| Main CPU | Z80 family (including MC-8123) |
+| Video | Dual Sega 315-5124 VDPs |
+| Audio | Dual PSG |
+| Native raster | 256 x 192 |
+| Pocket category | Arcade Multi |
+| Release | 1.0.0 (P003) |
+| Status | Owner-tested working |
+
+<a name="play-controls"></a>
+## Pocket controls
+
+<img src="../docs/assets/controls-segasysteme.svg" alt="Sega System E Pocket controls" width="850">
+
+| Button | Action |
+| --- | --- |
+| D-pad | Move / steer |
+| A | Action 1 / accelerator |
+| B | Action 2 |
+| Select | Insert coin |
+| Start | Start |
+| R | Pause |
+
+Game-specific controls vary. Dock and multiplayer are not independently qualified.
+
+<a name="pocket-setup"></a>
+## ROM Builder and installation
+
+1. [Download the ROM-free Pocket ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_E/Sega_System_E_Pocket.zip).
+2. Copy Cores, Platforms and Assets to the Pocket SD root.
+3. Run the included [native Windows GUI ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_E/BAZSET_Sega_System_E_ROM_Builder.exe); choose your own lawful MAME archives and SD root.
+4. The builder creates Assets/segasysteme/bazset.SegaSystemE/roms/&lt;set&gt;.rom (303,108 bytes each).
+5. Launch Arcade Multi > Sega System E and select a game. Allow the original startup delay.
+
+No game ROMs included. [Beginner ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md).
+
+## Developer information and credits
+
+[FPGA source](source/) | [Build instructions](BUILD.md) | [Qualification](DEVELOPMENT.md) | [Checksums](RELEASE_SHA256.json) | [Licenses and notices](NOTICE.txt)
+
+Original FPGA implementation: Ben's Sega Master System Papilio core and [SMS_MiSTer contributors](https://github.com/MiSTer-devel/SMS_MiSTer/tree/bb77fbd8deca57e384d276e0ddb0454ee0242d32). Thanks to Jose Tejada (JT89), Daniel Wallner, MikeJ, TobiFlex, Sean Riddle, Sorgelig (T80), Omar Cornut (SMS Boot Loader), and all contributors. Analogue Pocket adaptation, verification and packaging by BAZSET. Original component terms preserved.
+
+---
+
+<div align="center">
+
+## Follow BAZSET
+
+[Patreon](https://www.patreon.com/c/bazset) &middot; [Slop Goblins Discord](https://discord.gg/epjZXhukK) &middot; [X](https://x.com/bazset_)
+
+**Happy Gaming!**
+
+</div>

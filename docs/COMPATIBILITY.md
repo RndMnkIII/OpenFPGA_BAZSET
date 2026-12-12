@@ -7,7 +7,7 @@
 
 [🎮 Arcade Collection](https://bazset.github.io/OpenFPGA_BAZSET/) · [GitHub catalogue](../README.md) · [ROM Builder guide](ROM_BUILDER_GUIDE.md) · [What's new](WHATS_NEW.md)
 
-**21 released · 4 development / experimental · 25 total**
+**22 released · 4 development / experimental · 26 total**
 
 </div>
 
@@ -41,6 +41,7 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 | [Mysterious Stones](../Mysterious_Stones/) | Released | 1.0.0 (P001) | Portrait | Owner-tested; multiplayer and Dock not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mysterious_Stones/MysteriousStones_Pocket.zip) |
 | [Pack 'n Bang Bang](../Pack_n_Bang_Bang/) | 🟢 Released | B02 (1.0.1) | Vertical (original ROT90) | Original arcade supports 2; Pocket not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Pack_n_Bang_Bang/PackNBangBang_Pocket.zip) |
 | [Sega System 1 / 2](../Sega_System_1_2/) | Released | B01 (P001) | Varies by title | Owner smoke test passed; full catalogue and multiplayer unverified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_1_2/SegaSystem12_Pocket.zip) |
+| [Sega System E Arcade Multi](../Sega_System_E/) | Released | 1.0.0 (P003) | Horizontal and vertical | Owner-tested; multiplayer and Dock not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_E/Sega_System_E_Pocket.zip) |
 | [Seicross Arcade Multi](../Seicross/) | Released | 1.0.0 (P001) | Horizontal and vertical | Owner-tested; multiplayer and Dock not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seicross/Seicross_Pocket.zip) |
 | [Solomon's Key](../Solomons_Key/) | Released | 1.0.0 (P002) | Horizontal | Owner-tested; timing unqualified; multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Solomons_Key/SolomonsKey_Pocket.zip) |
 | [Sunsoft Arcade Collection](../Sunsoft_Arcade_Collection/) | Released | 1.0.0 (P004) | Horizontal 240 x 224 | Owner-tested; four titles; Dock/multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sunsoft_Arcade_Collection/SunsoftArcadeCollection_Pocket.zip) |
@@ -84,6 +85,7 @@ All public packages omit game ROMs. Use the included builder where provided and 
 | [Mysterious Stones](../Mysterious_Stones/) | mystston.zip / myststono.zip / myststonoi.zip | [Guide](../Mysterious_Stones/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Pack 'n Bang Bang](../Pack_n_Bang_Bang/) | `packbang.zip` | [Guide](../Pack_n_Bang_Bang/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
 | [Sega System 1 / 2](../Sega_System_1_2/) | [57 game/version profiles](../Sega_System_1_2/#game-and-mame-rom-catalogue) | [Game guide](../Sega_System_1_2/) | Native batch builder and ROM preflight included |
+| [Sega System E Arcade Multi](../Sega_System_E/) | fantzn2.zip, hangonjr.zip, megrescu.zip, opaopa.zip, ridleofp.zip, slapshtr.zip, tetrisse.zip, transfrm.zip | [Guide](../Sega_System_E/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Seicross Arcade Multi](../Seicross/) | seicross.zip, friskyt.zip, radrad.zip | [Guide](../Seicross/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Solomon's Key](../Solomons_Key/) | solomon.zip (arcade) | [Guide](../Solomons_Key/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Sunsoft Arcade Collection](../Sunsoft_Arcade_Collection/) | ikki.zip, markham.zip, strnskil.zip, banbam.zip | [Guide](../Sunsoft_Arcade_Collection/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |

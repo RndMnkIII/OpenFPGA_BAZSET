@@ -477,5 +477,19 @@
     "format": "521 x 165 grayscale, inverted 16-bit little-endian rotated CCW; exact round-trip verified",
     "new_zip_sha256": "b178d99b6e0dda5bf6b55daab150ad4917a1bc57eeafffd8e02bd9e3bd96df70",
     "validator": "openfpga-validator@0.7.0 check: exit 0"
+  },
+  {
+    "platform_id": "segasysteme",
+    "name": "Sega System E Arcade Multi",
+    "source_url": "https://x.com/SEGAForever/status/1391123011017773057",
+    "sha256": "d94a6ccdcd8ef70f0d42e54db5afb2e13530c8ec3c5712cf2296646b26a64fb3",
+    "core_directory": "Sega_System_E",
+    "published_package": "Sega_System_E/Sega_System_E_Pocket.zip",
+    "platform_image": "Platforms/_images/segasysteme.bin",
+    "artwork_bin_sha256": "7d838354615f19a4d34d104ba268254d5e454030e6e785938f975f4aee3c7293",
+    "packaging_source": "Sega_System_E/metadata/Platforms/_images/segasysteme.bin",
+    "format": "521 x 165 grayscale, inverted 16-bit little-endian rotated CCW; exact round-trip verified",
+    "new_zip_sha256": "20d5abe947279ab6aa74fe8e793e438b0ac6e2e19dffbaf5432c270cdb8cf4ef",
+    "validator": "openfpga-validator@0.7.0 check: exit 0"
   }
 ]

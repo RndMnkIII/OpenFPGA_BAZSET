@@ -1,0 +1,77 @@
+{
+  "passed": {
+    "fantzn2": {
+      "title": "Fantasy Zone II - The Tears of Opa-Opa (MC-8123, 317-0057)",
+      "archive": "fantzn2.zip",
+      "mode": 65,
+      "dips": "ffffff",
+      "upstream_md5": "b2a30dbfbf4547642bd33b538a978096",
+      "size": 303108,
+      "sha256": "e931467414057720e7a6e8b8d4d4ba9202777801e510d20c139277feccb5eda1"
+    },
+    "hangonjr": {
+      "title": "Hang-On Jr. (Rev. B)",
+      "archive": "hangonjr.zip",
+      "mode": 60,
+      "dips": "ffffff",
+      "upstream_md5": "e395445f4b1f33cc2a46710974495bda",
+      "size": 303108,
+      "sha256": "d063e80f3550f75a21d44d7d58276036ab2c1ef8e972bc0e91132b9ad369114d"
+    },
+    "megrescu": {
+      "title": "Megumi Rescue (Japan)",
+      "archive": "megrescu.zip",
+      "mode": 4,
+      "dips": "ffffff",
+      "upstream_md5": "31084284291fe1328d7963a3eda660fa",
+      "size": 303108,
+      "sha256": "d9c9dac8be73baa3c374d4a9e593c0dbc30a1b8a6f699d8af381e8d976625bf5"
+    },
+    "opaopa": {
+      "title": "Opa Opa (MC-8123, 317-0042)",
+      "archive": "opaopa.zip",
+      "mode": 195,
+      "dips": "ffffff",
+      "upstream_md5": "0be8f107b47ca34bb22d937ae5987dfd",
+      "size": 303108,
+      "sha256": "9fa1b804a71d47cfcc5e6db53af9ebf2324479d911bb4093481650df83ae1905"
+    },
+    "ridleofp": {
+      "title": "Riddle of Pythagoras (Japan)",
+      "archive": "ridleofp.zip",
+      "mode": 4,
+      "dips": "ffffff",
+      "upstream_md5": "22cff7d82820707800ed419441475842",
+      "size": 303108,
+      "sha256": "b51b96398e7b040746a89b3658400f6d4fbaf7b5c8b886696046735fbe718de2"
+    },
+    "slapshtr": {
+      "title": "Slap Shooter",
+      "archive": "slapshtr.zip",
+      "mode": 64,
+      "dips": "ffffff",
+      "upstream_md5": "56553344d411ac3dae69f2786e8218f0",
+      "size": 303108,
+      "sha256": "b1e2ebbaa834e7163b20da98669b0ee13daf010fbd014361e2969ee1a4c2c06b"
+    },
+    "tetrisse": {
+      "title": "Tetris (Japan, System E)",
+      "archive": "tetrisse.zip",
+      "mode": 192,
+      "dips": "ffffff",
+      "upstream_md5": "5ea87dc49d7dcc026f73a0506b3cf6da",
+      "size": 303108,
+      "sha256": "eb1ba43a20dc7e53a2ef0d7ed4efffacdd1e2aac46d5926552315828a716bbb1"
+    },
+    "transfrm": {
+      "title": "Transformer",
+      "archive": "transfrm.zip",
+      "mode": 64,
+      "dips": "ffffff",
+      "upstream_md5": "2bc658193e8e93f4d7991694547a875f",
+      "size": 303108,
+      "sha256": "77166bf3828fd25a834d602eb3c42571fe671a72c8bd91a2b67cb3a894015ae1"
+    }
+  },
+  "failed": {}
+}
