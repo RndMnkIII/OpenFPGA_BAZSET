@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// Bench of the glue: openFPGA_Pocket_Analogizer_SNAC with the N64 controller type (5'h14), four pad models (n64_pad,
+// Bench of the glue: openFPGA_Pocket_Analogizer_SNAC with the N64 controller type (5'h15), four pad models (n64_pad,
 // tb_n64.sv) on the cartridge-port pins, the pins resolved as the Pocket's level translators do (the pin is the FPGA's value
 // where its direction says output, the pull-up's 1 otherwise, pulled low by a pad). Checks that the players come out as
 // p1..p4_btn_state, the sticks as p1/p2_joy_state, and that the type owns pin30, pin31 and bank 0 only while chosen.
@@ -49,7 +49,7 @@ module tb_snac_n64;
 
     // a line a pad pulls low must never be fought by a 1 from the FPGA; pins 30 and 31 are only ever driven low
     always @(posedge clk) begin
-        if (ctype == 5'h14) begin
+        if (ctype == 5'h15) begin
             if ((bk0_dir & bk0_out[4] & pad_low[2]) || (bk0_dir & bk0_out[7] & pad_low[3])) fail("a 1 driven on a line a pad pulls low");
             if (p30_dir && p30_out) fail("pin 30 driven high");
             if (p31_dir && p31_out) fail("pin 31 driven high");
@@ -72,7 +72,7 @@ module tb_snac_n64;
         if (off_activity != 0) fail("pin 31 or bank 0 an output with the controller type off");
         if (p1_btn !== 16'd0 || p2_btn !== 16'd0 || p3_btn !== 16'd0 || p4_btn !== 16'd0) fail("words not 0 with the type off");
 
-        ctype = 5'h14;
+        ctype = 5'h15;
         wait_us(N64_PADS * 250.0 * 4);
         // Pocket keys: [0] up [1] down [2] left [3] right [4] A [5] B [6] X [7] Y [8] L1 [9] R1 [10] L2 [11] R2 [14] select [15] start
         if (p1_btn !== 16'h0010) fail($sformatf("p1_btn=%04h expected 0010 (A)", p1_btn));

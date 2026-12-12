@@ -7,7 +7,7 @@
 // * 1.2              Added Mike Simon Y/C module, Scandoubler SVGA Mist module.     
 // * 1.3 [11/02/2025] Added Bridge interface to directly access to the Analogizer settings, now returns the settings. Added NES SNAC Zapper support.
 // * 1.4 [20/08/2026] Added PS/2 Keyboard and Mouse support (hook) + NES/SNES/DB15 SNAC game adapter. Needs custom SNAC adapter. Analogizer global enable/disable is read from configuration file.
-// * BAZSET layer [2026-12-11] Added controller type GC_N64 (5'h14): up to four N64 pads on the Joybus, polled one at a time (analogizer_n64.sv).
+// * BAZSET layer [2026-12-11] Added controller type GC_N64 (5'h15): up to four N64 pads on the Joybus, polled one at a time (analogizer_n64.sv).
 //   Modified 2026-12-11 by Javier (RndMnkIII). Analogizer support only; core logic unchanged. See Analogizer.md.
 
 // *** Analogizer R.1 adapter ***
@@ -220,7 +220,7 @@ module openFPGA_Pocket_Analogizer_SNAC #(parameter MASTER_CLK_FREQ=50_000_000, p
     localparam GC_PSX_FAST        = 5'h11; //17 PSX 250KHz
     localparam GC_PSX_ANALOG      = 5'h12; //16 PSX 125KHz
     localparam GC_PSX_ANALOG_FAST = 5'h13; //17 PSX 250KHz
-    localparam GC_N64             = 5'h14; //20 N64 pads (Joybus), up to 4: pin30, pin31, bank0[4], bank0[7]. N64 SNAC board on adapter configuration A.
+    localparam GC_N64             = 5'h15; //21 N64 pads (Joybus; 5'h14 is JVS in the Analogizer Configurator), up to 4: pin30, pin31, bank0[4], bank0[7]. N64 SNAC board on adapter configuration A.
 
     //N64 pads (Joybus), one at a time. It owns pin30, pin31 and bank0 while this type is chosen.
     wire        n64_sel = (game_cont_type == GC_N64);

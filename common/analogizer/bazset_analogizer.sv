@@ -12,7 +12,7 @@
 //     never forwarded to the game loader: BAZSET loaders accept only their
 //     own slot ids (slot_ok=0 otherwise) and would abort the boot.
 //   * Bridge read-back of the configuration (bridge_rd_hit/bridge_rd_data).
-//   * N64 pads on the SNAC port (type 0x14, rtl/analogizer_n64.sv): up to four,
+//   * N64 pads on the SNAC port (type 0x15, rtl/analogizer_n64.sv): up to four,
 //     polled one at a time; N64_PADS says how many the core uses. Players 3 and 4
 //     come out on snac_p3_key / snac_p4_key.
 //   * SNAC controllers merged into the Pocket controller words (clk_74a),
@@ -43,7 +43,7 @@ module bazset_analogizer #(
     parameter [26:0]  COLORBURST_RANGE = {7'd40, 10'd200, 10'd240}, // {start, NTSC end, PAL end} in clk_vid cycles
     parameter [15:0]  CONFIG_SLOT_ID   = 16'd10,      // data.json id of analogizer.bin
     parameter [7:0]   CONFIG_ADDR      = 8'hF7,       // data.json address 0xF7000000
-    parameter integer N64_PADS         = 2            // N64 pads (SNAC type 0x14) the core polls: 1..4 (ports above it are left alone)
+    parameter integer N64_PADS         = 2            // N64 pads (SNAC type 0x15) the core polls: 1..4 (ports above it are left alone)
 )(
     // ---------------------------------------------------------------- APF host
     input  wire        clk_74a,
