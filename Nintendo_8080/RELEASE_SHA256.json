@@ -1,0 +1,19 @@
+{
+  "version": "1.0.0",
+  "tested_candidate": "P008",
+  "hardware_result": "Owner reported all five games working perfectly on Pocket",
+  "zip_sha256": "2cf8a6c4d2c9966baa9cb7528547df3f26ad43d7e055ee052287fa9cbc8be869",
+  "zip_bytes": 484017,
+  "builder_sha256": "df8dc1fa2fd678d7f358afe8523cd6a5a22f55740a72a341050e565ae6b60ed5",
+  "bitstream_sha256": "1af65cc274a60da68ced64ef12c412006e04c9b61c1a1778f7d18da5f47b95da",
+  "bitstream_bytes": 1068352,
+  "marquee_png_sha256": "a8c962b309a5f4a78e8f107935bbfd9da8ed5604836c63f8d4a801e609883a1e",
+  "marquee_bin_sha256": "e0eaf9f2b4719998a48047d96e5e64a3d13b846316d6d2664ee978a17a8eb8e8",
+  "rom_builder_verified_games": 5,
+  "roms_included": 0,
+  "timing_checks": 76,
+  "minimum_slack_ns": 0.118,
+  "validator": "openfpga-validator@0.7.0 check: exit 0",
+  "builder_negative_test": "Missing archive rejected (exit 1)",
+  "website_color_sha256": "34ee04507a2b48affc875af9677c8788257afd6f6a14aa686e0b0e925ef30326"
+}

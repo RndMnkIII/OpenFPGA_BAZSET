@@ -3,6 +3,10 @@
 
 # What's new
 
+## December 12, 2026 - Nintendo 8080 Arcade Collection
+
+- Released 1.0.0 (P008) with five owner-tested selectable games, hot loading, mappable pause, approved grayscale Pocket marquee and colour website artwork. Native Windows ROM Builder included. ROM-free package; exact timing-passed bitstream and official Library validator passed. [Game guide](../Nintendo_8080/) / [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Nintendo_8080/Nintendo8080_Pocket.zip).
+
 ## December 12, 2026 - Mr. Do!
 
 - Released 1.0.0/B01, exact owner-tested P014 bitstream with restored full HUD, approved retro marquee and native Windows ROM Builder. ROM-free package; official Library validator passed. Formal timing closure outstanding. [Game guide](../Mr_Do/) / [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mr_Do/MrDo_Pocket.zip).

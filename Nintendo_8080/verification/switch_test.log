@@ -1,0 +1,13 @@
+load ready=1 fault=0
+PASS native hotload id=0 30 frames lit=1397 hash=8ffbf1fa62d35afd
+load ready=1 fault=0
+PASS native hotload id=1 30 frames lit=381 hash=45d584b51fca1f43
+load ready=1 fault=0
+PASS native hotload id=4 30 frames lit=381 hash=45d584b51fca1f43
+load ready=1 fault=0
+PASS native hotload id=7 30 frames lit=444 hash=979ca39aeb7773ea
+load ready=1 fault=0
+PASS native hotload id=10 30 frames lit=51058 hash=699e0da508e476db
+load ready=1 fault=0
+PASS native hotload id=0 30 frames lit=1397 hash=8ffbf1fa62d35afd
+PASS six native sessions; all RAM cleared, exact ROM/PROM bytes, scanout and pause after each switch

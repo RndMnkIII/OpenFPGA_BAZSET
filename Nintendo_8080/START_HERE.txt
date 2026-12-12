@@ -1,0 +1,17 @@
+BAZSET | Nintendo 8080 Arcade Collection | 1.0.0 (P008)
+
+Copy the Cores, Platforms, Assets and Presets folders to the root of your Pocket SD card.
+Run ROM Builder/BAZSET_Nintendo8080_ROM_Builder.exe on Windows.
+Use your own compatible MAME 0.289 archives: sheriff.zip, spacefev.zip, highsplt.zip,
+spacelnc.zip, helifire.zip. Select each game and the SD card, then build its ROM.
+The builder creates Assets/nintendo8080/common/<set>.rom (19,464 bytes each).
+Open the Nintendo 8080 Arcade Collection in Arcade Multi and select a game.
+Load another game from the Pocket menu without exiting the core.
+Select = coin; Start = one player; L = two players where applicable; R = mappable pause.
+Space Launcher uses D-pad left/right steering and A or Up for launch.
+See the game guide for individual controls. No game ROMs are included.
+
+Source: https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Nintendo_8080
+Patreon: https://www.patreon.com/c/bazset
+X: https://x.com/bazset_
+Happy Gaming!

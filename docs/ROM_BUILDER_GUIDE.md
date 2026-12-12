@@ -115,6 +115,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 | [Mr. Do!](../Mr_Do/) - 1.0.0 (P014) | mrdo.zip | Assets/mrdo/common/mrdo.rom (57,751 bytes) |
 | [Seicross Arcade Multi](../Seicross/) - 1.0.0 (P001) | seicross.zip, friskyt.zip, radrad.zip | Assets/seicross/bazset.Seicross/roms/&lt;set&gt;.rom (47,428 bytes each) |
 | [Sunsoft Arcade Collection](../Sunsoft_Arcade_Collection/) - 1.0.0 (P004) | ikki.zip, markham.zip, strnskil.zip, banbam.zip | Assets/ikkisunsoft/common/&lt;set&gt;.rom (176,648 bytes each) |
+| [Nintendo 8080 Arcade Collection](../Nintendo_8080/) - 1.0.0 (P008) | sheriff.zip, spacefev.zip, highsplt.zip, spacelnc.zip, helifire.zip | Assets/nintendo8080/common/&lt;set&gt;.rom (19,464 bytes each) |
 | [Sega System E Arcade Multi](../Sega_System_E/) - 1.0.0 (P003) | fantzn2.zip, hangonjr.zip, megrescu.zip, opaopa.zip, ridleofp.zip, slapshtr.zip, tetrisse.zip, transfrm.zip | Assets/segasysteme/bazset.SegaSystemE/roms/&lt;set&gt;.rom (303,108 bytes each) |
 | [Solomon's Key](../Solomons_Key/) - 1.0.0 (P002) | solomon.zip (arcade) | Assets/solomon/common/solomon.rom |
 | [Mysterious Stones](../Mysterious_Stones/) | mystston.zip, myststono.zip, myststonoi.zip | Assets/mystston/common/<game>.rom |

@@ -491,5 +491,19 @@
     "format": "521 x 165 grayscale, inverted 16-bit little-endian rotated CCW; exact round-trip verified",
     "new_zip_sha256": "20d5abe947279ab6aa74fe8e793e438b0ac6e2e19dffbaf5432c270cdb8cf4ef",
     "validator": "openfpga-validator@0.7.0 check: exit 0"
+  },
+  {
+    "platform_id": "nintendo8080",
+    "name": "Nintendo 8080 Arcade Collection",
+    "kind": "Owner-approved original Sheriff/rocket tribute art",
+    "sha256": "a8c962b309a5f4a78e8f107935bbfd9da8ed5604836c63f8d4a801e609883a1e",
+    "core_directory": "Nintendo_8080",
+    "published_package": "Nintendo_8080/Nintendo8080_Pocket.zip",
+    "platform_image": "Platforms/_images/nintendo8080.bin",
+    "artwork_bin_sha256": "e0eaf9f2b4719998a48047d96e5e64a3d13b846316d6d2664ee978a17a8eb8e8",
+    "packaging_source": "Nintendo_8080/metadata/Platforms/_images/nintendo8080.bin",
+    "format": "521 x 165 grayscale, inverted 16-bit little-endian rotated CCW; exact P008 artwork",
+    "new_zip_sha256": "2cf8a6c4d2c9966baa9cb7528547df3f26ad43d7e055ee052287fa9cbc8be869",
+    "validator": "openfpga-validator@0.7.0 check: exit 0"
   }
 ]

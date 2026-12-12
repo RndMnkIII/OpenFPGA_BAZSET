@@ -1,0 +1,33 @@
+{
+  "candidate": "P008 controls and audio repair private test",
+  "games": [
+    "sheriff",
+    "spacefev",
+    "highsplt",
+    "spacelnc",
+    "helifire"
+  ],
+  "source_lock_verified": 40,
+  "native_frame_receipt_matches": 45,
+  "prior_independent_exact_rgb_samples": 30,
+  "min_slack_ns": 0.118,
+  "timing_checks": 76,
+  "compressed_rbf_bytes": 1068352,
+  "bitstream_sha256": "1af65cc274a60da68ced64ef12c412006e04c9b61c1a1778f7d18da5f47b95da",
+  "rom_free_sha256": "7dc1c96199c68c69d43643501d022628d054c0dccecd637b64333d2bb7dbfb47",
+  "fit_summary": "Fitter Status : Successful - Sat Dec 12 13:46:36 2026\nQuartus Prime Version : 17.0.2 Build 602 07/19/2017 SJ Lite Edition\nRevision Name : ap_core\nTop-level Entity Name : apf_top\nFamily : Cyclone V\nDevice : 5CEBA4F23C8\nTiming Models : Final\nLogic utilization (in ALMs) : 3,901 / 18,480 ( 21 % )\nTotal registers : 2588\nTotal pins : 224 / 224 ( 100 % )\nTotal virtual pins : 0\nTotal block memory bits : 442,880 / 3,153,920 ( 14 % )\nTotal RAM Blocks : 56 / 308 ( 18 % )\nTotal DSP Blocks : 4 / 66 ( 6 % )\nTotal HSSI RX PCSs : 0\nTotal HSSI PMA RX Deserializers : 0\nTotal HSSI TX PCSs : 0\nTotal HSSI PMA TX Serializers : 0\nTotal PLLs : 2 / 4 ( 50 % )\nTotal DLLs : 0 / 4 ( 0 % )\n",
+  "final_validation": {
+    "official_validator_private": 0,
+    "official_validator_rom_free": 0,
+    "selectors": 5,
+    "per_asset_presets": 5,
+    "local_roms": 5,
+    "rom_free_roms": 0,
+    "marquee_pixels": 85965,
+    "control_checks": 90,
+    "launcher_real_frames": 1400,
+    "dac_transitions_sampled": 2338,
+    "stereo_pcm_checks": 6,
+    "physical_status": "Owner confirmed P008 works perfectly on Pocket on 2026-12-12"
+  }
+}

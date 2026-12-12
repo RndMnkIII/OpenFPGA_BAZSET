@@ -1,0 +1,2 @@
+PASS          90 individual actual APF key/profile tests plus P2 credit/start
+tb_p008_controls.sv:29: $finish called at 1800 (1s)

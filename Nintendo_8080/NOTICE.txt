@@ -1,0 +1,9 @@
+Nintendo 8080 Arcade Collection - BAZSET Analogue Pocket port and original family extension.
+Original Sheriff HDL: Andrea Bogazzi (Meathax), https://github.com/meathax/meatsauce/tree/00383ea96e0ba72af8039b32b895a952eec2d832/cores/sheriff
+Meathax granted the owner permission to port and redistribute his cores. Combined distribution GPL-3.0-or-later; preserve individual component terms.
+VM80A: Copyright 2014-2018 1801BM1@gmail.com, CC-BY 3.0 https://creativecommons.org/licenses/by/3.0/; exact original header preserved.
+T48 microcontroller kernel: Arnim Laeuger, synthesized-form BSD notice in T48-LICENSE.txt; original VHDL https://github.com/devsaurus/t48
+Family hardware behavior adapted from MAME 0.289 n8080.cpp, n8080_a.cpp and sn76477.cpp; BSD-3-Clause attribution in MAME-BSD-3-Clause.txt.
+Analogue APF template and Intel IP retain original notices.
+Original arcade games and trademarks belong to their respective rights holders. The approved Sheriff-and-rocket collection marquee is original generated tribute artwork, not an original Nintendo cabinet scan, approved by the owner. No affiliation implied.
+No original arcade ROMs distributed.

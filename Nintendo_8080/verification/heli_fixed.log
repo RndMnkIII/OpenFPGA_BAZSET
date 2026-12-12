@@ -1,0 +1,26 @@
+load ready=1 fault=0
+audio min=0 max=0 changes=0 nonzero=0 dacchanges=0 commands=0 volume=65535
+input frame 9 hash=16b573c9ec6f2e6b lit=51968
+audio min=0 max=0 changes=0 nonzero=0 dacchanges=0 commands=0 volume=65535
+input frame 19 hash=d43a7307398e6bb8 lit=51058
+audio min=0 max=0 changes=0 nonzero=0 dacchanges=0 commands=0 volume=65535
+input frame 29 hash=699e0da508e476db lit=51058
+audio min=0 max=0 changes=0 nonzero=0 dacchanges=0 commands=0 volume=65535
+input frame 39 hash=9758593b52ec7294 lit=50990
+audio min=897 max=3298 changes=322 nonzero=1638400 dacchanges=290 commands=0 volume=45885
+input frame 49 hash=2a8013f1a83289ac lit=51083
+audio min=27 max=510 changes=325 nonzero=1638400 dacchanges=298 commands=0 volume=5958
+input frame 59 hash=975fdad6ddbea1d4 lit=51083
+audio min=602 max=3911 changes=326 nonzero=1638400 dacchanges=294 commands=0 volume=59533
+input frame 69 hash=2604afbeecf162be lit=51083
+audio min=125 max=1531 changes=328 nonzero=1638400 dacchanges=296 commands=0 volume=18585
+input frame 79 hash=454578ef3cee3a79 lit=51083
+audio min=643 max=2009 changes=316 nonzero=1638400 dacchanges=284 commands=0 volume=32620
+input frame 89 hash=b111f736e3b83261 lit=51083
+audio min=813 max=3481 changes=321 nonzero=1638400 dacchanges=289 commands=0 volume=57366
+input frame 99 hash=6830d49999099819 lit=51083
+audio min=47 max=619 changes=327 nonzero=1638400 dacchanges=297 commands=0 volume=7467
+input frame 109 hash=7c43c97c18229556 lit=51083
+audio min=0 max=3473 changes=321 nonzero=1627513 dacchanges=290 commands=0 volume=55637
+input frame 119 hash=a8068f25b70501e8 lit=51083
+FINAL a8068f25b70501e8
