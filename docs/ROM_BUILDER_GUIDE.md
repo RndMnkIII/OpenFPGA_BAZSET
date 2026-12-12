@@ -112,6 +112,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 | [Bonze Adventure](../Bonze_Adventure/) - 1.0.0 (P011) | `bonzeadv.zip` and `cchip.zip` (cchip_upd78c11.bin; CRC32 43021521) | `Assets/bonzeadv/common/bonzeadv.rom` |
 | [Gorf](../Gorf/) - 1.1.0 (B02) | `gorf.zip` (World, eight 4 KiB program chips) and `votrsc01.zip` (sc01.bin; rebuild B01 assets) | `Assets/gorf/common/gorf.rom` |
 | [Irem M62](../Irem_M62/) - 1.0.0 (P014) | ldrun.zip, ldrun2.zip, ldrun3.zip, ldrun4.zip, kungfum.zip, horizon.zip, battroad.zip, kidniki.zip, spelunkr.zip, spelunk2.zip, youjyudn.zip | Assets/iremm62/bazset.IremM62/roms/<set>.rom (657,700 bytes each) |
+| [Mr. Do!](../Mr_Do/) - 1.0.0 (P014) | mrdo.zip | Assets/mrdo/common/mrdo.rom (57,751 bytes) |
 | [Seicross Arcade Multi](../Seicross/) - 1.0.0 (P001) | seicross.zip, friskyt.zip, radrad.zip | Assets/seicross/bazset.Seicross/roms/&lt;set&gt;.rom (47,428 bytes each) |
 | [Sunsoft Arcade Collection](../Sunsoft_Arcade_Collection/) - 1.0.0 (P004) | ikki.zip, markham.zip, strnskil.zip, banbam.zip | Assets/ikkisunsoft/common/&lt;set&gt;.rom (176,648 bytes each) |
 | [Sega System E Arcade Multi](../Sega_System_E/) - 1.0.0 (P003) | fantzn2.zip, hangonjr.zip, megrescu.zip, opaopa.zip, ridleofp.zip, slapshtr.zip, tetrisse.zip, transfrm.zip | Assets/segasysteme/bazset.SegaSystemE/roms/&lt;set&gt;.rom (303,108 bytes each) |

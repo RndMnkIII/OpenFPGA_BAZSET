@@ -8,7 +8,7 @@
 
 Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee for the game's story, controls and setup guide, or [search the full collection](https://bazset.github.io/OpenFPGA_BAZSET/).
 
-![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge) ![Projects](https://img.shields.io/badge/PROJECTS-26-eab308?style=for-the-badge) ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
+![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge) ![Projects](https://img.shields.io/badge/PROJECTS-27-eab308?style=for-the-badge) ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
 
 [![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK) [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
 
@@ -32,7 +32,7 @@ Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee f
 
 [Compatibility dashboard](docs/COMPATIBILITY.md) · [What's new](docs/WHATS_NEW.md) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
-**22 public releases · 4 development / experimental projects · 26 total**
+**23 public releases · 4 development / experimental projects · 27 total**
 
 [![Visit the arcade website](https://img.shields.io/badge/VISIT-BAZSET_ARCADE-f5bc2b?style=for-the-badge)](https://bazset.github.io/OpenFPGA_BAZSET/)
 
@@ -156,6 +156,7 @@ Enter Gottlieb's fantasy arcade adventure with four-direction combat.<br><br>
 </td>
 </tr>
 <tr>
+<td align="center" valign="top" width="50%"><a href="Mr_Do/"><img src="docs/assets/marquees/mrdo.png" alt="Mr. Do! BAZSET retro marquee" width="480"></a><br><h3><a href="Mr_Do/">Mr. Do!</a></h3><strong>Universal &middot; 1982</strong><br><em>Maze / Digging &middot; Vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mr_Do/MrDo_Pocket.zip">Download 1.0.0</a> &middot; <a href="Mr_Do/README.md">Game guide</a></td>
 <td align="center" valign="top" width="50%">
 <a href="Mug_Smashers/"><img src="docs/assets/readme/mugsmash.jpg" alt="Mug Smashers arcade marquee" width="480"></a><br>
 <h3><a href="Mug_Smashers/">Mug Smashers</a></h3>
@@ -167,6 +168,8 @@ A colourful Italian street brawler with weapon pickups.<br><br>
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mug_Smashers/MugSmashers_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Mug Smashers"></a><br><br>
 <a href="Mug_Smashers/#pocket-setup">Setup</a> · <a href="Mug_Smashers/#play-controls">Controls</a> · <a href="docs/assets/mug-smashers-title.webp">Original art</a>
 </td>
+</tr>
+<tr>
 <td align="center" width="50%">
 <a href="Mysterious_Stones/"><img src="docs/assets/readme/mystston.jpg" alt="Mysterious Stones arcade marquee" width="480"></a><br>
 <h3><a href="Mysterious_Stones/">Mysterious Stones</a></h3>
@@ -174,8 +177,6 @@ Technos Japan · 1984 · Arcade<br>
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mysterious_Stones/MysteriousStones_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-395f9f?style=flat-square" alt="Download Mysterious Stones"></a><br><br>
 <a href="Mysterious_Stones/#pocket-setup">Setup</a> · <a href="Mysterious_Stones/#play-controls">Controls</a> · <a href="docs/assets/marquees/mystston.png">Original art</a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
 <a href="Pack_n_Bang_Bang/"><img src="docs/assets/readme/packbang.jpg" alt="Pack 'n Bang Bang arcade marquee" width="480"></a><br>
 <h3><a href="Pack_n_Bang_Bang/">Pack 'n Bang Bang</a></h3>
@@ -188,6 +189,8 @@ Jump, dodge and unleash explosive mayhem.<br><br>
 <br><a href="https://www.patreon.com/bazset/posts/packn-bang-bang-177688956"><img src="https://img.shields.io/badge/PLAY-Patreon_post-181818?style=flat-square&logo=patreon&logoColor=white" alt="BAZSET Patreon gameplay and release post"></a><br><br>
 <a href="Pack_n_Bang_Bang/#pocket-setup">Setup</a> · <a href="Pack_n_Bang_Bang/#play-controls">Controls</a> · <a href="https://images.launchbox-app.com/5394ef0f-7756-4dc7-b9cb-b6e0349c6e11.jpg">Original art</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="Sega_System_1_2/"><img src="docs/assets/readme/segasys12.jpg" alt="Sega System 1 / System 2 arcade marquee" width="480"></a><br>
 <h3><a href="Sega_System_1_2/">Sega System 1 / System 2</a></h3>
@@ -199,12 +202,10 @@ Wonder Boy, Monster Land, Flicky, Choplifter and more in one Arcade Multi core (
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_1_2/SegaSystem12_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Sega System 1 / 2"></a><br><br>
 <a href="Sega_System_1_2/#pocket-setup">Setup</a> · <a href="Sega_System_1_2/#play-controls">Controls</a> · <a href="docs/assets/sega-system12/wbml-flyer.jpg">Original art</a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%"><a href="Sega_System_E/"><img src="docs/assets/marquees/segasysteme.png" alt="Sega System E arcade artwork" width="480"></a><br><h3><a href="Sega_System_E/">Sega System E Arcade Multi</a></h3><strong>Sega &middot; 1985-1988</strong><br><em>8-game Arcade Multi &middot; Horizontal and vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_E/Sega_System_E_Pocket.zip">Download 1.0.0</a> &middot; <a href="Sega_System_E/README.md">Game guide</a></td>
-<td align="center" valign="top" width="50%"><a href="Seicross/"><img src="docs/assets/marquees/seicross-color.webp" alt="Seicross arcade artwork" width="480"></a><br><h3><a href="Seicross/">Seicross Arcade Multi</a></h3><strong>Nichibutsu / Alice &middot; 1981-1984</strong><br><em>3-game Arcade Multi &middot; Horizontal and vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seicross/Seicross_Pocket.zip">Download 1.0.0</a> &middot; <a href="Seicross/README.md">Game guide</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="50%"><a href="Seicross/"><img src="docs/assets/marquees/seicross-color.webp" alt="Seicross arcade artwork" width="480"></a><br><h3><a href="Seicross/">Seicross Arcade Multi</a></h3><strong>Nichibutsu / Alice &middot; 1981-1984</strong><br><em>3-game Arcade Multi &middot; Horizontal and vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seicross/Seicross_Pocket.zip">Download 1.0.0</a> &middot; <a href="Seicross/README.md">Game guide</a></td>
 <td align="center" valign="top" width="50%">
 <a href="Solomons_Key/"><img src="docs/assets/readme/solomon.jpg" alt="Solomon's Key arcade marquee" width="480"></a><br>
 <h3><a href="Solomons_Key/">Solomon's Key</a></h3>
@@ -215,9 +216,9 @@ Puzzle-platform action with Dana's block magic. Owner-tested; timing qualificati
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Solomons_Key/SolomonsKey_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-395f9f?style=flat-square" alt="Download Solomon's Key core"></a><br><strong>Working P002</strong><br><br>
 <a href="Solomons_Key/#pocket-setup">Setup</a> · <a href="Solomons_Key/#play-controls">Controls</a> · <a href="https://images.launchbox-app.com/b077492e-6f15-49bc-aea1-dfd18ef50840.jpg">Original art</a>
 </td>
-<td align="center" valign="top" width="50%"><a href="Sunsoft_Arcade_Collection/"><img src="docs/assets/marquees/sunsoft_arcade_collection.jpg" alt="Sunsoft Arcade Collection colour marquee" width="480"></a><br><h3><a href="Sunsoft_Arcade_Collection/">Sunsoft Arcade Collection</a></h3><strong>Sun Electronics &middot; 1983-1985</strong><br><em>4-game Arcade Multi &middot; Horizontal</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sunsoft_Arcade_Collection/SunsoftArcadeCollection_Pocket.zip">Download 1.0.0</a> &middot; <a href="Sunsoft_Arcade_Collection/README.md">Game guide</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="50%"><a href="Sunsoft_Arcade_Collection/"><img src="docs/assets/marquees/sunsoft_arcade_collection.jpg" alt="Sunsoft Arcade Collection colour marquee" width="480"></a><br><h3><a href="Sunsoft_Arcade_Collection/">Sunsoft Arcade Collection</a></h3><strong>Sun Electronics &middot; 1983-1985</strong><br><em>4-game Arcade Multi &middot; Horizontal</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sunsoft_Arcade_Collection/SunsoftArcadeCollection_Pocket.zip">Download 1.0.0</a> &middot; <a href="Sunsoft_Arcade_Collection/README.md">Game guide</a></td>
 <td align="center" valign="top" width="50%">
 <a href="The_Berlin_Wall/"><img src="docs/assets/readme/berlwall.jpg" alt="The Berlin Wall arcade marquee" width="480"></a><br>
 <h3><a href="The_Berlin_Wall/">The Berlin Wall</a></h3>
@@ -228,6 +229,8 @@ Trap monsters, break blocks and collect fruit in Kaneko’s platform puzzle.<br>
 <a href="The_Berlin_Wall/BerlinWall_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-395f9f?style=flat-square" alt="Download Berlin Wall core"></a><br><br>
 <a href="The_Berlin_Wall/#pocket-setup">Setup</a> · <a href="The_Berlin_Wall/#play-controls">Controls</a> · <a href="https://images.launchbox-app.com/1dba1086-612e-4542-899b-bed68289f52c.jpg">Original art</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="Toki/"><img src="docs/assets/readme/toki.jpg" alt="Toki arcade marquee" width="480"></a><br>
 <h3><a href="Toki/">Toki</a></h3>
@@ -240,8 +243,6 @@ Owner-play-tested arcade accuracy, authentic slowdown &amp; Cutting Room Floor e
 <br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Toki/Toki_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Toki"></a><br><br>
 <a href="Toki/#pocket-setup">Setup</a> · <a href="Toki/#play-controls">Controls</a> · <a href="docs/assets/toki-japanese-flyer.webp">Original art</a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
 <a href="Turtle_Ship/"><img src="docs/assets/readme/turtship.jpg" alt="Turtle Ship arcade marquee" width="480"></a><br>
 <h3><a href="Turtle_Ship/">Turtle Ship</a></h3>
@@ -254,6 +255,8 @@ Take to the skies in this rare scrolling arcade shooter.<br><br>
 <br><a href="https://www.patreon.com/bazset/posts/turtle-ship-1988-177458428"><img src="https://img.shields.io/badge/PLAY-Patreon_post-181818?style=flat-square&logo=patreon&logoColor=white" alt="BAZSET Patreon gameplay and release post"></a><br><br>
 <a href="Turtle_Ship/#pocket-setup">Setup</a> · <a href="Turtle_Ship/#play-controls">Controls</a> · <a href="https://data.spludlow.co.uk/mame/machine/turtship.png">Original art</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="Mr_Do_Castle_Family/"><img src="docs/assets/readme/docastlefamily.jpg" alt="Universal Do! Castle Family arcade marquee" width="480"></a><br>
 <h3><a href="Mr_Do_Castle_Family/">Universal Do! Castle Family</a></h3>
@@ -264,6 +267,7 @@ Nine classics in one Arcade Multi core, with in-core game switching and pause.<b
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mr_Do_Castle_Family/DoCastleFamily_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-395f9f?style=flat-square" alt="Download Universal Do! Castle Family"></a><br><br>
 <a href="Mr_Do_Castle_Family/#pocket-setup">Setup</a> · <a href="Mr_Do_Castle_Family/#play-controls">Controls</a> · <a href="docs/assets/marquees/docastlefamily.png">Original art</a>
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 

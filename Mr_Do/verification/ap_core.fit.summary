@@ -1,0 +1,20 @@
+Fitter Status : Successful - Sat Dec 12 13:36:04 2026
+Quartus Prime Version : 17.0.2 Build 602 07/19/2017 SJ Lite Edition
+Revision Name : ap_core
+Top-level Entity Name : apf_top
+Family : Cyclone V
+Device : 5CEBA4F23C8
+Timing Models : Final
+Logic utilization (in ALMs) : 3,669 / 18,480 ( 20 % )
+Total registers : 4288
+Total pins : 224 / 224 ( 100 % )
+Total virtual pins : 0
+Total block memory bits : 535,680 / 3,153,920 ( 17 % )
+Total RAM Blocks : 71 / 308 ( 23 % )
+Total DSP Blocks : 0 / 66 ( 0 % )
+Total HSSI RX PCSs : 0
+Total HSSI PMA RX Deserializers : 0
+Total HSSI TX PCSs : 0
+Total HSSI PMA TX Serializers : 0
+Total PLLs : 2 / 4 ( 50 % )
+Total DLLs : 0 / 4 ( 0 % )

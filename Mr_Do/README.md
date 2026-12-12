@@ -1,0 +1,121 @@
+<a name="cabinet"></a>
+<div align="center">
+
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/"><img src="../docs/assets/bazset-logo-transparent.png" width="68" alt="BAZSET" align="middle"></a> &nbsp; <strong><a href="https://bazset.github.io/OpenFPGA_BAZSET/">OpenFPGA COLLECTION</a></strong>
+
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/#mr_do"><img src="../docs/assets/marquees/mrdo.png" alt="Mr. Do! BAZSET retro marquee" width="800"></a>
+
+# Mr. Do!
+
+**UNIVERSAL &middot; 1982 &middot; ANALOGUE POCKET**
+
+![Core](https://img.shields.io/badge/CORE-1.0.0-8b5cf6?style=for-the-badge) ![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![Release](https://img.shields.io/badge/POCKET-Download_available-2ea44f?style=for-the-badge)
+
+[![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_Core_1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mr_Do/MrDo_Pocket.zip)
+
+[![ROM Builder EXE](https://img.shields.io/badge/DOWNLOAD-Windows_ROM_Builder_EXE-238636?style=for-the-badge&logo=windows)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mr_Do/BAZSET_MrDo_ROM_Builder.exe)
+
+[![How to install](https://img.shields.io/badge/START_HERE-ROM_Builder_Tutorial-f5bc2b?style=for-the-badge)](../docs/ROM_BUILDER_GUIDE.md)
+
+[Follow BAZSET](https://www.patreon.com/c/bazset) &middot; [FPGA Source](source/) &middot; [All BAZSET Cores](../)
+
+[Controls](#play-controls) &middot; [Setup](#pocket-setup) &middot; [Playing tips](#play-tips) &middot; [Hardware](#arcade-board) &middot; [Gallery](#arcade-gallery)
+
+</div>
+
+---
+
+## Welcome to Mr. Do!
+
+Dig tunnels, collect cherries, dodge monsters and use your power ball or falling apples to clear the scene. Universal's colourful 1982 maze classic comes to Analogue Pocket through a port of Darren Olafson's existing MiSTer hardware implementation. The owner confirmed P014 working perfectly with the complete HUD visible.
+
+| Pocket guide | Maze / Digging |
+| --- | --- |
+| Original display | Vertical |
+| Multiplayer | Not independently verified on Pocket |
+| ROM input | mrdo.zip |
+| Release | 1.0.0 / B01, tested P014 |
+
+[Compatibility dashboard](../docs/COMPATIBILITY.md) &middot; [What's new](../docs/WHATS_NEW.md) &middot; [Report an issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+
+<a name="arcade-gallery"></a>
+## Screenshots and arcade artwork
+
+<table><tr><td align="center"><img src="https://images.launchbox-app.com/177cdce8-0574-4079-96f8-a27d77e0fbf9.png" alt="Original Mr. Do! arcade title screen" width="192"><br>Original title</td><td align="center"><img src="https://images.launchbox-app.com/b9e6fadc-0528-48b0-b40a-08648ba49e31.png" alt="Original Mr. Do! arcade gameplay" width="192"><br>Original gameplay</td></tr></table>
+
+Historical reference images, not Pocket captures. [LaunchBox arcade image gallery](https://gamesdb.launchbox-app.com/games/images/26702-mr-do) &middot; [Universal's 1982 arcade flyer](https://flyers.arcade-museum.com/videogames/show/4070). The grayscale menu marquee is a new owner-approved BAZSET design inspired by period typography, not a copy of the original marquee. Original game art belongs to its rights holders.
+
+## Did you know?
+
+- Universal released the original arcade game in 1982.
+- The 4-way joystick and single action button are the original arcade controls.
+- The board uses a Z80 and two SN76489 sound chips.
+- The original machine has a vertical display and supports two players; Pocket multiplayer is not independently verified.
+
+[Arcade Museum machine and hardware reference](https://www.arcade-museum.com/tech-center/machine/mrdo).
+
+<a name="play-tips"></a>
+## Playing tips
+
+Collect cherries in groups, use your power ball when an enemy blocks a tunnel, and watch for falling apples. Plan escape routes rather than digging yourself into a dead end.
+
+<a name="arcade-board"></a>
+## Inside the arcade hardware
+
+- Main CPU: Zilog Z80, approximately 4.1 MHz.
+- Sound: two SN76489 chips, mono arcade sound.
+- Original display: portrait raster, approximately 59.94 Hz.
+- Pocket output: full native 256 x 192 active content, padded to 272 x 208 before 270-degree rotation.
+
+[Arcade Museum reference](https://www.arcade-museum.com/tech-center/machine/mrdo). Original arcade specifications are distinct from Pocket qualification.
+
+## Game information
+
+| | Details |
+| --- | --- |
+| Developer / publisher | Universal |
+| Year | 1982 |
+| Genre | Maze / digging |
+| Pocket port | BAZSET |
+| Upstream FPGA hardware | Darren Olafson / MiSTer-devel |
+| Release | 1.0.0 (B01), exact P014 bitstream |
+| Hardware testing | Owner confirmed working perfectly |
+| Formal timing | Outstanding; fitted successfully |
+| Dock, sleep, multiplayer | Not independently qualified |
+
+<a name="play-controls"></a>
+## Pocket controls
+
+<img src="../docs/assets/controls-mr_do.svg" alt="Mr. Do! Pocket controller guide" width="800">
+
+| Input | Action |
+| --- | --- |
+| D-pad | Move / dig |
+| A | Fire power ball |
+| Select | Coin |
+| Start | Start |
+| L | Pause (mappable) |
+
+<a name="pocket-setup"></a>
+## ROM Builder and installation
+
+1. [Download the core ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mr_Do/MrDo_Pocket.zip) and extract Cores, Platforms and Assets to your Pocket SD card root.
+2. Run the included native Windows [BAZSET ROM Builder EXE](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mr_Do/BAZSET_MrDo_ROM_Builder.exe) using your own lawful MAME mrdo.zip (0.289 reference).
+3. Copy the verified 57,751-byte mrdo.rom to Assets/mrdo/common/mrdo.rom.
+4. Launch Mr. Do! under Arcade in openFPGA.
+
+No game ROMs are included. See the [beginner ROM Builder guide](../docs/ROM_BUILDER_GUIDE.md).
+
+## Developer information
+
+[Build instructions](BUILD.md) &middot; [Development history](DEVELOPMENT.md) &middot; [Verification](verification/) &middot; [Release checksums](RELEASE_SHA256.json).
+
+P013 corrected uninitialized DIP defaults (Rack Test off); P014 restored the entire HUD. The owner-tested P014 bitstream is unchanged for release. The core fits in 3,669 ALMs (20%); TimeQuest reports negative timing slack, so formal timing closure remains outstanding.
+
+**Credits:** Darren Olafson, [MiSTer-devel Arcade-MrDo_MiSTer](https://github.com/MiSTer-devel/Arcade-MrDo_MiSTer/tree/3d60852b205ded0876a3c5c604786929ae8df4e1), GPL-2.0. See [license](COPYING-GPL-2.0.txt) and [notices](NOTICE.txt). Pocket port and original retro marquee: BAZSET.
+
+## Follow BAZSET
+
+[Patreon](https://www.patreon.com/c/bazset) &middot; [Slop Goblins Discord](https://discord.gg/epjZXhukK) &middot; [X](https://x.com/bazset_)
+
+**Happy Gaming!**

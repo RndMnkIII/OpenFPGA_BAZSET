@@ -1,0 +1,3 @@
+BAZSET ROM BUILDER | Mr. Do!
+Required: mrdo.zip  |  MAME 0.289 reference
+Pocket SD location: /Assets/mrdo/common/mrdo.rom

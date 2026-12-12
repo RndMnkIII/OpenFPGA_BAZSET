@@ -3,6 +3,10 @@
 
 # What's new
 
+## December 12, 2026 - Mr. Do!
+
+- Released 1.0.0/B01, exact owner-tested P014 bitstream with restored full HUD, approved retro marquee and native Windows ROM Builder. ROM-free package; official Library validator passed. Formal timing closure outstanding. [Game guide](../Mr_Do/) / [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mr_Do/MrDo_Pocket.zip).
+
 ## December 12, 2026 - Sega System E Arcade Multi
 
 - Eight-game Arcade Multi, owner-tested P003 working. ROM-free 1.0.0 release with approved Opa-Opa grayscale marquee, correct game rotation, native Windows GUI ROM Builder and exact P003 bitstream. Official Library package validator passed. [Game guide](../Sega_System_E/) / [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_E/Sega_System_E_Pocket.zip).
