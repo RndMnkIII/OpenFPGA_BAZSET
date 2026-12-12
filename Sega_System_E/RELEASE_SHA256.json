@@ -2,15 +2,16 @@
   "version": "1.0.0",
   "tested_candidate": "P003",
   "owner_test": "Owner reported works perfectly on Pocket, December 12, 2026",
-  "zip_sha256": "20d5abe947279ab6aa74fe8e793e438b0ac6e2e19dffbaf5432c270cdb8cf4ef",
-  "zip_bytes": 560550,
+  "zip_sha256": "c0ab2b23a56a99e5c222b3349d15ae44d5518c6000e00351cb9f16fa4bc3bf1c",
+  "zip_bytes": 577779,
   "bitstream_sha256": "fcf5e8ed04adc3baa4e870b037eeb26c62799250d23cf35049d9a34a093123a0",
   "builder_sha256": "2098960b4923ade250e4118e3dba8167e67533577446a11a98241b8602093ae8",
-  "artwork_bin_sha256": "7d838354615f19a4d34d104ba268254d5e454030e6e785938f975f4aee3c7293",
-  "artwork_png_sha256": "d94a6ccdcd8ef70f0d42e54db5afb2e13530c8ec3c5712cf2296646b26a64fb3",
+  "artwork_bin_sha256": "68ac085e5f29376edd4694eaa170124b5ea7095181ede6d1ca9846d374ff6115",
+  "artwork_png_sha256": "2d19300fe11a9d990c2a19538f7848d5d0999b86e0bc39ab9f5a7d6eaeec531d",
   "rom_count": 0,
   "instances": 8,
   "private_bitstream_unchanged": true,
   "timing_reported_minimum_slack_ns": 0.119,
-  "source_files": 97
+  "source_files": 97,
+  "website_color_sha256": "176444ff9aec9d0c4282b2b7e31d366f09d56132f4333538b994dc26f822c2b0"
 }

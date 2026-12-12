@@ -67,6 +67,8 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 
 ## ROM Builder and controls
 
+**Menu artwork** · The December 12 artwork update for Irem M62, Mr. Do!, Nintendo 8080, Sega System E, Sunsoft and Taito L preserves all six tested bitstreams. The compatibility notes above still apply. [Update the picture without rebuilding your ROMs](ROM_BUILDER_GUIDE.md#pocket-menu-artwork).
+
 All public packages omit game ROMs. Use the included builder where provided and supply your own compatible ROM archives. See the [illustrated ROM Builder guide](ROM_BUILDER_GUIDE.md).
 
 ### Released — ROM requirements

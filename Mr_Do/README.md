@@ -3,7 +3,7 @@
 
 <a href="https://bazset.github.io/OpenFPGA_BAZSET/"><img src="../docs/assets/bazset-logo-transparent.png" width="68" alt="BAZSET" align="middle"></a> &nbsp; <strong><a href="https://bazset.github.io/OpenFPGA_BAZSET/">OpenFPGA COLLECTION</a></strong>
 
-<a href="https://bazset.github.io/OpenFPGA_BAZSET/#mr_do"><img src="../docs/assets/marquees/mrdo.png" alt="Mr. Do! BAZSET retro marquee" width="800"></a>
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/#mr_do"><img src="../docs/assets/arcade/mrdo-flyer.webp" alt="Mr. Do! — original striped Mr. Do! title" width="800"></a>
 
 # Mr. Do!
 
@@ -41,9 +41,11 @@ Dig tunnels, collect cherries, dodge monsters and use your power ball or falling
 <a name="arcade-gallery"></a>
 ## Screenshots and arcade artwork
 
+[View the colour marquee](../docs/assets/arcade/mrdo-flyer.webp) · [Pocket preview](../docs/assets/marquees/mrdo.png) · [Original Mr. Do! artwork](https://images.launchbox-app.com/2d25316a-3eb2-4704-b13b-ed21313aacb5.jpg)
+
 <table><tr><td align="center"><img src="https://images.launchbox-app.com/177cdce8-0574-4079-96f8-a27d77e0fbf9.png" alt="Original Mr. Do! arcade title screen" width="192"><br>Original title</td><td align="center"><img src="https://images.launchbox-app.com/b9e6fadc-0528-48b0-b40a-08648ba49e31.png" alt="Original Mr. Do! arcade gameplay" width="192"><br>Original gameplay</td></tr></table>
 
-Historical reference images, not Pocket captures. [LaunchBox arcade image gallery](https://gamesdb.launchbox-app.com/games/images/26702-mr-do) &middot; [Universal's 1982 arcade flyer](https://flyers.arcade-museum.com/videogames/show/4070). The grayscale menu marquee is a new owner-approved BAZSET design inspired by period typography, not a copy of the original marquee. Original game art belongs to its rights holders.
+Historical reference images, not Pocket captures. [LaunchBox arcade image gallery](https://gamesdb.launchbox-app.com/games/images/26702-mr-do) &middot; [Universal's 1982 arcade flyer](https://flyers.arcade-museum.com/videogames/show/4070). Original game art belongs to its rights holders.
 
 ## Did you know?
 
@@ -99,9 +101,13 @@ Collect cherries in groups, use your power ball when an enemy blocks a tunnel, a
 <a name="pocket-setup"></a>
 ## ROM Builder and installation
 
+[Quick start](START_HERE.txt) · [Release checksums](RELEASE_SHA256.json) · [Pocket artwork guide](../docs/ROM_BUILDER_GUIDE.md#pocket-menu-artwork)
+
+**Already installed?** Copy only `Platforms/_images/mrdo.bin` from the ZIP to the same location on your SD card to update the menu picture. Your existing ROMs and saves can stay in place.
+
 1. [Download the core ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mr_Do/MrDo_Pocket.zip) and extract Cores, Platforms and Assets to your Pocket SD card root.
 2. Run the included native Windows [BAZSET ROM Builder EXE](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mr_Do/BAZSET_MrDo_ROM_Builder.exe) using your own lawful MAME mrdo.zip (0.289 reference).
-3. Copy the verified 57,751-byte mrdo.rom to Assets/mrdo/common/mrdo.rom.
+3. Copy the verified 57,751-byte mrdo.rom to `Assets/mrdo/common/mrdo.rom`.
 4. Launch Mr. Do! under Arcade in openFPGA.
 
 No game ROMs are included. See the [beginner ROM Builder guide](../docs/ROM_BUILDER_GUIDE.md).
@@ -112,10 +118,22 @@ No game ROMs are included. See the [beginner ROM Builder guide](../docs/ROM_BUIL
 
 P013 corrected uninitialized DIP defaults (Rack Test off); P014 restored the entire HUD. The owner-tested P014 bitstream is unchanged for release. The core fits in 3,669 ALMs (20%); TimeQuest reports negative timing slack, so formal timing closure remains outstanding.
 
-**Credits:** Darren Olafson, [MiSTer-devel Arcade-MrDo_MiSTer](https://github.com/MiSTer-devel/Arcade-MrDo_MiSTer/tree/3d60852b205ded0876a3c5c604786929ae8df4e1), GPL-2.0. See [license](COPYING-GPL-2.0.txt) and [notices](NOTICE.txt). Pocket port and original retro marquee: BAZSET.
+**Credits:** Darren Olafson, [MiSTer-devel Arcade-MrDo_MiSTer](https://github.com/MiSTer-devel/Arcade-MrDo_MiSTer/tree/3d60852b205ded0876a3c5c604786929ae8df4e1), GPL-2.0. See [license](COPYING-GPL-2.0.txt) and [notices](NOTICE.txt). Pocket port and marquee layout by BAZSET.
+
+---
+
+<div align="center">
 
 ## Follow BAZSET
 
-[Patreon](https://www.patreon.com/c/bazset) &middot; [Slop Goblins Discord](https://discord.gg/epjZXhukK) &middot; [X](https://x.com/bazset_)
+<a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
+
+Follow my arcade builds on [Patreon](https://www.patreon.com/c/bazset) for Quips and previews, catch new releases on [X](https://x.com/bazset_), or join me in [Slop Goblins](https://discord.gg/epjZXhukK) to talk arcade hardware.
+
+[![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK) [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
+
+[Explore the arcade](https://bazset.github.io/OpenFPGA_BAZSET/) · [All cores](../) · [Back to the top](#cabinet)
 
 **Happy Gaming!**
+
+</div>

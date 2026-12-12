@@ -3,7 +3,7 @@
 
 <a href="https://bazset.github.io/OpenFPGA_BAZSET/"><img src="../docs/assets/bazset-logo-transparent.png" width="68" alt="BAZSET" align="middle"></a> &nbsp; <strong><a href="https://bazset.github.io/OpenFPGA_BAZSET/">OpenFPGA COLLECTION</a></strong>
 
-<a href="https://bazset.github.io/OpenFPGA_BAZSET/#nintendo_8080"><img src="../docs/assets/arcade/nintendo8080/marquee-color.jpg" alt="Nintendo 8080 collection marquee" width="800"></a>
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/#nintendo_8080"><img src="../docs/assets/arcade/nintendo8080-sheriff.png" alt="Nintendo 8080 Arcade Collection — Sheriff western artwork" width="800"></a>
 
 # Nintendo 8080 Arcade Collection
 
@@ -44,17 +44,27 @@ Five early Nintendo arcade classics in one selectable Pocket core. Defend the sh
 <a name="arcade-gallery"></a>
 ## Screenshots and arcade artwork
 
+[View the colour marquee](../docs/assets/arcade/nintendo8080-sheriff.png) · [Pocket preview](../docs/assets/marquees/nintendo8080.png) · [Original Sheriff artwork](https://flyers.arcade-museum.com/videogame-flyers/1/sheriff-01887-01.jpg)
+
 <table><tr><td align="center"><img src="../docs/assets/arcade/nintendo8080/sheriff.png" width="150" alt="Sheriff simulation"><br>Sheriff</td><td align="center"><img src="../docs/assets/arcade/nintendo8080/spacefev.png" width="150" alt="Space Fever simulation"><br>Space Fever</td><td align="center"><img src="../docs/assets/arcade/nintendo8080/highsplt.png" width="150" alt="SF-HiSplitter simulation"><br>SF-HiSplitter</td><td align="center"><img src="../docs/assets/arcade/nintendo8080/spacelnc.png" width="150" alt="Space Launcher simulation"><br>Space Launcher</td><td align="center"><img src="../docs/assets/arcade/nintendo8080/helifire.png" width="150" alt="HeliFire simulation"><br>HeliFire</td></tr></table>
 
-Actual FPGA simulation frame captures, not physical Pocket photographs. The collection marquee is an owner-approved original retro tribute; the ZIP contains the matching 521 x 165 grayscale Pocket artwork.
+These frames come from FPGA simulation.
+
+## Did you know?
+
+- Sheriff lets you run one way and fire another. The Pocket keeps aiming independent of movement with B and X.
+- Space Fever and SF-HiSplitter each give you three game modes. Choose one with B, X or Y.
+- These games use an 8080 for the game logic and an 8035-family controller for sound. All five use a vertical display.
+
+See the [original board and input definitions in MAME](https://github.com/mamedev/mame/blob/mame0289/src/mame/nintendo/n8080.cpp) and the [Pocket button map](#play-controls).
 
 <a name="play-tips"></a>
 ## Playing tips
 
-- **Sheriff:** Move with the D-pad and rotate your aim using B and X; fire with A.
-- **Space Fever and SF-HiSplitter:** Select game A, B or C, move and fire.
-- **Space Launcher:** Steer left/right and launch with A or Up.
-- **HeliFire:** Move with the D-pad and fire with A.
+- **Sheriff** — Keep your aim on a gap between buildings while you sidestep incoming shots.
+- **Space Fever and SF-HiSplitter** — Clear a column on the edge of a formation first to open up room to dodge.
+- **Space Launcher** — Line up a gap before launching with A or Up, then steer left or right.
+- **HeliFire** — Change depth to dodge fire, then move back under your next target.
 
 <a name="arcade-board"></a>
 ## Original arcade hardware
@@ -64,6 +74,16 @@ Actual FPGA simulation frame captures, not physical Pocket photographs. The coll
 | Main CPU | Intel 8080-compatible |
 | Sound | 8035-family microcontroller with discrete sound circuitry / DAC |
 | Native active raster | 256 x 224, rotated vertically |
+
+## Game information
+
+| | Details |
+| --- | --- |
+| Arcade games | 5 games |
+| Arcade years | 1979–1980 |
+| Arcade company | Nintendo |
+| Genres | Western and space shooters |
+| Pocket port | BAZSET for Analogue Pocket |
 | Pocket category | Arcade Multi |
 | Release | 1.0.0 (P008) |
 | Status | Owner-tested working; Dock and multiplayer not independently verified |
@@ -87,16 +107,20 @@ Reference: [MAME Nintendo 8080 driver](https://github.com/mamedev/mame/blob/mame
 | R | Mappable pause |
 
 <a name="pocket-setup"></a>
-## Pocket setup
+## ROM Builder and installation
+
+[Quick start](START_HERE.txt) · [Release checksums](RELEASE_SHA256.json) · [Pocket artwork guide](../docs/ROM_BUILDER_GUIDE.md#pocket-menu-artwork)
+
+**Already installed?** Copy only `Platforms/_images/nintendo8080.bin` from the ZIP to the same location on your SD card to update the menu picture. Your existing ROMs and saves can stay in place.
 
 1. Extract the ROM-free package and copy Assets, Cores, Platforms and Presets to the SD root.
 2. Run the included Windows GUI ROM Builder, select your own compatible MAME 0.289 archives and target SD card.
-3. Build the desired games. The output is Assets/nintendo8080/common/<set>.rom (19,464 bytes each).
+3. Build the desired games. The output is `Assets/nintendo8080/common/<set>.rom` (19,464 bytes each).
 4. Open Arcade Multi, select Nintendo 8080 Arcade Collection, and select a game. Load another game through the Pocket menu without exiting the core.
 
 No game ROMs are supplied. The ROM builder validates the archive contents and prevents overwriting a different file.
 
-## Development and credits
+## Developer information and credits
 
 - Original Sheriff HDL: [Meathax](https://github.com/meathax/meatsauce/tree/00383ea96e0ba72af8039b32b895a952eec2d832/cores/sheriff), with permission to port.
 - Pocket port and family extension: BAZSET. Thanks to the original CPU and sound core contributors and MAME developers.
@@ -107,7 +131,15 @@ No game ROMs are supplied. The ROM builder validates the archive contents and pr
 
 <div align="center">
 
-[Follow BAZSET on Patreon](https://www.patreon.com/c/bazset) &middot; [Follow on X](https://x.com/bazset_)
+## Follow BAZSET
+
+<a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
+
+Follow my arcade builds on [Patreon](https://www.patreon.com/c/bazset) for Quips and previews, catch new releases on [X](https://x.com/bazset_), or join me in [Slop Goblins](https://discord.gg/epjZXhukK) to talk arcade hardware.
+
+[![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK) [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
+
+[Explore the arcade](https://bazset.github.io/OpenFPGA_BAZSET/) · [All cores](../) · [Back to the top](#cabinet)
 
 **Happy Gaming!**
 

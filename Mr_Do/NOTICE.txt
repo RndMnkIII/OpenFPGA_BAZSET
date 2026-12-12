@@ -1,1 +1,4 @@
-Mr. Do! Pocket port by BAZSET. Existing GPL-2.0 Mr. Do! hardware HDL: Darren Olafson (March 2021), MiSTer-devel/Arcade-MrDo_MiSTer, commit 3d60852b205ded0876a3c5c604786929ae8df4e1. CPU/other module copyright notices remain in source. Pocket APF framework and vendor IP retain their original notices. Original BAZSET owner-approved retro marquee, not the original game marquee. Mr. Do! and its game assets belong to their rights holders. No game ROMs included.
+Mr. Do! Pocket port by BAZSET. Existing GPL-2.0 Mr. Do! hardware HDL: Darren Olafson (March 2021), MiSTer-devel/Arcade-MrDo_MiSTer, commit 3d60852b205ded0876a3c5c604786929ae8df4e1. CPU/other module copyright notices remain in source. Pocket APF framework and vendor IP retain their original notices. Mr. Do! and its game assets belong to their rights holders. No game ROMs included.
+
+Marquee adapted from the Mr. Do! arcade flyer. Original artwork and trademarks belong to their respective owners.
+Artwork source: https://images.launchbox-app.com/2d25316a-3eb2-4704-b13b-ed21313aacb5.jpg

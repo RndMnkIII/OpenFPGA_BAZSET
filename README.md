@@ -143,7 +143,7 @@ Race classic sports cars along winding, timed courses in Kaneko's 1995 overhead 
 </td>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%"><a href="Irem_M62/"><img src="docs/assets/marquees/iremm62.png" alt="Irem M62 arcade system" width="480"></a><br><h3><a href="Irem_M62/">Irem M62</a></h3><strong>Irem &middot; 1984–1986</strong><br><em>11-game Arcade Multi &middot; Horizontal and vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Irem_M62/IremM62_Pocket.zip">Download 1.0.0</a> &middot; <a href="Irem_M62/README.md">Game guide</a></td>
+<td align="center" valign="top" width="50%"><a href="Irem_M62/"><img src="docs/assets/arcade/iremm62-kungfu.png" alt="Irem M62 — Kung-Fu Master fighting scene" width="480"></a><br><h3><a href="Irem_M62/">Irem M62</a></h3><strong>Irem &middot; 1984–1986</strong><br><em>11-game Arcade Multi &middot; Horizontal and vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Irem_M62/IremM62_Pocket.zip">Download 1.0.0</a> &middot; <a href="Irem_M62/README.md">Game guide</a></td>
 <td align="center" valign="top" width="50%">
 <a href="Krull/"><img src="docs/assets/readme/krull.jpg" alt="Krull original arcade marquee" width="480"></a><br>
 <h3><a href="Krull/">Krull</a></h3>
@@ -156,7 +156,7 @@ Enter Gottlieb's fantasy arcade adventure with four-direction combat.<br><br>
 </td>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%"><a href="Mr_Do/"><img src="docs/assets/marquees/mrdo.png" alt="Mr. Do! BAZSET retro marquee" width="480"></a><br><h3><a href="Mr_Do/">Mr. Do!</a></h3><strong>Universal &middot; 1982</strong><br><em>Maze / Digging &middot; Vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mr_Do/MrDo_Pocket.zip">Download 1.0.0</a> &middot; <a href="Mr_Do/README.md">Game guide</a></td>
+<td align="center" valign="top" width="50%"><a href="Mr_Do/"><img src="docs/assets/arcade/mrdo-flyer.webp" alt="Mr. Do! — original striped Mr. Do! title" width="480"></a><br><h3><a href="Mr_Do/">Mr. Do!</a></h3><strong>Universal &middot; 1982</strong><br><em>Maze / Digging &middot; Vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mr_Do/MrDo_Pocket.zip">Download 1.0.0</a> &middot; <a href="Mr_Do/README.md">Game guide</a></td>
 <td align="center" valign="top" width="50%">
 <a href="Mug_Smashers/"><img src="docs/assets/readme/mugsmash.jpg" alt="Mug Smashers arcade marquee" width="480"></a><br>
 <h3><a href="Mug_Smashers/">Mug Smashers</a></h3>
@@ -177,7 +177,7 @@ Technos Japan · 1984 · Arcade<br>
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mysterious_Stones/MysteriousStones_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-395f9f?style=flat-square" alt="Download Mysterious Stones"></a><br><br>
 <a href="Mysterious_Stones/#pocket-setup">Setup</a> · <a href="Mysterious_Stones/#play-controls">Controls</a> · <a href="docs/assets/marquees/mystston.png">Original art</a>
 </td>
-<td align="center" valign="top" width="50%"><a href="Nintendo_8080/"><img src="docs/assets/arcade/nintendo8080/marquee-color.jpg" alt="Nintendo 8080 arcade artwork" width="480"></a><br><h3><a href="Nintendo_8080/">Nintendo 8080 Arcade Collection</a></h3><strong>Nintendo &middot; 1979-1980</strong><br><em>5-game Arcade Multi &middot; Vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Nintendo_8080/Nintendo8080_Pocket.zip">Download 1.0.0</a> &middot; <a href="Nintendo_8080/README.md">Game guide</a></td>
+<td align="center" valign="top" width="50%"><a href="Nintendo_8080/"><img src="docs/assets/arcade/nintendo8080-sheriff.png" alt="Nintendo 8080 Arcade Collection — Sheriff western artwork" width="480"></a><br><h3><a href="Nintendo_8080/">Nintendo 8080 Arcade Collection</a></h3><strong>Nintendo &middot; 1979-1980</strong><br><em>5-game Arcade Multi &middot; Vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Nintendo_8080/Nintendo8080_Pocket.zip">Download 1.0.0</a> &middot; <a href="Nintendo_8080/README.md">Game guide</a></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="50%">
@@ -205,7 +205,7 @@ Wonder Boy, Monster Land, Flicky, Choplifter and more in one Arcade Multi core (
 </td>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%"><a href="Sega_System_E/"><img src="docs/assets/marquees/segasysteme.png" alt="Sega System E arcade artwork" width="480"></a><br><h3><a href="Sega_System_E/">Sega System E Arcade Multi</a></h3><strong>Sega &middot; 1985-1988</strong><br><em>8-game Arcade Multi &middot; Horizontal and vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_E/Sega_System_E_Pocket.zip">Download 1.0.0</a> &middot; <a href="Sega_System_E/README.md">Game guide</a></td>
+<td align="center" valign="top" width="50%"><a href="Sega_System_E/"><img src="docs/assets/arcade/segasysteme-opa.png" alt="Sega System E Arcade Multi — Opa-Opa over the hills" width="480"></a><br><h3><a href="Sega_System_E/">Sega System E Arcade Multi</a></h3><strong>Sega &middot; 1985-1988</strong><br><em>8-game Arcade Multi &middot; Horizontal and vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_E/Sega_System_E_Pocket.zip">Download 1.0.0</a> &middot; <a href="Sega_System_E/README.md">Game guide</a></td>
 <td align="center" valign="top" width="50%"><a href="Seicross/"><img src="docs/assets/marquees/seicross-color.webp" alt="Seicross arcade artwork" width="480"></a><br><h3><a href="Seicross/">Seicross Arcade Multi</a></h3><strong>Nichibutsu / Alice &middot; 1981-1984</strong><br><em>3-game Arcade Multi &middot; Horizontal and vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seicross/Seicross_Pocket.zip">Download 1.0.0</a> &middot; <a href="Seicross/README.md">Game guide</a></td>
 </tr>
 <tr>
@@ -219,10 +219,10 @@ Puzzle-platform action with Dana's block magic. Owner-tested; timing qualificati
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Solomons_Key/SolomonsKey_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-395f9f?style=flat-square" alt="Download Solomon's Key core"></a><br><strong>Working P002</strong><br><br>
 <a href="Solomons_Key/#pocket-setup">Setup</a> · <a href="Solomons_Key/#play-controls">Controls</a> · <a href="https://images.launchbox-app.com/b077492e-6f15-49bc-aea1-dfd18ef50840.jpg">Original art</a>
 </td>
-<td align="center" valign="top" width="50%"><a href="Sunsoft_Arcade_Collection/"><img src="docs/assets/marquees/sunsoft_arcade_collection.jpg" alt="Sunsoft Arcade Collection colour marquee" width="480"></a><br><h3><a href="Sunsoft_Arcade_Collection/">Sunsoft Arcade Collection</a></h3><strong>Sun Electronics &middot; 1983-1985</strong><br><em>4-game Arcade Multi &middot; Horizontal</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sunsoft_Arcade_Collection/SunsoftArcadeCollection_Pocket.zip">Download 1.0.0</a> &middot; <a href="Sunsoft_Arcade_Collection/README.md">Game guide</a></td>
+<td align="center" valign="top" width="50%"><a href="Sunsoft_Arcade_Collection/"><img src="docs/assets/arcade/sunsoft-markham.png" alt="Sunsoft Arcade Collection — Markham aircraft" width="480"></a><br><h3><a href="Sunsoft_Arcade_Collection/">Sunsoft Arcade Collection</a></h3><strong>Sun Electronics &middot; 1983-1985</strong><br><em>4-game Arcade Multi &middot; Horizontal</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sunsoft_Arcade_Collection/SunsoftArcadeCollection_Pocket.zip">Download 1.0.0</a> &middot; <a href="Sunsoft_Arcade_Collection/README.md">Game guide</a></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%"><a href="Taito_L_System/"><img src="docs/assets/marquees/taitol.png" alt="Taito L System arcade artwork" width="480"></a><br><h3><a href="Taito_L_System/">Taito L System</a></h3><strong>Taito &middot; 1988-1993</strong><br><em>13 game families &middot; 35 variants &middot; Horizontal and vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_L_System/Taito_L_System_Pocket.zip">Download 1.0.0</a> &middot; <a href="Taito_L_System/README.md">Game guide</a></td>
+<td align="center" valign="top" width="50%"><a href="Taito_L_System/"><img src="docs/assets/arcade/taitol-raimais.png" alt="Taito L System — Raimais racing craft and mechanical insect" width="480"></a><br><h3><a href="Taito_L_System/">Taito L System</a></h3><strong>Taito &middot; 1988-1993</strong><br><em>13 game families &middot; 35 variants &middot; Horizontal and vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_L_System/Taito_L_System_Pocket.zip">Download 1.0.0</a> &middot; <a href="Taito_L_System/README.md">Game guide</a></td>
 <td align="center" valign="top" width="50%">
 <a href="The_Berlin_Wall/"><img src="docs/assets/readme/berlwall.jpg" alt="The Berlin Wall arcade marquee" width="480"></a><br>
 <h3><a href="The_Berlin_Wall/">The Berlin Wall</a></h3>

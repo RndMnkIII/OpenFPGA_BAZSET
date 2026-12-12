@@ -5,5 +5,8 @@ VM80A: Copyright 2014-2018 1801BM1@gmail.com, CC-BY 3.0 https://creativecommons.
 T48 microcontroller kernel: Arnim Laeuger, synthesized-form BSD notice in T48-LICENSE.txt; original VHDL https://github.com/devsaurus/t48
 Family hardware behavior adapted from MAME 0.289 n8080.cpp, n8080_a.cpp and sn76477.cpp; BSD-3-Clause attribution in MAME-BSD-3-Clause.txt.
 Analogue APF template and Intel IP retain original notices.
-Original arcade games and trademarks belong to their respective rights holders. The approved Sheriff-and-rocket collection marquee is original generated tribute artwork, not an original Nintendo cabinet scan, approved by the owner. No affiliation implied.
+Original arcade games and trademarks belong to their respective rights holders. No affiliation implied.
 No original arcade ROMs distributed.
+
+Marquee adapted from the Sheriff arcade flyer. Original artwork and trademarks belong to their respective owners.
+Artwork source: https://flyers.arcade-museum.com/videogame-flyers/1/sheriff-01887-01.jpg

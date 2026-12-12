@@ -450,19 +450,27 @@
   },
   {
     "platform_id": "iremm62",
-    "source_url": "Owner-tested original BAZSET P014 system slate",
-    "sha256": "be24b32a714ba2aeed9219d3743c13494e356eb68d0d6aa043a22f202431ee9d",
+    "source_url": "https://images.launchbox-app.com/4b621a28-3086-45f4-bf70-fb210777ee4a.jpg",
+    "sha256": "906db6bf162faffff7ec4b522168362dfc6f708b985068c42297b92ba49b6ae8",
     "core_directory": "Irem_M62",
     "published_package": "Irem_M62/IremM62_Pocket.zip",
     "platform_image": "Platforms/_images/iremm62.bin",
-    "artwork_bin_sha256": "360dbd9b31c5ba4861e2c6fa69b1eca1c9931a60dc8e02e7e6a30af64bcffa7f",
+    "artwork_bin_sha256": "3b75b23c5cf298b3b33006d58954ef1545c56755179c69bdbb1366666b56a45f",
     "packaging_source": "Irem_M62/metadata/Platforms/_images/iremm62.bin",
     "format": "521 x 165 grayscale, inverted 16-bit little-endian rotated CCW; exact round-trip verified",
-    "new_zip_sha256": "8eb513406f615119d310ecc8f622859466a498159bf3ba977940e995bbf74278",
+    "new_zip_sha256": "77d0e6963e19a8fecde8c0727b4165adff65702479c0fb020d4f6d5f2bb94121",
     "validator": "openfpga-validator@0.7.0 check: exit 0",
     "id": "iremm62",
     "name": "Irem M62",
-    "kind": "Owner-approved original multi-system artwork"
+    "kind": "Kung-Fu Master flyer adaptation",
+    "previous_zip_sha256": "8eb513406f615119d310ecc8f622859466a498159bf3ba977940e995bbf74278",
+    "new_zip_bytes": 838980,
+    "bitstream_sha256": {
+      "Cores/bazset.IremM62/bitstream.rbf_r": "e9c03ad7c2e88150c3ea68862febd72f7acc7c7122ea30b74bda0d9c7b6a2439"
+    },
+    "pixel_round_trip": true,
+    "website_image": "docs/assets/arcade/iremm62-kungfu.png",
+    "website_color_sha256": "e6766b38075456a2b388810b36b4b9b09fa91504c55bb42251ff4e2b6b30300c"
   },
   {
     "platform_id": "seicross",
@@ -481,47 +489,112 @@
   {
     "platform_id": "segasysteme",
     "name": "Sega System E Arcade Multi",
-    "source_url": "https://x.com/SEGAForever/status/1391123011017773057",
-    "sha256": "d94a6ccdcd8ef70f0d42e54db5afb2e13530c8ec3c5712cf2296646b26a64fb3",
+    "source_url": "https://github.com/bazset/OpenFPGA_BAZSET/blob/595ce33/docs/assets/arcade/segasysteme-marquee.webp",
+    "sha256": "2d19300fe11a9d990c2a19538f7848d5d0999b86e0bc39ab9f5a7d6eaeec531d",
     "core_directory": "Sega_System_E",
     "published_package": "Sega_System_E/Sega_System_E_Pocket.zip",
     "platform_image": "Platforms/_images/segasysteme.bin",
-    "artwork_bin_sha256": "7d838354615f19a4d34d104ba268254d5e454030e6e785938f975f4aee3c7293",
+    "artwork_bin_sha256": "68ac085e5f29376edd4694eaa170124b5ea7095181ede6d1ca9846d374ff6115",
     "packaging_source": "Sega_System_E/metadata/Platforms/_images/segasysteme.bin",
     "format": "521 x 165 grayscale, inverted 16-bit little-endian rotated CCW; exact round-trip verified",
-    "new_zip_sha256": "20d5abe947279ab6aa74fe8e793e438b0ac6e2e19dffbaf5432c270cdb8cf4ef",
-    "validator": "openfpga-validator@0.7.0 check: exit 0"
+    "new_zip_sha256": "c0ab2b23a56a99e5c222b3349d15ae44d5518c6000e00351cb9f16fa4bc3bf1c",
+    "validator": "openfpga-validator@0.7.0 check: exit 0",
+    "id": "segasysteme",
+    "kind": "System E illustration with System 1 / 2 lettering",
+    "previous_zip_sha256": "20d5abe947279ab6aa74fe8e793e438b0ac6e2e19dffbaf5432c270cdb8cf4ef",
+    "new_zip_bytes": 577779,
+    "bitstream_sha256": {
+      "Cores/bazset.SegaSystemE/bitstream.rbf_r": "fcf5e8ed04adc3baa4e870b037eeb26c62799250d23cf35049d9a34a093123a0"
+    },
+    "pixel_round_trip": true,
+    "website_image": "docs/assets/arcade/segasysteme-opa.png",
+    "website_color_sha256": "176444ff9aec9d0c4282b2b7e31d366f09d56132f4333538b994dc26f822c2b0"
   },
   {
     "platform_id": "nintendo8080",
     "name": "Nintendo 8080 Arcade Collection",
-    "kind": "Owner-approved original Sheriff/rocket tribute art",
-    "sha256": "a8c962b309a5f4a78e8f107935bbfd9da8ed5604836c63f8d4a801e609883a1e",
+    "kind": "Sheriff flyer adaptation",
+    "sha256": "fef1fd4c17f5912fc99352dfd613e6821ecf2451b886fa38345d4325d6c88280",
     "core_directory": "Nintendo_8080",
     "published_package": "Nintendo_8080/Nintendo8080_Pocket.zip",
     "platform_image": "Platforms/_images/nintendo8080.bin",
-    "artwork_bin_sha256": "e0eaf9f2b4719998a48047d96e5e64a3d13b846316d6d2664ee978a17a8eb8e8",
+    "artwork_bin_sha256": "0138b61395cde9eef462ca6b6f72ab8a64f851abd3d936f8b15cf046253ea74d",
     "packaging_source": "Nintendo_8080/metadata/Platforms/_images/nintendo8080.bin",
     "format": "521 x 165 grayscale, inverted 16-bit little-endian rotated CCW; exact P008 artwork",
-    "new_zip_sha256": "2cf8a6c4d2c9966baa9cb7528547df3f26ad43d7e055ee052287fa9cbc8be869",
-    "validator": "openfpga-validator@0.7.0 check: exit 0"
+    "new_zip_sha256": "3ad842cc84ec17ef82c64e3b0f7f4b62047c6991f161d6eb2262ab54389adb6b",
+    "validator": "openfpga-validator@0.7.0 check: exit 0",
+    "id": "nintendo8080",
+    "source_url": "https://flyers.arcade-museum.com/videogame-flyers/1/sheriff-01887-01.jpg",
+    "previous_zip_sha256": "2cf8a6c4d2c9966baa9cb7528547df3f26ad43d7e055ee052287fa9cbc8be869",
+    "new_zip_bytes": 504495,
+    "bitstream_sha256": {
+      "Cores/bazset.Nintendo8080/bitstream.rbf_r": "1af65cc274a60da68ced64ef12c412006e04c9b61c1a1778f7d18da5f47b95da"
+    },
+    "pixel_round_trip": true,
+    "website_image": "docs/assets/arcade/nintendo8080-sheriff.png",
+    "website_color_sha256": "ddb6a18cef47bd3110f3a226e5b65805b5ded4a87df54ff6c1c4d436166a7ad3"
   },
   {
     "id": "taitol",
     "name": "Taito L System",
-    "kind": "Original owner-approved retro-inspired arcade system artwork",
-    "source_url": null,
-    "sha256": "3399cd9ac7a427c7d12f66db0b236921b8420e7a13fd45e35c02bad89c8050ec",
+    "kind": "Raimais flyer adaptation",
+    "source_url": "https://images.launchbox-app.com/e80497e8-bbf0-4ede-a0ed-82705685c3b0.jpg",
+    "sha256": "d9b5026bd3d4fc32cc1ffe8e1cd2b86fad7964b4a03b07b12825a99afddb2007",
     "core_directory": "Taito_L_System",
     "published_package": "Taito_L_System/Taito_L_System_Pocket.zip",
     "platform_image": "Platforms/_images/taitol.bin",
-    "artwork_bin_sha256": "49e0432532a26deaf2bb7a6db21fdf3308f56cfb25217bbb0e8756d7bbdf1469",
-    "new_zip_sha256": "9968bdb75940f0b44dd7595a2ee37bda630e4568960dfee8e7b66dbf19955406",
-    "new_zip_bytes": 830162,
+    "artwork_bin_sha256": "86d579125b7b0e7b858b5e6985b7d0446ec694dda15256bd4fbad83f813ba7e3",
+    "new_zip_sha256": "8dedbaf9fc3100bc58bf7a89b7c73619426e5cfdc10402bce4d4f6ae90334a60",
+    "new_zip_bytes": 866962,
     "bitstream_sha256": {
       "Cores/bazset.TaitoLSystem/bitstream.rbf_r": "fecd5ca466280194704481dfcd33fcb6b9da8bce5aa5dcda1caf160d011241d2"
     },
     "packaging_source": "Taito_L_System/metadata/Platforms/_images/taitol.bin",
-    "pixel_round_trip": true
+    "pixel_round_trip": true,
+    "previous_zip_sha256": "9968bdb75940f0b44dd7595a2ee37bda630e4568960dfee8e7b66dbf19955406",
+    "website_image": "docs/assets/arcade/taitol-raimais.png",
+    "website_color_sha256": "d0f23ccd1a67b3bf6d02e71604fe1cf4f55df9b4e38670b54a6abe3f25d877cd"
+  },
+  {
+    "id": "mrdo",
+    "name": "Mr. Do!",
+    "kind": "Mr. Do! flyer adaptation",
+    "source_url": "https://images.launchbox-app.com/2d25316a-3eb2-4704-b13b-ed21313aacb5.jpg",
+    "sha256": "0cbf389243c088f06d1dc234e4b5f0bc246944e1672514fe06acc9901cf16a9e",
+    "core_directory": "Mr_Do",
+    "published_package": "Mr_Do/MrDo_Pocket.zip",
+    "platform_image": "Platforms/_images/mrdo.bin",
+    "artwork_bin_sha256": "0fc03680828f81c240d39d1fc38565903c423290f56f247cf810c3698af834b9",
+    "previous_zip_sha256": "076846ce9a40b68655bee199ed7f8e215d996712489abddf01352966ec50cfac",
+    "new_zip_sha256": "818d2e8874006db0ab3707492f105237a0a69828dfd22642b186d9246ca4945e",
+    "new_zip_bytes": 494523,
+    "bitstream_sha256": {
+      "Cores/bazset.MrDo/bitstream.rbf_r": "999693057324675c52577b1b0a752d6a24f9dfc34603e26f970224980b30fa63"
+    },
+    "packaging_source": "Mr_Do/metadata/Platforms/_images/mrdo.bin",
+    "pixel_round_trip": true,
+    "website_image": "docs/assets/arcade/mrdo-flyer.webp",
+    "website_color_sha256": "0fbc96529c0ed8e50c4995ecf514393512322452b1d628d9aad15cd1be04eb82"
+  },
+  {
+    "id": "ikkisunsoft",
+    "name": "Sunsoft Arcade Collection",
+    "kind": "Markham flyer adaptation",
+    "source_url": "https://flyers.arcade-museum.com/videogame-flyers/5/markham-05474-01.jpg",
+    "sha256": "e55b9a45abc7011a6dc6e796259218d412e57817f8c6e49c95f39c135dcd201a",
+    "core_directory": "Sunsoft_Arcade_Collection",
+    "published_package": "Sunsoft_Arcade_Collection/SunsoftArcadeCollection_Pocket.zip",
+    "platform_image": "Platforms/_images/ikkisunsoft.bin",
+    "artwork_bin_sha256": "b5ad0fe8f0c30a06117fe727467932526aa1fed35a7d2bc7e1d27bcdcf506aea",
+    "previous_zip_sha256": "369b5dd53bd26a36a3a69e69a4129e8c35bce7f83887d8f681c18b55acbbd156",
+    "new_zip_sha256": "fc5db7493c7bd15ae06313944507d2de9ef62e30bfdc76515ffc3bf9697c9684",
+    "new_zip_bytes": 618041,
+    "bitstream_sha256": {
+      "Cores/bazset.IkkiSunsoft/bitstream.rbf_r": "eccc7f6bdaeeea2994328f0c43254be341b198747dc22e258cbe2ec6637c9f42"
+    },
+    "packaging_source": "Sunsoft_Arcade_Collection/metadata/Platforms/_images/ikkisunsoft.bin",
+    "pixel_round_trip": true,
+    "website_image": "docs/assets/arcade/sunsoft-markham.png",
+    "website_color_sha256": "a126f8e27f4321881964943dfee2342cec488dc6656d1fcda6e1006d88fe8ca1"
   }
 ]

@@ -3,7 +3,7 @@
 
 <a href="https://bazset.github.io/OpenFPGA_BAZSET/"><img src="../docs/assets/bazset-logo-transparent.png" width="68" alt="BAZSET" align="middle"></a> &nbsp; <strong><a href="https://bazset.github.io/OpenFPGA_BAZSET/">OpenFPGA COLLECTION</a></strong>
 
-<a href="https://bazset.github.io/OpenFPGA_BAZSET/#sega_system_e"><img src="../docs/assets/marquees/segasysteme.png" alt="Sega System E collection marquee featuring Opa-Opa" width="800"></a>
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/#sega_system_e"><img src="../docs/assets/arcade/segasysteme-opa.png" alt="Sega System E Arcade Multi — Opa-Opa over the hills" width="800"></a>
 
 # Sega System E Arcade Multi
 
@@ -47,9 +47,11 @@ Eight arcade games, one Pocket core: the colorful worlds of Fantasy Zone II, Opa
 <a name="arcade-gallery"></a>
 ## Screenshots and arcade artwork
 
+[View the colour marquee](../docs/assets/arcade/segasysteme-opa.png) · [Pocket preview](../docs/assets/marquees/segasysteme.png) · [Earlier Opa-Opa layout](https://github.com/bazset/OpenFPGA_BAZSET/blob/595ce33/docs/assets/arcade/segasysteme-marquee.webp)
+
 <table><tr><td align="center"><img src="https://images.launchbox-app.com/r2_5c9ccf4e-1aa8-48da-858a-4a12efb35e82.png" alt="Fantasy Zone II gameplay reference" width="240"><br>Fantasy Zone II</td><td align="center"><img src="https://nicole.express/assets/img/spinny/mr-die.jpg" alt="Megumi Rescue arcade gameplay" width="180"><br>Megumi Rescue</td></tr></table>
 
-Historical references, not Pocket captures. [Fantasy Zone II gallery](https://www.mobygames.com/game/13332/fantasy-zone-ii/screenshots/) and [Megumi Rescue history](https://nicole.express/2023/megumi-rescue-thyself.html). The approved collection marquee includes original Opa-Opa artwork from [SEGA Forever](https://x.com/SEGAForever/status/1391123011017773057); original artwork and trademarks belong to their rights holders.
+Historical references, not Pocket captures. [Fantasy Zone II gallery](https://www.mobygames.com/game/13332/fantasy-zone-ii/screenshots/) and [Megumi Rescue history](https://nicole.express/2023/megumi-rescue-thyself.html). The marquee features Opa-Opa artwork from [SEGA Forever](https://x.com/SEGAForever/status/1391123011017773057). Original artwork and trademarks belong to their rights holders.
 
 ## Did you know?
 
@@ -81,6 +83,16 @@ Source: [MAME System E driver](https://github.com/mamedev/mame/blob/master/src/m
 | Video | Dual Sega 315-5124 VDPs |
 | Audio | Dual PSG |
 | Native raster | 256 x 192 |
+
+## Game information
+
+| | Details |
+| --- | --- |
+| Arcade games | 8 games |
+| Arcade years | 1985–1988 |
+| Arcade company | Sega |
+| Genres | Racing, shooting, maze action and puzzles |
+| Pocket port | BAZSET for Analogue Pocket |
 | Pocket category | Arcade Multi |
 | Release | 1.0.0 (P003) |
 | Status | Owner-tested working |
@@ -104,10 +116,14 @@ Game-specific controls vary. Dock and multiplayer are not independently qualifie
 <a name="pocket-setup"></a>
 ## ROM Builder and installation
 
+[Quick start](START_HERE.txt) · [Release checksums](RELEASE_SHA256.json) · [Pocket artwork guide](../docs/ROM_BUILDER_GUIDE.md#pocket-menu-artwork)
+
+**Already installed?** Copy only `Platforms/_images/segasysteme.bin` from the ZIP to the same location on your SD card to update the menu picture. Your existing ROMs and saves can stay in place.
+
 1. [Download the ROM-free Pocket ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_E/Sega_System_E_Pocket.zip).
 2. Copy Cores, Platforms and Assets to the Pocket SD root.
 3. Run the included [native Windows GUI ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_E/BAZSET_Sega_System_E_ROM_Builder.exe); choose your own lawful MAME archives and SD root.
-4. The builder creates Assets/segasysteme/bazset.SegaSystemE/roms/&lt;set&gt;.rom (303,108 bytes each).
+4. The builder creates `Assets/segasysteme/bazset.SegaSystemE/roms/<set>.rom` (303,108 bytes each).
 5. Launch Arcade Multi > Sega System E and select a game. Allow the original startup delay.
 
 No game ROMs included. [Beginner ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md).
@@ -124,7 +140,13 @@ Original FPGA implementation: Ben's Sega Master System Papilio core and [SMS_MiS
 
 ## Follow BAZSET
 
-[Patreon](https://www.patreon.com/c/bazset) &middot; [Slop Goblins Discord](https://discord.gg/epjZXhukK) &middot; [X](https://x.com/bazset_)
+<a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
+
+Follow my arcade builds on [Patreon](https://www.patreon.com/c/bazset) for Quips and previews, catch new releases on [X](https://x.com/bazset_), or join me in [Slop Goblins](https://discord.gg/epjZXhukK) to talk arcade hardware.
+
+[![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK) [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
+
+[Explore the arcade](https://bazset.github.io/OpenFPGA_BAZSET/) · [All cores](../) · [Back to the top](#cabinet)
 
 **Happy Gaming!**
 

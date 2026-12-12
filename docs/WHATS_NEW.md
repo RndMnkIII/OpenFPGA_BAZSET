@@ -3,6 +3,12 @@
 
 # What's new
 
+## December 12, 2026 - Six new Pocket marquees
+
+Irem M62, Mr. Do!, Nintendo 8080, Sega System E, Sunsoft and Taito L now have matching colour catalogue artwork and monochrome Pocket menu images. Each download keeps its original FPGA bitstream, ROM Builder and version number.
+
+Already playing? [Copy just the menu image](ROM_BUILDER_GUIDE.md#pocket-menu-artwork) from the new ZIP. The updated core guides also cover game choices, controls and hardware testing.
+
 ## December 12, 2026 - Taito L System
 
 - Released 1.0.0, exact owner-tested P005 bitstream; 13 game families and 35 variants. ROM-free ZIP, approved grayscale marquee, mappable pause and tested native Windows ROM Builder. Official Library validator passed; formal timing closure outstanding. [Game guide](../Taito_L_System/) / [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_L_System/Taito_L_System_Pocket.zip).

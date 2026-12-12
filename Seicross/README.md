@@ -69,6 +69,16 @@ Seicross: steer around obstacles, collect energy and use fire against enemies. F
 | Companion CPU | 6801-family |
 | Audio | AY-compatible PSG and DAC |
 | Native raster | 256 x 224 |
+
+## Game information
+
+| | Details |
+| --- | --- |
+| Arcade games | 3 games |
+| Arcade years | 1981–1984 |
+| Arcade company | Nichibutsu / Alice |
+| Genres | Racing, shooting and pipe repair |
+| Pocket port | BAZSET for Analogue Pocket |
 | Pocket category | Arcade Multi |
 | Release | 1.0.0 (B01 / P001) |
 | Status | Owner-tested working |
@@ -94,10 +104,12 @@ Frisky Tom uses directions only. Allow the original self-test to complete; multi
 <a name="pocket-setup"></a>
 ## ROM Builder and installation
 
+[Quick start](START_HERE.txt) · [Build instructions](BUILD.md)
+
 1. [Download the ROM-free Pocket ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seicross/Seicross_Pocket.zip).
 2. Copy Cores, Platforms and Assets to your Pocket SD root.
 3. Run the included [native Windows BAZSET GUI ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seicross/BAZSET_Seicross_ROM_Builder.exe), choose your own lawful MAME archives and SD root, and build the desired games.
-4. The builder creates Assets/seicross/bazset.Seicross/roms/&lt;set&gt;.rom (47,428 bytes per game).
+4. The builder creates `Assets/seicross/bazset.Seicross/roms/<set>.rom` (47,428 bytes per game).
 5. Launch Arcade Multi > Seicross and choose a game.
 
 No game ROMs included. [Beginner ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md).
@@ -114,7 +126,13 @@ Original MiSTer FPGA design by Andrea Bogazzi (Meathax), from [Meatsauce](https:
 
 ## Follow BAZSET
 
-[Patreon](https://www.patreon.com/c/bazset) &middot; [Slop Goblins Discord](https://discord.gg/epjZXhukK) &middot; [X](https://x.com/bazset_)
+<a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
+
+Follow my arcade builds on [Patreon](https://www.patreon.com/c/bazset) for Quips and previews, catch new releases on [X](https://x.com/bazset_), or join me in [Slop Goblins](https://discord.gg/epjZXhukK) to talk arcade hardware.
+
+[![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK) [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
+
+[Explore the arcade](https://bazset.github.io/OpenFPGA_BAZSET/) · [All cores](../) · [Back to the top](#cabinet)
 
 **Happy Gaming!**
 

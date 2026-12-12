@@ -3,7 +3,7 @@
 
 <a href="https://bazset.github.io/OpenFPGA_BAZSET/"><img src="../docs/assets/bazset-logo-transparent.png" width="68" alt="BAZSET" align="middle"></a> &nbsp; <strong><a href="https://bazset.github.io/OpenFPGA_BAZSET/">OpenFPGA COLLECTION</a></strong>
 
-<a href="https://bazset.github.io/OpenFPGA_BAZSET/#irem_m62"><img src="../docs/assets/marquees/iremm62.png" alt="Irem M62 Arcade System — owner-approved platform artwork" width="800"></a>
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/#irem_m62"><img src="../docs/assets/arcade/iremm62-kungfu.png" alt="Irem M62 — Kung-Fu Master fighting scene" width="800"></a>
 
 # Irem M62
 
@@ -52,6 +52,8 @@ Lot Lot is not included (upstream incomplete).
 <a name="arcade-gallery"></a>
 ## Screenshots and arcade artwork
 
+[View the colour marquee](../docs/assets/arcade/iremm62-kungfu.png) · [Pocket preview](../docs/assets/marquees/iremm62.png) · [Original Kung-Fu Master artwork](https://images.launchbox-app.com/4b621a28-3086-45f4-bf70-fb210777ee4a.jpg)
+
 <table><tr><td align="center"><img src="https://images.launchbox-app.com/d1fa2f62-02fe-4606-936e-8ccab6a9ba1f.png" alt="Kung-Fu Master original arcade gameplay" width="320"><br>Kung-Fu Master</td><td align="center"><img src="https://images.launchbox-app.com/21276fea-c365-4875-8cda-80c0c39ddcff.png" alt="Kid Niki original arcade gameplay" width="320"><br>Kid Niki</td></tr></table>
 <details><summary>Original Kung-Fu Master arcade flyer</summary><img src="https://images.launchbox-app.com/4b621a28-3086-45f4-bf70-fb210777ee4a.jpg" width="420" alt="Historical arcade flyer"></details>
 
@@ -80,6 +82,16 @@ Lode Runner: dig strategically and plan an escape route. Kung-Fu Master: alterna
 | Main CPU | Z80 |
 | Sound | 6800-family sound CPU, AY-compatible PSG and MSM5205 ADPCM |
 | Video | 256 x 256 or 384 x 256 native; horizontal and vertical modes |
+
+## Game information
+
+| | Details |
+| --- | --- |
+| Arcade games | 11 games |
+| Arcade years | 1984–1986 |
+| Arcade company | Irem |
+| Genres | Brawling, platforming, racing and shooting |
+| Pocket port | BAZSET for Analogue Pocket |
 | Pocket category | Arcade Multi |
 | Core version | 1.0.0 (B01 / P014) |
 | Status | Owner-tested working; 120 reported timing checks pass |
@@ -102,6 +114,10 @@ Kung-Fu Master: kick/punch; Kid Niki: fire/jump. Other game actions follow their
 <a name="pocket-setup"></a>
 ## ROM Builder and installation
 
+[Quick start](START_HERE.txt) · [Release checksums](RELEASE_SHA256.json) · [Pocket artwork guide](../docs/ROM_BUILDER_GUIDE.md#pocket-menu-artwork)
+
+**Already installed?** Copy only `Platforms/_images/iremm62.bin` from the ZIP to the same location on your SD card to update the menu picture. Your existing ROMs and saves can stay in place.
+
 1. [Download the ROM-free Pocket ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Irem_M62/IremM62_Pocket.zip) and extract to your PC.
 2. Copy Cores, Platforms and Assets to your Pocket SD root.
 3. Run the included [native Windows BAZSET GUI ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Irem_M62/BAZSET_Irem_M62_ROM_Builder.exe). Use your own lawful arcade ROM archives from the table above.
@@ -122,7 +138,13 @@ Original Irem arcade titles. Existing [MiSTer M62 FPGA implementation](https://g
 
 ## Follow BAZSET
 
-[Patreon](https://www.patreon.com/c/bazset) &middot; [Slop Goblins Discord](https://discord.gg/epjZXhukK) &middot; [X](https://x.com/bazset_)
+<a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
+
+Follow my arcade builds on [Patreon](https://www.patreon.com/c/bazset) for Quips and previews, catch new releases on [X](https://x.com/bazset_), or join me in [Slop Goblins](https://discord.gg/epjZXhukK) to talk arcade hardware.
+
+[![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK) [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
+
+[Explore the arcade](https://bazset.github.io/OpenFPGA_BAZSET/) · [All cores](../) · [Back to the top](#cabinet)
 
 **Happy Gaming!**
 

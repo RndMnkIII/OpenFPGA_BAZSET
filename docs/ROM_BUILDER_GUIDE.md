@@ -30,6 +30,21 @@ Extract the ZIP on your computer. Copy the `Cores`, `Platforms` and `Assets` fol
 
 Keep the ROM Builder program on your computer. It is not an Analogue Pocket app.
 
+### Pocket menu artwork
+
+A fresh install includes the menu picture when you copy the full `Platforms` folder. To refresh just the picture on an existing installation, open the new ZIP and copy the file below to the same path at the root of your SD card. Back up any custom picture first.
+
+| Core | File inside the ZIP | 521 × 165 preview |
+| --- | --- | --- |
+| [Irem M62](../Irem_M62/) | `Platforms/_images/iremm62.bin` | [View](assets/marquees/iremm62.png) |
+| [Mr. Do!](../Mr_Do/) | `Platforms/_images/mrdo.bin` | [View](assets/marquees/mrdo.png) |
+| [Nintendo 8080 Arcade Collection](../Nintendo_8080/) | `Platforms/_images/nintendo8080.bin` | [View](assets/marquees/nintendo8080.png) |
+| [Sega System E Arcade Multi](../Sega_System_E/) | `Platforms/_images/segasysteme.bin` | [View](assets/marquees/segasysteme.png) |
+| [Sunsoft Arcade Collection](../Sunsoft_Arcade_Collection/) | `Platforms/_images/ikkisunsoft.bin` | [View](assets/marquees/ikkisunsoft.png) |
+| [Taito L System](../Taito_L_System/) | `Platforms/_images/taitol.bin` | [View](assets/marquees/taitol.png) |
+
+Pocket reads the grayscale `.bin` file. The colour banners and PNG previews are for browsing. You can leave your installed cores, game files and saves in place.
+
 ## 2️⃣ Run the BAZSET ROM Builder
 
 Find the included ROM Builder executable in the extracted package and double-click it.

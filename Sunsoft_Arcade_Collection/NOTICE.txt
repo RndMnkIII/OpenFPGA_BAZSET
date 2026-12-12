@@ -1,1 +1,4 @@
 Meathax original Ikki FPGA (authorized port), BAZSET family hardware and Analogue Pocket integration; JT89 GPL-3.0-or-later, T80 BSD-style, MAME hardware references BSD-3-Clause. All corresponding source and build scripts in source/. No Rodimus board or MB88 HDL included. No copyrighted game ROMs distributed. See source/docs/SOURCE_PROVENANCE.md and included licences.
+
+Marquee adapted from the Markham arcade flyer. Original artwork and trademarks belong to their respective owners.
+Artwork source: https://flyers.arcade-museum.com/videogame-flyers/5/markham-05474-01.jpg
