@@ -2,12 +2,12 @@
   "version": "1.0.0",
   "tested_candidate": "P005",
   "owner_test": "Owner reported works perfectly on Pocket, December 12, 2026",
-  "zip_sha256": "8dedbaf9fc3100bc58bf7a89b7c73619426e5cfdc10402bce4d4f6ae90334a60",
-  "zip_bytes": 866962,
+  "zip_sha256": "a0ba6dd321a20bbc7b98c03adfe8861b1d83b5db66adff09eee52ea46e8bb116",
+  "zip_bytes": 875502,
   "bitstream_sha256": "fecd5ca466280194704481dfcd33fcb6b9da8bce5aa5dcda1caf160d011241d2",
   "builder_sha256": "4a99db0c1712bc820263f00b4632933c225d2eaa5d7526f48a8cb177520e884e",
-  "artwork_bin_sha256": "86d579125b7b0e7b858b5e6985b7d0446ec694dda15256bd4fbad83f813ba7e3",
-  "artwork_png_sha256": "d9b5026bd3d4fc32cc1ffe8e1cd2b86fad7964b4a03b07b12825a99afddb2007",
+  "artwork_bin_sha256": "d9862a1fd241b6f2631f0d4f023f980c9d7314b5846fd32b6d9598d26e265119",
+  "artwork_png_sha256": "fd9f0ae26c84fbbfa0129d78ae7c2ec2e772774309b02c4b4a93927d31360e86",
   "rom_count": 0,
   "instances": 35,
   "private_bitstream_unchanged": true,
@@ -15,5 +15,5 @@
   "source_files": 256,
   "builder_gui_and_35_recipes": "PASS",
   "official_validator": "openfpga-validator@0.7.0 check: exit code 0",
-  "website_color_sha256": "d0f23ccd1a67b3bf6d02e71604fe1cf4f55df9b4e38670b54a6abe3f25d877cd"
+  "website_color_sha256": "896c1daf09f083af97ab8d098d2abd84f5891f8106343c1b92acf46ae2173fd7"
 }
