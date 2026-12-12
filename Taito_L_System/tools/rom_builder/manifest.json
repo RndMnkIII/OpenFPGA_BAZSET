@@ -1,0 +1,381 @@
+{
+  "game": "Taito L System",
+  "publisher": "Taito, 1988-1993",
+  "core_version": "1.0.0 (P005)",
+  "mame_version": "0.289",
+  "asset_directory": "Assets/taitol/bazset.TaitoLSystem/roms",
+  "variants": [
+    {
+      "title": "Champion Wrestler (Japan)",
+      "output": "champwrj.rom",
+      "archives": [
+        "champwrj.zip",
+        "champwr.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"champwrj.zip|champwr.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"c01-06.bin\" crc=\"90fa1409\" />\n        <part name=\"c01-04.rom\" crc=\"358bd076\" />\n        <part repeat=\"0xC0000\">00</part>\n\n        \n        <part name=\"c01-01.rom\" crc=\"f302e6e9\" />\n        <part name=\"c01-02.rom\" crc=\"1e0476c4\" />\n        <part name=\"c01-03.rom\" crc=\"2a142dbc\" />\n\n        \n        <part name=\"c01-08.rom\" crc=\"810efff8\" />\n        <part repeat=\"0x70000\">00</part>\n\n        \n        <part name=\"c01-07.rom\" crc=\"5117c98f\" />\n\n        \n        <part name=\"c01-05.rom\" crc=\"22efad4a\" />\n        <part repeat=\"0x60000\">00</part>\n\n        \n        <part repeat=\"0x800\">00</part>\n\n        \n        <part>08 00 C0 FF FF 00 FF FF 03 00 00 00 00 00 00 00 06 05 11 12 0D 0C 14 13 10 0F 00 00 00 00 00 00 0B 0A 09 08 04 03 02 01 FF FF FF FF FF 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "0a74db8db8764bd67ed81d3252aadfb3abd81c54f809948261bd1082b9b08a67"
+    },
+    {
+      "title": "Champion Wrestler (US)",
+      "output": "champwru.rom",
+      "archives": [
+        "champwru.zip",
+        "champwr.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"champwru.zip|champwr.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"c01-12.rom\" crc=\"09f345b3\" />\n        <part name=\"c01-04.rom\" crc=\"358bd076\" />\n        <part repeat=\"0xC0000\">00</part>\n\n        \n        <part name=\"c01-01.rom\" crc=\"f302e6e9\" />\n        <part name=\"c01-02.rom\" crc=\"1e0476c4\" />\n        <part name=\"c01-03.rom\" crc=\"2a142dbc\" />\n\n        \n        <part name=\"c01-08.rom\" crc=\"810efff8\" />\n        <part repeat=\"0x70000\">00</part>\n\n        \n        <part name=\"c01-07.rom\" crc=\"5117c98f\" />\n\n        \n        <part name=\"c01-05.rom\" crc=\"22efad4a\" />\n        <part repeat=\"0x60000\">00</part>\n\n        \n        <part repeat=\"0x800\">00</part>\n\n        \n        <part>08 00 C0 FF FF 00 FF FF 03 00 00 00 00 00 00 00 06 05 11 12 0D 0C 14 13 10 0F 00 00 00 00 00 00 0B 0A 09 08 04 03 02 01 FF FF FF FF FF 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "c23ce7109e6f304310cd6e28265efbf67e9122c33d75b0ead54e5dcd9764b7e3"
+    },
+    {
+      "title": "Fighting Hawk (Japan)",
+      "output": "fhawkj.rom",
+      "archives": [
+        "fhawkj.zip",
+        "fhawk.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"fhawkj.zip|fhawk.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"b70-07.ic3\" crc=\"939114af\" />\n        <part name=\"b70-03.ic2\" crc=\"42d5a9b8\" />\n        <part repeat=\"0x60000\">FF</part>\n\n        \n        <part name=\"b70-01.ic1\" crc=\"fcdf67e2\" />\n        <part name=\"b70-02.ic2\" crc=\"35f7172e\" />\n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part name=\"b70-09.ic31\" crc=\"85cccaa2\" />\n        <part repeat=\"0x70000\">00</part>\n\n        \n        <part name=\"b70-08.ic12\" crc=\"4d795f48\" />\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x800\">00</part>\n\n        \n        <part>07 00 80 FF 7F 00 FF FF 0F 03 00 00 00 00 00 00 01 02 03 04 05 06 00 00 08 09 0A 0B 0C 0D 00 00 14 13 0F 10 00 00 11 12 FF FF FF FE FF 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "075ddb7e5177a6221b243028eb6adffe385c2bdc15a274ca64df2dec3dc3a2be"
+    },
+    {
+      "title": "Kuri Kinton (Japan)",
+      "output": "kurikintj.rom",
+      "archives": [
+        "kurikintj.zip",
+        "kurikint.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"kurikintj.zip|kurikint.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"b42-05.ic2\" crc=\"077222b8\" />\n        <part name=\"b42-06.ic6\" crc=\"fa15fd65\" />\n        <part repeat=\"0xC0000\">00</part>\n\n        \n        <part name=\"b42-01.ic1\" crc=\"7d1a1fec\" />\n        <part name=\"b42-02.ic5\" crc=\"1a52e65c\" />\n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part name=\"b42-07.ic22\" crc=\"0f2719c0\" />\n        <part repeat=\"0x70000\">00</part>\n\n        \n        <part repeat=\"0x20000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x800\">00</part>\n\n        \n        <part>05 00 80 FF 7F 00 FF FF 03 00 00 00 00 00 00 00 01 02 03 04 05 06 00 00 08 09 0A 0B 0C 0D 00 00 14 13 0F 10 00 00 11 12 FF FF F3 FE FF 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "2dc2f7817373f274ac20015fc703f220f36b5b6299a5185cf341203734e34f73"
+    },
+    {
+      "title": "Kuri Kinton (US)",
+      "output": "kurikintu.rom",
+      "archives": [
+        "kurikintu.zip",
+        "kurikint.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"kurikintu.zip|kurikint.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"b42-08.ic2\" crc=\"7075122e\" />\n        <part name=\"b42-06.ic6\" crc=\"fa15fd65\" />\n        <part repeat=\"0xC0000\">00</part>\n\n        \n        <part name=\"b42-01.ic1\" crc=\"7d1a1fec\" />\n        <part name=\"b42-02.ic5\" crc=\"1a52e65c\" />\n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part name=\"b42-07.ic22\" crc=\"0f2719c0\" />\n        <part repeat=\"0x70000\">00</part>\n\n        \n        <part repeat=\"0x20000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x800\">00</part>\n\n        \n        <part>05 00 80 FF 7F 00 FF FF 03 00 00 00 00 00 00 00 01 02 03 04 05 06 00 00 08 09 0A 0B 0C 0D 00 00 14 13 0F 10 00 00 11 12 FF FF F3 FE FF 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "d0afc5582e5026b30955e65911caeb5938710c5d1d233877991180acebd22cda"
+    },
+    {
+      "title": "Kuri Kinton (US, World Games license)",
+      "output": "kurikintw.rom",
+      "archives": [
+        "kurikintw.zip",
+        "kurikint.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"kurikintw.zip|kurikint.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"b42-10.ic2\" crc=\"87460109\" />\n        <part name=\"b42-06.ic6\" crc=\"fa15fd65\" />\n        <part repeat=\"0xC0000\">00</part>\n\n        \n        <part name=\"b42-01.ic1\" crc=\"7d1a1fec\" />\n        <part name=\"b42-02.ic5\" crc=\"1a52e65c\" />\n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part name=\"b42-07.ic22\" crc=\"0f2719c0\" />\n        <part repeat=\"0x70000\">00</part>\n\n        \n        <part repeat=\"0x20000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x800\">00</part>\n\n        \n        <part>05 00 80 FF 7F 00 FF FF 03 00 00 00 00 00 00 00 01 02 03 04 05 06 00 00 08 09 0A 0B 0C 0D 00 00 14 13 0F 10 00 00 11 12 FF FF F3 FE FF 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "c97c3eb4bf159d2d8574184795d04352e379990ead18f53832e07811c0291251"
+    },
+    {
+      "title": "Kuri Kinton (World, prototype)",
+      "output": "kurikinta.rom",
+      "archives": [
+        "kurikinta.zip",
+        "kurikint.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"kurikinta.zip|kurikint.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"kk_ic2.ic2\" crc=\"908603f2\" />\n        <part name=\"kk_ic6.ic6\" crc=\"a4a957b1\" />\n        <part repeat=\"0xC0000\">00</part>\n\n        \n        <interleave output=\"16\">\n            <part name=\"kk_1-1l.rom\" crc=\"df1d4fcd\" map=\"01\" />\n            <part name=\"kk_3-1h.rom\" crc=\"71af848e\" map=\"10\" />\n        </interleave>\n        <interleave output=\"16\">\n            <part name=\"kk_2-2l.rom\" crc=\"fca7f647\" map=\"01\" />\n            <part name=\"kk_4-2h.rom\" crc=\"cebb5bac\" map=\"10\" />\n        </interleave>\n        <interleave output=\"16\">\n            <part name=\"kk_5-3l.rom\" crc=\"d080fde1\" map=\"01\" />\n            <part name=\"kk_6-3h.rom\" crc=\"322e3752\" map=\"10\" />\n        </interleave>\n        <interleave output=\"16\">\n            <part name=\"kk_7-4l.rom\" crc=\"f5bf6829\" map=\"01\" />\n            <part name=\"kk_8-4h.rom\" crc=\"117bde99\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part name=\"b42-07.ic22\" crc=\"0f2719c0\" />\n        <part repeat=\"0x70000\">00</part>\n\n        \n        <part repeat=\"0x20000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x800\">00</part>\n\n        \n        <part>05 00 80 FF 7F 00 FF FF 03 00 00 00 00 00 00 00 01 02 03 04 05 06 00 00 08 09 0A 0B 0C 0D 00 00 14 13 0F 10 00 00 11 12 FF FF F3 FC FF 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "d6f6be6a804b94fbd8eafd9978153edd60656b7587992e0b4ffbc48a0afde82e"
+    },
+    {
+      "title": "Palamedes (Japan)",
+      "output": "palamedj.rom",
+      "archives": [
+        "palamedj.zip",
+        "palamed.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"palamedj.zip|palamed.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"c63-02.ic6\" crc=\"55a82bb2\" />\n        <part repeat=\"0xE0000\">00</part>\n\n        \n        <interleave output=\"16\">\n            <part name=\"c63-04.ic9\" crc=\"c7bbe460\" map=\"01\" />\n            <part name=\"c63-03.ic7\" crc=\"fcd86e44\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x140000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x20000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x800\">00</part>\n\n        \n        <part>03 00 20 FF 1F 00 FF FF 01 00 00 00 00 00 00 00 13 14 0F 10 11 12 05 06 01 02 03 04 08 09 0A 0B 0C 0D 00 00 00 00 00 00 FF FF FF FF FF 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "747d1ef675aa723a3cbe037a085156f2e9c0cf19f734121f58f7db76e99e5d0b"
+    },
+    {
+      "title": "LA Girl",
+      "output": "lagirl.rom",
+      "archives": [
+        "lagirl.zip",
+        "plgirls.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"lagirl.zip|plgirls.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"rom1\" crc=\"ba1acfdb\" />\n        <part repeat=\"0xC0000\">00</part>\n\n        \n        <interleave output=\"32\">\n            <part name=\"rom5\" crc=\"b1782816\" map=\"0001\" />\n            <part name=\"rom3\" crc=\"4cf22a4b\" map=\"0010\" />\n            <part name=\"rom4\" crc=\"7dcd6696\" map=\"0100\" />\n            <part name=\"rom2\" crc=\"4c739a30\" map=\"1000\" />\n        </interleave>\n        <part repeat=\"0x100000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x20000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x800\">00</part>\n\n        \n        <part>03 00 40 FF 3F 00 FF FF 03 03 00 00 00 00 00 00 13 14 0F 10 11 12 05 06 01 02 03 04 08 09 0A 0B 0C 0D 00 00 00 00 00 00 FF FF FF FF FF 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "ef64624c8ac1e4175a386a3b107e0468ebd46e64312832eeed9eac4bf47182bf"
+    },
+    {
+      "title": "Play Girls 2 (Japan)",
+      "output": "plgirls2j.rom",
+      "archives": [
+        "plgirls2j.zip",
+        "plgirls2.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"plgirls2j.zip|plgirls2.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"pg2_1j.ic6\" crc=\"f924197a\" />\n        <part repeat=\"0xC0000\">00</part>\n\n        \n        <interleave output=\"16\">\n            <part name=\"cho-l.ic9\" crc=\"956384ec\" map=\"01\" />\n            <part name=\"cho-h.ic7\" crc=\"992f99b1\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x20000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x800\">00</part>\n\n        \n        <part>03 00 80 FF 7F 00 FF FF 03 03 00 00 00 00 00 00 13 14 0F 10 11 12 05 06 01 02 03 04 08 09 0A 0B 0C 0D 00 00 00 00 00 00 FF FF FF FF FF 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "60b3178c2a64cdee553f7ed6bd7e094cdcc21d856ab456a37e613249a135ea61"
+    },
+    {
+      "title": "Flipull (Japan)",
+      "output": "flipull.rom",
+      "archives": [
+        "flipull.zip",
+        "plotting.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"flipull.zip|plotting.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"b96-01.ic10\" crc=\"65993978\" />\n        <part repeat=\"0xF0000\">00</part>\n\n        \n        <interleave output=\"16\">\n            <part name=\"b96-07.ic9\" crc=\"0713a387\" map=\"01\" />\n            <part name=\"b96-08.ic8\" crc=\"55b8e294\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x160000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x20000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x800\">00</part>\n\n        \n        <part>00 00 10 FF 0F 00 FF FF 00 00 00 00 00 00 00 00 13 0F 11 01 02 03 04 05 14 10 12 08 09 0A 0B 0C 00 00 00 00 00 00 00 00 FF FF FF FF FF 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "0253d11880ce76cc36f4f4bcb6f593653740f9ae2bcf73314845a2167e17b702"
+    },
+    {
+      "title": "Plotting (US)",
+      "output": "plottingu.rom",
+      "archives": [
+        "plottingu.zip",
+        "plotting.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"plottingu.zip|plotting.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"b96-05.ic10\" crc=\"afb99d1f\" />\n        <part repeat=\"0xF0000\">00</part>\n\n        \n        <interleave output=\"16\">\n            <part name=\"b96-02.ic9\" crc=\"6e0bad2a\" map=\"01\" />\n            <part name=\"b96-03.ic8\" crc=\"fb5f3ca4\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x160000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x20000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x800\">00</part>\n\n        \n        <part>00 00 10 FF 0F 00 FF FF 00 00 00 00 00 00 00 00 13 0F 11 01 02 03 04 05 14 10 12 08 09 0A 0B 0C 00 00 00 00 00 00 00 00 FF FF FF FF FF 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "4ea59a39c3c0b84d144c69a7564f967ca51d1dc99856e72210ea4cf1b9aefd81"
+    },
+    {
+      "title": "Plotting (World set 2, protected)",
+      "output": "plottinga.rom",
+      "archives": [
+        "plottinga.zip",
+        "plotting.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"plottinga.zip|plotting.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"plot01.ic10\" crc=\"5b30bc25\" />\n        <part repeat=\"0xF0000\">00</part>\n\n        \n        <interleave output=\"16\">\n            <part name=\"b96-02.ic9\" crc=\"6e0bad2a\" map=\"01\" />\n            <part name=\"b96-03.ic8\" crc=\"fb5f3ca4\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x160000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x20000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x800\">00</part>\n\n        \n        <part>00 00 10 FF 0F 00 FF FF 00 00 01 00 00 00 00 00 13 0F 11 01 02 03 04 05 14 10 12 08 09 0A 0B 0C 00 00 00 00 00 00 00 00 FF FF FF FF FF 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "84ad4a13e52ab2148014fc1415f890ee8adf8ff9affab82ca53b798b14aa84d6"
+    },
+    {
+      "title": "Plotting (World set 3, earliest version)",
+      "output": "plottingb.rom",
+      "archives": [
+        "plottingb.zip",
+        "plotting.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"plottingb.zip|plotting.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"b96-06.ic10\" crc=\"f89a54b1\" />\n        <part repeat=\"0xF0000\">00</part>\n\n        \n        <interleave output=\"16\">\n            <part name=\"b96-02.ic9\" crc=\"6e0bad2a\" map=\"01\" />\n            <part name=\"b96-03.ic8\" crc=\"fb5f3ca4\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x160000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x20000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x800\">00</part>\n\n        \n        <part>00 00 10 FF 0F 00 FF FF 00 00 00 00 00 00 00 00 13 0F 11 01 02 03 04 05 14 10 12 08 09 0A 0B 0C 00 00 00 00 00 00 00 00 FF FF FF FF FF 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "66c9f567215c4e18a65381f3ff6b9ca18b94709b8360a89f7b383b4f4752fa15"
+    },
+    {
+      "title": "Puzznic (bootleg, set 1)",
+      "output": "puzznicb.rom",
+      "archives": [
+        "puzznicb.zip",
+        "puzznic.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"puzznicb.zip|puzznic.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"ic11.bin\" crc=\"2510df4d\" />\n        <part repeat=\"0xE0000\">00</part>\n\n        \n        <interleave output=\"16\">\n            <part name=\"ic10.bin\" crc=\"be12749a\" map=\"01\" />\n            <part name=\"ic9.bin\" crc=\"0f183340\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x160000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x20000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x800\">00</part>\n\n        \n        <part>02 00 10 FF 0F 00 FF FF 01 00 00 00 00 00 00 00 13 0F 11 01 02 03 04 05 06 0D 12 08 09 0A 0B 0C 00 00 00 00 00 00 00 00 FF FF FF FE FF 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "fe344eec579dbdc5d666e1cfed7b2e69299e4de5d75a71a0633a301c232a8e06"
+    },
+    {
+      "title": "Puzznic (bootleg, set 2)",
+      "output": "puzznicba.rom",
+      "archives": [
+        "puzznicba.zip",
+        "puzznic.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"puzznicba.zip|puzznic.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"18.ic10\" crc=\"8349eb3b\" />\n        <part repeat=\"0xE0000\">00</part>\n\n        \n        <interleave output=\"16\">\n            <part name=\"19.ic9\" crc=\"4264056c\" map=\"01\" />\n            <part name=\"20.ic8\" crc=\"3c115f8b\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x140000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x20000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x800\">00</part>\n\n        \n        <part>02 00 20 FF 1F 00 FF FF 01 00 00 00 00 00 00 00 13 0F 11 01 02 03 04 05 06 0D 12 08 09 0A 0B 0C 00 00 00 00 00 00 00 00 FF FF FF FE FF 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "42a4ef55604d94cf3596232e940b15d4d11e02f2ca6a17c5efdabc62c297cc62"
+    },
+    {
+      "title": "Puzznic (Italian bootleg)",
+      "output": "puzznici.rom",
+      "archives": [
+        "puzznici.zip",
+        "puzznic.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"puzznici.zip|puzznic.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"1.ic11\" crc=\"4612f5e0\" />\n        <part repeat=\"0xE0000\">00</part>\n\n        \n        <interleave output=\"16\">\n            <part name=\"u10.ic10\" crc=\"4264056c\" map=\"01\" />\n            <part name=\"3.ic9\" crc=\"2bf5232a\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x140000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x20000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x800\">00</part>\n\n        \n        <part>02 00 20 FF 1F 00 FF FF 01 00 00 00 00 00 00 00 13 0F 11 01 02 03 04 05 06 0D 12 08 09 0A 0B 0C 00 00 00 00 00 00 00 00 FF FF FF FE FF 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "e1ed7556f4b3b63cb19005dfe80ad60b8b33fb901b40431ebae66a42ba01cf65"
+    },
+    {
+      "title": "Puzznic (Japan)",
+      "output": "puzznicj.rom",
+      "archives": [
+        "puzznicj.zip",
+        "puzznic.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"puzznicj.zip|puzznic.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"c20-04.ic11\" crc=\"a4150b6c\" />\n        <part repeat=\"0xE0000\">00</part>\n\n        \n        <interleave output=\"16\">\n            <part name=\"c20-03.ic10\" crc=\"4264056c\" map=\"01\" />\n            <part name=\"c20-02.ic9\" crc=\"3c115f8b\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x140000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x20000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part name=\"c20-01.ic4\" crc=\"085f68b4\" />\n\n        \n        <part>01 00 20 FF 1F 00 FF FF 01 00 00 00 00 00 00 00 13 0F 11 01 02 03 04 05 06 0D 12 08 09 0A 0B 0C 00 00 00 00 00 00 00 00 FF FF FF FE FF 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "d84358c4df62ce5b0b5186f30ae470b09d6a2512c6adc664658f65a2c325a1d2"
+    },
+    {
+      "title": "Puzznic (US)",
+      "output": "puzznicu.rom",
+      "archives": [
+        "puzznicu.zip",
+        "puzznic.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"puzznicu.zip|puzznic.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"c20-10.ic11\" crc=\"3522d2e5\" />\n        <part repeat=\"0xE0000\">00</part>\n\n        \n        <interleave output=\"16\">\n            <part name=\"c20-03.ic10\" crc=\"4264056c\" map=\"01\" />\n            <part name=\"c20-02.ic9\" crc=\"3c115f8b\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x140000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x20000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part name=\"c20-01.ic4\" crc=\"085f68b4\" />\n\n        \n        <part>01 00 20 FF 1F 00 FF FF 01 00 00 00 00 00 00 00 13 0F 11 01 02 03 04 05 06 0D 12 08 09 0A 0B 0C 00 00 00 00 00 00 00 00 FF FF FF FE FF 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "6446a004fd3a7e871a113d325f28b9cb2f3a1810d64fd6a4b065cd0d4c6691e2"
+    },
+    {
+      "title": "Raimais (Japan)",
+      "output": "raimaisjo.rom",
+      "archives": [
+        "raimaisjo.zip",
+        "raimais.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"raimaisjo.zip|raimais.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"b36_08.ic7\" crc=\"f40b9178\" />\n        <part name=\"b36_09.ic13\" crc=\"9c466e43\" />\n        <part repeat=\"0xC0000\">00</part>\n\n        \n        <part name=\"b36-01.ic6\" crc=\"89355cb2\" />\n        <part name=\"b36-02.ic12\" crc=\"e71da5db\" />\n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part name=\"b36_06.ic24\" crc=\"29bbc4f8\" />\n        <part repeat=\"0x70000\">00</part>\n\n        \n        <part name=\"b36_07.ic2\" crc=\"4f3737e6\" />\n        <part repeat=\"0x10000\">00</part>\n\n        \n        <part name=\"b36-03.ic28\" crc=\"96166516\" />\n\n        \n        <part repeat=\"0x800\">00</part>\n\n        \n        <part>09 00 80 FF 7F 00 FF FF 03 00 00 00 00 00 00 00 01 02 03 04 05 06 00 00 08 09 0A 0B 0C 0D 00 00 14 13 0F 10 00 00 11 12 FF FF F3 FE 7F 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "a6065ec931dbd819d1c003c5954977bf091616a9e9a474445cb61b749e6f835c"
+    },
+    {
+      "title": "Raimais (Japan, rev 1)",
+      "output": "raimaisj.rom",
+      "archives": [
+        "raimaisj.zip",
+        "raimais.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"raimaisj.zip|raimais.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"b36_08-1.ic7\" crc=\"6cc8f79f\" />\n        <part name=\"b36_09.ic13\" crc=\"9c466e43\" />\n        <part repeat=\"0xC0000\">00</part>\n\n        \n        <part name=\"b36-01.ic6\" crc=\"89355cb2\" />\n        <part name=\"b36-02.ic12\" crc=\"e71da5db\" />\n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part name=\"b36_06.ic24\" crc=\"29bbc4f8\" />\n        <part repeat=\"0x70000\">00</part>\n\n        \n        <part name=\"b36_07.ic2\" crc=\"4f3737e6\" />\n        <part repeat=\"0x10000\">00</part>\n\n        \n        <part name=\"b36-03.ic28\" crc=\"96166516\" />\n\n        \n        <part repeat=\"0x800\">00</part>\n\n        \n        <part>09 00 80 FF 7F 00 FF FF 03 00 00 00 00 00 00 00 01 02 03 04 05 06 00 00 08 09 0A 0B 0C 0D 00 00 14 13 0F 10 00 00 11 12 FF FF F3 FE 7F 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "a085f6656e064a64fdd156cafecc52659e7e07ec7ce210e07330d4aad8bcabc5"
+    },
+    {
+      "title": "Cachat (Japan)",
+      "output": "cachat.rom",
+      "archives": [
+        "cachat.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"cachat.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"cac6\" crc=\"8105cf5f\" />\n        <part repeat=\"0xE0000\">00</part>\n\n        \n        <interleave output=\"16\">\n            <part name=\"cac9\" crc=\"bc462914\" map=\"01\" />\n            <part name=\"cac7\" crc=\"7fb71578\" map=\"10\" />\n        </interleave>\n        <interleave output=\"16\">\n            <part name=\"cac10\" crc=\"ecc64b31\" map=\"01\" />\n            <part name=\"cac8\" crc=\"d2a63799\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x100000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x20000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x800\">00</part>\n\n        \n        <part>03 00 40 FF 3F 00 FF FF 01 00 00 00 00 00 00 00 13 14 0F 10 11 12 05 06 01 02 03 04 08 09 0A 0B 0C 0D 00 00 00 00 00 00 FF FF FF FD FF 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "01e4de7ebdb939bea8ef95cfa5859145ed80144f471b9e389e249ff2d1936cf5"
+    },
+    {
+      "title": "American Horseshoes (US)",
+      "output": "horshoes.rom",
+      "archives": [
+        "horshoes.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"horshoes.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"c47-03.ic6\" crc=\"37e15b20\" />\n        <part repeat=\"0xE0000\">00</part>\n\n        \n        <interleave output=\"16\">\n            <part name=\"c47-02.ic5\" crc=\"35f96526\" offset=\"0x0\" length=\"0x10000\" map=\"01\" />\n            <part name=\"c47-04.ic4\" crc=\"aeac7121\" offset=\"0x0\" length=\"0x10000\" map=\"10\" />\n        </interleave>\n        <interleave output=\"16\">\n            <part name=\"c47-01.ic11\" crc=\"031c73d8\" offset=\"0x0\" length=\"0x10000\" map=\"01\" />\n            <part name=\"c47-05.ic10\" crc=\"b2a3dafe\" offset=\"0x0\" length=\"0x10000\" map=\"10\" />\n        </interleave>\n        <interleave output=\"16\">\n            <part name=\"c47-02.ic5\" crc=\"35f96526\" offset=\"0x10000\" length=\"0x10000\" map=\"01\" />\n            <part name=\"c47-04.ic4\" crc=\"aeac7121\" offset=\"0x10000\" length=\"0x10000\" map=\"10\" />\n        </interleave>\n        <interleave output=\"16\">\n            <part name=\"c47-01.ic11\" crc=\"031c73d8\" offset=\"0x10000\" length=\"0x10000\" map=\"01\" />\n            <part name=\"c47-05.ic10\" crc=\"b2a3dafe\" offset=\"0x10000\" length=\"0x10000\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x100000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x20000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x800\">00</part>\n\n        \n        <part>04 00 40 FF 3F 00 FF FF 01 03 00 00 00 00 00 00 13 0F 00 00 00 00 00 05 14 10 00 00 00 00 00 06 00 00 00 00 00 00 00 00 FF FF FF FF FF 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "f31cf35edea7489b6bc209c5a8ac6903ead05c9c459e6fcfcba6d7724acf0a79"
+    },
+    {
+      "title": "Champion Wrestler (World)",
+      "output": "champwr.rom",
+      "archives": [
+        "champwr.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"champwr.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"c01-13.rom\" crc=\"7ef47525\" />\n        <part name=\"c01-04.rom\" crc=\"358bd076\" />\n        <part repeat=\"0xC0000\">00</part>\n\n        \n        <part name=\"c01-01.rom\" crc=\"f302e6e9\" />\n        <part name=\"c01-02.rom\" crc=\"1e0476c4\" />\n        <part name=\"c01-03.rom\" crc=\"2a142dbc\" />\n\n        \n        <part name=\"c01-08.rom\" crc=\"810efff8\" />\n        <part repeat=\"0x70000\">00</part>\n\n        \n        <part name=\"c01-07.rom\" crc=\"5117c98f\" />\n\n        \n        <part name=\"c01-05.rom\" crc=\"22efad4a\" />\n        <part repeat=\"0x60000\">00</part>\n\n        \n        <part repeat=\"0x800\">00</part>\n\n        \n        <part>08 00 C0 FF FF 00 FF FF 03 00 00 00 00 00 00 00 06 05 11 12 0D 0C 14 13 10 0F 00 00 00 00 00 00 0B 0A 09 08 04 03 02 01 FF FF FF FF FF 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "eae13cf19715eb1cc59fb3dbb61531366b70d6b60d99e9219f53a634564d17bb"
+    },
+    {
+      "title": "Cuby Bop (Japan, location test)",
+      "output": "cubybop.rom",
+      "archives": [
+        "cubybop.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"cubybop.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"cb06.6\" crc=\"66b89a85\" />\n        <part repeat=\"0xC0000\">00</part>\n\n        \n        <interleave output=\"16\">\n            <part name=\"cb09.9\" crc=\"5f831e59\" map=\"01\" />\n            <part name=\"cb07.7\" crc=\"3582de99\" map=\"10\" />\n        </interleave>\n        <interleave output=\"16\">\n            <part name=\"cb10.10\" crc=\"430510fc\" map=\"01\" />\n            <part name=\"cb08.8\" crc=\"09e18a51\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x20000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x800\">00</part>\n\n        \n        <part>03 00 80 FF 7F 00 FF FF 03 00 00 00 00 00 00 00 13 14 0F 10 11 12 05 06 01 02 03 04 08 09 0A 0B 0C 0D 00 00 00 00 00 00 FF FF FF FF FF 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "c59612516bb476735d68c8101067a4605fd54cbbc6d701d760be897ef07c668e"
+    },
+    {
+      "title": "Evil Stone",
+      "output": "evilston.rom",
+      "archives": [
+        "evilston.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"evilston.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"c67-03.ic2\" crc=\"53419982\" />\n        <part name=\"c67-04.ic6\" crc=\"55d57e19\" />\n        <part repeat=\"0xC0000\">00</part>\n\n        \n        <part name=\"c67-01.ic1\" crc=\"2f351bf4\" />\n        <part name=\"c67-02.ic5\" crc=\"eb4f895c\" />\n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part name=\"c67-05.ic22\" crc=\"94d3a642\" />\n        <part repeat=\"0x60000\">00</part>\n\n        \n        <part repeat=\"0x20000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x800\">00</part>\n\n        \n        <part>06 00 80 FF 7F 00 FF FF 03 03 00 00 00 00 00 00 05 06 00 11 0C 0D 00 12 14 13 0F 10 00 00 00 00 01 02 03 04 08 09 0A 0B BB 0F FF FE 3F 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "0b42dce36b51b3edce62662e4f59a2ef8b5049e1aed06f0d44edb5e6af113e98"
+    },
+    {
+      "title": "Fighting Hawk (World)",
+      "output": "fhawk.rom",
+      "archives": [
+        "fhawk.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"fhawk.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"b70-11.ic3\" crc=\"7d9f7583\" />\n        <part name=\"b70-03.ic2\" crc=\"42d5a9b8\" />\n        <part repeat=\"0x60000\">FF</part>\n\n        \n        <part name=\"b70-01.ic1\" crc=\"fcdf67e2\" />\n        <part name=\"b70-02.ic2\" crc=\"35f7172e\" />\n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part name=\"b70-09.ic31\" crc=\"85cccaa2\" />\n        <part repeat=\"0x70000\">00</part>\n\n        \n        <part name=\"b70-08.ic12\" crc=\"4d795f48\" />\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x800\">00</part>\n\n        \n        <part>07 00 80 FF 7F 00 FF FF 0F 03 00 00 00 00 00 00 01 02 03 04 05 06 00 00 08 09 0A 0B 0C 0D 00 00 14 13 0F 10 00 00 11 12 FF FF FF FE FF 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "6eb1e57f955da0462e2b1b84b59c177a11c730e3890960aa3a87b5b0c458970e"
+    },
+    {
+      "title": "Kuri Kinton (World)",
+      "output": "kurikint.rom",
+      "archives": [
+        "kurikint.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"kurikint.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"b42-09.ic2\" crc=\"e97c4394\" />\n        <part name=\"b42-06.ic6\" crc=\"fa15fd65\" />\n        <part repeat=\"0xC0000\">00</part>\n\n        \n        <part name=\"b42-01.ic1\" crc=\"7d1a1fec\" />\n        <part name=\"b42-02.ic5\" crc=\"1a52e65c\" />\n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part name=\"b42-07.ic22\" crc=\"0f2719c0\" />\n        <part repeat=\"0x70000\">00</part>\n\n        \n        <part repeat=\"0x20000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x800\">00</part>\n\n        \n        <part>05 00 80 FF 7F 00 FF FF 03 00 00 00 00 00 00 00 01 02 03 04 05 06 00 00 08 09 0A 0B 0C 0D 00 00 14 13 0F 10 00 00 11 12 FF FF F3 FE FF 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "8241f09251954abe7268ca8f9174d84a297391ccfa8831b2ee9f18a2526feba0"
+    },
+    {
+      "title": "Palamedes (US)",
+      "output": "palamed.rom",
+      "archives": [
+        "palamed.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"palamed.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"palamedes_prg_ic6.ic6\" crc=\"ee957b0e\" />\n        <part repeat=\"0xE0000\">00</part>\n\n        \n        <interleave output=\"16\">\n            <part name=\"chr-l_ic9.ic9\" crc=\"c7bbe460\" map=\"01\" />\n            <part name=\"chr-h_ic7.ic7\" crc=\"fcd86e44\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x140000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x20000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x800\">00</part>\n\n        \n        <part>03 00 20 FF 1F 00 FF FF 01 00 00 00 00 00 00 00 13 14 0F 10 11 12 05 06 01 02 03 04 08 09 0A 0B 0C 0D 00 00 00 00 00 00 FF FF FF FF FF 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "8eeb6a65c40d8318dd6307f9b4be06d2ef06f6afc15470d973995a68560e3dcf"
+    },
+    {
+      "title": "Play Girls 2 (Europe)",
+      "output": "plgirls2.rom",
+      "archives": [
+        "plgirls2.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"plgirls2.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"pg2_1e.ic6\" crc=\"b279990b\" />\n        <part repeat=\"0xC0000\">00</part>\n\n        \n        <interleave output=\"16\">\n            <part name=\"cho-l.ic9\" crc=\"956384ec\" map=\"01\" />\n            <part name=\"cho-h.ic7\" crc=\"992f99b1\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x20000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x800\">00</part>\n\n        \n        <part>03 00 80 FF 7F 00 FF FF 03 03 00 00 00 00 00 00 13 14 0F 10 11 12 05 06 01 02 03 04 08 09 0A 0B 0C 0D 00 00 00 00 00 00 FF FF FF FF FF 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "39fc90aabe82a93334900d01d39d97a57b7d8af5ae2da9f595726f0e9c85b21d"
+    },
+    {
+      "title": "Play Girls",
+      "output": "plgirls.rom",
+      "archives": [
+        "plgirls.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"plgirls.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"pg03.ic6\" crc=\"6ca73092\" />\n        <part repeat=\"0xC0000\">00</part>\n\n        \n        <interleave output=\"16\">\n            <part name=\"pg02.ic9\" crc=\"3cf05ca9\" map=\"01\" />\n            <part name=\"pg01.ic7\" crc=\"79e41e74\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x100000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x20000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x800\">00</part>\n\n        \n        <part>03 00 40 FF 3F 00 FF FF 03 03 00 00 00 00 00 00 13 14 0F 10 11 12 05 06 01 02 03 04 08 09 0A 0B 0C 0D 00 00 00 00 00 00 FF FF FF FF FF 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "4dad492f918f0f759cedfca3afeacb0d9a38472f85adebba036e85e4735c1bd9"
+    },
+    {
+      "title": "Plotting (World set 1)",
+      "output": "plotting.rom",
+      "archives": [
+        "plotting.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"plotting.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"ic10\" crc=\"be240921\" />\n        <part repeat=\"0xF0000\">00</part>\n\n        \n        <interleave output=\"16\">\n            <part name=\"b96-07.ic9\" crc=\"0713a387\" map=\"01\" />\n            <part name=\"b96-08.ic8\" crc=\"55b8e294\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x160000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x20000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x800\">00</part>\n\n        \n        <part>00 00 10 FF 0F 00 FF FF 00 00 00 00 00 00 00 00 13 0F 11 01 02 03 04 05 14 10 12 08 09 0A 0B 0C 00 00 00 00 00 00 00 00 FF FF FF FF FF 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "30ae4b6dac7b2459baeef3f68f806dd23a58d17487e78badf841c4ff2d362a2a"
+    },
+    {
+      "title": "Puzznic (World)",
+      "output": "puzznic.rom",
+      "archives": [
+        "puzznic.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"puzznic.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"c20-09.ic11\" crc=\"156d6de1\" />\n        <part repeat=\"0xE0000\">00</part>\n\n        \n        <interleave output=\"16\">\n            <part name=\"c20-07.ic10\" crc=\"be12749a\" map=\"01\" />\n            <part name=\"c20-06.ic9\" crc=\"ac85a9c5\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x160000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x20000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part name=\"c20-01.ic4\" crc=\"085f68b4\" />\n\n        \n        <part>01 00 10 FF 0F 00 FF FF 01 00 00 00 00 00 00 00 13 0F 11 01 02 03 04 05 06 0D 12 08 09 0A 0B 0C 00 00 00 00 00 00 00 00 FF FF FF FE FF 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "2e355e338e520052b4a2073e02f0591ae9a57a4e267c3ed41c57c7c9e417f618"
+    },
+    {
+      "title": "Raimais (World, rev 1)",
+      "output": "raimais.rom",
+      "archives": [
+        "raimais.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"raimais.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"b36_11-1.ic7\" crc=\"f19fb0d5\" />\n        <part name=\"b36_09.ic13\" crc=\"9c466e43\" />\n        <part repeat=\"0xC0000\">00</part>\n\n        \n        <part name=\"b36-01.ic6\" crc=\"89355cb2\" />\n        <part name=\"b36-02.ic12\" crc=\"e71da5db\" />\n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part name=\"b36_06.ic24\" crc=\"29bbc4f8\" />\n        <part repeat=\"0x70000\">00</part>\n\n        \n        <part name=\"b36_07.ic2\" crc=\"4f3737e6\" />\n        <part repeat=\"0x10000\">00</part>\n\n        \n        <part name=\"b36-03.ic28\" crc=\"96166516\" />\n\n        \n        <part repeat=\"0x800\">00</part>\n\n        \n        <part>09 00 80 FF 7F 00 FF FF 03 00 00 00 00 00 00 00 01 02 03 04 05 06 00 00 08 09 0A 0B 0C 0D 00 00 14 13 0F 10 00 00 11 12 FF FF F3 FE 7F 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "cab57275cce13729f6def7b16b4b211c3405cc11554520481b8535affec5ecda"
+    },
+    {
+      "title": "Tube-It",
+      "output": "tubeit.rom",
+      "archives": [
+        "tubeit.zip",
+        "cachat.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"tubeit.zip|cachat.zip\" md5=\"None\" address=\"0x32000000\">\n\n        \n        <part name=\"t-i_02.6\" crc=\"54730669\" />\n        <part repeat=\"0xE0000\">00</part>\n\n        \n        <interleave output=\"16\">\n            <part name=\"t-i_04.9\" crc=\"b4a6e31d\" map=\"01\" />\n            <part name=\"t-i_03.7\" crc=\"e1c3fed0\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x100000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x20000\">00</part>\n\n        \n        <part repeat=\"0x80000\">00</part>\n\n        \n        <part repeat=\"0x800\">00</part>\n\n        \n        <part>03 00 40 FF 3F 00 FF FF 01 00 00 00 00 00 00 00 13 14 0F 10 11 12 05 06 01 02 03 04 08 09 0A 0B 0C 0D 00 00 00 00 00 00 FF FF FF FD FF 00 00 00</part>\n    </rom>\n",
+      "size": 3803184,
+      "sha256": "920bde890fbb0dd9cdffd86e5cb19037307104fe0e2cb6c0bdb9687873ebe866"
+    }
+  ]
+}

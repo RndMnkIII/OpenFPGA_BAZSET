@@ -505,5 +505,23 @@
     "format": "521 x 165 grayscale, inverted 16-bit little-endian rotated CCW; exact P008 artwork",
     "new_zip_sha256": "2cf8a6c4d2c9966baa9cb7528547df3f26ad43d7e055ee052287fa9cbc8be869",
     "validator": "openfpga-validator@0.7.0 check: exit 0"
+  },
+  {
+    "id": "taitol",
+    "name": "Taito L System",
+    "kind": "Original owner-approved retro-inspired arcade system artwork",
+    "source_url": null,
+    "sha256": "3399cd9ac7a427c7d12f66db0b236921b8420e7a13fd45e35c02bad89c8050ec",
+    "core_directory": "Taito_L_System",
+    "published_package": "Taito_L_System/Taito_L_System_Pocket.zip",
+    "platform_image": "Platforms/_images/taitol.bin",
+    "artwork_bin_sha256": "49e0432532a26deaf2bb7a6db21fdf3308f56cfb25217bbb0e8756d7bbdf1469",
+    "new_zip_sha256": "9968bdb75940f0b44dd7595a2ee37bda630e4568960dfee8e7b66dbf19955406",
+    "new_zip_bytes": 830162,
+    "bitstream_sha256": {
+      "Cores/bazset.TaitoLSystem/bitstream.rbf_r": "fecd5ca466280194704481dfcd33fcb6b9da8bce5aa5dcda1caf160d011241d2"
+    },
+    "packaging_source": "Taito_L_System/metadata/Platforms/_images/taitol.bin",
+    "pixel_round_trip": true
   }
 ]

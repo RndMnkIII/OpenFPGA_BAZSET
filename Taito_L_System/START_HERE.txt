@@ -1,0 +1,6 @@
+BAZSET Taito L System 1.0.0 (P005)
+1. Extract this ZIP. Copy the Cores, Platforms and Assets folders into the root of your Pocket SD card; merge folders.
+2. On Windows run BAZSET_Taito_L_System_ROM_Builder.exe. Choose a supported title and your own MAME ZIP(s), then select the SD root. Verify & Build. The builder writes Assets/taitol/bazset.TaitoLSystem/roms/<set>.rom (3,803,184 bytes).
+3. On Pocket choose Arcade Multi / Taito L System, then a game. D-pad moves; A/B action; Select coin; Start start; X Start 2P; R pause. Individual games vary.
+Owner-tested P005 working; exact bitstream retained. Formal cold-corner setup slack -0.599 ns; external SDRAM timing coverage incomplete. Dock and multiplayer not independently verified.
+No game ROMs included. Happy Gaming!

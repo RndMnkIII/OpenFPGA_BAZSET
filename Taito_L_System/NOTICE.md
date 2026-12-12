@@ -1,0 +1,3 @@
+# Credits and licensing
+Based on decoryah's Arcade-TaitoLSystem_MiSTer, revision c1c0df31a1a23e53c3c3e947f55851760e21c286 (GPLv3): https://github.com/decoryah/Arcade-TaitoLSystem_MiSTer.
+Thanks to the upstream authors and TV80, Jotego jt12/jt49/jt5205/jt680x contributors. Retained source notices and component licenses accompany the corresponding HDL. Analogue Pocket Framework files retain their original supplied license headers and applicable terms. Original board and game names belong to their owners. The grayscale platform artwork is an original retro-inspired design approved by BAZSET on December 12, 2026, not an original Taito advertisement. No game ROMs or original game art are supplied.

@@ -3,6 +3,10 @@
 
 # What's new
 
+## December 12, 2026 - Taito L System
+
+- Released 1.0.0, exact owner-tested P005 bitstream; 13 game families and 35 variants. ROM-free ZIP, approved grayscale marquee, mappable pause and tested native Windows ROM Builder. Official Library validator passed; formal timing closure outstanding. [Game guide](../Taito_L_System/) / [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_L_System/Taito_L_System_Pocket.zip).
+
 ## December 12, 2026 - Nintendo 8080 Arcade Collection
 
 - Released 1.0.0 (P008) with five owner-tested selectable games, hot loading, mappable pause, approved grayscale Pocket marquee and colour website artwork. Native Windows ROM Builder included. ROM-free package; exact timing-passed bitstream and official Library validator passed. [Game guide](../Nintendo_8080/) / [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Nintendo_8080/Nintendo8080_Pocket.zip).

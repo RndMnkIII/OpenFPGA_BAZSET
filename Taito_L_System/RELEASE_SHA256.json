@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "tested_candidate": "P005",
+  "owner_test": "Owner reported works perfectly on Pocket, December 12, 2026",
+  "zip_sha256": "9968bdb75940f0b44dd7595a2ee37bda630e4568960dfee8e7b66dbf19955406",
+  "zip_bytes": 830162,
+  "bitstream_sha256": "fecd5ca466280194704481dfcd33fcb6b9da8bce5aa5dcda1caf160d011241d2",
+  "builder_sha256": "4a99db0c1712bc820263f00b4632933c225d2eaa5d7526f48a8cb177520e884e",
+  "artwork_bin_sha256": "49e0432532a26deaf2bb7a6db21fdf3308f56cfb25217bbb0e8756d7bbdf1469",
+  "artwork_png_sha256": "3399cd9ac7a427c7d12f66db0b236921b8420e7a13fd45e35c02bad89c8050ec",
+  "rom_count": 0,
+  "instances": 35,
+  "private_bitstream_unchanged": true,
+  "timing_reported_minimum_slack_ns": -0.599,
+  "source_files": 256,
+  "builder_gui_and_35_recipes": "PASS",
+  "official_validator": "openfpga-validator@0.7.0 check: exit code 0"
+}
