@@ -3,6 +3,11 @@
 
 # What's new
 
+## December 12, 2026 - Galaxian Hardware (in development)
+
+- Added the Galaxian arcade hardware family to the Pocket development lab. The independent P003 foundation passed eleven synthetic subsystem tests. Initial target: Galaxian; Moon Cresta is a follow-on candidate. Full integration, real gameplay, FPGA qualification and Pocket testing remain outstanding. No public package or ROM Builder yet. [Development guide](../Galaxian_Hardware/) · [Arcade website](https://bazset.github.io/OpenFPGA_BAZSET/#galaxian_hardware).
+
+
 ## December 12, 2026 - UPL Arcade Collection (in development)
 
 - Five UPL classics are coming to Analogue Pocket as one Arcade Multi project: Ninja-Kid II, Mutant Night, Ark Area, Atomic Robo-Kid and Omega Fighter. P002 parent ROM conversion and SDRAM-model simulations passed; selected MAME frame comparisons are promising. FPGA fitting, timing, audio, extended gameplay and hardware qualification remain outstanding. No public package or ROMs. [Development guide](../UPL_Arcade_Collection/) · [Arcade website](https://bazset.github.io/OpenFPGA_BAZSET/#upl_arcade_collection).

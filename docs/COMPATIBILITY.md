@@ -7,7 +7,7 @@
 
 [🎮 Arcade Collection](https://bazset.github.io/OpenFPGA_BAZSET/) · [GitHub catalogue](../README.md) · [ROM Builder guide](ROM_BUILDER_GUIDE.md) · [What's new](WHATS_NEW.md)
 
-**26 released · 9 development / experimental · 35 total**
+**26 released · 10 development / experimental · 36 total**
 
 </div>
 
@@ -65,6 +65,7 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 | [Chase H.Q.](../Chase_HQ/) | In development | No release | Horizontal | Boot and hardware not qualified | None |
 | [Diamond Run](../Diamond_Run/) | 🟠 In development | No release (P001 engineering) | Horizontal | Startup simulation only; physical Pocket and multiplayer not verified | None |
 | [Dragon Gun](../Dragon_Gun/) | 🟠 In development | No release | Not verified | Not verified on Pocket | None |
+| [Galaxian Hardware](../Galaxian_Hardware/) | 🟠 In development | No release (P003 engineering) | Vertical target | Synthetic subsystem tests only; hardware and gameplay not verified | None |
 | [Gals Panic II](../Gals_Panic_II/) | 🟠 In development — P029 experimental preview; known percentage/background issues; timing not closed | P029 (0.29.0-experimental) | Vertical | Not fully qualified | [Experimental ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip) |
 | [Kyugo Arcade Collection](../Kyugo_Arcade_Collection/) | Awaiting permission | No release (P001 tested privately) | Mixed | Owner-tested; Dock/multiplayer not independently verified | None |
 | [Qix](../Qix/) | Awaiting permission | No release (P015 tested privately) | Vertical | Owner-tested; Dock/multiplayer not independently verified | None |

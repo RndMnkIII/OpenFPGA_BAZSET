@@ -152,6 +152,8 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 
 **Development projects:** [Capcom CPS III](../CPS3/) has a separately labelled historical P066 experimental preview with its own matching ROM builder. Only use its package-specific instructions; don't mix preview assets with newer experimental builds.
 
+**Galaxian Hardware (in development):** The initial target is `galaxian.zip`; `mooncrst.zip` is a later candidate. No ROM format, Windows builder or public core package has been released. See the [development guide](../Galaxian_Hardware/) for status.
+
 ## 🛠️ Troubleshooting
 
 | Problem | What to check |
