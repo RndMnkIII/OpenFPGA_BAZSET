@@ -2,7 +2,7 @@
 
 <a href="https://bazset.github.io/OpenFPGA_BAZSET/"><img src="../docs/assets/bazset-logo-transparent.png" width="68" alt="BAZSET"></a> &nbsp; **OPENFPGA COLLECTION**
 
-<img src="../docs/assets/arcade/upl-arcade-collection-robokid.jpg" width="800" alt="UPL Arcade Collection">
+<img src="../docs/assets/arcade/upl-arcade-collection-final.webp" width="800" alt="UPL Arcade Collection">
 
 # UPL Arcade Collection
 
@@ -95,7 +95,7 @@ The games share a related UPL hardware family with framebuffer-based video. Atom
 
 [Atomic Robo-Kid historical flyer](https://flyers.arcade-museum.com/videogames/show/5085) · [MAME UPL hardware reference](https://github.com/mamedev/mame/blob/master/src/mame/upl/ninjakd2.cpp)
 
-The marquee incorporates the original [Atomic Robo-Kid Japanese Mega Drive box art](https://gamesdb.launchbox-app.com/games/images/3655-atomic-robo-kid) character illustration (UPL/Treco).
+Marquee artwork supplied and approved by BAZSET, featuring Atomic Robo-Kid.
 
 Artwork and game images belong to their respective rights holders; reference screenshots are not BAZSET Pocket captures.
 
