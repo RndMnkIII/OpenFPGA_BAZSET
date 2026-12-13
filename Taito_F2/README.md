@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://bazset.github.io/OpenFPGA_BAZSET/#taito_f2"><img src="../docs/assets/arcade/taito-f2/marquee-color.png" alt="Taito F2 Arcade Collection — authentic Don Doko Don characters" width="800"></a>
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/#taito_f2"><img src="../docs/assets/arcade/taito-f2/marquee-20261212.webp" alt="Taito F2 Arcade Collection marquee" width="800"></a>
 
 # Taito F2 Arcade Collection
 
@@ -128,7 +128,7 @@ These are development simulator captures, not photographs of a Pocket running th
 
 ## Credits
 
-Original games and imagery: Taito and their respective rights holders. The marquee uses genuine Don Doko Don flyer artwork and the existing approved Taito lettering, with a matching colour website variant. FPGA development builds on the [MiSTer-devel Taito F2 core](https://github.com/MiSTer-devel/Arcade-TaitoF2_MiSTer) and its contributors. Pocket adaptation and validation: BAZSET. Source and dependency notices will accompany any future public distribution.
+Original games and imagery: Taito and their respective rights holders. The colour marquee was supplied by BAZSET and features Don Doko Don characters. FPGA development builds on the [MiSTer-devel Taito F2 core](https://github.com/MiSTer-devel/Arcade-TaitoF2_MiSTer) and its contributors. Pocket adaptation and validation: BAZSET. Source and dependency notices will accompany any future public distribution.
 
 [Compatibility](../docs/COMPATIBILITY.md) · [What's new](../docs/WHATS_NEW.md) · [BAZSET arcade](https://bazset.github.io/OpenFPGA_BAZSET/#taito_f2)
 
