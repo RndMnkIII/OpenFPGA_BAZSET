@@ -97,6 +97,8 @@ The upstream reference uses a nominal 8 MHz pixel clock, 512 dots per line and 2
 
 The separate Seta DownTown / Twin Eagle / Thundercade boards with the W65C02 sub-CPU are outside this project's present scope.
 
+<a name="planned-game-targets"></a>
+
 ## 📋 Planned game targets
 
 The current development metadata contains 27 primary MRA-derived ROM profiles. The target archive names are provided for identification only. Alternate sets and clones are not promised.
