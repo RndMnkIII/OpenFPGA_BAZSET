@@ -3,6 +3,10 @@
 
 # What's new
 
+## December 13, 2026 - Diamond Run 1.0.0 released
+
+- First owner-tested Pocket release of the existing BAZSET MiSTer core. ROM-free package, standalone Windows ROM Builder, original arcade marquee, full source and guide. [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Diamond_Run/Diamond_Run_Pocket.zip) • [Game guide](../Diamond_Run/) • [Arcade website](https://bazset.github.io/OpenFPGA_BAZSET/#diamond_run).
+
 ## December 12, 2026 - Taito F2 Arcade Collection (in development)
 
 - Added the 26-set Taito F2 Arcade Multi Pocket project to the development lab. Private testing has confirmed several games working well. P052 removes the Final Blow portrait and fighter corruption in controlled delay-injected simulations; hardware verification and full catalogue checks remain pending. No public package or game ROMs. [Development guide](../Taito_F2/) · [Arcade website](https://bazset.github.io/OpenFPGA_BAZSET/#taito_f2).

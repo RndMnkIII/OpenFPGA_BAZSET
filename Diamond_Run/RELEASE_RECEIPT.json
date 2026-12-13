@@ -1,0 +1,20 @@
+{
+  "version": "1.0.0",
+  "build": "P001",
+  "owner_hardware_result": "Owner reported perfect, 2026-12-13",
+  "source_files": 386,
+  "source_lock_sha256": "9d18a5dc0c454f553fbe4b4645f5de07c9b72a7af189fa297511596cd680e12b",
+  "bitstream_sha256": "dc9111e5d139936e2be12817c4d7e0d838c14f571299084995768e46681b92d3",
+  "zip_sha256": "2a92f17ea0ae8a3a948ae96125e7798eab920fe24cb0f1a677a3d0916b2dc2da",
+  "zip_bytes": 10740831,
+  "builder_sha256": "b1df8405ab40ecef61ccb5feab9146f07f0256a38f46e3bbb6fada1c5dde053d",
+  "roms_in_zip": false,
+  "timing_checks_passed": 120,
+  "minimum_slack_ns": 0.118,
+  "ALMs": 7850,
+  "M10K": 305,
+  "DSP": 19,
+  "native_sim_frames": 824,
+  "p1_reads": 25,
+  "accepted_action": 16
+}

@@ -38,6 +38,7 @@ A fresh install includes the menu picture when you copy the full `Platforms` fol
 
 | Core | File inside the ZIP | 521 × 165 preview |
 | --- | --- | --- |
+| [Diamond Run](../Diamond_Run/) | `Platforms/_images/diamrun.bin` | [View](assets/marquees/diamrun.png) |
 | [Dooyong Arcade](../Dooyong_Arcade/) | `Platforms/_images/dooyong.bin` | [View](assets/marquees/dooyong.png) |
 | [Irem M62](../Irem_M62/) | `Platforms/_images/iremm62.bin` | [View](assets/marquees/iremm62.png) |
 | [Mr. Do!](../Mr_Do/) | `Platforms/_images/mrdo.bin` | [View](assets/marquees/mrdo.png) |
@@ -135,6 +136,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 | [Sunsoft Arcade Collection](../Sunsoft_Arcade_Collection/) - 1.0.0 (P004) | ikki.zip, markham.zip, strnskil.zip, banbam.zip | Assets/ikkisunsoft/common/&lt;set&gt;.rom (176,648 bytes each) |
 | [Nintendo 8080 Arcade Collection](../Nintendo_8080/) - 1.0.0 (P008) | sheriff.zip, spacefev.zip, highsplt.zip, spacelnc.zip, helifire.zip | Assets/nintendo8080/common/&lt;set&gt;.rom (19,464 bytes each) |
 | [Sega System E Arcade Multi](../Sega_System_E/) - 1.0.0 (P003) | fantzn2.zip, hangonjr.zip, megrescu.zip, opaopa.zip, ridleofp.zip, slapshtr.zip, tetrisse.zip, transfrm.zip | Assets/segasysteme/bazset.SegaSystemE/roms/&lt;set&gt;.rom (303,108 bytes each) |
+| [Diamond Run](../Diamond_Run/) - 1.0.0 (P001) | `diamrun.zip` | Assets/diamrun/common/diamrun.rom (409,600 bytes) |
 | [Dooyong Arcade](../Dooyong_Arcade/) - 1.0.0 (P004) | 25 MAME 0.289 variants; see [game guide](../Dooyong_Arcade/README.md) | Assets/dooyong/bazset.Dooyong/roms/&lt;set&gt;.rom (7,602,180 bytes each) |
 | [Taito L System](../Taito_L_System/) - 1.0.0 (P005) | 35 MAME 0.289 variants; see [game guide](../Taito_L_System/README.md) | Assets/taitol/bazset.TaitoLSystem/roms/&lt;set&gt;.rom (3,803,184 bytes each) |
 | [Solomon's Key](../Solomons_Key/) - 1.0.0 (P002) | solomon.zip (arcade) | Assets/solomon/common/solomon.rom |

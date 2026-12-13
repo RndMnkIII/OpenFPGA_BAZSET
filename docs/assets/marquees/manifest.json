@@ -596,5 +596,22 @@
     "pixel_round_trip": true,
     "website_image": "docs/assets/arcade/sunsoft-markham.png",
     "website_color_sha256": "a126f8e27f4321881964943dfee2342cec488dc6656d1fcda6e1006d88fe8ca1"
+  },
+  {
+    "id": "diamrun",
+    "name": "Diamond Run",
+    "kind": "Original arcade marquee lettering, grayscale crop",
+    "source_url": "https://images.launchbox-app.com/513b223f-ef53-446c-9b08-5d0ba750e0d9.jpg",
+    "sha256": "0e98703de2edefeef4dd854e4697e8fed46df6ceb6ab323edaa2b93a4bd79f6c",
+    "core_directory": "Diamond_Run",
+    "published_package": "Diamond_Run/Diamond_Run_Pocket.zip",
+    "platform_image": "Platforms/_images/diamrun.bin",
+    "artwork_bin_sha256": "db0b867de8363e81f8ddad7a4df3f786a0d4a729e34b9c025acdd0c7e154624d",
+    "new_zip_sha256": "2a92f17ea0ae8a3a948ae96125e7798eab920fe24cb0f1a677a3d0916b2dc2da",
+    "new_zip_bytes": 10740831,
+    "bitstream_sha256": {
+      "Cores/bazset.DiamondRun/bitstream.rbf_r": "dc9111e5d139936e2be12817c4d7e0d838c14f571299084995768e46681b92d3"
+    },
+    "packaging_source": "Diamond_Run/metadata/Platforms/_images/diamrun.bin"
   }
 ]

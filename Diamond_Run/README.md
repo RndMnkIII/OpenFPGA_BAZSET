@@ -10,9 +10,11 @@
 
 **KH VIDEO • 1989 • ANALOGUE POCKET**
 
-![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![Status](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=for-the-badge)
+![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![Status](https://img.shields.io/badge/STATUS-RELEASED-16a34a?style=for-the-badge)
 
-**In development** · P001 engineering candidate · No public installable Pocket release yet.
+**Released • 1.0.0 (P001) • Owner-tested on Analogue Pocket.**
+
+[Download the ROM-free core ZIP](Diamond_Run_Pocket.zip) • [Windows ROM Builder](BAZSET_DiamondRun_ROM_Builder.exe)
 
 [All BAZSET Cores](../) · [Follow BAZSET](https://www.patreon.com/c/bazset)
 
@@ -26,9 +28,9 @@
 
 [Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#diamond_run) · [Compatibility](../docs/COMPATIBILITY.md)
 
-**In development · P001 · Horizontal original display**
+**Released • 1.0.0 (P001) • Horizontal original display**
 
-Not yet hardware-verified on Pocket.
+Owner tested the production build and reported it works perfectly.
 
 **What to watch for**
 
@@ -38,14 +40,14 @@ Plan one safe tunnel toward a cluster of gems. Watch the rocks above it before d
 
 Head underground in KH Video's 1989 arcade maze puzzler. Guide your miner through twisting caves, pick up diamonds, dodge creatures and think ahead before disturbing the rocks. Collect enough gems to unlock the exit and advance to the next cavern.
 
-I'm bringing my existing BAZSET MiSTer Diamond Run FPGA core over to the Analogue Pocket. The aim is to preserve the original arcade gameplay, graphics and dual-chip sound while adapting its memory and controls to openFPGA.
+My existing BAZSET MiSTer Diamond Run FPGA core is now available on Analogue Pocket. The aim is to preserve the original arcade gameplay, graphics and dual-chip sound while adapting its memory and controls to openFPGA.
 
-| Pocket guide | Maze / digging puzzle · Development |
+| Pocket guide | Maze / digging puzzle · Released |
 | :--- | :--- |
 | Original display | Horizontal, 256 × 224 |
 | Original players | Solo; alternate play in original arcade |
 | ROM input | `diamrun.zip` |
-| Pocket status | In development, not hardware-qualified |
+| Pocket status | Released, owner-tested |
 
 [Compatibility dashboard](../docs/COMPATIBILITY.md) · [What's new](../docs/WHATS_NEW.md) · [Report a core issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
@@ -107,9 +109,9 @@ I'm bringing my existing BAZSET MiSTer Diamond Run FPGA core over to the Analogu
 
 ## 🎮 Pocket controls
 
-The planned mappings below are present in the engineering design, but still require practical confirmation on Pocket.
+Default Pocket controls:
 
-| Pocket input | Intended action |
+| Pocket input | Action |
 | --- | --- |
 | D-pad | Move in four directions |
 | A | Action |
@@ -118,29 +120,24 @@ The planned mappings below are present in the engineering design, but still requ
 
 Dock controllers, alternate-player operation and other configuration options are not independently verified.
 
-## 🧪 Development Lab
+## Release notes — 1.0.0 (P001), December 13, 2026
 
-Diamond Run is an active Pocket port of my existing MiSTer core. Its first optimized FPGA fit succeeded, and real-ROM simulation passed basic loading and startup checks. Full timing closure and physical gameplay/audio validation remain pending.
-
-| Milestone | Status |
-| --- | --- |
-| Pocket wrapper and ROM loading | Initial simulation passed |
-| FPGA resource fit | Demonstrated on engineering build |
-| Timing closure | In progress |
-| Full gameplay and audio parity | In progress |
-| Physical Pocket testing | Pending |
-| Public release | Not yet available |
-
-This is a development announcement, not an installable package or a claim of finished emulation.
+- First public release; the owner reported the production build works perfectly on Pocket.
+- 824 native simulation frames, including accepted player inputs and active audio.
+- All 120 internal timing checks passed; minimum slack +0.118 ns.
+- No known gameplay issue reported in the owner test. Dock, alternate-player operation and exhaustive parity not independently verified. [Known issues](KNOWN_ISSUES.md) • [Release receipt](RELEASE_RECEIPT.json).
 
 <a name="pocket-setup"></a>
 <a name="guide-install"></a>
 
 ## 📥 ROM Builder & installation
 
-The engineering ROM builder accepts the user's own compatible MAME `diamrun.zip` and produces a 409,600-byte Pocket asset, intended for `Assets/diamrun/common/diamrun.rom`. The builder and bitstream are not publicly available yet. No game ROMs are distributed.
+1. Download [Diamond Run Pocket 1.0.0](Diamond_Run_Pocket.zip) and extract to the root of your Pocket SD card.
+2. Run the included **DiamondRun_ROM_Builder.exe** (also available [separately](BAZSET_DiamondRun_ROM_Builder.exe)).
+3. Choose your own lawful, exact MAME **diamrun.zip**. Save the generated 409,600-byte ROM as **Assets/diamrun/common/diamrun.rom**.
+4. Insert the SD card. In openFPGA select Diamond Run, then its instance.
 
-When a public release is ready, the download and setup instructions will appear here. For released cores, see the [illustrated ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md).
+No game ROMs are included. See the [illustrated ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md). Python source and instructions are in [tools](tools/).
 
 <a name="guide-source"></a>
 
@@ -148,10 +145,10 @@ When a public release is ready, the download and setup instructions will appear 
 
 - Original arcade title: KH Video (1989).
 - Existing MiSTer FPGA work and Pocket adaptation: BAZSET.
-- Engineering port uses JTFRAME and associated upstream CPU/audio components; the corresponding source and notices will be documented when public distribution is ready.
+- JTFRAME, JT12/JT49 and associated upstream contributors; MC6809 by Greg Miller under his standard BSD option. [License notices](Licenses/).
 - [Arcade history](https://www.arcade-history.com/game/635) · [Hardware reference](https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=diamrun) · [Historical image gallery](https://gamesdb.launchbox-app.com/games/images/35903-diamond-run).
 
-Source code, build instructions and package downloads are not published in this development folder. No proprietary ROM assets are included.
+[Exact production HDL source and build instructions](source/) • [Package](Diamond_Run_Pocket.zip) • [Pocket marquee](../docs/assets/marquees/diamrun.png). No proprietary ROM assets are included.
 
 <div align="center">
 
