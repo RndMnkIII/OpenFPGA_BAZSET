@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="../docs/assets/readme/galaxian-hardware.svg" alt="BAZSET Galaxian Hardware" width="960">
+<img src="../docs/assets/readme/galaxian-hardware.webp" alt="BAZSET Galaxian Hardware" width="960">
 
 # Galaxian Hardware — Analogue Pocket
 

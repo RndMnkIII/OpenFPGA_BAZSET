@@ -327,7 +327,7 @@ Enter a magical world in Data East’s fantasy gun game.<br><br>
 </tr>
 <tr>
 <td align="center" valign="top" width="50%">
-<a href="Galaxian_Hardware/"><img src="docs/assets/readme/galaxian-hardware.svg" alt="BAZSET Galaxian Hardware development artwork" width="480"></a><br>
+<a href="Galaxian_Hardware/"><img src="docs/assets/readme/galaxian-hardware.webp" alt="BAZSET Galaxian Hardware development artwork" width="480"></a><br>
 <h3><a href="Galaxian_Hardware/">Galaxian Hardware</a></h3>
 <strong>Namco and related hardware · 1979 onward</strong><br>
 <em>Fixed shooters · Vertical target</em><br><br>
