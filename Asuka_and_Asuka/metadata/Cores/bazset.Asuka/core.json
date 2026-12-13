@@ -5,7 +5,7 @@
       "platform_ids": [
         "asuka"
       ],
-      "shortname": "Asuka Shooters",
+      "shortname": "Asuka",
       "description": "Asuka Shoot 'em Up Collection",
       "author": "bazset",
       "url": "https://github.com/bazset/OpenFPGA_BAZSET",
@@ -27,7 +27,7 @@
     },
     "cores": [
       {
-        "name": "Asuka Shoot 'em Up Collection",
+        "name": "Asuka Shooters",
         "id": 0,
         "filename": "bitstream.rbf_r"
       }
