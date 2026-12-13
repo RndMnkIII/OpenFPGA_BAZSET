@@ -2,7 +2,7 @@
 
 <a href="https://bazset.github.io/OpenFPGA_BAZSET/"><img src="../docs/assets/bazset-logo-transparent.png" width="68" alt="BAZSET"></a> &nbsp; **OPENFPGA COLLECTION**
 
-<img src="../docs/assets/arcade/upl-arcade-collection.svg" width="800" alt="UPL Arcade Collection">
+<img src="../docs/assets/arcade/upl-arcade-collection.svg?v=robokid-2" width="800" alt="UPL Arcade Collection">
 
 # UPL Arcade Collection
 
