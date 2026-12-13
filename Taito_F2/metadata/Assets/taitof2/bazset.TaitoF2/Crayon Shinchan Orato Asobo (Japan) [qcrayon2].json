@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "roms/qcrayon2.rom",
+        "md5": "47ff12eb1261c4c57fe36e130f3bfbae"
+      }
+    ],
+    "memory_writes": []
+  }
+}

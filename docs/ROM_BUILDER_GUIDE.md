@@ -38,6 +38,7 @@ A fresh install includes the menu picture when you copy the full `Platforms` fol
 
 | Core | File inside the ZIP | 521 × 165 preview |
 | --- | --- | --- |
+| [Taito F2 Arcade Collection](../Taito_F2/) | `Platforms/_images/taitof2.bin` | [View](assets/marquees/taitof2.png) |
 | [UPL Arcade Collection](../UPL_Arcade_Collection/) | `Platforms/_images/uplarcade.bin` | [View](assets/marquees/uplarcade.png) |
 | [Diamond Run](../Diamond_Run/) | `Platforms/_images/diamrun.bin` | [View](assets/marquees/diamrun.png) |
 | [Dooyong Arcade](../Dooyong_Arcade/) | `Platforms/_images/dooyong.bin` | [View](assets/marquees/dooyong.png) |
@@ -137,6 +138,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 | [Sunsoft Arcade Collection](../Sunsoft_Arcade_Collection/) - 1.0.0 (P004) | ikki.zip, markham.zip, strnskil.zip, banbam.zip | Assets/ikkisunsoft/common/&lt;set&gt;.rom (176,648 bytes each) |
 | [Nintendo 8080 Arcade Collection](../Nintendo_8080/) - 1.0.0 (P008) | sheriff.zip, spacefev.zip, highsplt.zip, spacelnc.zip, helifire.zip | Assets/nintendo8080/common/&lt;set&gt;.rom (19,464 bytes each) |
 | [Sega System E Arcade Multi](../Sega_System_E/) - 1.0.0 (P003) | fantzn2.zip, hangonjr.zip, megrescu.zip, opaopa.zip, ridleofp.zip, slapshtr.zip, tetrisse.zip, transfrm.zip | Assets/segasysteme/bazset.SegaSystemE/roms/&lt;set&gt;.rom (303,108 bytes each) |
+| [Taito F2 Arcade Collection](../Taito_F2/) - 1.0.0 (P101) | 26 primary MAME 0.277 sets; see [game guide](../Taito_F2/README.md) | Assets/taitof2/common/roms/&lt;set&gt;.rom |
 | [UPL Arcade Collection](../UPL_Arcade_Collection/) - 1.0.0 (P010) | 16 MAME 0.289 sets; see [game guide](../UPL_Arcade_Collection/README.md) | Assets/uplarcade/bazset.UPLArcade/roms/&lt;set&gt;.rom (2,260,996 bytes each) |
 | [Diamond Run](../Diamond_Run/) - 1.0.0 (P001) | `diamrun.zip` | Assets/diamrun/common/diamrun.rom (409,600 bytes) |
 | [Dooyong Arcade](../Dooyong_Arcade/) - 1.0.0 (P004) | 25 MAME 0.289 variants; see [game guide](../Dooyong_Arcade/README.md) | Assets/dooyong/bazset.Dooyong/roms/&lt;set&gt;.rom (7,602,180 bytes each) |

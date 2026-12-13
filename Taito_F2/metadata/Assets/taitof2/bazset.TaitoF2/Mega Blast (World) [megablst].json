@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "roms/megablst.rom",
+        "md5": "3d2447224d5809468834cffe77ae9785"
+      }
+    ],
+    "memory_writes": []
+  }
+}

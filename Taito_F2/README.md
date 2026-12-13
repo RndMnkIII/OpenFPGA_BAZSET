@@ -6,9 +6,13 @@
 
 **TAITO · 1988–1993 · ANALOGUE POCKET**
 
-![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![Status](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=for-the-badge)
+![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![Status](https://img.shields.io/badge/STATUS-RELEASED-16803c?style=for-the-badge)
 
-**In development · Arcade Multi · 26 selectable arcade sets · No public release**
+**Released · 1.0.0 (P101) · Arcade Multi · 26 selectable arcade sets**
+
+[![Download core](https://img.shields.io/badge/DOWNLOAD-1.0.0-16803c?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip) [![Windows ROM Builder](https://img.shields.io/badge/ROM_BUILDER-Windows-2563eb?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/BAZSET_Taito_F2_ROM_Builder.exe)
+
+[Beginner ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md)
 
 [Arcade website](https://bazset.github.io/OpenFPGA_BAZSET/#taito_f2) · [All BAZSET cores](../README.md) · [Follow BAZSET](https://www.patreon.com/c/bazset)
 
@@ -20,26 +24,27 @@
 
 ## Welcome to Taito F2!
 
-Taito's late-1980s and early-1990s arcade family covers a wonderfully varied range of games: boxing, platforming, beat 'em ups, overhead rally racing, football, quiz games and shooting. I'm bringing the existing MiSTer FPGA implementation to Analogue Pocket as a single Arcade Multi core. Pick up a hammer in Don Doko Don, roll through twisting mazes in Cameltry, fight poachers in Growl, or take on the dramatic space battles of Metal Black.
+Taito's late-1980s and early-1990s arcade family covers a wonderfully varied range of games: boxing, platforming, beat 'em ups, overhead rally racing, football, quiz games and shooting. I've brought the existing MiSTer FPGA implementation to Analogue Pocket as a single Arcade Multi core. Pick up a hammer in Don Doko Don, roll through twisting mazes in Cameltry, fight poachers in Growl, or take on the dramatic space battles of Metal Black.
 
 | Pocket guide | Taito F2 Arcade Multi |
 | --- | --- |
 | Catalogue | 26 primary MAME 0.277 sets, 25 distinct hardware modes |
 | Original display | Mixed horizontal and vertical (three CCW titles) |
 | ROM input | Your own matching MAME ZIPs, listed below |
-| Current status | In development; private Pocket testing |
-| Public downloads | None yet |
+| Current status | Released; owner-approved P101 hardware test |
+| Public downloads | [ROM-free core ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip) · [Windows ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/BAZSET_Taito_F2_ROM_Builder.exe) |
 
-## Development status
+## Release notes — 1.0.0 (P101)
 
-- P041 private hardware feedback: Don Doko Don, Growl, Dead Connection, Liquid Kids, Cameltry and Metal Black were reported working well; the earlier background/sprite flicker has been addressed in those tests.
-- Final Blow had vertical black stripes on character selection and transparent stripes through fighters. P052 reproduces corruption under an injected SDRAM-delay model and restores all 52 compared screenshots exactly to the clean simulation reference. Both 766-frame runs completed without scan or memory faults.
-- P052 is an experimental hardware candidate. Final Blow's repair, full game coverage, Dock and multiplayer functionality remain to be verified on physical Pocket hardware. The simulation does not prove board-level timing or the cause on real hardware.
-- Earlier reports include Drift Out orientation and Dino Rex logo artifacts; these remain on the test checklist until independently confirmed cleared.
+- Owner tested P101 on Analogue Pocket and approved it for public release on December 13, 2026.
+- Final Blow: fixed the fitted 6bpp sprite-row corruption that caused vertical stripes across boxer portraits and fighters. Post-fit functional checks verified 768 row readouts and 12,288 pixels with zero mismatches, including 4bpp regression.
+- Earlier hardware testing reported Don Doko Don, Growl, Dead Connection, Liquid Kids, Cameltry and Metal Black working well after flicker fixes.
+- Quartus fit and constrained timing passed (+0.037 ns worst slack). The public ZIP retains the exact owner-tested bitstream.
+- Full per-title and Dock/multiplayer qualification is not claimed. See [known issues](KNOWN_ISSUES.md).
 
 ## Game and MAME ROM catalogue
 
-The planned selection is the exact primary-set library from the upstream MRA descriptors, not a claim that every game has passed hardware validation. Years are as listed in those descriptors; regional copyright/release dates can differ.
+The released selection is the exact primary-set library from the upstream MRA descriptors, not a claim that every game has passed hardware validation. Years are as listed in those descriptors; regional copyright/release dates can differ.
 
 | Game / selected version | Year | MAME ZIP | Original display |
 | --- | ---: | --- | --- |
@@ -81,13 +86,13 @@ The planned selection is the exact primary-set library from the upstream MRA des
 
 ## Arcade board
 
-The platform combines scrolling and scaling sprite hardware, multiple scrolling tile backgrounds, rotation/zoom effects on supported games, and Yamaha sound hardware. The Pocket port adapts the original memory architecture to the handheld's SDRAM and native video/controller interfaces. The original arcade orientation varies per title; rotation behavior is still undergoing hardware validation.
+The platform combines scrolling and scaling sprite hardware, multiple scrolling tile backgrounds, rotation/zoom effects on supported games, and Yamaha sound hardware. The Pocket port adapts the original memory architecture to the handheld's SDRAM and native video/controller interfaces. The original arcade orientation varies per title; rotation is title-specific; full per-title verification is not claimed.
 
 [Upstream MiSTer core and hardware notes](https://github.com/MiSTer-devel/Arcade-TaitoF2_MiSTer) · [System 16 F2 hardware reference](https://www.system16.com/hardware.php?id=661)
 
 ## Play controls
 
-| Pocket | Development mapping |
+| Pocket | Default mapping |
 | --- | --- |
 | D-pad | Direction / game-specific movement |
 | A / B / X / Y | Actions 1–4; per-title mapping |
@@ -96,7 +101,7 @@ The platform combines scrolling and scaling sprite hardware, multiple scrolling 
 | Select | Coin |
 | Start | Start |
 
-Actions, analog conversion and multi-player layouts vary by game. Individual mappings, orientation and Dock controllers require final testing.
+Actions, analog conversion and multi-player layouts vary by game. Per-title input presets are included. Dock is not marked supported; multiplayer is not separately qualified.
 
 ## Pocket setup
 
@@ -126,10 +131,20 @@ These are development simulator captures, not photographs of a Pocket running th
 
 [Original Don Doko Don sales flyer](https://flyers.arcade-museum.com/videogames/show/3186) · [Taito official corporate logo reference](https://taito.co.jp/en/corporate/mission-vision)
 
+## Developer information
+
+- Build source/framework_P101/ap_core.qpf with Quartus Prime Lite 17.0, target ap_core. The matching QSF/QIP, APF wrapper, constraints, source HDL and CPU implementation microcode are included; the latter are not arcade game ROMs.
+- From source/framework_P101, run quartus_sh --flow compile ap_core -c ap_core. Bit-reverse each byte of the resulting compressed output_files/ap_core.rbf for Pocket bitstream.rbf_r. See [release receipt](RELEASE_RECEIPT.json) for exact tested hashes.
+- Native GUI builder corresponding source and manifest: [source/rom_builder](source/rom_builder/).
+
 ## Credits
 
-Original games and imagery: Taito and their respective rights holders. The colour marquee was supplied by BAZSET and features Don Doko Don characters. FPGA development builds on the [MiSTer-devel Taito F2 core](https://github.com/MiSTer-devel/Arcade-TaitoF2_MiSTer) and its contributors. Pocket adaptation and validation: BAZSET. Source and dependency notices will accompany any future public distribution.
+Original games and imagery: Taito and their respective rights holders. The colour marquee was supplied by BAZSET and features Don Doko Don characters. FPGA development builds on the [MiSTer-devel Taito F2 core](https://github.com/MiSTer-devel/Arcade-TaitoF2_MiSTer) and its contributors. Pocket adaptation and validation: BAZSET. [Corresponding source](source/) and [license notices](Licenses/) accompany this release. Original imagery and trademarks remain with their respective rights holders; this is not an official Taito product.
 
 [Compatibility](../docs/COMPATIBILITY.md) · [What's new](../docs/WHATS_NEW.md) · [BAZSET arcade](https://bazset.github.io/OpenFPGA_BAZSET/#taito_f2)
+
+## Follow BAZSET
+
+[Patreon](https://www.patreon.com/c/bazset) · [X](https://x.com/bazset_)
 
 **Happy Gaming!**

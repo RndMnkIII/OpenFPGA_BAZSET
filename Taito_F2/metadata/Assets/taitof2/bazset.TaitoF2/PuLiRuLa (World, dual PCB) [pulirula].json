@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "roms/pulirula.rom",
+        "md5": "31aca23fef629860d5c24b0340ce318a"
+      }
+    ],
+    "memory_writes": []
+  }
+}

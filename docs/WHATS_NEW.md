@@ -3,6 +3,10 @@
 
 # What's new
 
+## December 13, 2026 - Taito F2 Arcade Collection 1.0.0 released
+
+- Owner-tested P101 released with 26 selectable sets, Final Blow sprite-row repair and passed timing. Native Windows GUI ROM Builder included; no game ROMs. [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip) · [Game guide](../Taito_F2/) · [Arcade website](https://bazset.github.io/OpenFPGA_BAZSET/#taito_f2).
+
 ## December 13, 2026 - UPL Arcade Collection 1.0.0 released
 
 - Owner-tested P010 release: five UPL families, 16 selectable sets, ROM-free ZIP, Windows ROM Builder, full source, approved marquee. 87.5% fewer Atomic Robo-Kid CPU memory waits in the measured replay, zero late sprite deadlines. [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/UPL_Arcade_Collection/UPL_Arcade_Collection_Pocket.zip) | [Game guide](../UPL_Arcade_Collection/) | [Arcade website](https://bazset.github.io/OpenFPGA_BAZSET/#upl_arcade_collection).

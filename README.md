@@ -32,7 +32,7 @@ Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee f
 
 [Compatibility dashboard](docs/COMPATIBILITY.md) · [What's new](docs/WHATS_NEW.md) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
-**28 public releases · 9 development / experimental projects · 37 total**
+**29 public releases · 8 development / experimental projects · 37 total**
 
 [![Visit the arcade website](https://img.shields.io/badge/VISIT-BAZSET_ARCADE-f5bc2b?style=for-the-badge)](https://bazset.github.io/OpenFPGA_BAZSET/)
 
@@ -231,7 +231,10 @@ Puzzle-platform action with Dana's block magic. Owner-tested; timing qualificati
 <td align="center" valign="top" width="50%"><a href="Sunsoft_Arcade_Collection/"><img src="docs/assets/arcade/sunsoft-markham.png" alt="Sunsoft Arcade Collection — Markham aircraft" width="480"></a><br><h3><a href="Sunsoft_Arcade_Collection/">Sunsoft Arcade Collection</a></h3><strong>Sun Electronics &middot; 1983-1985</strong><br><em>4-game Arcade Multi &middot; Horizontal</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sunsoft_Arcade_Collection/SunsoftArcadeCollection_Pocket.zip">Download 1.0.0</a> &middot; <a href="Sunsoft_Arcade_Collection/README.md">Game guide</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="50%"><a href="Taito_F2/"><img src="docs/assets/arcade/taito-f2/marquee-20261212.webp" alt="Taito F2 Arcade Collection marquee" width="480"></a><br><h3><a href="Taito_F2/">Taito F2 Arcade Collection</a></h3><strong>Taito · 1988–1993</strong><br><em>26 selectable sets · Horizontal and vertical</em><br><br>Don Doko Don, Liquid Kids, Metal Black, Growl, Final Blow and more. Owner-tested P101; Final Blow sprite repair and timing passed.<br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip">Download 1.0.0</a> · <a href="Taito_F2/#game-and-mame-rom-catalogue">All games &amp; ROM names</a></td>
 <td align="center" valign="top" width="50%"><a href="Taito_L_System/"><img src="docs/assets/arcade/taitol-bazset.webp" alt="Taito L System — Raimais racing craft and mechanical insect" width="480"></a><br><h3><a href="Taito_L_System/">Taito L System</a></h3><strong>Taito &middot; 1988-1993</strong><br><em>13 game families &middot; 35 variants &middot; Horizontal and vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_L_System/Taito_L_System_Pocket.zip">Download 1.0.0</a> &middot; <a href="Taito_L_System/README.md">Game guide</a></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="The_Berlin_Wall/"><img src="docs/assets/readme/berlwall.jpg" alt="The Berlin Wall arcade marquee" width="480"></a><br>
 <h3><a href="The_Berlin_Wall/">The Berlin Wall</a></h3>
@@ -242,8 +245,6 @@ Trap monsters, break blocks and collect fruit in Kaneko’s platform puzzle.<br>
 <a href="The_Berlin_Wall/BerlinWall_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-395f9f?style=flat-square" alt="Download Berlin Wall core"></a><br><br>
 <a href="The_Berlin_Wall/#pocket-setup">Setup</a> · <a href="The_Berlin_Wall/#play-controls">Controls</a> · <a href="https://images.launchbox-app.com/1dba1086-612e-4542-899b-bed68289f52c.jpg">Original art</a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
 <a href="Toki/"><img src="docs/assets/readme/toki.jpg" alt="Toki arcade marquee" width="480"></a><br>
 <h3><a href="Toki/">Toki</a></h3>
@@ -256,6 +257,8 @@ Owner-play-tested arcade accuracy, authentic slowdown &amp; Cutting Room Floor e
 <br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Toki/Toki_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Toki"></a><br><br>
 <a href="Toki/#pocket-setup">Setup</a> · <a href="Toki/#play-controls">Controls</a> · <a href="docs/assets/toki-japanese-flyer.webp">Original art</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="Turtle_Ship/"><img src="docs/assets/readme/turtship.jpg" alt="Turtle Ship arcade marquee" width="480"></a><br>
 <h3><a href="Turtle_Ship/">Turtle Ship</a></h3>
@@ -268,8 +271,6 @@ Take to the skies in this rare scrolling arcade shooter.<br><br>
 <br><a href="https://www.patreon.com/bazset/posts/turtle-ship-1988-177458428"><img src="https://img.shields.io/badge/PLAY-Patreon_post-181818?style=flat-square&logo=patreon&logoColor=white" alt="BAZSET Patreon gameplay and release post"></a><br><br>
 <a href="Turtle_Ship/#pocket-setup">Setup</a> · <a href="Turtle_Ship/#play-controls">Controls</a> · <a href="https://data.spludlow.co.uk/mame/machine/turtship.png">Original art</a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
 <a href="Mr_Do_Castle_Family/"><img src="docs/assets/readme/docastlefamily.jpg" alt="Universal Do! Castle Family arcade marquee" width="480"></a><br>
 <h3><a href="Mr_Do_Castle_Family/">Universal Do! Castle Family</a></h3>
@@ -280,7 +281,10 @@ Nine classics in one Arcade Multi core, with in-core game switching and pause.<b
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mr_Do_Castle_Family/DoCastleFamily_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-395f9f?style=flat-square" alt="Download Universal Do! Castle Family"></a><br><br>
 <a href="Mr_Do_Castle_Family/#pocket-setup">Setup</a> · <a href="Mr_Do_Castle_Family/#play-controls">Controls</a> · <a href="docs/assets/marquees/docastlefamily.png">Original art</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%"><a href="UPL_Arcade_Collection/"><img src="docs/assets/arcade/upl-arcade-collection-final.webp" alt="UPL Arcade Collection marquee" width="480"></a><br><h3><a href="UPL_Arcade_Collection/">UPL Arcade Collection</a></h3><strong>UPL &middot; 1987-1989</strong><br><em>5 game families &middot; 16 selectable sets &middot; Mixed display</em><br><br>Owner-tested P010; improved memory scheduling and graphics.<br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/UPL_Arcade_Collection/UPL_Arcade_Collection_Pocket.zip">Download 1.0.0</a> &middot; <a href="UPL_Arcade_Collection/README.md">Game guide</a></td>
+<td width="50%"></td>
 </tr>
 </table>
 
@@ -358,10 +362,6 @@ Rescue hostages in an alien-infested spaceship.<br><br>
 <a href="Space_Gun/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a><br><br>
 <a href="Space_Gun/#pocket-setup">Availability</a> · <a href="Space_Gun/#play-controls">Controls</a> · <a href="https://images.launchbox-app.com/984d1ef8-ddde-4c67-b68f-de5c6bbed335.jpg">Original art</a>
 </td>
-</tr>
-<tr>
-<td align="center" valign="top" width="50%"><a href="Taito_F2/"><img src="docs/assets/arcade/taito-f2/marquee-20261212.webp" alt="Taito F2 Arcade Collection marquee" width="480"></a><br><h3><a href="Taito_F2/">Taito F2 Arcade Collection</a></h3><strong>Taito · 1988–1993</strong><br><em>26 selectable sets · Horizontal and vertical</em><br><br>Don Doko Don, Liquid Kids, Metal Black, Growl, Final Blow and more. Private testing underway.<br><br><img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br><a href="Taito_F2/">Development page</a> · <a href="Taito_F2/#game-and-mame-rom-catalogue">All games &amp; ROM names</a></td>
-<td width="50%"></td>
 </tr>
 </table>
 

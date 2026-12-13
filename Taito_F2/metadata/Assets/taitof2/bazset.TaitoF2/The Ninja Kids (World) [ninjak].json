@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "roms/ninjak.rom",
+        "md5": "b9665abf42be25cb47cf4c3bdc3cc92b"
+      }
+    ],
+    "memory_writes": []
+  }
+}

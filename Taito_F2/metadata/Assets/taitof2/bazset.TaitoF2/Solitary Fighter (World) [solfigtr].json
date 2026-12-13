@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "roms/solfigtr.rom",
+        "md5": "bce3710520d855d0ae46528745e0b206"
+      }
+    ],
+    "memory_writes": []
+  }
+}
