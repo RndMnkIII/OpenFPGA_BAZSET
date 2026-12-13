@@ -24,6 +24,18 @@
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#mr_do_castle_family) · [Compatibility](../docs/COMPATIBILITY.md) · [Setup](../docs/ROM_BUILDER_GUIDE.md)
+
+**Released · 1.0.0 (B01/P005) · Per-title portrait/landscape**
+
+Owner-tested; multiplayer and Dock not independently verified.
+
+**One-credit challenge**
+
+In Castle, work out which floor blocks you can safely hammer away. Leave yourself a route to a ladder before the enemies close in.
+
 ## Welcome to Universal Do! Castle Family
 
 Nine arcade games in one shared Arcade Multi core. Choose a game from the library or switch via Core Settings > Arcade Game without manually leaving the core. A clean FPGA reload is expected.
@@ -46,6 +58,8 @@ The exact B01/P005 bitstream was owner-tested and reported working. All 76 inter
 
 [Original Universal 1983 arcade flyer](https://flyers.arcade-museum.com/videogames/show/1510) — historical reference. The included monochrome marquee uses the [original full-colour Castle marquee](https://gamesdb.launchbox-app.com/games/images/37744-mr-dos-castle). Historical artwork, not a Pocket gameplay capture.
 
+<a name="guide-history"></a>
+
 ### Did you know?
 
 - Mr. Do’s Castle and Mr. Do! vs. Unicorns share the 1983 hardware family.
@@ -54,11 +68,15 @@ The exact B01/P005 bitstream was owner-tested and reported working. All 76 inter
 
 <a name="play-tips"></a>
 
+<a name="guide-tips"></a>
+
 ### Playing tips
 
 In Castle and Unicorns, use the hammer action to navigate the arcade’s challenges. Try the different styles in the collection, and use Pause to take a break.
 
 <a name="arcade-board"></a>
+
+<a name="guide-board"></a>
 
 ### Arcade hardware and game information
 
@@ -80,6 +98,8 @@ This port preserves the original Universal board RTL including its T80-compatibl
 
 <a name="play-controls"></a>
 
+<a name="guide-buttons"></a>
+
 ### Controls
 
 <img src="../docs/assets/controls-mr_do_castle_family.svg" alt="Default Pocket control guide" width="850">
@@ -94,6 +114,8 @@ This port preserves the original Universal board RTL including its T80-compatibl
 
 Extract the ZIP to the SD root, including Presets. Run the supplied standalone branded Windows ROM Builder using your own MAME 0.288 ZIPs and select the SD root. No game ROMs are supplied. Choose Arcade Multi > Universal Do! Castle Hardware.
 
+<a name="guide-source"></a>
+
 ### Credits
 
 Original Universal arcade hardware; board FPGA implementation by [Meathax](https://github.com/meathax/meatsauce), pinned commit 00383ea96e0ba72af8039b32b895a952eec2d832. Analogue Pocket integration by BAZSET. JT89/JT5205 and T80 notices retained. Artwork: [Universal 1983 arcade marquee](https://gamesdb.launchbox-app.com/games/images/37744-mr-dos-castle), LaunchBox archival scan; the previous International Arcade Museum TAFA flyer remains a historical reference.
@@ -105,6 +127,8 @@ BAZSET confirmed upstream redistribution permission. Further gameplay/Dock cover
 <div align="center">
 
 ## Follow BAZSET
+
+[Watch BAZSET Sundays on Patreon](https://www.patreon.com/bazset/posts/bazset-sunday-12-178078227?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link) · My FPGA video roundup
 
 <a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
 

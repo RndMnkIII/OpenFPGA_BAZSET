@@ -19,6 +19,18 @@
 
 </div>
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#mysterious_stones) · [Compatibility](../docs/COMPATIBILITY.md)
+
+**Released · 1.0.0 (P001) · Portrait**
+
+Owner-tested; multiplayer and Dock not independently verified.
+
+**One-credit challenge**
+
+Use kicks in tight spaces and save the pistol for an open stretch. Can you cross the first room without getting cornered?
+
 ## Welcome to Mysterious Stones
 
 Explore ancient temples, fight enemies and uncover mysterious artifacts in Technos Japan's 1984 arcade adventure. The exact P001 FPGA image was successfully tested by Barry on Pocket.
@@ -34,6 +46,8 @@ Explore ancient temples, fight enemies and uncover mysterious artifacts in Techn
 
 These are actual RTL simulation captures, not photographs of Pocket hardware.
 
+<a name="guide-history"></a>
+
 ## Did you know?
 
 - Three original ROM revisions share one FPGA image.
@@ -41,11 +55,15 @@ These are actual RTL simulation captures, not photographs of Pocket hardware.
 - Native video is 256 × 240 at about 57.44 Hz, displayed vertically.
 
 <a name="play-tips"></a>
+<a name="guide-tips"></a>
+
 ## Playing tips
 
 Use the pistol and kick to clear enemies and work through temple rooms.
 
 <a name="arcade-board"></a>
+<a name="guide-board"></a>
+
 ## Original arcade hardware
 
 | Feature | Detail |
@@ -70,6 +88,8 @@ Use the pistol and kick to clear enemies and work through temple rooms.
 
 <a name="play-controls"></a>
 
+<a name="guide-buttons"></a>
+
 ## Pocket controls
 
 <img src="../docs/assets/controls-mysterious_stones.svg" width="850" alt="Pocket control guide">
@@ -85,11 +105,15 @@ Use the pistol and kick to clear enemies and work through temple rooms.
 
 <a name="pocket-setup"></a>
 
+<a name="guide-install"></a>
+
 ## ROM Builder and installation
 
 [Quick start](START_HERE.txt) · [Build instructions](BUILD.md)
 
 Extract the ZIP to the root of your SD card. On Windows run the included [BAZSET ROM Builder](BAZSET_MysteriousStones_ROM_Builder.exe), select your legally obtained MAME ZIP and SD root. It validates the original chips and writes `Assets/mystston/common/*.rom`. Select the desired revision from the Pocket arcade menu. No ROMs included. See [the beginner guide](../docs/ROM_BUILDER_GUIDE.md).
+
+<a name="guide-source"></a>
 
 ## Developer information
 
@@ -102,6 +126,8 @@ Port of [Meathax's MiSTer source](https://github.com/meathax/meatsauce) with his
 <div align="center">
 
 ## Follow BAZSET
+
+[Watch BAZSET Sundays on Patreon](https://www.patreon.com/bazset/posts/bazset-sunday-12-178078227?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link) · My FPGA video roundup
 
 <a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
 

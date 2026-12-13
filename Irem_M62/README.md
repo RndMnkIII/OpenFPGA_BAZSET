@@ -25,6 +25,18 @@
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#irem_m62) · [Compatibility](../docs/COMPATIBILITY.md)
+
+**Released · 1.0.0 (P014) · Horizontal and vertical**
+
+Owner-tested; multiplayer and Dock not independently verified.
+
+**One-credit challenge**
+
+Start with Lode Runner. Dig a trap and get past the first guard without doubling back. Then try Kung-Fu Master and see how quickly you can switch directions.
+
 ## Welcome to Irem M62!
 
 Eleven arcade classics in a single Arcade Multi core: run and dig through the Lode Runner series, fight through Kung-Fu Master, explore caves with Spelunker, and take on Kid Niki, Horizon, The Battle-Road and Youjyuden. The exact P014 core was tested by BAZSET on Pocket and reported working perfectly. The first public release retains that bitstream.
@@ -59,6 +71,8 @@ Lot Lot is not included (upstream incomplete).
 
 Historical reference images, not Pocket captures: [Kung-Fu Master gallery](https://gamesdb.launchbox-app.com/games/images/8406-kung-fu-master) and [Kid Niki gallery](https://gamesdb.launchbox-app.com/games/images/20377-kid-niki-radical-ninja). Original arcade artwork belongs to its respective rights holders. Pocket system slate is the owner-tested original BAZSET design.
 
+<a name="guide-history"></a>
+
 ## Did you know?
 
 - Irem M62 supports several very different arcade genres across a shared hardware family.
@@ -69,11 +83,15 @@ Historical reference images, not Pocket captures: [Kung-Fu Master gallery](https
 Sources: [MAME M62 driver](https://github.com/mamedev/mame/blob/master/src/mame/irem/m62.cpp), [upstream implementation](https://github.com/MiSTer-devel/Arcade-IremM62_MiSTer), [Kung-Fu Master history](https://gamesdb.launchbox-app.com/games/details/8406-kung-fu-master), [Kid Niki history](https://gamesdb.launchbox-app.com/games/details/20377-kid-niki-radical-ninja).
 
 <a name="play-tips"></a>
+<a name="guide-tips"></a>
+
 ## Playing tips
 
 Lode Runner: dig strategically and plan an escape route. Kung-Fu Master: alternate punches and kicks and learn enemy patterns. Kid Niki: time jumps and attacks. Spelunker: approach hazards cautiously and use your tools deliberately.
 
 <a name="arcade-board"></a>
+<a name="guide-board"></a>
+
 ## Original arcade hardware
 
 | | Details |
@@ -97,6 +115,8 @@ Lode Runner: dig strategically and plan an escape route. Kung-Fu Master: alterna
 | Status | Owner-tested working; 120 reported timing checks pass |
 
 <a name="play-controls"></a>
+<a name="guide-buttons"></a>
+
 ## Pocket controls
 
 <img src="../docs/assets/controls-irem_m62.svg" alt="Pocket controller map" width="850">
@@ -112,6 +132,8 @@ Lode Runner: dig strategically and plan an escape route. Kung-Fu Master: alterna
 Kung-Fu Master: kick/punch; Kid Niki: fire/jump. Other game actions follow their original controls. Dock and multiplayer are not independently qualified.
 
 <a name="pocket-setup"></a>
+<a name="guide-install"></a>
+
 ## ROM Builder and installation
 
 [Quick start](START_HERE.txt) · [Release checksums](RELEASE_SHA256.json) · [Pocket artwork guide](../docs/ROM_BUILDER_GUIDE.md#pocket-menu-artwork)
@@ -126,6 +148,8 @@ Kung-Fu Master: kick/punch; Kid Niki: fire/jump. Other game actions follow their
 
 No game ROMs included. No Python required to use the GUI. [Beginner tutorial](../docs/ROM_BUILDER_GUIDE.md).
 
+<a name="guide-source"></a>
+
 ## Developer information and credits
 
 [Source](source/) | [Build instructions](BUILD.md) | [Qualification](DEVELOPMENT.md) | [Checksums](RELEASE_SHA256.json) | [Notices](NOTICE.txt)
@@ -137,6 +161,8 @@ Original Irem arcade titles. Existing [MiSTer M62 FPGA implementation](https://g
 <div align="center">
 
 ## Follow BAZSET
+
+[Watch BAZSET Sundays on Patreon](https://www.patreon.com/bazset/posts/bazset-sunday-12-178078227?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link) · My FPGA video roundup
 
 <a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
 

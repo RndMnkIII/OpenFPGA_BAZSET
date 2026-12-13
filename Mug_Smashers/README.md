@@ -23,6 +23,18 @@
 
 ---
 
+## Game information
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#mug_smashers) · [Compatibility](../docs/COMPATIBILITY.md)
+
+**Released · 1.0.0 (P012) · Horizontal**
+
+Owner-tested; multiplayer not independently verified.
+
+**One-credit challenge**
+
+Try to keep every enemy on the same side of the screen. How long can you hold that position before you need to jump or turn?
+
 ## 🕹️ Welcome to Mug Smashers!
 
 A bold, colourful early-1990s street brawler from Italy. Take on gangs of enemies, grab weapons and battle through the streets in classic side-scrolling arcade style.
@@ -56,6 +68,8 @@ A bold, colourful early-1990s street brawler from Italy. Take on gangs of enemie
 
 [Explore more arcade imagery](https://gamesdb.launchbox-app.com/games/details/37755) · [Additional arcade reference](https://www.mobygames.com/game/77261/mug-smashers/screenshots/arcade/830689/)
 
+<a name="guide-history"></a>
+
 ## 💡 Did you know?
 
 - Arcade History credits Electronic Devices in Milan and the English studio 3-D Games.
@@ -67,17 +81,23 @@ A bold, colourful early-1990s street brawler from Italy. Take on gangs of enemie
 
 <a name="play-tips"></a>
 
+<a name="guide-tips"></a>
+
 ## 🏆 Playing tips
 
 Watch for dropped weapons and use movement to keep enemies from surrounding you.
 
 <a name="arcade-board"></a>
 
+<a name="guide-board"></a>
+
 ## 🛠️ Inside the arcade hardware
 
 Motorola 68000; Zilog Z80; Yamaha YM2151 and OKI6295.
 
 <a name="play-controls"></a>
+
+<a name="guide-buttons"></a>
 
 ## 🎮 Pocket controls
 
@@ -110,6 +130,8 @@ The original P011 framework readiness repair was retained. P012 corrects the OKI
 
 <a name="pocket-setup"></a>
 
+<a name="guide-install"></a>
+
 ## ROM Builder and installation
 
 1. Download and extract the Pocket ZIP directly to the root of the SD card.
@@ -119,6 +141,8 @@ The original P011 framework readiness repair was retained. P012 corrects the OKI
 5. Launch Mug Smashers from openFPGA.
 
 No original game ROMs are included. [Illustrated guide](../docs/ROM_BUILDER_GUIDE.md) | [ROM Builder source](tools/rom_builder/) | [Beginner instructions](START_HERE.txt).
+
+<a name="guide-source"></a>
 
 ## Developer information
 
@@ -133,6 +157,8 @@ Original arcade title: Electronic Devices. [Museum of the Game — Mug Smashers]
 <div align="center">
 
 ## Follow BAZSET
+
+[Watch BAZSET Sundays on Patreon](https://www.patreon.com/bazset/posts/bazset-sunday-12-178078227?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link) · My FPGA video roundup
 
 <a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
 

@@ -26,6 +26,18 @@ P066 did not close timing. Only New Generation and Red Earth have been played in
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#cps3) · [Compatibility](../docs/COMPATIBILITY.md)
+
+**Experimental · P066 historical preview · Horizontal**
+
+Title-specific; unverified.
+
+**What to watch for**
+
+Watch the same opening exchange twice. Follow the fighters on the first pass and the background animation on the second. Which details were easy to miss?
+
 ## 🕹️ Welcome to Capcom CPS III!
 
 Capcom's final in-house arcade platform is renowned for expressive hand-drawn fighting-game animation. BAZSET's ongoing Pocket adaptation aims to preserve the original hardware's look and feel within the handheld FPGA's constraints.
@@ -76,6 +88,8 @@ The goal is a single Analogue Pocket core supporting the entire original CPS III
 
 *Authentic original arcade gameplay screenshots from the linked LaunchBox Games Database arcade entries. These are historical reference images, not captures of the BAZSET Pocket port. The 1999 Street Fighter III: 3rd Strike cover flyer was supplied by BAZSET. Game images belong to their respective rights holders.*
 
+<a name="guide-history"></a>
+
 ## 💡 Did you know?
 
 - **Only six games:** The original CPS III library consists of six fighting games released between 1996 and 1999.
@@ -87,6 +101,8 @@ The goal is a single Analogue Pocket core supporting the entire original CPS III
 
 <a name="play-tips"></a>
 
+<a name="guide-tips"></a>
+
 ## 🏆 Playing tips
 
 For the original Street Fighter III games, learn the three strengths of punches and kicks. Pocket mappings are experimental.
@@ -94,6 +110,8 @@ For the original Street Fighter III games, learn the three strengths of punches 
 [Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
 <a name="arcade-board"></a>
+
+<a name="guide-board"></a>
 
 ## 🛠️ Inside the arcade hardware
 
@@ -124,6 +142,8 @@ For the original Street Fighter III games, learn the three strengths of punches 
 
 <a name="play-controls"></a>
 
+<a name="guide-buttons"></a>
+
 ## 🎮 Pocket controls
 
 <img src="../docs/assets/controls-cps3.svg" alt="Illustrated Capcom CPS III control guide" width="850">
@@ -132,11 +152,15 @@ Controls and title-specific mappings remain subject to ongoing Pocket developmen
 
 <a name="pocket-setup"></a>
 
+<a name="guide-install"></a>
+
 ## 📥 Installation / getting started
 
 > [BAZSET ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md) — general installation help. Use the matched P066 historical preview builder and its package-specific instructions for CPS III.
 
 **Historical experimental preview only.** The P066 download is not the latest development build and is not timing closed. See the development status below before testing.
+
+<a name="guide-source"></a>
 
 ## ⚙️ Developer information & release notes
 
@@ -190,6 +214,8 @@ The included source preview is covered by the project's [GNU GPL v3 license](LIC
 <div align="center">
 
 ## Follow BAZSET
+
+[Watch BAZSET Sundays on Patreon](https://www.patreon.com/bazset/posts/bazset-sunday-12-178078227?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link) · My FPGA video roundup
 
 <a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
 

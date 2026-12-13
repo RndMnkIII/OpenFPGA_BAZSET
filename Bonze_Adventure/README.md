@@ -24,6 +24,18 @@
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#bonze_adventure) · [Compatibility](../docs/COMPATIBILITY.md)
+
+**Released · 1.0.0 (P011) · Horizontal**
+
+Owner-tested; multiplayer not independently verified.
+
+**One-credit challenge**
+
+Keep your first projectile upgrade for as long as possible. Find a spot where you can hit the next enemy before it can reach you.
+
 ## 🕹️ Welcome to Bonze Adventure!
 
 Guide a Buddhist monk through a supernatural landscape of ghosts, snakes and strange creatures in Taito’s atmospheric 1988 action platformer.
@@ -58,6 +70,8 @@ Guide a Buddhist monk through a supernatural landscape of ghosts, snakes and str
 
 [Explore more arcade imagery](https://gamesdb.launchbox-app.com/games/images/11688-bonze-adventure) · [Additional arcade reference](https://www.arcade-history.com/game/314/bonze-adventure)
 
+<a name="guide-history"></a>
+
 ## 💡 Did you know?
 
 - The Japanese arcade title is Jigoku Meguri, roughly meaning a tour of hell.
@@ -69,11 +83,15 @@ Guide a Buddhist monk through a supernatural landscape of ghosts, snakes and str
 
 <a name="play-tips"></a>
 
+<a name="guide-tips"></a>
+
 ## 🏆 Playing tips
 
 Collect projectile upgrades and learn the timing of jumps across dangerous platforms.
 
 <a name="arcade-board"></a>
+
+<a name="guide-board"></a>
 
 ## 🛠️ Inside the arcade hardware
 
@@ -91,6 +109,8 @@ Motorola 68000, Zilog Z80 and Yamaha YM2610 audio.
 
 <a name="play-controls"></a>
 
+<a name="guide-buttons"></a>
+
 ## Pocket controls
 
 | Pocket control | Action |
@@ -105,6 +125,8 @@ Motorola 68000, Zilog Z80 and Yamaha YM2610 audio.
 ![Bonze Adventure controller guide](../docs/assets/controls-bonze_adventure.svg)
 
 <a name="pocket-setup"></a>
+
+<a name="guide-install"></a>
 
 ## ROM Builder and installation
 
@@ -123,6 +145,8 @@ Motorola 68000, Zilog Z80 and Yamaha YM2610 audio.
 
 [Illustrated ROM Builder guide](../docs/ROM_BUILDER_GUIDE.md) | [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
+<a name="guide-source"></a>
+
 ## Developer information
 
 P011 hardware-tested bitstream is unchanged; only public metadata and the ROM Builder were updated. Fitter: 11,520 / 18,480 ALMs, 211 / 308 RAM blocks. All constrained timing corners passed; external I/O timing remains incompletely constrained. Dock and multiplayer have not been independently qualified.
@@ -136,6 +160,8 @@ Original arcade title: Taito. [Museum of the Game — Bonze Adventure](https://w
 <div align="center">
 
 ## Follow BAZSET
+
+[Watch BAZSET Sundays on Patreon](https://www.patreon.com/bazset/posts/bazset-sunday-12-178078227?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link) · My FPGA video roundup
 
 <a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
 

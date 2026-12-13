@@ -24,6 +24,18 @@
 
 ---
 
+## Game information
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#krull) · [Compatibility](../docs/COMPATIBILITY.md)
+
+**Released · 1.0.0 (P020) · Vertical**
+
+Owner-tested; Dock and multiplayer not independently verified.
+
+**One-credit challenge**
+
+Keep moving in one direction while attacking in another. Try changing your aim through all four directions without stopping.
+
 ## Welcome to Krull!
 
 Enter the fantasy world of the 1983 Gottlieb arcade adventure, inspired by the movie. Move with the left stick and attack in four directions. The exact P020 build was tested on Pocket by BAZSET and reported working great. This is the hardware-tested public preview.
@@ -49,6 +61,8 @@ Enter the fantasy world of the 1983 Gottlieb arcade adventure, inspired by the m
 
 Historical arcade art and screenshots from the [LaunchBox arcade gallery](https://gamesdb.launchbox-app.com/games/images/11880-krull), not Pocket captures.
 
+<a name="guide-history"></a>
+
 ## Did you know?
 
 - Gottlieb released Krull in 1983.
@@ -59,11 +73,15 @@ Historical arcade art and screenshots from the [LaunchBox arcade gallery](https:
 
 <a name="play-tips"></a>
 
+<a name="guide-tips"></a>
+
 ## Playing tips
 
 Use the four independent attack buttons to shoot in a direction without changing the direction of movement. Try the game settings to adjust difficulty, lives or demo sounds.
 
 <a name="arcade-board"></a>
+
+<a name="guide-board"></a>
 
 ## Inside the arcade hardware
 
@@ -76,6 +94,8 @@ Use the four independent attack buttons to shoot in a direction without changing
 | Original publisher | Gottlieb, 1983 |
 
 <a name="play-controls"></a>
+
+<a name="guide-buttons"></a>
 
 ## Pocket controls
 
@@ -94,6 +114,8 @@ Use the four independent attack buttons to shoot in a direction without changing
 
 <a name="pocket-setup"></a>
 
+<a name="guide-install"></a>
+
 ## ROM Builder and installation
 
 1. Download the [ROM-free core](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Krull/Krull_Pocket.zip).
@@ -104,11 +126,15 @@ Use the four independent attack buttons to shoot in a direction without changing
 
 See the [illustrated ROM Builder guide](../docs/ROM_BUILDER_GUIDE.md). No game ROMs included.
 
+<a name="guide-source"></a>
+
 ## Developer information and credits
 
 Original Gottlieb arcade hardware. Based on [MiSTer-devel Arcade-QBert_MiSTer](https://github.com/MiSTer-devel/Arcade-QBert_MiSTer), with the BAZSET Krull adaptation and Pocket platform integration. [Build instructions](BUILD.md), [license](LICENSE), [notice](NOTICE.txt), and [source snapshot](source_snapshot/). The original tested FPGA image is unchanged.
 
 ## Follow BAZSET
+
+[Watch BAZSET Sundays on Patreon](https://www.patreon.com/bazset/posts/bazset-sunday-12-178078227?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link) · My FPGA video roundup
 
 [Patreon](https://www.patreon.com/c/bazset) · [Slop Goblins Discord](https://discord.gg/epjZXhukK) · [X](https://x.com/bazset_)
 

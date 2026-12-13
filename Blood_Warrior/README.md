@@ -24,6 +24,18 @@
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#blood_warrior) · [Compatibility](../docs/COMPATIBILITY.md) · [Setup](../docs/ROM_BUILDER_GUIDE.md)
+
+**Released · R16 (0.1.0) · Horizontal**
+
+Not verified on Pocket.
+
+**One-credit challenge**
+
+Pick one opponent and spend the first round finding the limit of their reach. Step just outside it and punish the miss.
+
 ## 🕹️ Welcome to Blood Warrior!
 
 Martial arts warriors face off in this dramatic one-on-one arcade fighter from Kaneko. Time your attacks, mix punches and kicks, and outmanoeuvre your opponent in the game's historical fantasy setting.
@@ -64,6 +76,8 @@ View the original BAZSET post for gameplay footage and release information. Patr
 
 *Historical game and artwork references, not captures from the BAZSET Pocket core. Image sources: IGDB cover reference, Blogger arcade screenshot and [MAME data / Spludlow](https://data.spludlow.co.uk/mame/machine/bloodwar) arcade screenshot. Game imagery belongs to its respective rights holders.*
 
+<a name="guide-history"></a>
+
 ## 💡 Did you know?
 
 - **Two names:** The overseas version is Blood Warrior; in Japan it is known as Oo-edo Fight.
@@ -75,6 +89,8 @@ View the original BAZSET post for gameplay footage and release information. Patr
 
 <a name="play-tips"></a>
 
+<a name="guide-tips"></a>
+
 ## 🏆 Playing tips
 
 Learn each fighter's weak and strong punch/kick buttons before experimenting with special moves.
@@ -82,6 +98,8 @@ Learn each fighter's weak and strong punch/kick buttons before experimenting wit
 [Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
 <a name="arcade-board"></a>
+
+<a name="guide-board"></a>
 
 ## 🛠️ Inside the arcade hardware
 
@@ -107,6 +125,8 @@ Learn each fighter's weak and strong punch/kick buttons before experimenting wit
 
 <a name="play-controls"></a>
 
+<a name="guide-buttons"></a>
+
 ## 🎮 Pocket controls
 
 <img src="../docs/assets/controls-blood_warrior.svg" alt="Illustrated Blood Warrior control guide" width="850">
@@ -121,6 +141,8 @@ Learn each fighter's weak and strong punch/kick buttons before experimenting wit
 | L | Pause |
 | START | Start |
 | SELECT | Coin |
+
+<a name="guide-source"></a>
 
 ## ⚙️ Developer information & release notes
 
@@ -141,6 +163,8 @@ See [BUILD.md](BUILD.md) for FPGA and builder compilation, [NOTICE.txt](NOTICE.t
 <div align="center">
 
 ## Follow BAZSET
+
+[Watch BAZSET Sundays on Patreon](https://www.patreon.com/bazset/posts/bazset-sunday-12-178078227?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link) · My FPGA video roundup
 
 <a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
 

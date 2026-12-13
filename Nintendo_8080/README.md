@@ -25,6 +25,18 @@
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#nintendo_8080) · [Compatibility](../docs/COMPATIBILITY.md)
+
+**Released · 1.0.0 (P008) · Vertical**
+
+Owner-tested; Dock and multiplayer not independently verified.
+
+**One-credit challenge**
+
+In Sheriff, aim through one gap and dodge sideways without turning your gun. Then switch to Space Fever and compare its three modes.
+
 ## Welcome to Nintendo 8080 Arcade Collection!
 
 Five early Nintendo arcade classics in one selectable Pocket core. Defend the sheriff from bandits, battle waves of space invaders, steer your launcher and fight off the HeliFire fleet. BAZSET ported Meathax's Sheriff FPGA implementation and extended the family to all five supported games. P008 is owner-tested on real Pocket hardware.
@@ -50,6 +62,8 @@ Five early Nintendo arcade classics in one selectable Pocket core. Defend the sh
 
 These frames come from FPGA simulation.
 
+<a name="guide-history"></a>
+
 ## Did you know?
 
 - Sheriff lets you run one way and fire another. The Pocket keeps aiming independent of movement with B and X.
@@ -59,6 +73,8 @@ These frames come from FPGA simulation.
 See the [original board and input definitions in MAME](https://github.com/mamedev/mame/blob/mame0289/src/mame/nintendo/n8080.cpp) and the [Pocket button map](#play-controls).
 
 <a name="play-tips"></a>
+<a name="guide-tips"></a>
+
 ## Playing tips
 
 - **Sheriff** — Keep your aim on a gap between buildings while you sidestep incoming shots.
@@ -67,6 +83,8 @@ See the [original board and input definitions in MAME](https://github.com/mamede
 - **HeliFire** — Change depth to dodge fire, then move back under your next target.
 
 <a name="arcade-board"></a>
+<a name="guide-board"></a>
+
 ## Original arcade hardware
 
 | | Details |
@@ -91,6 +109,8 @@ See the [original board and input definitions in MAME](https://github.com/mamede
 Reference: [MAME Nintendo 8080 driver](https://github.com/mamedev/mame/blob/mame0289/src/mame/nintendo/n8080.cpp).
 
 <a name="play-controls"></a>
+<a name="guide-buttons"></a>
+
 ## Pocket controls
 
 ![Controller mapping](../docs/assets/controls-nintendo8080.svg)
@@ -107,6 +127,8 @@ Reference: [MAME Nintendo 8080 driver](https://github.com/mamedev/mame/blob/mame
 | R | Mappable pause |
 
 <a name="pocket-setup"></a>
+<a name="guide-install"></a>
+
 ## ROM Builder and installation
 
 [Quick start](START_HERE.txt) · [Release checksums](RELEASE_SHA256.json) · [Pocket artwork guide](../docs/ROM_BUILDER_GUIDE.md#pocket-menu-artwork)
@@ -120,6 +142,8 @@ Reference: [MAME Nintendo 8080 driver](https://github.com/mamedev/mame/blob/mame
 
 No game ROMs are supplied. The ROM builder validates the archive contents and prevents overwriting a different file.
 
+<a name="guide-source"></a>
+
 ## Developer information and credits
 
 - Original Sheriff HDL: [Meathax](https://github.com/meathax/meatsauce/tree/00383ea96e0ba72af8039b32b895a952eec2d832/cores/sheriff), with permission to port.
@@ -132,6 +156,8 @@ No game ROMs are supplied. The ROM builder validates the archive contents and pr
 <div align="center">
 
 ## Follow BAZSET
+
+[Watch BAZSET Sundays on Patreon](https://www.patreon.com/bazset/posts/bazset-sunday-12-178078227?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link) · My FPGA video roundup
 
 <a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
 

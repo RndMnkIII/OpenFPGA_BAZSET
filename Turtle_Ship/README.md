@@ -24,6 +24,18 @@
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#turtle_ship) · [Compatibility](../docs/COMPATIBILITY.md)
+
+**Released · B01 · Horizontal**
+
+Not verified on Pocket.
+
+**One-credit challenge**
+
+Keep Super Thunder in reserve for the busiest wave. On your next credit, use it early and compare how far you get.
+
 ## 🕹️ Welcome to Turtle Ship!
 
 An ancient turtle warship becomes a futuristic flying machine! Blast your way through Philko's colourful horizontal shooter, collecting power-ups and taking on waves of enemy craft.
@@ -64,6 +76,8 @@ View the original BAZSET post for gameplay footage and release information. Patr
 
 *Historical game and artwork references, not captures from the BAZSET Pocket core. [View the original promotional flyer at the Arcade Flyer Archive](https://flyers.arcade-museum.com/arcades/show/1190). Image sources: [MAME data / Spludlow](https://data.spludlow.co.uk/mame/machine/turtship), [Arcade Flyer Archive](https://flyers.arcade-museum.com/arcades/show/1190) and LaunchBox marquee imagery. Game imagery belongs to its respective rights holders.*
 
+<a name="guide-history"></a>
+
 ## 💡 Did you know?
 
 - **From ancient to futuristic:** The original flyer pitches a mythical warship transformed into a powerful aircraft.
@@ -75,6 +89,8 @@ View the original BAZSET post for gameplay footage and release information. Patr
 
 <a name="play-tips"></a>
 
+<a name="guide-tips"></a>
+
 ## 🏆 Playing tips
 
 Learn the ordinary fire and special weapon controls before a run; save Super Thunder for crowded screens.
@@ -82,6 +98,8 @@ Learn the ordinary fire and special weapon controls before a run; save Super Thu
 [Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
 <a name="arcade-board"></a>
+
+<a name="guide-board"></a>
 
 ## 🛠️ Inside the arcade hardware
 
@@ -107,6 +125,8 @@ Learn the ordinary fire and special weapon controls before a run; save Super Thu
 
 <a name="play-controls"></a>
 
+<a name="guide-buttons"></a>
+
 ## 🎮 Pocket controls
 
 <img src="../docs/assets/controls-turtle_ship.svg" alt="Illustrated Turtle Ship control guide" width="850">
@@ -114,6 +134,8 @@ Learn the ordinary fire and special weapon controls before a run; save Super Thu
 The arcade game uses an eight-way directional control and three action buttons. The checked-in Pocket input definition has no explicit custom button mappings; consult the Pocket's controller settings rather than assuming a fixed mapping.
 
 <a name="pocket-setup"></a>
+
+<a name="guide-install"></a>
 
 ## 📥 Installation / getting started
 
@@ -130,6 +152,8 @@ The arcade game uses an eight-way directional control and three action buttons. 
 | Korea, older | `turtshipko.rom` |
 
 Each manifest output is 967,200 bytes. [ROM Builder source](tools/rom_builder/).
+
+<a name="guide-source"></a>
 
 ## ⚙️ Developer information & release notes
 
@@ -154,6 +178,8 @@ are included.
 <div align="center">
 
 ## Follow BAZSET
+
+[Watch BAZSET Sundays on Patreon](https://www.patreon.com/bazset/posts/bazset-sunday-12-178078227?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link) · My FPGA video roundup
 
 <a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
 

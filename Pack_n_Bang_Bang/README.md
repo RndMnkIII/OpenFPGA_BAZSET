@@ -24,6 +24,18 @@
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#pack_n_bang_bang) · [Compatibility](../docs/COMPATIBILITY.md) · [Setup](../docs/ROM_BUILDER_GUIDE.md)
+
+**Released · B02 (1.0.1) · Vertical (original ROT90)**
+
+Original arcade supports 2; Pocket not verified.
+
+**One-credit challenge**
+
+Choose your landing spot before each jump. Can you land in position to throw a bomb without taking another step?
+
 ## 🕹️ Welcome to Pack 'n Bang Bang!
 
 A brightly coloured blast from Kaneko's arcade catalogue. Jump across platforms, throw bombs, dodge enemies and keep the explosive action rolling.
@@ -64,6 +76,8 @@ View the original BAZSET post for gameplay footage and release information. Patr
 
 *Historical game and artwork references, not captures from the BAZSET Pocket core. [View the original promotional flyer at the Arcade Museum](https://www.arcade-museum.com/Videogame/packin-bang-bang). Image sources: [LaunchBox arcade artwork and screenshots](https://gamesdb.launchbox-app.com/games/images/75067-packn-bang-bang), [MAME data / Spludlow](https://data.spludlow.co.uk/mame/machine/packbang) and [Arcade Museum](https://www.arcade-museum.com/Videogame/packin-bang-bang). Game imagery belongs to its respective rights holders.*
 
+<a name="guide-history"></a>
+
 ## 💡 Did you know?
 
 - **Bombs away:** The original promotional flyer advertises bomb-throwing and dart-shooting action.
@@ -75,6 +89,8 @@ View the original BAZSET post for gameplay footage and release information. Patr
 
 <a name="play-tips"></a>
 
+<a name="guide-tips"></a>
+
 ## 🏆 Playing tips
 
 Use jumps to reposition before throwing bombs; the arcade flyer also advertises dart-shooting action.
@@ -82,6 +98,8 @@ Use jumps to reposition before throwing bombs; the arcade flyer also advertises 
 [Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
 <a name="arcade-board"></a>
+
+<a name="guide-board"></a>
 
 ## 🛠️ Inside the arcade hardware
 
@@ -107,6 +125,8 @@ Use jumps to reposition before throwing bombs; the arcade flyer also advertises 
 
 <a name="play-controls"></a>
 
+<a name="guide-buttons"></a>
+
 ## 🎮 Pocket controls
 
 <img src="../docs/assets/controls-pack_n_bang_bang.svg" alt="Illustrated Pack 'n Bang Bang control guide" width="850">
@@ -120,6 +140,8 @@ Use jumps to reposition before throwing bombs; the arcade flyer also advertises 
 | SELECT | Coin |
 | L | Pause |
 | R | Service credit |
+
+<a name="guide-source"></a>
 
 ## ⚙️ Developer information & release notes
 
@@ -150,6 +172,8 @@ See [LICENSE](LICENSE) and [NOTICE](NOTICE.txt). The included HDL microcode tabl
 <div align="center">
 
 ## Follow BAZSET
+
+[Watch BAZSET Sundays on Patreon](https://www.patreon.com/bazset/posts/bazset-sunday-12-178078227?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link) · My FPGA video roundup
 
 <a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
 

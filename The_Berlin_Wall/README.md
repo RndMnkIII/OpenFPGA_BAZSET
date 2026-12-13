@@ -24,6 +24,18 @@
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#the_berlin_wall) · [Compatibility](../docs/COMPATIBILITY.md)
+
+**Released · 1.0.0 (B01/P013) · Horizontal**
+
+Owner-tested; multiplayer not independently verified.
+
+**One-credit challenge**
+
+Dig a trap near the edge of a platform. Can you send an enemy down a level and still leave yourself a clear escape route?
+
 ## 🕹️ Welcome to The Berlin Wall!
 
 A colourful Kaneko platform puzzle: wield a hammer, create traps in the floor, knock monsters through and collect the rewards.
@@ -58,6 +70,8 @@ A colourful Kaneko platform puzzle: wield a hammer, create traps in the floor, k
 
 [Explore more arcade imagery](https://gamesdb.launchbox-app.com/games/images/28841-the-berlin-wall) · [Additional arcade reference](https://gamesdb.launchbox-app.com/games/details/28841-the-berlin-wall)
 
+<a name="guide-history"></a>
+
 ## 💡 Did you know?
 
 - The game reworks the floor-trap concept popularised by Space Panic.
@@ -69,11 +83,15 @@ A colourful Kaneko platform puzzle: wield a hammer, create traps in the floor, k
 
 <a name="play-tips"></a>
 
+<a name="guide-tips"></a>
+
 ## 🏆 Playing tips
 
 Plan escape routes before digging; trap an enemy, then knock it down to the next platform.
 
 <a name="arcade-board"></a>
+
+<a name="guide-board"></a>
 
 ## 🛠️ Inside the arcade hardware
 
@@ -94,6 +112,8 @@ Motorola 68000; dual AY-3-8910 and OKI6295; horizontal display.
 
 <a name="play-controls"></a>
 
+<a name="guide-buttons"></a>
+
 ## 🎮 Pocket controls
 
 <img src="../docs/assets/controls-the_berlin_wall.svg" alt="The Berlin Wall illustrated Pocket control guide" width="850">
@@ -112,6 +132,8 @@ Both controller ports have the above mapping; multiplayer and Dock configuration
 
 <a name="pocket-setup"></a>
 
+<a name="guide-install"></a>
+
 ## 📥 ROM Builder and installation
 
 1. [Download the ROM-free release ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/The_Berlin_Wall/BerlinWall_Pocket.zip).
@@ -120,6 +142,8 @@ Both controller ports have the above mapping; multiplayer and Dock configuration
 4. Start The Berlin Wall from openFPGA.
 
 [Illustrated ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md) · [START_HERE.txt](START_HERE.txt)
+
+<a name="guide-source"></a>
 
 ## 🛠️ Developer information and release notes
 
@@ -140,6 +164,8 @@ Original arcade title: Kaneko. [Museum of the Game — The Berlin Wall](https://
 <div align="center">
 
 ## Follow BAZSET
+
+[Watch BAZSET Sundays on Patreon](https://www.patreon.com/bazset/posts/bazset-sunday-12-178078227?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link) · My FPGA video roundup
 
 <a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
 

@@ -26,6 +26,18 @@ M15 is a full public release. Timing closure and full hardware qualification rem
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#b_rap_boys) · [Compatibility](../docs/COMPATIBILITY.md) · [Setup](../docs/ROM_BUILDER_GUIDE.md)
+
+**Released · M15 (0.1.0-m15) · Horizontal**
+
+Three-player mapping documented; external controllers not independently verified.
+
+**One-credit challenge**
+
+Play the opening fight with each hero. Which one lets you land a hit and get back out of trouble fastest?
+
 ## 🕹️ Welcome to B.Rap Boys!
 
 Turn up the volume and hit the streets. Kaneko's hip-hop-flavoured beat ’em up lets the crew fight their way through urban mayhem on wheels, with rap music and sampled voices.
@@ -66,6 +78,8 @@ View the original BAZSET post for gameplay footage and release information. Patr
 
 *Historical game and artwork references, not captures from the BAZSET Pocket core. Image sources: LaunchBox marquee imagery, HyperSpin and RH Handhelds screenshot references. Game imagery belongs to its respective rights holders.*
 
+<a name="guide-history"></a>
+
 ## 💡 Did you know?
 
 - **Three ways to roll:** The three heroes ride a skateboard, a bicycle and roller skates.
@@ -77,6 +91,8 @@ View the original BAZSET post for gameplay footage and release information. Patr
 
 <a name="play-tips"></a>
 
+<a name="guide-tips"></a>
+
 ## 🏆 Playing tips
 
 Use both attack and jump as you move through crowds. Select the correct World ROM set and matching M15 builder.
@@ -84,6 +100,8 @@ Use both attack and jump as you move through crowds. Select the correct World RO
 [Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
 <a name="arcade-board"></a>
+
+<a name="guide-board"></a>
 
 ## 🛠️ Inside the arcade hardware
 
@@ -110,6 +128,8 @@ Use both attack and jump as you move through crowds. Select the correct World RO
 | Pocket port | BAZSET |
 | Core snapshot | M15 (0.1.0-m15) |
 | Status | Full public release |
+
+<a name="guide-source"></a>
 
 ## ⚙️ Developer information & release notes
 
@@ -138,6 +158,8 @@ The M15 bitstream is unchanged from the private test. The original M15 qualifica
 
 <a name="play-controls"></a>
 
+<a name="guide-buttons"></a>
+
 ### Controls
 
 <img src="../docs/assets/controls-b_rap_boys.svg" alt="Illustrated B.Rap Boys control guide" width="850">
@@ -159,6 +181,8 @@ Service Mode and Switch Test.
 <div align="center">
 
 ## Follow BAZSET
+
+[Watch BAZSET Sundays on Patreon](https://www.patreon.com/bazset/posts/bazset-sunday-12-178078227?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link) · My FPGA video roundup
 
 <a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
 

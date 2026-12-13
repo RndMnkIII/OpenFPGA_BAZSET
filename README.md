@@ -4,7 +4,7 @@
 
 # OpenFPGA COLLECTION
 
-**[Explore the BAZSET arcade](https://bazset.github.io/OpenFPGA_BAZSET/)** &nbsp;·&nbsp; [Browse 25 releases](#-browse-the-arcade) &nbsp;·&nbsp; [Development lab](#-development-lab) &nbsp;·&nbsp; [First install](#-getting-started)
+**[Explore the BAZSET arcade](https://bazset.github.io/OpenFPGA_BAZSET/)** &nbsp;·&nbsp; [Browse 26 releases](#-browse-the-arcade) &nbsp;·&nbsp; [Development lab](#-development-lab) &nbsp;·&nbsp; [First install](#-getting-started)
 
 Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee for the game's story, controls and setup guide, or [search the full collection](https://bazset.github.io/OpenFPGA_BAZSET/).
 
@@ -347,6 +347,8 @@ Rescue hostages in an alien-infested spaceship.<br><br>
 Work-in-progress or experimental previews are clearly identified; do not treat them as fully qualified releases.
 
 ## 💬 Join the community
+
+**[Watch BAZSET Sundays on Patreon](https://www.patreon.com/bazset/posts/bazset-sunday-12-178078227?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link)** — Catch up on the week’s FPGA builds, tests and arcade releases.
 
 <a href="https://discord.gg/epjZXhukK"><img src="docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="64"></a>
 

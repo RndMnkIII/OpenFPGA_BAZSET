@@ -22,6 +22,18 @@
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#great_1000_miles_rally_2) · [Compatibility](../docs/COMPATIBILITY.md)
+
+**Released · 1.0.0 (B01/P001) · Horizontal**
+
+Owner-tested; Dock/multiplayer not independently verified.
+
+**One-credit challenge**
+
+Pick one tricky corner. Brake early on your first run and a little later on your second. Compare how straight the car is when you accelerate out.
+
 ## Welcome to Great 1000 Miles Rally 2!
 
 Race classic sports cars along winding, timed courses in Kaneko's 1995 overhead arcade racer. Also known as Mille Miglia 2, the sequel challenges players to complete each stage against the clock.
@@ -53,6 +65,8 @@ Race classic sports cars along winding, timed courses in Kaneko's 1995 overhead 
 
 *Historical reference images, not captures of the Pocket core. Flyer, screenshots and title artwork: [LaunchBox Games Database](https://gamesdb.launchbox-app.com/games/images/31640-mille-miglia-2-great-1000-miles-rally). Game imagery belongs to its respective rights holders.*
 
+<a name="guide-history"></a>
+
 ## Did you know?
 
 - Kaneko released the game in 1995 as a sequel to its original Great 1000 Miles Rally.
@@ -63,11 +77,15 @@ Race classic sports cars along winding, timed courses in Kaneko's 1995 overhead 
 
 <a name="play-tips"></a>
 
+<a name="guide-tips"></a>
+
 ## Playing tips
 
 Watch the corner indicators, brake early for tight bends, and accelerate on the exits to make the timer.
 
 <a name="arcade-board"></a>
+
+<a name="guide-board"></a>
 
 ## Inside the arcade hardware
 
@@ -89,6 +107,8 @@ Watch the corner indicators, brake early for tight bends, and accelerate on the 
 
 <a name="play-controls"></a>
 
+<a name="guide-buttons"></a>
+
 ## Pocket controls
 
 | Pocket control | Arcade action |
@@ -104,11 +124,15 @@ Watch the corner indicators, brake early for tight bends, and accelerate on the 
 
 <a name="pocket-setup"></a>
 
+<a name="guide-install"></a>
+
 ## ROM Builder & installation
 
 [Download the ROM-free Pocket ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Great_1000_Miles_Rally_2/Great1000MilesRally2_Pocket.zip). The native standalone Windows GUI EXE is included. [Download standalone ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Great_1000_Miles_Rally_2/BAZSET_Rally2_ROM_Builder.exe). Extract the SD folders, run the builder with your own MAME 0.289 merged gtmr2.zip, then select the SD root. It verifies the input and creates Assets/gtmr2/common/gtmr2a.rom (43,122,688 bytes). No game ROMs are supplied.
 
 See [START_HERE](START_HERE.txt) and the [ROM Builder guide](../docs/ROM_BUILDER_GUIDE.md).
+
+<a name="guide-source"></a>
 
 ## Developer information, build & credits
 
@@ -123,6 +147,8 @@ Owner confirmed P001 worked perfectly on Pocket. B01 keeps the exact FPGA image 
 <div align="center">
 
 ## Follow BAZSET
+
+[Watch BAZSET Sundays on Patreon](https://www.patreon.com/bazset/posts/bazset-sunday-12-178078227?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link) · My FPGA video roundup
 
 <a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
 

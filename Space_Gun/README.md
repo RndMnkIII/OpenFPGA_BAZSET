@@ -22,6 +22,18 @@
 
 ---
 
+## Game information
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#space_gun) · [Compatibility](../docs/COMPATIBILITY.md)
+
+**In development · No release · Not verified**
+
+Not verified on Pocket.
+
+**What to watch for**
+
+Watch an arcade run and count the hostages you spot before the player fires. Which silhouettes are easiest to mistake for enemies?
+
 ## 🕹️ Welcome to Space Gun!
 
 Taito’s cinematic space-horror shooter sends a rescue team into an alien-infested vessel. Save survivors while battling monsters in a first-person arcade experience.
@@ -56,6 +68,8 @@ Taito’s cinematic space-horror shooter sends a rescue team into an alien-infes
 
 [Explore more arcade imagery](https://gamesdb.launchbox-app.com/games/images/39008-space-gun) · [Additional arcade reference](https://www.worldradiohistory.com/Archive-All-Music/Cash-Box/90s/1990/CB-1990-10-27.pdf#page=13)
 
+<a name="guide-history"></a>
+
 ## 💡 Did you know?
 
 - Taito’s original advertisement sets the story in 2039.
@@ -67,17 +81,23 @@ Taito’s cinematic space-horror shooter sends a rescue team into an alien-infes
 
 <a name="play-tips"></a>
 
+<a name="guide-tips"></a>
+
 ## 🏆 Playing tips
 
 Distinguish hostages from enemies before shooting; rescue is part of the objective.
 
 <a name="arcade-board"></a>
 
+<a name="guide-board"></a>
+
 ## 🛠️ Inside the arcade hardware
 
 Dual Motorola 68000 processors; Yamaha YM2610 audio.
 
 <a name="play-controls"></a>
+
+<a name="guide-buttons"></a>
 
 ## 🎮 Pocket controls
 
@@ -101,9 +121,13 @@ No public bitstream, ROM Builder or installation instructions are available in t
 
 <a name="pocket-setup"></a>
 
+<a name="guide-install"></a>
+
 ## 📥 Installation
 
 There is currently no installable public package for this project. For the released cores, use the [illustrated ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md).
+
+<a name="guide-source"></a>
 
 ## Credits and references
 
@@ -112,6 +136,8 @@ Original arcade title: Taito. [Museum of the Game — Space Gun](https://www.arc
 <div align="center">
 
 ## Follow BAZSET
+
+[Watch BAZSET Sundays on Patreon](https://www.patreon.com/bazset/posts/bazset-sunday-12-178078227?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link) · My FPGA video roundup
 
 <a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
 

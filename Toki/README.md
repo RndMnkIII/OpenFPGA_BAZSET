@@ -24,6 +24,18 @@
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#toki) · [Compatibility](../docs/COMPATIBILITY.md)
+
+**Released · P024 (0.24.4) · Horizontal**
+
+Owner-tested baseline; multiplayer not qualified.
+
+**One-credit challenge**
+
+Practise firing at the top of a jump. Try hitting an enemy on a higher ledge before you land.
+
 ## 🕹️ Welcome to Toki!
 
 A wicked spell has turned our hero into an ape! Spit magical projectiles, leap over traps and battle enormous bosses as you rescue Miho and try to regain your human form.
@@ -98,6 +110,8 @@ These are actual P024 Core Settings entries. Individual extras, all regional com
 
 Optional autofire (5–30 Hz), weapon choice, sneakers, helmet, infinite lives, invincibility (not against pits), timer freeze, disable flying skulls and start-stage selection. All cheats are off / original by default. Save High Scores is included; after entering initials, select the action, resume for a few seconds, then Quit. Physical save persistence still needs confirmation.
 
+<a name="guide-history"></a>
+
 ## 💡 Did you know?
 
 - **Two names:** The Japanese arcade release is called JuJu Densetsu.
@@ -109,6 +123,8 @@ Optional autofire (5–30 Hz), weapon choice, sneakers, helmet, infinite lives, 
 
 <a name="play-tips"></a>
 
+<a name="guide-tips"></a>
+
 ## 🏆 Playing tips
 
 Look for the helmet and jumping power-ups in the original arcade game; use firing and jumping together.
@@ -116,6 +132,8 @@ Look for the helmet and jumping power-ups in the original arcade game; use firin
 [Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
 <a name="arcade-board"></a>
+
+<a name="guide-board"></a>
 
 ## 🛠️ Inside the arcade hardware
 
@@ -141,6 +159,8 @@ Look for the helmet and jumping power-ups in the original arcade game; use firin
 
 <a name="play-controls"></a>
 
+<a name="guide-buttons"></a>
+
 ## 🎮 Pocket controls
 
 <img src="../docs/assets/controls-toki.svg" alt="Illustrated Toki control guide" width="850">
@@ -156,6 +176,8 @@ Look for the helmet and jumping power-ups in the original arcade game; use firin
 | SELECT | Coin |
 
 <a name="pocket-setup"></a>
+
+<a name="guide-install"></a>
 
 ## 📥 Installation / getting started
 
@@ -173,6 +195,8 @@ Look for the helmet and jumping power-ups in the original arcade game; use firin
 | Japan | `Assets/toki/common/JuJu Densetsu (Japan).rom` |
 
 Each verified image is exactly 2,949,632 bytes. No game ROMs included. Both native builder outputs passed exact known-good SHA-256 checks and overwrite protection. Source and [Python CLI fallback](tools/prepare_rom.py) are also included in this repository.
+
+<a name="guide-source"></a>
 
 ## ⚙️ Developer information & release notes
 
@@ -207,6 +231,8 @@ are included.
 <div align="center">
 
 ## Follow BAZSET
+
+[Watch BAZSET Sundays on Patreon](https://www.patreon.com/bazset/posts/bazset-sunday-12-178078227?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link) · My FPGA video roundup
 
 <a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
 

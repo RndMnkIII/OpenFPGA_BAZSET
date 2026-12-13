@@ -9,3 +9,25 @@ The P001 Pocket port has been tested successfully by BAZSET. No source code, bit
 [Project placeholder](https://github.com/bazset/Kyugo_Arcade_Collection_Pocket) · [Upstream permission request](https://github.com/MiSTer-devel/Arcade-Kyugo_MiSTer/issues/4) · [BAZSET arcade collection](https://bazset.github.io/OpenFPGA_BAZSET/)
 
 Original MiSTer FPGA work credited to RodimusFVC.
+
+## Game information
+
+[Website](https://bazset.github.io/OpenFPGA_BAZSET/#kyugo_arcade_collection) · [Compatibility](../docs/COMPATIBILITY.md)
+
+**Awaiting permission · No release (P001 tested privately) · Mixed**
+
+Owner-tested; Dock/multiplayer not independently verified.
+
+**What to watch for**
+
+Compare the opening of Airwolf with Gyrodine. Watch the direction the scenery moves and where the first threats enter the screen.
+
+## About the arcade games
+
+The collection covers Airwolf, Flashgal, Gyrodine, Legend, Repulse and S.R.D. Mission.
+
+## Follow BAZSET
+
+[Watch BAZSET Sundays on Patreon](https://www.patreon.com/bazset/posts/bazset-sunday-12-178078227?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link) · My FPGA video roundup
+
+[Patreon](https://www.patreon.com/c/bazset) · [X](https://x.com/bazset_) · [Slop Goblins Discord](https://discord.gg/epjZXhukK)

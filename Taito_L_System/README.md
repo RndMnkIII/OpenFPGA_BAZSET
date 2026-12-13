@@ -24,6 +24,18 @@
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#taito_l_system) · [Compatibility](../docs/COMPATIBILITY.md)
+
+**Released · 1.0.0 (P005) · Horizontal and vertical**
+
+Owner-tested; formal timing closure outstanding; Dock/multiplayer not independently verified.
+
+**One-credit challenge**
+
+Play one round of Plotting and one of Puzznic. In each game, call the next match before you move the first block.
+
 ## Welcome to Taito L System!
 
 Thirteen arcade game families and 35 individually selectable variants on a single Pocket core. Taito's late-eighties and early-nineties puzzle games, martial arts, wrestling, shooters and maze action come together in Arcade Multi. This is BAZSET's Pocket adaptation of decoryah's Taito L System FPGA implementation; the exact P005 bitstream was owner-tested working on real hardware.
@@ -99,6 +111,8 @@ Thirteen arcade game families and 35 individually selectable variants on a singl
 
 The title and attract screens are references from MAME 0.289, documented by [decoryah's upstream project](https://github.com/decoryah/Arcade-TaitoLSystem_MiSTer), not Pocket captures. Game names and imagery belong to their respective rights holders.
 
+<a name="guide-history"></a>
+
 ## Did you know?
 
 - The TC0090LVC combines a Z80 with the video section: two scrolling tile layers, a text layer, sprites, a palette and bitmap mode.
@@ -109,6 +123,8 @@ The title and attract screens are references from MAME 0.289, documented by [dec
 Source: [upstream implementation and board notes](https://github.com/decoryah/Arcade-TaitoLSystem_MiSTer) and [MAME Taito L driver](https://github.com/mamedev/mame/blob/master/src/mame/taito/taito_l.cpp).
 
 <a name="play-tips"></a>
+<a name="guide-tips"></a>
+
 ## Playing tips
 
 - **Plotting / Flipull:** Match and clear the blocks with careful shots.
@@ -120,6 +136,8 @@ Source: [upstream implementation and board notes](https://github.com/decoryah/Ar
 - **Raimais:** Navigate the maze and avoid enemies.
 
 <a name="arcade-board"></a>
+<a name="guide-board"></a>
+
 ## Original arcade hardware
 
 | | Details |
@@ -144,6 +162,8 @@ Source: [upstream implementation and board notes](https://github.com/decoryah/Ar
 | Status | Owner-tested on Pocket. Formal timing closure remains outstanding. |
 
 <a name="play-controls"></a>
+<a name="guide-buttons"></a>
+
 ## Pocket controls
 
 <img src="../docs/assets/controls-taitol.svg" alt="Taito L System Pocket control mapping" width="850">
@@ -161,6 +181,8 @@ Source: [upstream implementation and board notes](https://github.com/decoryah/Ar
 Game-specific controls may vary. Dock and multiplayer are not independently verified.
 
 <a name="pocket-setup"></a>
+<a name="guide-install"></a>
+
 ## ROM Builder and installation
 
 [Quick start](START_HERE.txt) · [Release checksums](RELEASE_SHA256.json) · [Pocket artwork guide](../docs/ROM_BUILDER_GUIDE.md#pocket-menu-artwork)
@@ -173,6 +195,8 @@ Game-specific controls may vary. Dock and multiplayer are not independently veri
 4. Open Arcade Multi / Taito L System and select the desired game.
 
 [Download the native Windows ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_L_System/BAZSET_Taito_L_System_ROM_Builder.exe) &middot; [Beginner ROM Builder guide](../docs/ROM_BUILDER_GUIDE.md)
+
+<a name="guide-source"></a>
 
 ## Developer information
 
@@ -190,6 +214,8 @@ Thanks to [decoryah](https://github.com/decoryah/Arcade-TaitoLSystem_MiSTer), MA
 <div align="center">
 
 ## Follow BAZSET
+
+[Watch BAZSET Sundays on Patreon](https://www.patreon.com/bazset/posts/bazset-sunday-12-178078227?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link) · My FPGA video roundup
 
 <a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
 

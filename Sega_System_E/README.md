@@ -25,6 +25,18 @@
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#sega_system_e) · [Compatibility](../docs/COMPATIBILITY.md)
+
+**Released · 1.0.0 (P003) · Horizontal and vertical**
+
+Owner-tested; multiplayer and Dock not independently verified.
+
+**One-credit challenge**
+
+Try a clean corner in Hang-On Jr., then switch to Fantasy Zone II and practise lining up a ground target while dodging airborne enemies.
+
 ## Welcome to Sega System E Arcade Multi!
 
 Eight arcade games, one Pocket core: the colorful worlds of Fantasy Zone II, Opa Opa's maze action, Hang-On Jr.'s racing, and classic puzzle and action games. BAZSET adapted the existing SMS_MiSTer System E FPGA implementation and confirmed P003 working on real Pocket hardware.
@@ -53,6 +65,8 @@ Eight arcade games, one Pocket core: the colorful worlds of Fantasy Zone II, Opa
 
 Historical references, not Pocket captures. [Fantasy Zone II gallery](https://www.mobygames.com/game/13332/fantasy-zone-ii/screenshots/) and [Megumi Rescue history](https://nicole.express/2023/megumi-rescue-thyself.html). The marquee features Opa-Opa artwork from [SEGA Forever](https://x.com/SEGAForever/status/1391123011017773057). Original artwork and trademarks belong to their rights holders.
 
+<a name="guide-history"></a>
+
 ## Did you know?
 
 - System E is closely related to the Master System, but uses two video processors and extra RAM.
@@ -63,6 +77,8 @@ Historical references, not Pocket captures. [Fantasy Zone II gallery](https://ww
 Source: [MAME System E driver](https://github.com/mamedev/mame/blob/master/src/mame/sega/segae.cpp).
 
 <a name="play-tips"></a>
+<a name="guide-tips"></a>
+
 ## Playing tips
 
 - **Fantasy Zone II:** Fly, shoot and bomb.
@@ -75,6 +91,8 @@ Source: [MAME System E driver](https://github.com/mamedev/mame/blob/master/src/m
 - **Transformer:** Shoot and avoid hazards.
 
 <a name="arcade-board"></a>
+<a name="guide-board"></a>
+
 ## Original arcade hardware
 
 | | Details |
@@ -98,6 +116,8 @@ Source: [MAME System E driver](https://github.com/mamedev/mame/blob/master/src/m
 | Status | Owner-tested working |
 
 <a name="play-controls"></a>
+<a name="guide-buttons"></a>
+
 ## Pocket controls
 
 <img src="../docs/assets/controls-segasysteme.svg" alt="Sega System E Pocket controls" width="850">
@@ -114,6 +134,8 @@ Source: [MAME System E driver](https://github.com/mamedev/mame/blob/master/src/m
 Game-specific controls vary. Dock and multiplayer are not independently qualified.
 
 <a name="pocket-setup"></a>
+<a name="guide-install"></a>
+
 ## ROM Builder and installation
 
 [Quick start](START_HERE.txt) · [Release checksums](RELEASE_SHA256.json) · [Pocket artwork guide](../docs/ROM_BUILDER_GUIDE.md#pocket-menu-artwork)
@@ -128,6 +150,8 @@ Game-specific controls vary. Dock and multiplayer are not independently qualifie
 
 No game ROMs included. [Beginner ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md).
 
+<a name="guide-source"></a>
+
 ## Developer information and credits
 
 [FPGA source](source/) | [Build instructions](BUILD.md) | [Qualification](DEVELOPMENT.md) | [Checksums](RELEASE_SHA256.json) | [Licenses and notices](NOTICE.txt)
@@ -139,6 +163,8 @@ Original FPGA implementation: Ben's Sega Master System Papilio core and [SMS_MiS
 <div align="center">
 
 ## Follow BAZSET
+
+[Watch BAZSET Sundays on Patreon](https://www.patreon.com/bazset/posts/bazset-sunday-12-178078227?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link) · My FPGA video roundup
 
 <a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
 

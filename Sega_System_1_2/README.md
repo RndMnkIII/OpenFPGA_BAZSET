@@ -22,6 +22,18 @@
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#sega_system_1_2) · [Compatibility](../docs/COMPATIBILITY.md)
+
+**Released · B01 (P001) · Varies by title**
+
+Owner smoke test passed; full catalogue and multiplayer unverified.
+
+**One-credit challenge**
+
+In Wonder Boy in Monster Land, explore the first stretch for doors. Compare what you can buy on a careful run with a straight sprint.
+
 ## 🕹️ Welcome to Sega System 1 / System 2!
 
 I spent a long time developing and refining my Sega System 1/2 core for MiSTer FPGA, building on the excellent original work by MiSTer-X and Blackwine. From Wonder Boy to Monster Land, I have worked on sound, sprite behaviour, scrolling, game-specific compatibility and lots of fun optional extras. Now it's time to bring that work to the Analogue Pocket!
@@ -66,6 +78,8 @@ This is one **Arcade Multi** core, covering a whole family of Sega arcade classi
 
 *Original arcade references, not captures of this Pocket port. The artwork and screenshots link to their respective LaunchBox arcade entries. Original artwork belongs to Sega and the respective rights holders.*
 
+<a name="guide-history"></a>
+
 ## 💡 Did you know?
 
 - **A whole arcade family:** Sega introduced System 1 in 1983, followed by System 2 in 1985. The boards hosted many genres, from shooters to platform games.
@@ -77,6 +91,8 @@ This is one **Arcade Multi** core, covering a whole family of Sega arcade classi
 
 <a name="play-tips"></a>
 
+<a name="guide-tips"></a>
+
 ## 🎯 Playing tips
 
 - **Wonder Boy in Monster Land:** Look for doors, collect gold, and buy useful equipment as you go. Don't let the hourglass run down.
@@ -87,6 +103,8 @@ This is one **Arcade Multi** core, covering a whole family of Sega arcade classi
 [Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
 <a name="arcade-board"></a>
+
+<a name="guide-board"></a>
 
 ## 🛠️ Inside the arcade hardware
 
@@ -180,11 +198,15 @@ The actual B01 instance catalogue contains 57 game/version profiles (55 ordinary
 
 <a name="play-controls"></a>
 
+<a name="guide-buttons"></a>
+
 ## Pocket controls and Monster Land cheats
 
 Per-game controls and DIP options use the supplied APF instances. The seven optional Monster Land cheats are beta, off by default, and nonpersistent; the supported cheat instance is `wbmlvcd`, not `wbmlvc`. Other games do not expose the cheat menu. Jukebox, replays and high-score extras are omitted. Special controls and multiplayer are not fully tested.
 
 <a name="pocket-setup"></a>
+
+<a name="guide-install"></a>
 
 ## Batch ROM Builder & installation
 
@@ -195,6 +217,8 @@ Per-game controls and DIP options use the supplied APF instances. The seven opti
 5. Eject safely and choose the Sega System 1 / 2 Arcade Multi entry in openFPGA.
 
 No copyrighted ROMs are included. See [BUILD.md](BUILD.md), [qualification](BUILD_QUALIFICATION.json) and [compatibility](COMPATIBILITY.txt). The fitted build has positive global setup/hold and SDRAM margins, but unresolved reset recovery (-13.210 ns); it is not fully timing-closed.
+
+<a name="guide-source"></a>
 
 ## 🔧 Developer information
 
@@ -215,6 +239,8 @@ These are historical MiSTer development features, **not a promise that they are 
 B01 public beta (P001); owner smoke test passed. 57 assets verified, full gameplay checks pending. See BUILD.md.
 
 ## Follow BAZSET
+
+[Watch BAZSET Sundays on Patreon](https://www.patreon.com/bazset/posts/bazset-sunday-12-178078227?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link) · My FPGA video roundup
 
 <a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
 

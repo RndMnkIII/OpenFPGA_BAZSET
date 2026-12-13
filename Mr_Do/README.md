@@ -25,6 +25,18 @@
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#mr_do) · [Compatibility](../docs/COMPATIBILITY.md)
+
+**Released · 1.0.0 (P014) · Vertical**
+
+Owner-tested; formal timing closure outstanding; Dock/multiplayer not independently verified.
+
+**One-credit challenge**
+
+Try clearing a scene by collecting every cherry. On the next credit, focus on dropping apples instead. Which route scores better?
+
 ## Welcome to Mr. Do!
 
 Dig tunnels, collect cherries, dodge monsters and use your power ball or falling apples to clear the scene. Universal's colourful 1982 maze classic comes to Analogue Pocket through a port of Darren Olafson's existing MiSTer hardware implementation. The owner confirmed P014 working perfectly with the complete HUD visible.
@@ -47,6 +59,8 @@ Dig tunnels, collect cherries, dodge monsters and use your power ball or falling
 
 Historical reference images, not Pocket captures. [LaunchBox arcade image gallery](https://gamesdb.launchbox-app.com/games/images/26702-mr-do) &middot; [Universal's 1982 arcade flyer](https://flyers.arcade-museum.com/videogames/show/4070). Original game art belongs to its rights holders.
 
+<a name="guide-history"></a>
+
 ## Did you know?
 
 - Universal released the original arcade game in 1982.
@@ -57,11 +71,15 @@ Historical reference images, not Pocket captures. [LaunchBox arcade image galler
 [Arcade Museum machine and hardware reference](https://www.arcade-museum.com/tech-center/machine/mrdo).
 
 <a name="play-tips"></a>
+<a name="guide-tips"></a>
+
 ## Playing tips
 
 Collect cherries in groups, use your power ball when an enemy blocks a tunnel, and watch for falling apples. Plan escape routes rather than digging yourself into a dead end.
 
 <a name="arcade-board"></a>
+<a name="guide-board"></a>
+
 ## Inside the arcade hardware
 
 - Main CPU: Zilog Z80, approximately 4.1 MHz.
@@ -86,6 +104,8 @@ Collect cherries in groups, use your power ball when an enemy blocks a tunnel, a
 | Dock, sleep, multiplayer | Not independently qualified |
 
 <a name="play-controls"></a>
+<a name="guide-buttons"></a>
+
 ## Pocket controls
 
 <img src="../docs/assets/controls-mr_do.svg" alt="Mr. Do! Pocket controller guide" width="800">
@@ -99,6 +119,8 @@ Collect cherries in groups, use your power ball when an enemy blocks a tunnel, a
 | L | Pause (mappable) |
 
 <a name="pocket-setup"></a>
+<a name="guide-install"></a>
+
 ## ROM Builder and installation
 
 [Quick start](START_HERE.txt) · [Release checksums](RELEASE_SHA256.json) · [Pocket artwork guide](../docs/ROM_BUILDER_GUIDE.md#pocket-menu-artwork)
@@ -111,6 +133,8 @@ Collect cherries in groups, use your power ball when an enemy blocks a tunnel, a
 4. Launch Mr. Do! under Arcade in openFPGA.
 
 No game ROMs are included. See the [beginner ROM Builder guide](../docs/ROM_BUILDER_GUIDE.md).
+
+<a name="guide-source"></a>
 
 ## Developer information
 
@@ -125,6 +149,8 @@ P013 corrected uninitialized DIP defaults (Rack Test off); P014 restored the ent
 <div align="center">
 
 ## Follow BAZSET
+
+[Watch BAZSET Sundays on Patreon](https://www.patreon.com/bazset/posts/bazset-sunday-12-178078227?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link) · My FPGA video roundup
 
 <a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
 

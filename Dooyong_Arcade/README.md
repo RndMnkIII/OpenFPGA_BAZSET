@@ -24,6 +24,18 @@
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#dooyong_arcade) · [Compatibility](../docs/COMPATIBILITY.md)
+
+**Released · 1.0.0 (P004) · Horizontal and vertical**
+
+Owner-tested; formal timing failed (-10.791 ns); Dock/multiplayer not independently verified.
+
+**One-credit challenge**
+
+Pick a vertical shooter and try a run watching the space around your ship. On the next credit look farther up the screen. Which view gives you more warning?
+
 ## Welcome to Dooyong Arcade!
 
 Ten arcade game families and 25 selectable MAME variants, ranging from vertical shoot-'em-ups to puzzle games. BAZSET's Analogue Pocket adaptation of shmupfan's Dooyong FPGA core is available as a ROM-free public package. Barry tested the identical P004 FPGA bitstream on hardware and reported that it seems perfect; formal timing qualification is outstanding.
@@ -86,6 +98,8 @@ Ten arcade game families and 25 selectable MAME variants, ranging from vertical 
 
 Reference imagery from [shmupfan's original RTL simulation gallery](https://github.com/shmupfan/Arcade-Dooyong_MiSTer); these are not Pocket captures. The original BAZSET fighter-jet marquee is an owner-approved new design, not official game artwork.
 
+<a name="guide-history"></a>
+
 ## Did you know?
 
 - Dooyong's earlier boards use a Z80 main CPU; Super-X, R-Shark and Pop Bingo use a 68000.
@@ -96,12 +110,16 @@ Reference imagery from [shmupfan's original RTL simulation gallery](https://gith
 Source: [upstream board/game table](https://github.com/shmupfan/Arcade-Dooyong_MiSTer) and [MAME Dooyong driver](https://github.com/mamedev/mame/blob/master/src/mame/dooyong/dooyong.cpp).
 
 <a name="play-tips"></a>
+<a name="guide-tips"></a>
+
 ## Playing tips
 
 - For the vertical shooters, use small movements to weave through enemy fire and learn the attack patterns.
 - For the horizontal puzzle games, take time to plan your matches and watch the board.
 
 <a name="arcade-board"></a>
+<a name="guide-board"></a>
+
 ## Original arcade hardware
 
 | | Details |
@@ -124,6 +142,8 @@ Source: [upstream board/game table](https://github.com/shmupfan/Arcade-Dooyong_M
 | Status | Owner-tested; experimental timing, worst slack -10.791 ns |
 
 <a name="play-controls"></a>
+<a name="guide-buttons"></a>
+
 ## Pocket controls
 
 <img src="../docs/assets/controls-dooyong.svg" alt="Dooyong Pocket control mapping" width="850">
@@ -142,6 +162,8 @@ Source: [upstream board/game table](https://github.com/shmupfan/Arcade-Dooyong_M
 Game-specific actions vary. Dock, multiplayer and reset-free switching have not been independently verified.
 
 <a name="pocket-setup"></a>
+<a name="guide-install"></a>
+
 ## ROM Builder and installation
 
 [Quick start](START_HERE.txt) · [Release checksums](RELEASE_SHA256.json) · [Pocket artwork guide](../docs/ROM_BUILDER_GUIDE.md#pocket-menu-artwork)
@@ -152,6 +174,8 @@ Game-specific actions vary. Dock, multiplayer and reset-free switching have not 
 4. Select Arcade Multi / Dooyong Arcade and choose a game.
 
 [Download the native Windows ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Dooyong_Arcade/BAZSET_Dooyong_ROM_Builder.exe) · [Beginner ROM Builder guide](../docs/ROM_BUILDER_GUIDE.md)
+
+<a name="guide-source"></a>
 
 ## Developer information
 
@@ -168,7 +192,13 @@ Thanks to [shmupfan](https://github.com/shmupfan/Arcade-Dooyong_MiSTer), MAME co
 
 <div align="center">
 
+## Pocket Library
+
+Listed in the [Pocket Library as bazset.Dooyong](https://github.com/openfpga-library/analogue-pocket/blob/main/_data/cores/bazset.Dooyong.yml).
+
 ## Follow BAZSET
+
+[Watch BAZSET Sundays on Patreon](https://www.patreon.com/bazset/posts/bazset-sunday-12-178078227?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link) · My FPGA video roundup
 
 <a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
 

@@ -25,6 +25,18 @@
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#sunsoft_arcade_collection) · [Compatibility](../docs/COMPATIBILITY.md)
+
+**Released · 1.0.0 (P004) · Horizontal 240 x 224**
+
+Owner-tested; four titles; Dock/multiplayer not independently verified.
+
+**One-credit challenge**
+
+In Markham, alternate between ground and air targets for a full wave. Switch to Ikki and try collecting coins without getting boxed in.
+
 ## Welcome to Sunsoft Arcade Collection!
 
 Four early Sun Electronics arcade titles, selectable in one Pocket Arcade Multi core. BAZSET adapted Meathax's authorized MiSTer Ikki core and independently implemented the additional board functions for Markham, Strength & Skill and BanBam. P004 was tested on real Pocket hardware by BAZSET and reported working.
@@ -49,6 +61,8 @@ Four early Sun Electronics arcade titles, selectable in one Pocket Arcade Multi 
 
 FPGA simulation captures using original arcade data, not photographs of Pocket hardware. Original title artwork and trademarks belong to their respective rights holders.
 
+<a name="guide-history"></a>
+
 ## Did you know?
 
 - These four titles share related early Sun Electronics arcade architecture.
@@ -58,6 +72,8 @@ FPGA simulation captures using original arcade data, not photographs of Pocket h
 Sources: [MAME Markham-family driver](https://github.com/mamedev/mame/blob/mame0289/src/mame/sunelectronics/markham.cpp) and [Ikki driver](https://github.com/mamedev/mame/blob/mame0289/src/mame/sunelectronics/ikki.cpp).
 
 <a name="play-tips"></a>
+<a name="guide-tips"></a>
+
 ## Playing tips
 
 - **Ikki** — Keep moving as you collect coins. Leave a gap between enemies so you can turn back for an item.
@@ -66,6 +82,8 @@ Sources: [MAME Markham-family driver](https://github.com/mamedev/mame/blob/mame0
 - **BanBam** — Leave yourself an escape route before moving into a narrow passage. A is the only action button you need.
 
 <a name="arcade-board"></a>
+<a name="guide-board"></a>
+
 ## Original arcade hardware
 
 | | Details |
@@ -88,6 +106,8 @@ Sources: [MAME Markham-family driver](https://github.com/mamedev/mame/blob/mame0
 | Status | Owner-tested working |
 
 <a name="play-controls"></a>
+<a name="guide-buttons"></a>
+
 ## Pocket controls
 
 <img src="../docs/assets/controls-sunsoft_arcade_collection.svg" alt="Sunsoft Arcade Collection Pocket controls" width="850">
@@ -106,6 +126,8 @@ Sources: [MAME Markham-family driver](https://github.com/mamedev/mame/blob/mame0
 Dock and multiplayer have not been separately qualified.
 
 <a name="pocket-setup"></a>
+<a name="guide-install"></a>
+
 ## ROM Builder and installation
 
 [Quick start](START_HERE.txt) · [Release checksums](RELEASE_SHA256.json) · [Pocket artwork guide](../docs/ROM_BUILDER_GUIDE.md#pocket-menu-artwork)
@@ -120,6 +142,8 @@ Dock and multiplayer have not been separately qualified.
 
 No game ROMs included. [Beginner ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md).
 
+<a name="guide-source"></a>
+
 ## Developer information and credits
 
 [FPGA source](source/) | [Build instructions](BUILD.md) | [Checksums and verification](RELEASE_SHA256.json) | [Source provenance](source/docs/SOURCE_PROVENANCE.md) | [Licenses and notices](NOTICE.txt)
@@ -133,6 +157,8 @@ P004 simulation qualification: 560 native frames, 150 hot-reload frames, six bri
 <div align="center">
 
 ## Follow BAZSET
+
+[Watch BAZSET Sundays on Patreon](https://www.patreon.com/bazset/posts/bazset-sunday-12-178078227?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link) · My FPGA video roundup
 
 <a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
 

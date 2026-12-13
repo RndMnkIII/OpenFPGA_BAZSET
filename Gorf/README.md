@@ -24,6 +24,18 @@
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#gorf) · [Compatibility](../docs/COMPATIBILITY.md)
+
+**Released · 1.1.0 (B02) · Vertical**
+
+Owner-tested with speech; multiplayer not independently verified.
+
+**One-credit challenge**
+
+Keep a tally of where you lose your first ship across three credits. Which mission forces you to change tactics?
+
 ## 🕹️ Welcome to Gorf!
 
 Five distinct space battles, a taunting synthesised voice and a distinctive arcade control make Gorf one of Midway's memorable early multi-stage shooters.
@@ -71,6 +83,8 @@ Historical arcade references and cabinet imagery: [Museum of the Game](https://w
 
 [Explore more arcade imagery](https://gamesdb.launchbox-app.com/games/images/29811-gorf) · [Additional arcade reference](https://www.worldradiohistory.com/Archive-All-Music/Cash-Box/80s/1981/CB-1981-04-18.pdf#page=57)
 
+<a name="guide-history"></a>
+
 ## 💡 Did you know?
 
 - The original cabinet challenges players across five missions.
@@ -82,17 +96,23 @@ Historical arcade references and cabinet imagery: [Museum of the Game](https://w
 
 <a name="play-tips"></a>
 
+<a name="guide-tips"></a>
+
 ## 🏆 Playing tips
 
 Treat each mission as a different challenge; learn the attack patterns before going for a long scoring run.
 
 <a name="arcade-board"></a>
 
+<a name="guide-board"></a>
+
 ## 🛠️ Inside the arcade hardware
 
 Zilog Z80; Astrocade sound with Votrax SC-01; vertical display.
 
 <a name="play-controls"></a>
+
+<a name="guide-buttons"></a>
 
 ## 🎮 Pocket controls
 
@@ -131,6 +151,8 @@ The public release retains the exact FPGA bitstream confirmed on Pocket. See [re
 
 <a name="pocket-setup"></a>
 
+<a name="guide-install"></a>
+
 ## 📥 Installation
 
 1. [Download Gorf_Pocket.zip](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gorf/Gorf_Pocket.zip) and extract it.
@@ -144,6 +166,8 @@ The B02 builder produces a 33,280-byte asset. **B01 assets are incompatible and 
 [Beginner ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md) | [Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues)
 
 ---
+
+<a name="guide-source"></a>
 
 ## Credits and upstream references
 
@@ -159,6 +183,8 @@ Upstream licences and notices apply to their respective source files. The corres
 <div align="center">
 
 ## Follow BAZSET
+
+[Watch BAZSET Sundays on Patreon](https://www.patreon.com/bazset/posts/bazset-sunday-12-178078227?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link) · My FPGA video roundup
 
 <a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
 

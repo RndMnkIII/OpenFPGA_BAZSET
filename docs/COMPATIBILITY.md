@@ -15,6 +15,8 @@
 
 ## At a glance
 
+Each [game guide](../README.md) lists the build, original display and testing limits alongside a challenge or a detail to watch for. The two projects awaiting permission have no public download.
+
 This dashboard tracks **public packages**, not private test builds. Released cores are listed first, A–Z, followed by projects still in development or offered as experimental previews.
 
 - 🟢 **Released** — a public installable package is available.

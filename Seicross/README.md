@@ -25,6 +25,18 @@
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#seicross) · [Compatibility](../docs/COMPATIBILITY.md)
+
+**Released · 1.0.0 (P001) · Horizontal and vertical**
+
+Owner-tested; multiplayer and Dock not independently verified.
+
+**One-credit challenge**
+
+Pick up energy without breaking your line through the next obstacle. Then try Frisky Tom and plot the shortest route to a broken pipe.
+
 ## Welcome to Seicross Arcade Multi!
 
 Three early arcade games on one Pocket core: ride a futuristic bike in Seicross, repair pipes in Frisky Tom, and tackle the action in Radical Radial. Ported from Meathax's existing MiSTer core, preserving the original FPGA game logic. BAZSET tested P001 on real Pocket hardware and reported it working.
@@ -46,6 +58,8 @@ Three early arcade games on one Pocket core: ride a futuristic bike in Seicross,
 
 Historical reference images, not Pocket captures. [LaunchBox gallery](https://gamesdb.launchbox-app.com/games/images/38779-seicross). Original title artwork and trademarks belong to their respective rights holders.
 
+<a name="guide-history"></a>
+
 ## Did you know?
 
 - Seicross and Sector Zone are related titles in the same hardware family.
@@ -56,11 +70,15 @@ Historical reference images, not Pocket captures. [LaunchBox gallery](https://ga
 Source: [MAME Seicross hardware driver](https://github.com/mamedev/mame/blob/master/src/mame/nichibutsu/seicross.cpp).
 
 <a name="play-tips"></a>
+<a name="guide-tips"></a>
+
 ## Playing tips
 
 Seicross: steer around obstacles, collect energy and use fire against enemies. Frisky Tom: navigate the pipes and repair breaks while evading hazards. Radical Radial: use movement, shooting and jumping to negotiate obstacles.
 
 <a name="arcade-board"></a>
+<a name="guide-board"></a>
+
 ## Original arcade hardware
 
 | | Details |
@@ -84,6 +102,8 @@ Seicross: steer around obstacles, collect energy and use fire against enemies. F
 | Status | Owner-tested working |
 
 <a name="play-controls"></a>
+<a name="guide-buttons"></a>
+
 ## Pocket controls
 
 <img src="../docs/assets/controls-seicross.svg" alt="Seicross Arcade Multi Pocket controller guide" width="850">
@@ -102,6 +122,8 @@ Seicross: steer around obstacles, collect energy and use fire against enemies. F
 Frisky Tom uses directions only. Allow the original self-test to complete; multiplayer and Dock are not independently qualified.
 
 <a name="pocket-setup"></a>
+<a name="guide-install"></a>
+
 ## ROM Builder and installation
 
 [Quick start](START_HERE.txt) · [Build instructions](BUILD.md)
@@ -114,6 +136,8 @@ Frisky Tom uses directions only. Allow the original self-test to complete; multi
 
 No game ROMs included. [Beginner ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md).
 
+<a name="guide-source"></a>
+
 ## Developer information and credits
 
 [FPGA source](source/) | [Build instructions](BUILD.md) | [Qualification](DEVELOPMENT.md) | [Checksums](RELEASE_SHA256.json) | [Licenses and notices](NOTICE.txt)
@@ -125,6 +149,8 @@ Original MiSTer FPGA design by Andrea Bogazzi (Meathax), from [Meatsauce](https:
 <div align="center">
 
 ## Follow BAZSET
+
+[Watch BAZSET Sundays on Patreon](https://www.patreon.com/bazset/posts/bazset-sunday-12-178078227?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link) · My FPGA video roundup
 
 <a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
 

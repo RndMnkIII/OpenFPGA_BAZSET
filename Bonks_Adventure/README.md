@@ -24,6 +24,18 @@
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#bonks_adventure) · [Compatibility](../docs/COMPATIBILITY.md)
+
+**Released · 1.0.0 (B01/P001) · Horizontal**
+
+Owner-tested; multiplayer not independently verified.
+
+**One-credit challenge**
+
+Try to clear the first group with headbutts alone. Compare a standing hit with one started in the air.
+
 ## 🕹️ Welcome to Bonk's Adventure!
 
 Guide the prehistoric hero through short, colourful arcade stages, head-butting enemies, jumping over hazards and collecting bonuses.
@@ -60,6 +72,8 @@ Kaneko's arcade version has its own fast-paced structure, with a selection of st
 
 *Historical reference images, not captures of the Pocket core. Flyer and screenshots: [LaunchBox Games Database](https://gamesdb.launchbox-app.com/games/images/35030-bonks-adventure). Game imagery belongs to the respective rights holders.*
 
+<a name="guide-history"></a>
+
 ## 💡 Did you know?
 
 - **Arcade exclusive design:** Kaneko developed this arcade entry rather than the teams behind the console installments.
@@ -71,6 +85,8 @@ Kaneko's arcade version has its own fast-paced structure, with a selection of st
 
 <a name="play-tips"></a>
 
+<a name="guide-tips"></a>
+
 ## 🏆 Playing tips
 
 Use your head butt to manage enemies and make good use of the short stages; collect bonuses when it is safe to do so.
@@ -78,6 +94,8 @@ Use your head butt to manage enemies and make good use of the short stages; coll
 [Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
 <a name="arcade-board"></a>
+
+<a name="guide-board"></a>
 
 ## 🛠️ Inside the arcade hardware
 
@@ -105,6 +123,8 @@ Use your head butt to manage enemies and make good use of the short stages; coll
 
 <a name="play-controls"></a>
 
+<a name="guide-buttons"></a>
+
 ## 🎮 Pocket controls
 
 <img src="../docs/assets/controls-bonks_adventure.svg" alt="Illustrated Bonk's Adventure control guide" width="850">
@@ -122,6 +142,8 @@ Both controller mappings exist in the core; multiplayer on Pocket has not been i
 
 <a name="pocket-setup"></a>
 
+<a name="guide-install"></a>
+
 ## 📥 ROM Builder and installation
 
 1. [Download BonksAdventure_Pocket.zip](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Bonks_Adventure/BonksAdventure_Pocket.zip).
@@ -133,6 +155,8 @@ Both controller mappings exist in the core; multiplayer on Pocket has not been i
 [Illustrated ROM Builder guide](../docs/ROM_BUILDER_GUIDE.md)
 
 > No original game ROM files are supplied. The ROM Builder requires the user's own lawful ROM set and checks the chips and resulting asset.
+
+<a name="guide-source"></a>
 
 ## ⚙️ Developer information & release notes
 
@@ -164,6 +188,8 @@ CPU simulation passed 900 frames with no address exception. Independent captured
 <div align="center">
 
 ## Follow BAZSET
+
+[Watch BAZSET Sundays on Patreon](https://www.patreon.com/bazset/posts/bazset-sunday-12-178078227?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link) · My FPGA video roundup
 
 <a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
 

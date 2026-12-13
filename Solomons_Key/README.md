@@ -26,6 +26,18 @@
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#solomons_key) · [Compatibility](../docs/COMPATIBILITY.md)
+
+**Released · 1.0.0 (P002) · Horizontal**
+
+Owner-tested; timing unqualified; multiplayer not independently verified.
+
+**One-credit challenge**
+
+Before you move, trace a path to the key and then the door. Can you finish the room with one fewer block than last time?
+
 ## Welcome to Solomon's Key!
 
 Guide Dana through puzzle-packed rooms, create and break blocks, dodge enemies and reach the exit with the key before time runs out.
@@ -66,6 +78,8 @@ Guide Dana through puzzle-packed rooms, create and break blocks, dodge enemies a
 
 *Historical arcade reference artwork from the [LaunchBox gallery](https://gamesdb.launchbox-app.com/games/images/38967-solomons-key), not Pocket captures. Artwork belongs to its respective rights holders.*
 
+<a name="guide-history"></a>
+
 ## Did you know?
 
 - **Tecmo arcade classic:** released in 1986.
@@ -76,6 +90,8 @@ Guide Dana through puzzle-packed rooms, create and break blocks, dodge enemies a
 
 <a name="play-tips"></a>
 
+<a name="guide-tips"></a>
+
 ## Playing tips
 
 Plan the route to the key and exit before committing to a jump. Use blocks to create safe paths and avoid enemy hazards.
@@ -83,6 +99,8 @@ Plan the route to the key and exit before committing to a jump. Use blocks to cr
 [Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
 <a name="arcade-board"></a>
+
+<a name="guide-board"></a>
 
 ## Inside the arcade hardware
 
@@ -107,6 +125,8 @@ Plan the route to the key and exit before committing to a jump. Use blocks to cr
 
 <a name="play-controls"></a>
 
+<a name="guide-buttons"></a>
+
 ## Pocket controls
 
 <img src="../docs/assets/controls-solomons_key.svg" alt="Illustrated Solomon's Key controller guide" width="850">
@@ -124,6 +144,8 @@ Multiplayer, Dock, pause and score saving are not independently qualified.
 
 <a name="pocket-setup"></a>
 
+<a name="guide-install"></a>
+
 ## Installation
 
 1. [Download the Pocket core ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Solomons_Key/SolomonsKey_Pocket.zip) and extract to your PC.
@@ -138,6 +160,8 @@ The standalone WinForms builder uses the same BAZSET template as Chack'n Pop, ve
 
 ---
 
+<a name="guide-source"></a>
+
 ## Source and credits
 
 [Source](source/apf_p002/) | [Build documentation](BUILD.md) | [Qualification](DEVELOPMENT.md) | [Checksums](RELEASE_SHA256.json).
@@ -149,6 +173,8 @@ Original arcade game by Tecmo. Existing GPL arcade hardware implementation from 
 <div align="center">
 
 ## Follow BAZSET
+
+[Watch BAZSET Sundays on Patreon](https://www.patreon.com/bazset/posts/bazset-sunday-12-178078227?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link) · My FPGA video roundup
 
 <a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
 

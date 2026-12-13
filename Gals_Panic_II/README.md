@@ -14,7 +14,7 @@
 
 **Experimental preview · P029 · Adult themes**
 
-**Pocket Library:** [Submission #2306](https://github.com/openfpga-library/analogue-pocket/issues/2306). Public experimental download is available; the Library accepted the submission and merged the source-list update. Catalogue indexing is pending.
+**Pocket Library:** [Submission #2306](https://github.com/openfpga-library/analogue-pocket/issues/2306). Public experimental download is available; the Library accepted the submission and merged the source-list update. Listed in the [Pocket Library as bazset.gp2test](https://github.com/openfpga-library/analogue-pocket/blob/main/_data/cores/bazset.gp2test.yml).
 
 P029 can crash and has known percentage and background issues. P029 can crash and has known percentage and background issues. [Read the known issues](#preview-issues) before downloading.
 
@@ -27,6 +27,18 @@ P029 can crash and has known percentage and background issues. P029 can crash an
 </div>
 
 ---
+
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#gals_panic_ii) · [Compatibility](../docs/COMPATIBILITY.md)
+
+**In development · P029 (0.29.0-experimental) · Vertical**
+
+Not fully qualified.
+
+**What to watch for**
+
+Compare several small cuts with one long crossing. Count how long your line is exposed instead of relying on the preview’s percentage counter.
 
 ## Welcome to Gals Panic II
 
@@ -81,6 +93,8 @@ The core is **in development**. P029 is an experimental preview, not a finished,
 
 *Historical reference images, not Pocket captures. Original 1993 flyer: [The Arcade Flyer Archive](https://flyers.arcade-museum.com/videogames/show/5534); title-screen screenshot: [Museum of the Game](https://www.arcade-museum.com/Videogame/gals-panic-ii); cabinet and game logo: [LaunchBox Games Database](https://gamesdb.launchbox-app.com/games/images/36340-gals-panic-ii). Game imagery © Kaneko.*
 
+<a name="guide-history"></a>
+
 ## 💡 Did you know?
 
 - **A sequel with more variety:** The 1993 follow-up expanded the 1990 original with new enemies and improved graphics.
@@ -92,12 +106,16 @@ The core is **in development**. P029 is an experimental preview, not a finished,
 
 <a name="play-tips"></a>
 
+<a name="guide-tips"></a>
+
 ## 🏆 Playing tips
 
 Move along the existing boundary to stay out of danger. When you see an opening, draw a line and reconnect to the claimed area before enemies intercept you. Claim smaller sections first when the playfield becomes crowded.
 
 
 <a name="arcade-board"></a>
+
+<a name="guide-board"></a>
 
 ## Arcade hardware and game information
 
@@ -120,6 +138,8 @@ Source for original hardware: [MAME's Gals Panic II driver by Luca Elia](https:/
 
 <a name="play-controls"></a>
 
+<a name="guide-buttons"></a>
+
 ## Pocket controls
 
 The archived P029 configuration maps these buttons (in-game semantics can vary by version):
@@ -137,6 +157,8 @@ The archived P029 configuration maps these buttons (in-game semantics can vary b
 
 <a name="pocket-setup"></a>
 
+<a name="guide-install"></a>
+
 ## Installation and ROM Builder
 
 1. Download the [experimental Pocket ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip).
@@ -148,6 +170,8 @@ The archived P029 configuration maps these buttons (in-game semantics can vary b
 The builder supports Asia, English, Special Edition and Quiz output. Support in the builder does not establish each game variant has passed real-hardware validation.
 
 **No copyrighted game ROM files are supplied.** A separate [ROM Builder ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_ROM_Builder.zip) and [builder source](tools/rom_builder/) are also available.
+
+<a name="guide-source"></a>
 
 ## Developer information
 
@@ -162,6 +186,8 @@ The builder supports Asia, English, Special Edition and Quiz output. Support in 
 <div align="center">
 
 ## Follow BAZSET
+
+[Watch BAZSET Sundays on Patreon](https://www.patreon.com/bazset/posts/bazset-sunday-12-178078227?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link) · My FPGA video roundup
 
 <a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
 

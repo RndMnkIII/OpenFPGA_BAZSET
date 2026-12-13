@@ -24,6 +24,8 @@
 
 ## 1️⃣ Download the game core
 
+Check the [compatibility dashboard](COMPATIBILITY.md) for your game’s build and original display. A project marked **Awaiting permission** has no public package yet.
+
 Open the [arcade catalogue](../README.md) and choose an available game. Click its **Download** button to obtain the compiled Pocket ZIP.
 
 Extract the ZIP on your computer. Copy the `Cores`, `Platforms` and `Assets` folders to the **root of your Pocket SD card**, merging folders where necessary. Preserve any existing ROMs and saves. Copy other included installation folders (such as `Presets`) if present.

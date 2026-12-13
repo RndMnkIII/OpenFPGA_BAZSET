@@ -24,6 +24,18 @@
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#chack_n_pop) · [Compatibility](../docs/COMPATIBILITY.md)
+
+**Released · B01 · Horizontal**
+
+Not verified on Pocket.
+
+**One-credit challenge**
+
+Watch the eggs while you plan a route to the hearts. Can you free the first heart and get clear before the room gets crowded?
+
 ## 🕹️ Welcome to Chack'n Pop!
 
 Before Bubble Bobble became an arcade sensation, Taito introduced this wonderfully quirky maze game.
@@ -68,6 +80,8 @@ Now available on the Analogue Pocket through the BAZSET openFPGA project.
 
 *Reference images of the Arcade Archives edition, not captures from this FPGA core. Artwork: [Antstream Arcade](https://www.antstream.com/game-info/chack%27n-pop/arcade). Screenshots: [The Splintering](https://thesplintering.com/2022/08/11/retro-video-game-review-chack-n-pop-taito-80s-august-special/) and [Nintendo](https://www.nintendo.com/us/store/products/arcade-archives-chackn-pop-switch/). Game imagery © TAITO Corporation.*
 
+<a name="guide-history"></a>
+
 ## 💡 Did you know?
 
 - **Before Bubble Bobble:** The Monstas and Mightas from Chack'n Pop would later appear in Taito's famous arcade classic.
@@ -79,6 +93,8 @@ Now available on the Analogue Pocket through the BAZSET openFPGA project.
 
 <a name="play-tips"></a>
 
+<a name="guide-tips"></a>
+
 ## 🏆 Playing tips
 
 Watch the egg colours; red means hatching is getting close. Plan your route before throwing bombs.
@@ -86,6 +102,8 @@ Watch the egg colours; red means hatching is getting close. Plan your route befo
 [Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
 <a name="arcade-board"></a>
+
+<a name="guide-board"></a>
 
 ## 🛠️ Inside the arcade hardware
 
@@ -112,6 +130,8 @@ Watch the egg colours; red means hatching is getting close. Plan your route befo
 
 <a name="play-controls"></a>
 
+<a name="guide-buttons"></a>
+
 ## 🎮 Pocket controls
 
 <img src="../docs/assets/controls-chack_n_pop.svg" alt="Illustrated Chack'n Pop control guide" width="850">
@@ -128,6 +148,8 @@ Watch the egg colours; red means hatching is getting close. Plan your route befo
 
 <a name="pocket-setup"></a>
 
+<a name="guide-install"></a>
+
 ## 📥 Installation
 
 1. [Download the Pocket core ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Chack_n_Pop/ChacknPop_Pocket.zip).
@@ -137,6 +159,8 @@ Watch the egg colours; red means hatching is getting close. Plan your route befo
 5. Launch Chack'n Pop from the openFPGA menu.
 
 > **No copyrighted game ROMs are included.** The original arcade ROMs must be supplied separately.
+
+<a name="guide-source"></a>
 
 ## ⚙️ Developer information
 
@@ -173,6 +197,8 @@ Small, non-game build dependencies such as CPU microcode, fonts, and OSD message
 <div align="center">
 
 ## Follow BAZSET
+
+[Watch BAZSET Sundays on Patreon](https://www.patreon.com/bazset/posts/bazset-sunday-12-178078227?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link) · My FPGA video roundup
 
 <a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
 

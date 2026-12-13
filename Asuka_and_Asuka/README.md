@@ -22,6 +22,18 @@
 
 ---
 
+## Game information
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#asuka_and_asuka) · [Compatibility](../docs/COMPATIBILITY.md)
+
+**Released · 1.0.0 (P011) · Vertical**
+
+Owner-tested; multiplayer not independently verified.
+
+**One-credit challenge**
+
+Try a bomb-free opening wave. Pick a gap between the first shots and make the smallest move that gets you through.
+
 ## Welcome to Asuka & Asuka!
 
 Pilot a time-travelling fighter through historic battlefields in Taito's vertical shooter. Fight enemy aircraft and unusual bosses as you travel across different periods of Earth's history.
@@ -54,6 +66,8 @@ Pilot a time-travelling fighter through historic battlefields in Taito's vertica
 
 *Original arcade references from the [LaunchBox Games Database](https://gamesdb.launchbox-app.com/games/images/11637-asuka-asuka), not BAZSET Pocket captures. Artwork belongs to its respective rights holders.*
 
+<a name="guide-history"></a>
+
 ## Did you know?
 
 - MAME's original board record is dated 1988; Japanese trade magazine Game Machine announced a February 20, 1989 release.
@@ -65,11 +79,15 @@ Pilot a time-travelling fighter through historic battlefields in Taito's vertica
 
 <a name="play-tips"></a>
 
+<a name="guide-tips"></a>
+
 ## Playing tips
 
 Keep moving to avoid enemy fire and watch the attack patterns of each boss. Learn the timing of enemy waves before pushing further up the screen.
 
 <a name="arcade-board"></a>
+
+<a name="guide-board"></a>
 
 ## Inside the arcade hardware
 
@@ -82,6 +100,8 @@ Keep moving to avoid enemy fire and watch the attack patterns of each boss. Lear
 | Controls | 8-way joystick, two action buttons per player |
 
 <a name="play-controls"></a>
+
+<a name="guide-buttons"></a>
 
 ## Pocket controls
 
@@ -113,6 +133,8 @@ P011 corrects SDRAM read capture timing and sprite-cache write-data capture. Ear
 
 <a name="pocket-setup"></a>
 
+<a name="guide-install"></a>
+
 ## Installation
 
 1. Download [Asuka_Pocket.zip](Asuka_Pocket.zip) and extract Cores, Platforms and Assets to the root of your Pocket SD card.
@@ -122,6 +144,8 @@ P011 corrects SDRAM read capture timing and sprite-cache write-data capture. Ear
 
 No game ROMs are distributed. The builder's P009 label identifies the unchanged ROM assembly baseline used by P011. See [build instructions](BUILD.md), [release verification](RELEASE_SHA256.json), and [source notices](NOTICE.txt).
 
+<a name="guide-source"></a>
+
 ## Credits and references
 
 Original arcade title: Taito. [Arcade hardware reference](https://www.arcade-museum.com/tech-center/machine/asuka) · [Game Machine trade coverage](https://onitama.tv/gamemachine/pdf/19890201p.pdf#page=10) · [Original arcade imagery](https://gamesdb.launchbox-app.com/games/images/11637-asuka-asuka). Upstream FPGA contributor credits and licenses are preserved in the source snapshot; see [NOTICE.txt](NOTICE.txt).
@@ -129,6 +153,8 @@ Original arcade title: Taito. [Arcade hardware reference](https://www.arcade-mus
 <div align="center">
 
 ## Follow BAZSET
+
+[Watch BAZSET Sundays on Patreon](https://www.patreon.com/bazset/posts/bazset-sunday-12-178078227?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link) · My FPGA video roundup
 
 <a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
 
