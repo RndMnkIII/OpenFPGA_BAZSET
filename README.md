@@ -365,7 +365,7 @@ Rescue hostages in an alien-infested spaceship.<br><br>
 </tr>
 <tr>
 <td align="center" valign="top" width="50%">
-<a href="UPL_Arcade_Collection/"><img src="docs/assets/arcade/upl-arcade-collection.svg?v=robokid-3" alt="UPL Arcade Collection marquee" width="480"></a><br>
+<a href="UPL_Arcade_Collection/"><img src="docs/assets/arcade/upl-arcade-collection-robokid.jpg" alt="UPL Arcade Collection marquee" width="480"></a><br>
 <h3><a href="UPL_Arcade_Collection/">UPL Arcade Collection</a></h3>
 <strong>UPL · 1987–1989</strong><br>
 <em>Arcade Multi · Mixed display</em><br><br>
