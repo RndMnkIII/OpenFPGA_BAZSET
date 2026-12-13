@@ -3,6 +3,10 @@
 
 # What's new
 
+## December 12, 2026 - Chase H.Q. Pocket development
+
+- The B02-derived Taito Z arcade racing port is in development for Analogue Pocket. Resource optimization, startup and hardware qualification remain underway. Initial target: World set (chasehq.zip). No public package or ROM Builder yet. [Game guide](../Chase_HQ/) / [Arcade page](https://bazset.github.io/OpenFPGA_BAZSET/#chase_hq).
+
 ## December 12, 2026 - Arcade guides and BAZSET Sundays
 
 All 32 projects now have quick links and testing notes. Try a one-credit challenge on any of the 26 public releases or explore the six development and permission-pending entries. [Watch BAZSET Sundays on Patreon](https://www.patreon.com/collection/2550315?view=expanded) for the week’s FPGA roundup.

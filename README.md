@@ -329,6 +329,16 @@ Rescue hostages in an alien-infested spaceship.<br><br>
 <a href="Space_Gun/#pocket-setup">Availability</a> · <a href="Space_Gun/#play-controls">Controls</a> · <a href="https://images.launchbox-app.com/984d1ef8-ddde-4c67-b68f-de5c6bbed335.jpg">Original art</a>
 </td>
 </tr>
+<tr><td align="center" valign="top" width="50%">
+<a href="Chase_HQ/"><img src="https://images.launchbox-app.com/0da11eb9-b627-484e-8070-f9c097b795af.jpg" alt="Chase H.Q. arcade marquee" width="480"></a><br>
+<h3><a href="Chase_HQ/">Chase H.Q.</a></h3>
+<strong>Taito &middot; 1988</strong><br>
+<em>Arcade racing &middot; Horizontal</em><br><br>Race against the clock to catch fleeing criminals. The B02-derived Pocket port is in development.<br><br>
+<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
+<a href="Chase_HQ/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a><br><br>
+<a href="Chase_HQ/#pocket-setup">Availability</a> &middot; <a href="Chase_HQ/#play-controls">Controls</a> &middot; <a href="https://images.launchbox-app.com/f6b975c1-8bef-472c-aa88-ef63f1427625.jpg">Original art</a>
+</td><td width="50%"></td></tr>
+
 </table>
 
 *Game and artwork images are historical references, not claims of captures from the Pocket cores. Individual game pages provide attribution.*
