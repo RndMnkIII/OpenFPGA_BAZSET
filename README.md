@@ -327,6 +327,16 @@ Enter a magical world in Data East’s fantasy gun game.<br><br>
 </tr>
 <tr>
 <td align="center" valign="top" width="50%">
+<a href="Galaxian_Hardware/"><img src="docs/assets/readme/galaxian-hardware.svg" alt="BAZSET Galaxian Hardware development artwork" width="480"></a><br>
+<h3><a href="Galaxian_Hardware/">Galaxian Hardware</a></h3>
+<strong>Namco and related hardware · 1979 onward</strong><br>
+<em>Fixed shooters · Vertical target</em><br><br>
+A multi-game arcade hardware project, starting with Galaxian. Independent P003 subsystem simulations are underway.<br><br>
+<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
+<a href="Galaxian_Hardware/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a><br><br>
+<a href="Galaxian_Hardware/#pocket-setup">Availability</a> · <a href="Galaxian_Hardware/#play-controls">Controls</a> · <a href="Galaxian_Hardware/#planned-game-targets">Planned games</a>
+</td>
+<td align="center" valign="top" width="50%">
 <a href="Gals_Panic_II/"><img src="docs/assets/readme/galpani2.jpg" alt="Gals Panic II arcade marquee" width="480"></a><br>
 <h3><a href="Gals_Panic_II/">Gals Panic II</a></h3>
 <strong>Kaneko · 1993</strong><br>
@@ -335,10 +345,12 @@ Enter a magical world in Data East’s fantasy gun game.<br><br>
 <a href="Gals_Panic_II/">Game page and known issues</a> · <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip">Experimental ZIP</a><br><br>
 <a href="Gals_Panic_II/#preview-issues">Known issues</a> · <a href="Gals_Panic_II/#play-controls">Controls</a> · <a href="docs/assets/gals-panic-ii-flyer.webp">Original art</a>
 </td>
-<td align="center" valign="top" width="50%"><a href="Kyugo_Arcade_Collection/"><img src="docs/assets/arcade/kyugo/marquee-color.png" alt="Kyugo Arcade Collection marquee" width="480"></a><br><h3><a href="Kyugo_Arcade_Collection/">Kyugo Arcade Collection</a></h3><strong>Kyugo / Orca - 1984-1987</strong><br><em>Awaiting permission from RodimusFVC</em><br><br><a href="https://github.com/bazset/Kyugo_Arcade_Collection_Pocket">Project page</a> &middot; <a href="https://github.com/MiSTer-devel/Arcade-Kyugo_MiSTer/issues/4">Permission request</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="50%"><a href="Kyugo_Arcade_Collection/"><img src="docs/assets/arcade/kyugo/marquee-color.png" alt="Kyugo Arcade Collection marquee" width="480"></a><br><h3><a href="Kyugo_Arcade_Collection/">Kyugo Arcade Collection</a></h3><strong>Kyugo / Orca - 1984-1987</strong><br><em>Awaiting permission from RodimusFVC</em><br><br><a href="https://github.com/bazset/Kyugo_Arcade_Collection_Pocket">Project page</a> &middot; <a href="https://github.com/MiSTer-devel/Arcade-Kyugo_MiSTer/issues/4">Permission request</a></td>
 <td align="center" valign="top" width="50%"><a href="Qix/"><img src="docs/assets/arcade/qix/marquee-color.jpg" alt="Qix marquee" width="480"></a><br><h3><a href="Qix/">Qix</a></h3><strong>Taito - 1981</strong><br><em>Awaiting permission from RodimusFVC</em><br><br><a href="https://github.com/bazset/Qix_Pocket">Project page</a> &middot; <a href="https://github.com/MiSTer-devel/Arcade-Qix_MiSTer/issues/5">Permission request</a></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="Space_Gun/"><img src="docs/assets/readme/spacegun.jpg" alt="Space Gun arcade marquee" width="480"></a><br>
 <h3><a href="Space_Gun/">Space Gun</a></h3>
@@ -349,8 +361,6 @@ Rescue hostages in an alien-infested spaceship.<br><br>
 <a href="Space_Gun/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a><br><br>
 <a href="Space_Gun/#pocket-setup">Availability</a> · <a href="Space_Gun/#play-controls">Controls</a> · <a href="https://images.launchbox-app.com/984d1ef8-ddde-4c67-b68f-de5c6bbed335.jpg">Original art</a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
 <a href="UPL_Arcade_Collection/"><img src="docs/assets/arcade/upl-arcade-collection.svg" alt="UPL Arcade Collection marquee" width="480"></a><br>
 <h3><a href="UPL_Arcade_Collection/">UPL Arcade Collection</a></h3>
@@ -360,16 +370,6 @@ Five classic UPL games including Atomic Robo-Kid and Omega Fighter in a single P
 <img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
 <a href="UPL_Arcade_Collection/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a><br><br>
 <a href="UPL_Arcade_Collection/#pocket-setup">Availability</a> · <a href="UPL_Arcade_Collection/#play-controls">Controls</a> · <a href="https://flyers.arcade-museum.com/videogames/show/5085">Original art</a>
-</td>
-<td align="center" valign="top" width="50%">
-<a href="Galaxian_Hardware/"><img src="docs/assets/readme/galaxian-hardware.svg" alt="BAZSET Galaxian Hardware development artwork" width="480"></a><br>
-<h3><a href="Galaxian_Hardware/">Galaxian Hardware</a></h3>
-<strong>Namco and related hardware · 1979 onward</strong><br>
-<em>Fixed shooters · Vertical target</em><br><br>
-A multi-game arcade hardware project, starting with Galaxian. Independent P003 subsystem simulations are underway.<br><br>
-<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
-<a href="Galaxian_Hardware/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a><br><br>
-<a href="Galaxian_Hardware/#pocket-setup">Availability</a> · <a href="Galaxian_Hardware/#play-controls">Controls</a> · <a href="Galaxian_Hardware/#planned-game-targets">Planned games</a>
 </td>
 </tr>
 </table>

@@ -121,6 +121,7 @@ All public packages omit game ROMs. Use the included builder where provided and 
 | [Chase H.Q.](../Chase_HQ/) | `chasehq.zip` (World; planned) | [Development page](../Chase_HQ/README.md) | Not released |
 | [Diamond Run](../Diamond_Run/) | `diamrun.zip` | [Development page](../Diamond_Run/#play-controls) | Engineering builder tested locally; not released |
 | [Dragon Gun](../Dragon_Gun/) | Not finalized | [Development page](../Dragon_Gun/README.md) | Not released |
+| [Galaxian Hardware](../Galaxian_Hardware/) | `galaxian.zip` (initial target); `mooncrst.zip` (candidate) | [Development page](../Galaxian_Hardware/#play-controls) | Planned; not released |
 | [Gals Panic II](../Gals_Panic_II/) | Parent / regional MAME archives | [Guide](../Gals_Panic_II/) | Included; manual copy to Assets/gp2_bazset/common/ |
 | [Kyugo Arcade Collection](../Kyugo_Arcade_Collection/) | airwolf.zip, flashgal.zip, gyrodine.zip, legend.zip, repulse.zip, srdmissn.zip | [Status](../Kyugo_Arcade_Collection/README.md) | Not released |
 | [Qix](../Qix/) | qix.zip | [Status](../Qix/README.md) | Not released |
