@@ -8,9 +8,11 @@
 
 **UPL • 1987–1989 • ANALOGUE POCKET**
 
-![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![Status](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=for-the-badge) ![Games](https://img.shields.io/badge/GAMES-5-395f9f?style=for-the-badge)
+![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![Status](https://img.shields.io/badge/STATUS-RELEASED-16a34a?style=for-the-badge) ![Games](https://img.shields.io/badge/SETS-16-395f9f?style=for-the-badge)
 
-**In development · P002 engineering candidate · No public release yet**
+**Released - 1.0.0 (P010) - Owner-tested on Analogue Pocket.**
+
+[Download the ROM-free core ZIP](UPL_Arcade_Collection_Pocket.zip) | [Windows ROM Builder](BAZSET_UPL_ROM_Builder.exe)
 
 [Arcade website](https://bazset.github.io/OpenFPGA_BAZSET/#upl_arcade_collection) · [All cores](../) · [Follow BAZSET](https://www.patreon.com/c/bazset)
 
@@ -22,7 +24,7 @@
 
 ## Games
 
-Five UPL arcade classics in a single planned Arcade Multi core: colorful platforming, multidirectional combat, mechanical worlds and vertical shooting.
+Five UPL arcade families and 16 selectable sets in a single Arcade Multi core: colorful platforming, multidirectional combat, mechanical worlds and vertical shooting.
 
 | Game | Year | MAME parent ZIP | Display | Genre |
 | --- | --- | --- | --- | --- |
@@ -32,7 +34,26 @@ Five UPL arcade classics in a single planned Arcade Multi core: colorful platfor
 | **Atomic Robo-Kid** | 1988 | `robokid.zip` | Horizontal | Scrolling shooter |
 | **Omega Fighter** | 1989 | `omegaf.zip` | Vertical | Vertical shooter |
 
-The development manifest also recognizes eleven additional sets: `ninjakd2a`, `ninjakd2b`, `ninjakd2c`, `rdaction`, `jt104`, `mnightj`, `robokidj`, `robokidj2`, `robokidj3`, `omegafa`, `omegafs`. Those variants have not yet been individually qualified.
+All 16 sets are selectable. The additional sets have passed local ROM conversion and simulation. The owner confirmed the P010 build works on Pocket.
+
+| Selectable set | MAME ZIP |
+| --- | --- |
+| Ark Area | `arkarea.zip` |
+| Atomic Robo-Kid (Japan Type-2 Set 1) | `robokidj.zip` |
+| Atomic Robo-Kid (Japan Type-2 Set 2) | `robokidj2.zip` |
+| Atomic Robo-Kid (Japan) | `robokidj3.zip` |
+| Atomic Robo-Kid | `robokid.zip` |
+| JT 104 | `jt104.zip` |
+| Mutant Night (Japan) | `mnightj.zip` |
+| Mutant Night | `mnight.zip` |
+| Ninja Kid II | `ninjakd2.zip` |
+| Ninja-Kid II (Set 2) | `ninjakd2a.zip` |
+| Ninja-Kid II (Set 3) | `ninjakd2b.zip` |
+| Ninja-Kid II (Set 4) | `ninjakd2c.zip` |
+| Omega Fighter (Set 2) | `omegafa.zip` |
+| Omega Fighter Special | `omegafs.zip` |
+| Omega Fighter | `omegaf.zip` |
+| Rad Action | `rdaction.zip` |
 
 ### Ninja-Kid II (1987)
 
@@ -76,18 +97,33 @@ Risk point-blank attacks against giant enemy craft for higher scores. [MAME hard
 
 ## Play controls
 
-Planned Pocket controls: D-pad for movement, two action buttons (A/B, game-specific), Select for coin and Start for start. Omega Fighter uses its original vertical orientation. Physical Pocket and Dock controls remain unverified.
+| Pocket control | Function |
+| --- | --- |
+| D-pad | Move |
+| A | Action 1 (game-specific) |
+| B | Action 2 (game-specific) |
+| Select | Coin |
+| Start | Player 1 start |
+| R | Player 2 start / bypass the Atomic Robo-Kid setup screen |
+
+Omega Fighter uses vertical orientation; other families use horizontal. Dock and full alternate-player behavior have not been separately qualified.
 
 ## Pocket setup
 
-No public installable ZIP or ROM Builder is available yet. The planned core will use the standard BAZSET Arcade Multi layout and a ROM Builder for your own lawful MAME archives. Parent ROM conversion has been tested locally with all five games; the remaining variants still need testing. No game ROMs are distributed here.
+1. Download [the ROM-free ZIP](UPL_Arcade_Collection_Pocket.zip). Extract and merge the Cores, Assets and Platforms folders into the SD root.
+2. Run [BAZSET UPL ROM Builder](BAZSET_UPL_ROM_Builder.exe) on Windows. Select the folder containing your own MAME 0.289 ZIPs (merged or split, with the parent ZIP available when needed).
+3. Select the output folder `Assets/uplarcade/bazset.UPLArcade/roms/` on your SD card, then click **Build all available games**. Each prepared file is 2,260,996 bytes. The builder verifies CRC and SHA-1 before packing.
+4. Insert the SD card, open openFPGA > Arcade Multi > UPL Arcade Collection, and select the desired set.
 
-## Development
+No game ROMs are included. See the [illustrated ROM Builder guide](../docs/ROM_BUILDER_GUIDE.md).
 
-- All five parent games completed a ten-frame real-ROM SDRAM-model simulation.
-- Ninja-Kid II, Mutant Night, Ark Area and rotated Omega Fighter matched the sampled MAME frame 600 pixel-for-pixel.
-- Atomic Robo-Kid matched frame 720 exactly and frame 3600 at 99.57% (48,943 of 49,152 pixels). No missed lines or frames in the checked run.
-- FPGA fitting, timing, hardware tests, audio and extended gameplay qualification remain outstanding. This is not an installable release or a claim of full MAME parity.
+## Release and development
+
+- P010: owner confirmed the private build works on Pocket on December 13, 2026.
+- All 16 sets passed ROM loading and board simulation; 53/53 qualification checks passed, including repeated game switching and 42 graphics cases.
+- Atomic Robo-Kid CPU memory wait opportunities decreased from 23.45% to 2.94% in the measured 1,350-frame replay (87.5% fewer waits), with zero missed sprite deadlines in the final run. Arcade CPU clock rates are unchanged; this is not an overclock or a promise of zero original-board slowdown.
+- Quartus fit: 15,757/18,480 ALMs, 303/308 RAM blocks; all reported timing checks passed, minimum slack +0.086 ns.
+- [Known issues and testing limits](KNOWN_ISSUES.md) | [Source and build instructions](source/README.md) | [Credits and licenses](CREDITS.txt).
 
 ## Arcade board
 

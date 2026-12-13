@@ -3,6 +3,10 @@
 
 # What's new
 
+## December 13, 2026 - UPL Arcade Collection 1.0.0 released
+
+- Owner-tested P010 release: five UPL families, 16 selectable sets, ROM-free ZIP, Windows ROM Builder, full source, approved marquee. 87.5% fewer Atomic Robo-Kid CPU memory waits in the measured replay, zero late sprite deadlines. [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/UPL_Arcade_Collection/UPL_Arcade_Collection_Pocket.zip) | [Game guide](../UPL_Arcade_Collection/) | [Arcade website](https://bazset.github.io/OpenFPGA_BAZSET/#upl_arcade_collection).
+
 ## December 13, 2026 - Diamond Run 1.0.0 released
 
 - First owner-tested Pocket release of the existing BAZSET MiSTer core. ROM-free package, standalone Windows ROM Builder, original arcade marquee, full source and guide. [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Diamond_Run/Diamond_Run_Pocket.zip) • [Game guide](../Diamond_Run/) • [Arcade website](https://bazset.github.io/OpenFPGA_BAZSET/#diamond_run).
@@ -16,9 +20,9 @@
 - Added the Galaxian arcade hardware family to the Pocket development lab. The independent P003 foundation passed eleven synthetic subsystem tests. Initial target: Galaxian; Moon Cresta is a follow-on candidate. Full integration, real gameplay, FPGA qualification and Pocket testing remain outstanding. No public package or ROM Builder yet. [Development guide](../Galaxian_Hardware/) · [Arcade website](https://bazset.github.io/OpenFPGA_BAZSET/#galaxian_hardware).
 
 
-## December 12, 2026 - UPL Arcade Collection (in development)
+## December 12, 2026 - UPL Arcade Collection (development milestone)
 
-- Five UPL classics are coming to Analogue Pocket as one Arcade Multi project: Ninja-Kid II, Mutant Night, Ark Area, Atomic Robo-Kid and Omega Fighter. P002 parent ROM conversion and SDRAM-model simulations passed; selected MAME frame comparisons are promising. FPGA fitting, timing, audio, extended gameplay and hardware qualification remain outstanding. No public package or ROMs. [Development guide](../UPL_Arcade_Collection/) · [Arcade website](https://bazset.github.io/OpenFPGA_BAZSET/#upl_arcade_collection).
+- Initial P002 engineering simulation; superseded by the P010 public release above.
 
 ## December 12, 2026 - Diamond Run (in development)
 

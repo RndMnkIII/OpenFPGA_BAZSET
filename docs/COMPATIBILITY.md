@@ -7,7 +7,7 @@
 
 [🎮 Arcade Collection](https://bazset.github.io/OpenFPGA_BAZSET/) · [GitHub catalogue](../README.md) · [ROM Builder guide](ROM_BUILDER_GUIDE.md) · [What's new](WHATS_NEW.md)
 
-**27 released · 10 development / experimental · 37 total**
+**28 released · 9 development / experimental · 37 total**
 
 </div>
 
@@ -56,6 +56,7 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 | [Toki](../Toki/) | 🟢 Released | P024 (0.24.4) | Horizontal | Owner-tested baseline; multiplayer not qualified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Toki/Toki_Pocket.zip) |
 | [Turtle Ship](../Turtle_Ship/) | 🟢 Released | B01 | Horizontal | Not verified on Pocket | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Turtle_Ship/TurtleShip_Pocket.zip) |
 | [Universal Do! Castle Family](../Mr_Do_Castle_Family/) | Released | 1.0.0 (B01/P005) | Per-title portrait/landscape | Owner-tested; multiplayer and Dock not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mr_Do_Castle_Family/DoCastleFamily_Pocket.zip) |
+| [UPL Arcade Collection](../UPL_Arcade_Collection/) | Released | 1.0.0 (P010) | Horizontal and vertical | Owner-tested; 16-set ROM loading and simulation passed; timing passed; Dock not separately verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/UPL_Arcade_Collection/UPL_Arcade_Collection_Pocket.zip) |
 
 ## Development and experimental
 
@@ -71,7 +72,6 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 | [Qix](../Qix/) | Awaiting permission | No release (P015 tested privately) | Vertical | Owner-tested; Dock/multiplayer not independently verified | None |
 | [Space Gun](../Space_Gun/) | 🟠 In development | No release | Not verified | Not verified on Pocket | None |
 | [Taito F2 Arcade Collection](../Taito_F2/) | 🟠 In development | No release (P052 private candidate) | Horizontal and vertical | Private owner tests; Final Blow repair awaiting hardware confirmation; Dock/multiplayer unverified | None |
-| [UPL Arcade Collection](../UPL_Arcade_Collection/) | 🟠 In development | No release (P002 engineering) | Horizontal and vertical | Five parent simulations passed; physical Pocket/Dock not verified | None |
 
 > **Released** means a public installable package, not a promise that every feature or configuration is fully qualified. B.Rap Boys M15 retains the documented timing qualification caveat; CPS III P066 is a historical, non-timing-closed experimental preview. Original arcade orientation and multiplayer do not automatically imply equivalent Pocket options.
 
@@ -113,6 +113,7 @@ All public packages omit game ROMs. Use the included builder where provided and 
 | [Toki](../Toki/) | `toki.zip` / `juju.zip` (parent if needed) | [Guide](../Toki/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
 | [Turtle Ship](../Turtle_Ship/) | `turtship.zip (regional variants available)` | [Guide](../Turtle_Ship/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
 | [Universal Do! Castle Family](../Mr_Do_Castle_Family/) | Nine MAME sets | [Guide](../Mr_Do_Castle_Family/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
+| [UPL Arcade Collection](../UPL_Arcade_Collection/) | 16 MAME 0.289 sets; see [game guide](../UPL_Arcade_Collection/README.md) | [Guide](../UPL_Arcade_Collection/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 
 ### Development and experimental — ROM requirements
 
@@ -128,7 +129,6 @@ All public packages omit game ROMs. Use the included builder where provided and 
 | [Qix](../Qix/) | qix.zip | [Status](../Qix/README.md) | Not released |
 | [Space Gun](../Space_Gun/) | Not finalized | [Development page](../Space_Gun/README.md) | Not released |
 | [Taito F2 Arcade Collection](../Taito_F2/) | 26 primary MAME archives | [Game and ROM catalogue](../Taito_F2/#game-and-mame-rom-catalogue) | Engineering Windows builder; not publicly released |
-| [UPL Arcade Collection](../UPL_Arcade_Collection/) | `ninjakd2.zip`, `mnight.zip`, `arkarea.zip`, `robokid.zip`, `omegaf.zip`; 11 additional sets planned | [Development page](../UPL_Arcade_Collection/README.md) | Not released; parent conversion tested locally |
 
 High-score saving, link play, save states, filters and controller compatibility are **not assumed**. Check the individual game notes for confirmed features.
 

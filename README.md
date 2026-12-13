@@ -32,7 +32,7 @@ Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee f
 
 [Compatibility dashboard](docs/COMPATIBILITY.md) · [What's new](docs/WHATS_NEW.md) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
-**27 public releases · 10 development / experimental projects · 37 total**
+**28 public releases · 9 development / experimental projects · 37 total**
 
 [![Visit the arcade website](https://img.shields.io/badge/VISIT-BAZSET_ARCADE-f5bc2b?style=for-the-badge)](https://bazset.github.io/OpenFPGA_BAZSET/)
 
@@ -280,7 +280,7 @@ Nine classics in one Arcade Multi core, with in-core game switching and pause.<b
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mr_Do_Castle_Family/DoCastleFamily_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-395f9f?style=flat-square" alt="Download Universal Do! Castle Family"></a><br><br>
 <a href="Mr_Do_Castle_Family/#pocket-setup">Setup</a> · <a href="Mr_Do_Castle_Family/#play-controls">Controls</a> · <a href="docs/assets/marquees/docastlefamily.png">Original art</a>
 </td>
-<td width="50%"></td>
+<td align="center" valign="top" width="50%"><a href="UPL_Arcade_Collection/"><img src="docs/assets/arcade/upl-arcade-collection-final.webp" alt="UPL Arcade Collection marquee" width="480"></a><br><h3><a href="UPL_Arcade_Collection/">UPL Arcade Collection</a></h3><strong>UPL &middot; 1987-1989</strong><br><em>5 game families &middot; 16 selectable sets &middot; Mixed display</em><br><br>Owner-tested P010; improved memory scheduling and graphics.<br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/UPL_Arcade_Collection/UPL_Arcade_Collection_Pocket.zip">Download 1.0.0</a> &middot; <a href="UPL_Arcade_Collection/README.md">Game guide</a></td>
 </tr>
 </table>
 
@@ -361,16 +361,7 @@ Rescue hostages in an alien-infested spaceship.<br><br>
 </tr>
 <tr>
 <td align="center" valign="top" width="50%"><a href="Taito_F2/"><img src="docs/assets/arcade/taito-f2/marquee-20261212.webp" alt="Taito F2 Arcade Collection marquee" width="480"></a><br><h3><a href="Taito_F2/">Taito F2 Arcade Collection</a></h3><strong>Taito · 1988–1993</strong><br><em>26 selectable sets · Horizontal and vertical</em><br><br>Don Doko Don, Liquid Kids, Metal Black, Growl, Final Blow and more. Private testing underway.<br><br><img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br><a href="Taito_F2/">Development page</a> · <a href="Taito_F2/#game-and-mame-rom-catalogue">All games &amp; ROM names</a></td>
-<td align="center" valign="top" width="50%">
-<a href="UPL_Arcade_Collection/"><img src="docs/assets/arcade/upl-arcade-collection-final.webp" alt="UPL Arcade Collection marquee" width="480"></a><br>
-<h3><a href="UPL_Arcade_Collection/">UPL Arcade Collection</a></h3>
-<strong>UPL · 1987–1989</strong><br>
-<em>Arcade Multi · Mixed display</em><br><br>
-Five classic UPL games including Atomic Robo-Kid and Omega Fighter in a single Pocket project.<br><br>
-<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
-<a href="UPL_Arcade_Collection/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a><br><br>
-<a href="UPL_Arcade_Collection/#pocket-setup">Availability</a> · <a href="UPL_Arcade_Collection/#play-controls">Controls</a> · <a href="https://flyers.arcade-museum.com/videogames/show/5085">Original art</a>
-</td>
+<td width="50%"></td>
 </tr>
 </table>
 

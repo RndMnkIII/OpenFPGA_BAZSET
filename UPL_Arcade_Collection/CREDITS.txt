@@ -1,0 +1,9 @@
+BAZSET UPL Arcade Collection
+FPGA hardware implementation and Analogue Pocket integration: BAZSET.
+Independent board logic based on individually BSD-3-Clause MAME hardware references; no upstream Rodimus board RTL imported.
+MAME UPL driver and hardware references: Roberto Ventura, Leandro Dardini, Yochizo, Nicola Salmoria, Howie Cohen, Frank Palazzolo, Alex Pasadyn, David Haywood, Phil Stroffolino, Uki, Stephane Humbert. MC-8123 model: Nicola Salmoria and David Widel.
+Z80: T80 / Daniel Wallner and contributors; SystemVerilog translation by Rodimus (BSD-style license).
+Sound: Jose Tejada (Jotego), JT12 and JT49 (GPLv3; licenses included).
+Analogue openFPGA framework: Analogue.
+Marquee supplied and approved by BAZSET; underlying game artwork and historical reference images belong to their respective rights holders.
+Licenses: see Licenses/ and source/reference/NOTICE.md. Game ROMs are not distributed.
