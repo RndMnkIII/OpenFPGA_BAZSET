@@ -2,10 +2,10 @@
   "version": "1.0.0",
   "build": "P101",
   "owner_hardware_approved": true,
-  "zip_sha256": "ce01c61af7fa437c72ca5f8e9fe51fc06f5d0a5b7b01d3ef61761ef2ef0f0f7a",
+  "zip_sha256": "0669b3ec0a2dfd857e6e2a535b0925f5ddc6f7435d0b1122cd4663cc3693e63a",
   "bitstream_sha256": "03cefd4586ebfbc52c76ed9154d9ec06492ec1f22961916a791944c082d0ec36",
   "builder_sha256": "2534329eb86ea0368af07f09b6f3e114f21f56e12ca82e6ccc262c75fe4165a4",
-  "marquee_sha256": "ebf9081cffcda0b7eefdb7a82c1f3c819131d7af515010d23a06ab227e3c83b8",
+  "marquee_sha256": "6b2c6175e6d667403bf88da33db1ce69db87f7ed03e41353a5e7d98c8bdda546",
   "roms_excluded": 26,
   "selectors": 26,
   "source_files": 222,
@@ -239,5 +239,17 @@
   "validator": {
     "version": "0.7.0",
     "exit_code": 0
+  },
+  "zip_bytes": 1111826,
+  "artwork_update": {
+    "previous_zip_sha256": "ce01c61af7fa437c72ca5f8e9fe51fc06f5d0a5b7b01d3ef61761ef2ef0f0f7a",
+    "platform_image": "Platforms/_images/taitof2.bin",
+    "platform_image_sha256": "6b2c6175e6d667403bf88da33db1ce69db87f7ed03e41353a5e7d98c8bdda546",
+    "source_image_sha256": "ad8c868c8f42b1978a3f60e06da3c8e40b842371fc3a677cf3773ae636a8492d",
+    "width": 521,
+    "height": 165,
+    "format": "rot90,inverted little-endian 16-bit grayscale",
+    "non_art_payloads_byte_identical": true,
+    "quartus_invoked": false
   }
 }

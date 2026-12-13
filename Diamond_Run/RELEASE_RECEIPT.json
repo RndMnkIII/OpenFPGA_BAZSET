@@ -5,8 +5,8 @@
   "source_files": 386,
   "source_lock_sha256": "9d18a5dc0c454f553fbe4b4645f5de07c9b72a7af189fa297511596cd680e12b",
   "bitstream_sha256": "dc9111e5d139936e2be12817c4d7e0d838c14f571299084995768e46681b92d3",
-  "zip_sha256": "2a92f17ea0ae8a3a948ae96125e7798eab920fe24cb0f1a677a3d0916b2dc2da",
-  "zip_bytes": 10740831,
+  "zip_sha256": "618f9975d2742420d0561e4998d3b096df1e264a6a7854b612c68fdb66061772",
+  "zip_bytes": 10770888,
   "builder_sha256": "b1df8405ab40ecef61ccb5feab9146f07f0256a38f46e3bbb6fada1c5dde053d",
   "roms_in_zip": false,
   "timing_checks_passed": 120,
@@ -16,5 +16,16 @@
   "DSP": 19,
   "native_sim_frames": 824,
   "p1_reads": 25,
-  "accepted_action": 16
+  "accepted_action": 16,
+  "artwork_update": {
+    "previous_zip_sha256": "2a92f17ea0ae8a3a948ae96125e7798eab920fe24cb0f1a677a3d0916b2dc2da",
+    "platform_image": "Platforms/_images/diamrun.bin",
+    "platform_image_sha256": "bd8fdb2e9ca3a094db6ba124ba08f2d7b9c5ea67a4e82cf7416e2d37b68c9998",
+    "source_image_sha256": "0e98703de2edefeef4dd854e4697e8fed46df6ceb6ab323edaa2b93a4bd79f6c",
+    "width": 521,
+    "height": 165,
+    "format": "rot90,inverted little-endian 16-bit grayscale",
+    "non_art_payloads_byte_identical": true,
+    "quartus_invoked": false
+  }
 }

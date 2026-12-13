@@ -2,11 +2,11 @@
   "version": "1.0.1",
   "tested_candidate": "P001",
   "owner_test": "Owner reported working on Pocket, December 12, 2026",
-  "zip_sha256": "7dcbd86ccb7d4ec99470b93c37d1a39cf5c18164e901566e943bae293662e230",
-  "zip_bytes": 468667,
+  "zip_sha256": "d4331c264e4ae9284b6e66f6462b739aeb406638555ba728ab56a45b1c88c86f",
+  "zip_bytes": 474005,
   "bitstream_sha256": "651716d4f0de875342dab5cca2f6a9dc62aee717796e4b00a95e8157ad2b77cc",
   "builder_sha256": "088eefa6a802ae96c682abad2b5a6955ff621eea7e92dc888edbeacef5ed5aec",
-  "artwork_bin_sha256": "04633e15bab3933506e128920df232b782104771293e3121040246082d1b95fc",
+  "artwork_bin_sha256": "2bbf3a1bd0e30f2d0a1dde0a3d38b25ce6a1d06de6ae5b382a4ebb4bb18b383b",
   "rom_count": 0,
   "instances": 3,
   "private_bitstream_unchanged": true,
@@ -18,5 +18,16 @@
     ],
     "instances": 4,
     "bitstream_unchanged": true
+  },
+  "artwork_update": {
+    "previous_zip_sha256": "7dcbd86ccb7d4ec99470b93c37d1a39cf5c18164e901566e943bae293662e230",
+    "platform_image": "Platforms/_images/seicross.bin",
+    "platform_image_sha256": "2bbf3a1bd0e30f2d0a1dde0a3d38b25ce6a1d06de6ae5b382a4ebb4bb18b383b",
+    "source_image_sha256": "4c150ec6c3a030daf48517b56aabef5d3f2b995a37f365444190dacb7ac52e84",
+    "width": 521,
+    "height": 165,
+    "format": "rot90,inverted little-endian 16-bit grayscale",
+    "non_art_payloads_byte_identical": true,
+    "quartus_invoked": false
   }
 }
