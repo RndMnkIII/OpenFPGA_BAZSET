@@ -1,14 +1,22 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "tested_candidate": "P001",
   "owner_test": "Owner reported working on Pocket, December 12, 2026",
-  "zip_sha256": "b178d99b6e0dda5bf6b55daab150ad4917a1bc57eeafffd8e02bd9e3bd96df70",
-  "zip_bytes": 469002,
+  "zip_sha256": "7dcbd86ccb7d4ec99470b93c37d1a39cf5c18164e901566e943bae293662e230",
+  "zip_bytes": 468667,
   "bitstream_sha256": "651716d4f0de875342dab5cca2f6a9dc62aee717796e4b00a95e8157ad2b77cc",
-  "builder_sha256": "e565d5c22a63050619eda878a993dd86c03ed8719ef4f9222ae885cc7b1e2d5a",
+  "builder_sha256": "088eefa6a802ae96c682abad2b5a6955ff621eea7e92dc888edbeacef5ed5aec",
   "artwork_bin_sha256": "04633e15bab3933506e128920df232b782104771293e3121040246082d1b95fc",
   "rom_count": 0,
   "instances": 3,
   "private_bitstream_unchanged": true,
-  "timing_reported_minimum_slack_ns": 0.128
+  "timing_reported_minimum_slack_ns": 0.128,
+  "roms_included": false,
+  "expansion": {
+    "owner_accepted": [
+      "Sector Zone"
+    ],
+    "instances": 4,
+    "bitstream_unchanged": true
+  }
 }

@@ -4,17 +4,17 @@
 
 <a href="https://bazset.github.io/OpenFPGA_BAZSET/"><img src="../docs/assets/bazset-logo-transparent.png" width="68" alt="BAZSET" align="middle"></a> &nbsp; <strong><a href="https://bazset.github.io/OpenFPGA_BAZSET/">OpenFPGA COLLECTION</a></strong>
 
-<a href="https://bazset.github.io/OpenFPGA_BAZSET/#asuka_and_asuka"><img src="../docs/assets/readme/asuka.jpg" alt="Asuka &amp; Asuka arcade marquee" width="800"></a>
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/#asuka_and_asuka"><img src="../docs/assets/readme/asuka.jpg" alt="Asuka Shoot ’em Up Collection marquee" width="800"></a>
 
-# Asuka & Asuka
+# Asuka Shoot 'em Up Collection
 
 **TAITO · 1988/1989 · ANALOGUE POCKET**
 
 ![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-RELEASED-22863a?style=for-the-badge)
 
-[![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Asuka_and_Asuka/Asuka_Pocket.zip) [![How to install](https://img.shields.io/badge/START_HERE-ROM_Builder_Tutorial-f5bc2b?style=for-the-badge&logo=bookstack&logoColor=0b1727)](../docs/ROM_BUILDER_GUIDE.md)
+[![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_1.0.1-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Asuka_and_Asuka/Asuka_Pocket.zip) [![How to install](https://img.shields.io/badge/START_HERE-ROM_Builder_Tutorial-f5bc2b?style=for-the-badge&logo=bookstack&logoColor=0b1727)](../docs/ROM_BUILDER_GUIDE.md)
 
-[Download Asuka & Asuka 1.0.0](Asuka_Pocket.zip) | [All BAZSET Cores](../)
+[Download Asuka Shoot 'em Up Collection 1.0.1](Asuka_Pocket.zip) | [All BAZSET Cores](../)
 
 [Controls](#play-controls) &nbsp; · &nbsp; [Setup](#pocket-setup) &nbsp; · &nbsp; [Playing tips](#play-tips) &nbsp; · &nbsp; [Hardware](#arcade-board) &nbsp; · &nbsp; [Gallery](#arcade-gallery)
 
@@ -22,11 +22,14 @@
 
 ---
 
+## December 13, 2026 – compatibility expansion
+**Asuka Shoot 'em Up Collection** replaces the single-title release in place. Three tested titles: Asuka & Asuka (asuka.zip), Earth Joker (earthjkr.zip) and Galmedes (galmedes.zip). Select in the included graphical builder and then select the built ROM in the existing core. Maze of Flott is separate. No ROMs included; no FPGA rebuild.
+
 ## Game information
 
 [Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#asuka_and_asuka) · [Compatibility](../docs/COMPATIBILITY.md)
 
-**Released · 1.0.0 (P011) · Vertical**
+**Released · 1.0.1 (P011) · Vertical**
 
 Owner-tested; multiplayer not independently verified.
 
@@ -34,15 +37,15 @@ Owner-tested; multiplayer not independently verified.
 
 Try a bomb-free opening wave. Pick a gap between the first shots and make the smallest move that gets you through.
 
-## Welcome to Asuka & Asuka!
+## Welcome to Asuka Shoot ’em Up Collection!
 
 Pilot a time-travelling fighter through historic battlefields in Taito's vertical shooter. Fight enemy aircraft and unusual bosses as you travel across different periods of Earth's history.
 
-| Pocket guide | Vertical shooter · 1.0.0 (P011) |
+| Pocket guide | Vertical shooter · 1.0.1 (P011) |
 | :--- | :--- |
 | Original display | Vertical |
 | Multiplayer | Owner-tested. Multiplayer not independently verified |
-| ROM input | `asuka.zip` (World) |
+| ROM input | asuka.zip, earthjkr.zip, galmedes.zip |
 
 [Compatibility dashboard](../docs/COMPATIBILITY.md) · [What’s new](../docs/WHATS_NEW.md) · [Report a core issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
@@ -116,7 +119,7 @@ Keep moving to avoid enemy fire and watch the attack patterns of each boss. Lear
 
 Vertical display; owner-tested on Pocket. Multiplayer and Dock have not been independently qualified.
 
-## Release 1.0.0 (P011)
+## Release 1.0.1 (P011)
 
 The first public release uses the exact P011 bitstream confirmed working on Analogue Pocket by BAZSET. The source snapshot and builder are included in this repository.
 
@@ -167,3 +170,7 @@ Follow my arcade builds on [Patreon](https://www.patreon.com/c/bazset) for Quips
 **Happy Gaming!**
 
 </div>
+
+### Existing installations
+
+Extract the updated ZIP over your existing SD card. Core ID `bazset.Asuka`, platform `asuka`, and ZIP URL are unchanged. Choose the desired ROM in the updated builder. No second core is created.

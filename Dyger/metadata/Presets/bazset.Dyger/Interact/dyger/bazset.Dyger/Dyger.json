@@ -1,0 +1,215 @@
+{
+  "interact": {
+    "magic": "APF_VER_1",
+    "variables": [
+      {
+        "name": "Invulnerability (Cheat)",
+        "id": 0,
+        "type": "check",
+        "enabled": true,
+        "persist": true,
+        "address": "0xfa000000",
+        "defaultval": 0,
+        "value": 0,
+        "value_off": 1,
+        "mask": "0xFFFFFFFE"
+      },
+      {
+        "name": "Allow Continue",
+        "id": 1,
+        "type": "check",
+        "enabled": true,
+        "persist": true,
+        "address": "0xfa000000",
+        "defaultval": 1,
+        "value": 0,
+        "value_off": 2,
+        "mask": "0xFFFFFFFD"
+      },
+      {
+        "name": "Flip Screen",
+        "id": 2,
+        "type": "check",
+        "enabled": true,
+        "persist": true,
+        "address": "0xfa000000",
+        "defaultval": 0,
+        "value": 0,
+        "value_off": 8,
+        "mask": "0xFFFFFFF7"
+      },
+      {
+        "name": "Difficulty",
+        "id": 3,
+        "type": "list",
+        "enabled": true,
+        "persist": true,
+        "address": "0xfa000000",
+        "defaultval": 1,
+        "value": 0,
+        "mask": "0xFFFFFFEF",
+        "options": [
+          {
+            "name": "Hard",
+            "value": "0x0"
+          },
+          {
+            "name": "Normal",
+            "value": "0x10"
+          }
+        ]
+      },
+      {
+        "name": "Lives",
+        "id": 4,
+        "type": "list",
+        "enabled": true,
+        "persist": true,
+        "address": "0xfa000000",
+        "defaultval": 5,
+        "value": 0,
+        "mask": "0xFFFFFF1F",
+        "options": [
+          {
+            "name": "8",
+            "value": "0x0"
+          },
+          {
+            "name": "4",
+            "value": "0x20"
+          },
+          {
+            "name": "6",
+            "value": "0x40"
+          },
+          {
+            "name": "2",
+            "value": "0x60"
+          },
+          {
+            "name": "7",
+            "value": "0x80"
+          },
+          {
+            "name": "3",
+            "value": "0xA0"
+          },
+          {
+            "name": "5",
+            "value": "0xC0"
+          },
+          {
+            "name": "1",
+            "value": "0xE0"
+          }
+        ]
+      },
+      {
+        "name": "Service Mode",
+        "id": 5,
+        "type": "check",
+        "enabled": true,
+        "persist": true,
+        "address": "0xfa000000",
+        "defaultval": 0,
+        "value": 0,
+        "value_off": 256,
+        "mask": "0xFFFFFEFF"
+      },
+      {
+        "name": "Bonus Life",
+        "id": 6,
+        "type": "list",
+        "enabled": true,
+        "persist": true,
+        "address": "0xfa000000",
+        "defaultval": 2,
+        "value": 0,
+        "mask": "0xFFFFF3FF",
+        "options": [
+          {
+            "name": "Every 200000",
+            "value": "0x0"
+          },
+          {
+            "name": "200000 only",
+            "value": "0x400"
+          },
+          {
+            "name": "Every 150000",
+            "value": "0x800"
+          },
+          {
+            "name": "150000 only",
+            "value": "0xC00"
+          }
+        ]
+      },
+      {
+        "name": "Demo Sounds",
+        "id": 7,
+        "type": "check",
+        "enabled": true,
+        "persist": true,
+        "address": "0xfa000000",
+        "defaultval": 1,
+        "value": 0,
+        "value_off": 4096,
+        "mask": "0xFFFFEFFF"
+      },
+      {
+        "name": "Coinage",
+        "id": 8,
+        "type": "list",
+        "enabled": true,
+        "persist": true,
+        "address": "0xfa000000",
+        "defaultval": 6,
+        "value": 0,
+        "mask": "0xFFFF1FFF",
+        "options": [
+          {
+            "name": "4 Coins/1 Credit",
+            "value": "0x0"
+          },
+          {
+            "name": "1 Coin/4 Credits",
+            "value": "0x2000"
+          },
+          {
+            "name": "2 Coins/1 Credit",
+            "value": "0x4000"
+          },
+          {
+            "name": "1 Coin/2 Credits",
+            "value": "0x6000"
+          },
+          {
+            "name": "3 Coins/1 Credit",
+            "value": "0x8000"
+          },
+          {
+            "name": "1 Coin/3 Credits",
+            "value": "0xA000"
+          },
+          {
+            "name": "1 Coin/1 Credit",
+            "value": "0xE000"
+          }
+        ]
+      },
+      {
+        "name": "Default",
+        "id": 1015,
+        "type": "number_u32",
+        "enabled": false,
+        "persist": false,
+        "writeonly": true,
+        "address": "0xfa000000",
+        "defaultval": 12446719,
+        "value": 0
+      }
+    ],
+    "messages": []
+  }
+}

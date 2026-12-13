@@ -9,9 +9,9 @@
 
 **SUN ELECTRONICS &middot; 1983-1985 &middot; ANALOGUE POCKET**
 
-![Core](https://img.shields.io/badge/CORE-1.0.0-8b5cf6?style=for-the-badge) ![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![Release](https://img.shields.io/badge/POCKET-Download_available-2ea44f?style=for-the-badge)
+![Core](https://img.shields.io/badge/CORE-1.0.1-8b5cf6?style=for-the-badge) ![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![Release](https://img.shields.io/badge/POCKET-Download_available-2ea44f?style=for-the-badge)
 
-[![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_Core_1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sunsoft_Arcade_Collection/SunsoftArcadeCollection_Pocket.zip)
+[![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_Core_1.0.1-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sunsoft_Arcade_Collection/SunsoftArcadeCollection_Pocket.zip)
 
 [![ROM Builder EXE](https://img.shields.io/badge/DOWNLOAD-Windows_ROM_Builder_EXE-238636?style=for-the-badge&logo=windows)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sunsoft_Arcade_Collection/BAZSET_IkkiSunsoft_ROM_Builder.exe)
 
@@ -25,13 +25,16 @@
 
 ---
 
+## December 13, 2026 – compatibility expansion
+Seven selectable games: Ikki, Markham, Strength & Skill, BanBam, Farmers Rebellion (farmer.zip), The Guiness (guiness.zip), Pettan Pyuu (pettanp.zip). Owner reported all additional games worked. Pettan Pyuu protection is provisional HLE; incomplete original MCU dump. One updated native Windows graphical builder.
+
 ## At a glance
 
 [Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#sunsoft_arcade_collection) · [Compatibility](../docs/COMPATIBILITY.md)
 
-**Released · 1.0.0 (P004) · Horizontal 240 x 224**
+**Released · 1.0.1 (P004) · Horizontal 240 x 224**
 
-Owner-tested; four titles; Dock/multiplayer not independently verified.
+Owner-tested; seven titles; Dock/multiplayer not independently verified.
 
 **One-credit challenge**
 
@@ -39,7 +42,7 @@ In Markham, alternate between ground and air targets for a full wave. Switch to 
 
 ## Welcome to Sunsoft Arcade Collection!
 
-Four early Sun Electronics arcade titles, selectable in one Pocket Arcade Multi core. BAZSET adapted Meathax's authorized MiSTer Ikki core and independently implemented the additional board functions for Markham, Strength & Skill and BanBam. P004 was tested on real Pocket hardware by BAZSET and reported working.
+Seven early Sun Electronics arcade titles, selectable in one Pocket Arcade Multi core. BAZSET adapted Meathax's authorized MiSTer Ikki core and independently implemented the additional board functions for Markham, Strength & Skill and BanBam. P004 was tested on real Pocket hardware by BAZSET and reported working.
 
 ## Supported games
 
@@ -49,6 +52,9 @@ Four early Sun Electronics arcade titles, selectable in one Pocket Arcade Multi 
 | Markham | markham.zip | 1983 | Horizontal |
 | Strength & Skill | strnskil.zip | 1984 | Horizontal |
 | BanBam | banbam.zip | 1984 | Horizontal |
+| Farmers Rebellion | farmer.zip | — | Horizontal |
+| The Guiness | guiness.zip | — | Horizontal |
+| Pettan Pyuu | pettanp.zip | — | Horizontal |
 
 [Compatibility dashboard](../docs/COMPATIBILITY.md) &middot; [What's new](../docs/WHATS_NEW.md) &middot; [Report a core issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
@@ -65,7 +71,7 @@ FPGA simulation captures using original arcade data, not photographs of Pocket h
 
 ## Did you know?
 
-- These four titles share related early Sun Electronics arcade architecture.
+- These seven titles share related early Sun Electronics arcade architecture.
 - Ikki dates to 1985; Markham dates to 1983.
 - All four are selectable without separate core installations.
 
@@ -96,13 +102,13 @@ Sources: [MAME Markham-family driver](https://github.com/mamedev/mame/blob/mame0
 
 | | Details |
 | --- | --- |
-| Arcade games | 4 games |
+| Arcade games | 7 games |
 | Arcade years | 1983–1985 |
 | Arcade company | Sun Electronics |
 | Genres | Action, shooting and sports |
 | Pocket port | BAZSET for Analogue Pocket |
 | Pocket category | Arcade Multi |
-| Release | 1.0.0 (P004) |
+| Release | 1.0.1 (P004) |
 | Status | Owner-tested working |
 
 <a name="play-controls"></a>
@@ -138,7 +144,7 @@ Dock and multiplayer have not been separately qualified.
 2. Copy Cores, Platforms and Assets to the Pocket SD root.
 3. Run the included [native Windows BAZSET GUI ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sunsoft_Arcade_Collection/BAZSET_IkkiSunsoft_ROM_Builder.exe), select your own lawful MAME archives and the SD root.
 4. The builder creates `Assets/ikkisunsoft/common/<set>.rom` (176,648 bytes each).
-5. Launch Arcade Multi > Sunsoft Arcade Collection and choose one of the four games.
+5. Launch Arcade Multi > Sunsoft Arcade Collection and choose one of the seven games.
 
 No game ROMs included. [Beginner ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md).
 

@@ -3,7 +3,7 @@
     "magic": "APF_VER_1",
     "data_slots": [
       {
-        "name": "Asuka & Asuka ROM image",
+        "name": "Game ROM image",
         "id": 0,
         "required": true,
         "parameters": 8,

@@ -1,10 +1,2 @@
-SUNSOFT ARCADE COLLECTION - 1.0.0 (P004)
-Owner-tested working on Analogue Pocket; unchanged P004 FPGA bitstream.
-1. Copy Assets, Cores and Platforms to your SD card root.
-2. Run the included BAZSET Windows GUI ROM Builder. Choose your own MAME archives (ikki.zip, markham.zip, strnskil.zip, banbam.zip) and SD root.
-3. Launch Arcade Multi > Sunsoft Arcade Collection; select a title.
-Select coin, Start 1P, L 2P, A/B actions as applicable, R mappable pause, X service.
-No copyrighted game ROMs are included.
-BanBam uses the MAME-compatible high-level protection interface rather than execution of the original MCU firmware. Dock/multiplayer not separately qualified.
-Source and licences: https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Sunsoft_Arcade_Collection
-Happy Gaming!
+Sunsoft Arcade Collection 1.0.1
+Install over existing SD card. Build any of seven menu titles with included Windows GUI: Ikki, Markham, Strength & Skill, BanBam, Farmers Rebellion, The Guiness, Pettan Pyuu. Pettan Pyuu protection HLE provisional. No game ROMs included.

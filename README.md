@@ -47,13 +47,13 @@ Pick a marquee to see the game’s history, screenshots, tips and controls. The 
 <table>
 <tr>
 <td align="center" valign="top" width="50%">
-<a href="Asuka_and_Asuka/"><img src="docs/assets/readme/asuka.jpg" alt="Asuka &amp; Asuka arcade marquee" width="480"></a><br>
-<h3><a href="Asuka_and_Asuka/">Asuka &amp; Asuka</a></h3>
+<a href="Asuka_and_Asuka/"><img src="docs/assets/readme/asuka.jpg" alt="Asuka Shoot &apos;em Up Collection marquee" width="480"></a><br>
+<h3><a href="Asuka_and_Asuka/">Asuka Shoot ’em Up Collection</a></h3>
 <strong>Taito · 1988/1989</strong><br>
 <em>Scrolling shooter · Vertical</em><br><br>
 Pilot a time-travelling fighter through historic battlefields in Taito's vertical shooter.<br><br>
 <img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"><br><br>
-<a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Asuka_and_Asuka/Asuka_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-395f9f?style=flat-square" alt="Download Asuka core"></a><br><br>
+<a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Asuka_and_Asuka/Asuka_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.1-395f9f?style=flat-square" alt="Download Asuka core"></a><br><br>
 <a href="Asuka_and_Asuka/#pocket-setup">Setup</a> · <a href="Asuka_and_Asuka/#play-controls">Controls</a> · <a href="https://images.launchbox-app.com/de7b0a91-8dc4-4eb3-be92-0457bb151836.jpg">Original art</a>
 </td>
 <td align="center" valign="top" width="50%">
@@ -128,6 +128,8 @@ Rescue stolen hearts in a charming maze adventure.<br><br>
 Dig for gems and outsmart falling boulders. Owner-tested on Pocket.<br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Diamond_Run/Diamond_Run_Pocket.zip">Download 1.0.0</a> &middot; <a href="Diamond_Run/README.md">Game guide</a></td>
 <td align="center" valign="top" width="50%"><a href="Dooyong_Arcade/"><img src="docs/assets/arcade/dooyong-bazset.webp" alt="Dooyong Arcade original fighter jet marquee" width="480"></a><br><h3><a href="Dooyong_Arcade/">Dooyong Arcade</a></h3><strong>Dooyong &middot; 1990-1996</strong><br><em>10 game families &middot; 25 variants &middot; Horizontal and vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Dooyong_Arcade/Dooyong_Arcade_Pocket.zip">Download 1.0.0</a> &middot; <a href="Dooyong_Arcade/README.md">Game guide</a></td>
 </tr>
+<tr><td align="center" valign="top" width="50%"><a href="Dyger/"><img src="docs/assets/readme/dyger.jpg" alt="Dyger arcade marquee" width="480"></a><br><h3><a href="Dyger/">Dyger</a></h3><strong>Philko · 1989</strong><br><em>Vertical shooter</em><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Dyger/Dyger_Pocket.zip">Download 1.0.0</a> · <a href="Dyger/README.md">Game guide</a></td><td></td></tr>
+
 <tr>
 <td align="center" valign="top" width="50%">
 <a href="Gorf/"><img src="docs/assets/readme/gorf.jpg" alt="Gorf arcade marquee" width="480"></a><br>
@@ -215,7 +217,7 @@ Wonder Boy, Monster Land, Flicky, Choplifter and more in one Arcade Multi core (
 </tr>
 <tr>
 <td align="center" valign="top" width="50%"><a href="Sega_System_E/"><img src="docs/assets/arcade/segasysteme-opa.png" alt="Sega System E Arcade Multi — Opa-Opa over the hills" width="480"></a><br><h3><a href="Sega_System_E/">Sega System E Arcade Multi</a></h3><strong>Sega &middot; 1985-1988</strong><br><em>8-game Arcade Multi &middot; Horizontal and vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_E/Sega_System_E_Pocket.zip">Download 1.0.0</a> &middot; <a href="Sega_System_E/README.md">Game guide</a></td>
-<td align="center" valign="top" width="50%"><a href="Seicross/"><img src="docs/assets/marquees/seicross-color.webp" alt="Seicross arcade artwork" width="480"></a><br><h3><a href="Seicross/">Seicross Arcade Multi</a></h3><strong>Nichibutsu / Alice &middot; 1981-1984</strong><br><em>3-game Arcade Multi &middot; Horizontal and vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seicross/Seicross_Pocket.zip">Download 1.0.0</a> &middot; <a href="Seicross/README.md">Game guide</a></td>
+<td align="center" valign="top" width="50%"><a href="Seicross/"><img src="docs/assets/marquees/seicross-color.webp" alt="Seicross arcade artwork" width="480"></a><br><h3><a href="Seicross/">Seicross Arcade Multi</a></h3><strong>Nichibutsu / Alice &middot; 1981-1984</strong><br><em>4 selectable entries &middot; Horizontal and vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seicross/Seicross_Pocket.zip">Download 1.0.1</a> &middot; <a href="Seicross/README.md">Game guide</a></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="50%">
@@ -228,7 +230,7 @@ Puzzle-platform action with Dana's block magic. Owner-tested; timing qualificati
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Solomons_Key/SolomonsKey_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-395f9f?style=flat-square" alt="Download Solomon's Key core"></a><br><strong>Working P002</strong><br><br>
 <a href="Solomons_Key/#pocket-setup">Setup</a> · <a href="Solomons_Key/#play-controls">Controls</a> · <a href="https://images.launchbox-app.com/b077492e-6f15-49bc-aea1-dfd18ef50840.jpg">Original art</a>
 </td>
-<td align="center" valign="top" width="50%"><a href="Sunsoft_Arcade_Collection/"><img src="docs/assets/arcade/sunsoft-markham.png" alt="Sunsoft Arcade Collection — Markham aircraft" width="480"></a><br><h3><a href="Sunsoft_Arcade_Collection/">Sunsoft Arcade Collection</a></h3><strong>Sun Electronics &middot; 1983-1985</strong><br><em>4-game Arcade Multi &middot; Horizontal</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sunsoft_Arcade_Collection/SunsoftArcadeCollection_Pocket.zip">Download 1.0.0</a> &middot; <a href="Sunsoft_Arcade_Collection/README.md">Game guide</a></td>
+<td align="center" valign="top" width="50%"><a href="Sunsoft_Arcade_Collection/"><img src="docs/assets/arcade/sunsoft-markham.png" alt="Sunsoft Arcade Collection — Markham aircraft" width="480"></a><br><h3><a href="Sunsoft_Arcade_Collection/">Sunsoft Arcade Collection</a></h3><strong>Sun Electronics &middot; 1983-1985</strong><br><em>7-game Arcade Multi &middot; Horizontal</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sunsoft_Arcade_Collection/SunsoftArcadeCollection_Pocket.zip">Download 1.0.1</a> &middot; <a href="Sunsoft_Arcade_Collection/README.md">Game guide</a></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="50%"><a href="Taito_F2/"><img src="docs/assets/arcade/taito-f2/marquee-20261212.webp" alt="Taito F2 Arcade Collection marquee" width="480"></a><br><h3><a href="Taito_F2/">Taito F2 Arcade Collection</a></h3><strong>Taito · 1988–1993</strong><br><em>26 selectable sets · Horizontal and vertical</em><br><br>Don Doko Don, Liquid Kids, Metal Black, Growl, Final Blow and more. Owner-tested P101; Final Blow sprite repair and timing passed.<br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip">Download 1.0.0</a> · <a href="Taito_F2/#game-and-mame-rom-catalogue">All games &amp; ROM names</a></td>

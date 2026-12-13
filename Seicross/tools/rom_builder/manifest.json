@@ -1,7 +1,7 @@
 {
   "game": "Seicross Arcade Multi",
   "publisher": "Nichibutsu / Alice, 1981-1984",
-  "core_version": "P001",
+  "core_version": "1.0.1 (P001)",
   "mame_version": "0.289",
   "asset_directory": "Assets/seicross/bazset.Seicross/roms",
   "variants": [
@@ -34,6 +34,17 @@
       "recipe": "<rom index=\"0\" zip=\"radrad.zip\" md5=\"61cd883a76ad65993856e411f0a30021\" address=\"0x30000000\">\n        \n        <part>\n            05 00 00 00 </part>\n        \n        <part name=\"1.3a\" crc=\"b1e958ca\" />\n        <part name=\"2.3b\" crc=\"30ba76b3\" />\n        <part name=\"3.3c\" crc=\"1c9f397b\" />\n        <part name=\"4.3d\" crc=\"453966a3\" />\n        <part name=\"5.3e\" crc=\"c337c4bd\" />\n        <part name=\"6.3f\" crc=\"06e15b59\" />\n        <part name=\"7.3g\" crc=\"02b1f9c9\" />\n        <part name=\"8.3h\" crc=\"911c90e8\" />\n        \n        \n        <part name=\"11.l7\" crc=\"4ace7afb\" />\n        <part name=\"12.n7\" crc=\"b19b8473\" />\n        <part name=\"9.j7\" crc=\"229939a3\" />\n        <part name=\"10.j7\" crc=\"79237913\" />\n        \n        \n        <part name=\"clr.9c\" crc=\"c9d88422\" />\n        <part name=\"clr.9b\" crc=\"ee81af16\" />\n        \n    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part></rom>\n    ",
       "size": 47428,
       "sha256": "5b9aa4f1a12e79d5b135a1b090c7e528e3461fb0d463c38ec2f5c7cdf71a014a"
+    },
+    {
+      "title": "Sector Zone",
+      "output": "sectrzon.rom",
+      "archives": [
+        "sectrzon.zip",
+        "seicross.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"seicross.zip\" md5=\"419bc6ae03bfc585e40e57933e4ac0d2\" address=\"0x30000000\">\n        \n        <part>\n            01 00 00 00 </part>\n        \n        <part name=\"crc_f6c3aeca\" crc=\"f6c3aeca\" />\n        <part name=\"crc_f167f10e\" crc=\"f167f10e\" />\n        <part name=\"crc_ceb3c8f4\" crc=\"ceb3c8f4\" />\n        <part name=\"crc_3112af59\" crc=\"3112af59\" />\n        <part name=\"crc_b494a993\" crc=\"b494a993\" />\n        <part name=\"crc_09d5b9da\" crc=\"09d5b9da\" />\n        <part name=\"crc_13052b03\" crc=\"13052b03\" />\n        <part name=\"crc_019f9651\" crc=\"019f9651\" />\n        \n        \n        <part name=\"crc_fbd9b91d\" crc=\"fbd9b91d\" />\n        <part name=\"crc_2bdef9ad\" crc=\"2bdef9ad\" />\n        <part name=\"crc_4819f0cd\" crc=\"4819f0cd\" />\n        <part name=\"crc_4c268778\" crc=\"4c268778\" />\n        \n        \n        <part name=\"crc_4d218a3c\" crc=\"4d218a3c\" />\n        <part name=\"crc_c550531c\" crc=\"c550531c\" />\n        \n    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part></rom>",
+      "size": 47428,
+      "sha256": "1d5a5c638e47988250aa0068794ec01fd0ffbd9c854b0ac7d5ac6a8655fbef5a"
     }
   ]
 }

@@ -1,16 +1,25 @@
 {
-  "zip_sha256": "d4077dd3479f7059cdf8bbce95a9dd8f91bbaff53ab8a9af7956c49e20b8e33b",
+  "zip_sha256": "85da86185e1ee85cd878b023df781d928f128470785d7d4660111f507ea47910",
   "tested_bitstream_sha256": "4ed861193f175dd62ca64ea451519ddd74cc1dec18d5fc868eea75eb37f9a1f8",
   "source_lock_sha256": "ff0b4b83d3528b1d9baad15a88cb668195f43d33927e724d6006e018833715e6",
-  "rom_builder_sha256": "17acf303ac1bf8d80b50c943b96811ed98d322b769858ba972055ad614b85962",
+  "rom_builder_sha256": "86863d63e588a8d7144ddcaa026b11aebfc1be9261169ccf2e9fcdd2fa7a586f",
   "owner_tested": "P011 owner confirmed works; FPGA bytes unchanged",
   "game_rom_included": false,
   "artwork_update": {
-    "previous_zip_sha256": "23301b373e5f4f5631ce82d7295f4fd5c8669c3431330b2167557e55b54a9590",
     "platform_image": "Platforms/_images/asuka.bin",
-    "platform_image_sha256": "c753c7addadf909f6808351061e5caec3cba314a7ba1e40b4021ae1dab78ab7a",
-    "non_art_payloads_byte_identical": true,
-    "prior_hardware_and_timing_results_unchanged": true,
-    "qualification_note": "Existing validator and hardware results refer to the original release; this artwork-only update passed ZIP CRC, image round-trip and exact non-art payload comparison."
+    "platform_image_sha256": "4516069232b403a42c1ad5a362e1fb3cff97298329ed62dc5821ced76d1ba7d8",
+    "owner_approved": true,
+    "original_core_id_preserved": true
+  },
+  "zip_bytes": 1088243,
+  "version": "1.0.1",
+  "roms_included": false,
+  "expansion": {
+    "owner_confirmed": [
+      "Asuka & Asuka",
+      "Earth Joker",
+      "Galmedes"
+    ],
+    "bitstream_unchanged": true
   }
 }

@@ -9,9 +9,9 @@
 
 **NICHIBUTSU / ALICE &middot; 1981-1984 &middot; ANALOGUE POCKET**
 
-![Core](https://img.shields.io/badge/CORE-1.0.0-8b5cf6?style=for-the-badge) ![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![Release](https://img.shields.io/badge/POCKET-Download_available-2ea44f?style=for-the-badge)
+![Core](https://img.shields.io/badge/CORE-1.0.1-8b5cf6?style=for-the-badge) ![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![Release](https://img.shields.io/badge/POCKET-Download_available-2ea44f?style=for-the-badge)
 
-[![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_Core_1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seicross/Seicross_Pocket.zip)
+[![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_Core_1.0.1-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seicross/Seicross_Pocket.zip)
 
 [![ROM Builder EXE](https://img.shields.io/badge/DOWNLOAD-Windows_ROM_Builder_EXE-238636?style=for-the-badge&logo=windows)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seicross/BAZSET_Seicross_ROM_Builder.exe)
 
@@ -25,11 +25,14 @@
 
 ---
 
+## December 13, 2026 – compatibility expansion
+Four menu entries: Seicross, Sector Zone (alternate title of Seicross; owner accepted), Frisky Tom, Radical Radial. Updated graphical builder supports sectrzon.zip or merged seicross.zip. The other untested variants are not yet published.
+
 ## At a glance
 
 [Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#seicross) · [Compatibility](../docs/COMPATIBILITY.md)
 
-**Released · 1.0.0 (P001) · Horizontal and vertical**
+**Released · 1.0.1 (P001) · Horizontal and vertical**
 
 Owner-tested; multiplayer and Dock not independently verified.
 
@@ -46,6 +49,7 @@ Three early arcade games on one Pocket core: ride a futuristic bike in Seicross,
 | Game | MAME input | Year | Original display |
 | --- | --- | --- | --- |
 | Seicross (set 1) | seicross.zip | 1984 | Vertical |
+| Sector Zone (alternate title) | sectrzon.zip | 1984 | Vertical |
 | Frisky Tom (set 1) | friskyt.zip | 1981 | Horizontal |
 | Radical Radial (US) | radrad.zip | 1982 | Horizontal |
 
@@ -92,13 +96,13 @@ Seicross: steer around obstacles, collect energy and use fire against enemies. F
 
 | | Details |
 | --- | --- |
-| Arcade games | 3 games |
+| Arcade games | 3 games, 4 menu entries |
 | Arcade years | 1981–1984 |
 | Arcade company | Nichibutsu / Alice |
 | Genres | Racing, shooting and pipe repair |
 | Pocket port | BAZSET for Analogue Pocket |
 | Pocket category | Arcade Multi |
-| Release | 1.0.0 (B01 / P001) |
+| Release | 1.0.1 (B01 / P001) |
 | Status | Owner-tested working |
 
 <a name="play-controls"></a>

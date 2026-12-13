@@ -1,11 +1,2 @@
-BAZSET Seicross Arcade Multi - 1.0.0 (B01 / tested P001)
-Copy Cores, Platforms and Assets to the Pocket SD root.
-Run BAZSET_Seicross_ROM_Builder.exe on Windows. Select your own lawful MAME archives and SD root.
-Select Seicross (seicross.zip), Frisky Tom (friskyt.zip), or Radical Radial (radrad.zip).
-Output: Assets/seicross/bazset.Seicross/roms/<set>.rom (47428 bytes each).
-Launch Arcade Multi > Seicross, then choose a game.
-D-pad movement, A fire/shoot, B jump (Radical Radial), Select coin, Start 1P, L 2P start, R pause, X service.
-Frisky Tom uses directions only; allow the original cold-start self-test to finish.
-No original game ROMs included. Dock, multiplayer, save states and score persistence not independently qualified.
-https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Seicross
-Happy Gaming!
+Seicross 1.0.1
+Install over existing SD card. Use Windows GUI to build Seicross, Sector Zone (alternate title), Frisky Tom and Radical Radial. No game ROMs included.

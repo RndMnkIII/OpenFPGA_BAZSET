@@ -1,7 +1,7 @@
 {
   "game": "Sunsoft Arcade Collection",
   "publisher": "Sun Electronics, 1983-1985",
-  "core_version": "1.0.0 (P004)",
+  "core_version": "1.0.1 (P004)",
   "mame_version": "0.289",
   "asset_directory": "Assets/ikkisunsoft/common",
   "variants": [
@@ -56,6 +56,48 @@
       "header": "03027000",
       "payload_md5": "5a6a29b01308dea9f6a82eb1a6111b94",
       "native_size": 176640
+    },
+    {
+      "title": "Farmers Rebellion",
+      "output": "farmer.rom",
+      "archives": [
+        "farmer.zip",
+        "ikki.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"ikki.zip\" md5=\"none\"><part name=\"crc_2c0bd392\" crc=\"2c0bd392\" offset=\"0x0\" length=\"0x2000\" /><part name=\"crc_b86efe02\" crc=\"b86efe02\" offset=\"0x0\" length=\"0x2000\" /><part name=\"crc_fd686ff4\" crc=\"fd686ff4\" offset=\"0x0\" length=\"0x2000\" /><part name=\"crc_1415355d\" crc=\"1415355d\" offset=\"0x0\" length=\"0x2000\" /><part name=\"crc_2c0bd392\" crc=\"2c0bd392\" offset=\"0x2000\" length=\"0x2000\" /><part name=\"tvg17_5\" crc=\"22bdb40e\" offset=\"0x0\" length=\"0x2000\" /><part repeat=\"0x4000\">00</part><part name=\"tvg17_8\" crc=\"45c9087a\" offset=\"0x0\" length=\"0x4000\" /><part name=\"tvg17_7\" crc=\"0e9efeba\" offset=\"0x0\" length=\"0x4000\" /><part name=\"tvg17_6\" crc=\"dc8aa269\" offset=\"0x0\" length=\"0x4000\" /><part name=\"tvg17_11\" crc=\"35012775\" offset=\"0x0\" length=\"0x4000\" /><part name=\"tvg17_10\" crc=\"2e510b4e\" offset=\"0x0\" length=\"0x4000\" /><part name=\"tvg17_9\" crc=\"c594f3c5\" offset=\"0x0\" length=\"0x4000\" /><part name=\"prom17_3\" crc=\"dbcd3bec\" offset=\"0x0\" length=\"0x100\" /><part name=\"prom17_4\" crc=\"9eb7b6cf\" offset=\"0x0\" length=\"0x100\" /><part name=\"prom17_5\" crc=\"9b30a7f3\" offset=\"0x0\" length=\"0x100\" /><part name=\"prom17_6\" crc=\"962e619d\" offset=\"0x0\" length=\"0x200\" /><part name=\"prom17_7\" crc=\"b1f5148c\" offset=\"0x0\" length=\"0x200\" /><part repeat=\"0x100\">00</part><part name=\"prom17_1\" crc=\"ca0af30c\" offset=\"0x0\" length=\"0x100\" /><part name=\"prom17_2\" crc=\"f3c55174\" offset=\"0x0\" length=\"0x100\" /><part repeat=\"0x2800\">00</part></rom>",
+      "size": 176648,
+      "sha256": "396dd8b3c20852b2a59825cdc8bb7cd2c036855f5dee47d3a3bfe56642ca27df",
+      "header": "00000000",
+      "native_size": 176640,
+      "payload_md5": "08539075ad475510bd3a16f99e310897"
+    },
+    {
+      "title": "The Guiness",
+      "output": "guiness.rom",
+      "archives": [
+        "guiness.zip",
+        "strnskil.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"strnskil.zip\" md5=\"none\"><part name=\"crc_3a605ad8\" crc=\"3a605ad8\" offset=\"0x0\" length=\"0x2000\" /><part name=\"tvg4.8\" crc=\"c58315b5\" offset=\"0x0\" length=\"0x2000\" /><part name=\"tvg5.9\" crc=\"29e7ded5\" offset=\"0x0\" length=\"0x2000\" /><part name=\"tvg6.10\" crc=\"8b126a4b\" offset=\"0x0\" length=\"0x2000\" /><part name=\"crc_3a605ad8\" crc=\"3a605ad8\" offset=\"0x2000\" length=\"0x2000\" /><part name=\"tvg1.2\" crc=\"b586b753\" offset=\"0x0\" length=\"0x2000\" /><part name=\"tvg2.3\" crc=\"8bd71bb6\" offset=\"0x0\" length=\"0x2000\" /><part repeat=\"0x2000\">00</part><part name=\"tvg7.90\" crc=\"ee3bd593\" offset=\"0x0\" length=\"0x2000\" /><part name=\"tvg8.92\" crc=\"1b265360\" offset=\"0x0\" length=\"0x2000\" /><part name=\"tvg9.94\" crc=\"776c7ca6\" offset=\"0x0\" length=\"0x2000\" /><part repeat=\"0x6000\">00</part><part name=\"crc_a82c923d\" crc=\"a82c923d\" offset=\"0x0\" length=\"0x2000\" /><part name=\"crc_d432c96f\" crc=\"d432c96f\" offset=\"0x0\" length=\"0x2000\" /><part name=\"crc_a53959d6\" crc=\"a53959d6\" offset=\"0x0\" length=\"0x2000\" /><part repeat=\"0x6000\">00</part><part name=\"15-3.prm\" crc=\"dbcd3bec\" offset=\"0x0\" length=\"0x100\" /><part name=\"15-4.prm\" crc=\"9eb7b6cf\" offset=\"0x0\" length=\"0x100\" /><part name=\"15-5.prm\" crc=\"9b30a7f3\" offset=\"0x0\" length=\"0x100\" /><part name=\"15-1.prm\" crc=\"d4f5b3d7\" offset=\"0x0\" length=\"0x200\" /><part name=\"15-2.prm\" crc=\"cdffede9\" offset=\"0x0\" length=\"0x200\" /><part repeat=\"0x100\">00</part><part name=\"15-6.prm\" crc=\"ec4faf5b\" offset=\"0x0\" length=\"0x100\" /><part repeat=\"0x2900\">00</part></rom>",
+      "size": 176648,
+      "sha256": "36697e17d44e0d3a778fce72a2e793064ae1844cca96b76d6ac24c2951965099",
+      "header": "02000000",
+      "native_size": 176640,
+      "payload_md5": "94b3fd16cc0d4f5a83a68bc92d339a81"
+    },
+    {
+      "title": "Pettan Pyuu",
+      "output": "pettanp.rom",
+      "archives": [
+        "pettanp.zip",
+        "banbam.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"banbam.zip\" md5=\"none\"><part name=\"crc_4cbbbd01\" crc=\"4cbbbd01\" offset=\"0x0\" length=\"0x2000\" /><part name=\"crc_aaa0420f\" crc=\"aaa0420f\" offset=\"0x0\" length=\"0x2000\" /><part name=\"crc_43306369\" crc=\"43306369\" offset=\"0x0\" length=\"0x2000\" /><part name=\"crc_da9c635f\" crc=\"da9c635f\" offset=\"0x0\" length=\"0x2000\" /><part name=\"crc_4cbbbd01\" crc=\"4cbbbd01\" offset=\"0x2000\" length=\"0x2000\" /><part name=\"ban-rom1.ic2\" crc=\"e36009f6\" offset=\"0x0\" length=\"0x2000\" /><part repeat=\"0x4000\">00</part><part name=\"crc_6905d9d5\" crc=\"6905d9d5\" offset=\"0x0\" length=\"0x2000\" /><part name=\"crc_40d02bfd\" crc=\"40d02bfd\" offset=\"0x0\" length=\"0x2000\" /><part name=\"crc_b18a2244\" crc=\"b18a2244\" offset=\"0x0\" length=\"0x2000\" /><part repeat=\"0x6000\">00</part><part name=\"crc_327b7a29\" crc=\"327b7a29\" offset=\"0x0\" length=\"0x2000\" /><part name=\"crc_624ac061\" crc=\"624ac061\" offset=\"0x0\" length=\"0x2000\" /><part name=\"crc_c477e74c\" crc=\"c477e74c\" offset=\"0x0\" length=\"0x2000\" /><part repeat=\"0x6000\">00</part><part name=\"16-3.66\" crc=\"dbcd3bec\" offset=\"0x0\" length=\"0x100\" /><part name=\"16-4.67\" crc=\"9eb7b6cf\" offset=\"0x0\" length=\"0x100\" /><part name=\"16-5.68\" crc=\"9b30a7f3\" offset=\"0x0\" length=\"0x100\" /><part name=\"16-1.148\" crc=\"777e2770\" offset=\"0x0\" length=\"0x200\" /><part name=\"16-2.97\" crc=\"7f95d4b2\" offset=\"0x0\" length=\"0x200\" /><part repeat=\"0x100\">00</part><part name=\"16-6.59\" crc=\"ec4faf5b\" offset=\"0x0\" length=\"0x100\" /><part repeat=\"0x100\">00</part><part name=\"crc_3abc6ba8\" crc=\"3abc6ba8\" offset=\"0x0\" length=\"0x1000\" /><part repeat=\"0x1000\">00</part><part name=\"sun-8212.ic3\" crc=\"8869611e\" offset=\"0x0\" length=\"0x800\" /></rom>",
+      "size": 176648,
+      "sha256": "a6bf9c67bb80dc6570d8763c83e209d02a938be3b51d901c66c6d986d153b67f",
+      "header": "03027000",
+      "native_size": 176640,
+      "payload_md5": "9ac8a4a9210214b4d373671834a2ac3a"
     }
   ]
 }

@@ -5,12 +5,12 @@
       "platform_ids": [
         "asuka"
       ],
-      "shortname": "Asuka",
-      "description": "Asuka & Asuka",
+      "shortname": "Asuka Shooters",
+      "description": "Asuka Shoot 'em Up Collection",
       "author": "bazset",
       "url": "https://github.com/bazset/OpenFPGA_BAZSET",
-      "version": "1.0.0",
-      "date_release": "2026-12-11"
+      "version": "1.0.1",
+      "date_release": "2026-12-13"
     },
     "framework": {
       "target_product": "Analogue Pocket",
@@ -27,7 +27,7 @@
     },
     "cores": [
       {
-        "name": "Asuka & Asuka",
+        "name": "Asuka Shoot 'em Up Collection",
         "id": 0,
         "filename": "bitstream.rbf_r"
       }

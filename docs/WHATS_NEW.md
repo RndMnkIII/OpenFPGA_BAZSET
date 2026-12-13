@@ -3,6 +3,15 @@
 
 # What's new
 
+## December 13, 2026 - confirmed expansions
+
+- Asuka Shoot ’em Up Collection 1.0.1 replaces Asuka & Asuka in place: Asuka & Asuka, Earth Joker, Galmedes. Same core ID and ZIP URL; new owner-approved marquee.
+- Sunsoft Arcade Collection 1.0.1 supports seven titles, adding Farmers Rebellion, The Guiness and Pettan Pyuu (provisional protection HLE).
+- Seicross 1.0.1 adds Sector Zone, an alternate title.
+- Dyger 1.0.0 is a standalone vertical shooter; owner-tested rotation 270; substitute PROMs from Turtle Ship. [Guide](../Dyger/).
+- No game ROMs included; existing FPGA images unchanged.
+
+
 ## December 13, 2026 - Seta 68K Arcade Collection (in development)
 
 - Added the 27-profile Seta X1-010 hardware family to the Pocket development lab, adapted from ppriest's GPLv3 MiSTer core. Startup-screen simulations and ROM-conversion scaffolding are progressing; P035 fits, but timing closure and physical Pocket/Dock qualification remain outstanding. No public installable package, builder or game ROMs. [Development guide](../Seta_68K/) · [Arcade website](https://bazset.github.io/OpenFPGA_BAZSET/#seta_68k).

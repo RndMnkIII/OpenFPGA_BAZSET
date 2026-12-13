@@ -1,0 +1,2 @@
+Dyger 1.0.0 - 1989 Philko - owner-tested on Analogue Pocket (ROT270).
+Extract at SD root. Run included Windows ROM Builder with your own dyger.zip and turtship.zip. Choose Dyger in the Arcade list. No ROMs included. Undumped PROMs substituted from Turtle Ship; full-game parity not claimed.
