@@ -348,7 +348,7 @@ Work-in-progress or experimental previews are clearly identified; do not treat t
 
 ## 💬 Join the community
 
-**[Watch BAZSET Sundays on Patreon](https://www.patreon.com/bazset/posts/bazset-sunday-12-178078227?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link)** — Catch up on the week’s FPGA builds, tests and arcade releases.
+**[Watch BAZSET Sundays on Patreon](https://www.patreon.com/collection/2550315?view=expanded)** — Catch up on the week’s FPGA builds, tests and arcade releases.
 
 <a href="https://discord.gg/epjZXhukK"><img src="docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="64"></a>
 

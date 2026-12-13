@@ -28,6 +28,6 @@ The collection covers Airwolf, Flashgal, Gyrodine, Legend, Repulse and S.R.D. Mi
 
 ## Follow BAZSET
 
-[Watch BAZSET Sundays on Patreon](https://www.patreon.com/bazset/posts/bazset-sunday-12-178078227?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link) · My FPGA video roundup
+[Watch BAZSET Sundays on Patreon](https://www.patreon.com/collection/2550315?view=expanded) · My FPGA video roundup
 
 [Patreon](https://www.patreon.com/c/bazset) · [X](https://x.com/bazset_) · [Slop Goblins Discord](https://discord.gg/epjZXhukK)

@@ -5,7 +5,7 @@
 
 ## December 12, 2026 - Arcade guides and BAZSET Sundays
 
-All 32 projects now have quick links and testing notes. Try a one-credit challenge on any of the 26 public releases or explore the six development and permission-pending entries. [Watch BAZSET Sundays on Patreon](https://www.patreon.com/bazset/posts/bazset-sunday-12-178078227?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link) for the week’s FPGA roundup.
+All 32 projects now have quick links and testing notes. Try a one-credit challenge on any of the 26 public releases or explore the six development and permission-pending entries. [Watch BAZSET Sundays on Patreon](https://www.patreon.com/collection/2550315?view=expanded) for the week’s FPGA roundup.
 
 ## December 12, 2026 - Dooyong Arcade
 
