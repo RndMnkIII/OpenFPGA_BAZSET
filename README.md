@@ -8,7 +8,7 @@
 
 Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee for the game's story, controls and setup guide, or [search the full collection](https://bazset.github.io/OpenFPGA_BAZSET/).
 
-![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge) ![Projects](https://img.shields.io/badge/PROJECTS-34-eab308?style=for-the-badge) ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
+![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge) ![Projects](https://img.shields.io/badge/PROJECTS-35-eab308?style=for-the-badge) ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
 
 [![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK) [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
 
@@ -32,7 +32,7 @@ Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee f
 
 [Compatibility dashboard](docs/COMPATIBILITY.md) · [What's new](docs/WHATS_NEW.md) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
-**26 public releases · 8 development / experimental projects · 34 total**
+**26 public releases · 9 development / experimental projects · 35 total**
 
 [![Visit the arcade website](https://img.shields.io/badge/VISIT-BAZSET_ARCADE-f5bc2b?style=for-the-badge)](https://bazset.github.io/OpenFPGA_BAZSET/)
 
@@ -349,6 +349,19 @@ Rescue hostages in an alien-infested spaceship.<br><br>
 <a href="Space_Gun/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a><br><br>
 <a href="Space_Gun/#pocket-setup">Availability</a> · <a href="Space_Gun/#play-controls">Controls</a> · <a href="https://images.launchbox-app.com/984d1ef8-ddde-4c67-b68f-de5c6bbed335.jpg">Original art</a>
 </td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%">
+<a href="UPL_Arcade_Collection/"><img src="docs/assets/arcade/upl-arcade-collection.svg" alt="UPL Arcade Collection marquee" width="480"></a><br>
+<h3><a href="UPL_Arcade_Collection/">UPL Arcade Collection</a></h3>
+<strong>UPL · 1987–1989</strong><br>
+<em>Arcade Multi · Mixed display</em><br><br>
+Five classic UPL games including Atomic Robo-Kid and Omega Fighter in a single Pocket project.<br><br>
+<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
+<a href="UPL_Arcade_Collection/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a><br><br>
+<a href="UPL_Arcade_Collection/#pocket-setup">Availability</a> · <a href="UPL_Arcade_Collection/#play-controls">Controls</a> · <a href="https://flyers.arcade-museum.com/videogames/show/5085">Original art</a>
+</td>
+<td></td>
 </tr>
 </table>
 
