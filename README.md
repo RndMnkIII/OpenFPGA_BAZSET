@@ -8,7 +8,7 @@
 
 Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee for the game's story, controls and setup guide, or [search the full collection](https://bazset.github.io/OpenFPGA_BAZSET/).
 
-![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge) ![Projects](https://img.shields.io/badge/PROJECTS-36-eab308?style=for-the-badge) ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
+![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge) ![Projects](https://img.shields.io/badge/PROJECTS-37-eab308?style=for-the-badge) ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
 
 [![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK) [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
 
@@ -32,7 +32,7 @@ Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee f
 
 [Compatibility dashboard](docs/COMPATIBILITY.md) · [What's new](docs/WHATS_NEW.md) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
-**26 public releases · 10 development / experimental projects · 36 total**
+**26 public releases · 11 development / experimental projects · 37 total**
 
 [![Visit the arcade website](https://img.shields.io/badge/VISIT-BAZSET_ARCADE-f5bc2b?style=for-the-badge)](https://bazset.github.io/OpenFPGA_BAZSET/)
 
@@ -371,6 +371,9 @@ Five classic UPL games including Atomic Robo-Kid and Omega Fighter in a single P
 <a href="UPL_Arcade_Collection/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a><br><br>
 <a href="UPL_Arcade_Collection/#pocket-setup">Availability</a> · <a href="UPL_Arcade_Collection/#play-controls">Controls</a> · <a href="https://flyers.arcade-museum.com/videogames/show/5085">Original art</a>
 </td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%"><a href="Taito_F2/"><img src="docs/assets/arcade/taito-f2/marquee-color.png" alt="Taito F2 Arcade Collection marquee" width="480"></a><br><h3><a href="Taito_F2/">Taito F2 Arcade Collection</a></h3><strong>Taito · 1988–1993</strong><br><em>26 selectable sets · Horizontal and vertical</em><br><br>Don Doko Don, Liquid Kids, Metal Black, Growl, Final Blow and more. Private testing underway.<br><br><img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br><a href="Taito_F2/">Development page</a> · <a href="Taito_F2/#game-and-mame-rom-catalogue">All games &amp; ROM names</a></td><td width="50%"></td>
 </tr>
 </table>
 

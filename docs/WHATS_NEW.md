@@ -3,6 +3,10 @@
 
 # What's new
 
+## December 12, 2026 - Taito F2 Arcade Collection (in development)
+
+- Added the 26-set Taito F2 Arcade Multi Pocket project to the development lab. Private testing has confirmed several games working well. P052 removes the Final Blow portrait and fighter corruption in controlled delay-injected simulations; hardware verification and full catalogue checks remain pending. No public package or game ROMs. [Development guide](../Taito_F2/) · [Arcade website](https://bazset.github.io/OpenFPGA_BAZSET/#taito_f2).
+
 ## December 12, 2026 - Galaxian Hardware (in development)
 
 - Added the Galaxian arcade hardware family to the Pocket development lab. The independent P003 foundation passed eleven synthetic subsystem tests. Initial target: Galaxian; Moon Cresta is a follow-on candidate. Full integration, real gameplay, FPGA qualification and Pocket testing remain outstanding. No public package or ROM Builder yet. [Development guide](../Galaxian_Hardware/) · [Arcade website](https://bazset.github.io/OpenFPGA_BAZSET/#galaxian_hardware).
