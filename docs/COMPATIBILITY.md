@@ -7,7 +7,7 @@
 
 [🎮 Arcade Collection](https://bazset.github.io/OpenFPGA_BAZSET/) · [GitHub catalogue](../README.md) · [ROM Builder guide](ROM_BUILDER_GUIDE.md) · [What's new](WHATS_NEW.md)
 
-**29 released · 9 development / experimental · 38 total**
+**30 released · 9 development / experimental · 39 total**
 
 </div>
 

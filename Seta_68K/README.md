@@ -4,7 +4,7 @@
 
 <a href="https://bazset.github.io/OpenFPGA_BAZSET/"><img src="../docs/assets/bazset-logo-transparent.png" width="68" alt="BAZSET" align="middle"></a> &nbsp; <strong><a href="https://bazset.github.io/OpenFPGA_BAZSET/">OpenFPGA COLLECTION</a></strong>
 
-<a href="https://bazset.github.io/OpenFPGA_BAZSET/#seta_68k"><img src="../docs/assets/readme/seta-68k-dragon-unit.jpg" alt="Dragon Unit / Castle of Dragon original arcade marquee — representative Seta hardware title" width="960"></a>
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/#seta_68k"><img src="../docs/assets/readme/seta-68k-collection-marquee.jpg" alt="Seta 68K collection marquee adapted from original Dragon Unit/Castle of Dragon artwork" width="960"></a>
 
 # Seta 68K Arcade Collection
 
@@ -44,7 +44,8 @@ The design is an adaptation of ppriest's Seta MiSTer core, with Pocket-specific 
 ## 📸 Original arcade artwork & reference screenshots
 
 <details>
-<summary>View the original Dragon Unit arcade flyer</summary>
+<summary>View the original Dragon Unit arcade marquee and flyer</summary>
+<p align="center"><a href="https://images.launchbox-app.com/4ba42157-60d0-475d-97c0-94667f77a940.jpg"><img src="../docs/assets/readme/seta-68k-dragon-unit.jpg" width="800" alt="Original Dragon Unit / Castle of Dragon arcade marquee"></a></p>
 <p align="center"><img src="https://images.launchbox-app.com/16df4232-acb5-4221-b08d-87cebb675401.jpg" width="360" alt="Dragon Unit / Castle of Dragon original North American arcade advertisement flyer"></p>
 </details>
 
@@ -59,7 +60,7 @@ The design is an adaptation of ppriest's Seta MiSTer core, with Pocket-specific 
 </tr>
 </table>
 
-*The representative original Dragon Unit marquee and flyer are from the [LaunchBox Games Database](https://gamesdb.launchbox-app.com/games/images/28876-dragon-unit). Screenshots are from [ppriest's upstream MiSTer project](https://github.com/ppriest/Arcade-Seta_MiSTer/tree/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots), not Pocket captures. Historical game imagery belongs to its respective rights holders.*
+*The collection header is a BAZSET-adapted Seta 68K marquee based on original Dragon Unit / Castle of Dragon artwork, with modified lettering; it is not the unaltered historic marquee. The original arcade marquee (preserved separately above) and flyer are from the [LaunchBox Games Database](https://gamesdb.launchbox-app.com/games/images/28876-dragon-unit). Screenshots are from [ppriest's upstream MiSTer project](https://github.com/ppriest/Arcade-Seta_MiSTer/tree/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots), not Pocket captures. Historical game imagery belongs to its respective rights holders.*
 
 <a name="guide-history"></a>
 
