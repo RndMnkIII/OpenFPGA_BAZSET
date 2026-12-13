@@ -2,7 +2,7 @@
 
 <a href="https://bazset.github.io/OpenFPGA_BAZSET/"><img src="../docs/assets/bazset-logo-transparent.png" width="68" alt="BAZSET"></a> &nbsp; **OPENFPGA COLLECTION**
 
-<img src="../docs/assets/arcade/upl-arcade-collection.svg?v=robokid-2" width="800" alt="UPL Arcade Collection">
+<img src="../docs/assets/arcade/upl-arcade-collection.svg?v=robokid-3" width="800" alt="UPL Arcade Collection">
 
 # UPL Arcade Collection
 
@@ -94,6 +94,8 @@ No public installable ZIP or ROM Builder is available yet. The planned core will
 The games share a related UPL hardware family with framebuffer-based video. Atomic Robo-Kid and Omega Fighter extend the original platform with more elaborate scrolling and shooter gameplay. The collection uses the friendlier family name rather than the engineering label “UPL Framebuffer.”
 
 [Atomic Robo-Kid historical flyer](https://flyers.arcade-museum.com/videogames/show/5085) · [MAME UPL hardware reference](https://github.com/mamedev/mame/blob/master/src/mame/upl/ninjakd2.cpp)
+
+The marquee incorporates the original [Atomic Robo-Kid Japanese Mega Drive box art](https://gamesdb.launchbox-app.com/games/images/3655-atomic-robo-kid) character illustration (UPL/Treco).
 
 Artwork and game images belong to their respective rights holders; reference screenshots are not BAZSET Pocket captures.
 
