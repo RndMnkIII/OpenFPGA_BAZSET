@@ -14,7 +14,7 @@
 
 [![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_1.0.1-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Asuka_and_Asuka/Asuka_Pocket.zip) [![How to install](https://img.shields.io/badge/START_HERE-ROM_Builder_Tutorial-f5bc2b?style=for-the-badge&logo=bookstack&logoColor=0b1727)](../docs/ROM_BUILDER_GUIDE.md)
 
-[Download Asuka Shoot 'em Up Collection 1.0.1](Asuka_Pocket.zip) | [All BAZSET Cores](../)
+[Download Asuka Shoot 'em Up Collection 1.0.1](Asuka_Pocket.zip) | [Windows ROM Builder](BAZSET_Asuka_ROM_Builder.exe) | [All BAZSET Cores](../)
 
 [Controls](#play-controls) &nbsp; · &nbsp; [Setup](#pocket-setup) &nbsp; · &nbsp; [Playing tips](#play-tips) &nbsp; · &nbsp; [Hardware](#arcade-board) &nbsp; · &nbsp; [Gallery](#arcade-gallery)
 
@@ -141,9 +141,9 @@ P011 corrects SDRAM read capture timing and sprite-cache write-data capture. Ear
 ## Installation
 
 1. Download [Asuka_Pocket.zip](Asuka_Pocket.zip) and extract Cores, Platforms and Assets to the root of your Pocket SD card.
-2. Run `BAZSET_Asuka_ROM_Builder.exe` on Windows. Select your own MAME `asuka.zip` (World), select the SD-card root or a staging folder, and click Build.
-3. The builder validates chip CRCs, output size (2,359,296 bytes) and SHA-256 before writing `Assets/asuka/common/asuka.rom`. If using a staging folder, copy that generated file to the SD card.
-4. Launch openFPGA > Arcade > Asuka & Asuka and select `asuka.rom`.
+2. Run the [updated Windows ROM Builder](BAZSET_Asuka_ROM_Builder.exe). Select Asuka & Asuka (World), Earth Joker or Galmedes; browse to your own matching MAME 0.289 archive/folder and Pocket SD root (or a staging folder), then click Build.
+3. The builder verifies every chip CRC, exact size (2,359,296 bytes) and SHA-256. It creates `Assets/asuka/common/asuka.rom`, `earthjkr.rom` or `galmedes.rom` in the same folder. No numeric filename prefixes.
+4. Launch the existing Arcade / Asuka Shooters core and select the generated ROM. Existing bazset.Asuka installations update in place; Maze of Flott is not part of this collection.
 
 No game ROMs are distributed. The builder's P009 label identifies the unchanged ROM assembly baseline used by P011. See [build instructions](BUILD.md), [release verification](RELEASE_SHA256.json), and [source notices](NOTICE.txt).
 

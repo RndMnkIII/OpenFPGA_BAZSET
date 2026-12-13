@@ -135,6 +135,7 @@ Frisky Tom uses directions only. Allow the original self-test to complete; multi
 1. [Download the ROM-free Pocket ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seicross/Seicross_Pocket.zip).
 2. Copy Cores, Platforms and Assets to your Pocket SD root.
 3. Run the included [native Windows BAZSET GUI ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seicross/BAZSET_Seicross_ROM_Builder.exe), choose your own lawful MAME archives and SD root, and build the desired games.
+   For Sector Zone, keep sectrzon.zip and seicross.zip together if the split set needs parent chips; a complete merged seicross.zip also works.
 4. The builder creates `Assets/seicross/bazset.Seicross/roms/<set>.rom` (47,428 bytes per game).
 5. Launch Arcade Multi > Seicross and choose a game.
 

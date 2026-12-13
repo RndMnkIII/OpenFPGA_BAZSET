@@ -162,7 +162,7 @@ This is an announcement for the development lab, **not a public FPGA build**.
 | Milestone | Current engineering evidence |
 | --- | --- |
 | 27 primary profiles | Startup-screen simulations exercised; not full game completion |
-| ROM conversion | Private host-side ROM Builder/scaffold has validated primary recipes |
+| ROM conversion | Private Windows GUI builder revalidated: 27/27 primary ST69 ROM conversions and GUI smoke passed (December 13, 2026). This does not qualify FPGA gameplay. |
 | Integrated testing | CPU, sprite/tile, ROM ingress, audio and input simulation regressions |
 | FPGA resources | P035 fits at 7,099 ALMs |
 | Timing | P035 still has a reported -0.028 ns input-hold violation; not timing closed |

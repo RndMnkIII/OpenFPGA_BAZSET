@@ -73,7 +73,7 @@ FPGA simulation captures using original arcade data, not photographs of Pocket h
 
 - These seven titles share related early Sun Electronics arcade architecture.
 - Ikki dates to 1985; Markham dates to 1983.
-- All four are selectable without separate core installations.
+- All seven are selectable without separate core installations.
 
 Sources: [MAME Markham-family driver](https://github.com/mamedev/mame/blob/mame0289/src/mame/sunelectronics/markham.cpp) and [Ikki driver](https://github.com/mamedev/mame/blob/mame0289/src/mame/sunelectronics/ikki.cpp).
 
@@ -144,6 +144,7 @@ Dock and multiplayer have not been separately qualified.
 2. Copy Cores, Platforms and Assets to the Pocket SD root.
 3. Run the included [native Windows BAZSET GUI ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sunsoft_Arcade_Collection/BAZSET_IkkiSunsoft_ROM_Builder.exe), select your own lawful MAME archives and the SD root.
 4. The builder creates `Assets/ikkisunsoft/common/<set>.rom` (176,648 bytes each).
+   For split sets, keep farmer.zip with ikki.zip, guiness.zip with strnskil.zip, and pettanp.zip with banbam.zip if shared chips are missing. Complete/merged sets are accepted when all required chips are present.
 5. Launch Arcade Multi > Sunsoft Arcade Collection and choose one of the seven games.
 
 No game ROMs included. [Beginner ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md).

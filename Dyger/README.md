@@ -8,7 +8,7 @@
 
 **PHILKO · 1989 · ANALOGUE POCKET**
 
-[Download Dyger 1.0.0](Dyger_Pocket.zip) | [ROM Builder guide](../docs/ROM_BUILDER_GUIDE.md)
+[Download Dyger 1.0.0](Dyger_Pocket.zip) | [Windows ROM Builder](BAZSET_Dyger_ROM_Builder.exe) | [ROM Builder guide](../docs/ROM_BUILDER_GUIDE.md)
 
 </div>
 
@@ -18,7 +18,7 @@ Vertical scrolling shooter, owner-tested on Pocket with rotation 270. Standalone
 
 ## Setup
 
-Use the included Windows ROM Builder with your own dyger.zip and turtship.zip. Output Assets/dyger/common/dyger.rom. Extract ZIP at SD root. No game ROMs included.
+Extract the ZIP at the Pocket SD root. Run the [Windows ROM Builder](BAZSET_Dyger_ROM_Builder.exe) with your own dyger.zip and turtship.zip; the Turtle Ship parent supplies substitute PROMs when needed. A complete standalone or merged archive containing all required chips is also accepted. Select the SD root; output is `Assets/dyger/common/dyger.rom` (967,200 bytes). Chip CRC, size, SHA-256 and conflict-safe saving are verified. No game ROMs included.
 
 ## Known issues
 

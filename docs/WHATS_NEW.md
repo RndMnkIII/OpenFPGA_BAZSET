@@ -3,6 +3,12 @@
 
 # What's new
 
+## December 13, 2026 - ROM Builder parity audit
+
+- Verified the exact published Windows builders for Asuka Shooters (3/3), Dyger (1/1), Seicross (4/4), Sunsoft (7/7) and UPL (16/16) against local lawful ROM inputs. Corrected setup documentation and direct builder links. No FPGA rebuild or ROM payload publication.
+- Seta 68K: private Windows GUI and all 27 primary conversion recipes passed; no public core/builder yet. Maze of Flott private standalone builder passed.
+- [Golden Rule 61: ROM Builder parity](BAZSET_ROM_BUILDER_PARITY_GOLDEN_RULE_61_20261213.md): any ROM support change requires matching builder changes and verification.
+
 ## December 13, 2026 - confirmed expansions
 
 - Asuka Shoot ’em Up Collection 1.0.1 replaces Asuka & Asuka in place: Asuka & Asuka, Earth Joker, Galmedes. Same core ID and ZIP URL; new owner-approved marquee.

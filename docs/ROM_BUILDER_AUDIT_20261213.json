@@ -1,0 +1,274 @@
+{
+  "date": "2026-12-13",
+  "published_builders": [
+    {
+      "core": "Dyger",
+      "title": "Dyger",
+      "inputs": [
+        "dyger.zip",
+        "turtship.zip"
+      ],
+      "output": "/Assets/dyger/common/dyger.rom",
+      "bytes": 967200,
+      "sha256": "2542491ad7c5da730768b20944029357bc98ef43082d59cfc7069f1db057db8e",
+      "builder_sha256": "052e6d6dc707b4fbf8960f3dab2d3c58d9e7a5d97f99e1ad8210fcef37372561"
+    },
+    {
+      "core": "Asuka_and_Asuka",
+      "title": "Asuka & Asuka (World)",
+      "inputs": [
+        "asuka.zip"
+      ],
+      "output": "/Assets/asuka/common/asuka.rom",
+      "bytes": 2359296,
+      "sha256": "d2e666d4ac336bd3ec9f4a14917f43f411e9e1b33667fdf5827ac100b58afdd6",
+      "builder_sha256": "86863d63e588a8d7144ddcaa026b11aebfc1be9261169ccf2e9fcdd2fa7a586f"
+    },
+    {
+      "core": "Asuka_and_Asuka",
+      "title": "Earth Joker",
+      "inputs": [
+        "earthjkr.zip"
+      ],
+      "output": "/Assets/asuka/common/earthjkr.rom",
+      "bytes": 2359296,
+      "sha256": "a7a4778c45c9e0f23446fb4f1c23ca5adbb41ffe97efbb1e2973afffbf45bae4",
+      "builder_sha256": "86863d63e588a8d7144ddcaa026b11aebfc1be9261169ccf2e9fcdd2fa7a586f"
+    },
+    {
+      "core": "Asuka_and_Asuka",
+      "title": "Galmedes",
+      "inputs": [
+        "galmedes.zip"
+      ],
+      "output": "/Assets/asuka/common/galmedes.rom",
+      "bytes": 2359296,
+      "sha256": "bf9576e1608a7fed1c25205ea85c5732ee392ee70137f0a511475227a7fceca5",
+      "builder_sha256": "86863d63e588a8d7144ddcaa026b11aebfc1be9261169ccf2e9fcdd2fa7a586f"
+    },
+    {
+      "core": "Seicross",
+      "title": "Seicross",
+      "inputs": [
+        "seicross.zip"
+      ],
+      "output": "/Assets/seicross/bazset.Seicross/roms/seicross.rom",
+      "bytes": 47428,
+      "sha256": "ee0c0b48dbff205ce84bae10cdcd008682658189120cc02bf9f3cbafcc1fbd04",
+      "builder_sha256": "088eefa6a802ae96c682abad2b5a6955ff621eea7e92dc888edbeacef5ed5aec"
+    },
+    {
+      "core": "Seicross",
+      "title": "Frisky Tom",
+      "inputs": [
+        "friskyt.zip"
+      ],
+      "output": "/Assets/seicross/bazset.Seicross/roms/friskyt.rom",
+      "bytes": 47428,
+      "sha256": "0e8096ae1a44861f3a4833a6f117d7b5aaef946cc3b2a5543ba955d552ef7dbe",
+      "builder_sha256": "088eefa6a802ae96c682abad2b5a6955ff621eea7e92dc888edbeacef5ed5aec"
+    },
+    {
+      "core": "Seicross",
+      "title": "Radical Radial",
+      "inputs": [
+        "radrad.zip"
+      ],
+      "output": "/Assets/seicross/bazset.Seicross/roms/radrad.rom",
+      "bytes": 47428,
+      "sha256": "5b9aa4f1a12e79d5b135a1b090c7e528e3461fb0d463c38ec2f5c7cdf71a014a",
+      "builder_sha256": "088eefa6a802ae96c682abad2b5a6955ff621eea7e92dc888edbeacef5ed5aec"
+    },
+    {
+      "core": "Seicross",
+      "title": "Sector Zone",
+      "inputs": [
+        "sectrzon.zip",
+        "seicross.zip"
+      ],
+      "output": "/Assets/seicross/bazset.Seicross/roms/sectrzon.rom",
+      "bytes": 47428,
+      "sha256": "1d5a5c638e47988250aa0068794ec01fd0ffbd9c854b0ac7d5ac6a8655fbef5a",
+      "builder_sha256": "088eefa6a802ae96c682abad2b5a6955ff621eea7e92dc888edbeacef5ed5aec"
+    },
+    {
+      "core": "Sunsoft_Arcade_Collection",
+      "title": "Ikki",
+      "inputs": [
+        "ikki.zip"
+      ],
+      "output": "/Assets/ikkisunsoft/common/ikki.rom",
+      "bytes": 176648,
+      "sha256": "6257824c9282716980c36ad53b6449eedfe8b64502ace8be6ef91c6960accb28",
+      "builder_sha256": "45e1a044cad6d1dfb64cd084ac56bc204a3f26dc5842c152a6286f36ba231a21"
+    },
+    {
+      "core": "Sunsoft_Arcade_Collection",
+      "title": "Markham",
+      "inputs": [
+        "markham.zip"
+      ],
+      "output": "/Assets/ikkisunsoft/common/markham.rom",
+      "bytes": 176648,
+      "sha256": "6d4b8b2bf68a87f56d21aae678eea7eeeda1acf4900770638a1166afec62e749",
+      "builder_sha256": "45e1a044cad6d1dfb64cd084ac56bc204a3f26dc5842c152a6286f36ba231a21"
+    },
+    {
+      "core": "Sunsoft_Arcade_Collection",
+      "title": "Strength & Skill",
+      "inputs": [
+        "strnskil.zip"
+      ],
+      "output": "/Assets/ikkisunsoft/common/strnskil.rom",
+      "bytes": 176648,
+      "sha256": "8d1310625838172234ae44939fe84f65817d48f15324d3721960bc217abebca6",
+      "builder_sha256": "45e1a044cad6d1dfb64cd084ac56bc204a3f26dc5842c152a6286f36ba231a21"
+    },
+    {
+      "core": "Sunsoft_Arcade_Collection",
+      "title": "BanBam",
+      "inputs": [
+        "banbam.zip"
+      ],
+      "output": "/Assets/ikkisunsoft/common/banbam.rom",
+      "bytes": 176648,
+      "sha256": "e9ee87602012c19e5b297323cb0359e1d91ddacaea987175ea3db0a6a5c215fe",
+      "builder_sha256": "45e1a044cad6d1dfb64cd084ac56bc204a3f26dc5842c152a6286f36ba231a21"
+    },
+    {
+      "core": "Sunsoft_Arcade_Collection",
+      "title": "Farmers Rebellion",
+      "inputs": [
+        "farmer.zip",
+        "ikki.zip"
+      ],
+      "output": "/Assets/ikkisunsoft/common/farmer.rom",
+      "bytes": 176648,
+      "sha256": "396dd8b3c20852b2a59825cdc8bb7cd2c036855f5dee47d3a3bfe56642ca27df",
+      "builder_sha256": "45e1a044cad6d1dfb64cd084ac56bc204a3f26dc5842c152a6286f36ba231a21"
+    },
+    {
+      "core": "Sunsoft_Arcade_Collection",
+      "title": "The Guiness",
+      "inputs": [
+        "guiness.zip",
+        "strnskil.zip"
+      ],
+      "output": "/Assets/ikkisunsoft/common/guiness.rom",
+      "bytes": 176648,
+      "sha256": "36697e17d44e0d3a778fce72a2e793064ae1844cca96b76d6ac24c2951965099",
+      "builder_sha256": "45e1a044cad6d1dfb64cd084ac56bc204a3f26dc5842c152a6286f36ba231a21"
+    },
+    {
+      "core": "Sunsoft_Arcade_Collection",
+      "title": "Pettan Pyuu",
+      "inputs": [
+        "pettanp.zip",
+        "banbam.zip"
+      ],
+      "output": "/Assets/ikkisunsoft/common/pettanp.rom",
+      "bytes": 176648,
+      "sha256": "a6bf9c67bb80dc6570d8763c83e209d02a938be3b51d901c66c6d986d153b67f",
+      "builder_sha256": "45e1a044cad6d1dfb64cd084ac56bc204a3f26dc5842c152a6286f36ba231a21"
+    }
+  ],
+  "upl": {
+    "sets": [
+      {
+        "set": "ninjakd2",
+        "sha256": "c3b0f34992aaabda91a89b10217046d1f0739e11f3fa64a1fb5d5ca0f32214f2",
+        "bytes": 2260996
+      },
+      {
+        "set": "ninjakd2a",
+        "sha256": "5ab95cd600cb7574b93fd4e8e45427b401a4a75971258295ed9dbb11b9405398",
+        "bytes": 2260996
+      },
+      {
+        "set": "ninjakd2b",
+        "sha256": "f95030403b3feec4228829985c772db699f032a5b196e15a3b5072be463b799e",
+        "bytes": 2260996
+      },
+      {
+        "set": "ninjakd2c",
+        "sha256": "fb5280500148b063fc870fe5275693505e4ab511ef2dba90a231e0d5ff82e000",
+        "bytes": 2260996
+      },
+      {
+        "set": "rdaction",
+        "sha256": "878a2b49fd4c2ea55ee611f50c83fb700b082212c6270f2245fd236fc90d957e",
+        "bytes": 2260996
+      },
+      {
+        "set": "jt104",
+        "sha256": "6dac345ff758fd773698488ce26fd67f6eac36b5ab0e6c629ce880301186fb69",
+        "bytes": 2260996
+      },
+      {
+        "set": "mnight",
+        "sha256": "5874755ab10d076ce52821050971505456097926906689601ad7f8435f6847a1",
+        "bytes": 2260996
+      },
+      {
+        "set": "mnightj",
+        "sha256": "7c1588ba112d7cf904ea6a12c5f3563bd9d0a0be5a3c50be52a8778acfe5fb97",
+        "bytes": 2260996
+      },
+      {
+        "set": "arkarea",
+        "sha256": "d1c8c01926f2a8dbe9fb84c2f2a731551189a76e5f32cff29fb132ceb769e17e",
+        "bytes": 2260996
+      },
+      {
+        "set": "robokid",
+        "sha256": "687cd3e6c62afe732de006ea938b3f056ed2fe5076c3b6b8094e9377eb36be8f",
+        "bytes": 2260996
+      },
+      {
+        "set": "robokidj",
+        "sha256": "c47875697fc5245c6b02204a2e4ea10f634e97fe2d4896da10c4c83048da07e2",
+        "bytes": 2260996
+      },
+      {
+        "set": "robokidj2",
+        "sha256": "cf7c4fa3d37a36fcc8e1e1b59f8e055b6f5fb7088b897867198cb3f927ee24c9",
+        "bytes": 2260996
+      },
+      {
+        "set": "robokidj3",
+        "sha256": "30336523101085281c1d32ccf0deaadb12cb02605678caf45f1d8f88c0d5caac",
+        "bytes": 2260996
+      },
+      {
+        "set": "omegaf",
+        "sha256": "ef0e927edd9f3b18387a37390e98841125f15d5ee1a8edbb62fed49ec72a0bcd",
+        "bytes": 2260996
+      },
+      {
+        "set": "omegafa",
+        "sha256": "84c90e4e9f1736aa64faaa7d36654719042d10783ceabc93f5a334835e6b8d05",
+        "bytes": 2260996
+      },
+      {
+        "set": "omegafs",
+        "sha256": "e22d8a0c7f53d2660252ebcbbee83a25a5a9fe8b4a462cc718b7bba403ed9c6f",
+        "bytes": 2260996
+      }
+    ],
+    "standalone_matches_zip": true,
+    "builder_sha256": "8020c2bc8392b0e2f8b1d800bcc1ff63e0fa44ef9a337c92eecb1a0becdb699a"
+  },
+  "private_builder_qualification": {
+    "Seta_68K": {
+      "converted": 27,
+      "failed": 0,
+      "gui_smoke": "pass",
+      "public_release": false
+    },
+    "Maze_of_Flott": {
+      "converted": 1,
+      "failed": 0,
+      "public_release": false
+    }
+  }
+}
