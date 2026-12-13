@@ -3,6 +3,10 @@
 
 # What's new
 
+## December 12, 2026 - UPL Arcade Collection (in development)
+
+- Five UPL classics are coming to Analogue Pocket as one Arcade Multi project: Ninja-Kid II, Mutant Night, Ark Area, Atomic Robo-Kid and Omega Fighter. P002 parent ROM conversion and SDRAM-model simulations passed; selected MAME frame comparisons are promising. FPGA fitting, timing, audio, extended gameplay and hardware qualification remain outstanding. No public package or ROMs. [Development guide](../UPL_Arcade_Collection/) · [Arcade website](https://bazset.github.io/OpenFPGA_BAZSET/#upl_arcade_collection).
+
 ## December 12, 2026 - Diamond Run (in development)
 
 - Added KH Video's 1989 maze/digging arcade game to the development lab. BAZSET's existing MiSTer FPGA core is being adapted for Analogue Pocket; the optimized core has fit and basic real-ROM startup simulation has passed. Timing closure, gameplay/audio checks and hardware validation remain pending. No public ZIP or ROMs are available. [Development guide](../Diamond_Run/) · [Arcade website](https://bazset.github.io/OpenFPGA_BAZSET/#diamond_run).
