@@ -4,11 +4,11 @@
 
 # OpenFPGA COLLECTION
 
-**[Explore the BAZSET arcade](https://bazset.github.io/OpenFPGA_BAZSET/)** &nbsp;·&nbsp; [Browse 26 releases](#-browse-the-arcade) &nbsp;·&nbsp; [Development lab](#-development-lab) &nbsp;·&nbsp; [First install](#-getting-started)
+**[Explore the BAZSET arcade](https://bazset.github.io/OpenFPGA_BAZSET/)** &nbsp;·&nbsp; [Browse 29 releases](#-browse-the-arcade) &nbsp;·&nbsp; [Development lab](#-development-lab) &nbsp;·&nbsp; [First install](#-getting-started)
 
 Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee for the game's story, controls and setup guide, or [search the full collection](https://bazset.github.io/OpenFPGA_BAZSET/).
 
-![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge) ![Projects](https://img.shields.io/badge/PROJECTS-37-eab308?style=for-the-badge) ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
+![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge) ![Projects](https://img.shields.io/badge/PROJECTS-38-eab308?style=for-the-badge) ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
 
 [![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK) [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
 
@@ -32,7 +32,7 @@ Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee f
 
 [Compatibility dashboard](docs/COMPATIBILITY.md) · [What's new](docs/WHATS_NEW.md) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
-**29 public releases · 8 development / experimental projects · 37 total**
+**29 public releases · 9 development / experimental projects · 38 total**
 
 [![Visit the arcade website](https://img.shields.io/badge/VISIT-BAZSET_ARCADE-f5bc2b?style=for-the-badge)](https://bazset.github.io/OpenFPGA_BAZSET/)
 
@@ -353,6 +353,18 @@ A multi-game arcade hardware project, starting with Galaxian. Independent P003 s
 <tr>
 <td align="center" valign="top" width="50%"><a href="Qix/"><img src="docs/assets/arcade/qix/marquee-color.jpg" alt="Qix marquee" width="480"></a><br><h3><a href="Qix/">Qix</a></h3><strong>Taito - 1981</strong><br><em>Awaiting permission from RodimusFVC</em><br><br><a href="https://github.com/bazset/Qix_Pocket">Project page</a> &middot; <a href="https://github.com/MiSTer-devel/Arcade-Qix_MiSTer/issues/5">Permission request</a></td>
 <td align="center" valign="top" width="50%">
+<a href="Seta_68K/"><img src="docs/assets/readme/seta-68k-dragon-unit.jpg" alt="Dragon Unit original arcade marquee — representative Seta hardware title" width="480"></a><br>
+<h3><a href="Seta_68K/">Seta 68K Arcade Collection</a></h3>
+<strong>Seta hardware and partners · 1989–1995</strong><br>
+<em>Arcade Multi · Mixed orientation</em><br><br>
+27 candidate game profiles, from Dragon Unit to Gundhara. In development; no public installable release.<br><br>
+<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
+<a href="Seta_68K/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a><br><br>
+<a href="Seta_68K/#pocket-setup">Availability</a> · <a href="Seta_68K/#play-controls">Controls</a> · <a href="Seta_68K/#planned-game-targets">Planned games</a> · <a href="https://images.launchbox-app.com/4ba42157-60d0-475d-97c0-94667f77a940.jpg">Original art</a>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%">
 <a href="Space_Gun/"><img src="docs/assets/readme/spacegun.jpg" alt="Space Gun arcade marquee" width="480"></a><br>
 <h3><a href="Space_Gun/">Space Gun</a></h3>
 <strong>Taito · 1990</strong><br>
@@ -362,6 +374,7 @@ Rescue hostages in an alien-infested spaceship.<br><br>
 <a href="Space_Gun/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a><br><br>
 <a href="Space_Gun/#pocket-setup">Availability</a> · <a href="Space_Gun/#play-controls">Controls</a> · <a href="https://images.launchbox-app.com/984d1ef8-ddde-4c67-b68f-de5c6bbed335.jpg">Original art</a>
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 

@@ -3,6 +3,10 @@
 
 # What's new
 
+## December 13, 2026 - Seta 68K Arcade Collection (in development)
+
+- Added the 27-profile Seta X1-010 hardware family to the Pocket development lab, adapted from ppriest's GPLv3 MiSTer core. Startup-screen simulations and ROM-conversion scaffolding are progressing; P035 fits, but timing closure and physical Pocket/Dock qualification remain outstanding. No public installable package, builder or game ROMs. [Development guide](../Seta_68K/) · [Arcade website](https://bazset.github.io/OpenFPGA_BAZSET/#seta_68k).
+
 ## December 13, 2026 - Taito F2 Arcade Collection 1.0.0 released
 
 - Owner-tested P101 released with 26 selectable sets, Final Blow sprite-row repair and passed timing. Native Windows GUI ROM Builder included; no game ROMs. [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip) · [Game guide](../Taito_F2/) · [Arcade website](https://bazset.github.io/OpenFPGA_BAZSET/#taito_f2).
