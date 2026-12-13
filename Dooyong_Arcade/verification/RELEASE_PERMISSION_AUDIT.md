@@ -14,3 +14,6 @@ Upstream license grants permission for a modified port and redistribution, subje
 - Artwork is separate: no verified rights-cleared manufacturer asset obtained yet. Use rights-cleared art or a genuinely original system marquee instead; no assumption that GPL covers game art or brand assets.
 - Public release gate: timing and hardware acceptance remain pending. P004 fit 16,481/18,480 ALMs, reported 85C system/video setup negative slack. Existing shared assembly gate rejects correct Pocket device; no controller modification or assembler run authorized as of this audit.
 Decision: PASS upstream GPL permission (conditional on compliance). Public release is NOT READY; remaining source/package audit, artwork and engineering gate must be completed. No request to upstream author necessary merely to exercise GPL rights, although courtesy credit/contact is optional.
+
+## Release decision superseding initial engineering hold
+Owner tested P004 and explicitly authorized the public release with approved original marquee. Exact tested bitstream, corresponding source, no ROMs, native builder and GPL notices were audited. Timing remains failed (-10.791 ns); package and Library validators passed. See P004_PUBLIC_RELEASE_RECEIPT.txt. No claim of formal timing qualification.

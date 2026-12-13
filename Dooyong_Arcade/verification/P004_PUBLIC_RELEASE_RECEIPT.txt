@@ -1,0 +1,13 @@
+﻿Dooyong Arcade Pocket 1.0.0 (P004) public release checkpoint
+Release commit 11248fa6c1a12bc6ff4b141a89a1c88129e08585
+ROM-free public ZIP SHA256 d29125e89361244dcd886d70c90db37778d8841735e2610ebb106506b6c9af55
+Downloaded ZIP verified identical; official Library validator 0.7.0 exit 0; 25 selectors; 0 game ROMs; 146 source hashes verified.
+Owner tested P004 and authorized publication with approved original fighter-jet grayscale and colour artwork. Formal STA remains failed, -10.791 ns worst slack; not timing-qualified. GPL license and component notices preserved. No rebuild.
+Website https://bazset.github.io/OpenFPGA_BAZSET/#dooyong_arcade live; approved colour image HTTP 200.
+Library issue https://github.com/openfpga-library/analogue-pocket/issues/2310 created once. Workflow https://github.com/openfpga-library/analogue-pocket/actions/runs/49054151987; process_issue success, download_core queued at first observation.
+
+Library outcome:
+Issue #2310 closed; New Core Issue workflow 49054151987 success.
+download_core job 150890038737 downloaded exact path Dooyong_Arcade/Dooyong_Arcade_Pocket.zip; Validate Core actual Exit code 0.
+_data/sources.yml contains Dooyong_Arcade/Dooyong_Arcade_Pocket.zip.
+Individual core inventory _data/cores/bazset.Dooyong.yml not yet present at last check; scheduled updater pending. Do not duplicate issue.
