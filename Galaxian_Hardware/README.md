@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="../docs/assets/readme/galaxian-hardware.webp" alt="BAZSET Galaxian Hardware" width="960">
+<img src="../docs/assets/readme/galaxian-hardware-marquee.webp" alt="BAZSET Galaxian Hardware" width="960">
 
 # Galaxian Hardware — Analogue Pocket
 
@@ -58,7 +58,7 @@ Vertical display orientation and Dock behavior will be verified before release.
 
 ## Hardware reference
 
-[MAME Galaxian hardware driver](https://github.com/mamedev/mame/blob/master/src/mame/galaxian/galaxian.cpp) — hardware and game metadata reference. This development page contains no source code, ROMs, or proprietary game artwork. The header graphic is original BAZSET development artwork, not a gameplay screenshot.
+[MAME Galaxian hardware driver](https://github.com/mamedev/mame/blob/master/src/mame/galaxian/galaxian.cpp) — hardware and game metadata reference. This development page contains no core source code or game ROMs. The header marquee was supplied by BAZSET and is not a gameplay screenshot.
 
 ## Follow BAZSET
 
