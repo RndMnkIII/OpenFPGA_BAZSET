@@ -1,0 +1,3 @@
+BAZSET ROM BUILDER | Dooyong Arcade
+Required: lastday.zip  |  MAME 0.289 reference
+Pocket SD location: /Assets/dooyong/bazset.Dooyong/roms/lastday.rom

@@ -3,6 +3,10 @@
 
 # What's new
 
+## December 12, 2026 - Dooyong Arcade
+
+- Released 1.0.0 (P004), 10 game families and 25 variants, owner-tested original bitstream, approved matching colour and grayscale marquee, mappable pause and native Windows GUI ROM Builder. ROM-free; timing failed (-10.791 ns), package validator passed. [Game guide](../Dooyong_Arcade/) / [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Dooyong_Arcade/Dooyong_Arcade_Pocket.zip).
+
 ## December 12, 2026 - Permission-pending Pocket ports
 
 Qix and Kyugo Arcade Collection have owner-tested Pocket builds, but public distribution is on hold pending RodimusFVC redistribution permission. The new project placeholders and arcade catalogue show **Awaiting permission**; no source, bitstream or ROM downloads are offered. [Qix request](https://github.com/MiSTer-devel/Arcade-Qix_MiSTer/issues/5) / [Kyugo request](https://github.com/MiSTer-devel/Arcade-Kyugo_MiSTer/issues/4).

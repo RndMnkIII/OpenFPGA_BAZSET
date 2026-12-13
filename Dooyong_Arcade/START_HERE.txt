@@ -1,0 +1,11 @@
+BAZSET DOOYONG ARCADE 1.0.0 (P004)
+
+1. Extract ZIP and merge Cores, Platforms, Assets at Pocket SD root.
+2. Run BAZSET_Dooyong_ROM_Builder.exe on Windows. Choose lawful MAME 0.289 ZIPs, select SD root, verify/build.
+3. Builder writes 7,602,180-byte .rom files to Assets/dooyong/bazset.Dooyong/roms/.
+4. On Pocket select Arcade Multi / Dooyong Arcade and a game.
+5. D-pad move, A/B/X actions, Select coin, Start start, L service, R pause.
+
+Owner-tested P004 experimental timing: Barry reported it seems perfect on hardware. Formal timing failed (worst STA slack -10.791 ns); external-memory timing coverage incomplete. All 25 variants are selectable, not individually hardware-certified. Dock/multiplayer and reset-free switching not independently verified. No game ROMs included.
+Source: https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Dooyong_Arcade/source
+Happy Gaming!

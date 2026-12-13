@@ -1,0 +1,5 @@
+# Build the P004 Pocket source
+
+The source tree matches the 146-file frozen P004 assembly source lock. Use Quartus Prime Lite 17.0, Cyclone V 5CEBA4F23C8, project source/candidate_P004_PAUSE/ap_core.qpf. Run quartus_map, quartus_fit, quartus_sta, quartus_asm sequentially. Convert the SOF to a compressed RBF with Quartus CPF and reverse bits in each byte for bitstream.rbf_r. The upstream RTL is adjacent in source/upstream/rtl as expected by game_files.qip. The original compressed bitstream SHA is in verification/P004_NATIVE_BITSTREAM_RECEIPT.json. Timing is not closed; do not treat a recompile as equivalent. Windows C# builder source and embedded ROM recipes are in tools/; no game ROMs are supplied. Preserve license notices.
+
+To rebuild the standalone native Windows builder, run tools/build_windows_builder.cmd with .NET Framework 4.x installed. The exact released EXE is provided at the project root. The builder embeds only the manifest (recipes and expected hashes) and logo. To audit a download, run python tools/verify_package_p004.py Dooyong_Arcade_Pocket.zip --public.

@@ -1,0 +1,13 @@
+{
+  "status": "NATIVE_ASM_AND_COMPRESSION_PASS_EXPERIMENTAL_TIMING_FAIL",
+  "sof_sha256": "47f7562314f47bf87284f3557b8b08ebebc46940550b13cd2fcebc7f60e5d3f4",
+  "compressed_rbf_bytes": 1903448,
+  "uncompressed_rbf_bytes": 2632660,
+  "native_equals_independent_cpf_on": true,
+  "cpf_on_sha256": "64d3f74214ab1c7de5d39383e328467070f95c9034335384405bcb8bb071d326",
+  "cpf_off_sha256": "0d18f242b8a3ca31030177e7209fb24456cf9e3024d1296a3aceeae6d4e2af87",
+  "rbf_r_sha256": "742d546b218ea5512282476b025d71c559445e42195489d5e26ab088cb6c9bb2",
+  "rbf_r_bytes": 1903448,
+  "bit_reversal_roundtrip": true,
+  "min_sta_slack_ns": -10.791
+}
