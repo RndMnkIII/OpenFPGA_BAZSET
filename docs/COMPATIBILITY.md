@@ -7,7 +7,7 @@
 
 [🎮 Arcade Collection](https://bazset.github.io/OpenFPGA_BAZSET/) · [GitHub catalogue](../README.md) · [ROM Builder guide](ROM_BUILDER_GUIDE.md) · [What's new](WHATS_NEW.md)
 
-**26 released · 8 development / experimental · 34 total**
+**26 released · 9 development / experimental · 35 total**
 
 </div>
 
@@ -69,6 +69,7 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 | [Kyugo Arcade Collection](../Kyugo_Arcade_Collection/) | Awaiting permission | No release (P001 tested privately) | Mixed | Owner-tested; Dock/multiplayer not independently verified | None |
 | [Qix](../Qix/) | Awaiting permission | No release (P015 tested privately) | Vertical | Owner-tested; Dock/multiplayer not independently verified | None |
 | [Space Gun](../Space_Gun/) | 🟠 In development | No release | Not verified | Not verified on Pocket | None |
+| [UPL Arcade Collection](../UPL_Arcade_Collection/) | 🟠 In development | No release (P002 engineering) | Horizontal and vertical | Five parent simulations passed; physical Pocket/Dock not verified | None |
 
 > **Released** means a public installable package, not a promise that every feature or configuration is fully qualified. B.Rap Boys M15 retains the documented timing qualification caveat; CPS III P066 is a historical, non-timing-closed experimental preview. Original arcade orientation and multiplayer do not automatically imply equivalent Pocket options.
 
@@ -123,6 +124,7 @@ All public packages omit game ROMs. Use the included builder where provided and 
 | [Kyugo Arcade Collection](../Kyugo_Arcade_Collection/) | airwolf.zip, flashgal.zip, gyrodine.zip, legend.zip, repulse.zip, srdmissn.zip | [Status](../Kyugo_Arcade_Collection/README.md) | Not released |
 | [Qix](../Qix/) | qix.zip | [Status](../Qix/README.md) | Not released |
 | [Space Gun](../Space_Gun/) | Not finalized | [Development page](../Space_Gun/README.md) | Not released |
+| [UPL Arcade Collection](../UPL_Arcade_Collection/) | `ninjakd2.zip`, `mnight.zip`, `arkarea.zip`, `robokid.zip`, `omegaf.zip`; 11 additional sets planned | [Development page](../UPL_Arcade_Collection/README.md) | Not released; parent conversion tested locally |
 
 High-score saving, link play, save states, filters and controller compatibility are **not assumed**. Check the individual game notes for confirmed features.
 
