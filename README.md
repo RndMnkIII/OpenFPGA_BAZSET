@@ -8,7 +8,7 @@
 
 Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee for the game's story, controls and setup guide, or [search the full collection](https://bazset.github.io/OpenFPGA_BAZSET/).
 
-![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge) ![Projects](https://img.shields.io/badge/PROJECTS-33-eab308?style=for-the-badge) ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
+![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge) ![Projects](https://img.shields.io/badge/PROJECTS-34-eab308?style=for-the-badge) ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
 
 [![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK) [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
 
@@ -32,7 +32,7 @@ Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee f
 
 [Compatibility dashboard](docs/COMPATIBILITY.md) · [What's new](docs/WHATS_NEW.md) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
-**26 public releases · 7 development / experimental projects · 33 total**
+**26 public releases · 8 development / experimental projects · 34 total**
 
 [![Visit the arcade website](https://img.shields.io/badge/VISIT-BAZSET_ARCADE-f5bc2b?style=for-the-badge)](https://bazset.github.io/OpenFPGA_BAZSET/)
 
@@ -305,6 +305,16 @@ Six legendary fighters, one ambitious FPGA project.<br><br>
 </tr>
 <tr>
 <td align="center" valign="top" width="50%">
+<a href="Diamond_Run/"><img src="https://images.launchbox-app.com/513b223f-ef53-446c-9b08-5d0ba750e0d9.jpg" alt="Diamond Run arcade marquee" width="480"></a><br>
+<h3><a href="Diamond_Run/">Diamond Run</a></h3>
+<strong>KH Video · 1989</strong><br>
+<em>Maze / Digging · Horizontal</em><br><br>
+Dig for gems and outsmart falling boulders. BAZSET's MiSTer core is coming to Pocket.<br><br>
+<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
+<a href="Diamond_Run/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a><br><br>
+<a href="Diamond_Run/#pocket-setup">Availability</a> · <a href="Diamond_Run/#play-controls">Controls</a> · <a href="https://images.launchbox-app.com/4a09baf9-0fa5-4fdf-9a7c-ebeed3b0bfb6.png">Original art</a>
+</td>
+<td align="center" valign="top" width="50%">
 <a href="Dragon_Gun/"><img src="docs/assets/readme/dragngun.jpg" alt="Dragon Gun arcade marquee" width="480"></a><br>
 <h3><a href="Dragon_Gun/">Dragon Gun</a></h3>
 <strong>Data East · 1992</strong><br>
@@ -314,6 +324,8 @@ Enter a magical world in Data East’s fantasy gun game.<br><br>
 <a href="Dragon_Gun/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a><br><br>
 <a href="Dragon_Gun/#pocket-setup">Availability</a> · <a href="Dragon_Gun/#play-controls">Controls</a> · <a href="https://images.launchbox-app.com/0907c132-df56-4af7-852c-5e293c70a071.jpg">Original art</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="Gals_Panic_II/"><img src="docs/assets/readme/galpani2.jpg" alt="Gals Panic II arcade marquee" width="480"></a><br>
 <h3><a href="Gals_Panic_II/">Gals Panic II</a></h3>
@@ -323,12 +335,10 @@ Enter a magical world in Data East’s fantasy gun game.<br><br>
 <a href="Gals_Panic_II/">Game page and known issues</a> · <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip">Experimental ZIP</a><br><br>
 <a href="Gals_Panic_II/#preview-issues">Known issues</a> · <a href="Gals_Panic_II/#play-controls">Controls</a> · <a href="docs/assets/gals-panic-ii-flyer.webp">Original art</a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%"><a href="Kyugo_Arcade_Collection/"><img src="docs/assets/arcade/kyugo/marquee-color.png" alt="Kyugo Arcade Collection marquee" width="480"></a><br><h3><a href="Kyugo_Arcade_Collection/">Kyugo Arcade Collection</a></h3><strong>Kyugo / Orca - 1984-1987</strong><br><em>Awaiting permission from RodimusFVC</em><br><br><a href="https://github.com/bazset/Kyugo_Arcade_Collection_Pocket">Project page</a> &middot; <a href="https://github.com/MiSTer-devel/Arcade-Kyugo_MiSTer/issues/4">Permission request</a></td>
-<td align="center" valign="top" width="50%"><a href="Qix/"><img src="docs/assets/arcade/qix/marquee-color.jpg" alt="Qix marquee" width="480"></a><br><h3><a href="Qix/">Qix</a></h3><strong>Taito - 1981</strong><br><em>Awaiting permission from RodimusFVC</em><br><br><a href="https://github.com/bazset/Qix_Pocket">Project page</a> &middot; <a href="https://github.com/MiSTer-devel/Arcade-Qix_MiSTer/issues/5">Permission request</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="50%"><a href="Qix/"><img src="docs/assets/arcade/qix/marquee-color.jpg" alt="Qix marquee" width="480"></a><br><h3><a href="Qix/">Qix</a></h3><strong>Taito - 1981</strong><br><em>Awaiting permission from RodimusFVC</em><br><br><a href="https://github.com/bazset/Qix_Pocket">Project page</a> &middot; <a href="https://github.com/MiSTer-devel/Arcade-Qix_MiSTer/issues/5">Permission request</a></td>
 <td align="center" valign="top" width="50%">
 <a href="Space_Gun/"><img src="docs/assets/readme/spacegun.jpg" alt="Space Gun arcade marquee" width="480"></a><br>
 <h3><a href="Space_Gun/">Space Gun</a></h3>
@@ -339,7 +349,6 @@ Rescue hostages in an alien-infested spaceship.<br><br>
 <a href="Space_Gun/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a><br><br>
 <a href="Space_Gun/#pocket-setup">Availability</a> · <a href="Space_Gun/#play-controls">Controls</a> · <a href="https://images.launchbox-app.com/984d1ef8-ddde-4c67-b68f-de5c6bbed335.jpg">Original art</a>
 </td>
-<td width="50%"></td>
 </tr>
 </table>
 

@@ -3,6 +3,12 @@
 
 # What's new
 
+## December 12, 2026 - Diamond Run (in development)
+
+- Added KH Video's 1989 maze/digging arcade game to the development lab. BAZSET's existing MiSTer FPGA core is being adapted for Analogue Pocket; the optimized core has fit and basic real-ROM startup simulation has passed. Timing closure, gameplay/audio checks and hardware validation remain pending. No public ZIP or ROMs are available. [Development guide](../Diamond_Run/) · [Arcade website](https://bazset.github.io/OpenFPGA_BAZSET/#diamond_run).
+
+
+
 ## December 12, 2026 - Chase H.Q. Pocket development
 
 - The B02-derived Taito Z arcade racing port is in development for Analogue Pocket. Resource optimization, startup and hardware qualification remain underway. Initial target: World set (chasehq.zip). No public package or ROM Builder yet. [Game guide](../Chase_HQ/) / [Arcade page](https://bazset.github.io/OpenFPGA_BAZSET/#chase_hq).
