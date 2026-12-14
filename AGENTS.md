@@ -106,3 +106,15 @@ Before starting any new Pocket port, verify and record explicit redistribution r
 ## GOLDEN RULE 61 - ROM Builder parity with supported games (owner directive 2026-12-13)
 
 Every change to the ROM sets, supported games, board profiles, revisions, ROM layout or asset naming of any BAZSET core must update and requalify the corresponding ROM Builder in the same change. The supported-game manifest, builder menu/recipes, Pocket instance metadata/data slots or MiSTer MRA, About text, README, website, compatibility table and ROM Builder guide must agree. Build the standalone graphical executable from the updated source; publish the same executable inside the ROM-free ZIP and separately, with identical SHA-256. Test every advertised set using lawful local archives (including relevant split/merged parent dependencies), exact output size/header/hash and SD path; verify GUI launch, bad-input rejection and safe overwrite behavior. Record the results and actual artifact hash before release. Do not ship a new game with a stale builder, and do not claim untested variants are supported. Where a core's ROM contract is unchanged, revalidate and reuse the exact passing builder; no unnecessary FPGA/Quartus build. Development-only core builders stay private until release gates are met.
+
+
+<!-- BAZSET_GOLDEN_RULE_64 -->
+## GOLDEN RULE 64 - No game ROM uploads — mandatory legal protection (owner directive 2026-12-13)
+Never upload any game ROMs, extracted or converted payloads, ROM-bearing caches, archives or embedded ROM data to public OR private remote services. Keep owner test ROM assets on the local PC/SD only. Users supply their own ROMs. Recursively audit staged files, packages and builder/adapter resources and verify public downloads; BLOCK release on ROM data or uncertain provenance.
+Read [the full mandatory standard](docs/BAZSET_NO_ROM_UPLOADS_GOLDEN_RULE_64_20261213.md).
+
+
+<!-- BAZSET_GOLDEN_RULE_65 -->
+## GOLDEN RULE 65 - Mandatory Pocket Manager catalogue update for every core release (owner directive 2026-12-13)
+Every Pocket core/game release or update must update and verify the live Pocket_Manager/catalogue.json in the same release workflow, including all supported games, exact pinned ROM-free ZIP, hashes, metadata, artwork and any qualified immutable adapter. Run catalogue consistency checks and verify existing manager refresh/install. Never change manager app code, executable, application version or manager-release.json merely for a core release. Completion is blocked until catalogue parity and live refresh pass.
+Read [the full mandatory standard](docs/BAZSET_POCKET_MANAGER_CATALOGUE_PARITY_GOLDEN_RULE_65_20261213.md).
