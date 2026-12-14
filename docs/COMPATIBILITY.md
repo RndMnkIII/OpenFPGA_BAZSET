@@ -100,7 +100,7 @@ All public packages omit game ROMs. Use the included builder where provided and 
 | [Dooyong Arcade](../Dooyong_Arcade/) | 25 MAME 0.289 variants, see game guide | [Guide](../Dooyong_Arcade/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Dyger](../Dyger/) | dyger.zip, turtship.zip | [Guide](../Dyger/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Galaxian Hardware](../Galaxian_Hardware/) | 23 selectable sets (21 named titles); [exact set list](../Galaxian_Hardware/#games) | [Controls](../Galaxian_Hardware/#play-controls) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
-| [Gorf](../Gorf/) | `gorf.zip` (World, 8 chips) and `votrsc01.zip` (sc01.bin) | [Guide](../Gorf/README.md) | Included Python builder; [setup](ROM_BUILDER_GUIDE.md) |
+| [Gorf](../Gorf/) | `gorf.zip` (World, 8 chips) and `votrsc01.zip` (sc01.bin) | [Guide](../Gorf/README.md) | Included Windows GUI; Python fallback; [setup](ROM_BUILDER_GUIDE.md) |
 | [Great 1000 Miles Rally 2](../Great_1000_Miles_Rally_2/) |gtmr2.zip (gtmr2a merged), gtmr2u.zip | [Guide](../Great_1000_Miles_Rally_2/README.md) | Included native Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Irem M62](../Irem_M62/) |ldrun.zip, ldrun2.zip, ldrun3.zip, ldrun4.zip, kungfum.zip, horizon.zip, battroad.zip, kidniki.zip, spelunkr.zip, spelunk2.zip, youjyudn.zip, spartanx.zip, spelunkrj.zip, ldrun3jc.zip, yanchamr.zip | [Guide](../Irem_M62/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Krull](../Krull/) | krull.zip | [Guide](../Krull/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |

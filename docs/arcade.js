@@ -9,7 +9,7 @@
   const normalise = str => str.normalize('NFKD').toLowerCase()
     .replace(/&/g, ' and ').replace(/['’]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
   const index = cards.map(card => normalise([
-    card.dataset.search, ...[...card.querySelectorAll('h3, .studio, .meta, .description, dd, .facts')]
+    card.dataset.search, ...[...card.querySelectorAll('h3, .studio, .meta, .card-genre, .description, dd, .facts, .rom-table')]
       .map(node => node.textContent)
   ].join(' ')));
   let filter = 'all';
@@ -39,6 +39,27 @@
   });
   bar.hidden = false;
   apply();
+
+  // Larger ROM catalogues start collapsed; the full table remains searchable and
+  // visible without JavaScript. Keep the chosen expansion state when reopening.
+  for (const group of document.querySelectorAll('.release-roms')) {
+    const total = Number(group.dataset.setCount);
+    if (total <= 7) continue;
+    const table = group.querySelector('.rom-table-wrap');
+    const toggle = document.createElement('button');
+    toggle.type = 'button';
+    toggle.className = 'button quiet rom-list-toggle';
+    table.id = 'roms-' + group.closest('.game-card').id;
+    toggle.setAttribute('aria-controls', table.id);
+    const setOpen = open => {
+      table.hidden = !open;
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.textContent = (open ? 'Hide ' : 'View all ') + total + ' ROM sets';
+    };
+    toggle.addEventListener('click', () => setOpen(table.hidden));
+    table.before(toggle);
+    setOpen(false);
+  }
 
   const dialog = document.getElementById('game-info');
   if (dialog && typeof dialog.showModal === 'function') {
@@ -71,7 +92,7 @@
         const banner = marquee.cloneNode(true);
         banner.querySelector('button').remove();
         body.replaceChildren(banner);
-        for (const node of card.querySelectorAll('.description, .meta, .card-actions > a')) {
+        for (const node of card.querySelectorAll('.description')) {
           body.append(node.cloneNode(true));
         }
         // Move the original gallery to preserve its load/error state.

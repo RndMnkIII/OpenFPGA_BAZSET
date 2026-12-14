@@ -560,3 +560,62 @@ footer .footer-social-arrow{font-size:12px;justify-self:end;text-align:center;op
   footer .social{grid-template-columns:minmax(0,1fr);gap:8px}
   footer .social .footer-social-link{min-height:46px;padding:9px 12px}
 }
+
+/* Consistent catalogue cards and core-information panels. */
+.game-card .marquee img { object-fit:contain; }
+.game-card .brapboys img,.game-card .dragngun img,.game-card .galpani2 img,.game-card .spacegun img { object-fit:cover; }
+.game-card .segasys12 img { object-fit:contain; }
+.game-body .card-genre { font-size:12px;font-weight:700;color:var(--muted);margin:0 0 8px;line-height:1.4; }
+.game-body h3 { overflow-wrap:anywhere; }
+.game-card .studio { align-items:flex-start; }
+.game-card .studio .status { white-space:nowrap; }
+.game-card .studio .eyebrow { min-width:0; }
+.game-card .card-actions { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;align-items:stretch; }
+.game-card .card-actions > .button,.game-card .card-actions > details > summary { min-width:0;width:100%;height:100%;min-height:46px;text-align:center;white-space:normal;font-size:13px;padding:9px 8px; }
+.game-card .card-actions > details { min-width:0; }
+.game-card .card-actions > details[open] { grid-column:1/-1; }
+.game-card .card-actions > details[open] > summary { height:auto; }
+.game-card .card-actions > details[open] .dossier { padding-top:14px; }
+.game-card .meta { margin:14px 0 18px;align-items:flex-start;gap:6px; }
+.game-card .meta span { max-width:100%;overflow-wrap:anywhere; }
+#game-info { width:min(850px,94vw); }
+#game-info .dialog-content .marquee img { object-fit:contain; }
+#game-info .dialog-content .marquee { background:#030309; }
+#game-info .dialog-content .description { margin:16px 0; }
+.dossier .release-quick { background:#0f1023;border-color:#3e3b56;margin:16px 0 22px;padding:18px; }
+.dossier .release-quick h4,.dossier .release-roms h4 { font:400 20px/1.3 Russo,Arial,sans-serif;color:var(--paper);margin:0 0 14px; }
+.dossier .release-facts { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:#38364e;border:1px solid #38364e;border-radius:7px;overflow:hidden; }
+.dossier .release-facts > div { display:block;min-width:0;background:#18182c;padding:10px 12px; }
+.dossier .release-facts > .wide { grid-column:1/-1; }
+.dossier .release-facts dt { font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#b5b4ce;font-weight:700;margin:0 0 3px; }
+.dossier .release-facts dd { font-size:14px;line-height:1.4;margin:0;color:#faf9ff;overflow-wrap:anywhere; }
+.dossier .detail-actions { display:flex;flex-wrap:wrap;gap:9px;margin:15px 0 9px;align-items:stretch; }
+.dossier .detail-actions .button { min-height:44px;padding:10px 13px;flex:1 1 125px;min-width:0;text-align:center;white-space:normal; }
+.dossier .detail-links { margin:12px 0 0;line-height:1.8; }
+.dossier .availability { margin:9px 0 0;line-height:1.5; }
+.dossier .release-roms { margin:0 0 24px;padding:14px 16px;background:#101022;border:1px solid #3e3b56;border-radius:8px; }
+.dossier .release-roms h4 { margin-bottom:6px; }
+.dossier .release-roms h4 span { color:var(--cyan);font:600 15px Space,sans-serif; }
+.dossier .release-roms .fine { margin:0 0 12px; }
+.dossier .rom-table-wrap { overflow-x:auto; }
+.dossier .rom-table { width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.4; }
+.dossier .rom-table th,.dossier .rom-table td { text-align:left;padding:8px 10px;vertical-align:top;overflow-wrap:anywhere;border-bottom:1px solid #38364e; }
+.dossier .rom-table th { font-size:12px;font-weight:700;color:var(--cyan);background:#201d35; }
+.dossier .rom-table th:first-child { width:54%; }
+.dossier .rom-table td code { font-size:12px;white-space:normal; }
+.dossier .rom-table tr:nth-child(even) td { background:#18172c; }
+.dossier .rom-list-toggle { min-height:42px;width:100%;margin:6px 0 8px; }
+@media(max-width:700px){
+ .game-card .card-actions > .button,.game-card .card-actions > details > summary { font-size:13px; }
+ #game-info { width:94vw; }
+ .dossier .release-quick,.dossier .release-roms { padding:12px; }
+ .dossier .release-facts > div { padding:8px; }
+ .dossier .release-facts dd { font-size:13px; }
+ .dossier .rom-table { font-size:12px; }
+ .dossier .rom-table th,.dossier .rom-table td { padding:7px 6px; }
+}
+@media(max-width:390px){
+ .game-card .studio { flex-wrap:wrap; }
+ .dossier .detail-actions .button { flex-basis:100%; }
+ .dossier .release-facts { grid-template-columns:minmax(0,1fr); }
+}
