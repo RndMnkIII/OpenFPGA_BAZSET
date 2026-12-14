@@ -1,6 +1,6 @@
 import json,pathlib,subprocess,urllib.request,concurrent.futures,hashlib
 P=pathlib.Path(__file__).resolve().parents[1]
-packs=[('dyreschlock/pocket-platform-images','Dyreschlock'),('Shissa43/Analogue-Pocket-Platform-Art','Shissa43'),('terminator2k2/Analogue-Pocket-Core-Art','Terminator2k2')]
+packs=[('dyreschlock/pocket-platform-images','Dyreschlock'),('Shissa43/Analogue-Pocket-Platform-Art','Shissa43'),('terminator2k2/Analogue-Pocket-Core-Art','Terminator2k2'),('syltendo/pocket-platform-images','Syltendo'),('Skyyblaze/Hyperdimension-Pocket-Core-Art','Skyyblaze')]
 names={}; art={}
 def fetch(url):
  req=urllib.request.Request(url,headers={'User-Agent':'BAZSET-Pocket-Manager'});return urllib.request.urlopen(req,timeout=20).read()
