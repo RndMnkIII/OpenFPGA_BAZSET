@@ -18,6 +18,6 @@ foreach ($f in Get-ChildItem -LiteralPath $instances -Filter '*.json' -File) {
     }
 }
 Write-Host ("ROM files verified: {0}/{1}; missing or mismatched: {2}" -f ($total-$bad),$total,$bad)
-if ($total -ne 57 -or $bad) { exit 1 }
-Write-Host 'All 57 ROM files match their game definitions. Gameplay still requires Pocket testing.'
+if ($total -ne 59 -or $bad) { exit 1 }
+Write-Host 'All 59 ROM files match their game definitions. Gameplay still requires Pocket testing.'
 exit 0

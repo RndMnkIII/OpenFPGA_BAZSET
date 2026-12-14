@@ -225,3 +225,5 @@ Public ROM-free P024 (0.24.4) package, using the owner-tested FPGA image unchang
 Historical experimental package; New Generation and Red Earth privately tested, other titles unqualified. Newer development separate.
 
 See each game's documentation for technical history and full qualification details.
+
+- Sega System 1 / 2: 1.0.1 (P001), Ninja Princess (Japan) and Seishun Scandal (Japan); 59 game definitions verified.

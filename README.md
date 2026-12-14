@@ -452,3 +452,5 @@ No new FPGA compilation. Every listed new ROM and existing builder entry has pas
 - **Sega System E 1.0.1**: Astro Flash (Japan).
 - **Seicross 1.0.2**: Radical Radial (Japan).
 - **Taito F2 1.0.1**: Cameltry (Japan), Dino Rex (Japan), Don Doko Don (Japan), Drift Out (Japan), Euro Champ '92 (Japan), Final Blow (Japan), Hat Trick Hero (USA), Runark (Japan), Gun & Frontier (Japan), Mizubaku Daibouken (Japan), Mega Blast (Japan), Metal Black (Japan), PuLiRuLa (Japan), Majestic Twelve (Japan), The Ninja Kids (Japan), Thunder Fox (Japan).
+
+- Sega System 1 / 2: 1.0.1 (P001), Ninja Princess (Japan) and Seishun Scandal (Japan); 59 game definitions verified.

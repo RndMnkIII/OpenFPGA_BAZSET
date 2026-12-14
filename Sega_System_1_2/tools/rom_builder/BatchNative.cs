@@ -77,7 +77,7 @@ static class Batch {
     string md5=((string)n.Attribute("md5")??"").Trim();if(md5!=""&&!String.Equals(md5,"none",StringComparison.OrdinalIgnoreCase)&&!System.Text.RegularExpressions.Regex.IsMatch(md5,@"\A[0-9a-fA-F]{32}\z"))throw new Exception("Malformed MRA reference MD5");string recipe=n.ToString(SaveOptions.DisableFormatting);string fp=Engine.Hash(System.Text.Encoding.UTF8.GetBytes(Canonical(n)+"|"+Convert.ToBase64String(header)));
     if(!seen.Add(set+"-"+fp))continue;
     var archives=((string)n.Attribute("zip")??"").Split('|').Concat(new[]{set+".zip"}).Select(x=>x.Trim()).Where(x=>!String.IsNullOrWhiteSpace(x)).Distinct(StringComparer.OrdinalIgnoreCase).ToArray();
-    list.Add(new Variant{setname=set,title=(string)root.Element("name")??set,output=set+".rom",archives=archives,recipe=recipe,size=524288,md5=md5,header=header,sha256=fp});
+    list.Add(new Variant{setname=set,title=(string)root.Element("name")??set,output=(set=="nprinceso"||set=="sscandal")?((string)root.Element("name")??set)+".rom":set+".rom",archives=archives,recipe=recipe,size=524288,md5=md5,header=header,sha256=fp});
    }catch(Exception e){invalid++;note("SKIPPED PROFILE: "+Path.GetFileName(file)+" - "+e.Message);}
   }
   foreach(var g in list.GroupBy(x=>x.output,StringComparer.OrdinalIgnoreCase).Where(x=>x.Count()>1))foreach(var v in g)v.output=Path.GetFileNameWithoutExtension(v.output)+"-"+v.sha256.Substring(0,10)+".rom";

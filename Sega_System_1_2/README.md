@@ -26,7 +26,7 @@
 
 [Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#sega_system_1_2) · [Compatibility](../docs/COMPATIBILITY.md)
 
-**Released · B01 (P001) · Varies by title**
+**Released · 1.0.1 (P001) · Varies by title**
 
 Owner smoke test passed; full catalogue and multiplayer unverified.
 
@@ -40,15 +40,15 @@ I spent a long time developing and refining my Sega System 1/2 core for MiSTer F
 
 This is one **Arcade Multi** core, covering a whole family of Sega arcade classics rather than separate downloads for every game. Rescue hostages in Choplifter, gather little birds in Flicky, race against the clock in Wonder Boy and equip your hero for the next boss in Monster Land.
 
-**B01 (P001) public beta is available!** Owner reported successful Pocket operation on December 11, 2026. All 57 ROM asset checksums passed; individual catalogue gameplay and timing closure are not fully qualified.
+**1.0.1 (P001) public beta is available!** Owner reported successful Pocket operation on December 11, 2026. All 59 ROM asset checksums passed; individual catalogue gameplay and timing closure are not fully qualified.
 
 **[Download SegaSystem12_Pocket.zip](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_1_2/SegaSystem12_Pocket.zip)** (ROM-free).
 
-| Pocket guide | Arcade Multi · B01 (P001) |
+| Pocket guide | Arcade Multi · 1.0.1 (P001) |
 | :--- | :--- |
 | Original display | Varies by title |
 | Multiplayer | Owner smoke test passed. Full catalogue and multiplayer unverified |
-| ROM input | [57 game/version profiles](#game-and-mame-rom-catalogue) |
+| ROM input | [59 game/version profiles](#game-and-mame-rom-catalogue) |
 
 [Compatibility dashboard](../docs/COMPATIBILITY.md) · [What’s new](../docs/WHATS_NEW.md) · [Report a core issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
@@ -128,12 +128,12 @@ This is one **Arcade Multi** core, covering a whole family of Sega arcade classi
 | Core format | Arcade Multi |
 | MiSTer baseline | BAZSET B24 (October 2026 source preview) |
 | Pocket development snapshot | P001 |
-| Current ROM catalogue | 57 game/version profiles |
+| Current ROM catalogue | 59 game/version profiles |
 | Status | **Released - B01 public beta; owner smoke test passed** |
 
 ## Game and MAME ROM catalogue
 
-The actual B01 instance catalogue contains 57 game/version profiles (55 ordinary, two experimental special-control entries: Dakkochan House and Water Match). MAME parent archives may also be required for split/merged sets; the builder discovers them recursively. A filename alone does not guarantee the required checksums match.
+The actual B01 instance catalogue contains 59 game/version profiles (55 ordinary, two experimental special-control entries: Dakkochan House and Water Match). MAME parent archives may also be required for split/merged sets; the builder discovers them recursively. A filename alone does not guarantee the required checksums match.
 
 | Game / revision | MAME set | Pocket asset |
 |---|---|---|
@@ -253,3 +253,5 @@ Follow my arcade builds on [Patreon](https://www.patreon.com/c/bazset) for Quips
 **Happy Gaming!**
 
 </div>
+
+Two additional selectable Japanese titles: Ninja Princess (Japan), Seishun Scandal (Japan). All 59 game definition ROM hashes verified with the native Windows builder. Original FPGA bitstream unchanged.

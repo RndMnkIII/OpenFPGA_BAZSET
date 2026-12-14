@@ -56,7 +56,7 @@ def load_profiles(directory):
     for p in unique:
         if 'name' in p:
             suffix='-'+p['fingerprint'][:10] if counts[p['name'].casefold()]>1 else ''
-            p['output']=p['name']+suffix+'.rom'
+            p['output']=(p['title'] if p['name'] in ('nprinceso','sscandal') else p['name'])+suffix+'.rom'
     collisions=Counter(p['output'].casefold() for p in unique if 'output' in p)
     for p in unique:
         if 'output' in p and collisions[p['output'].casefold()]>1:

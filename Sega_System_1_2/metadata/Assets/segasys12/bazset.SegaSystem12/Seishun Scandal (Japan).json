@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "Seishun Scandal (Japan).rom",
+        "md5": "eaba90cb425ad31216b8a7fcdb468c63"
+      }
+    ],
+    "memory_writes": []
+  }
+}

@@ -1,5 +1,5 @@
-BAZSET Sega System 1 / 2 - B01 (P001) public beta compatibility ledger
-57 game instances: 55 ordinary candidates, two experimental special-control entries (Dakkochan House, Water Match). Owner reported success on Pocket; individual games and full catalogue gameplay are not independently hardware-verified.
+BAZSET Sega System 1 / 2 - 1.0.1 (P001) public beta compatibility ledger
+59 game instances: 55 ordinary candidates, two experimental special-control entries (Dakkochan House, Water Match). Owner reported success on Pocket; individual games and full catalogue gameplay are not independently hardware-verified.
 Input ZIP names correspond to MAME sets; individual clone dependencies can use parent ZIPs.
 Fit and assembly succeeded; timing signoff is incomplete (timing_pass=false). Board receiver timing and full gameplay remain unqualified. All 57 local ROM assets matched their APF instance checksums.
 Cheat scope: ONLY wbmlvcd (English Virtual Console Decrypted) has seven BETA default-off nonpersistent cheats. wbmlvc is a different instance and cheat-ineligible. Other Monster Land versions receive no cheats.
@@ -188,3 +188,5 @@ Historical rows without separate qualified instance:
 - Wonder Boy (World English, 315-5177).mra (wboy.zip): not qualified for release
 
 This list records development evidence only. No hardware-qualified claims; no ROMs included.
+
+Two additional selectable Japanese titles: Ninja Princess (Japan), Seishun Scandal (Japan). All 59 game definition ROM hashes verified with the native Windows builder. Original FPGA bitstream unchanged.
