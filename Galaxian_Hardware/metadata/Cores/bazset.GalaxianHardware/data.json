@@ -1,0 +1,19 @@
+{
+  "data": {
+    "magic": "APF_VER_1",
+    "data_slots": [
+      {
+        "name": "Arcade Game",
+        "id": 1,
+        "required": true,
+        "parameters": 8,
+        "extensions": [
+          "rom"
+        ],
+        "address": "0x20000000",
+        "size_maximum": 82016,
+        "nonvolatile": false
+      }
+    ]
+  }
+}

@@ -3,6 +3,10 @@
 
 # What's new
 
+## December 13, 2026 - Galaxian Hardware released
+
+- [Galaxian Hardware](../Galaxian_Hardware/) 1.0.0 (P117): **23 selectable sets, 21 named titles** in one shared FPGA implementation. Owner-tested; 23/23 startup simulations, correct orientation, Sky Base graphics fix. [Complete game list](../Galaxian_Hardware/#games) and included Windows builder.
+
 ## December 13, 2026 - BAZSET Pocket Manager Windows preview
 
 - [Pocket Manager](pocket-manager/) v0.3.1: free Windows collection installer, live core catalogue and application-update checks, safe core removal, ROM filename cleanup, artwork repair and offline operation. Released core count is unchanged.

@@ -1,0 +1,20 @@
+{
+  "version": "1.0.0",
+  "build": "P117",
+  "owner_hardware_result": "Owner reported P117 working perfectly on Analogue Pocket, 2026-12-13",
+  "selectable_sets": 23,
+  "title_families": 21,
+  "simulation_startup_passed": 23,
+  "ALMs": 4026,
+  "M10K": 60,
+  "DSP": 3,
+  "minimum_internal_slack_ns": 0.119,
+  "timing_rows_passed": 80,
+  "bitstream_sha256": "02f13edd431c347ba44abafe8e71095aed2ae8e921cc47b1c13d0e1ee7a21232",
+  "builder_sha256": "162bc777ea7357e27e3f9046849c7d93aff8048a142d73468594370ac6a7920a",
+  "zip_sha256": "5a96447606e4ccc2ac6dde3cfe71e2f0b624d372b12ce190cbc76dae5475611e",
+  "zip_bytes": 10545645,
+  "roms_in_zip": false,
+  "source_files": 47,
+  "validator": "openfpga-validator@0.7.0 exit 0"
+}

@@ -1,0 +1,8 @@
+BAZSET - original shared Galaxian-family FPGA implementation and Pocket integration.
+Namco, Nichibutsu and other respective original game developers and rights holders.
+MAME Galaxian driver: hardware behavior reference (BSD-3-Clause), pinned revision
+afb4e147df7f6bed9d872664387fe07bf7dbbf4d:
+https://github.com/mamedev/mame/blob/afb4e147df7f6bed9d872664387fe07bf7dbbf4d/src/mame/galaxian/galaxian.cpp
+T80 Z80 implementation: retain exact accompanying license and HDL notices.
+Analogue Pocket APF SDK: vendor framework; required separately for building source.
+Original game ROMs not distributed. Marquee: existing BAZSET catalogue artwork.
