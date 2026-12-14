@@ -1,5 +1,7 @@
-# GOLDEN RULE 65 - Private manager and catalogue parity
+# GOLDEN RULE 65 - Separate private and public managers, catalogue parity
 
-Owner directive, December 14, 2026: the full Pocket Manager is withdrawn from public distribution. Keep its application, source, catalogue and adapters on the owner's PC only. Continue to maintain the owner-only catalogue for each released core with correct package checksums, artwork, supported games and qualified local converters.
+The owner-only manager and its source, binaries and online game-file functions stay local to the owner. Do not publish these or advertise the private edition.
 
-The public FPGA collection, individual ROM-free core packages, individual ROM builders, compatibility tables and arcade website continue normally. Do not publish a replacement tool until it has been separately qualified as BAZSET-only, local game-file conversion and expressly approved for publication by the owner.
+The public BAZSET Pocket Manager is BAZSET-collection only. Game files are converted from the user's own legally sourced local files. Require the local ownership/authorization agreement. No third-party community core library, online game-file retrieval or game ROMs may be present in the public source, binaries, ZIP, catalogue or website. Official BAZSET ROM-free packages, qualified adapters and artwork may be downloaded using validated hashes.
+
+Maintain separate catalogue and application release feeds; every future core release must update and validate both catalogues, their supported titles, pin/checksum, artwork, local converter and first-release date. Public application releases are independently qualified and never contain private code or dependencies. Keep all saves and shared files safe during asset deletion.
