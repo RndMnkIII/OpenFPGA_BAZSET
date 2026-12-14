@@ -1714,10 +1714,10 @@
     {
       "id": "galaxian_hardware",
       "title": "Galaxian Hardware",
-      "version": "1.0.0",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/9c0c893eed4d3890b6ca02cad31f80b67f90a541/Galaxian_Hardware/Galaxian_Hardware_Pocket.zip",
-      "package_sha256": "5a96447606e4ccc2ac6dde3cfe71e2f0b624d372b12ce190cbc76dae5475611e",
-      "package_size": 10545645,
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/fef932e81150fc3d2235a77d51f1642be8a3633f/Galaxian_Hardware/Galaxian_Hardware_Pocket.zip",
+      "package_sha256": "cec83322e55d87d0b11dfd3f38cdc5e022d506a29c8f3e6839477700429e4a17",
+      "package_size": 10546803,
       "core_ids": [
         "bazset.GalaxianHardware"
       ],
@@ -1742,13 +1742,18 @@
         },
         {
           "path": "Cores/bazset.GalaxianHardware/core.json",
-          "sha256": "d640db6eaf5e40b01e5716c0581c66bf18c4d7b2e4343a8f987e38da00a4d02e",
+          "sha256": "3f95530bbe2a259615334dbb4a30a229d9c74b5100ae6877a5f72db73051b6e6",
           "size": 798
         },
         {
           "path": "Cores/bazset.GalaxianHardware/data.json",
           "sha256": "2dcee01cdc8119c1448fcebd079b5d133c9853c31c0447fb01ba5d474a9ada56",
           "size": 331
+        },
+        {
+          "path": "Cores/bazset.GalaxianHardware/icon.bin",
+          "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+          "size": 2592
         },
         {
           "path": "Cores/bazset.GalaxianHardware/info.txt",
@@ -1790,7 +1795,7 @@
       "adapter_sha256": "7b7131188e1d8e2ab1ec930955cf5321f02fc219e74bdee5963022960b1c887d",
       "extras": [],
       "mode": "common",
-      "release_date": "2026-12-13",
+      "release_date": "2026-12-14",
       "games": [
         {
           "title": "Astrians",
@@ -9377,7 +9382,7 @@
       "first_release_at": "2026-12-14T01:21:34+00:00"
     }
   ],
-  "generated_at": "2026-12-14T04:38:55.033216+00:00",
+  "generated_at": "2026-12-14T05:47:57.616208Z",
   "previews": [
     {
       "id": "cps3",

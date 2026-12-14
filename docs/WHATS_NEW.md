@@ -3,6 +3,11 @@
 
 # What's new
 
+## December 14, 2026 - Pocket Manager v0.3.8 and Galaxian branding
+
+- [Pocket Manager](pocket-manager/) v0.3.8: compact one-click marquee gallery with custom greyscale import, SD card profiles, simplified newest-build filter and online-first verified BAZSET game files with local MAME fallback.
+- [Galaxian Hardware](../Galaxian_Hardware/) 1.0.1: standard BAZSET menu icon restored. Original owner-tested P117 bitstream and ROM builder unchanged. No new FPGA compile.
+
 ## December 13, 2026 - Galaxian Hardware released
 
 - [Galaxian Hardware](../Galaxian_Hardware/) 1.0.0 (P117): **23 selectable sets, 21 named titles** in one shared FPGA implementation. Owner-tested; 23/23 startup simulations, correct orientation, Sky Base graphics fix. [Complete game list](../Galaxian_Hardware/#games) and included Windows builder.

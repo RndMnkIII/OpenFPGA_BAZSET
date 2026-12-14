@@ -34,6 +34,9 @@ def validate():
    preview_seen.add(cid);check(bool(k.get('preview_status')) and bool(k.get('known_issues')) and cid not in released,cid+': invalid preview classification')
   else:
    seen.add(cid);check(not k.get('preview_status'),cid+': released core classified as preview')
+  for core in k['core_ids']:
+   icon=next((f for f in k['files'] if f['path']=='Cores/'+core+'/icon.bin'),None)
+   check(icon is not None and icon.get('size')==2592 and icon.get('sha256')=='a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873',cid+': missing or incorrect standard BAZSET menu icon (Golden Rule 66)')
   try:
    u=urlsplit(k['url']);m=re.fullmatch(r'/bazset/OpenFPGA_BAZSET/([a-fA-F0-9]{40})/(.*\.zip)',unquote(u.path))
    check(u.scheme=='https' and u.netloc=='raw.githubusercontent.com' and m is not None,cid+': ZIP must be pinned to an official immutable commit')

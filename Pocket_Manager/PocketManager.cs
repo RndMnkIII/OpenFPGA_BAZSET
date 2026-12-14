@@ -54,29 +54,28 @@ public static class Manager {
  static HashSet<string> ArchiveIndex(string folder){var names=new HashSet<string>(StringComparer.OrdinalIgnoreCase);if(!Directory.Exists(folder))return names;var todo=new Stack<string>();todo.Push(folder);while(todo.Count>0){var dir=todo.Pop();try{foreach(var file in Directory.GetFiles(dir,"*.zip"))names.Add(Path.GetFileName(file));foreach(var sub in Directory.GetDirectories(dir))if((File.GetAttributes(sub)&FileAttributes.ReparsePoint)==0)todo.Push(sub);}catch(UnauthorizedAccessException){}catch(IOException){}}return names;}
  static RomIssue ExplainRom(Core c,Game g,HashSet<string> names,string error){var expected=g.archives??new string[0];var found=expected.Where(names.Contains).ToArray();var absent=expected.Where(n=>!names.Contains(n)).ToArray();return new RomIssue{core=c.title,title=g.title,expected=expected.Length==0?"Consult the core builder":String.Join(", ",expected),found=found.Length==0?"None":String.Join(", ",found),absent=absent.Length==0?"None (named archives present; check contents/revision)":String.Join(", ",absent),reason=error};}
  static void Build(Core c,Game g,int i,string rom,string stage,string exe){string receipt=Path.Combine(stage,"receipt-"+i+".txt");string output=Safe(stage,g.output);Directory.CreateDirectory(Path.GetDirectoryName(output));if(c.mode=="common")Run(exe,rom,stage,i.ToString());else if(c.mode=="speech"){var a=new List<string>{"--verify",FindArchive(rom,g.archives[0]),FindArchive(rom,g.archives[1]),stage,receipt};if(c.id=="gorf")a.Add("standard");Run(exe,a.ToArray());}else if(c.mode=="diamond")Run(exe,FindArchive(rom,g.archives[0]),output);else if(c.mode=="upl")Run(exe,g.set,FindArchive(rom,g.archives[0]),Path.GetDirectoryName(output));else if(c.mode=="gp2"){var args=new List<string>{"--archives"};args.AddRange(g.archives.Select(n=>FindArchive(rom,n)).Where(File.Exists).Distinct());if(args.Count==1)throw new Exception("Required MAME archives not found.");args.AddRange(new[]{"--region",g.set,"--output",Path.GetDirectoryName(output)});Run(exe,args.ToArray());}else throw new Exception("Unsupported adapter");}
- public static Result Execute(Catalog cat,IEnumerable<Core> selected,string sd,string rom,string offline,bool verify,bool sandbox,Action<string> log,Func<bool> cancelled,bool cleanOnly=false,bool forceOffline=false){
+ public static Result Execute(Catalog cat,IEnumerable<Core> selected,string sd,string rom,string offline,bool verify,bool sandbox,Action<string> log,Func<bool> cancelled,bool cleanOnly=false,bool forceOffline=false,CommunitySourceConfig onlineSource=null,HashSet<string> requestedGames=null){
   bool install=!verify&&!cleanOnly;
-  sd=Path.GetFullPath(sd);rom=!install&&String.IsNullOrWhiteSpace(rom)?sd:Path.GetFullPath(rom);
-  if(!Directory.Exists(sd)||(install&&!Directory.Exists(rom)))throw new Exception("Choose existing SD and MAME folders.");
-  if(install&&(String.Equals(sd.TrimEnd('\\'),rom.TrimEnd('\\'),StringComparison.OrdinalIgnoreCase)||rom.StartsWith(sd.TrimEnd('\\')+"\\",StringComparison.OrdinalIgnoreCase)))throw new Exception("MAME folder must be separate from SD card.");
+  sd=Path.GetFullPath(sd);bool localAvailable=Directory.Exists(rom);rom=localAvailable?Path.GetFullPath(rom):"";bool useOnline=install&&!forceOffline&&!NetworkDisabled&&onlineSource!=null&&onlineSource.authorized;
+  if(!Directory.Exists(sd)||(install&&!localAvailable&&!useOnline))throw new Exception("Choose the SD card and an authorized online source or local MAME folder.");
+  if(install&&localAvailable&&(String.Equals(sd.TrimEnd('\\'),rom.TrimEnd('\\'),StringComparison.OrdinalIgnoreCase)||rom.StartsWith(sd.TrimEnd('\\')+"\\",StringComparison.OrdinalIgnoreCase)))throw new Exception("MAME folder must be separate from SD card.");
   if(!sandbox){string root=Path.GetPathRoot(sd);if(!String.Equals(sd.TrimEnd('\\'),root.TrimEnd('\\'),StringComparison.OrdinalIgnoreCase)||String.Equals(root,Path.GetPathRoot(Environment.SystemDirectory),StringComparison.OrdinalIgnoreCase))throw new Exception("Select the root of a non-system SD drive (e.g. D:\\).");}
   string run=DateTime.Now.ToString("yyyyMMdd-HHmmss")+"-"+Guid.NewGuid().ToString("N").Substring(0,6);string temp=Path.Combine(Data,"staging",run),backup=Path.Combine(Data,"backups",run),cache=Path.Combine(Data,"cache");Directory.CreateDirectory(temp);Directory.CreateDirectory(cache);
-  var res=new Result();HashSet<string> archiveNames=null;var records=new Dictionary<string,string>(StringComparer.OrdinalIgnoreCase);string ledger=Path.Combine(Data,"ledgers",HashText(sd.ToUpperInvariant())+".json");if(File.Exists(ledger))try{records=Json().Deserialize<Dictionary<string,string>>(File.ReadAllText(ledger));}catch{}
+  var res=new Result();var sourceCache=new CommunityIndexCache();HashSet<string> archiveNames=null;var records=new Dictionary<string,string>(StringComparer.OrdinalIgnoreCase);string ledger=Path.Combine(Data,"ledgers",HashText(sd.ToUpperInvariant())+".json");if(File.Exists(ledger))try{records=Json().Deserialize<Dictionary<string,string>>(File.ReadAllText(ledger));}catch{}
   try{foreach(var c in selected){if(cancelled())break;log(c.title+"  |  "+c.version);string stage=Path.Combine(temp,c.id);Directory.CreateDirectory(stage);string back=Path.Combine(backup,c.id);var ready=new HashSet<string>(StringComparer.OrdinalIgnoreCase);bool metadataSafe=true;
    try {
     RomNames.Validate(c);
     foreach(var g in c.games)if(!Allowed(c,g.output)||!Allowed(c,g.canonical_output)||g.legacy_outputs.Any(a=>!Allowed(c,a)))throw new Exception("Unexpected ROM output or alias path.");
     if(cleanOnly&&!c.core_ids.Any(id=>File.Exists(Safe(sd,"Cores/"+id+"/data.json")))){log("  SKIP: core is not installed.");continue;}
-    string exe=null,profiles=null;
+    string exe=null,profiles=null;bool segaConverted=false;
+    Action prepareLocal=()=>{if(!localAvailable)throw new Exception("No verified online ROM for this recipe; supply the required MAME ZIPs.");if(exe==null){exe=Adapter(c);if(c.mode=="sega"){profiles=Path.Combine(stage,"profiles");Directory.CreateDirectory(profiles);foreach(var e in c.extras){string src=Dependency(e.path,e.sha256);File.Copy(src,Path.Combine(profiles,Path.GetFileName(e.path)),true);}}}if(c.mode=="sega"&&!segaConverted){segaConverted=true;string receipt=Path.Combine(stage,"sega.log");Run(exe,"--batch",rom,stage,profiles,receipt);if(File.Exists(receipt))foreach(string l in File.ReadAllLines(receipt))log("  "+l);}};
     if(install){
-      exe=Adapter(c);
-      if(c.mode=="sega"){profiles=Path.Combine(stage,"profiles");Directory.CreateDirectory(profiles);foreach(var e in c.extras){string src=Dependency(e.path,e.sha256);File.Copy(src,Path.Combine(profiles,Path.GetFileName(e.path)),true);}}
       string pack=Package(c,cache,offline,log,forceOffline);using(var z=ZipFile.OpenRead(pack)){foreach(var f in c.files){if(!Allowed(c,f.path))throw new Exception("Unexpected APF path: "+f.path);var entry=z.GetEntry(f.path);if(entry==null||entry.Length!=f.size)throw new Exception("Missing or invalid package file "+f.path);string p=Safe(stage,f.path);Directory.CreateDirectory(Path.GetDirectoryName(p));entry.ExtractToFile(p,true);if(!Match(p,f.sha256))throw new Exception("Package entry checksum failed: "+f.path);}}
-      if(c.mode=="sega"&&c.games.Any(g=>!Match(Safe(sd,g.canonical_output),g.sha256)&&RomNames.FindLegacy(c,g,sd)==null)){try{string receipt=Path.Combine(stage,"sega.log");Run(exe,"--batch",rom,stage,profiles,receipt);if(File.Exists(receipt))foreach(string l in File.ReadAllLines(receipt))log("  "+l);}catch(Exception e){log("  Batch conversion issue: "+e.Message);}}
+
     }
     // Materialize verified canonical ROMs first. Leave every original name intact until
     // the new APF references are installed and checked, so cancellation is recoverable.
-    for(int i=0;i<c.games.Length;i++){if(cancelled())break;var g=c.games[i];bool converting=false;
+    for(int i=0;i<c.games.Length;i++){if(cancelled())break;var g=c.games[i];bool converting=false;if(requestedGames!=null&&!requestedGames.Contains(g.canonical_output)&&!File.Exists(Safe(sd,g.canonical_output)))continue;
       try{
         string dest=Safe(sd,g.canonical_output);
         if(Match(dest,g.sha256)){
@@ -91,11 +90,11 @@ public static class Manager {
           RomNames.FixCase(dest,g.sha256,log,res);res.renamed++;
           log("  MIGRATED: "+Path.GetFileName(legacy)+" -> "+Path.GetFileName(dest));
         }else if(install){
-          converting=true;if(c.mode!="sega")Build(c,g,i,rom,stage,exe);string source=Safe(stage,g.output);
+          converting=true;string source=Safe(stage,g.output);bool online=useOnline&&CommunityAssets.TryBazsetRom(c,g,source,stage,onlineSource,sourceCache,log,workToken);if(!online){prepareLocal();if(c.mode!="sega")Build(c,g,i,rom,stage,exe);}
           if(!File.Exists(source))throw new Exception("No compatible ROM output");
           if(g.size>0&&new FileInfo(source).Length!=g.size)throw new Exception("Incorrect ROM size");
           if(!Match(source,g.sha256))throw new Exception("ROM checksum mismatch.");converting=false;
-          Publish(source,dest,g.sha256,back,g.canonical_output,res);RomNames.FixCase(dest,g.sha256,log,res);log("  BUILT: "+g.title);
+          Publish(source,dest,g.sha256,back,g.canonical_output,res);RomNames.FixCase(dest,g.sha256,log,res);log((online?"  DOWNLOADED & VERIFIED: ":"  BUILT: ")+g.title);
         }else{res.missing++;log("  MISSING/UNVERIFIED: "+g.title+" (no matching legacy ROM; use Install/Update/Repair to build)");continue;}
         if(!Match(dest,g.sha256)||!RomNames.ExactName(dest))throw new Exception("Canonical ROM verification failed.");
         records[g.canonical_output]=g.sha256;ready.Add(g.canonical_output);res.games++;
@@ -108,7 +107,7 @@ public static class Manager {
       if(cancelled()){metadataSafe=false;break;}
       if(!Allowed(c,f.path))throw new Exception("Unexpected APF path.");string dest=Safe(sd,f.path);string expected=RomNames.FileHash(f);
       if(verify){if(!Match(dest,expected)){res.errors++;log("  MISSING/CHANGED: "+f.path);}else res.unchanged++;continue;}
-      if(cleanOnly&&!RomNames.Named(f))continue;
+      if(cleanOnly&&!RomNames.Named(f))continue;if(CommunityPresentation.IsChosenArt(sd,f.path)){log("  PRESERVED selected marquee: "+f.path);continue;}
       if(Match(dest,expected)){res.unchanged++;continue;}
       if(RomNames.Named(f)){
         bool depsReady=f.named_dependencies.All(a=>ready.Contains(a));

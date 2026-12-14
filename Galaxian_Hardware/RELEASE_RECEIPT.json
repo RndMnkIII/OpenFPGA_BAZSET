@@ -26,5 +26,15 @@
   "manager_install": "23 verified games, 0 skipped, 0 errors; isolated SD sandbox",
   "library_issue": "https://github.com/openfpga-library/analogue-pocket/issues/2341",
   "library_registration_pr": "https://github.com/openfpga-library/analogue-pocket/pull/2342",
-  "library_download_validator": "https://github.com/openfpga-library/analogue-pocket/actions/runs/49206335622 (download_core validation exit code 0; issue closed, registration PR merged; inventory refresh in progress at time of receipt)"
+  "library_download_validator": "https://github.com/openfpga-library/analogue-pocket/actions/runs/49206335622 (download_core validation exit code 0; issue closed, registration PR merged; inventory refresh in progress at time of receipt)",
+  "branding_revision": {
+    "version": "1.0.1",
+    "original_tested_version": "1.0.0",
+    "date": "2026-12-14",
+    "change": "Official BAZSET core icon restored; original P117 bitstream, builder and game metadata unchanged apart from version/date.",
+    "zip_sha256": "cec83322e55d87d0b11dfd3f38cdc5e022d506a29c8f3e6839477700429e4a17",
+    "zip_bytes": 10546803,
+    "validator": "openfpga-validator@0.7.0 exit 0",
+    "roms_in_zip": false
+  }
 }
