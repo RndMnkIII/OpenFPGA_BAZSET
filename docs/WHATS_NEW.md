@@ -3,6 +3,10 @@
 
 # What's new
 
+## December 14, 2026 - Pocket Manager v0.3.11
+
+- [Pocket Manager](pocket-manager/) opens directly to a full compact marquee gallery. Click any thumbnail for a larger artwork picker; click a choice to save it and return immediately to the same location. Custom grayscale import and automatic backups retained.
+
 ## December 14, 2026 - Pocket Manager v0.3.10
 
 - [Pocket Manager](pocket-manager/) prepares the documented Pocket SD layout on a blank FAT32/exFAT card; compatible cards are automatically prepared during installs and profile restores. No formatting, erasure or firmware writes.

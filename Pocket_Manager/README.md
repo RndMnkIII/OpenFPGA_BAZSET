@@ -1,4 +1,4 @@
-# BAZSET Pocket Manager v0.3.10 - Public preview
+# BAZSET Pocket Manager v0.3.11 - Public preview
 Windows 10/11, 64-bit only. macOS and Linux are not currently supported. Uses Windows .NET Framework 4.5+; no Python or Quartus needed.
 
 ## Quick start
@@ -14,7 +14,7 @@ Windows 10/11, 64-bit only. macOS and Linux are not currently supported. Uses Wi
 - Remove only appears on an installed BAZSET core. It backs up and verifies the installed Cores/<id> files on your PC, then removes that core directory. ROMs, platform artwork, saves, Memories and other developers' cores stay on the card. The removed core is deselected on future startups. Reinstall whenever you like.
 - Game info lists the full, descriptive names of supported games.
 - Clean names standardizes verified old MAME-shortname ROMs to the proper titles and updates verified APF references. It backs up known exact duplicates before removing them. Unknown files, different bytes, externally referenced ROMs and saves remain untouched. No internet or MAME folder is required for this action. The manager's Gorf recipe installs only the standard Gorf game; other manually added variants are not removed.
-- Artwork compares installed Pocket marquees/icons against the official GitHub release (or its verified local copy offline), backs up outdated artwork and replaces it, but preserves a marquee deliberately selected in the gallery. It also repairs missing or incorrect BAZSET menu icons.
+- Marquees opens the full installed artwork gallery. In View options, Repair official BAZSET artwork compares installed Pocket marquees/icons against the official GitHub release (or its verified local copy offline), backs up outdated artwork and replaces it, but preserves a marquee deliberately selected in the gallery. It also repairs missing or incorrect BAZSET menu icons.
 - Verify files is a checksum audit, not a hardware boot test. It never writes to the SD card.
 
 ## Live catalogue and application updates
@@ -84,3 +84,7 @@ A new, already-formatted **FAT32 or exFAT** microSD card can be populated direct
 Complete clones reproduce all saved files and directories and may add missing standard empty Pocket directories. A matching partial restore or a card containing only the standard prepared directories is accepted; unrelated files/directories and conflicts still stop the restore safely.
 The manager checks the filesystem, blocks the Windows system disk, and never formats, partitions or erases a drive. If a new card is RAW, NTFS or another unsupported filesystem, format the correct blank card separately in Windows first (exFAT is recommended by Analogue). This feature prepares the documented SD folder layout; it does not manufacture proprietary OS data, update Pocket firmware, or replace the initial device setup on a brand-new Pocket. The Pocket must already run a compatible firmware version; it can create any device-specific data it needs on first use.
 Reference: [Analogue's SD directory documentation](https://www.analogue.co/developer/docs/openfpga/directories-and-sd-folder-structure) and [core packaging instructions](https://www.analogue.co/developer/docs/openfpga/packaging-a-core); [Pocket OS setup and supported SD formats](https://www.analogue.co/support/pocket/guide/getting-started); [Library image directories](https://www.analogue.co/developer/docs/library).
+
+
+## v0.3.11: quick change marquee gallery
+Open **Marquees** from the main window or **Marquee gallery** from the Library. The compact gallery shows the actual Pocket platform names and installed native images, including missing/invalid images. Click any thumbnail to open a large, scrollable picker showing the current marquee and indexed alternatives. Click an alternative once to apply it, verify the write and return to the same gallery position. Use my image imports an image into the native grayscale format; no separate confirmation. Back to gallery or Escape closes the picker without changing art; a pending download can be cancelled safely. Only visible installed images and the selected title's alternatives load; cached previews remain available offline. Your previous artwork is backed up and chosen marquees are preserved by repair and profiles.
