@@ -270,5 +270,18 @@
       "failed": 0,
       "public_release": false
     }
+  },
+  "diamond_run": {
+    "sets": 1,
+    "bytes": 409600,
+    "sha256": "bd84ddc8b357859b1482eecef84b1f0e9bfc65ff5fe82cfc008b3c89e361ff9c",
+    "standalone_matches_zip": true,
+    "source_conversion_byte_identical": true
+  },
+  "asuka_library_identity": {
+    "core_id": "bazset.Asuka",
+    "metadata_shortname": "Asuka",
+    "validator": "openfpga-validator@0.7.0 exit 0",
+    "zip_sha256": "1b4d593aa408332a57c5bf38a583bacbda5cece7680caa346f0a2f2cffeb177f"
   }
 }
