@@ -153,7 +153,7 @@ Race classic sports cars along winding, timed courses in Kaneko's 1995 overhead 
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Great_1000_Miles_Rally_2/Great1000MilesRally2_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Great 1000 Miles Rally 2"></a><br><br>
 <a href="Great_1000_Miles_Rally_2/#pocket-setup">Setup</a> · <a href="Great_1000_Miles_Rally_2/#play-controls">Controls</a> · <a href="https://images.launchbox-app.com/0678875f-f426-42c9-9754-8fcc462f8d82.jpg">Original art</a>
 </td>
-<td align="center" valign="top" width="50%"><a href="Irem_M62/"><img src="docs/assets/arcade/iremm62-kungfu.png" alt="Irem M62 — Kung-Fu Master fighting scene" width="480"></a><br><h3><a href="Irem_M62/">Irem M62</a></h3><strong>Irem &middot; 1984–1986</strong><br><em>11-game Arcade Multi &middot; Horizontal and vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Irem_M62/IremM62_Pocket.zip">Download 1.0.1</a> &middot; <a href="Irem_M62/README.md">Game guide</a></td>
+<td align="center" valign="top" width="50%"><a href="Irem_M62/"><img src="docs/assets/arcade/iremm62-kungfu.png" alt="Irem M62 — Kung-Fu Master fighting scene" width="480"></a><br><h3><a href="Irem_M62/">Irem M62</a></h3><strong>Irem &middot; 1984–1986</strong><br><em>11-game Arcade Multi &middot; Horizontal and vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Irem_M62/IremM62_Pocket.zip">Download 1.0.2</a> &middot; <a href="Irem_M62/README.md">Game guide</a></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="50%">
@@ -454,3 +454,7 @@ No new FPGA compilation. Every listed new ROM and existing builder entry has pas
 - **Taito F2 1.0.1**: Cameltry (Japan), Dino Rex (Japan), Don Doko Don (Japan), Drift Out (Japan), Euro Champ '92 (Japan), Final Blow (Japan), Hat Trick Hero (USA), Runark (Japan), Gun & Frontier (Japan), Mizubaku Daibouken (Japan), Mega Blast (Japan), Metal Black (Japan), PuLiRuLa (Japan), Majestic Twelve (Japan), The Ninja Kids (Japan), Thunder Fox (Japan).
 
 - Sega System 1 / 2: 1.0.1 (P001), Ninja Princess (Japan) and Seishun Scandal (Japan); 59 game definitions verified.
+
+- Blood Warrior 0.1.1: Oedo Fight (Japan) (oedfight.zip), verified native Windows ROM Builder; unchanged bitstream.
+
+- Irem M62 1.0.2: Kaiketsu Yanchamaru (Japan) (yanchamr.zip), verified native Windows ROM Builder; unchanged bitstream.

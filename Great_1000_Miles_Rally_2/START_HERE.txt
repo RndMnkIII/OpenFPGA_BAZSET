@@ -1,6 +1,6 @@
 BAZSET Great 1000 Miles Rally 2 - B01 (1.0.1)
 1. Extract Cores, Assets and Platforms to the root of your Pocket SD card.
-2. Run BAZSET_Rally2_ROM_Builder.exe on Windows. Select your own gtmr2.zip (MAME 0.289 merged set) and the SD card root. The builder creates Assets/gtmr2/common/gtmr2a.rom and verifies its hash. No ROM included.
+2. Run BAZSET_Rally2_ROM_Builder.exe on Windows. Select your own gtmr2.zip (MAME 0.289 merged set) and the SD card root. The builder creates Assets/gtmr2/common/Great 1000 Miles Rally 2.rom and verifies its hash. No ROM included.
 3. Launch Arcade > Great 1000 Miles Rally 2. D-pad steer, B accelerate, Y brake, Start start, Select coin, L pause.
 Owner tested P001 on hardware and reported it working perfectly. Dock and multiplayer not independently verified.
 Happy Gaming! https://www.patreon.com/bazset

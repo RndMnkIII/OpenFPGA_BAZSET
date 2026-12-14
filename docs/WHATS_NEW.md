@@ -227,3 +227,7 @@ Historical experimental package; New Generation and Red Earth privately tested, 
 See each game's documentation for technical history and full qualification details.
 
 - Sega System 1 / 2: 1.0.1 (P001), Ninja Princess (Japan) and Seishun Scandal (Japan); 59 game definitions verified.
+
+- Blood Warrior 0.1.1: Oedo Fight (Japan) (oedfight.zip), verified native Windows ROM Builder; unchanged bitstream.
+
+- Irem M62 1.0.2: Kaiketsu Yanchamaru (Japan) (yanchamr.zip), verified native Windows ROM Builder; unchanged bitstream.

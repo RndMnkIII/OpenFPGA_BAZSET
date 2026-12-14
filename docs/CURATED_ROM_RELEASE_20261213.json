@@ -6,7 +6,7 @@
       "Asuka & Asuka (Japan)"
     ],
     "bitstream": "4ed861193f175dd62ca64ea451519ddd74cc1dec18d5fc868eea75eb37f9a1f8",
-    "zip": "3c294325bbe6fd3eb66242e48523e546896157f71dcb11b6ac420868c4acf704"
+    "zip": "70f8d3cb1d8476c3a0e4d8d46b5130139f6db1d32fa1d7f4e761066166676058"
   },
   {
     "core": "Bonze_Adventure",
@@ -15,7 +15,7 @@
       "Jigoku Meguri (Japan)"
     ],
     "bitstream": "4805b75310ad8fef04f7f315b5b3316f8a5f9b14e7b452b9579aac9a65231647",
-    "zip": "0bfd574e26368b4c26a87322bf7f35f7d62adbc73144e66d8b4faf0be54e03b6"
+    "zip": "b2fdb8035a86c25fcfa7e84fd94a658fac3c4ee767491801ab868f6599f2c4fa"
   },
   {
     "core": "Great_1000_Miles_Rally_2",
@@ -24,18 +24,19 @@
       "Great 1000 Miles Rally 2 (USA)"
     ],
     "bitstream": "16192da8c4bcdc836024574df3cbab92df24dd0d84ea407d15069bbb5bd3bbcf",
-    "zip": "5edc5b5779dcea14386f7ce07ce745963bbc0e98d86698d263dae664f349135a"
+    "zip": "72e8a1acc9453b12324643db37c842d7dd913e5376f3e0e03b286eaf9c278f47"
   },
   {
     "core": "Irem_M62",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "games": [
       "Spartan X (Japan)",
       "Spelunker (Japan)",
-      "Lode Runner III (Japan)"
+      "Lode Runner III (Japan)",
+      "Kaiketsu Yanchamaru (Japan)"
     ],
     "bitstream": "e9c03ad7c2e88150c3ea68862febd72f7acc7c7122ea30b74bda0d9c7b6a2439",
-    "zip": "4f5d4b7cb03d2d607ef9e301e185a693e6089abdb8c7ffe99df5ba974485da6b"
+    "zip": "e4a8357ca461948f6cd02341d66f877e350a63b602bcbd09a3bcf0558e228a10"
   },
   {
     "core": "Nintendo_8080",
@@ -87,5 +88,24 @@
     ],
     "bitstream": "03cefd4586ebfbc52c76ed9154d9ec06492ec1f22961916a791944c082d0ec36",
     "zip": "e21f12728f6cdfa6229e18ef8ff34492867b3384db0b081183949a046f2c7269"
+  },
+  {
+    "core": "Blood_Warrior",
+    "version": "0.1.1",
+    "games": [
+      "Oedo Fight (Japan)"
+    ],
+    "zip": "7d4887295613e580341df3a92daf0bdda7b4312c16e85bedee679a8342ffef2a",
+    "bitstream": "5db291985e0b42a25c547b1a483fea0cfe08f63408d753d9060daaaa3ca622ae"
+  },
+  {
+    "core": "Sega_System_1_2",
+    "version": "1.0.1",
+    "games": [
+      "Ninja Princess (Japan)",
+      "Seishun Scandal (Japan)"
+    ],
+    "zip": "4698f29b43eb567d04a8b07e050a609c9d29edfb6e6016e9683ae8b4b8359678",
+    "bitstream": "f0f45a40157ba74b7babc63ad6d7f83d3a8fd745b56b0e7c6ca82aa524bd24d5"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "zip_sha256": "0bfd574e26368b4c26a87322bf7f35f7d62adbc73144e66d8b4faf0be54e03b6",
+  "zip_sha256": "b2fdb8035a86c25fcfa7e84fd94a658fac3c4ee767491801ab868f6599f2c4fa",
   "tested_bitstream_sha256": "4805b75310ad8fef04f7f315b5b3316f8a5f9b14e7b452b9579aac9a65231647",
   "source_lock_sha256": "4b313843a11315af59bc5f907636942a9773f1a249b244b3e598ce135719b474",
   "rom_builder_sha256": "b92f709589d544e5f033217f3ca79034d4116576679da08c9e83bd9319a8a21a",
@@ -13,7 +13,7 @@
     "qualification_note": "Existing validator and hardware results refer to the original release; this artwork-only update passed ZIP CRC, image round-trip and exact non-art payload comparison."
   },
   "version": "1.0.1",
-  "zip_bytes": 830320,
+  "zip_bytes": 830398,
   "roms_included": false,
   "curated_additions": [
     "Jigoku Meguri (Japan)"

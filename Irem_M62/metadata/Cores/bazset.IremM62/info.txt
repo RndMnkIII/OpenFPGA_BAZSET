@@ -6,3 +6,5 @@ X: https://x.com/bazset_
 Happy Gaming!
 
 Compatibility update 1.0.1: Spartan X (Japan), Spelunker (Japan), Lode Runner III (Japan). Existing FPGA bitstream unchanged. New ROMs are produced by the included Windows builder from your own MAME archives. No game ROMs included.
+
+Compatibility update 1.0.2: Kaiketsu Yanchamaru (Japan). Existing FPGA bitstream unchanged. New ROMs are produced by the included Windows builder from your own MAME archives. No game ROMs included.

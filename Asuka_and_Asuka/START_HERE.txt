@@ -1,5 +1,5 @@
 Asuka Shoot 'em Up Collection 1.0.2
-Extract ZIP over your existing SD card; bazset.Asuka and asuka platform IDs are unchanged. Use the included Windows ROM Builder to build asuka.rom, earthjkr.rom or galmedes.rom in Assets/asuka/common. Launch the existing core and select the ROM. Maze of Flott is separate. Owner-tested; no game ROMs included.
+Extract ZIP over your existing SD card; bazset.Asuka and asuka platform IDs are unchanged. Use the included Windows ROM Builder to build Asuka & Asuka (World).rom, Earth Joker.rom or Galmedes.rom in Assets/asuka/common. Launch the existing core and select the ROM. Maze of Flott is separate. Owner-tested; no game ROMs included.
 
 
 Compatibility update 1.0.2: Asuka & Asuka (Japan). Existing FPGA bitstream unchanged. New ROMs are produced by the included Windows builder from your own MAME archives. No game ROMs included. The builder now uses readable game-title filenames; rebuild existing ROMs if desired.

@@ -6,7 +6,7 @@ Owner-tested on Analogue Pocket. No game ROMs included.
    cchip.zip must contain cchip_upd78c11.bin (4096 bytes; CRC32 43021521).
    The game-specific cchip_b41-05.43 (8192 bytes, CRC32 75c52553) belongs in bonzeadv.zip.
 4. Select the SD card root as output and click VERIFY & BUILD ROM. The builder verifies
-   the chips and final 2699264-byte ROM before writing Assets/bonzeadv/common/bonzeadv.rom.
+   the chips and final 2699264-byte ROM before writing Assets/bonzeadv/common/Bonze Adventure (World).rom.
 5. In openFPGA Arcade choose Bonze Adventure. A Fire, B Jump, Select Coin, Start Start, R Service.
 All constrained timing paths passed; external I/O timing constraints remain incomplete.
 Tested bitstream unchanged from P011. Multiplayer and Dock not independently qualified.

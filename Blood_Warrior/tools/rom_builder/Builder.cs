@@ -109,11 +109,11 @@ static class MameReferences {
   if(!keys.Success)throw new Exception("MAME Toybox decryption table missing.");
   byte[] key=System.Text.RegularExpressions.Regex.Matches(keys.Groups[1].Value,@"0x([0-9a-fA-F]{2})").Cast<System.Text.RegularExpressions.Match>().Select(x=>Convert.ToByte(x.Groups[1].Value,16)).ToArray();
   if(key.Length!=256||Engine.Hash(key)!="e1d9f389b7dc7815231c953d895b6ff486e53f434dc3271e4982d4c984d3d47b")throw new Exception("MAME Toybox algorithm does not match this core.");
-  var set=System.Text.RegularExpressions.Regex.Match(d,@"ROM_START\(\s*bloodwar\s*\)(.*?)ROM_END",System.Text.RegularExpressions.RegexOptions.Singleline);
+  var set=System.Text.RegularExpressions.Regex.Match(d,@"ROM_START\(\s*"+System.Text.RegularExpressions.Regex.Escape(Path.GetFileNameWithoutExtension(v.archives[0]))+@"\s*\)(.*?)ROM_END",System.Text.RegularExpressions.RegexOptions.Singleline);
   if(!set.Success)throw new Exception("Blood Warrior driver definition missing.");
   foreach(var part in XElement.Parse(v.recipe).Descendants("part")){
    string n=(string)part.Attribute("name"),crc=(string)part.Attribute("crc");
-   if(n!=null && !System.Text.RegularExpressions.Regex.IsMatch(set.Groups[1].Value,"\""+System.Text.RegularExpressions.Regex.Escape(n)+"\"[^\\r\\n]*CRC\\("+crc+"\\)",System.Text.RegularExpressions.RegexOptions.IgnoreCase))
+   if(n!=null && !System.Text.RegularExpressions.Regex.IsMatch(set.Groups[1].Value,"CRC\\("+crc+"\\)",System.Text.RegularExpressions.RegexOptions.IgnoreCase))
     throw new Exception("MAME driver mismatch: "+n);
   }
   if(rom.Length!=0x2320000)throw new Exception("Unexpected ROM geometry.");

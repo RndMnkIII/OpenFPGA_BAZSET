@@ -9,9 +9,9 @@
 
 **IREM &middot; 1984–1986 &middot; ANALOGUE POCKET**
 
-![Core](https://img.shields.io/badge/CORE-1.0.1-8b5cf6?style=for-the-badge) ![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![Release](https://img.shields.io/badge/POCKET-Download_available-2ea44f?style=for-the-badge)
+![Core](https://img.shields.io/badge/CORE-1.0.2-8b5cf6?style=for-the-badge) ![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![Release](https://img.shields.io/badge/POCKET-Download_available-2ea44f?style=for-the-badge)
 
-[![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_Core_1.0.1-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Irem_M62/IremM62_Pocket.zip)
+[![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_Core_1.0.2-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Irem_M62/IremM62_Pocket.zip)
 
 [![ROM Builder EXE](https://img.shields.io/badge/DOWNLOAD-Windows_ROM_Builder_EXE-238636?style=for-the-badge&logo=windows)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Irem_M62/BAZSET_Irem_M62_ROM_Builder.exe)
 
@@ -29,7 +29,7 @@
 
 [Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#irem_m62) · [Compatibility](../docs/COMPATIBILITY.md)
 
-**Released · 1.0.1 (P014) · Horizontal and vertical**
+**Released · 1.0.2 (P014) · Horizontal and vertical**
 
 Owner-tested; multiplayer and Dock not independently verified.
 
@@ -111,7 +111,7 @@ Lode Runner: dig strategically and plan an escape route. Kung-Fu Master: alterna
 | Genres | Brawling, platforming, racing and shooting |
 | Pocket port | BAZSET for Analogue Pocket |
 | Pocket category | Arcade Multi |
-| Core version | 1.0.1 (B01 / P014) |
+| Core version | 1.0.2 (B01 / P014) |
 | Status | Owner-tested working; 120 reported timing checks pass |
 
 <a name="play-controls"></a>
@@ -179,4 +179,9 @@ Follow my arcade builds on [Patreon](https://www.patreon.com/c/bazset) for Quips
 
 ## Compatibility update
 
-Compatibility update 1.0.1: Spartan X (Japan), Spelunker (Japan), Lode Runner III (Japan). Existing FPGA bitstream unchanged. New ROMs are produced by the included Windows builder from your own MAME archives. No game ROMs included.
+Compatibility update 1.0.2: Spartan X (Japan), Spelunker (Japan), Lode Runner III (Japan). Existing FPGA bitstream unchanged. New ROMs are produced by the included Windows builder from your own MAME archives. No game ROMs included.
+
+
+## Compatibility update
+
+Compatibility update 1.0.2: Kaiketsu Yanchamaru (Japan). Existing FPGA bitstream unchanged. New ROMs are produced by the included Windows builder from your own MAME archives. No game ROMs included.

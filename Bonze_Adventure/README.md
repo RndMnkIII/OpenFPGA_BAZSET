@@ -140,7 +140,7 @@ Motorola 68000, Zilog Z80 and Yamaha YM2610 audio.
 1. [Download the Pocket ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Bonze_Adventure/BonzeAdventure_Pocket.zip).
 2. Extract and copy the Cores, Platforms and Assets folders to your Pocket SD root.
 3. Run `BAZSET_BonzeAdventure_ROM_Builder.exe` on Windows. Browse separately for both archives.
-4. Select your SD root and click **VERIFY & BUILD ROM**. The output is `Assets/bonzeadv/common/bonzeadv.rom`.
+4. Select your SD root and click **VERIFY & BUILD ROM**. The output is `Assets/bonzeadv/common/Bonze Adventure (World).rom`.
 5. Launch Bonze Adventure from openFPGA Arcade.
 
 [Illustrated ROM Builder guide](../docs/ROM_BUILDER_GUIDE.md) | [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)

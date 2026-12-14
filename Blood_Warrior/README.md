@@ -10,7 +10,7 @@
 
 **KANEKO • 1994 • ANALOGUE POCKET**
 
-![CORE](https://img.shields.io/badge/CORE-R16%20(0.1.0)-8b5cf6?style=for-the-badge) ![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-Hardware%20tested-2ea44f?style=for-the-badge)
+![CORE](https://img.shields.io/badge/CORE-R16%20(0.1.1)-8b5cf6?style=for-the-badge) ![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-Hardware%20tested-2ea44f?style=for-the-badge)
 
 [![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_Core-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Blood_Warrior/BloodWarrior_Pocket.zip)
 
@@ -28,7 +28,7 @@
 
 [Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#blood_warrior) · [Compatibility](../docs/COMPATIBILITY.md) · [Setup](../docs/ROM_BUILDER_GUIDE.md)
 
-**Released · R16 (0.1.0) · Horizontal**
+**Released · R16 (0.1.1) · Horizontal**
 
 Not verified on Pocket.
 
@@ -40,7 +40,7 @@ Pick one opponent and spend the first round finding the limit of their reach. St
 
 Martial arts warriors face off in this dramatic one-on-one arcade fighter from Kaneko. Time your attacks, mix punches and kicks, and outmanoeuvre your opponent in the game's historical fantasy setting.
 
-| Pocket guide | Fighting · R16 (0.1.0) |
+| Pocket guide | Fighting · R16 (0.1.1) |
 | :--- | :--- |
 | Original display | Horizontal |
 | Multiplayer | Not verified on Pocket |
@@ -120,7 +120,7 @@ Learn each fighter's weak and strong punch/kick buttons before experimenting wit
 | Sound hardware | Sample-based arcade sound |
 | Core platform | Analogue Pocket |
 | Pocket port | BAZSET |
-| Core snapshot | R16 (0.1.0) |
+| Core snapshot | R16 (0.1.1) |
 | Status | Hardware tested |
 
 <a name="play-controls"></a>
@@ -152,7 +152,7 @@ BAZSET openFPGA core. Public R16 is based on the hardware-tested R14 graphics fi
 
 ### Install
 
-Download BloodWarrior_Pocket.zip from this folder. Extract Cores, Platforms and Assets to the root of your Pocket SD card. Run the included standalone Windows BAZSET ROM Builder. Approve the two official MAME reference downloads or select matching local files. Choose your legally obtained bloodwar.zip and SD root; the builder verifies and emits Assets/bloodwar/common/bloodwar.rom. Previously verified R14 assets are byte-identical. No ROMs are included.
+Download BloodWarrior_Pocket.zip from this folder. Extract Cores, Platforms and Assets to the root of your Pocket SD card. Run the included standalone Windows BAZSET ROM Builder. Approve the two official MAME reference downloads or select matching local files. Choose your legally obtained bloodwar.zip and SD root; the builder verifies and emits Assets/bloodwar/common/Blood Warrior (World).rom. Previously verified R14 assets are byte-identical. No ROMs are included.
 
 ### Source
 
@@ -177,3 +177,8 @@ Follow my arcade builds on [Patreon](https://www.patreon.com/c/bazset) for Quips
 **Happy Gaming!**
 
 </div>
+
+
+## Compatibility update
+
+Compatibility update 0.1.1: Oedo Fight (Japan). Existing FPGA bitstream unchanged. New ROMs are produced by the included Windows builder from your own MAME archives. No game ROMs included. The builder now uses readable game-title filenames; rebuild existing ROMs if desired.

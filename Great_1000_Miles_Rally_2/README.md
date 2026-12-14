@@ -128,7 +128,7 @@ Watch the corner indicators, brake early for tight bends, and accelerate on the 
 
 ## ROM Builder & installation
 
-[Download the ROM-free Pocket ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Great_1000_Miles_Rally_2/Great1000MilesRally2_Pocket.zip). The native standalone Windows GUI EXE is included. [Download standalone ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Great_1000_Miles_Rally_2/BAZSET_Rally2_ROM_Builder.exe). Extract the SD folders, run the builder with your own MAME 0.289 merged gtmr2.zip, then select the SD root. It verifies the input and creates Assets/gtmr2/common/gtmr2a.rom (43,122,688 bytes). No game ROMs are supplied.
+[Download the ROM-free Pocket ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Great_1000_Miles_Rally_2/Great1000MilesRally2_Pocket.zip). The native standalone Windows GUI EXE is included. [Download standalone ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Great_1000_Miles_Rally_2/BAZSET_Rally2_ROM_Builder.exe). Extract the SD folders, run the builder with your own MAME 0.289 merged gtmr2.zip, then select the SD root. It verifies the input and creates Assets/gtmr2/common/Great 1000 Miles Rally 2.rom (43,122,688 bytes). No game ROMs are supplied.
 
 See [START_HERE](START_HERE.txt) and the [ROM Builder guide](../docs/ROM_BUILDER_GUIDE.md).
 
