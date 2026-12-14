@@ -1,0 +1,22 @@
+{
+  "version": "1.0.0",
+  "engineering_build": "P004",
+  "owner_hardware_result": "User confirmed P004 works; release authorized 2026-12-14",
+  "timing_min_slack_ns": 0.083,
+  "alms": 5022,
+  "bitstream_sha256": "aaa788a6e081a37b46a2618fdff8a9db7e0b194f396df85028346c837d21c142",
+  "zip_sha256": "139b305e39a61e95897914165a75e185e7a4c673ce6f66374a38cc23d7d7a699",
+  "zip_bytes": 10627018,
+  "builder_sha256": "ae1689e266a87b795d5022095f52d6de8d02116afdfd5e5bb8ad1a739fa907f3",
+  "icon_sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+  "marquee_sha256": "6d203efd042fe7039c177056b5ceee28a990544f1bc1267ddf65cd514cfd1a8c",
+  "native_source_files": 84,
+  "entries": 25,
+  "rom_input": "original Japanese kikcubic.zip (user-supplied)",
+  "builder_output_bytes": 983040,
+  "source_donor": "https://github.com/jotego/jtcores/tree/c68f02ea27b20040ad30407ef595c49d2dd72ef1",
+  "package_scope": "ROM-free release; Dock and alternate-player operation not separately verified",
+  "metadata_adjustments": "SemVer, cartridge adapter -1, official pad_trig_l and pad_trig_r, canonical icon and About. Bitstream and ROM contract unchanged.",
+  "validator": "openfpga-validator@0.7.0: exit code 0",
+  "builder_gui": "Native Windows GUI launch observed; exact local conversion and negative cases tested"
+}

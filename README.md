@@ -4,7 +4,7 @@
 
 # OpenFPGA COLLECTION
 
-**[Explore the BAZSET arcade](https://bazset.github.io/OpenFPGA_BAZSET/)** &nbsp;·&nbsp; [Browse 32 releases](#-browse-the-arcade) &nbsp;·&nbsp; [Development lab](#-development-lab) &nbsp;·&nbsp; [First install](#-getting-started)
+**[Explore the BAZSET arcade](https://bazset.github.io/OpenFPGA_BAZSET/)** &nbsp;·&nbsp; [Browse 33 releases](#-browse-the-arcade) &nbsp;·&nbsp; [Development lab](#-development-lab) &nbsp;·&nbsp; [First install](#-getting-started)
 
 **[Download BAZSET Pocket Manager for Windows](https://bazset.github.io/OpenFPGA_BAZSET/pocket-manager/)** — manage BAZSET cores and convert your own local game archives.
 
@@ -34,7 +34,7 @@ Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee f
 
 [Compatibility dashboard](docs/COMPATIBILITY.md) · [What's new](docs/WHATS_NEW.md) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
-**32 public releases · 9 development / experimental projects · 41 total**
+**33 public releases · 8 development / experimental projects · 41 total**
 
 [![Visit the arcade website](https://img.shields.io/badge/VISIT-BAZSET_ARCADE-f5bc2b?style=for-the-badge)](https://bazset.github.io/OpenFPGA_BAZSET/)
 
@@ -171,7 +171,19 @@ Enter Gottlieb's fantasy arcade adventure with four-direction combat.<br><br>
 </td>
 </tr>
 <tr>
+<td align="center" valign="top" width="50%">
+<a href="Meikyu_Jima/"><img src="docs/assets/arcade/meikyu_jima/marquee-color.webp" alt="Meikyū Jima adapted Japanese-title marquee" width="480"></a><br>
+<h3><a href="Meikyu_Jima/">Meikyū Jima</a></h3>
+<strong>Irem · 1988</strong><br>
+<em>Maze / puzzle · Horizontal</em><br><br>
+Arrange icy blocks and collect special bags in the original Japanese arcade edition. Owner-tested on Analogue Pocket.<br><br>
+<img src="https://img.shields.io/badge/STATUS-RELEASED-238636?style=flat-square" alt="Released"><br><br>
+<a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Meikyu_Jima/MeikyuJima_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-395f9f?style=flat-square" alt="Download Meikyu Jima"></a><br><br>
+<a href="Meikyu_Jima/#pocket-setup">Setup</a> · <a href="Meikyu_Jima/#play-controls">Controls</a> · <a href="Meikyu_Jima/#arcade-gallery">Artwork</a>
+</td>
 <td align="center" valign="top" width="50%"><a href="Mr_Do/"><img src="docs/assets/arcade/mrdo-flyer.webp" alt="Mr. Do! — original striped Mr. Do! title" width="480"></a><br><h3><a href="Mr_Do/">Mr. Do!</a></h3><strong>Universal &middot; 1982</strong><br><em>Maze / Digging &middot; Vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mr_Do/MrDo_Pocket.zip">Download 1.0.0</a> &middot; <a href="Mr_Do/README.md">Game guide</a></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="Mug_Smashers/"><img src="docs/assets/readme/mugsmash.jpg" alt="Mug Smashers arcade marquee" width="480"></a><br>
 <h3><a href="Mug_Smashers/">Mug Smashers</a></h3>
@@ -183,8 +195,6 @@ A colourful Italian street brawler with weapon pickups.<br><br>
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mug_Smashers/MugSmashers_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Mug Smashers"></a><br><br>
 <a href="Mug_Smashers/#pocket-setup">Setup</a> · <a href="Mug_Smashers/#play-controls">Controls</a> · <a href="docs/assets/mug-smashers-title.webp">Original art</a>
 </td>
-</tr>
-<tr>
 <td align="center" width="50%">
 <a href="Mysterious_Stones/"><img src="docs/assets/readme/mystston.jpg" alt="Mysterious Stones arcade marquee" width="480"></a><br>
 <h3><a href="Mysterious_Stones/">Mysterious Stones</a></h3>
@@ -192,9 +202,9 @@ Technos Japan · 1984 · Arcade<br>
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mysterious_Stones/MysteriousStones_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-395f9f?style=flat-square" alt="Download Mysterious Stones"></a><br><br>
 <a href="Mysterious_Stones/#pocket-setup">Setup</a> · <a href="Mysterious_Stones/#play-controls">Controls</a> · <a href="docs/assets/marquees/mystston.png">Original art</a>
 </td>
-<td align="center" valign="top" width="50%"><a href="Nintendo_8080/"><img src="docs/assets/arcade/nintendo8080-sheriff.png" alt="Nintendo 8080 Arcade Collection — Sheriff western artwork" width="480"></a><br><h3><a href="Nintendo_8080/">Nintendo 8080 Arcade Collection</a></h3><strong>Nintendo &middot; 1979-1980</strong><br><em>5-game Arcade Multi &middot; Vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Nintendo_8080/Nintendo8080_Pocket.zip">Download 1.0.1</a> &middot; <a href="Nintendo_8080/README.md">Game guide</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="50%"><a href="Nintendo_8080/"><img src="docs/assets/arcade/nintendo8080-sheriff.png" alt="Nintendo 8080 Arcade Collection — Sheriff western artwork" width="480"></a><br><h3><a href="Nintendo_8080/">Nintendo 8080 Arcade Collection</a></h3><strong>Nintendo &middot; 1979-1980</strong><br><em>5-game Arcade Multi &middot; Vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Nintendo_8080/Nintendo8080_Pocket.zip">Download 1.0.1</a> &middot; <a href="Nintendo_8080/README.md">Game guide</a></td>
 <td align="center" valign="top" width="50%">
 <a href="Pack_n_Bang_Bang/"><img src="docs/assets/readme/packbang.jpg" alt="Pack 'n Bang Bang arcade marquee" width="480"></a><br>
 <h3><a href="Pack_n_Bang_Bang/">Pack 'n Bang Bang</a></h3>
@@ -207,6 +217,8 @@ Jump, dodge and unleash explosive mayhem.<br><br>
 <br><a href="https://www.patreon.com/bazset/posts/packn-bang-bang-177688956"><img src="https://img.shields.io/badge/PLAY-Patreon_post-181818?style=flat-square&logo=patreon&logoColor=white" alt="BAZSET Patreon gameplay and release post"></a><br><br>
 <a href="Pack_n_Bang_Bang/#pocket-setup">Setup</a> · <a href="Pack_n_Bang_Bang/#play-controls">Controls</a> · <a href="docs/assets/references/pack_n_bang_bang/original-pack-n-bang-bang-arcade-flyer-9f426238.webp">Original art</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="Sega_System_1_2/"><img src="docs/assets/readme/segasys12.jpg" alt="Sega System 1 / System 2 arcade marquee" width="480"></a><br>
 <h3><a href="Sega_System_1_2/">Sega System 1 / System 2</a></h3>
@@ -218,12 +230,10 @@ Wonder Boy, Monster Land, Flicky, Choplifter and more in one Arcade Multi core (
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_1_2/SegaSystem12_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Sega System 1 / 2"></a><br><br>
 <a href="Sega_System_1_2/#pocket-setup">Setup</a> · <a href="Sega_System_1_2/#play-controls">Controls</a> · <a href="docs/assets/sega-system12/wbml-flyer.jpg">Original art</a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%"><a href="Sega_System_E/"><img src="docs/assets/arcade/segasysteme-opa.png" alt="Sega System E Arcade Multi — Opa-Opa over the hills" width="480"></a><br><h3><a href="Sega_System_E/">Sega System E Arcade Multi</a></h3><strong>Sega &middot; 1985-1988</strong><br><em>8-game Arcade Multi &middot; Horizontal and vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_E/Sega_System_E_Pocket.zip">Download 1.0.1</a> &middot; <a href="Sega_System_E/README.md">Game guide</a></td>
-<td align="center" valign="top" width="50%"><a href="Seicross/"><img src="docs/assets/marquees/seicross-color.webp" alt="Seicross arcade artwork" width="480"></a><br><h3><a href="Seicross/">Seicross Arcade Multi</a></h3><strong>Nichibutsu / Alice &middot; 1981-1984</strong><br><em>4 selectable entries &middot; Horizontal and vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seicross/Seicross_Pocket.zip">Download 1.0.2</a> &middot; <a href="Seicross/README.md">Game guide</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="50%"><a href="Seicross/"><img src="docs/assets/marquees/seicross-color.webp" alt="Seicross arcade artwork" width="480"></a><br><h3><a href="Seicross/">Seicross Arcade Multi</a></h3><strong>Nichibutsu / Alice &middot; 1981-1984</strong><br><em>4 selectable entries &middot; Horizontal and vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seicross/Seicross_Pocket.zip">Download 1.0.2</a> &middot; <a href="Seicross/README.md">Game guide</a></td>
 <td align="center" valign="top" width="50%">
 <a href="Solomons_Key/"><img src="docs/assets/readme/solomon.jpg" alt="Solomon's Key arcade marquee" width="480"></a><br>
 <h3><a href="Solomons_Key/">Solomon's Key</a></h3>
@@ -234,13 +244,13 @@ Puzzle-platform action with Dana's block magic. Owner-tested; timing qualificati
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Solomons_Key/SolomonsKey_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-395f9f?style=flat-square" alt="Download Solomon's Key core"></a><br><strong>Working P002</strong><br><br>
 <a href="Solomons_Key/#pocket-setup">Setup</a> · <a href="Solomons_Key/#play-controls">Controls</a> · <a href="docs/assets/references/solomons_key/solomon-s-key-original-arcade-flyer-6808b2fc.webp">Original art</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%"><a href="Sunsoft_Arcade_Collection/"><img src="docs/assets/arcade/sunsoft-markham.png" alt="Sunsoft Arcade Collection — Markham aircraft" width="480"></a><br><h3><a href="Sunsoft_Arcade_Collection/">Sunsoft Arcade Collection</a></h3><strong>Sun Electronics &middot; 1983-1985</strong><br><em>7-game Arcade Multi &middot; Horizontal</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sunsoft_Arcade_Collection/SunsoftArcadeCollection_Pocket.zip">Download 1.0.1</a> &middot; <a href="Sunsoft_Arcade_Collection/README.md">Game guide</a></td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%"><a href="Taito_F2/"><img src="docs/assets/arcade/taito-f2/marquee-20261212.webp" alt="Taito F2 Arcade Collection marquee" width="480"></a><br><h3><a href="Taito_F2/">Taito F2 Arcade Collection</a></h3><strong>Taito · 1988–1993</strong><br><em>26 selectable sets · Horizontal and vertical</em><br><br>Don Doko Don, Liquid Kids, Metal Black, Growl, Final Blow and more. Owner-tested P101; Final Blow sprite repair and timing passed.<br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip">Download 1.0.1</a> · <a href="Taito_F2/#game-and-mame-rom-catalogue">All games &amp; ROM names</a></td>
-<td align="center" valign="top" width="50%"><a href="Taito_L_System/"><img src="docs/assets/arcade/taitol-bazset.webp" alt="Taito L System — Raimais racing craft and mechanical insect" width="480"></a><br><h3><a href="Taito_L_System/">Taito L System</a></h3><strong>Taito &middot; 1988-1993</strong><br><em>13 game families &middot; 35 variants &middot; Horizontal and vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_L_System/Taito_L_System_Pocket.zip">Download 1.0.0</a> &middot; <a href="Taito_L_System/README.md">Game guide</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="50%"><a href="Taito_L_System/"><img src="docs/assets/arcade/taitol-bazset.webp" alt="Taito L System — Raimais racing craft and mechanical insect" width="480"></a><br><h3><a href="Taito_L_System/">Taito L System</a></h3><strong>Taito &middot; 1988-1993</strong><br><em>13 game families &middot; 35 variants &middot; Horizontal and vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_L_System/Taito_L_System_Pocket.zip">Download 1.0.0</a> &middot; <a href="Taito_L_System/README.md">Game guide</a></td>
 <td align="center" valign="top" width="50%">
 <a href="The_Berlin_Wall/"><img src="docs/assets/readme/berlwall.jpg" alt="The Berlin Wall arcade marquee" width="480"></a><br>
 <h3><a href="The_Berlin_Wall/">The Berlin Wall</a></h3>
@@ -251,6 +261,8 @@ Trap monsters, break blocks and collect fruit in Kaneko’s platform puzzle.<br>
 <a href="The_Berlin_Wall/BerlinWall_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-395f9f?style=flat-square" alt="Download Berlin Wall core"></a><br><br>
 <a href="The_Berlin_Wall/#pocket-setup">Setup</a> · <a href="The_Berlin_Wall/#play-controls">Controls</a> · <a href="docs/assets/references/the_berlin_wall/the-berlin-wall-original-promotional-flyer-a1019062.webp">Original art</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="Toki/"><img src="docs/assets/readme/toki.jpg" alt="Toki arcade marquee" width="480"></a><br>
 <h3><a href="Toki/">Toki</a></h3>
@@ -263,8 +275,6 @@ Owner-play-tested arcade accuracy, authentic slowdown &amp; Cutting Room Floor e
 <br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Toki/Toki_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Toki"></a><br><br>
 <a href="Toki/#pocket-setup">Setup</a> · <a href="Toki/#play-controls">Controls</a> · <a href="docs/assets/toki-japanese-flyer.webp">Original art</a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
 <a href="Turtle_Ship/"><img src="docs/assets/readme/turtship.jpg" alt="Turtle Ship arcade marquee" width="480"></a><br>
 <h3><a href="Turtle_Ship/">Turtle Ship</a></h3>
@@ -277,6 +287,8 @@ Take to the skies in this rare scrolling arcade shooter.<br><br>
 <br><a href="https://www.patreon.com/bazset/posts/turtle-ship-1988-177458428"><img src="https://img.shields.io/badge/PLAY-Patreon_post-181818?style=flat-square&logo=patreon&logoColor=white" alt="BAZSET Patreon gameplay and release post"></a><br><br>
 <a href="Turtle_Ship/#pocket-setup">Setup</a> · <a href="Turtle_Ship/#play-controls">Controls</a> · <a href="docs/assets/references/turtle_ship/arcade-gameplay-reference-f64c9919.webp">Original art</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="Mr_Do_Castle_Family/"><img src="docs/assets/readme/docastlefamily.jpg" alt="Universal Do! Castle Family arcade marquee" width="480"></a><br>
 <h3><a href="Mr_Do_Castle_Family/">Universal Do! Castle Family</a></h3>
@@ -287,9 +299,9 @@ Nine classics in one Arcade Multi core, with in-core game switching and pause.<b
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mr_Do_Castle_Family/DoCastleFamily_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-395f9f?style=flat-square" alt="Download Universal Do! Castle Family"></a><br><br>
 <a href="Mr_Do_Castle_Family/#pocket-setup">Setup</a> · <a href="Mr_Do_Castle_Family/#play-controls">Controls</a> · <a href="docs/assets/marquees/docastlefamily.png">Original art</a>
 </td>
+<td align="center" valign="top" width="50%"><a href="UPL_Arcade_Collection/"><img src="docs/assets/arcade/upl-arcade-collection-final.webp" alt="UPL Arcade Collection marquee" width="480"></a><br><h3><a href="UPL_Arcade_Collection/">UPL Arcade Collection</a></h3><strong>UPL &middot; 1987-1989</strong><br><em>5 game families &middot; 16 selectable sets &middot; Mixed display</em><br><br>Owner-tested P010; improved memory scheduling and graphics.<br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/UPL_Arcade_Collection/UPL_Arcade_Collection_Pocket.zip">Download 1.0.0</a> &middot; <a href="UPL_Arcade_Collection/README.md">Game guide</a></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%"><a href="UPL_Arcade_Collection/"><img src="docs/assets/arcade/upl-arcade-collection-final.webp" alt="UPL Arcade Collection marquee" width="480"></a><br><h3><a href="UPL_Arcade_Collection/">UPL Arcade Collection</a></h3><strong>UPL &middot; 1987-1989</strong><br><em>5 game families &middot; 16 selectable sets &middot; Mixed display</em><br><br>Owner-tested P010; improved memory scheduling and graphics.<br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/UPL_Arcade_Collection/UPL_Arcade_Collection_Pocket.zip">Download 1.0.0</a> &middot; <a href="UPL_Arcade_Collection/README.md">Game guide</a></td>
 <td align="center" valign="top" width="50%">
 <a href="Wizard_of_Wor/"><img src="docs/assets/readme/wizardofwor.webp" alt="Wizard of Wor original marquee" width="480"></a><br>
 <h3><a href="Wizard_of_Wor/">Wizard of Wor</a></h3>
@@ -299,6 +311,7 @@ Owner-tested standalone Astrocade core. Corrected start and fire controls.<br><b
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Wizard_of_Wor/WizardOfWor_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-395f9f?style=flat-square" alt="Download Wizard of Wor"></a><br><br>
 <a href="Wizard_of_Wor/#pocket-setup">Setup</a> &middot; <a href="Wizard_of_Wor/#play-controls">Controls</a> &middot; <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Wizard_of_Wor/BAZSET_Wizard_of_Wor_ROM_Builder.exe">ROM Builder</a>
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 
@@ -353,19 +366,9 @@ Enter a magical world in Data East’s fantasy gun game.<br><br>
 </tr>
 <tr>
 <td align="center" valign="top" width="50%"><a href="Kyugo_Arcade_Collection/"><img src="docs/assets/arcade/kyugo/marquee-color.png" alt="Kyugo Arcade Collection marquee" width="480"></a><br><h3><a href="Kyugo_Arcade_Collection/">Kyugo Arcade Collection</a></h3><strong>Kyugo / Orca - 1984-1987</strong><br><em>Awaiting permission from RodimusFVC</em><br><br><a href="https://github.com/bazset/Kyugo_Arcade_Collection_Pocket">Project page</a> &middot; <a href="https://github.com/MiSTer-devel/Arcade-Kyugo_MiSTer/issues/4">Permission request</a></td>
-<td align="center" valign="top" width="50%">
-<a href="Meikyu_Jima/"><img src="docs/assets/arcade/meikyu_jima/marquee-color.webp" alt="Meikyū Jima adapted Japanese-title marquee" width="480"></a><br>
-<h3><a href="Meikyu_Jima/">Meikyū Jima</a></h3>
-<strong>Irem · 1988</strong><br>
-<em>Maze / puzzle · Horizontal</em><br><br>
-Arrange icy blocks and collect special bags in the original Japanese arcade edition. Pocket port in development.<br><br>
-<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
-<a href="Meikyu_Jima/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a><br><br>
-<a href="Meikyu_Jima/#pocket-setup">Availability</a> · <a href="Meikyu_Jima/#play-controls">Controls</a> · <a href="Meikyu_Jima/#arcade-gallery">Artwork</a>
-</td>
+<td align="center" valign="top" width="50%"><a href="Qix/"><img src="docs/assets/arcade/qix/marquee-color.jpg" alt="Qix marquee" width="480"></a><br><h3><a href="Qix/">Qix</a></h3><strong>Taito - 1981</strong><br><em>Awaiting permission from RodimusFVC</em><br><br><a href="https://github.com/bazset/Qix_Pocket">Project page</a> &middot; <a href="https://github.com/MiSTer-devel/Arcade-Qix_MiSTer/issues/5">Permission request</a></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%"><a href="Qix/"><img src="docs/assets/arcade/qix/marquee-color.jpg" alt="Qix marquee" width="480"></a><br><h3><a href="Qix/">Qix</a></h3><strong>Taito - 1981</strong><br><em>Awaiting permission from RodimusFVC</em><br><br><a href="https://github.com/bazset/Qix_Pocket">Project page</a> &middot; <a href="https://github.com/MiSTer-devel/Arcade-Qix_MiSTer/issues/5">Permission request</a></td>
 <td align="center" valign="top" width="50%">
 <a href="Seta_68K/"><img src="docs/assets/readme/seta-68k-collection-marquee.jpg" alt="Seta 68K collection marquee adapted from original Dragon Unit/Castle of Dragon artwork" width="480"></a><br>
 <h3><a href="Seta_68K/">Seta 68K Arcade Collection</a></h3>
@@ -376,8 +379,6 @@ Arrange icy blocks and collect special bags in the original Japanese arcade edit
 <a href="Seta_68K/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a><br><br>
 <a href="Seta_68K/#pocket-setup">Availability</a> · <a href="Seta_68K/#play-controls">Controls</a> · <a href="Seta_68K/#planned-game-targets">Planned games</a> · <a href="https://images.launchbox-app.com/4ba42157-60d0-475d-97c0-94667f77a940.jpg">Original art</a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
 <a href="Space_Gun/"><img src="docs/assets/readme/spacegun.jpg" alt="Space Gun arcade marquee" width="480"></a><br>
 <h3><a href="Space_Gun/">Space Gun</a></h3>
@@ -388,7 +389,6 @@ Rescue hostages in an alien-infested spaceship.<br><br>
 <a href="Space_Gun/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a><br><br>
 <a href="Space_Gun/#pocket-setup">Availability</a> · <a href="Space_Gun/#play-controls">Controls</a> · <a href="docs/assets/references/space_gun/space-gun-original-north-american-flyer-fecc27e0.webp">Original art</a>
 </td>
-<td width="50%"></td>
 </tr>
 </table>
 

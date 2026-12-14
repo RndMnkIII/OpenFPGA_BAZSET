@@ -10,9 +10,15 @@
 
 **IREM • 1988 • ANALOGUE POCKET**
 
-![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![Status](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=for-the-badge)
+![Core](https://img.shields.io/badge/CORE-1.0.0-8b5cf6?style=for-the-badge) ![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![Status](https://img.shields.io/badge/STATUS-RELEASED-238636?style=for-the-badge)
 
-**In development — no public package, FPGA source or ROM Builder yet.**
+**Released · 1.0.0 (B01/P004) — owner tested**
+
+[![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_Core_1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Meikyu_Jima/MeikyuJima_Pocket.zip)
+
+[![ROM Builder](https://img.shields.io/badge/ROM_BUILDER-Windows_EXE-395f9f?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Meikyu_Jima/Meikyu_Jima_ROM_Builder.exe) [![How to install](https://img.shields.io/badge/START_HERE-ROM_Builder_Tutorial-f5bc2b?style=for-the-badge)](../docs/ROM_BUILDER_GUIDE.md)
+
+[FPGA source](source/) · [Release receipt](RELEASE_RECEIPT.json)
 
 [All BAZSET cores](../) · [Game info](#guide-history) · [Controls](#play-controls) · [Availability](#pocket-setup) · [Hardware](#arcade-board) · [Gallery](#arcade-gallery)
 
@@ -24,9 +30,9 @@
 
 [Trivia](#guide-history) · [Tips](#play-tips) · [Hardware](#arcade-board) · [Controls](#play-controls) · [Development](#development-lab) · [Credits](#credits-and-references) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#meikyu_jima) · [Compatibility](../docs/COMPATIBILITY.md)
 
-**In development · Original Japanese arcade edition · Horizontal**
+**Released · 1.0.0 (B01/P004) · Original Japanese arcade edition · Horizontal**
 
-An earlier private handheld test loaded the game, but revealed graphical corruption. A revised private candidate has passed simulation, fitting and the timing gate; physical retesting is still required before release.
+The revised P004 FPGA build passed the tile-memory, ROM upload, fitting and timing checks. BAZSET confirmed it works on a real Analogue Pocket. The public ZIP preserves the exact tested FPGA image without recompilation.
 
 ## 🕹️ Welcome to Meikyū Jima!
 
@@ -34,14 +40,14 @@ Irem's 1988 ice-themed maze puzzler challenges you to turn hazards into useful p
 
 This project targets the original Japanese arcade edition (MAME set <code>kikcubic</code>) for Analogue Pocket. It is not the personalized title-screen build and is not a port of the NES game.
 
-| Pocket guide | Maze / puzzle · Development |
+| Pocket guide | Maze / puzzle · 1.0.0 (B01/P004) |
 | --- | --- |
 | Original display | Horizontal |
 | Original players | One or two, alternating |
 | Target arcade ROM set | <code>kikcubic.zip</code> — Japan |
-| Pocket hardware status | Private startup demonstrated on an earlier build; revised candidate not yet owner-tested |
-| Windows ROM Builder | Private development only |
-| Public package | None |
+| Pocket hardware status | Owner-tested P004; Dock and alternate-player behavior not separately verified |
+| Windows ROM Builder | Included Windows GUI and offline standalone EXE |
+| Public package | [ROM-free ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Meikyu_Jima/MeikyuJima_Pocket.zip) |
 
 [Compatibility dashboard](../docs/COMPATIBILITY.md) · [What's new](../docs/WHATS_NEW.md)
 
@@ -57,7 +63,7 @@ This project targets the original Japanese arcade edition (MAME set <code>kikcub
 - [Arcade Italia — Japanese arcade set and reference imagery](https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=kikcubic&lang=en)
 - [Arcade History — original game reference](https://www.arcade-history.com/?id=1605&n=meikyuujima&page=detail)
 
-Owner-approved Pocket gameplay screenshots and video will be added after hardware retesting. Historical imagery belongs to its respective rights holders.
+Owner-approved screenshots and gameplay video may be added when available. Historical imagery belongs to its respective rights holders.
 
 <a name="guide-history"></a>
 
@@ -100,13 +106,16 @@ Hardware references: [Arcade History](https://www.arcade-history.com/?id=1605&n=
 | Edition | Japanese arcade — 迷宮島 |
 | Platform | Analogue Pocket openFPGA |
 | Pocket adaptation | BAZSET |
-| Public release status | In development |
+| Public release status | Released, version 1.0.0 |
+| Release date | December 14, 2026 |
 
 <a name="play-controls"></a>
 
 ## 🎮 Pocket controls
 
-Draft mapping from the private candidate's configuration. Names and physical behavior are subject to final handheld qualification.
+<img src="../docs/assets/controls-meikyu_jima.svg" alt="Illustrated Meikyu Jima controller mapping" width="850">
+
+Published configuration mapping. Individual action semantics and alternate-player behavior have not been separately qualified.
 
 | Button | Draft action |
 | --- | --- |
@@ -121,27 +130,37 @@ Draft mapping from the private candidate's configuration. Names and physical beh
 
 Dock, external controllers, alternate-player behavior and pause have not been fully verified.
 
-## Development Lab
+## Release qualification
 
-- Earlier private test: startup and gameplay observed; visual corruption remains the issue to resolve.
-- Revised candidate: dedicated tile memory path passed 4,999 synthetic tile deadline checks with no missed deadlines or incorrect data.
-- APF upload, synthesis, fitting and timing gate passed for the revised private candidate.
-- Next: repeat gameplay on a real Pocket, check video, audio and controls; finalize the Japanese-edition packaging and attribution.
-- Only publish a validated ROM-free package and complete corresponding source when redistribution rights and the release checks are satisfied.
+- Owner confirmed the P004 revision works on a real Analogue Pocket.
+- Tile RAM qualification: 4,999 of 4,999 synthetic deadlines met; no incorrect data.
+- Full 983,040-byte APF ROM upload simulation passed.
+- Quartus fitting: 5,022 / 18,480 ALMs (27%); timing gate passed, minimum reported slack +0.083 ns.
+- The public ZIP uses the exact owner-tested bitstream. Version, cartridge adapter and controller metadata were normalized for Pocket/Library; the canonical BAZSET icon and About text were added. No FPGA rebuild.
+- Library validator 0.7.0: exit code 0. Windows builder GUI opened; exact local nine-chip conversion matched the private test output.
+- Dock, alternate-player operation, pause behaviour, high-score saving and save states were not separately qualified.
+
+[Release receipt](RELEASE_RECEIPT.json) · [Corresponding source and build instructions](source/)
 
 <a name="pocket-setup"></a>
 
 ## 📥 ROM Builder & installation
 
-There is no public download or installable package at present. The planned input is a personally supplied lawful original Japanese <code>kikcubic.zip</code> archive. The Windows ROM Builder and installation instructions will accompany a qualified release.
+1. [Download MeikyuJima_Pocket.zip](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Meikyu_Jima/MeikyuJima_Pocket.zip) and extract it on your computer.
+2. Copy Cores, Platforms and Assets onto the SD card root, merging folders.
+3. Open the included [Meikyu Jima Windows ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Meikyu_Jima/Meikyu_Jima_ROM_Builder.exe), using your own legally supplied original Japanese arcade archive <code>kikcubic.zip</code>.
+4. Save the 983,040-byte <code>kikcubic.rom</code> to <code>Assets/meikyujima/bazset.MeikyuJima/roms/kikcubic.rom</code>.
+5. Launch Meikyu Jima in openFPGA.
 
-For existing released cores, see the [BAZSET illustrated ROM Builder guide](../docs/ROM_BUILDER_GUIDE.md).
+No game ROMs or personalized title data are included. The builder checks chip sizes and CRCs and does not download game files.
+
+[Illustrated installation tutorial](../docs/ROM_BUILDER_GUIDE.md) · [START_HERE](START_HERE.txt) · [ROM Builder source](Meikyu_Jima_ROM_Builder.py) · [Greyscale Pocket marquee](../docs/assets/marquees/meikyujima.png)
 
 ## Credits and references
 
-Original arcade game: Irem / Nanao. FPGA foundation: José Tejada Gómez (Jotego) and the [jtcores contributors](https://github.com/jotego/jtcores), using the open Vigilante hardware implementation and associated modules as a foundation. Pocket adaptation: BAZSET. MAME hardware documentation is a reference. This independent adaptation is not an official Jotego release or endorsement. Complete contributor credits, license notices and corresponding source will accompany any authorized binary distribution.
+Original arcade game: Irem / Nanao. FPGA foundation: José Tejada Gómez (Jotego) and the [jtcores contributors](https://github.com/jotego/jtcores), using the open Vigilante hardware implementation and associated modules as a foundation. Pocket adaptation: BAZSET. MAME hardware documentation is a reference. This independent adaptation is not an official Jotego release or endorsement. Contributor credits and component notices are included in the ZIP and [corresponding FPGA source](source/). The public foundation is pinned to [the verified GPL donor revision](https://github.com/jotego/jtcores/tree/c68f02ea27b20040ad30407ef595c49d2dd72ef1).
 
-No commercial game ROMs, private builds or source code are distributed on this development page.
+No commercial game ROMs, personalized title files or private beta builds are distributed. The public release contains the Japanese-edition hardware adaptation only; original game files are supplied by the user.
 
 ---
 

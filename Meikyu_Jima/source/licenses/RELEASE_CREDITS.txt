@@ -1,0 +1,13 @@
+Original arcade game: Irem / Nanao, 1988. Game data is not included.
+BAZSET: game-specific MiSTer adaptation and Analogue Pocket integration.
+Public FPGA foundation: Jose Tejada Gomez (Jotego) and jtcores contributors.
+Derived from the public Vigilante (jtvigil) FPGA implementation, JTFRAME and JT51, not a private beta.
+Upstream donor revision c68f02ea27b20040ad30407ef595c49d2dd72ef1:
+https://github.com/jotego/jtcores/tree/c68f02ea27b20040ad30407ef595c49d2dd72ef1
+GPL-3.0-or-later where indicated; see original notices, T80 permissive notices,
+Analogue APF and generated Intel FPGA IP notices. No endorsement is implied.
+Additional SDRAM controller credits: Till Harbaum, Gyorgy Szombathelyi and contributors.
+Corresponding BAZSET-modified HDL, build settings and instructions:
+https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Meikyu_Jima/source
+Owner-supplied Japanese-title marquee adapted for display; not an archival original.
+Version 1.0.0 (B01/P004), owner-confirmed playable on Analogue Pocket.

@@ -45,6 +45,7 @@ A fresh install includes the menu picture when you copy the full `Platforms` fol
 | [Diamond Run](../Diamond_Run/) | `Platforms/_images/diamrun.bin` | [View](assets/marquees/diamrun.png) |
 | [Dooyong Arcade](../Dooyong_Arcade/) | `Platforms/_images/dooyong.bin` | [View](assets/marquees/dooyong.png) |
 | [Irem M62](../Irem_M62/) | `Platforms/_images/iremm62.bin` | [View](assets/marquees/iremm62.png) |
+| [Meikyū Jima](../Meikyu_Jima/) | <code>Platforms/_images/meikyujima.bin</code> | [View](assets/marquees/meikyujima.png) |
 | [Mr. Do!](../Mr_Do/) | `Platforms/_images/mrdo.bin` | [View](assets/marquees/mrdo.png) |
 | [Nintendo 8080 Arcade Collection](../Nintendo_8080/) | `Platforms/_images/nintendo8080.bin` | [View](assets/marquees/nintendo8080.png) |
 | [Sega System E Arcade Multi](../Sega_System_E/) | `Platforms/_images/segasysteme.bin` | [View](assets/marquees/segasysteme.png) |
@@ -135,6 +136,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 | [Bonze Adventure](../Bonze_Adventure/) - 1.0.0 (P011) | `bonzeadv.zip` and `cchip.zip` (cchip_upd78c11.bin; CRC32 43021521) | `Assets/bonzeadv/common/bonzeadv.rom` |
 | [Gorf](../Gorf/) - 1.1.0 (B02) | `gorf.zip` (World, eight 4 KiB program chips) and `votrsc01.zip` (sc01.bin; rebuild B01 assets) | `Assets/gorf/common/gorf.rom`; native [Windows EXE](../Gorf/BAZSET_Gorf_ROM_Builder.exe) |
 | [Irem M62](../Irem_M62/) - 1.0.0 (P014) | ldrun.zip, ldrun2.zip, ldrun3.zip, ldrun4.zip, kungfum.zip, horizon.zip, battroad.zip, kidniki.zip, spelunkr.zip, spelunk2.zip, youjyudn.zip | Assets/iremm62/bazset.IremM62/roms/<set>.rom (657,700 bytes each) |
+| [Meikyū Jima](../Meikyu_Jima/) - 1.0.0 (B01/P004) | kikcubic.zip (Japan) | Assets/meikyujima/bazset.MeikyuJima/roms/kikcubic.rom (983,040 bytes) |
 | [Mr. Do!](../Mr_Do/) - 1.0.0 (P014) | mrdo.zip | Assets/mrdo/common/mrdo.rom (57,751 bytes) |
 | [Asuka Shoot 'em Up Collection](../Asuka_and_Asuka/) - 1.0.1 | asuka.zip, earthjkr.zip, galmedes.zip | Assets/asuka/common/{asuka,earthjkr,galmedes}.rom (2,359,296 bytes each) |
 | [Dyger](../Dyger/) - 1.0.0 | dyger.zip + turtship.zip (substitute PROMs; complete/merged archive supported) | Assets/dyger/common/dyger.rom (967,200 bytes) |

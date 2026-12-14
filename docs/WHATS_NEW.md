@@ -3,6 +3,10 @@
 
 # What's new
 
+## December 14, 2026 - Meikyū Jima released
+
+- [Meikyū Jima](../Meikyu_Jima/) **1.0.0 (B01/P004)**: original Japanese arcade edition, owner-tested unchanged P004 bitstream, 4,999/4,999 tile deadlines, timing pass (+0.083 ns), native Windows ROM Builder, approved Japanese-title marquee, corresponding FPGA source, ROM-free verified ZIP. [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Meikyu_Jima/MeikyuJima_Pocket.zip) · [Game page](https://bazset.github.io/OpenFPGA_BAZSET/#meikyu_jima). Dock and alternate-player operation are not independently verified.
+
 ## December 14, 2026 - Meikyū Jima (in development)
 
 - Added [Meikyū Jima](../Meikyu_Jima/) (迷宮島), Irem's original Japanese 1988 arcade maze puzzle, to the development lab. New Japanese-title marquee, game history, controls and development notes. A revised private candidate passed tile deadline simulation, fitting and timing; owner retest remains pending. No public code, bitstream, ROM Builder or game ROMs. [Arcade website](https://bazset.github.io/OpenFPGA_BAZSET/#meikyu_jima).
