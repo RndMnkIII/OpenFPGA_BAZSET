@@ -48,6 +48,7 @@ This project targets the original Japanese arcade edition (MAME set <code>kikcub
 | Pocket hardware status | Owner-tested P004; Dock and alternate-player behavior not separately verified |
 | Windows ROM Builder | Included Windows GUI and offline standalone EXE |
 | Public package | [ROM-free ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Meikyu_Jima/MeikyuJima_Pocket.zip) |
+| Grayscale marquee | [521 x 165 PNG](Artwork/Meikyu_Jima_Grayscale.png) (also included in the ZIP) |
 
 [Compatibility dashboard](../docs/COMPATIBILITY.md) · [What's new](../docs/WHATS_NEW.md)
 
