@@ -1,7 +1,7 @@
 {
   "game": "Asuka Shoot 'em Up Collection",
-  "publisher": "Taito, 1988",
-  "core_version": "1.0.2 (P011)",
+  "publisher": "Taito / Visco, 1988-1993",
+  "core_version": "1.0.3 (P011)",
   "mame_version": "0.289",
   "asset_directory": "Assets/asuka/common",
   "variants": [
@@ -45,6 +45,16 @@
       "recipe": "<rom index=\"0\" zip=\"asuka.zip\" type=\"merged\" md5=\"none\">\n        \n        <interleave output=\"16\">\n            <part name=\"asukaj/b68-09-1.ic23\" crc=\"d61be555\" map=\"01\" />\n            <part name=\"asukaj/b68-08-1.ic8\" crc=\"e916f17b\" map=\"10\" />\n        </interleave>\n        \n        <part repeat=\"0x40000\">00</part>\n        \n        <part name=\"b68-03.ic30\" crc=\"d3a59b10\" />\n        \n        <part name=\"b68-11.ic27\" crc=\"c378b508\" />\n        \n        <part name=\"b68-01.ic3\" crc=\"89f32c94\" />\n        \n        <part name=\"b68-02.ic6\" crc=\"f5018cd3\" />\n        <interleave output=\"16\">\n            <part name=\"b68-06.ic4\" crc=\"f517e64d\" map=\"01\" />\n            <part name=\"b68-07.ic5\" crc=\"c113acc8\" map=\"10\" />\n        </interleave>\n        \n        <part name=\"b68-10.ic24\" crc=\"387aaf40\" />\n    </rom>",
       "size": 2359296,
       "sha256": "aaacd6186c3c1f16a7c99c981b706e2a3c7995bc1a5d4d1339791de4776410ae"
+    },
+    {
+      "title": "Maze of Flott (Japan)",
+      "output": "Maze of Flott.rom",
+      "archives": [
+        "mofflott.zip"
+      ],
+      "recipe": "<rom><interleave output=\"16\"><part name=\"c17-09.bin\" crc=\"05ee110f\" map=\"01\"/><part name=\"c17-08.bin\" crc=\"d0aacffd\" map=\"10\"/></interleave><part repeat=\"0x40000\">00</part><part name=\"c17-03.bin\" crc=\"27047fc3\"/><part name=\"c17-07.bin\" crc=\"cdb7bc2c\"/><part name=\"c17-01.bin\" crc=\"e9466d42\"/><part name=\"c17-02.bin\" crc=\"8860a8db\"/><interleave output=\"16\"><part name=\"c17-04.bin\" crc=\"f4250410\" map=\"01\"/><part name=\"c17-05.bin\" crc=\"57ac4741\" map=\"10\"/></interleave><part name=\"c17-06.bin\" crc=\"5c332125\"/></rom>",
+      "size": 2359296,
+      "sha256": "0a8f1438c8aa12959652895e0052d6dfbdeeac60756134f60a87d4c7f7803a2f"
     }
   ]
 }

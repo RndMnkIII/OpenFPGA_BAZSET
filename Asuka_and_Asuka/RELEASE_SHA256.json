@@ -1,8 +1,8 @@
 {
-  "zip_sha256": "70f8d3cb1d8476c3a0e4d8d46b5130139f6db1d32fa1d7f4e761066166676058",
+  "zip_sha256": "3b0f9084bae111d8398fac5bb7b8f67c750623646adb5c4c453886e0ae62d888",
   "tested_bitstream_sha256": "4ed861193f175dd62ca64ea451519ddd74cc1dec18d5fc868eea75eb37f9a1f8",
   "source_lock_sha256": "ff0b4b83d3528b1d9baad15a88cb668195f43d33927e724d6006e018833715e6",
-  "rom_builder_sha256": "b2a0310c6d646d253ac2ba89142a1a18cb1fb46acfc5fbc5ddb6404e4a2fa99f",
+  "rom_builder_sha256": "02044ca3010c7bb34699059435b0ae0f5d2bde5d8120b47d051689ba670988d0",
   "owner_tested": "P011 owner confirmed works; FPGA bytes unchanged",
   "game_rom_included": false,
   "artwork_update": {
@@ -18,14 +18,15 @@
     "non_art_payloads_byte_identical": true,
     "quartus_invoked": false
   },
-  "zip_bytes": 1122042,
-  "version": "1.0.2",
+  "zip_bytes": 1122102,
+  "version": "1.0.3",
   "roms_included": false,
   "expansion": {
     "owner_confirmed": [
       "Asuka & Asuka",
       "Earth Joker",
-      "Galmedes"
+      "Galmedes",
+      "Maze of Flott"
     ],
     "bitstream_unchanged": true
   },
@@ -39,5 +40,10 @@
   "curated_additions": [
     "Asuka & Asuka (Japan)"
   ],
-  "bitstream_unchanged": true
+  "bitstream_unchanged": true,
+  "maze_of_flott": {
+    "owner_confirmed": true,
+    "recipe_matches_test_rom_sha256": "0a8f1438c8aa12959652895e0052d6dfbdeeac60756134f60a87d4c7f7803a2f",
+    "native_builder_verified": true
+  }
 }

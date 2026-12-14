@@ -12,9 +12,9 @@
 
 ![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-RELEASED-22863a?style=for-the-badge)
 
-[![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_1.0.2-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Asuka_and_Asuka/Asuka_Pocket.zip) [![How to install](https://img.shields.io/badge/START_HERE-ROM_Builder_Tutorial-f5bc2b?style=for-the-badge&logo=bookstack&logoColor=0b1727)](../docs/ROM_BUILDER_GUIDE.md)
+[![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_1.0.3-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Asuka_and_Asuka/Asuka_Pocket.zip) [![How to install](https://img.shields.io/badge/START_HERE-ROM_Builder_Tutorial-f5bc2b?style=for-the-badge&logo=bookstack&logoColor=0b1727)](../docs/ROM_BUILDER_GUIDE.md)
 
-[Download Asuka Shoot 'em Up Collection 1.0.2](Asuka_Pocket.zip) | [Windows ROM Builder](BAZSET_Asuka_ROM_Builder.exe) | [All BAZSET Cores](../)
+[Download Asuka Shoot 'em Up Collection 1.0.3](Asuka_Pocket.zip) | [Windows ROM Builder](BAZSET_Asuka_ROM_Builder.exe) | [All BAZSET Cores](../)
 
 [Supported games](#supported-games) &nbsp; · &nbsp; [Controls](#play-controls) &nbsp; · &nbsp; [Setup](#pocket-setup) &nbsp; · &nbsp; [Playing tips](#play-tips) &nbsp; · &nbsp; [Hardware](#arcade-board) &nbsp; · &nbsp; [Gallery](#arcade-gallery)
 
@@ -24,7 +24,7 @@
 
 ## Supported games
 
-Three arcade shooters, four selectable ROM sets, one FPGA core. All three titles were tested on Analogue Pocket by BAZSET; version 1.0.2 also adds the Japanese Asuka & Asuka set.
+Four arcade games, five selectable ROM sets, one FPGA core. Three vertical shooters plus bonus maze game Maze of Flott were tested on Analogue Pocket by BAZSET.
 
 | Arcade game | Year | Manufacturer | MAME 0.289 input | Pocket ROM output |
 | --- | ---: | --- | --- | --- |
@@ -32,8 +32,9 @@ Three arcade shooters, four selectable ROM sets, one FPGA core. All three titles
 | Asuka & Asuka (Japan, rev 1) | 1988 | Taito | `asukaj.zip` (and `asuka.zip` for split sets) | `Asuka & Asuka (Japan).rom` |
 | U.N. Defense Force: Earth Joker | 1993 | Visco | `earthjkr.zip` | `Earth Joker.rom` |
 | Galmedes | 1992 | Visco | `galmedes.zip` | `Galmedes.rom` |
+| Maze of Flott (Japan) - bonus maze game | 1989 | Taito | `mofflott.zip` | `Maze of Flott.rom` |
 
-All three shooters use the vertical orientation. Select your game in the included Windows ROM builder, then launch the resulting ROM from the same Pocket core. Maze of Flott is a separate game/core and is not part of this collection.
+All four games use the vertical orientation. Select your game in the included Windows ROM builder, then launch the resulting ROM from the same Pocket core. Maze of Flott is included as a bonus maze game.
 
 **Updating from the original Asuka & Asuka release?** Extract the new ZIP over the old files. The core ID `bazset.Asuka`, platform ID `asuka` and download URL are unchanged, so you will not have two entries in your Pocket menu. No new FPGA build or game ROMs are included.
 
@@ -43,7 +44,7 @@ All three shooters use the vertical orientation. Select your game in the include
 
 [Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#asuka_and_asuka) · [Compatibility](../docs/COMPATIBILITY.md)
 
-**Released · 1.0.2 (P011) · Vertical**
+**Released · 1.0.3 (P011) · Vertical**
 
 Owner-tested; multiplayer not independently verified.
 
@@ -53,13 +54,13 @@ Try a bomb-free opening wave. Pick a gap between the first shots and make the sm
 
 ## Welcome to Asuka Shoot ’em Up Collection!
 
-A collection of three vertical arcade shoot ’em ups built around the same Taito hardware family. Take a time-travelling fighter through historic battlefields in **Asuka & Asuka**, or switch to Visco's **Earth Joker** and **Galmedes** without installing another FPGA core.
+A collection of three vertical arcade shooters and bonus maze game Maze of Flott, built around the same Taito hardware family. Take a time-travelling fighter through historic battlefields in **Asuka & Asuka**, or switch to Visco's **Earth Joker** and **Galmedes** without installing another FPGA core.
 
-| Pocket guide | Vertical shooter · 1.0.2 (P011) |
+| Pocket guide | Vertical shooter · 1.0.3 (P011) |
 | :--- | :--- |
 | Original display | Vertical |
 | Multiplayer | Owner-tested. Multiplayer not independently verified |
-| ROM input | `asuka.zip`, `asukaj.zip`, `earthjkr.zip`, `galmedes.zip` |
+| ROM input | `asuka.zip`, `asukaj.zip`, `earthjkr.zip`, `galmedes.zip`, `mofflott.zip` |
 
 [Compatibility dashboard](../docs/COMPATIBILITY.md) · [What’s new](../docs/WHATS_NEW.md) · [Report a core issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
@@ -133,7 +134,7 @@ Keep moving to avoid enemy fire and watch the attack patterns of each boss. Lear
 
 Vertical display; owner-tested on Pocket. Multiplayer and Dock have not been independently qualified.
 
-## Release 1.0.2 (P011)
+## Release 1.0.3 (P011)
 
 The collection uses the exact P011 bitstream confirmed working on Analogue Pocket by BAZSET. The source snapshot and updated multi-game builder are included in this repository.
 
@@ -141,7 +142,7 @@ The collection uses the exact P011 bitstream confirmed working on Analogue Pocke
 | --- | --- |
 | Original manufacturers | Taito and Visco |
 | Arcade era | 1988–1993 |
-| Genre | Vertical scrolling shooter |
+| Genre | Vertical scrolling shooters + maze game |
 | Target platform | Analogue Pocket |
 | Status | **Released** |
 | Public release | [ROM-free ZIP](Asuka_Pocket.zip) |
@@ -155,11 +156,11 @@ P011 corrects SDRAM read capture timing and sprite-cache write-data capture. Ear
 ## Installation
 
 1. Download [Asuka_Pocket.zip](Asuka_Pocket.zip) and extract Cores, Platforms and Assets to the root of your Pocket SD card.
-2. Run the [updated Windows ROM Builder](BAZSET_Asuka_ROM_Builder.exe). Select any of the four ROM sets in the supported-games table; browse to your own matching MAME 0.289 archive/folder and Pocket SD root (or a staging folder), then click Build.
+2. Run the [updated Windows ROM Builder](BAZSET_Asuka_ROM_Builder.exe). Select any of the five ROM sets in the supported-games table; browse to your own matching MAME 0.289 archive/folder and Pocket SD root (or a staging folder), then click Build.
 3. The builder verifies every chip CRC, exact size (2,359,296 bytes) and SHA-256. It creates the selected game’s readable ROM filename in `Assets/asuka/common/`, as shown in the supported-games table. No numeric filename prefixes.
-4. Launch the existing Arcade / Asuka Shooters core and select the generated ROM. Existing bazset.Asuka installations update in place; Maze of Flott is not part of this collection.
+4. Launch the existing Arcade / Asuka Shooters core and select the generated ROM. Existing bazset.Asuka installations update in place; Maze of Flott is included as a bonus game.
 
-No game ROMs are distributed. The builder's P009 label identifies the unchanged ROM assembly baseline used by P011. See [build instructions](BUILD.md), [release verification](RELEASE_SHA256.json), and [source notices](NOTICE.txt).
+No game ROMs are distributed. The ROM builder verifies the unchanged P011 ROM layout. See [build instructions](BUILD.md), [release verification](RELEASE_SHA256.json), and [source notices](NOTICE.txt).
 
 <a name="guide-source"></a>
 

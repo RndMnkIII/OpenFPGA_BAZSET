@@ -53,7 +53,7 @@ Pick a marquee to see the game’s history, screenshots, tips and controls. The 
 <em>Scrolling shooter · Vertical</em><br><br>
 Pilot a time-travelling fighter through historic battlefields in Taito's vertical shooter.<br><br>
 <img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"><br><br>
-<a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Asuka_and_Asuka/Asuka_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.2-395f9f?style=flat-square" alt="Download Asuka core"></a><br><br>
+<a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Asuka_and_Asuka/Asuka_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.3-395f9f?style=flat-square" alt="Download Asuka core"></a><br><br>
 <a href="Asuka_and_Asuka/#pocket-setup">Setup</a> · <a href="Asuka_and_Asuka/#play-controls">Controls</a> · <a href="https://images.launchbox-app.com/de7b0a91-8dc4-4eb3-be92-0457bb151836.jpg">Original art</a>
 </td>
 <td align="center" valign="top" width="50%">
@@ -458,3 +458,5 @@ No new FPGA compilation. Every listed new ROM and existing builder entry has pas
 - Blood Warrior 0.1.1: Oedo Fight (Japan) (oedfight.zip), verified native Windows ROM Builder; unchanged bitstream.
 
 - Irem M62 1.0.2: Kaiketsu Yanchamaru (Japan) (yanchamr.zip), verified native Windows ROM Builder; unchanged bitstream.
+
+- **Asuka Shoot 'em Up Collection 1.0.3**: adds Maze of Flott (Japan) as a bonus game; five verified ROM sets, unchanged P011 bitstream, core identity and approved marquee.
