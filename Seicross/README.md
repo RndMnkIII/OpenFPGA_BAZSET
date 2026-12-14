@@ -26,7 +26,7 @@
 ---
 
 ## December 13, 2026 – compatibility expansion
-Four menu entries: Seicross, Sector Zone (alternate title of Seicross; owner accepted), Frisky Tom, Radical Radial. Updated graphical builder supports sectrzon.zip or merged seicross.zip. The other untested variants are not yet published.
+Five menu entries: Seicross, Sector Zone (alternate title of Seicross; owner accepted), Frisky Tom, Radical Radial and Radical Radial (Japan). The builder accepts matching local archives, including parents for split sets.
 
 ## At a glance
 
@@ -52,6 +52,14 @@ Three early arcade games on one Pocket core: ride a futuristic bike in Seicross,
 | Sector Zone (alternate title) | sectrzon.zip | 1984 | Vertical |
 | Frisky Tom (set 1) | friskyt.zip | 1981 | Horizontal |
 | Radical Radial (US) | radrad.zip | 1982 | Horizontal |
+
+### Additional selectable ROM sets
+
+These curated variants use the existing released FPGA hardware profiles. Parent ZIPs may be needed for split sets; availability in the builder is not a separate hardware-playtest claim.
+
+| Game / variant | Matching MAME ZIP(s) |
+| --- | --- |
+| Radical Radial (Japan) | `radradj.zip` + `radrad.zip` |
 
 [Compatibility dashboard](../docs/COMPATIBILITY.md) &middot; [What's new](../docs/WHATS_NEW.md) &middot; [Report a core issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
@@ -96,7 +104,7 @@ Seicross: steer around obstacles, collect energy and use fire against enemies. F
 
 | | Details |
 | --- | --- |
-| Arcade games | 3 games, 4 menu entries |
+| Arcade games | 3 game families, 5 selectable ROM sets |
 | Arcade years | 1981–1984 |
 | Arcade company | Nichibutsu / Alice |
 | Genres | Racing, shooting and pipe repair |

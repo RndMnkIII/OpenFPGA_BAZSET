@@ -39,7 +39,7 @@ Try a clean corner in Hang-On Jr., then switch to Fantasy Zone II and practise l
 
 ## Welcome to Sega System E Arcade Multi!
 
-Eight arcade games, one Pocket core: the colorful worlds of Fantasy Zone II, Opa Opa's maze action, Hang-On Jr.'s racing, and classic puzzle and action games. BAZSET adapted the existing SMS_MiSTer System E FPGA implementation and confirmed P003 working on real Pocket hardware.
+Nine selectable arcade sets, one Pocket core (including Astro Flash): the colorful worlds of Fantasy Zone II, Opa Opa's maze action, Hang-On Jr.'s racing, and classic puzzle and action games. BAZSET adapted the existing SMS_MiSTer System E FPGA implementation and confirmed P003 working on real Pocket hardware.
 
 ## Supported games
 
@@ -53,6 +53,14 @@ Eight arcade games, one Pocket core: the colorful worlds of Fantasy Zone II, Opa
 | Slap Shooter | slapshtr.zip | 1986 | Horizontal |
 | Tetris | tetrisse.zip | 1988 | Horizontal |
 | Transformer | transfrm.zip | 1986 | Horizontal |
+
+### Additional selectable ROM sets
+
+These curated variants use the existing released FPGA hardware profiles. Parent ZIPs may be needed for split sets; availability in the builder is not a separate hardware-playtest claim.
+
+| Game / variant | Matching MAME ZIP(s) |
+| --- | --- |
+| Astro Flash (Japan) | `astrofl.zip` + `transfrm.zip` |
 
 [Compatibility dashboard](../docs/COMPATIBILITY.md) &middot; [What's new](../docs/WHATS_NEW.md) &middot; [Report a core issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
@@ -106,7 +114,7 @@ Source: [MAME System E driver](https://github.com/mamedev/mame/blob/master/src/m
 
 | | Details |
 | --- | --- |
-| Arcade games | 8 games |
+| Arcade games | 9 selectable sets |
 | Arcade years | 1985–1988 |
 | Arcade company | Sega |
 | Genres | Racing, shooting, maze action and puzzles |

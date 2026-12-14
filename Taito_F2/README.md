@@ -8,7 +8,7 @@
 
 ![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![Status](https://img.shields.io/badge/STATUS-RELEASED-16803c?style=for-the-badge)
 
-**Released · 1.0.1 (P101) · Arcade Multi · 26 selectable arcade sets**
+**Released · 1.0.1 (P101) · Arcade Multi · 42 selectable arcade sets**
 
 [![Download core](https://img.shields.io/badge/DOWNLOAD-1.0.1-16803c?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip) [![Windows ROM Builder](https://img.shields.io/badge/ROM_BUILDER-Windows-2563eb?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/BAZSET_Taito_F2_ROM_Builder.exe)
 
@@ -28,7 +28,7 @@ Taito's late-1980s and early-1990s arcade family covers a wonderfully varied ran
 
 | Pocket guide | Taito F2 Arcade Multi |
 | --- | --- |
-| Catalogue | 26 primary MAME 0.277 sets, 25 distinct hardware modes |
+| Catalogue | 42 selectable sets (26 primary MAME 0.277 sets and 16 curated variants), 25 distinct hardware modes |
 | Original display | Mixed horizontal and vertical (three CCW titles) |
 | ROM input | Your own matching MAME ZIPs, listed below |
 | Current status | Released; owner-approved P101 hardware test |
@@ -75,6 +75,29 @@ The released selection is the exact primary-set library from the upstream MRA de
 | The Ninja Kids (World) | 1990 | `ninjak.zip` | Horizontal |
 | Thunder Fox (World, rev 1) | 1990 | `thundfox.zip` | Horizontal |
 
+### Additional selectable ROM sets
+
+These curated variants use the existing released FPGA hardware profiles. Parent ZIPs may be needed for split sets; availability in the builder is not a separate hardware-playtest claim.
+
+| Game / variant | Matching MAME ZIP(s) |
+| --- | --- |
+| Cameltry (Japan) | `cameltryj.zip` + `cameltry.zip` |
+| Dino Rex (Japan) | `dinorexj.zip` + `dinorex.zip` |
+| Don Doko Don (Japan) | `dondokodj.zip` + `dondokod.zip` |
+| Drift Out (Japan) | `driftoutj.zip` + `driftout.zip` |
+| Euro Champ '92 (Japan) | `euroch92j.zip` + `euroch92.zip` |
+| Final Blow (Japan) | `finalbj.zip` + `finalb.zip` |
+| Hat Trick Hero (USA) | `htherou.zip` + `footchmp.zip` |
+| Runark (Japan) | `runark.zip` + `growl.zip` |
+| Gun & Frontier (Japan) | `gunfrontj.zip` + `gunfront.zip` |
+| Mizubaku Daibouken (Japan) | `mizubaku.zip` + `liquidk.zip` |
+| Mega Blast (Japan) | `megablstj.zip` + `megablst.zip` |
+| Metal Black (Japan) | `metalbj.zip` + `metalb.zip` |
+| PuLiRuLa (Japan) | `pulirulaj.zip` + `pulirula.zip` |
+| Majestic Twelve (Japan) | `majest12j.zip` + `ssi.zip` |
+| The Ninja Kids (Japan) | `ninjakj.zip` + `ninjak.zip` |
+| Thunder Fox (Japan) | `thundfoxj.zip` + `thundfox.zip` |
+
 ## Play tips
 
 - **Don Doko Don:** line up enemies before using the hammer; make the most of each platform.
@@ -105,7 +128,7 @@ Actions, analog conversion and multi-player layouts vary by game. Per-title inpu
 
 ## Pocket setup
 
-**Not publicly released.** An engineering Windows GUI ROM Builder has been tested locally with the 26 primary entries, but the public builder and installable ROM-free ZIP are not available yet. At release, users will supply their own lawful matching game archives, run the builder and install the generated assets. Read the [standard ROM Builder guide](../docs/ROM_BUILDER_GUIDE.md) to see the general process. No game ROMs are distributed here.
+**Released.** Download the [ROM-free core ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip) and included Windows GUI ROM Builder. Supply your own lawful matching game archives, run the builder and install the generated assets. Read the [standard ROM Builder guide](../docs/ROM_BUILDER_GUIDE.md) for the installation process. No game ROMs are distributed here.
 
 ## Arcade gallery
 

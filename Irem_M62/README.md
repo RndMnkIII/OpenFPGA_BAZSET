@@ -59,6 +59,17 @@ Eleven arcade classics in a single Arcade Multi core: run and dig through the Lo
 | Spelunker II | `spelunk2.zip` | 1986 | 384 x 256 | 0 degrees |
 | Youjyuden | `youjyudn.zip` | 1986 | 256 x 256 | 270 degrees |
 
+### Additional selectable ROM sets
+
+These curated variants use the existing released FPGA hardware profiles. Parent ZIPs may be needed for split sets; availability in the builder is not a separate hardware-playtest claim.
+
+| Game / variant | Matching MAME ZIP(s) |
+| --- | --- |
+| Spartan X (Japan) | `spartanx.zip` + `kungfum.zip` |
+| Spelunker (Japan) | `spelunkrj.zip` + `spelunkr.zip` |
+| Lode Runner III (Japan) | `ldrun3jc.zip` + `ldrun3.zip` |
+| Kaiketsu Yanchamaru (Japan) | `yanchamr.zip` + `kidniki.zip` |
+
 Lot Lot is not included (upstream incomplete).
 
 <a name="arcade-gallery"></a>
@@ -105,7 +116,7 @@ Lode Runner: dig strategically and plan an escape route. Kung-Fu Master: alterna
 
 | | Details |
 | --- | --- |
-| Arcade games | 11 games |
+| Arcade games | 11 original game titles, 15 selectable sets |
 | Arcade years | 1984–1986 |
 | Arcade company | Irem |
 | Genres | Brawling, platforming, racing and shooting |

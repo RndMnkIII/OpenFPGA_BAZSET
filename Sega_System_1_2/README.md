@@ -133,7 +133,7 @@ This is one **Arcade Multi** core, covering a whole family of Sega arcade classi
 
 ## Game and MAME ROM catalogue
 
-The actual B01 instance catalogue contains 59 game/version profiles (55 ordinary, two experimental special-control entries: Dakkochan House and Water Match). MAME parent archives may also be required for split/merged sets; the builder discovers them recursively. A filename alone does not guarantee the required checksums match.
+The actual B01 instance catalogue contains 59 game/version profiles (57 standard catalogue entries, two experimental special-control entries: Dakkochan House and Water Match). MAME parent archives may also be required for split/merged sets; the builder discovers them recursively. A filename alone does not guarantee the required checksums match.
 
 | Game / revision | MAME set | Pocket asset |
 |---|---|---|
@@ -236,7 +236,7 @@ These are historical MiSTer development features, **not a promise that they are 
 
 ### Current Pocket release
 
-B01 public beta (P001); owner smoke test passed. 57 assets verified, full gameplay checks pending. See BUILD.md.
+B01 public beta (P001); owner smoke test passed. 59 selectable profiles; full gameplay checks pending. See BUILD.md.
 
 ## Follow BAZSET
 

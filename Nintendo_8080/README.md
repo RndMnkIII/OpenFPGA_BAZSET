@@ -39,7 +39,7 @@ In Sheriff, aim through one gap and dodge sideways without turning your gun. The
 
 ## Welcome to Nintendo 8080 Arcade Collection!
 
-Five early Nintendo arcade classics in one selectable Pocket core. Defend the sheriff from bandits, battle waves of space invaders, steer your launcher and fight off the HeliFire fleet. BAZSET ported Meathax's Sheriff FPGA implementation and extended the family to all five supported games. P008 is owner-tested on real Pocket hardware.
+Five early Nintendo arcade classics plus Bandido: six selectable sets in one Pocket core. Defend the sheriff from bandits, battle waves of space invaders, steer your launcher and fight off the HeliFire fleet. BAZSET ported Meathax's Sheriff FPGA implementation and extended the hardware family; Bandido is included as a selectable variant. P008 is owner-tested on real Pocket hardware.
 
 ## Supported games
 
@@ -50,6 +50,14 @@ Five early Nintendo arcade classics in one selectable Pocket core. Defend the sh
 | SF-HiSplitter | highsplt.zip | 1979 | Vertical |
 | Space Launcher | spacelnc.zip | 1979 | Vertical |
 | HeliFire | helifire.zip | 1980 | Vertical |
+
+### Additional selectable ROM sets
+
+These curated variants use the existing released FPGA hardware profiles. Parent ZIPs may be needed for split sets; availability in the builder is not a separate hardware-playtest claim.
+
+| Game / variant | Matching MAME ZIP(s) |
+| --- | --- |
+| Bandido | `bandido.zip` + `sheriff.zip` |
 
 [Compatibility dashboard](../docs/COMPATIBILITY.md) &middot; [What's new](../docs/WHATS_NEW.md) &middot; [Report a core issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 

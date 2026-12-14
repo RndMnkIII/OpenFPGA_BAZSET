@@ -118,44 +118,45 @@ You can also build to an empty staging folder on your PC first, then copy the ge
 
 These are the confirmed asset paths for the regular public BAZSET Pocket packages. Use the exact builder supplied with the matching core version.
 
-| Game | Your original ZIP | Generated asset (relative to SD root) |
+| Core / current package | Your original ZIP(s) | Generated asset (relative to SD root) |
 | --- | --- | --- |
-| [Chack'n Pop](../Chack_n_Pop/) | `chaknpop.zip` | `Assets/chaknpop/common/chaknpop.rom` |
-| [Turtle Ship — North America](../Turtle_Ship/) | `turtship.zip` | `Assets/turtship/common/turtship.rom` |
-| Turtle Ship — Japan | `turtshipj.zip` (plus parent `turtship.zip` if required) | `Assets/turtship/common/turtshipj.rom` |
-| Turtle Ship — Korea | `turtshipk.zip` (plus parent if required) | `Assets/turtship/common/turtshipk.rom` |
-| Turtle Ship — Korea, 88/9 | `turtshipkn.zip` (plus parent if required) | `Assets/turtship/common/turtshipkn.rom` |
-| Turtle Ship — Korea, older | `turtshipko.zip` (plus parent if required) | `Assets/turtship/common/turtshipko.rom` |
-| [The Berlin Wall](../The_Berlin_Wall/) | `berlwall.zip` (World) | `Assets/berlwall/common/berlwall.rom` |
-| [Pack 'n Bang Bang](../Pack_n_Bang_Bang/) | `packbang.zip` | `Assets/packbang/common/packbang.rom` |
-| [B.Rap Boys](../B_Rap_Boys/) — M15 | `brapboys.zip` (World, complete set) | `Assets/brapboys/common/brapboys.rom` |
-| [Blood Warrior](../Blood_Warrior/) — R16 | `bloodwar.zip` | `Assets/bloodwar/common/bloodwar.rom` |
-| [Bonk's Adventure](../Bonks_Adventure/) — B01 | `bonkadv.zip` (World) | `Assets/bonkadv/common/bonkadv.rom` |
-| [Great 1000 Miles Rally 2](../Great_1000_Miles_Rally_2/) - B01 | gtmr2.zip (gtmr2a merged) | Assets/gtmr2/common/gtmr2a.rom |
-| [Mug Smashers](../Mug_Smashers/) - 1.0.0 (P012) | `mugsmash.zip` | `Assets/mugsmash/common/mugsmash.rom` |
-| [Bonze Adventure](../Bonze_Adventure/) - 1.0.0 (P011) | `bonzeadv.zip` and `cchip.zip` (cchip_upd78c11.bin; CRC32 43021521) | `Assets/bonzeadv/common/bonzeadv.rom` |
-| [Gorf](../Gorf/) - 1.1.0 (B02) | `gorf.zip` (World, eight 4 KiB program chips) and `votrsc01.zip` (sc01.bin; rebuild B01 assets) | `Assets/gorf/common/gorf.rom`; native [Windows EXE](../Gorf/BAZSET_Gorf_ROM_Builder.exe) |
-| [Irem M62](../Irem_M62/) - 1.0.0 (P014) | ldrun.zip, ldrun2.zip, ldrun3.zip, ldrun4.zip, kungfum.zip, horizon.zip, battroad.zip, kidniki.zip, spelunkr.zip, spelunk2.zip, youjyudn.zip | Assets/iremm62/bazset.IremM62/roms/<set>.rom (657,700 bytes each) |
-| [Meikyū Jima](../Meikyu_Jima/) - 1.0.0 (B01/P004) | kikcubic.zip (Japan) | Assets/meikyujima/bazset.MeikyuJima/roms/kikcubic.rom (983,040 bytes) |
-| [Mr. Do!](../Mr_Do/) - 1.0.0 (P014) | mrdo.zip | Assets/mrdo/common/mrdo.rom (57,751 bytes) |
-| [Asuka Shoot 'em Up Collection](../Asuka_and_Asuka/) - 1.0.1 | asuka.zip, earthjkr.zip, galmedes.zip | Assets/asuka/common/{asuka,earthjkr,galmedes}.rom (2,359,296 bytes each) |
-| [Dyger](../Dyger/) - 1.0.0 | dyger.zip + turtship.zip (substitute PROMs; complete/merged archive supported) | Assets/dyger/common/dyger.rom (967,200 bytes) |
-| [Seicross Arcade Multi](../Seicross/) - 1.0.1 (P001) | seicross.zip, friskyt.zip, radrad.zip, sectrzon.zip (parent seicross.zip if needed) | Assets/seicross/bazset.Seicross/roms/&lt;set&gt;.rom (47,428 bytes each) |
-| [Sunsoft Arcade Collection](../Sunsoft_Arcade_Collection/) - 1.0.1 (P004) | ikki.zip, markham.zip, strnskil.zip, banbam.zip, farmer.zip (+ ikki.zip if split), guiness.zip (+ strnskil.zip if split), pettanp.zip (+ banbam.zip if split) | Assets/ikkisunsoft/common/&lt;set&gt;.rom (176,648 bytes each) |
-| [Nintendo 8080 Arcade Collection](../Nintendo_8080/) - 1.0.0 (P008) | sheriff.zip, spacefev.zip, highsplt.zip, spacelnc.zip, helifire.zip | Assets/nintendo8080/common/&lt;set&gt;.rom (19,464 bytes each) |
-| [Sega System E Arcade Multi](../Sega_System_E/) - 1.0.0 (P003) | fantzn2.zip, hangonjr.zip, megrescu.zip, opaopa.zip, ridleofp.zip, slapshtr.zip, tetrisse.zip, transfrm.zip | Assets/segasysteme/bazset.SegaSystemE/roms/&lt;set&gt;.rom (303,108 bytes each) |
-| [Taito F2 Arcade Collection](../Taito_F2/) - 1.0.0 (P101) | 26 primary MAME 0.277 sets; see [game guide](../Taito_F2/README.md) | Assets/taitof2/common/roms/&lt;set&gt;.rom |
-| [Galaxian Hardware](../Galaxian_Hardware/) - 1.0.0 (P117) | [23 sets](../Galaxian_Hardware/#games) | Assets/galaxianhw/common/&lt;game title&gt;.rom |
-| [UPL Arcade Collection](../UPL_Arcade_Collection/) - 1.0.0 (P010) | 16 MAME 0.289 sets; see [game guide](../UPL_Arcade_Collection/README.md) | Assets/uplarcade/bazset.UPLArcade/roms/&lt;set&gt;.rom (2,260,996 bytes each) |
-| [Diamond Run](../Diamond_Run/) - 1.0.0 (P001) | `diamrun.zip` | Assets/diamrun/common/diamrun.rom (409,600 bytes) |
-| [Dooyong Arcade](../Dooyong_Arcade/) - 1.0.0 (P004) | 25 MAME 0.289 variants; see [game guide](../Dooyong_Arcade/README.md) | Assets/dooyong/bazset.Dooyong/roms/&lt;set&gt;.rom (7,602,180 bytes each) |
-| [Taito L System](../Taito_L_System/) - 1.0.0 (P005) | 35 MAME 0.289 variants; see [game guide](../Taito_L_System/README.md) | Assets/taitol/bazset.TaitoLSystem/roms/&lt;set&gt;.rom (3,803,184 bytes each) |
-| [Solomon's Key](../Solomons_Key/) - 1.0.0 (P002) | solomon.zip (arcade) | Assets/solomon/common/solomon.rom |
-| [Mysterious Stones](../Mysterious_Stones/) | mystston.zip, myststono.zip, myststonoi.zip | Assets/mystston/common/<game>.rom |
-| [Universal Do! Castle Family](../Mr_Do_Castle_Family/) | docastle.zip, douni.zip, dorunrun.zip, dowild.zip, jjack.zip, kickridr.zip, idsoccer.zip, asoccer.zip, spiero.zip | Assets/docastlefamily/common/<game>.rom |
-| [Krull](../Krull/) | krull.zip | Assets/krull/common/krull.rom |
-| [Toki — World](../Toki/) | `toki.zip` | `Assets/toki/common/Toki (World).rom` |
-| Toki — Japan | `juju.zip` + parent if needed, or merged `toki.zip` | `Assets/toki/common/JuJu Densetsu (Japan).rom` |
+| [Asuka Shoot ’em Up Collection](../Asuka_and_Asuka/) — 1.0.3 | `asuka.zip`<br>`earthjkr.zip`<br>`galmedes.zip`<br>`asukaj.zip` + `asuka.zip`<br>`mofflott.zip` | `Assets/asuka/common/Asuka & Asuka (World).rom`<br>`Assets/asuka/common/Earth Joker.rom`<br>`Assets/asuka/common/Galmedes.rom`<br>`Assets/asuka/common/Asuka & Asuka (Japan).rom`<br>`Assets/asuka/common/Maze of Flott.rom` |
+| [B.Rap Boys](../B_Rap_Boys/) — 0.1.0-m15 | `brapboys.zip` | `Assets/brapboys/common/brapboys.rom` |
+| [Blood Warrior](../Blood_Warrior/) — 0.1.1 | `bloodwar.zip`<br>`oedfight.zip` + `bloodwar.zip` | `Assets/bloodwar/common/Blood Warrior (World).rom`<br>`Assets/bloodwar/common/Oedo Fight (Japan).rom` |
+| [Bonk's Adventure](../Bonks_Adventure/) — 1.0.0 | `bonkadv.zip` | `Assets/bonkadv/common/bonkadv.rom` |
+| [Bonze Adventure](../Bonze_Adventure/) — 1.0.1 | `bonzeadv.zip` + `cchip.zip`<br>`jigkmgri.zip` + `bonzeadv.zip` + `cchip.zip` | `Assets/bonzeadv/common/Bonze Adventure (World).rom`<br>`Assets/bonzeadv/common/Jigoku Meguri (Japan).rom` |
+| [Chack'n Pop](../Chack_n_Pop/) — B01 | `chaknpop.zip` | `Assets/chaknpop/common/chaknpop.rom` |
+| [Diamond Run](../Diamond_Run/) — 1.0.0 | `diamrun.zip` | `Assets/diamrun/common/diamrun.rom` |
+| [Dooyong Arcade](../Dooyong_Arcade/) — 1.0.0 | [25 selectable sets — matching archives](../Dooyong_Arcade/README.md) | `Assets/dooyong/bazset.Dooyong/roms/` — use the builder’s exact generated filenames |
+| [Dyger](../Dyger/) — 1.0.0 | `dyger.zip` + `turtship.zip` | `Assets/dyger/common/dyger.rom` |
+| [Galaxian Hardware](../Galaxian_Hardware/) — 1.0.1 | [23 selectable sets — matching archives](../Galaxian_Hardware/README.md) | `Assets/galaxianhw/common/` — use the builder’s exact generated filenames |
+| [Gorf](../Gorf/) — 1.1.0 | `gorf.zip` + `votrsc01.zip` | `Assets/gorf/common/gorf.rom` |
+| [Great 1000 Miles Rally 2](../Great_1000_Miles_Rally_2/) — 1.0.1 | `gtmr2.zip`<br>`gtmr2u.zip` + `gtmr2.zip` | `Assets/gtmr2/common/Great 1000 Miles Rally 2.rom`<br>`Assets/gtmr2/common/Great 1000 Miles Rally 2 (USA).rom` |
+| [Irem M62](../Irem_M62/) — 1.0.2 | [15 selectable sets — matching archives](../Irem_M62/README.md) | `Assets/iremm62/bazset.IremM62/roms/` — use the builder’s exact generated filenames |
+| [Krull](../Krull/) — 1.0.0 | `krull.zip` | `Assets/krull/common/krull.rom` |
+| [Meikyū Jima](../Meikyu_Jima/) — 1.0.0 | `kikcubic.zip` | `Assets/meikyujima/bazset.MeikyuJima/roms/kikcubic.rom` |
+| [Mr. Do!](../Mr_Do/) — 1.0.0 | `mrdo.zip` | `Assets/mrdo/common/mrdo.rom` |
+| [Mug Smashers](../Mug_Smashers/) — 1.0.0 | `mugsmash.zip` | `Assets/mugsmash/common/mugsmash.rom` |
+| [Mysterious Stones](../Mysterious_Stones/) — 1.0.0 | `mystston.zip`<br>`myststono.zip` + `mystston.zip`<br>`myststonoi.zip` + `mystston.zip` | `Assets/mystston/common/mystston.rom`<br>`Assets/mystston/common/myststono.rom`<br>`Assets/mystston/common/myststonoi.rom` |
+| [Nintendo 8080 Arcade Collection](../Nintendo_8080/) — 1.0.1 | `sheriff.zip`<br>`spacefev.zip`<br>`highsplt.zip`<br>`spacelnc.zip`<br>`helifire.zip`<br>`bandido.zip` + `sheriff.zip` | `Assets/nintendo8080/common/sheriff.rom`<br>`Assets/nintendo8080/common/spacefev.rom`<br>`Assets/nintendo8080/common/highsplt.rom`<br>`Assets/nintendo8080/common/spacelnc.rom`<br>`Assets/nintendo8080/common/helifire.rom`<br>`Assets/nintendo8080/common/Bandido.rom` |
+| [Pack 'n Bang Bang](../Pack_n_Bang_Bang/) — 1.0.1 | `packbang.zip` | `Assets/packbang/common/packbang.rom` |
+| [Sega System 1 / System 2](../Sega_System_1_2/) — 1.0.1 | [59 selectable sets — matching archives](../Sega_System_1_2/README.md) | `Assets/segasys12/common/` — use the builder’s exact generated filenames |
+| [Sega System E Arcade Multi](../Sega_System_E/) — 1.0.1 | [9 selectable sets — matching archives](../Sega_System_E/README.md) | `Assets/segasysteme/bazset.SegaSystemE/roms/` — use the builder’s exact generated filenames |
+| [Seicross Arcade Multi](../Seicross/) — 1.0.2 | `seicross.zip`<br>`friskyt.zip`<br>`radrad.zip`<br>`sectrzon.zip` + `seicross.zip`<br>`radradj.zip` + `radrad.zip` | `Assets/seicross/bazset.Seicross/roms/seicross.rom`<br>`Assets/seicross/bazset.Seicross/roms/friskyt.rom`<br>`Assets/seicross/bazset.Seicross/roms/radrad.rom`<br>`Assets/seicross/bazset.Seicross/roms/sectrzon.rom`<br>`Assets/seicross/bazset.Seicross/roms/Radical Radial (Japan).rom` |
+| [Solomon's Key](../Solomons_Key/) — 1.0.0 | `solomon.zip` | `Assets/solomon/common/solomon.rom` |
+| [Sunsoft Arcade Collection](../Sunsoft_Arcade_Collection/) — 1.0.1 | `ikki.zip`<br>`markham.zip`<br>`strnskil.zip`<br>`banbam.zip`<br>`farmer.zip` + `ikki.zip`<br>`guiness.zip` + `strnskil.zip`<br>`pettanp.zip` + `banbam.zip` | `Assets/ikkisunsoft/common/ikki.rom`<br>`Assets/ikkisunsoft/common/markham.rom`<br>`Assets/ikkisunsoft/common/strnskil.rom`<br>`Assets/ikkisunsoft/common/banbam.rom`<br>`Assets/ikkisunsoft/common/farmer.rom`<br>`Assets/ikkisunsoft/common/guiness.rom`<br>`Assets/ikkisunsoft/common/pettanp.rom` |
+| [Taito F2 Arcade Collection](../Taito_F2/) — 1.0.1 | [42 selectable sets — matching archives](../Taito_F2/README.md) | `Assets/taitof2/common/roms/` — use the builder’s exact generated filenames |
+| [Taito L System](../Taito_L_System/) — 1.0.0 | [35 selectable sets — matching archives](../Taito_L_System/README.md) | `Assets/taitol/bazset.TaitoLSystem/roms/` — use the builder’s exact generated filenames |
+| [The Berlin Wall](../The_Berlin_Wall/) — 1.0.0 | `berlwall.zip` | `Assets/berlwall/common/berlwall.rom` |
+| [Toki](../Toki/) — 0.24.4 | `toki.zip`<br>`juju.zip` + `toki.zip` | `Assets/toki/common/Toki (World).rom`<br>`Assets/toki/common/JuJu Densetsu (Japan).rom` |
+| [Turtle Ship](../Turtle_Ship/) — B01 | `turtship.zip`<br>`turtshipj.zip` + `turtship.zip`<br>`turtshipk.zip` + `turtship.zip`<br>`turtshipkn.zip` + `turtship.zip`<br>`turtshipko.zip` + `turtship.zip` | `Assets/turtship/common/turtship.rom`<br>`Assets/turtship/common/turtshipj.rom`<br>`Assets/turtship/common/turtshipk.rom`<br>`Assets/turtship/common/turtshipkn.rom`<br>`Assets/turtship/common/turtshipko.rom` |
+| [Universal Do! Castle Family](../Mr_Do_Castle_Family/) — 1.0.0 | [9 selectable sets — matching archives](../Mr_Do_Castle_Family/README.md) | `Assets/docastlefamily/common/` — use the builder’s exact generated filenames |
+| [UPL Arcade Collection](../UPL_Arcade_Collection/) — 1.0.0 | [16 selectable sets — matching archives](../UPL_Arcade_Collection/README.md) | `Assets/uplarcade/common/roms/` — use the builder’s exact generated filenames |
+| [Wizard of Wor](../Wizard_of_Wor/) — 1.0.0 | `wow.zip` + `votrsc01.zip` | `Assets/wizardofwor/common/Wizard of Wor.rom` |
+
+**Special requirements:** Bonze Adventure needs `cchip.zip` (`cchip_upd78c11.bin`, CRC32 43021521); Gorf needs the eight-chip World `gorf.zip` and `votrsc01.zip` (`sc01.bin`), and B01 assets must be rebuilt using the [native Windows builder](../Gorf/BAZSET_Gorf_ROM_Builder.exe). Dyger uses substituted PROMs from `turtship.zip` if required.
+
+Regional sets may also need their parent ZIP (shown with `+`); merged sets may contain the corresponding data already. For multi-core collections, open the individual game's guide for all matching archives. The table records the public conversion catalogue's generated paths; preserve the builder's filenames and instance metadata rather than renaming assets manually.
 
 **Bonze Adventure:** Select both ZIPs separately. The C-chip ZIP must contain `cchip_upd78c11.bin` (4,096 bytes, CRC32 `43021521`).
 
@@ -165,7 +166,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 
 **Development projects:** [Capcom CPS III](../CPS3/) has a separately labelled historical P066 experimental preview with its own matching ROM builder. Only use its package-specific instructions; don't mix preview assets with newer experimental builds.
 
-**Galaxian Hardware (released 1.0.0):** [23 selectable sets](../Galaxian_Hardware/#games). Run the supplied Windows GUI, select your own MAME ZIP directory and write output into `Assets/galaxianhw/common/`. See the [complete setup and list](../Galaxian_Hardware/).
+**Galaxian Hardware (released 1.0.1):** [23 selectable sets](../Galaxian_Hardware/#games). Run the supplied Windows GUI, select your own MAME ZIP directory and write output into `Assets/galaxianhw/common/`. See the [complete setup and list](../Galaxian_Hardware/).
 
 ## 🛠️ Troubleshooting
 
@@ -206,7 +207,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 
 ## December 13 expansion
 
-Asuka Shoot ’em Up Collection uses asuka.zip, earthjkr.zip or galmedes.zip and preserves Assets/asuka/common. Dyger uses dyger.zip plus turtship.zip (substitute PROMs) and outputs Assets/dyger/common/dyger.rom.
+Asuka Shoot ’em Up Collection includes five selectable sets: Asuka & Asuka (World/Japan), Earth Joker, Galmedes and Maze of Flott. Use `asuka.zip`, `asukaj.zip` (parent `asuka.zip` if needed), `earthjkr.zip`, `galmedes.zip` or `mofflott.zip`; the core retains `Assets/asuka/common/`. Dyger uses dyger.zip plus turtship.zip (substitute PROMs) and outputs Assets/dyger/common/dyger.rom.
 
 ### Wizard of Wor: speech-chip archive
 
