@@ -1,11 +1,24 @@
-# BAZSET Pocket Manager — Public edition
+# BAZSET Pocket Manager
 
-Windows x64 | v0.1.0
+Windows x64 | v0.1.1
 
-[Application and source release](https://github.com/bazset/OpenFPGA_BAZSET/releases/tag/pocket-manager-public-v0.1.0) • [Setup guide and screenshots](https://bazset.github.io/OpenFPGA_BAZSET/pocket-manager/)
+[Download application](https://github.com/bazset/OpenFPGA_BAZSET/releases/download/pocket-manager-public-v0.1.1/BAZSET_Pocket_Manager.zip) · [Release and source](https://github.com/bazset/OpenFPGA_BAZSET/releases/tag/pocket-manager-public-v0.1.1) · [Setup guide and screenshots](https://bazset.github.io/OpenFPGA_BAZSET/pocket-manager/)
 
-Install, update and verify official BAZSET cores; convert only your own lawfully obtained local ROM ZIPs; choose Pocket marquees; manage installed cores and exclusive assets. No game-ROM downloading or third-party core catalogue is included. The authorization agreement is recorded locally.
+Install, update and verify official BAZSET cores; convert your own lawfully obtained local ROM ZIPs. No game-file downloading, third-party core installer or game ROMs included. The local authorization agreement is recorded locally.
 
-Build on Windows using the 64-bit .NET Framework compiler and PowerShell: run build_public.ps1 in this directory. Qualified checksum-pinned converters, their sources and upstream licences/notices are included here. Game hardware source and individual core packages are in the corresponding BAZSET core directories. See upstream-licenses/ and theme/PROVENANCE.txt for attribution.
+## Universal marquee gallery
 
-Install and verification progress appears in the main window; logs are accessible from Settings. The 32 released core package recipes and 285 game sets were verified in PC fixtures using the same conversion engine. Physical Pocket testing of this first public manager release is still outstanding.
+Browse every platform detected on your SD card, including non-BAZSET cores. Gallery thumbnails and all choices use the Pocket's 521 × 165 grayscale format. Click an available image to apply it immediately, or import your own image. Artwork is backed up locally before replacement. Missing or invalid artwork is clearly indicated. The artwork-only index links to the upstream repositories below; availability varies per platform. Custom imports and cached art work offline. Shared platform art affects all cores using that platform. Select a core explicitly when removing cores and exclusive assets; backups, saves and shared assets are protected.
+
+Artwork sources (external art only; rights remain with the respective owners):
+- https://github.com/Shissa43/Analogue-Pocket-Platform-Art
+- https://github.com/Skyyblaze/Hyperdimension-Pocket-Core-Art
+- https://github.com/dyreschlock/pocket-platform-images
+- https://github.com/syltendo/pocket-platform-images
+- https://github.com/terminator2k2/Analogue-Pocket-Core-Art
+
+## Build and verification
+
+Run build_public.ps1 using the 64-bit Windows .NET Framework compiler and PowerShell. The internal executable and source directory retain their original identifiers for compatible in-place updates. The fresh download uses BAZSET_Pocket_Manager.exe. See upstream-licenses/ and theme/PROVENANCE.txt for converter and artwork attribution.
+
+The existing conversion engine was qualified across 32 released core packages and 285 game sets in PC fixtures. v0.1.1 adds verified third-party marquee discovery, native grayscale application, import and cache tests, and in-place updater compatibility. Physical SD-card/Pocket verification remains outstanding.

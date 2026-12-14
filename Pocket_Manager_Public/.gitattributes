@@ -1,2 +1,4 @@
 adapters/** -text
 theme/live-art/** -text
+
+theme/native-marquees/** -text

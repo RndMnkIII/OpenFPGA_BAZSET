@@ -1,6 +1,5 @@
-BAZSET POCKET MANAGER - PUBLIC EDITION v0.1.0
-Windows x64. Extract this entire ZIP and run BAZSET_Pocket_Manager_Public.exe.
-Select the Pocket SD root and a local folder containing game ROM archives you own or have lawful permission to reproduce. Read and sign the local authorization agreement before converting. No game ROM retrieval, no community core library and no game ROMs are included. The manager downloads only official BAZSET core packages, authorized checksum-pinned converters and BAZSET artwork; the offline switch uses local packages/cache.
-Marquee Gallery: click a thumbnail to choose official art or import your own image; imported artwork is converted to Pocket grayscale. Delete Core + Assets removes the selected core and exclusive assets after a verified local PC backup, preserving saves and shared assets.
-Install and verification progress is displayed in the main window. Diagnostics are available in Settings > Open activity logs.
-First public release: local conversion verified in PC fixtures. Physical Pocket SD-card testing of this edition is still outstanding. The agreement is not a substitute for copyright permission.
+BAZSET POCKET MANAGER v0.1.1
+Windows x64. Extract the entire ZIP to a permanent folder and run BAZSET_Pocket_Manager.exe. Existing installations update in place.
+Select the Pocket SD root and your lawfully obtained local MAME ZIP folder. Read and accept the local authorization agreement before conversion. No game ROMs or online game retrieval; no third-party core installer.
+Marquee Gallery: browse every installed platform, select its native grayscale artwork, download available artwork-only alternatives or import your own images. Click an image to apply immediately. Original art is backed up locally. Delete Core + Assets removes the selected core and exclusive assets after verified backup, preserving saves and shared assets.
+Use offline mode with cached packages, local ROMs and local/custom art. Diagnostics are available in Settings. Physical Pocket testing is outstanding; PC fixture qualification covered 285 game sets and universal gallery operations.
