@@ -21,3 +21,6 @@ Verified on temporary copies of the SD layout, not on the physical Pocket:
 - Community Library live v2 feed: 510 indexed entries (476 non-BAZSET, 456 eligible direct downloads); actual Atari VCS (2600) and The Combatribes downloaded official developer packages and installed into disposable SD fixture. Atari app used declared .rev and Chip32 binary, removal tested with backup. Community ROM/BIOS conversion not claimed.
 
 - In-place update regression: extracted actual v0.3.2 ZIP in one disposable folder, staged new package under Windows TEMP, replaced executable and assets in the original folder, confirmed assembly 0.3.3.0 and preserved a user-created text file. No persistent version folder created. Missing-ROM regression: Bonze Adventure and Jigoku Meguri with empty MAME folder reported exact expected bonzeadv.zip, jigkmgri.zip and cchip.zip, zero bogus ROMs generated.
+
+## v0.3.4 cleanup qualification
+Actual v0.3.3 worker installed v0.3.4 in its exact original fixture folder, restarted the actual Windows UI, confirmed version 0.3.4.0, and the temporary staging directory was fully removed. Cleanup now runs from outside the staging directory and the restarted build schedules an independent cleanup after startup acknowledgement.
