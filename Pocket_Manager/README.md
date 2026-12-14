@@ -1,4 +1,4 @@
-# BAZSET Pocket Manager v0.3.1 - Public preview
+# BAZSET Pocket Manager v0.3.2 - Public preview
 Windows 10/11, 64-bit. Uses Windows .NET Framework 4.5+; no Python or Quartus needed.
 
 ## Quick start

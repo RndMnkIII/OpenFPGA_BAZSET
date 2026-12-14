@@ -5,7 +5,7 @@
 
 ## December 13, 2026 - BAZSET Pocket Manager Windows preview
 
-- [Pocket Manager](pocket-manager/) v0.3.1: free Windows collection installer, live core catalogue and application-update checks, safe core removal, ROM filename cleanup, artwork repair and offline operation. Released core count is unchanged.
+- [Pocket Manager](pocket-manager/) v0.3.2: free Windows collection installer, live core catalogue and application-update checks, safe core removal, ROM filename cleanup, artwork repair and offline operation. Released core count is unchanged.
 
 ## December 13, 2026 - Wizard of Wor released
 

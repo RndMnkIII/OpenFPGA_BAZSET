@@ -16,6 +16,7 @@ def sha(p):
 def validate():
  c=json.loads((P/'catalogue.json').read_text(encoding='utf8'))
  errors=[]; seen=set()
+ tracked=set(subprocess.check_output(['git','-C',str(ROOT),'ls-files','-z']).decode('utf8').split('\0'))
  def check(ok,msg):
   if not ok:errors.append(msg)
  def safe(root,rel):
@@ -58,9 +59,11 @@ def validate():
    for dep in [{'path':k['adapter'],'sha256':k['adapter_sha256']}]+k['extras']:
     f=safe(P,dep['path']);check(f.exists() and sha(f)==dep['sha256'],cid+': missing or changed immutable adapter dependency: '+dep['path'])
     check(dep['path'].startswith('adapters/by-sha256/'+dep['sha256']+'/'),cid+': adapter dependency is not content-addressed')
+    check('Pocket_Manager/'+dep['path'] in tracked,cid+': adapter dependency is not committed/tracked (check git ignore): '+dep['path'])
    h=k['artwork_sha256'];f=P/'theme/live-art'/(h+'.jpg')
    check(f.exists() and sha(f)==h and f.stat().st_size==k['artwork_size'],cid+': missing or altered artwork')
    check(k['artwork_url']=='https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager/theme/live-art/'+h+'.jpg',cid+': wrong art endpoint')
+   check('Pocket_Manager/theme/live-art/'+h+'.jpg' in tracked,cid+': art is not committed/tracked')
    check(bool(k['games']),cid+': no verified games')
    for g in k['games']:
     check(g['canonical_output'].endswith('.rom') and bool(re.fullmatch(r'[0-9a-f]{64}',g['sha256'])) and g['size']>0,cid+': invalid verified ROM recipe')

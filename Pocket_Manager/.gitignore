@@ -6,3 +6,6 @@
 *.part
 *.tmp
 BAZSET_Pocket_Manager.exe
+
+# Verified command-line adapters are intentionally public.
+!adapters/**/*.exe
