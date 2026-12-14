@@ -6,7 +6,7 @@ async function refresh(){
  let okay=0;
  if(jobs[0].status==="fulfilled"){
   const m=jobs[0].value;const v=String(m.version);
-  if(/^\d+\.\d+\.\d+$/.test(v)&&m.url==="https://github.com/bazset/OpenFPGA_BAZSET/releases/download/pocket-manager-v"+v+"/BAZSET_Pocket_Manager_v"+v+".zip"&&/^[a-f0-9]{64}$/.test(m.sha256)&&Number.isSafeInteger(m.size)&&m.size>0){
+  if(/^\d+\.\d+\.\d+$/.test(v)&&m.url==="https://github.com/bazset/OpenFPGA_BAZSET/releases/download/pocket-manager-v"+v+"/BAZSET_Pocket_Manager.zip"&&/^[a-f0-9]{64}$/.test(m.sha256)&&Number.isSafeInteger(m.size)&&m.size>0){
    el("download").href=m.url;el("release-version").textContent="v"+v;el("release-size").textContent=(m.size/1000000).toFixed(2)+" MB";el("checksum").textContent=m.sha256;okay++;
   }
  }

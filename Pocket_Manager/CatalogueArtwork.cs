@@ -19,7 +19,7 @@ public static class CatalogueArtwork {
  }
  public static int Fetch(Catalog cat,Action<string> log){
    int updated=0;if(Manager.NetworkDisabled)return updated;
-   foreach(var c in cat.cores){if(Manager.NetworkDisabled)break;try{
+   foreach(var c in cat.Entries()){if(Manager.NetworkDisabled)break;try{
      if(String.IsNullOrEmpty(c.artwork_url)||Local(c)!=null)continue;
      string dest=Manager.Safe(Manager.Data,"preview-art/"+c.artwork_sha256+".jpg"),tmp=Path.Combine(Path.GetDirectoryName(dest),"."+Guid.NewGuid().ToString("N").Substring(0,12)+".download");
      try{Manager.Download(c.artwork_url,tmp);if(new FileInfo(tmp).Length!=c.artwork_size||!Manager.Match(tmp,c.artwork_sha256))throw new Exception("Artwork checksum mismatch.");

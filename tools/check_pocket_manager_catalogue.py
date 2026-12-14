@@ -15,7 +15,7 @@ def sha(p):
  return h.hexdigest()
 def validate():
  c=json.loads((P/'catalogue.json').read_text(encoding='utf8'))
- errors=[]; seen=set()
+ errors=[]; seen=set(); preview_seen=set()
  tracked=set(subprocess.check_output(['git','-C',str(ROOT),'ls-files','-z']).decode('utf8').split('\0'))
  def check(ok,msg):
   if not ok:errors.append(msg)
@@ -27,8 +27,13 @@ def validate():
  t=(ROOT/'docs/index.html').read_text(encoding='utf8')
  released=set(re.findall(r'<article class="game-card"[^>]*id="([^"]+)"[^>]*data-status="Released"',t))
  check(len(released)>0,'Could not identify website released cards')
- for k in c.get('cores',[]):
-  cid=k['id'];check(cid not in seen,cid+': duplicate core');seen.add(cid)
+ previews=c.get('previews',[])
+ for k in c.get('cores',[])+previews:
+  cid=k['id'];check(cid not in seen and cid not in preview_seen,cid+': duplicate core')
+  if k in previews:
+   preview_seen.add(cid);check(bool(k.get('preview_status')) and bool(k.get('known_issues')) and cid not in released,cid+': invalid preview classification')
+  else:
+   seen.add(cid);check(not k.get('preview_status'),cid+': released core classified as preview')
   try:
    u=urlsplit(k['url']);m=re.fullmatch(r'/bazset/OpenFPGA_BAZSET/([a-fA-F0-9]{40})/(.*\.zip)',unquote(u.path))
    check(u.scheme=='https' and u.netloc=='raw.githubusercontent.com' and m is not None,cid+': ZIP must be pinned to an official immutable commit')
@@ -73,10 +78,10 @@ def validate():
  if mp.exists():
   m=json.loads(mp.read_text(encoding='utf8'));v=m['version']
   check(bool(re.fullmatch(r'\d+\.\d+\.\d+',v)),'Invalid manager version')
-  check(m['url']=='https://github.com/bazset/OpenFPGA_BAZSET/releases/download/pocket-manager-v'+v+'/BAZSET_Pocket_Manager_v'+v+'.zip','Wrong manager release asset URL')
+  check(m['url']=='https://github.com/bazset/OpenFPGA_BAZSET/releases/download/pocket-manager-v'+v+'/BAZSET_Pocket_Manager.zip','Wrong manager release asset URL')
   check(bool(re.fullmatch(r'[0-9a-f]{64}',m['sha256'])) and m['size']>0,'Invalid manager release integrity metadata')
   check('AssemblyVersion("'+v+'.0")' in (P/'AssemblyInfo.cs').read_text(encoding='utf8'),'Public app version differs from committed source')
- print('Pocket Manager:',len(seen),'core packages;',sum(len(k['games']) for k in c['cores']),'game sets;',len(errors),'consistency errors')
+ print('Pocket Manager:',len(seen),'released packages;',sum(len(k['games']) for k in c['cores']),'game sets;',len(preview_seen),'opt-in previews;',len(errors),'consistency errors')
  for e in errors:print('ERROR:',e)
  return bool(errors)
 if __name__=='__main__':sys.exit(validate())

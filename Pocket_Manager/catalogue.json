@@ -9345,5 +9345,305 @@
       "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager/theme/live-art/07b2af7f4a93ff52c20063d472ffd5676952aac721e8fa89ec0b241ce326aa7b.jpg"
     }
   ],
-  "generated_at": "2026-12-14T03:33:12.665000+00:00"
+  "generated_at": "2026-12-14T03:41:19.955757+00:00",
+  "previews": [
+    {
+      "id": "cps3",
+      "title": "Capcom CPS III",
+      "version": "0.66.0",
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/e37d35f0448f2b1c8c3aadf41eef2222708f12b1/CPS3/CPS3_Pocket.zip",
+      "package_sha256": "3cc9bfe79d5cf4c1713e899044c63ffbb4266fc8882199c1ce3372aa425d4362",
+      "package_size": 11896072,
+      "core_ids": [
+        "bazset.CPS3"
+      ],
+      "platform_ids": [
+        "cps3"
+      ],
+      "files": [
+        {
+          "path": "Cores/bazset.CPS3/audio.json",
+          "sha256": "5d3d74f35364df9be2096196a8e9ebf89c9d7685adffc0f33e48812dc17e2cf1",
+          "size": 51
+        },
+        {
+          "path": "Cores/bazset.CPS3/bitstream.rbf_r",
+          "sha256": "44af719e9a8ccd1658bd8d6d0d58d936383889e6926abd2e78bc71c4942f6881",
+          "size": 2143260
+        },
+        {
+          "path": "Cores/bazset.CPS3/core.json",
+          "sha256": "0bd811c45f65dbde8e8a5c87f0175f2134160d5f29eaeb17800d8426c3383a6d",
+          "size": 738
+        },
+        {
+          "path": "Cores/bazset.CPS3/data.json",
+          "sha256": "464066d3b18f65f9804dd2a23f3b18aca472c50e8e659a36fa92f5aed376bffb",
+          "size": 345
+        },
+        {
+          "path": "Cores/bazset.CPS3/icon.bin",
+          "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+          "size": 2592
+        },
+        {
+          "path": "Cores/bazset.CPS3/info.txt",
+          "sha256": "341c51fdfa0b0d086597ff00d9773556baa8f5c0bd4feca5b84be918fa8af45b",
+          "size": 242
+        },
+        {
+          "path": "Cores/bazset.CPS3/input.json",
+          "sha256": "28ac7929c08c78ae707efa16f2d2cc3f119845a0c293aaa3c1754671aae55b69",
+          "size": 2106
+        },
+        {
+          "path": "Cores/bazset.CPS3/interact.json",
+          "sha256": "9a5498ff033ebf754a57823ca1f8e8acebb13631d13901c627abcbfa6a4a1be1",
+          "size": 97
+        },
+        {
+          "path": "Cores/bazset.CPS3/variants.json",
+          "sha256": "74f6e88ddfe0a4eeaf8846627625e35528cf90dc4887dbe82abb77bab48bed04",
+          "size": 79
+        },
+        {
+          "path": "Cores/bazset.CPS3/video.json",
+          "sha256": "517ee84ff5c2625779747f901213e129c5f7dc3f99b08aa12f81ca417fb3c5a1",
+          "size": 240
+        },
+        {
+          "path": "Platforms/_images/cps3.bin",
+          "sha256": "6868c4d2e84cc3e6b6eca7b43ee2b3ef5ce157d3dc79ea3c0e1c7a2c633bdb06",
+          "size": 171930
+        },
+        {
+          "path": "Platforms/cps3.json",
+          "sha256": "b8e961f431298d6461b8ad85226404e5fafef6cee7035367e4174115bb4fdff1",
+          "size": 139
+        },
+        {
+          "path": "Assets/cps3/common/README.txt",
+          "sha256": "51c512e0f1856591e049d87ea9e9d8d9dfd53ed48536081d89007d6b9dd414ec",
+          "size": 87
+        }
+      ],
+      "adapter": "adapters/by-sha256/cad2817b50143482464457e9a4230a8fc52603733ddc59d7bcddf300d69e7d3e/cps3_experimental_adapter.exe",
+      "adapter_sha256": "cad2817b50143482464457e9a4230a8fc52603733ddc59d7bcddf300d69e7d3e",
+      "extras": [],
+      "mode": "common",
+      "games": [
+        {
+          "title": "Street Fighter III: New Generation (Asia 970204, NO CD, BIOS set 1)",
+          "output": "Assets/cps3/common/Street Fighter III - New Generation (Asia NO CD).rom",
+          "canonical_output": "Assets/cps3/common/Street Fighter III - New Generation (Asia NO CD).rom",
+          "archives": [
+            "sfiiin.zip",
+            "sfiii.zip"
+          ],
+          "sha256": "613c14a4d25eb769b9f6d0c5a82231495af0aab47791b6dc0ce602fb795b0e92",
+          "size": 46661664,
+          "legacy_outputs": []
+        },
+        {
+          "title": "Red Earth (Asia 961121, NO CD)",
+          "output": "Assets/cps3/common/Red Earth (Asia NO CD).rom",
+          "canonical_output": "Assets/cps3/common/Red Earth (Asia NO CD).rom",
+          "archives": [
+            "redearthn.zip",
+            "redearth.zip"
+          ],
+          "sha256": "ab09eff3feb8a2e438d7756dbdee8a73f1876ebdd3f4711c97a836b9c689e796",
+          "size": 46661664,
+          "legacy_outputs": []
+        },
+        {
+          "title": "JoJo's Venture (Asia 990128, NO CD)",
+          "output": "Assets/cps3/common/JoJo's Venture (Asia NO CD).rom",
+          "canonical_output": "Assets/cps3/common/JoJo's Venture (Asia NO CD).rom",
+          "archives": [
+            "jojon.zip",
+            "jojo.zip"
+          ],
+          "sha256": "86bccb1e37881245b6e6b29f3c6bc4c98995736d003425140c29c1fa9d22b1b0",
+          "size": 55050272,
+          "legacy_outputs": []
+        },
+        {
+          "title": "Street Fighter III 2nd Impact: Giant Attack (Asia 970930, NO CD)",
+          "output": "Assets/cps3/common/Street Fighter III - 2nd Impact (Asia NO CD).rom",
+          "canonical_output": "Assets/cps3/common/Street Fighter III - 2nd Impact (Asia NO CD).rom",
+          "archives": [
+            "sfiii2n.zip",
+            "sfiii2.zip"
+          ],
+          "sha256": "9cdb38e2fb02405630ea2e51296c6aee1f699e96ce8045d3b4028e476c524229",
+          "size": 67633184,
+          "legacy_outputs": []
+        },
+        {
+          "title": "JoJo's Bizarre Adventure (Europe 991015, NO CD)",
+          "output": "Assets/cps3/common/JoJo's Bizarre Adventure (Europe NO CD).rom",
+          "canonical_output": "Assets/cps3/common/JoJo's Bizarre Adventure (Europe NO CD).rom",
+          "archives": [
+            "jojoba.zip"
+          ],
+          "sha256": "4bde77ca3af1915672dcf1815891c6df298b3874ee147e61f095cf552e00ab21",
+          "size": 67633184,
+          "legacy_outputs": []
+        }
+      ],
+      "release_date": "2026-12-07",
+      "studio": "Capcom Â· Experimental",
+      "description": "Historical P066 preview. ROM conversion verified; gameplay, speed and graphics have known limitations. Third Strike is not supported.",
+      "artwork_sha256": "b86762a36ac2f3859486eb08c184ed5b3fd620e944164e1171b2cfd7aa90a4e4",
+      "artwork_size": 32465,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager/theme/live-art/b86762a36ac2f3859486eb08c184ed5b3fd620e944164e1171b2cfd7aa90a4e4.jpg",
+      "preview_status": "Experimental",
+      "known_issues": "Historical P066 preview. ROM conversion verified; gameplay, speed and graphics have known limitations. Third Strike is not supported."
+    },
+    {
+      "id": "gals_panic_ii",
+      "title": "Gals Panic II",
+      "version": "0.29.0-experimental",
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/e37d35f0448f2b1c8c3aadf41eef2222708f12b1/Gals_Panic_II/GalsPanicII_Pocket.zip",
+      "package_sha256": "77fbeae5b06584d18ab6cca617ad6b2ea57f1cae5d73349a6839a4ddb8019112",
+      "package_size": 11866999,
+      "core_ids": [
+        "bazset.gp2test"
+      ],
+      "platform_ids": [
+        "gp2_bazset"
+      ],
+      "files": [
+        {
+          "path": "Assets/gp2_bazset/common/README.txt",
+          "sha256": "67586cc9183b45a1f5d955933b03baba0efa59da866f5bd4896a5a7bceee8803",
+          "size": 118
+        },
+        {
+          "path": "Cores/bazset.gp2test/audio.json",
+          "sha256": "5d3d74f35364df9be2096196a8e9ebf89c9d7685adffc0f33e48812dc17e2cf1",
+          "size": 51
+        },
+        {
+          "path": "Cores/bazset.gp2test/bitstream.rbf_r",
+          "sha256": "64b6d960948af2db548076c104f95f1a8c0ff85074a5178ea8c7e03b1d770d37",
+          "size": 1953668
+        },
+        {
+          "path": "Cores/bazset.gp2test/core.json",
+          "sha256": "55b0eba7d92b0efd1a34837b1768c4ee8d721b915fdca626e97354a51509ec8a",
+          "size": 776
+        },
+        {
+          "path": "Cores/bazset.gp2test/data.json",
+          "sha256": "924548e5445b359db96909e43b1813d5f01e240b146883837e455a1e85585807",
+          "size": 598
+        },
+        {
+          "path": "Cores/bazset.gp2test/icon.bin",
+          "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+          "size": 2592
+        },
+        {
+          "path": "Cores/bazset.gp2test/info.txt",
+          "sha256": "d8f23de46db020ce6b455e75e21e824f274b8530c999fe52cee84e4ce7cb1835",
+          "size": 234
+        },
+        {
+          "path": "Cores/bazset.gp2test/input.json",
+          "sha256": "495b907b5b0a9f492ca9b9fac2a0e9a0cefa080608903bfd18f12192b8c32543",
+          "size": 1836
+        },
+        {
+          "path": "Cores/bazset.gp2test/interact.json",
+          "sha256": "9a5498ff033ebf754a57823ca1f8e8acebb13631d13901c627abcbfa6a4a1be1",
+          "size": 97
+        },
+        {
+          "path": "Cores/bazset.gp2test/variants.json",
+          "sha256": "74f6e88ddfe0a4eeaf8846627625e35528cf90dc4887dbe82abb77bab48bed04",
+          "size": 79
+        },
+        {
+          "path": "Cores/bazset.gp2test/video.json",
+          "sha256": "ef6c86e34fca9951566165e5e52cc454f009b7f736aca998b921c3722e2e7ff9",
+          "size": 226
+        },
+        {
+          "path": "Platforms/_images/gp2_bazset.bin",
+          "sha256": "63371baa1383dd5629a1bdde70ab40283aadae49a7eff9e919f6a971f291fd21",
+          "size": 171930
+        },
+        {
+          "path": "Platforms/gp2_bazset.json",
+          "sha256": "63d47b20178aceec4a9f2d3c244b7802e6db71358187cc95351b5a5ac2a6fd90",
+          "size": 133
+        }
+      ],
+      "adapter": "adapters/by-sha256/21d4fa94f3d5eea208b375afa300e908d05077807a8ce435d1c12f9536060da0/gp2_adapter.exe",
+      "adapter_sha256": "21d4fa94f3d5eea208b375afa300e908d05077807a8ce435d1c12f9536060da0",
+      "extras": [],
+      "mode": "gp2",
+      "games": [
+        {
+          "title": "Gals Panic II (Asia)",
+          "output": "Assets/gp2_bazset/common/Gals Panic II (Asia).rom",
+          "canonical_output": "Assets/gp2_bazset/common/Gals Panic II (Asia).rom",
+          "archives": [
+            "galpani2.zip"
+          ],
+          "sha256": "a6635e316d5a21bbb8d3fcff8f6021fdb4253ba41a85465e24c161600f6b2846",
+          "size": 44040200,
+          "set": "asia",
+          "legacy_outputs": []
+        },
+        {
+          "title": "Gals Panic II (English)",
+          "output": "Assets/gp2_bazset/common/Gals Panic II (English).rom",
+          "canonical_output": "Assets/gp2_bazset/common/Gals Panic II (English).rom",
+          "archives": [
+            "galpani2e.zip",
+            "galpani2.zip"
+          ],
+          "sha256": "a4dd89e6bde5815949ad2cd896a3538e34e6e8c22e6a94fbb61c070146b737cf",
+          "size": 44040200,
+          "set": "english",
+          "legacy_outputs": []
+        },
+        {
+          "title": "Gals Panic II - Special Edition",
+          "output": "Assets/gp2_bazset/common/Gals Panic II - Special Edition.rom",
+          "canonical_output": "Assets/gp2_bazset/common/Gals Panic II - Special Edition.rom",
+          "archives": [
+            "gp2se.zip"
+          ],
+          "sha256": "388578e4c22d08432f1c2fe2146ab6fda365d2e2abea38068c950765dcf234fc",
+          "size": 44564488,
+          "set": "special",
+          "legacy_outputs": []
+        },
+        {
+          "title": "Gals Panic II - Quiz Version",
+          "output": "Assets/gp2_bazset/common/Gals Panic II - Quiz Version.rom",
+          "canonical_output": "Assets/gp2_bazset/common/Gals Panic II - Quiz Version.rom",
+          "archives": [
+            "gp2quiz.zip"
+          ],
+          "sha256": "ecc53aa534a26b721c9986548108e61849d33c418340ca47d12b6c1b1a0d4e36",
+          "size": 44826632,
+          "set": "quiz",
+          "legacy_outputs": []
+        }
+      ],
+      "release_date": "2026-12-08",
+      "studio": "Kaneko Â· Experimental",
+      "description": "P029 experimental preview. Known crashes, percentage and background issues. Adult-themed original game. ROM conversion verified; gameplay is not fully qualified.",
+      "artwork_sha256": "700fd61ad5d94c490a8dccd6952638dbac317e0c4c71b7f48959cbc78815630e",
+      "artwork_size": 40092,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager/theme/live-art/700fd61ad5d94c490a8dccd6952638dbac317e0c4c71b7f48959cbc78815630e.jpg",
+      "preview_status": "In development / public preview",
+      "known_issues": "P029 experimental preview. Known crashes, percentage and background issues. Adult-themed original game. ROM conversion verified; gameplay is not fully qualified."
+    }
+  ]
 }

@@ -190,5 +190,17 @@
     "studio": "Namco and related hardware • 1979 onward",
     "description": "23 selectable ROM sets covering 21 named arcade games in one owner-tested Galaxian hardware core.",
     "marquee": "marquees/galaxian_hardware.jpg"
+  },
+  "cps3": {
+    "title": "Capcom CPS III",
+    "studio": "Capcom Â· Experimental",
+    "description": "Historical P066 preview. ROM conversion verified; gameplay, speed and graphics have known limitations. Third Strike is not supported.",
+    "marquee": "marquees/cps3.jpg"
+  },
+  "gals_panic_ii": {
+    "title": "Gals Panic II",
+    "studio": "Kaneko Â· Experimental",
+    "description": "P029 experimental preview. Known crashes, percentage and background issues. Adult-themed original game. ROM conversion verified; gameplay is not fully qualified.",
+    "marquee": "marquees/gals_panic_ii.jpg"
   }
 }

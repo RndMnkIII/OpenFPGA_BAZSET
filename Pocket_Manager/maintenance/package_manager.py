@@ -10,14 +10,14 @@ v=re.search(r'AssemblyVersion\("(\d+\.\d+\.\d+)\.0"\)',(P/'AssemblyInfo.cs').rea
 def sha(f):return hashlib.sha256(f.read_bytes()).hexdigest()
 cat=json.loads((P/'catalogue.json').read_text(encoding='utf8'))
 files={'BAZSET_Pocket_Manager.exe':P/'BAZSET_Pocket_Manager.exe','catalogue.json':P/'catalogue.json','README.txt':P/'README.md'}
-for c in cat['cores']:
+for c in cat['cores']+cat.get('previews',[]):
  for a0 in [{'path':c['adapter'],'sha256':c['adapter_sha256']}]+c['extras']:
   src=P/a0['path'];assert src.is_file() and sha(src)==a0['sha256'],a0['path'];files[a0['path']]=src
 for f in (P/'theme').rglob('*'):
  if f.is_file() and 'live-art' not in f.parts:files[f.relative_to(P).as_posix()]=f
 allowed={'.exe','.json','.mra','.txt','.md','.ttf','.png','.jpg','.svg','.ico','.otf'}
 assert all(pathlib.Path(n).suffix.lower() in allowed for n in files)
-dest=a.out/('BAZSET_Pocket_Manager_v'+v+'.zip')
+dest=a.out/'BAZSET_Pocket_Manager.zip'
 with zipfile.ZipFile(dest,'w',zipfile.ZIP_DEFLATED,compresslevel=6) as z:
  for rel,f in files.items():z.write(f,'BAZSET Pocket Manager/'+rel)
 with zipfile.ZipFile(dest) as z:

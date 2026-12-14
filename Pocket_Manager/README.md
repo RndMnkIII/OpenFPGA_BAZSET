@@ -1,8 +1,8 @@
-# BAZSET Pocket Manager v0.3.2 - Public preview
-Windows 10/11, 64-bit. Uses Windows .NET Framework 4.5+; no Python or Quartus needed.
+# BAZSET Pocket Manager v0.3.3 - Public preview
+Windows 10/11, 64-bit only. macOS and Linux are not currently supported. Uses Windows .NET Framework 4.5+; no Python or Quartus needed.
 
 ## Quick start
-1. Extract the entire ZIP into a folder on your PC, not onto the Pocket SD card.
+1. Download BAZSET_Pocket_Manager.zip and extract its BAZSET Pocket Manager folder wherever you want it to live permanently. Run BAZSET_Pocket_Manager.exe from that folder. No installer or admin rights are needed.
 2. Insert the Pocket SD card; launch BAZSET_Pocket_Manager.exe.
 3. Browse to the SD drive root (e.g. D:\) and your own MAME ZIP folder.
 4. Select the arcade cores you want. Search by title, game or MAME archive name, and use Show: All / Installed / Updates / Selected to change the view.
@@ -18,8 +18,8 @@ Windows 10/11, 64-bit. Uses Windows .NET Framework 4.5+; no Python or Quartus ne
 - Verify files is a checksum audit, not a hardware boot test. It never writes to the SD card.
 
 ## Live catalogue and application updates
-The stable schema-1 catalogue refreshes at launch, every five minutes, and when Refresh is clicked. It lists newly released cores, support changes, release versions and hash-verified colour marquee images. New cores are shown first with a NEW RELEASE badge, with their own artwork and game information. The latest validated catalogue and images remain cached for offline use. Your PC's actual core versions are compared with the current catalogue. A newer supported core displays Update; a new core displays Install.
-The independent manager-release.json manifest controls application updates. The top update banner appears only when a newer manager version is available. With your approval the manager downloads the official ZIP, verifies size and SHA-256, installs in a separate PC folder, and asks to launch the new version. Your old version and saved settings remain available.
+The stable schema-1 catalogue refreshes at launch, every five minutes, and when Refresh is clicked. It lists newly released cores, support changes, release versions and hash-verified colour marquee images. New cores are marked with a NEW RELEASE badge and remain alphabetically ordered by default, with their own artwork and game information. The latest validated catalogue and images remain cached for offline use. Your PC's actual core versions are compared with the current catalogue. A newer supported core displays Update; a new core displays Install.
+The independent manager-release.json manifest controls application updates. The top update banner appears only when a newer manager version is available. With your approval the manager downloads the official ZIP, verifies size and SHA-256, stages the verified files in Windows temporary storage, closes the running application, replaces the files in the original folder, and reopens the same executable. If copying or startup fails, the previous files are restored. Temporary files are removed after the update. The program never installs a second version elsewhere.
 The live catalogue and application release checks are hosted in the same OpenFPGA_BAZSET repository as the core ZIPs. The live catalogue now includes 32 released packages and 285 game sets. This is a public Windows preview: verify the SD drive before installing and keep a backup of important data.
 
 ## Offline
@@ -33,3 +33,18 @@ In Settings, turn on Work offline to disable GitHub requests. The manager uses y
 BAZSET Pocket ports and ROM builders; upstream hardware/core authors and MAME contributors retain their attribution and applicable licences. Original core credits and About information are preserved in installed packages. The manager never downloads game ROMs or uploads your ROMs. No game ROMs included. Cores remain free. This preview executable is not code-signed; download only from the official BAZSET GitHub release.
 
 Happy Gaming!
+
+## Collection preferences and previews
+
+The folder you extract is the permanent program location. Updates overwrite the application there, and any shortcut pointing to it continues to work. No new desktop or application-version folders are created. The SD and MAME paths are remembered even when the card or disk is unplugged. Choose Title A-Z (default), Newest releases or Oldest releases and Compact, Standard or Large tiles; the settings are saved immediately. The gallery fits more columns when maximized. Experimental is off on every launch; click the Experimental button, acknowledge the warning and individually select a preview. Bulk select never includes previews. The historical CPS3 P066 (5 recipes) and Gals Panic II P029 (4 recipes) have qualified conversion but are not fully gameplay-qualified.
+
+## Community openFPGA Library
+
+Use the **OpenFPGA Library** button to browse and search the community catalogue, select and install/update multiple eligible developer packages, see installed versions, and back up/remove selected core files. The listing is refreshed from the [official Library v2 API](https://openfpga-library.github.io/analogue-pocket/api/v2/cores.json); a metadata-only snapshot is bundled for offline browsing. BAZSET entries remain in their own collection rather than duplicating them. License-required and nonstandard/unavailable downloads link to their developer; the manager does not bypass licensing. Community packages are fetched directly from their listed developer GitHub repository, structurally validated against declared APF core/bitstream/Chip32 metadata and copied with verified file hashes; existing shared platform files are preserved. Community release hashes are not independently published by this manager. ROMs, BIOS and other binary game assets are not installed or auto-converted; instructions come from the original developer. No third-party updater or executable is run. No community package is redistributed in the Manager repository.
+
+## Build from source
+
+On 64-bit Windows with .NET Framework 4.x (included with supported Windows versions), run `powershell -ExecutionPolicy Bypass -File build_manager.ps1` in Pocket_Manager. Python 3 is needed for packaging: `python maintenance/package_manager.py --out PATH_TO_OUTPUT`. All manager, updater and adapter wrapper source is in this repository; see PROVENANCE.md and upstream-licenses for adapter provenance.
+
+## Missing or incompatible ROMs
+If a BAZSET conversion fails, the manager displays and saves a copyable report of the exact expected MAME game, parent and device ZIP filenames; it separates archives found by name from those not found, and includes the converter failure. A present filename does not guarantee matching content. A current full non-merged MAME collection from lawful sources is usually easiest; split/merged sets can work with the required parent/device archives. No universal MAME version is asserted. For community releases use ROM requirements to inspect the Library asset formats and installed APF data slots, then follow the developer’s instructions. The manager never guesses arcade conversion layouts or downloads game ROMs.

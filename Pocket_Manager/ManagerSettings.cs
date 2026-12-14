@@ -6,8 +6,8 @@ using System.Windows.Forms;
 using System.Web.Script.Serialization;
 class TimedWebClient:WebClient {protected override WebRequest GetWebRequest(Uri address){var r=base.GetWebRequest(address);r.Timeout=18000;r.CachePolicy=new System.Net.Cache.RequestCachePolicy(System.Net.Cache.RequestCacheLevel.NoCacheNoStore);var h=r as HttpWebRequest;if(h!=null)h.ReadWriteTimeout=30000;return r;}}
 public sealed class ManagerSettings {
- public bool offline;public string releaseFolder="";public string[] excluded=new string[0];
- static string FileName=Path.Combine(Manager.Data,"settings.json");
+ public string sortOrder="title",tileSize="standard"; public bool offline;public string releaseFolder="";public string[] excluded=new string[0];
+ static string FileName{get{return Path.Combine(Manager.Data,"settings.json");}}
  public static ManagerSettings Load(){try{if(File.Exists(FileName))return new JavaScriptSerializer().Deserialize<ManagerSettings>(File.ReadAllText(FileName));}catch{}return new ManagerSettings();}
  public void Save(){Directory.CreateDirectory(Manager.Data);File.WriteAllText(FileName,new JavaScriptSerializer().Serialize(this));Manager.NetworkDisabled=offline;}
  public bool Edit(IWin32Window owner){using(var form=new Form{Text="BAZSET Pocket Manager - Offline & Updates",ClientSize=new Size(670,320),StartPosition=FormStartPosition.CenterParent,BackColor=ArcadeTheme.Bg,ForeColor=ArcadeTheme.Ink,Font=ArcadeTheme.Body(10),FormBorderStyle=FormBorderStyle.FixedDialog,MaximizeBox=false,MinimizeBox=false}){

@@ -17,10 +17,10 @@ public static class CoreRemoval {
    sd=Path.GetFullPath(sd);
    if(!Directory.Exists(sd))throw new Exception("SD card not found.");
    if(!sandbox&&(!String.Equals(sd.TrimEnd('\\'),Path.GetPathRoot(sd).TrimEnd('\\'),StringComparison.OrdinalIgnoreCase)||String.Equals(Path.GetPathRoot(sd),Path.GetPathRoot(Environment.SystemDirectory),StringComparison.OrdinalIgnoreCase)))throw new Exception("Select the root of a non-system Pocket SD card.");
-   if(!cat.cores.Any(k=>Object.ReferenceEquals(k,c)))throw new Exception("Core not in validated catalogue.");
+   if(!cat.Entries().Any(k=>Object.ReferenceEquals(k,c)))throw new Exception("Core not in validated catalogue.");
    var files=new List<string>();var dirs=new List<string>();
    foreach(string id in c.core_ids){
-     if(!id.StartsWith("bazset.",StringComparison.OrdinalIgnoreCase)||id.IndexOfAny(new[]{'/','\\',':'})>=0||cat.cores.Any(k=>k.id!=c.id&&k.core_ids.Contains(id,StringComparer.OrdinalIgnoreCase)))throw new Exception("Core is not exclusively owned by BAZSET: "+id);
+     if(!id.StartsWith("bazset.",StringComparison.OrdinalIgnoreCase)||id.IndexOfAny(new[]{'/','\\',':'})>=0||cat.Entries().Any(k=>k.id!=c.id&&k.core_ids.Contains(id,StringComparer.OrdinalIgnoreCase)))throw new Exception("Core is not exclusively owned by BAZSET: "+id);
      Gather(sd,"Cores/"+id,files,dirs);
    }
    if(files.Count==0)throw new Exception("No installed core files found.");
