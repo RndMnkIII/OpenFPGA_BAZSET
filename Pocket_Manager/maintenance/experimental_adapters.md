@@ -1,3 +1,0 @@
-# Experimental adapters
-
-Only published, ROM-free previews are included. CPS3 P066 uses the public original manifest and ROM engine from the corresponding BAZSET core; source and wrappers are in upstream-source/CPS3/P066/rom_builder and adapter_wrappers. Rebuild with PyInstaller using the CLI wrapper and source manifest/engine; preserve upstream attribution. Gals Panic II P029 uses the exact distributed native builder executable; equivalent source is in Gals_Panic_II/tools/rom_builder. All five CPS3 and four Gals Panic II recipe outputs were qualified against locally owned MAME archives for exact byte count and SHA-256. No ROM data is included. Both previews retain their original limitations and are never selected by default.

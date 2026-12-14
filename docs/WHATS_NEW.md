@@ -3,36 +3,13 @@
 
 # What's new
 
-## December 14, 2026 — Pocket Manager v0.4.5
+## December 14, 2026 - Galaxian branding
 
-- [Download Pocket Manager for Windows](pocket-manager/): streamlined navigation, readable collection while downloading, five concurrent core workers (up to 12 network file transfers), separate card and network progress, activity spinner, repair and safe cancellation.
-- Dedicated marquee gallery detects known generic Jotego placeholders and missing art, keeps private custom grayscale imports for offline reuse, and supports browsing during background work.
-- SD card checks, confirmed CHKDSK repair, safe eject, profile management and a clearer handheld taskbar icon. ROM-free portable ZIP and complete source published. Actual game compatibility remains subject to hardware testing.
-
-## December 14, 2026 - Pocket Manager v0.3.11
-
-- [Pocket Manager](pocket-manager/) opens directly to a full compact marquee gallery. Click any thumbnail for a larger artwork picker; click a choice to save it and return immediately to the same location. Custom grayscale import and automatic backups retained.
-
-## December 14, 2026 - Pocket Manager v0.3.10
-
-- [Pocket Manager](pocket-manager/) prepares the documented Pocket SD layout on a blank FAT32/exFAT card; compatible cards are automatically prepared during installs and profile restores. No formatting, erasure or firmware writes.
-
-## December 14, 2026 - Pocket Manager v0.3.9
-
-- [Pocket Manager](pocket-manager/) now defaults to a complete private SD card profile: exact files, cores and exclusions, custom marquees, settings and saves. Restore a blank card offline from the verified local backup; matching partial restores can resume. Smaller download profiles remain supported.
-
-## December 14, 2026 - Pocket Manager v0.3.8 and Galaxian branding
-
-- [Pocket Manager](pocket-manager/) v0.3.8: compact one-click marquee gallery with custom greyscale import, SD card profiles, simplified newest-build filter and online-first verified BAZSET game files with local MAME fallback.
 - [Galaxian Hardware](../Galaxian_Hardware/) 1.0.1: standard BAZSET menu icon restored. Original owner-tested P117 bitstream and ROM builder unchanged. No new FPGA compile.
 
 ## December 13, 2026 - Galaxian Hardware released
 
 - [Galaxian Hardware](../Galaxian_Hardware/) 1.0.0 (P117): **23 selectable sets, 21 named titles** in one shared FPGA implementation. Owner-tested; 23/23 startup simulations, correct orientation, Sky Base graphics fix. [Complete game list](../Galaxian_Hardware/#games) and included Windows builder.
-
-## December 13, 2026 - BAZSET Pocket Manager Windows preview
-
-- [Pocket Manager](pocket-manager/) v0.3.2: free Windows collection installer, live core catalogue and application-update checks, safe core removal, ROM filename cleanup, artwork repair and offline operation. Released core count is unchanged.
 
 ## December 13, 2026 - Wizard of Wor released
 

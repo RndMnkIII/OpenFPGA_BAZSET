@@ -154,9 +154,6 @@ def main():
         from audit_public_site import main as audit_public_site
         if audit_public_site():
             raise SystemExit(1)
-        from check_pocket_manager_catalogue import validate as check_manager
-        if check_manager():
-            raise SystemExit(1)
 
 if __name__ == "__main__":
     main()

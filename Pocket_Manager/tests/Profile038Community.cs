@@ -1,7 +1,0 @@
-using System;
-using System.Linq;
-using System.IO;
-using System.Threading;
-class Profile038Community {
- static int Main(string[] a){try{Manager.Home=a[0];Manager.Data=Path.Combine(a[1],"qualification-data");var c=Manager.Load(Path.Combine(Manager.Home,"catalogue.json"));var lib=LibraryService.Cached();var p=PocketProfile.Load(Path.Combine(a[1],"fixture.bpmprofile"));p.manifest.cores=p.manifest.cores.Where(x=>x.id=="jotego.jtbubl").ToArray();if(p.manifest.cores.Length!=1)throw new Exception("Missing Bubble Bobble.");p.manifest.cores[0].assets=new string[0];var t=Path.Combine(a[1],"community-profile-restore-sd");Directory.CreateDirectory(t);var result=p.Restore(t,"",c,lib,new ManagerSettings(),new CommunitySourceConfig(),Console.WriteLine,(n,total,m)=>{},CancellationToken.None,true);var b=lib.First(x=>x.identifier=="jotego.jtbubl");if(!result.Contains("1 cores | 0 unavailable / failed | 0 game files unresolved | 1 marquees restored")||!LibraryService.Current(b,t)||!File.ReadAllBytes(CommunityPresentation.PathFor(b,t)).SequenceEqual(p.images[b.platform_id]))throw new Exception(result);Console.WriteLine("COMMUNITY PROFILE: "+result+" preserved custom image exactly; real original developer package.");return 0;}catch(Exception e){Console.WriteLine(e);return 1;}}
-}

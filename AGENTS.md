@@ -115,6 +115,5 @@ Read [the full mandatory standard](docs/BAZSET_NO_ROM_UPLOADS_GOLDEN_RULE_64_202
 
 
 <!-- BAZSET_GOLDEN_RULE_65 -->
-## GOLDEN RULE 65 - Mandatory Pocket Manager catalogue update for every core release (owner directive 2026-12-13)
-Every Pocket core/game release or update must update and verify the live Pocket_Manager/catalogue.json in the same release workflow, including all supported games, exact pinned ROM-free ZIP, hashes, metadata, artwork and any qualified immutable adapter. Run catalogue consistency checks and verify existing manager refresh/install. Never change manager app code, executable, application version or manager-release.json merely for a core release. Completion is blocked until catalogue parity and live refresh pass.
-Read [the full mandatory standard](docs/BAZSET_POCKET_MANAGER_CATALOGUE_PARITY_GOLDEN_RULE_65_20261213.md).
+## GOLDEN RULE 65 - Private manager and ROM-free public core releases (owner directive 2026-12-14)
+The full Pocket Manager, its online game-file functionality, source, executable, release ZIPs, adapters and application update manifest are private-use only. Do not restore their public distribution or website links. Keep the owner-only catalogue and qualified adapters synchronized locally when releasing a core. Continue normal ROM-free core releases, individual ROM builders and public arcade catalogue updates. A separately audited BAZSET-only tool that converts lawful local ROMs may be considered for a future public release only with explicit owner approval.

@@ -34,10 +34,9 @@ Every change to the ROM sets, supported games, board profiles, revisions, ROM la
 - Keep released cores, experimental previews, and permission-pending projects distinct. Do not claim unverified hardware support.
 
 
-## Pocket Manager release parity (required for every new core and update)
+## Owner-only collection tool parity
 
-Update the verified schema-1 catalogue, exact package/file/game checksums, adapter and artwork in [Pocket_Manager](../Pocket_Manager/) as part of each core release. See [manager maintenance](../Pocket_Manager/MAINTENANCE.md). Pin the package to the actual committed release ZIP; where necessary push the ROM-free core package first, then publish the verified catalogue update using that commit SHA. Do not infer or advertise a recipe before the conversion audit passes. Run python tools/check_pocket_manager_catalogue.py; the existing catalogue CI check also runs this guard and fails on missing released cores, stale ZIPs, artwork or converters. A manager application release is separate: upload the versioned ZIP release asset and verify SHA-256 before updating Pocket_Manager/manager-release.json. Normal core updates do not need a manager rebuild.
-
+Maintain the owner-only core catalogue and qualified converters locally. Public game documentation and ROM-free ZIP checks remain required. Do not publish the private manager or its adapters.
 
 <!-- BAZSET_GOLDEN_RULE_64 -->
 ## GOLDEN RULE 64 - No game ROM uploads — mandatory legal protection (owner directive 2026-12-13)
@@ -46,11 +45,11 @@ Read [the full mandatory standard](BAZSET_NO_ROM_UPLOADS_GOLDEN_RULE_64_20261213
 
 
 <!-- BAZSET_GOLDEN_RULE_65 -->
-## GOLDEN RULE 65 - Mandatory Pocket Manager catalogue update for every core release (owner directive 2026-12-13)
-Every Pocket core/game release or update must update and verify the live Pocket_Manager/catalogue.json in the same release workflow, including all supported games, exact pinned ROM-free ZIP, hashes, metadata, artwork and any qualified immutable adapter. Run catalogue consistency checks and verify existing manager refresh/install. Never change manager app code, executable, application version or manager-release.json merely for a core release. Completion is blocked until catalogue parity and live refresh pass.
-Read [the full mandatory standard](BAZSET_POCKET_MANAGER_CATALOGUE_PARITY_GOLDEN_RULE_65_20261213.md).
+## GOLDEN RULE 65 - Private manager and ROM-free public core releases (owner directive 2026-12-14)
+The full Pocket Manager, its online game-file functionality, source, executable, release ZIPs, adapters and application update manifest are private-use only. Do not restore their public distribution or website links. Keep the owner-only catalogue and qualified adapters synchronized locally when releasing a core. Continue normal ROM-free core releases, individual ROM builders and public arcade catalogue updates. A separately audited BAZSET-only tool that converts lawful local ROMs may be considered for a future public release only with explicit owner approval.
+
 
 
 <!-- BAZSET_GOLDEN_RULE_66 -->
 ## GOLDEN RULE 66 - Mandatory BAZSET core-menu branding (owner directive 2026-12-14)
-Every BAZSET public Pocket core and update, including previews, must contain the approved 2,592-byte BAZSET menu icon at Cores/<BAZSET core ID>/icon.bin. Canonical SHA-256: a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873. The game marquee remains the approved authentic title art; do not overlay the BAZSET logo on it. Verify the icon inside the final package and the Pocket Manager catalogue; block publication if missing or different. Artwork-only updates never rebuild or change the qualified FPGA bitstream or ROM recipe.
+Every BAZSET public Pocket core and update, including previews, must contain the approved 2,592-byte BAZSET menu icon at Cores/<BAZSET core ID>/icon.bin. Canonical SHA-256: a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873. The game marquee remains the approved authentic title art; do not overlay the BAZSET logo on it. Verify the icon inside the final package and the owner-only catalogue; block publication if missing or different. Artwork-only updates never rebuild or change the qualified FPGA bitstream or ROM recipe.
