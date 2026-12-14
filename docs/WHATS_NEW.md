@@ -3,6 +3,10 @@
 
 # What's new
 
+## December 14, 2026 - Meikyū Jima (in development)
+
+- Added [Meikyū Jima](../Meikyu_Jima/) (迷宮島), Irem's original Japanese 1988 arcade maze puzzle, to the development lab. New Japanese-title marquee, game history, controls and development notes. A revised private candidate passed tile deadline simulation, fitting and timing; owner retest remains pending. No public code, bitstream, ROM Builder or game ROMs. [Arcade website](https://bazset.github.io/OpenFPGA_BAZSET/#meikyu_jima).
+
 ## December 14, 2026 - Galaxian branding
 
 - [Galaxian Hardware](../Galaxian_Hardware/) 1.0.1: standard BAZSET menu icon restored. Original owner-tested P117 bitstream and ROM builder unchanged. No new FPGA compile.

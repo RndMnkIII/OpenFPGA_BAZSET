@@ -4,13 +4,13 @@
 
 # OpenFPGA COLLECTION
 
-**[Explore the BAZSET arcade](https://bazset.github.io/OpenFPGA_BAZSET/)** &nbsp;·&nbsp; [Browse 31 releases](#-browse-the-arcade) &nbsp;·&nbsp; [Development lab](#-development-lab) &nbsp;·&nbsp; [First install](#-getting-started)
+**[Explore the BAZSET arcade](https://bazset.github.io/OpenFPGA_BAZSET/)** &nbsp;·&nbsp; [Browse 32 releases](#-browse-the-arcade) &nbsp;·&nbsp; [Development lab](#-development-lab) &nbsp;·&nbsp; [First install](#-getting-started)
 
 **[Download BAZSET Pocket Manager for Windows](https://bazset.github.io/OpenFPGA_BAZSET/pocket-manager/)** — manage BAZSET cores and convert your own local game archives.
 
 Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee for the game's story, controls and setup guide, or [search the full collection](https://bazset.github.io/OpenFPGA_BAZSET/).
 
-![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge) ![Projects](https://img.shields.io/badge/PROJECTS-40-eab308?style=for-the-badge) ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
+![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge) ![Projects](https://img.shields.io/badge/PROJECTS-41-eab308?style=for-the-badge) ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
 
 [![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK) [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
 
@@ -34,7 +34,7 @@ Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee f
 
 [Compatibility dashboard](docs/COMPATIBILITY.md) · [What's new](docs/WHATS_NEW.md) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
-**32 public releases · 8 development / experimental projects · 40 total**
+**32 public releases · 9 development / experimental projects · 41 total**
 
 [![Visit the arcade website](https://img.shields.io/badge/VISIT-BAZSET_ARCADE-f5bc2b?style=for-the-badge)](https://bazset.github.io/OpenFPGA_BAZSET/)
 
@@ -353,9 +353,19 @@ Enter a magical world in Data East’s fantasy gun game.<br><br>
 </tr>
 <tr>
 <td align="center" valign="top" width="50%"><a href="Kyugo_Arcade_Collection/"><img src="docs/assets/arcade/kyugo/marquee-color.png" alt="Kyugo Arcade Collection marquee" width="480"></a><br><h3><a href="Kyugo_Arcade_Collection/">Kyugo Arcade Collection</a></h3><strong>Kyugo / Orca - 1984-1987</strong><br><em>Awaiting permission from RodimusFVC</em><br><br><a href="https://github.com/bazset/Kyugo_Arcade_Collection_Pocket">Project page</a> &middot; <a href="https://github.com/MiSTer-devel/Arcade-Kyugo_MiSTer/issues/4">Permission request</a></td>
-<td align="center" valign="top" width="50%"><a href="Qix/"><img src="docs/assets/arcade/qix/marquee-color.jpg" alt="Qix marquee" width="480"></a><br><h3><a href="Qix/">Qix</a></h3><strong>Taito - 1981</strong><br><em>Awaiting permission from RodimusFVC</em><br><br><a href="https://github.com/bazset/Qix_Pocket">Project page</a> &middot; <a href="https://github.com/MiSTer-devel/Arcade-Qix_MiSTer/issues/5">Permission request</a></td>
+<td align="center" valign="top" width="50%">
+<a href="Meikyu_Jima/"><img src="docs/assets/arcade/meikyu_jima/marquee-color.webp" alt="Meikyū Jima adapted Japanese-title marquee" width="480"></a><br>
+<h3><a href="Meikyu_Jima/">Meikyū Jima</a></h3>
+<strong>Irem · 1988</strong><br>
+<em>Maze / puzzle · Horizontal</em><br><br>
+Arrange icy blocks and collect special bags in the original Japanese arcade edition. Pocket port in development.<br><br>
+<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
+<a href="Meikyu_Jima/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a><br><br>
+<a href="Meikyu_Jima/#pocket-setup">Availability</a> · <a href="Meikyu_Jima/#play-controls">Controls</a> · <a href="Meikyu_Jima/#arcade-gallery">Artwork</a>
+</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="50%"><a href="Qix/"><img src="docs/assets/arcade/qix/marquee-color.jpg" alt="Qix marquee" width="480"></a><br><h3><a href="Qix/">Qix</a></h3><strong>Taito - 1981</strong><br><em>Awaiting permission from RodimusFVC</em><br><br><a href="https://github.com/bazset/Qix_Pocket">Project page</a> &middot; <a href="https://github.com/MiSTer-devel/Arcade-Qix_MiSTer/issues/5">Permission request</a></td>
 <td align="center" valign="top" width="50%">
 <a href="Seta_68K/"><img src="docs/assets/readme/seta-68k-collection-marquee.jpg" alt="Seta 68K collection marquee adapted from original Dragon Unit/Castle of Dragon artwork" width="480"></a><br>
 <h3><a href="Seta_68K/">Seta 68K Arcade Collection</a></h3>
@@ -366,6 +376,8 @@ Enter a magical world in Data East’s fantasy gun game.<br><br>
 <a href="Seta_68K/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a><br><br>
 <a href="Seta_68K/#pocket-setup">Availability</a> · <a href="Seta_68K/#play-controls">Controls</a> · <a href="Seta_68K/#planned-game-targets">Planned games</a> · <a href="https://images.launchbox-app.com/4ba42157-60d0-475d-97c0-94667f77a940.jpg">Original art</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="Space_Gun/"><img src="docs/assets/readme/spacegun.jpg" alt="Space Gun arcade marquee" width="480"></a><br>
 <h3><a href="Space_Gun/">Space Gun</a></h3>
@@ -376,6 +388,7 @@ Rescue hostages in an alien-infested spaceship.<br><br>
 <a href="Space_Gun/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a><br><br>
 <a href="Space_Gun/#pocket-setup">Availability</a> · <a href="Space_Gun/#play-controls">Controls</a> · <a href="docs/assets/references/space_gun/space-gun-original-north-american-flyer-fecc27e0.webp">Original art</a>
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 

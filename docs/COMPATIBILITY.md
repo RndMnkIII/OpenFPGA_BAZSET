@@ -7,7 +7,7 @@
 
 [🎮 Arcade Collection](https://bazset.github.io/OpenFPGA_BAZSET/) · [GitHub catalogue](../README.md) · [ROM Builder guide](ROM_BUILDER_GUIDE.md) · [What's new](WHATS_NEW.md)
 
-**32 released · 8 development / experimental · 40 total**
+**32 released · 9 development / experimental · 41 total**
 
 </div>
 
@@ -72,6 +72,7 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 | [Dragon Gun](../Dragon_Gun/) | 🟠 In development | No release | Not verified | Not verified on Pocket | None |
 | [Gals Panic II](../Gals_Panic_II/) | 🟠 In development — P029 experimental preview; known percentage/background issues; timing not closed | P029 (0.29.0-experimental) | Vertical | Not fully qualified | [Experimental ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip) |
 | [Kyugo Arcade Collection](../Kyugo_Arcade_Collection/) | Awaiting permission | No release (P001 tested privately) | Mixed | Owner-tested; Dock/multiplayer not independently verified | None |
+| [Meikyū Jima](../Meikyu_Jima/) | 🟠 In development | No release | Horizontal | Earlier private startup; corrected candidate retest, Dock and multiplayer pending | None |
 | [Qix](../Qix/) | Awaiting permission | No release (P015 tested privately) | Vertical | Owner-tested; Dock/multiplayer not independently verified | None |
 | [Seta 68K Arcade Collection](../Seta_68K/) | 🟠 In development | No release (P035 engineering fit; timing not closed) | Mixed horizontal/vertical targets | Startup simulations only; Pocket/Dock and multiplayer not verified | None |
 | [Space Gun](../Space_Gun/) | 🟠 In development | No release | Not verified | Not verified on Pocket | None |
@@ -132,6 +133,7 @@ All public packages omit game ROMs. Use the included builder where provided and 
 | [Dragon Gun](../Dragon_Gun/) | Not finalized | [Development page](../Dragon_Gun/README.md) | Not released |
 | [Gals Panic II](../Gals_Panic_II/) | Parent / regional MAME archives | [Guide](../Gals_Panic_II/) | Included; manual copy to Assets/gp2_bazset/common/ |
 | [Kyugo Arcade Collection](../Kyugo_Arcade_Collection/) | airwolf.zip, flashgal.zip, gyrodine.zip, legend.zip, repulse.zip, srdmissn.zip | [Status](../Kyugo_Arcade_Collection/README.md) | Not released |
+| [Meikyū Jima](../Meikyu_Jima/) | <code>kikcubic.zip</code> (Japan; planned) | [Development controls](../Meikyu_Jima/#play-controls) | Private Windows GUI; not released |
 | [Qix](../Qix/) | qix.zip | [Status](../Qix/README.md) | Not released |
 | [Seta 68K Arcade Collection](../Seta_68K/) | 27 candidate primary MAME archives; [full target list](../Seta_68K/#planned-game-targets) | [Development controls](../Seta_68K/#play-controls) | Private Windows GUI: 27/27 ROM conversions verified; no public builder |
 | [Space Gun](../Space_Gun/) | Not finalized | [Development page](../Space_Gun/README.md) | Not released |
