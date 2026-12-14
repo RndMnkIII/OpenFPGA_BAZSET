@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription><name>Wonder Boy (315-5162 (B22 source-only candidate)</name><setname>wboy4</setname><switches default="FF,FC" /><rom index="1">
+    <part>
+    84 00 00 A1
+  </part>
+  </rom>
+  <rom index="0" zip="wboy4.zip|wboy.zip" type="merged" md5="none">
+    
+    <part name="epr-7583.126" crc="99334b3c" />
+    <part name="epr-7622.ic1" crc="48b2c006" />
+    <part name="epr-7621.ic2" crc="466cae31" length="0x4000" />
+    <part name="epr-7621.ic2" crc="466cae31" length="0x4000" />
+    <part name="epr-7621.ic2" crc="466cae31" length="0x4000" />
+    <part name="epr-7621.ic2" crc="466cae31" length="0x4000" />
+    <part name="epr-7578.87" crc="6ff1637f" />
+    <part name="epr-7577.86" crc="58b3705e" />
+    <part name="epr-7578.87" crc="6ff1637f" />
+    <part name="epr-7577.86" crc="58b3705e" />
+    <part name="epr-7610.ic62" crc="1685d26a" />
+    <part name="epr-7610.ic62" crc="1685d26a" />
+    <part name="epr-7609.ic64" crc="87ecba53" />
+    <part name="epr-7609.ic64" crc="87ecba53" />
+    <part name="epr-7608.ic66" crc="e812b3ec" />
+    <part name="epr-7608.ic66" crc="e812b3ec" />
+    <part name="pr-5317.76" crc="648350b8" />
+    <part repeat="0x300">00</part>
+  </rom>
+  </misterromdescription>

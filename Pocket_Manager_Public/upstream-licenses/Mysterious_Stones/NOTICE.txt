@@ -1,0 +1,7 @@
+Game board RTL: Meathax, https://github.com/meathax/meatsauce, pinned commit 00383ea96e0ba72af8039b32b895a952eec2d832, cores/myststones.
+BAZSET Pocket platform integration; Barry confirmed full permission from Meathax to port his MiSTer material on 2026-12-12.
+T65: Daniel Wallner, Mike Johnson, Wolfgang Scherr, Morten Leikvoll; source copyright and license retained.
+JT49: Jose Tejada Gomez, GPL-3.0-or-later; original license retained. Raw log output-only adapter included in source.
+Analogue Pocket APF framework: original notices and terms retained.
+Arcade artwork: Technos original archival marquee, LaunchBox Games Database, https://gamesdb.launchbox-app.com/games/images/37789-mysterious-stones-dr-johns-adventure.
+No copyright claim to the arcade game or its ROMs. ROM-free archive does not contain ROMs.

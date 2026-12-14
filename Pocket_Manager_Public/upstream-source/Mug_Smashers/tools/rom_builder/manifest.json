@@ -1,0 +1,19 @@
+{
+  "game": "Mug Smashers",
+  "publisher": "Electronic Devices, 1990",
+  "core_version": "1.0.0 (P012)",
+  "mame_version": "B202 verified set",
+  "asset_directory": "Assets/mugsmash/common",
+  "variants": [
+    {
+      "title": "Mug Smashers",
+      "output": "mugsmash.rom",
+      "archives": [
+        "mugsmash.zip"
+      ],
+      "recipe": "<rom index=\"0\"><interleave output=\"16\">\n      <part name=\"mugs_04.bin\" crc=\"2498fd27\" map=\"01\" />\n      <part name=\"mugs_05.bin\" crc=\"95efb40b\" map=\"10\" />\n    </interleave>\n  <part name=\"mugs_03.bin\" crc=\"0101df2d\" offset=\"0\" length=\"0x8000\" />\n  <part name=\"mugs_12.bin\" crc=\"c0a6ed98\" />\n    <part name=\"mugs_13.bin\" crc=\"e2be8595\" />\n    <part name=\"mugs_14.bin\" crc=\"24e81068\" />\n    <part name=\"mugs_15.bin\" crc=\"82e8187c\" />\n  <interleave output=\"16\">\n      <part name=\"mugs_11.bin\" crc=\"1c9f5acf\" map=\"01\" />\n      <part name=\"mugs_10.bin\" crc=\"6b3c22d9\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"mugs_09.bin\" crc=\"4e9490f3\" map=\"01\" />\n      <part name=\"mugs_08.bin\" crc=\"716328d5\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"mugs_07.bin\" crc=\"9e3167fd\" map=\"01\" />\n      <part name=\"mugs_06.bin\" crc=\"8df75d29\" map=\"10\" />\n    </interleave>\n  <part name=\"mugs_02.bin\" crc=\"f92a7f4a\" />\n    <part name=\"mugs_01.bin\" crc=\"1a3a0b39\" />\n  </rom>",
+      "size": 6062080,
+      "sha256": "eca947987b7368d0dcd09fe4aea517314a50a4050fff6b9cf89144d86553fe00"
+    }
+  ]
+}

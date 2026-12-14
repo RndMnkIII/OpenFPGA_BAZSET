@@ -1,0 +1,19 @@
+{
+  "game": "Pack'n Bang Bang",
+  "publisher": "Kaneko, 1994",
+  "core_version": "B02",
+  "mame_version": "0.289",
+  "asset_directory": "Assets/packbang/common",
+  "variants": [
+    {
+      "title": "Pack'n Bang Bang (Retail)",
+      "output": "packbang.rom",
+      "archives": [
+        "packbang.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"packbang.zip\" md5=\"none\">\n    <interleave output=\"16\">\n      <part name=\"bbp0x3_u23.u23\" crc=\"8f879c9d\" map=\"01\" />\n      <part name=\"bbp1x3_u39.u39\" crc=\"3a90ad84\" map=\"10\" />\n    </interleave>\n    <part name=\"bb-u84-007__w22.u84\" crc=\"97837aaa\" />\n    <part name=\"bbs0x1_u83.u83\" crc=\"3d95b1e5\" />\n    <part repeat=\"0x60000\">00</part>\n    <part name=\"bbb0x1_u77.u77\" crc=\"b2ffd081\" />\n    <interleave output=\"16\">\n      <part name=\"bb-u73-004__w19.u73\" crc=\"896d88cb\" map=\"01\" />\n      <part name=\"bb-u65-001__w16.u65\" crc=\"fe17c5b5\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"bb-u74-005__w20.u74\" crc=\"b01e77b9\" map=\"01\" />\n      <part name=\"bb-u66-002__w17.u66\" crc=\"caec5098\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"bb-u75-006__w21.u75\" crc=\"5cb4669f\" map=\"01\" />\n      <part name=\"bb-u67-003__w18.u67\" crc=\"ce5c9417\" map=\"10\" />\n    </interleave>\n    <part repeat=\"0x100000\">00</part>\n    <part name=\"bw_u46.u46\" crc=\"d8fe869d\" />\n  </rom>\n",
+      "size": 6422528,
+      "sha256": "ec251d07eb584b4a85f9e3ffd58d2528f82aa281c097ebcbc9763030f49e3570"
+    }
+  ]
+}

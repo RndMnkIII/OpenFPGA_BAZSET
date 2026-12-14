@@ -1,0 +1,7 @@
+Irem M62 Pocket 1.0.0 (tested P014).
+Original arcade games and trademarks belong to their respective rights holders. No game ROMs distributed.
+Upstream: https://github.com/MiSTer-devel/Arcade-IremM62_MiSTer at 8324124866ca9957a6fbbf7912291f2c6bb035b7; based on Mark McDougall (tcdev) PACE design, enhanced by Gyorgy Szombathelyi, March 2020.
+Retained original component terms and headers: T80 Daniel Wallner and contributors (redistribution conditions), JT5205 Jose Tejada and contributors (GPL), YM2149 MikeJ, 6800/Peter Wendrich, SDRAM Till Harbaum and contributors. Analogue Pocket Framework files retain Analogue supplied notices and EULA terms. See individual source headers and source/candidate/rtl/jt5205/LICENSE. No blanket relicensing of third-party code. BAZSET Pocket adaptation, packaging and original system title slate.
+
+Marquee adapted from the Kung-Fu Master arcade flyer. Original artwork and trademarks belong to their respective owners.
+Artwork source: https://images.launchbox-app.com/4b621a28-3086-45f4-bf70-fb210777ee4a.jpg

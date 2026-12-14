@@ -1,0 +1,4 @@
+P001 source candidate ONLY. No bitstream or ROM included. Do not install this incomplete tree.
+Upstream: MiSTer-devel/Arcade-SolomonsKey_MiSTer, a566454bf557b9587ec34a3c79f72f08a2b746ff.
+Original FPGA HDL: MiSTer-X. T80: Daniel Wallner. YM2149: MikeJ. MRA: Bruno Silva.
+Pocket APF compatibility work: BAZSET. Preserve all original notices.

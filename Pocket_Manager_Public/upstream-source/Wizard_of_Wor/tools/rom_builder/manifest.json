@@ -1,0 +1,13 @@
+{
+  "title": "Wizard of Wor",
+  "version": "1.0.0 (P017)",
+  "mame_version": "0.289",
+  "inputs": [
+    "wow.zip",
+    "votrsc01.zip"
+  ],
+  "output": "Assets/wizardofwor/common/Wizard of Wor.rom",
+  "size": 33280,
+  "sha256": "99a67b51e3f9cd4705c4d3a64120ad60f369077ebdd82b6499e9ab0dc246c3e8",
+  "recipe": "seven 4096 byte game chips, 4096 bytes FF, 512-byte decoded SC-01 parameter table; no game bytes embedded"
+}

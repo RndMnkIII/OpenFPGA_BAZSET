@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription><name>Choplifter (unprotected)</name><setname>chopliftu</setname><switches default="DE,FF" /><rom index="1">
+		<part>41 00 C4 52</part>
+	</rom>
+	<rom index="0" md5="none" zip="choplift.zip">
+		
+		<part crc="346af118" name="epr-7130.ic126" />
+
+		
+		<part crc="fe49d83e" name="chopliftu/epr-7152.ic90" />
+		<part crc="48697666" name="chopliftu/epr-7153.ic91" />
+		<part crc="56d6222a" name="chopliftu/epr-7154.ic92" />
+
+		
+		<part crc="f2b88f73" name="epr-7121.ic87" />
+		<part crc="517d7fd3" name="epr-7120.ic86" />
+		<part crc="8f16a303" name="epr-7123.ic89" />
+		<part crc="7c93f160" name="epr-7122.ic88" />
+
+		
+		<part crc="1e708f6d" name="epr-7127.ic4" />
+		<part crc="b922e787" name="epr-7128.ic5" />
+		<part crc="bd3b6e6e" name="epr-7129.ic6" />
+
+		
+		<part crc="648350b8" name="pr5317.ic28" />
+
+		
+		<part crc="b2a8260f" name="pr7119.ic20" />
+		<part crc="693e20c7" name="pr7118.ic14" />
+		<part crc="4124307e" name="pr7117.ic8" />
+
+		<part repeat="0x100">00</part>
+
+		
+		
+
+		
+		
+	</rom>
+</misterromdescription>

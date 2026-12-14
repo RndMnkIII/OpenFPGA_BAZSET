@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription><name>Brain</name><setname>brain</setname><switches default="FF,7C" /><rom index="1">
+    <part>00</part>
+  </rom>
+  <rom index="0" md5="none" zip="brain.zip">
+    <part crc="c7e50278" name="brain.120" />
+    <part crc="2d2aec31" name="brain.1" />
+    <part crc="810a8ab5" name="brain.2" />
+    <part crc="9a225634" name="brain.3" />
+    <part crc="92ff71a4" name="brain.117" />
+    <part crc="a1b847ec" name="brain.110" />
+    <part crc="fd2ea53b" name="brain.4" />
+    <part repeat="0x8000">ff</part>
+    <part crc="7dce2302" name="brain.62" />
+    <part crc="7dce2302" name="brain.62" />
+    <part crc="7ce03fd3" name="brain.64" />
+    <part crc="7ce03fd3" name="brain.64" />
+    <part crc="ea54323f" name="brain.66" />
+    <part crc="ea54323f" name="brain.66" />
+    <part crc="648350b8" name="pr5317.76" />
+    <part crc="8eee0f72" name="bprom.3" />
+    <part crc="3e7babd7" name="bprom.2" />
+    <part crc="371c44a6" name="bprom.1" />
+    <part repeat="0x100">00</part>
+  </rom>
+  </misterromdescription>

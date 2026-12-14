@@ -46,7 +46,7 @@ Read [the full mandatory standard](BAZSET_NO_ROM_UPLOADS_GOLDEN_RULE_64_20261213
 
 <!-- BAZSET_GOLDEN_RULE_65 -->
 ## GOLDEN RULE 65 - Private manager and ROM-free public core releases (owner directive 2026-12-14)
-The full Pocket Manager, its online game-file functionality, source, executable, release ZIPs, adapters and application update manifest are private-use only. Do not restore their public distribution or website links. Keep the owner-only catalogue and qualified adapters synchronized locally when releasing a core. Continue normal ROM-free core releases, individual ROM builders and public arcade catalogue updates. A separately audited BAZSET-only tool that converts lawful local ROMs may be considered for a future public release only with explicit owner approval.
+The full Pocket Manager, its online game-file functionality, source, executable, release ZIPs, adapters and application update manifest are private-use only. Do not restore their public distribution or website links. Keep the owner-only catalogue and qualified adapters synchronized locally when releasing a core. Continue normal ROM-free core releases, individual ROM builders and public arcade catalogue updates. The separately audited public manager is BAZSET-only local game-file conversion; update its ROM-free catalogue, adapter and artwork hashes with every core release.
 
 
 

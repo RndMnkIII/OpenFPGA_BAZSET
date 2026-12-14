@@ -1,0 +1,1051 @@
+{
+  "game": "Capcom CPS3 Arcade Multi",
+  "publisher": "Capcom, 1996-1999",
+  "core_version": "P025 experimental ROM contract",
+  "mame_version": "0.289",
+  "asset_directory": "Assets/cps3/common",
+  "variants": [
+    {
+      "title": "Street Fighter III: New Generation (Asia 970204, NO CD, BIOS set 1)",
+      "id": "sfiiin",
+      "archives": [
+        "sfiiin.zip",
+        "sfiii.zip"
+      ],
+      "output": "Street Fighter III - New Generation (Asia NO CD).rom",
+      "size": 46661664,
+      "sha256": "613c14a4d25eb769b9f6d0c5a82231495af0aab47791b6dc0ce602fb795b0e92",
+      "header_hex": "00000100110031005100590059000000b5fe053efc03925a0111000000000000",
+      "chips": [
+        {
+          "name": "sfiii_asia_nocd.29f400.u2",
+          "region": "bios",
+          "size": "524288",
+          "crc": "ca2b715f",
+          "sha1": "86319987f9af4afd272a2488e73de8382743cb37"
+        },
+        {
+          "name": "sfiii-simm1.0",
+          "region": "simm1.0",
+          "size": "2097152",
+          "crc": "cfc9e45a",
+          "sha1": "5d9061f76680642e730373e3ac29b24926dc5c0c"
+        },
+        {
+          "name": "sfiii-simm1.1",
+          "region": "simm1.1",
+          "size": "2097152",
+          "crc": "57920546",
+          "sha1": "c8452e7e101b8888fb806d1c9874c6be49fc7dbd"
+        },
+        {
+          "name": "sfiii-simm1.2",
+          "region": "simm1.2",
+          "size": "2097152",
+          "crc": "0d8f2680",
+          "sha1": "ade7b28acd11023696c4b20136f3d2f34da6b1be"
+        },
+        {
+          "name": "sfiii-simm1.3",
+          "region": "simm1.3",
+          "size": "2097152",
+          "crc": "ea4ca054",
+          "sha1": "f91c55c4e4fc428ce15d27be38aeed3a483d028c"
+        },
+        {
+          "name": "sfiii-simm3.0",
+          "region": "simm3.0",
+          "size": "2097152",
+          "crc": "080b3bd3",
+          "sha1": "f51bc5de95ab22b87ba09ea721285b308afd0bda"
+        },
+        {
+          "name": "sfiii-simm3.1",
+          "region": "simm3.1",
+          "size": "2097152",
+          "crc": "5c356f2f",
+          "sha1": "e969ce388f6e565d9612e65b0895560c7bb472e6"
+        },
+        {
+          "name": "sfiii-simm3.2",
+          "region": "simm3.2",
+          "size": "2097152",
+          "crc": "f9c97a45",
+          "sha1": "58a9691696c3f26a1150a451567c501f55cf1874"
+        },
+        {
+          "name": "sfiii-simm3.3",
+          "region": "simm3.3",
+          "size": "2097152",
+          "crc": "09de3ead",
+          "sha1": "2f41d84a96cb5e0d169200a4e9358ad5f407a2b7"
+        },
+        {
+          "name": "sfiii-simm3.4",
+          "region": "simm3.4",
+          "size": "2097152",
+          "crc": "7dd7e1f3",
+          "sha1": "bcf1023287457d97f09d9f6e9c93fdf24cc24a07"
+        },
+        {
+          "name": "sfiii-simm3.5",
+          "region": "simm3.5",
+          "size": "2097152",
+          "crc": "47a03a3a",
+          "sha1": "2509e5737059251888e4e1efbcdfac86a89ff1a1"
+        },
+        {
+          "name": "sfiii-simm3.6",
+          "region": "simm3.6",
+          "size": "2097152",
+          "crc": "e9eb7a26",
+          "sha1": "b8547edb7085e9149aa59d5226ad2d1976cab2bd"
+        },
+        {
+          "name": "sfiii-simm3.7",
+          "region": "simm3.7",
+          "size": "2097152",
+          "crc": "7f44395c",
+          "sha1": "f4d2e283cb3a4aad4eae4e13963a74e20be7c181"
+        },
+        {
+          "name": "sfiii-simm4.0",
+          "region": "simm4.0",
+          "size": "2097152",
+          "crc": "9ac080fc",
+          "sha1": "2e5024b35b147513ee42eda8748df9d669410377"
+        },
+        {
+          "name": "sfiii-simm4.1",
+          "region": "simm4.1",
+          "size": "2097152",
+          "crc": "6e2c4c94",
+          "sha1": "5a185cb76b5999bd826bc9b5ea584a5c3498f69d"
+        },
+        {
+          "name": "sfiii-simm4.2",
+          "region": "simm4.2",
+          "size": "2097152",
+          "crc": "8afc22d4",
+          "sha1": "04a419a3092c98fc4a7693e6acf30ae5a849e5c1"
+        },
+        {
+          "name": "sfiii-simm4.3",
+          "region": "simm4.3",
+          "size": "2097152",
+          "crc": "9f3873b8",
+          "sha1": "33499d6f02bc84c80acb56be078aaed7f8d1300d"
+        },
+        {
+          "name": "sfiii-simm4.4",
+          "region": "simm4.4",
+          "size": "2097152",
+          "crc": "166b3c97",
+          "sha1": "40e6e9d43cbbd8496b430931b8ab7db01dc1c6d5"
+        },
+        {
+          "name": "sfiii-simm4.5",
+          "region": "simm4.5",
+          "size": "2097152",
+          "crc": "e5ea2547",
+          "sha1": "a823c689098f37a3054d728bddb0033a4b8396f1"
+        },
+        {
+          "name": "sfiii-simm4.6",
+          "region": "simm4.6",
+          "size": "2097152",
+          "crc": "e85b9fdd",
+          "sha1": "264cb10fe9b3ede384c7db42bfc58ed5c21ea8f8"
+        },
+        {
+          "name": "sfiii-simm4.7",
+          "region": "simm4.7",
+          "size": "2097152",
+          "crc": "362c01b7",
+          "sha1": "9c404312a6aabe8e91e68dde193e3972bc1636cd"
+        },
+        {
+          "name": "sfiii-simm5.0",
+          "region": "simm5.0",
+          "size": "2097152",
+          "crc": "9bc108b2",
+          "sha1": "894dadab7957044bf877029c7f8e556d5d6e85d3"
+        },
+        {
+          "name": "sfiii-simm5.1",
+          "region": "simm5.1",
+          "size": "2097152",
+          "crc": "c6f1c066",
+          "sha1": "00de492dd1ef7aef05027a8c501c296b6602e917"
+        }
+      ]
+    },
+    {
+      "title": "Red Earth (Asia 961121, NO CD)",
+      "id": "redearthn",
+      "archives": [
+        "redearthn.zip",
+        "redearth.zip"
+      ],
+      "output": "Red Earth (Asia NO CD).rom",
+      "size": 46661664,
+      "sha256": "ab09eff3feb8a2e438d7756dbdee8a73f1876ebdd3f4711c97a836b9c689e796",
+      "header_hex": "000001001100310051005900590000009e300ab1a175b82c0111000000000000",
+      "chips": [
+        {
+          "name": "redearth_asia_nocd.29f400.u2",
+          "region": "bios",
+          "size": "524288",
+          "crc": "7a4f0851",
+          "sha1": "660ca716960ec761038e5ad4de636be13b0dddd8"
+        },
+        {
+          "name": "redearth-simm1.0",
+          "region": "simm1.0",
+          "size": "2097152",
+          "crc": "cad468f8",
+          "sha1": "b3aa4f7d3fae84e8821417ccde9528d3eda2b7a6"
+        },
+        {
+          "name": "redearth-simm1.1",
+          "region": "simm1.1",
+          "size": "2097152",
+          "crc": "e9721d89",
+          "sha1": "5c63d10bdbce52d50b6dde14d4a0f1369383d656"
+        },
+        {
+          "name": "redearth-simm1.2",
+          "region": "simm1.2",
+          "size": "2097152",
+          "crc": "2889ec98",
+          "sha1": "a94310eb4777f908d87e9d90969db8504b4140ff"
+        },
+        {
+          "name": "redearth-simm1.3",
+          "region": "simm1.3",
+          "size": "2097152",
+          "crc": "5a6cd148",
+          "sha1": "d65c6e8378a91828474a16a3bbcd13c4b3b15f13"
+        },
+        {
+          "name": "redearth-simm3.0",
+          "region": "simm3.0",
+          "size": "2097152",
+          "crc": "83350cc5",
+          "sha1": "922b1abf80a4a89f35279b66311a7369d3965bd0"
+        },
+        {
+          "name": "redearth-simm3.1",
+          "region": "simm3.1",
+          "size": "2097152",
+          "crc": "56734de6",
+          "sha1": "75699fa6efe5bec335e4b02e15b3c45726b68fa8"
+        },
+        {
+          "name": "redearth-simm3.2",
+          "region": "simm3.2",
+          "size": "2097152",
+          "crc": "800ea0f1",
+          "sha1": "33871ab56dc1cd24441389d53e43fb8e43b149d9"
+        },
+        {
+          "name": "redearth-simm3.3",
+          "region": "simm3.3",
+          "size": "2097152",
+          "crc": "97e9146c",
+          "sha1": "ab7744709615081440bee72f4080d6fd5b938668"
+        },
+        {
+          "name": "redearth-simm3.4",
+          "region": "simm3.4",
+          "size": "2097152",
+          "crc": "0cb1d648",
+          "sha1": "7042a590c2b7ec55323062127e254da3cdc790a1"
+        },
+        {
+          "name": "redearth-simm3.5",
+          "region": "simm3.5",
+          "size": "2097152",
+          "crc": "7a1099f0",
+          "sha1": "c6a92ec86eb24485f1db530e0e78f647e8432231"
+        },
+        {
+          "name": "redearth-simm3.6",
+          "region": "simm3.6",
+          "size": "2097152",
+          "crc": "aeff8f54",
+          "sha1": "fd760e237c2e5fb2da45e32a1c12fd3defb4c3e4"
+        },
+        {
+          "name": "redearth-simm3.7",
+          "region": "simm3.7",
+          "size": "2097152",
+          "crc": "f770acd0",
+          "sha1": "4b3ccb6f91568f95f04ede6c574144918d131201"
+        },
+        {
+          "name": "redearth-simm4.0",
+          "region": "simm4.0",
+          "size": "2097152",
+          "crc": "301e56f2",
+          "sha1": "4847d971bff70a2aeed4599e1201c7ec9677da60"
+        },
+        {
+          "name": "redearth-simm4.1",
+          "region": "simm4.1",
+          "size": "2097152",
+          "crc": "2048e103",
+          "sha1": "b21f95b05cd99749bd3f25cc71b2671c2026847b"
+        },
+        {
+          "name": "redearth-simm4.2",
+          "region": "simm4.2",
+          "size": "2097152",
+          "crc": "c9433455",
+          "sha1": "63a269d76bac332c2e991d0f6a20c35e0e88680a"
+        },
+        {
+          "name": "redearth-simm4.3",
+          "region": "simm4.3",
+          "size": "2097152",
+          "crc": "c02171a8",
+          "sha1": "2e9228729b27a6113d9f2e42af310a834979f714"
+        },
+        {
+          "name": "redearth-simm4.4",
+          "region": "simm4.4",
+          "size": "2097152",
+          "crc": "2ddbf276",
+          "sha1": "b232baaa8edc8db18f8a3bdcc2d38fe984a94a34"
+        },
+        {
+          "name": "redearth-simm4.5",
+          "region": "simm4.5",
+          "size": "2097152",
+          "crc": "fea820a6",
+          "sha1": "55ee8ef95751f5a509fb126513e1b2a70a3414e5"
+        },
+        {
+          "name": "redearth-simm4.6",
+          "region": "simm4.6",
+          "size": "2097152",
+          "crc": "c7528df1",
+          "sha1": "aa312f80c2d7759d18d1aa8d416cf932b2850824"
+        },
+        {
+          "name": "redearth-simm4.7",
+          "region": "simm4.7",
+          "size": "2097152",
+          "crc": "2449cf3b",
+          "sha1": "c60d8042136d74e547f668ad787cae529c42eed9"
+        },
+        {
+          "name": "redearth-simm5.0",
+          "region": "simm5.0",
+          "size": "2097152",
+          "crc": "424451b9",
+          "sha1": "250fb92254c9e7ff5bc8dbeea5872f8a771dc9bd"
+        },
+        {
+          "name": "redearth-simm5.1",
+          "region": "simm5.1",
+          "size": "2097152",
+          "crc": "9b8cb56b",
+          "sha1": "2ff1081dc99bb7c2f1e036f4c112137c96b83d23"
+        }
+      ]
+    },
+    {
+      "title": "JoJo's Venture (Asia 990128, NO CD)",
+      "id": "jojon",
+      "archives": [
+        "jojon.zip",
+        "jojo.zip"
+      ],
+      "output": "JoJo's Venture (Asia NO CD).rom",
+      "size": 55050272,
+      "sha256": "86bccb1e37881245b6e6b29f3c6bc4c98995736d003425140c29c1fa9d22b1b0",
+      "header_hex": "0000010021004100610069006900000002203ee3013019720191000000000000",
+      "chips": [
+        {
+          "name": "jojo_asia_nocd.29f400.u2",
+          "region": "bios",
+          "size": "524288",
+          "crc": "05b4f953",
+          "sha1": "c746c7bb5359acc9adced817cb4870b1912eaefd"
+        },
+        {
+          "name": "jojo-simm1.0",
+          "region": "simm1.0",
+          "size": "2097152",
+          "crc": "9516948b",
+          "sha1": "4d7e6c1eb7d1bebff2a5069bcd186070a9105474"
+        },
+        {
+          "name": "jojo-simm1.1",
+          "region": "simm1.1",
+          "size": "2097152",
+          "crc": "a847848d",
+          "sha1": "4df70309395f1d2a2e8f85bc34e17453d4a76f81"
+        },
+        {
+          "name": "jojo-simm1.2",
+          "region": "simm1.2",
+          "size": "2097152",
+          "crc": "853e8846",
+          "sha1": "d120b7e2de9502e3261e8dd101f97589b2ed1c38"
+        },
+        {
+          "name": "jojo-simm1.3",
+          "region": "simm1.3",
+          "size": "2097152",
+          "crc": "c04fe00e",
+          "sha1": "d09409b77460d19b56aaaf4a64356f3d37a1ee41"
+        },
+        {
+          "name": "jojo-simm2.0",
+          "region": "simm2.0",
+          "size": "2097152",
+          "crc": "e1a4b3c8",
+          "sha1": "5dc298431644e1ca470aaab752a7d74f2f9dc7a1"
+        },
+        {
+          "name": "jojo-simm2.1",
+          "region": "simm2.1",
+          "size": "2097152",
+          "crc": "189cef95",
+          "sha1": "ebe42a019358461557f69fb17d65d84d0f733415"
+        },
+        {
+          "name": "jojo-simm2.2",
+          "region": "simm2.2",
+          "size": "2097152",
+          "crc": "47db5ec6",
+          "sha1": "e80271e4013e4391c2cc4229ff1fbd4a2b7c6f04"
+        },
+        {
+          "name": "jojo-simm2.3",
+          "region": "simm2.3",
+          "size": "2097152",
+          "crc": "e3d3a155",
+          "sha1": "75e9b5da93dd8894cf70fa4dac56f3958be4c766"
+        },
+        {
+          "name": "jojo-simm3.0",
+          "region": "simm3.0",
+          "size": "2097152",
+          "crc": "de7fc9c1",
+          "sha1": "662b85a990b04c855773506c936317e62fab4a05"
+        },
+        {
+          "name": "jojo-simm3.1",
+          "region": "simm3.1",
+          "size": "2097152",
+          "crc": "43d053d3",
+          "sha1": "54ff0e9c164e0d1649522c330ccc7e5d79e0bc85"
+        },
+        {
+          "name": "jojo-simm3.2",
+          "region": "simm3.2",
+          "size": "2097152",
+          "crc": "2ffd7fa5",
+          "sha1": "9018c8e2b286a333ba606208e90caa764951ea3f"
+        },
+        {
+          "name": "jojo-simm3.3",
+          "region": "simm3.3",
+          "size": "2097152",
+          "crc": "4da4985b",
+          "sha1": "2552b1730a21ce17d58b69a79ad212a6a5829439"
+        },
+        {
+          "name": "jojo-simm3.4",
+          "region": "simm3.4",
+          "size": "2097152",
+          "crc": "fde98d72",
+          "sha1": "654563e12d033e8656dc74a268a08b15b171470d"
+        },
+        {
+          "name": "jojo-simm3.5",
+          "region": "simm3.5",
+          "size": "2097152",
+          "crc": "edb2a266",
+          "sha1": "19ebada8422c7f4bf70d0c9ad42b84268967b316"
+        },
+        {
+          "name": "jojo-simm3.6",
+          "region": "simm3.6",
+          "size": "2097152",
+          "crc": "be7cf319",
+          "sha1": "7893f5907992e6b903b2683980bba6d3d003bb06"
+        },
+        {
+          "name": "jojo-simm3.7",
+          "region": "simm3.7",
+          "size": "2097152",
+          "crc": "56fe1a9f",
+          "sha1": "01741fe1256f4e682f687e94040f4e8bbb8bedb2"
+        },
+        {
+          "name": "jojo-simm4.0",
+          "region": "simm4.0",
+          "size": "2097152",
+          "crc": "c4e7bf68",
+          "sha1": "a4d1ddea58a3d42db82a63a5e974cbf38d9b792a"
+        },
+        {
+          "name": "jojo-simm4.1",
+          "region": "simm4.1",
+          "size": "2097152",
+          "crc": "b62b2719",
+          "sha1": "cb577b89e9e14fda67715716fefd47a782d518ab"
+        },
+        {
+          "name": "jojo-simm4.2",
+          "region": "simm4.2",
+          "size": "2097152",
+          "crc": "18d15809",
+          "sha1": "2b406cd1aaa4799a436213dcaa65473eacb4c6d7"
+        },
+        {
+          "name": "jojo-simm4.3",
+          "region": "simm4.3",
+          "size": "2097152",
+          "crc": "9af0ad79",
+          "sha1": "075ee048e17b50188876f25d7a6571d6ace84d7d"
+        },
+        {
+          "name": "jojo-simm4.4",
+          "region": "simm4.4",
+          "size": "2097152",
+          "crc": "4124c1f0",
+          "sha1": "e4946a8029adc5d0bacead8d766521b4ccd1722b"
+        },
+        {
+          "name": "jojo-simm4.5",
+          "region": "simm4.5",
+          "size": "2097152",
+          "crc": "5e001fd1",
+          "sha1": "6457a39f336381b46e587aa2f5f719810ee5bcf9"
+        },
+        {
+          "name": "jojo-simm4.6",
+          "region": "simm4.6",
+          "size": "2097152",
+          "crc": "9affa23b",
+          "sha1": "e3d77e777c47277d841a9dadc1dd6e3157706a2e"
+        },
+        {
+          "name": "jojo-simm4.7",
+          "region": "simm4.7",
+          "size": "2097152",
+          "crc": "2511572a",
+          "sha1": "725adcf71bcee5c8bb839d2d1c5e3456b8c6886b"
+        },
+        {
+          "name": "jojo-simm5.0",
+          "region": "simm5.0",
+          "size": "2097152",
+          "crc": "797615fc",
+          "sha1": "29874be9f1da5515c90f5d601aa5924c263f8feb"
+        },
+        {
+          "name": "jojo-simm5.1",
+          "region": "simm5.1",
+          "size": "2097152",
+          "crc": "734fd162",
+          "sha1": "16cdfac74d18a6c2216afb1ce6afbd7f15297c32"
+        }
+      ]
+    },
+    {
+      "title": "Street Fighter III 2nd Impact: Giant Attack (Asia 970930, NO CD)",
+      "id": "sfiii2n",
+      "archives": [
+        "sfiii2n.zip",
+        "sfiii2.zip"
+      ],
+      "output": "Street Fighter III - 2nd Impact (Asia NO CD).rom",
+      "size": 67633184,
+      "sha256": "9cdb38e2fb02405630ea2e51296c6aee1f699e96ce8045d3b4028e476c524229",
+      "header_hex": "0000010021004100610081008100000000000000000000000297000000000000",
+      "chips": [
+        {
+          "name": "sfiii2_asia_nocd.29f400.u2",
+          "region": "bios",
+          "size": "524288",
+          "crc": "fd297c0d",
+          "sha1": "4323deda2789f104b53f32a663196ec16de73215"
+        },
+        {
+          "name": "sfiii2-simm1.0",
+          "region": "simm1.0",
+          "size": "2097152",
+          "crc": "2d666f0b",
+          "sha1": "68de034b3a3aeaf4b26122a84ad48b0b763e4122"
+        },
+        {
+          "name": "sfiii2-simm1.1",
+          "region": "simm1.1",
+          "size": "2097152",
+          "crc": "2a3a8ef6",
+          "sha1": "31fb58fd1360ed8c951e2c4ac898a5a7104528d6"
+        },
+        {
+          "name": "sfiii2-simm1.2",
+          "region": "simm1.2",
+          "size": "2097152",
+          "crc": "161d2206",
+          "sha1": "58999f876e64c1a088e8765962a9cd504f22a706"
+        },
+        {
+          "name": "sfiii2-simm1.3",
+          "region": "simm1.3",
+          "size": "2097152",
+          "crc": "87ded8a3",
+          "sha1": "4ccef64f80d2ee63940b0958b500364ee515db51"
+        },
+        {
+          "name": "sfiii2-simm2.0",
+          "region": "simm2.0",
+          "size": "2097152",
+          "crc": "94a4ce0f",
+          "sha1": "2c8e26a66d1dcd17c22c70baa2a3ff5a54511514"
+        },
+        {
+          "name": "sfiii2-simm2.1",
+          "region": "simm2.1",
+          "size": "2097152",
+          "crc": "67585033",
+          "sha1": "24df9968a54c330fbe95f8e4dfe6e7dfd144ed0c"
+        },
+        {
+          "name": "sfiii2-simm2.2",
+          "region": "simm2.2",
+          "size": "2097152",
+          "crc": "fabffcd5",
+          "sha1": "9399f64c42f63a64e44a21a2690e44779943a2b2"
+        },
+        {
+          "name": "sfiii2-simm2.3",
+          "region": "simm2.3",
+          "size": "2097152",
+          "crc": "623c09ca",
+          "sha1": "dc9618a08bb7f44e569ac17605d268511155a14e"
+        },
+        {
+          "name": "sfiii2-simm3.0",
+          "region": "simm3.0",
+          "size": "2097152",
+          "crc": "dab2d766",
+          "sha1": "d265cc8b1b497eb4bedd63b3f1de60eb1c1db0df"
+        },
+        {
+          "name": "sfiii2-simm3.1",
+          "region": "simm3.1",
+          "size": "2097152",
+          "crc": "1f2aa34b",
+          "sha1": "38b224d34c4550f1f33c2c368e2a252d0d176cc0"
+        },
+        {
+          "name": "sfiii2-simm3.2",
+          "region": "simm3.2",
+          "size": "2097152",
+          "crc": "6f1a04eb",
+          "sha1": "980ca929114075d1920e2da44f9a22087cc92e55"
+        },
+        {
+          "name": "sfiii2-simm3.3",
+          "region": "simm3.3",
+          "size": "2097152",
+          "crc": "e05ef205",
+          "sha1": "e604e3832549740f953581fc91e850beda6a73c8"
+        },
+        {
+          "name": "sfiii2-simm3.4",
+          "region": "simm3.4",
+          "size": "2097152",
+          "crc": "affb074f",
+          "sha1": "0e76973807039bc66fd0f3233401cea8d2c45f84"
+        },
+        {
+          "name": "sfiii2-simm3.5",
+          "region": "simm3.5",
+          "size": "2097152",
+          "crc": "6962872e",
+          "sha1": "f16b2d0792697345145d0e9d950e912a2ffabe0d"
+        },
+        {
+          "name": "sfiii2-simm3.6",
+          "region": "simm3.6",
+          "size": "2097152",
+          "crc": "6eed87de",
+          "sha1": "5d5067ad36234c5efd57a2baebeffa2f44f2caec"
+        },
+        {
+          "name": "sfiii2-simm3.7",
+          "region": "simm3.7",
+          "size": "2097152",
+          "crc": "e18f479e",
+          "sha1": "cd4c1812ab422336bfa414e0b2098b472d2f9251"
+        },
+        {
+          "name": "sfiii2-simm4.0",
+          "region": "simm4.0",
+          "size": "2097152",
+          "crc": "764c2503",
+          "sha1": "cad3f20ade2e1d3ac52f8c318443da20062ae943"
+        },
+        {
+          "name": "sfiii2-simm4.1",
+          "region": "simm4.1",
+          "size": "2097152",
+          "crc": "3e16af6e",
+          "sha1": "afde2ed4bf3a3e95035fc02c572c5b83178a9467"
+        },
+        {
+          "name": "sfiii2-simm4.2",
+          "region": "simm4.2",
+          "size": "2097152",
+          "crc": "215705e6",
+          "sha1": "42d3849f8a9242a89ba465dbc205f310186c67cd"
+        },
+        {
+          "name": "sfiii2-simm4.3",
+          "region": "simm4.3",
+          "size": "2097152",
+          "crc": "e30cbd9c",
+          "sha1": "c205101ada86154921e09fed4f6908d15ec60761"
+        },
+        {
+          "name": "sfiii2-simm4.4",
+          "region": "simm4.4",
+          "size": "2097152",
+          "crc": "4185ded9",
+          "sha1": "24bf9b5f25d7753f1feb09b82611f7482f30d304"
+        },
+        {
+          "name": "sfiii2-simm4.5",
+          "region": "simm4.5",
+          "size": "2097152",
+          "crc": "4e8db013",
+          "sha1": "6816df2b6c60005fb375530ea93bb30a960c9b01"
+        },
+        {
+          "name": "sfiii2-simm4.6",
+          "region": "simm4.6",
+          "size": "2097152",
+          "crc": "08df48ce",
+          "sha1": "e8a3b68ebeab193539446c3f6e0a19b37f1f3495"
+        },
+        {
+          "name": "sfiii2-simm4.7",
+          "region": "simm4.7",
+          "size": "2097152",
+          "crc": "bb8f80a5",
+          "sha1": "35d9e86637d54405c97fdb7da9c42cc53907cae3"
+        },
+        {
+          "name": "sfiii2-simm5.0",
+          "region": "simm5.0",
+          "size": "2097152",
+          "crc": "ebdc4787",
+          "sha1": "f86e8ebf4b2214be166dbe4ea921058a552364ea"
+        },
+        {
+          "name": "sfiii2-simm5.1",
+          "region": "simm5.1",
+          "size": "2097152",
+          "crc": "6b7c550e",
+          "sha1": "77cdabccf3ecebf142ac86dffe6e24052941e3a1"
+        },
+        {
+          "name": "sfiii2-simm5.2",
+          "region": "simm5.2",
+          "size": "2097152",
+          "crc": "56ff8c50",
+          "sha1": "16f7602a4549a5b724e3fcdb75b0f3c397077b81"
+        },
+        {
+          "name": "sfiii2-simm5.3",
+          "region": "simm5.3",
+          "size": "2097152",
+          "crc": "3f2ac3e9",
+          "sha1": "a7b631f18ce572a42f46314f37a01d9840abc765"
+        },
+        {
+          "name": "sfiii2-simm5.4",
+          "region": "simm5.4",
+          "size": "2097152",
+          "crc": "48cda50e",
+          "sha1": "35e9f27fb8b69e3b3a313ea33dc53b1102e5f66e"
+        },
+        {
+          "name": "sfiii2-simm5.5",
+          "region": "simm5.5",
+          "size": "2097152",
+          "crc": "520c0af6",
+          "sha1": "7bed1b6707974eafbfb62ccb84a51df8a100e070"
+        },
+        {
+          "name": "sfiii2-simm5.6",
+          "region": "simm5.6",
+          "size": "2097152",
+          "crc": "2edc5986",
+          "sha1": "761ab2c67d0d873ffd74158eb77f7722c076f3e3"
+        },
+        {
+          "name": "sfiii2-simm5.7",
+          "region": "simm5.7",
+          "size": "2097152",
+          "crc": "93ffa199",
+          "sha1": "33ec2379f30c6fdf47ba72c1d0cad8bdd02f17df"
+        }
+      ]
+    },
+    {
+      "title": "JoJo's Bizarre Adventure (Europe 991015, NO CD)",
+      "id": "jojoba",
+      "archives": [
+        "jojoba.zip"
+      ],
+      "output": "JoJo's Bizarre Adventure (Europe NO CD).rom",
+      "size": 67633184,
+      "sha256": "4bde77ca3af1915672dcf1815891c6df298b3874ee147e61f095cf552e00ab21",
+      "header_hex": "0000010021004100610081008100000023323ee3030219720197000000000000",
+      "chips": [
+        {
+          "name": "jojoba_euro_nocd.29f400.u2",
+          "region": "bios",
+          "size": "524288",
+          "crc": "1ee2d679",
+          "sha1": "9e129b454a376606b3f7e8aec64de425cf9c635c"
+        },
+        {
+          "name": "jojoba-simm1.0",
+          "region": "simm1.0",
+          "size": "2097152",
+          "crc": "b3cc516d",
+          "sha1": "cac67a5bf9d01af226be377e2b1b8ed4ea7fd164"
+        },
+        {
+          "name": "jojoba-simm1.1",
+          "region": "simm1.1",
+          "size": "2097152",
+          "crc": "dab4bdc7",
+          "sha1": "47283071de152a0b2b96d3f3fc22537677c35d3f"
+        },
+        {
+          "name": "jojoba-simm1.2",
+          "region": "simm1.2",
+          "size": "2097152",
+          "crc": "a6a4bf48",
+          "sha1": "1684663252894538de4855eee336ffc031142ba9"
+        },
+        {
+          "name": "jojoba-simm1.3",
+          "region": "simm1.3",
+          "size": "2097152",
+          "crc": "731229ee",
+          "sha1": "2171ffa115752b0dcc1695f4a5d0557237a73db8"
+        },
+        {
+          "name": "jojoba-simm2.0",
+          "region": "simm2.0",
+          "size": "2097152",
+          "crc": "535f2eba",
+          "sha1": "167bec0dccfc2f91cb10cb1e2631ee619b3eb9fe"
+        },
+        {
+          "name": "jojoba-simm2.1",
+          "region": "simm2.1",
+          "size": "2097152",
+          "crc": "01dd3a01",
+          "sha1": "08c462219796baa3ec28d78d038a18187cd838bb"
+        },
+        {
+          "name": "jojoba-simm2.2",
+          "region": "simm2.2",
+          "size": "2097152",
+          "crc": "61432672",
+          "sha1": "d0416a75d395926041f90a3d34edb96a080acfd6"
+        },
+        {
+          "name": "jojoba-simm2.3",
+          "region": "simm2.3",
+          "size": "2097152",
+          "crc": "acdc9aca",
+          "sha1": "89f77ddd6286709182a676fd9bd6c333a3b16271"
+        },
+        {
+          "name": "jojoba-simm3.0",
+          "region": "simm3.0",
+          "size": "2097152",
+          "crc": "4d16e111",
+          "sha1": "f198007375be65e89856d64ee2b3857a18b4eab8"
+        },
+        {
+          "name": "jojoba-simm3.1",
+          "region": "simm3.1",
+          "size": "2097152",
+          "crc": "9b3406d3",
+          "sha1": "54e90cd334d13e2c74305c6b87ebce1365ef3d59"
+        },
+        {
+          "name": "jojoba-simm3.2",
+          "region": "simm3.2",
+          "size": "2097152",
+          "crc": "f2414997",
+          "sha1": "fb89d5784250538ad17fd527267b513afb6eca20"
+        },
+        {
+          "name": "jojoba-simm3.3",
+          "region": "simm3.3",
+          "size": "2097152",
+          "crc": "954b9c7d",
+          "sha1": "0d64d97167d4e669d7e4f3a388f9d5ec1e18ed42"
+        },
+        {
+          "name": "jojoba-simm3.4",
+          "region": "simm3.4",
+          "size": "2097152",
+          "crc": "625adc1d",
+          "sha1": "533d62759ecece10c711d99bfca403e5cba279b5"
+        },
+        {
+          "name": "jojoba-simm3.5",
+          "region": "simm3.5",
+          "size": "2097152",
+          "crc": "20a70bb4",
+          "sha1": "3bd8376304ffc974fb8031eac8bebff27969538c"
+        },
+        {
+          "name": "jojoba-simm3.6",
+          "region": "simm3.6",
+          "size": "2097152",
+          "crc": "a10ec5af",
+          "sha1": "9b403260e8fbdacaa5369ab79fc05855cc6a6bdb"
+        },
+        {
+          "name": "jojoba-simm3.7",
+          "region": "simm3.7",
+          "size": "2097152",
+          "crc": "0bd0de7a",
+          "sha1": "1debecda5f282f2a1dd17e887e522a4d00c5dc9d"
+        },
+        {
+          "name": "jojoba-simm4.0",
+          "region": "simm4.0",
+          "size": "2097152",
+          "crc": "6ea14adc",
+          "sha1": "696b2ec66f3c197817a60f507a1b4c78db37f488"
+        },
+        {
+          "name": "jojoba-simm4.1",
+          "region": "simm4.1",
+          "size": "2097152",
+          "crc": "8f4c42fb",
+          "sha1": "363d769b0b066ce139125426d2da6dfa15d1eb28"
+        },
+        {
+          "name": "jojoba-simm4.2",
+          "region": "simm4.2",
+          "size": "2097152",
+          "crc": "ef0586d1",
+          "sha1": "8fcc350da20e3e59fa76fa14e10f2c47233ba9dc"
+        },
+        {
+          "name": "jojoba-simm4.3",
+          "region": "simm4.3",
+          "size": "2097152",
+          "crc": "93ccc470",
+          "sha1": "5d267679e61c0fb592ad5f696d3c06ec1746d0b3"
+        },
+        {
+          "name": "jojoba-simm4.4",
+          "region": "simm4.4",
+          "size": "2097152",
+          "crc": "3d9ec7d2",
+          "sha1": "665b867bab928be183c2006527e55f9b8ec4a271"
+        },
+        {
+          "name": "jojoba-simm4.5",
+          "region": "simm4.5",
+          "size": "2097152",
+          "crc": "03e66850",
+          "sha1": "8478662dc9db20d9a186d315a883bd1cbb5e5000"
+        },
+        {
+          "name": "jojoba-simm4.6",
+          "region": "simm4.6",
+          "size": "2097152",
+          "crc": "01606ac3",
+          "sha1": "ccc74edeca6abdd86fc1cf42ececa1ea393b3261"
+        },
+        {
+          "name": "jojoba-simm4.7",
+          "region": "simm4.7",
+          "size": "2097152",
+          "crc": "36392b87",
+          "sha1": "e62080c8461775c1e180400dfb44414679fd0fc1"
+        },
+        {
+          "name": "jojoba-simm5.0",
+          "region": "simm5.0",
+          "size": "2097152",
+          "crc": "2ef8c60c",
+          "sha1": "dea87a73a11b8edd27c3c9c5ab2af295cb5508f9"
+        },
+        {
+          "name": "jojoba-simm5.1",
+          "region": "simm5.1",
+          "size": "2097152",
+          "crc": "cf7d7ca6",
+          "sha1": "b347707b1e5bc71d28b282273f893592e5f9e333"
+        },
+        {
+          "name": "jojoba-simm5.2",
+          "region": "simm5.2",
+          "size": "2097152",
+          "crc": "b7815bfa",
+          "sha1": "0b5a3a2ffe1b3c0ca765dcedc297e78e5928302b"
+        },
+        {
+          "name": "jojoba-simm5.3",
+          "region": "simm5.3",
+          "size": "2097152",
+          "crc": "9bfec049",
+          "sha1": "62cc9a1920047863205544b77344ee18f310f084"
+        },
+        {
+          "name": "jojoba-simm5.4",
+          "region": "simm5.4",
+          "size": "2097152",
+          "crc": "d167536b",
+          "sha1": "e2637d3486f168ce44e0a00413d38960cb86db4c"
+        },
+        {
+          "name": "jojoba-simm5.5",
+          "region": "simm5.5",
+          "size": "2097152",
+          "crc": "55e7a042",
+          "sha1": "c18bda61fa005d9174a27b7b7d324004262a4525"
+        },
+        {
+          "name": "jojoba-simm5.6",
+          "region": "simm5.6",
+          "size": "2097152",
+          "crc": "4fb32906",
+          "sha1": "3a5965b3197517932c8aa4c07a6ea6a190a338d7"
+        },
+        {
+          "name": "jojoba-simm5.7",
+          "region": "simm5.7",
+          "size": "2097152",
+          "crc": "8c8be520",
+          "sha1": "c461f3f76a83592b36b29afb316679a7c8972404"
+        }
+      ]
+    }
+  ]
+}
