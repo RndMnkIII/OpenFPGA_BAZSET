@@ -1,0 +1,19 @@
+{
+  "game": "Chack'n Pop",
+  "publisher": "Taito, 1983",
+  "core_version": "B01",
+  "mame_version": "0.289",
+  "asset_directory": "Assets/chaknpop/common",
+  "variants": [
+    {
+      "title": "Chack'n Pop",
+      "output": "chaknpop.rom",
+      "archives": [
+        "chaknpop.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"chaknpop.zip\">\n    <part name=\"ao4_01.ic28\" crc=\"386fe1c8\" />\n    <part name=\"ao4_02.ic27\" crc=\"5562a6a7\" />\n    <part name=\"ao4_03.ic26\" crc=\"3e2f0a9c\" />\n    <part name=\"ao4_04.ic25\" crc=\"5209c7d4\" />\n    <part name=\"ao4_05.ic3\" crc=\"8720e024\" />\n    <part name=\"ao4_06.ic23\" crc=\"9c78c24c\" />\n    <part name=\"ao4_08.ic14\" crc=\"5575a021\" />\n    <part name=\"ao4_07.ic15\" crc=\"ae687c18\" />\n    <part name=\"ao4_09.ic98\" crc=\"757a723a\" />\n    <part name=\"ao4_10.ic97\" crc=\"3e3fd608\" />\n    <part name=\"ao4-11.ic96\" crc=\"9bf0e85f\" />\n    <part name=\"ao4-12.ic95\" crc=\"954ce8fc\" />\n  </rom>\n  \n  ",
+      "size": 77824,
+      "sha256": "bb1a4d1f80ef6f4ebfd94d7108aeb323ee6450e7547b0475177c4be2002e9db9"
+    }
+  ]
+}

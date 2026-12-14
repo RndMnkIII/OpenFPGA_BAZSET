@@ -32,3 +32,8 @@ Every change to the ROM sets, supported games, board profiles, revisions, ROM la
 - Every game card must include its complete information within the dossier element (including curated ROM additions), and a release-quick section linking the game guide, ROM builder or installation tutorial, and compatibility/known issues.
 - Run python tools/audit_public_site.py and python tools/sort_arcade_catalogue.py --check. Both run automatically on GitHub Actions.
 - Keep released cores, experimental previews, and permission-pending projects distinct. Do not claim unverified hardware support.
+
+
+## Pocket Manager release parity (required for every new core and update)
+
+Update the verified schema-1 catalogue, exact package/file/game checksums, adapter and artwork in [Pocket_Manager](../Pocket_Manager/) as part of each core release. See [manager maintenance](../Pocket_Manager/MAINTENANCE.md). Pin the package to the actual committed release ZIP; where necessary push the ROM-free core package first, then publish the verified catalogue update using that commit SHA. Do not infer or advertise a recipe before the conversion audit passes. Run python tools/check_pocket_manager_catalogue.py; the existing catalogue CI check also runs this guard and fails on missing released cores, stale ZIPs, artwork or converters. A manager application release is separate: upload the versioned ZIP release asset and verify SHA-256 before updating Pocket_Manager/manager-release.json. Normal core updates do not need a manager rebuild.

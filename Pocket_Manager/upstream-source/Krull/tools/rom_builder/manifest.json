@@ -1,0 +1,19 @@
+{
+  "game": "Krull",
+  "publisher": "Gottlieb, 1983",
+  "core_version": "1.0.0 (P020 preview)",
+  "mame_version": "0.228 MRA recipe",
+  "asset_directory": "Assets/krull/common",
+  "variants": [
+    {
+      "title": "Krull",
+      "output": "krull.rom",
+      "archives": [
+        "krull.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"krull.zip\" md5=\"none\">\n\t\t\n\t\t<part repeat=\"8192\">00</part>\n\n\t\t\n\t\t<part crc=\"a466afae\" name=\"gv-105_rom_0.c11-12\" />\n\t\t<part crc=\"1ad956a3\" name=\"gv-105_rom_1.c12-13\" />\n\t\t<part crc=\"b5fad94a\" name=\"gv-105_rom_2.c13-14\" />\n\t\t<part crc=\"14b0ee42\" name=\"gv-105_rom_3.c14-15\" />\n\t\t<part crc=\"2b696394\" name=\"gv-105_rom_4.c16\" />\n\n\t\t\n\t\t<part crc=\"7402dc19\" name=\"gv-105_fg_0.k4\" />\n\t\t<part crc=\"7402dc19\" name=\"gv-105_fg_0.k4\" />\n\t\t<part crc=\"7e3ad7b0\" name=\"gv-105_fg_1.k5\" />\n\t\t<part crc=\"7e3ad7b0\" name=\"gv-105_fg_1.k5\" />\n\t\t<part crc=\"25a24317\" name=\"gv-105_fg_2.k6\" />\n\t\t<part crc=\"25a24317\" name=\"gv-105_fg_2.k6\" />\n\t\t<part crc=\"82d77a45\" name=\"gv-105_fg_3.k7-8\" />\n\t\t<part crc=\"82d77a45\" name=\"gv-105_fg_3.k7-8\" />\n\n\t\t\n\t\t<part crc=\"dd2b30b4\" name=\"snd1.bin\" />\n\t\t<part crc=\"8cab901b\" name=\"snd2.bin\" />\n\n\t\t\n\t\t<part crc=\"302feadf\" name=\"gv-105_ram_2.c7\" />\n\t\t<part crc=\"302feadf\" name=\"gv-105_ram_2.c7\" />\n\t\t<part crc=\"79355a60\" name=\"gv-105_ram_4.c9-10\" />\n\t\t<part crc=\"79355a60\" name=\"gv-105_ram_4.c9-10\" />\n\t</rom>\n",
+      "size": 139264,
+      "sha256": "d8344e301e1b3edf18d0cfc5313a8dd374b7b91d19edfc990633db456a6d7c5d"
+    }
+  ]
+}

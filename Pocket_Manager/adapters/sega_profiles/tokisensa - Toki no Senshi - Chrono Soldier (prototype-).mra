@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription><name>Toki no Senshi - Chrono Soldier (prototype?) (B22 source-only candidate)</name><setname>tokisensa</setname><switches default="ff,fc" /><rom index="1">
+    <part>13 00 00 A2</part>
+  </rom>
+  <rom index="0" md5="none" zip="tokisens.zip">
+    <part name="epr-10967.ic126" crc="97966bf2" />
+    <part name="tokisensa/ic90" crc="1466b61d" />
+    <part name="tokisensa/ic91" crc="a8479f91" />
+    <part name="tokisensa/ic92" crc="b7193b39" />
+    <part name="tokisensa/ic87" crc="fc2bcbd7" />
+    <part name="epr-10957.ic86" crc="4ec56860" />
+    <part name="epr-10960.ic89" crc="880e0d44" />
+    <part name="epr-10959.ic88" crc="4deda48f" />
+    <part name="tokisensa/ic4" crc="9013b85c" />
+    <part name="tokisensa/ic5" crc="e4755cc6" />
+    <part name="tokisensa/ic6" crc="5bbfbdcc" />
+    <part name="pr-5317.ic28" crc="648350b8" />
+    <part name="tokisensa/ic20" crc="8eee0f72" />
+    <part name="tokisensa/ic14" crc="3e7babd7" />
+    <part name="tokisensa/ic8" crc="371c44a6" />
+    <part repeat="0x1c00">00</part>
+    <part name="317-0040.key" crc="e2b67fd6" />
+  </rom>
+  </misterromdescription>

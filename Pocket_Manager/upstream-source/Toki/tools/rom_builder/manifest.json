@@ -1,0 +1,30 @@
+{
+  "game": "Toki / JuJu Densetsu",
+  "publisher": "TAD Corporation, 1989",
+  "core_version": "P024 / 0.24.4",
+  "mame_version": "CRC-matched",
+  "asset_directory": "Assets/toki/common",
+  "variants": [
+    {
+      "title": "Toki (World)",
+      "output": "Toki (World).rom",
+      "archives": [
+        "toki.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"toki.zip\" type=\"merged\" md5=\"none\">\n  <interleave output=\"16\">\n   <part name=\"6e.m10\" crc=\"94015d91\" map=\"01\" />\n   <part name=\"4e.k10\" crc=\"531bd3ef\" map=\"10\" />\n  </interleave>\n  <interleave output=\"16\">\n   <part name=\"5.m12\" crc=\"d6a82808\" map=\"01\" />\n   <part name=\"3.k12\" crc=\"a01a5b10\" map=\"10\" />\n  </interleave>\n  <part name=\"9.m1\" crc=\"ae7a6b8b\" />\n  <part repeat=\"0x10000\">00</part>\n  <part name=\"toki_bk1.cd8\" crc=\"fdaa5f4b\" />\n  <part name=\"toki_bk2.ef8\" crc=\"d86ac664\" />\n  <part name=\"toki_obj1.c20\" crc=\"a27a80ba\" />\n  <part name=\"toki_obj2.c22\" crc=\"fa687718\" />\n  <part name=\"1.c5\" crc=\"8aa964a2\" />\n  <part name=\"2.c3\" crc=\"86e87e48\" />\n  <part name=\"8.m3\" crc=\"6c87c4c5\" />\n  <part repeat=\"0xe000\">FF</part>\n  <part name=\"7.m7\" crc=\"a67969c4\" />\n  <part name=\"prom26.b6\" crc=\"ea6312c6\" />\n  <part name=\"prom27.j3\" crc=\"e616ae85\" />\n </rom>\n",
+      "size": 2949632,
+      "sha256": "b94e28267cb53b59bb54fdfff9d68af994cf456929371a4231230bc220e8243d"
+    },
+    {
+      "title": "JuJu Densetsu (Japan)",
+      "output": "JuJu Densetsu (Japan).rom",
+      "archives": [
+        "juju.zip",
+        "toki.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"juju.zip|toki.zip\" type=\"merged\" md5=\"none\">\n  <interleave output=\"16\">\n   <part name=\"6.m10\" crc=\"03d726b1\" map=\"01\" />\n   <part name=\"4.k10\" crc=\"54a45e12\" map=\"10\" />\n  </interleave>\n  <interleave output=\"16\">\n   <part name=\"5.m12\" crc=\"d6a82808\" map=\"01\" />\n   <part name=\"3.k12\" crc=\"a01a5b10\" map=\"10\" />\n  </interleave>\n  <part name=\"9.m1\" crc=\"ae7a6b8b\" />\n  <part repeat=\"0x10000\">00</part>\n  <part name=\"toki_bk1.cd8\" crc=\"fdaa5f4b\" />\n  <part name=\"toki_bk2.ef8\" crc=\"d86ac664\" />\n  <part name=\"toki_obj1.c20\" crc=\"a27a80ba\" />\n  <part name=\"toki_obj2.c22\" crc=\"fa687718\" />\n  <part name=\"1.c5\" crc=\"8aa964a2\" />\n  <part name=\"2.c3\" crc=\"86e87e48\" />\n  <part name=\"8.m3\" crc=\"6c87c4c5\" />\n  <part repeat=\"0xe000\">FF</part>\n  <part name=\"7.m7\" crc=\"a67969c4\" />\n  <part name=\"prom26.b6\" crc=\"ea6312c6\" />\n  <part name=\"prom27.j3\" crc=\"e616ae85\" />\n </rom>\n",
+      "size": 2949632,
+      "sha256": "853a7c5c963f7048be8abe26de9000646caeaf9ac1a6e7e5ae68c8867a48dc9a"
+    }
+  ]
+}

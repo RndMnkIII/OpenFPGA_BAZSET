@@ -1,0 +1,4 @@
+BAZSET Bonk's Adventure (Kaneko, 1994) - Analogue Pocket B01 (1.0.0), P001
+FPGA implementation GPL-3.0-or-later where applicable; original third-party notices and licenses remain applicable.
+Toybox behavior and fixed simulation response constants are derived from the official BSD-3-Clause MAME 0.289 source src/mame/kaneko/kaneko_toybox.cpp, Git blob 396d5068c9ab5fdf4db7d5bbd42e50645d8a560f. Copyright David Haywood, Luca Elia, Sebastien Volpe; see MAME-BSD-3-Clause.txt. The two descriptor tables are 64 source offsets and 64 byte counts (layout metadata only). No original program, graphics, sound, or MCU ROM dump is distributed. Original ROM data is provided at runtime by the user.
+Original APF notices and agreements retained. FX68K copyright Jorge Cwik; JT6295 copyright Jose Tejada Gomez. Thanks to Analogue, original Kaneko core contributors and the MAME team.

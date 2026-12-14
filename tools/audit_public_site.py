@@ -33,7 +33,7 @@ def target(src,url):
  if u.scheme or u.netloc:return None
  return posixpath.normpath(posixpath.join(posixpath.dirname(src),unquote(u.path)))
 def main():
- pages=sorted(n for n in tracked if n=='README.md' or re.fullmatch(r'[^/]+/README\.md',n) or re.fullmatch(r'docs/[^/]+\.(?:md|html)',n))
+ pages=sorted(n for n in tracked if n in ('README.md','docs/pocket-manager/index.html') or re.fullmatch(r'[^/]+/README\.md',n) or re.fullmatch(r'docs/[^/]+\.(?:md|html)',n))
  errors=[];imgs=0;links=0;card_count=0
  for p in pages:
   f=ROOT/p

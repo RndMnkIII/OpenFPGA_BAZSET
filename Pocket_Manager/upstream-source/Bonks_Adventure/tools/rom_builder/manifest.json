@@ -1,0 +1,19 @@
+{
+  "game": "Bonk's Adventure",
+  "publisher": "Kaneko, 1994",
+  "core_version": "P001",
+  "mame_version": "0.289 / verified chip CRCs",
+  "asset_directory": "Assets/bonkadv/common",
+  "variants": [
+    {
+      "title": "Bonk's Adventure (World)",
+      "output": "bonkadv.rom",
+      "archives": [
+        "bonkadv.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"bonkadv.zip\" md5=\"none\">\n    \n    <interleave output=\"16\">\n      <part name=\"prg.8\" crc=\"af2e60f8\" map=\"01\" />\n      <part name=\"prg.7\" crc=\"a1cc6a78\" map=\"10\" />\n    </interleave>\n    \n    <part name=\"pc400104.51\" crc=\"3b176f84\" />\n    <part repeat=\"1048576\">00</part>\n    \n    <part name=\"pc500105.55\" crc=\"bebb3edc\" />\n    <part repeat=\"1048576\">00</part>\n    \n    <part name=\"pc100101.37\" crc=\"c96e7c10\" />\n    <part name=\"pc200102.40\" crc=\"c2b7a26a\" />\n    <part name=\"pc300103.38\" crc=\"51ee162c\" />\n    <interleave output=\"16\">\n      <part name=\"pc600106.42\" crc=\"25877026\" map=\"01\" />\n      <part name=\"pc700107.43\" crc=\"bfe21c44\" map=\"10\" />\n    </interleave>\n    \n    <part name=\"pc604109.101\" crc=\"76025530\" />\n    <part name=\"pc601106.99\" crc=\"a893651c\" />\n    <part name=\"pc602107.100\" crc=\"0fbb23aa\" />\n    <part name=\"pc603108.102\" crc=\"58458985\" />\n    \n    <part name=\"mcu.124\" crc=\"9d4e2724\" />\n  </rom>\n",
+      "size": 14811136,
+      "sha256": "bf72c67db17b890a0443d2ef538c02ca446b42c408abd5133de1b7bb58b40048"
+    }
+  ]
+}

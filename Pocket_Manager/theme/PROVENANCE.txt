@@ -1,0 +1,2 @@
+Source: BAZSET OpenFPGA Collection website, https://bazset.github.io/OpenFPGA_BAZSET/.
+Logo, original site sunset vector, website marquee artwork and text are reused as the project owner requested. Fonts are supplied with their existing SIL Open Font License texts in fonts/. Hardware/core and arcade artwork attribution remains as documented on the website.

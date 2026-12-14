@@ -1,0 +1,19 @@
+{
+  "game": "Mr. Do!",
+  "publisher": "Universal, 1982",
+  "core_version": "1.0.0 / B01",
+  "mame_version": "0.289",
+  "asset_directory": "Assets/mrdo/common",
+  "variants": [
+    {
+      "title": "Mr. Do!",
+      "output": "mrdo.rom",
+      "archives": [
+        "mrdo.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"mrdo.zip\" md5=\"none\">\n        <part crc=\"03dcfba2\" name=\"a4-01.bin\" />\n        <part crc=\"0ecdd39c\" name=\"c4-02.bin\" />\n        <part crc=\"358f5dc2\" name=\"e4-03.bin\" />\n        <part crc=\"f4190cfc\" name=\"f4-04.bin\" />\n        <part crc=\"aa80c5b6\" name=\"s8-09.bin\" />\n        <part crc=\"d20ec85b\" name=\"u8-10.bin\" />\n        <part crc=\"dbdc9ffa\" name=\"r8-08.bin\" />\n        <part crc=\"4b9973db\" name=\"n8-07.bin\" />\n        <part crc=\"e1218cc5\" name=\"h5-05.bin\" />\n        <part crc=\"b1f68b04\" name=\"k5-06.bin\" />\n        <part crc=\"238a65d7\" name=\"u02--2.bin\" />\n        <part crc=\"ae263dc0\" name=\"t02--3.bin\" />\n        <part crc=\"16ee4ca2\" name=\"f10--1.bin\" />\n        <part crc=\"ff7fe284\" name=\"j10--4.bin\" />\n        <part crc=\"badf5876\" name=\"j2-u001.bin\" />\n  \t</rom>\n\t",
+      "size": 57751,
+      "sha256": "3f292322606dfb9807ad264c62a03b23e09c9b1b03970afca81d4395c336f60e"
+    }
+  ]
+}

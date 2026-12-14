@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription><name>Star Jacker (Sega)</name><setname>starjack</setname><switches default="FF,FE" /><rom index="1">
+		<part>06</part>
+	</rom>
+	<rom index="0" zip="starjack.zip" type="merged" md5="None">
+		
+		<part name="epr-5332.3" crc="7a72ab3d" />
+		<part repeat="0x6000">00</part>
+
+		
+		<part name="epr-5320b.129" crc="7ab72ecd" />
+		<part name="epr-5321a.130" crc="38b99050" />
+		<part name="epr-5322a.131" crc="103a595b" />
+		<part name="epr-5323.132" crc="46af0d58" />
+		<part name="epr-5324.133" crc="1e89efe2" />
+		<part name="epr-5325.134" crc="d6e379a1" />
+		<part name="epr-5324.133" crc="1e89efe2" />
+		<part name="epr-5325.134" crc="d6e379a1" />
+		<part name="epr-5324.133" crc="1e89efe2" />
+		<part name="epr-5325.134" crc="d6e379a1" />
+		<part name="epr-5324.133" crc="1e89efe2" />
+		<part name="epr-5325.134" crc="d6e379a1" />
+
+		
+		<part name="epr-5318.86" crc="6f2e1fd3" />
+		<part name="epr-5319.93" crc="ebee4999" />
+		<part name="epr-5318.86" crc="6f2e1fd3" />
+		<part name="epr-5319.93" crc="ebee4999" />
+		<part name="epr-5318.86" crc="6f2e1fd3" />
+		<part name="epr-5319.93" crc="ebee4999" />
+		<part name="epr-5318.86" crc="6f2e1fd3" />
+		<part name="epr-5319.93" crc="ebee4999" />
+
+		
+		<part name="epr-5331.82" crc="251d898f" />
+		<part name="epr-5330.65" crc="eb048745" />
+		<part name="epr-5331.82" crc="251d898f" />
+		<part name="epr-5330.65" crc="eb048745" />
+		<part name="epr-5329.81" crc="3e8bcaed" />
+		<part name="epr-5328.64" crc="9ed7849f" />
+		<part name="epr-5329.81" crc="3e8bcaed" />
+		<part name="epr-5328.64" crc="9ed7849f" />
+		<part name="epr-5327.80" crc="79e92cb1" />
+		<part name="epr-5326.63" crc="ba7e2b47" />
+		<part name="epr-5327.80" crc="79e92cb1" />
+		<part name="epr-5326.63" crc="ba7e2b47" />
+
+		
+		<part crc="648350b8" name="pr-5317.106" />
+
+		
+		<part repeat="0x300">00</part>
+
+		
+		<part repeat="0x100">00</part>
+	</rom>
+	</misterromdescription>

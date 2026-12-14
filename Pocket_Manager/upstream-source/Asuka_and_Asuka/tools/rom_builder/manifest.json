@@ -1,0 +1,60 @@
+{
+  "game": "Asuka Shoot 'em Up Collection",
+  "publisher": "Taito / Visco, 1988-1993",
+  "core_version": "1.0.3 (P011)",
+  "mame_version": "0.289",
+  "asset_directory": "Assets/asuka/common",
+  "variants": [
+    {
+      "title": "Asuka & Asuka (World)",
+      "output": "Asuka & Asuka (World).rom",
+      "archives": [
+        "asuka.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"asuka.zip\" type=\"merged\" md5=\"none\">\n        \n        <interleave output=\"16\">\n            <part name=\"b68-13.ic23\" crc=\"855efb3e\" map=\"01\" />\n            <part name=\"b68-12.ic8\" crc=\"271eeee9\" map=\"10\" />\n        </interleave>\n        \n        <part repeat=\"0x40000\">00</part>\n        \n        <part name=\"b68-03.ic30\" crc=\"d3a59b10\" />\n        \n        <part name=\"b68-11.ic27\" crc=\"c378b508\" />\n        \n        <part name=\"b68-01.ic3\" crc=\"89f32c94\" />\n        \n        <part name=\"b68-02.ic6\" crc=\"f5018cd3\" />\n        <interleave output=\"16\">\n            <part name=\"b68-06.ic4\" crc=\"f517e64d\" map=\"01\" />\n            <part name=\"b68-07.ic5\" crc=\"c113acc8\" map=\"10\" />\n        </interleave>\n        \n        <part name=\"b68-10.ic24\" crc=\"387aaf40\" />\n    </rom>\n\n    \n    ",
+      "size": 2359296,
+      "sha256": "d2e666d4ac336bd3ec9f4a14917f43f411e9e1b33667fdf5827ac100b58afdd6"
+    },
+    {
+      "title": "Earth Joker",
+      "output": "Earth Joker.rom",
+      "archives": [
+        "earthjkr.zip"
+      ],
+      "recipe": "<rom><interleave output=\"16\"><part map=\"01\" crc=\"bdd86fc2\" name=\"ej_3b.ic23\" /><part map=\"10\" crc=\"9c8050c6\" name=\"ej_3a.ic8\" /></interleave><part repeat=\"0x40000\">00</part><part crc=\"49d1f77f\" name=\"ej_30e.ic30\" /><part crc=\"42ba2566\" name=\"ej_2.ic27\" /><part crc=\"ac675297\" name=\"ej_chr.ic3\" /><part crc=\"5f21ac47\" name=\"ej_obj.ic6\" /><interleave output=\"16\"><part map=\"01\" crc=\"b612086f\" name=\"ej_0.ic4\" /><part map=\"10\" crc=\"cb4891db\" name=\"ej_1.ic5\" /></interleave><part repeat=\"0x10000\">ff</part></rom>",
+      "size": 2359296,
+      "sha256": "a7a4778c45c9e0f23446fb4f1c23ca5adbb41ffe97efbb1e2973afffbf45bae4"
+    },
+    {
+      "title": "Galmedes",
+      "output": "Galmedes.rom",
+      "archives": [
+        "galmedes.zip"
+      ],
+      "recipe": "<rom><interleave output=\"16\"><part map=\"01\" crc=\"32a70753\" name=\"gm-prg1.bin\" /><part map=\"10\" crc=\"fae546a4\" name=\"gm-prg0.bin\" /></interleave><part repeat=\"0x40000\">00</part><part crc=\"4da2a407\" name=\"gm-30.rom\" /><part crc=\"d6f56c21\" name=\"gm-snd.bin\" /><part crc=\"3bab0581\" name=\"gm-scn.bin\" /><part crc=\"7a4a1315\" name=\"gm-obj.bin\" /><part repeat=\"0x20000\">00</part><part repeat=\"0x10000\">ff</part></rom>",
+      "size": 2359296,
+      "sha256": "bf9576e1608a7fed1c25205ea85c5732ee392ee70137f0a511475227a7fceca5"
+    },
+    {
+      "title": "Asuka & Asuka (Japan)",
+      "output": "Asuka & Asuka (Japan).rom",
+      "archives": [
+        "asukaj.zip",
+        "asuka.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"asuka.zip\" type=\"merged\" md5=\"none\">\n        \n        <interleave output=\"16\">\n            <part name=\"asukaj/b68-09-1.ic23\" crc=\"d61be555\" map=\"01\" />\n            <part name=\"asukaj/b68-08-1.ic8\" crc=\"e916f17b\" map=\"10\" />\n        </interleave>\n        \n        <part repeat=\"0x40000\">00</part>\n        \n        <part name=\"b68-03.ic30\" crc=\"d3a59b10\" />\n        \n        <part name=\"b68-11.ic27\" crc=\"c378b508\" />\n        \n        <part name=\"b68-01.ic3\" crc=\"89f32c94\" />\n        \n        <part name=\"b68-02.ic6\" crc=\"f5018cd3\" />\n        <interleave output=\"16\">\n            <part name=\"b68-06.ic4\" crc=\"f517e64d\" map=\"01\" />\n            <part name=\"b68-07.ic5\" crc=\"c113acc8\" map=\"10\" />\n        </interleave>\n        \n        <part name=\"b68-10.ic24\" crc=\"387aaf40\" />\n    </rom>",
+      "size": 2359296,
+      "sha256": "aaacd6186c3c1f16a7c99c981b706e2a3c7995bc1a5d4d1339791de4776410ae"
+    },
+    {
+      "title": "Maze of Flott (Japan)",
+      "output": "Maze of Flott.rom",
+      "archives": [
+        "mofflott.zip"
+      ],
+      "recipe": "<rom><interleave output=\"16\"><part name=\"c17-09.bin\" crc=\"05ee110f\" map=\"01\"/><part name=\"c17-08.bin\" crc=\"d0aacffd\" map=\"10\"/></interleave><part repeat=\"0x40000\">00</part><part name=\"c17-03.bin\" crc=\"27047fc3\"/><part name=\"c17-07.bin\" crc=\"cdb7bc2c\"/><part name=\"c17-01.bin\" crc=\"e9466d42\"/><part name=\"c17-02.bin\" crc=\"8860a8db\"/><interleave output=\"16\"><part name=\"c17-04.bin\" crc=\"f4250410\" map=\"01\"/><part name=\"c17-05.bin\" crc=\"57ac4741\" map=\"10\"/></interleave><part name=\"c17-06.bin\" crc=\"5c332125\"/></rom>",
+      "size": 2359296,
+      "sha256": "0a8f1438c8aa12959652895e0052d6dfbdeeac60756134f60a87d4c7f7803a2f"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription><name>Wonder Boy: Monster Land (English (B22 source-only candidate)</name><setname>wbmlvc</setname><switches default="ff,fe" /><rom index="1">
+    <part>
+    01 00 00 A2
+  </part>
+  </rom>
+  <rom index="0" md5="none" zip="wbmlvc.zip|wbml.zip">
+    
+    <part name="epr-11037.126" crc="7a4ee585" />
+    <part name="vc.ic90" crc="093c4852" offset="0x8000" length="0x8000" />
+    <part name="vc.ic91" crc="7e973ece" length="0x8000" />
+    <part name="vc.ic92" crc="32661e7e" />
+    <part name="epr-11028.87" crc="af0b3972" />
+    <part name="epr-11027.86" crc="277d8f1d" />
+    <part name="epr-11030.89" crc="f05ffc76" />
+    <part name="epr-11029.88" crc="cedc9c61" />
+    <part name="vc.ic4" crc="820bee59" />
+    <part name="vc.ic5" crc="a9a1447e" />
+    <part name="vc.ic6" crc="359026a0" />
+    <part name="pr5317.37" crc="648350b8" />
+    <part name="pr11026.20" crc="27057298" />
+    <part name="pr11025.14" crc="41e4d86b" />
+    <part name="pr11024.8" crc="08d71954" />
+    <part repeat="0x7c00">00</part>
+    <part name="vc.ic90" crc="093c4852" length="0x8000" />
+  </rom>
+  </misterromdescription>
