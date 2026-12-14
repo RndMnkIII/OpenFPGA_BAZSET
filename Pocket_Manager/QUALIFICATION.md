@@ -24,3 +24,8 @@ Verified on temporary copies of the SD layout, not on the physical Pocket:
 
 ## v0.3.4 cleanup qualification
 Actual v0.3.3 worker installed v0.3.4 in its exact original fixture folder, restarted the actual Windows UI, confirmed version 0.3.4.0, and the temporary staging directory was fully removed. Cleanup now runs from outside the staging directory and the restarted build schedules an independent cleanup after startup acknowledgement.
+
+## v0.3.5 community assets qualification
+- Real community package instance plan: Combatribes declares Assets/combatribes/common/combatribes.rom. Both Pupdate-compatible source indexes returned an exact matching filename (Internet Archive 4,151 index records, RetroDriven 4,977); commercial game payload was not fetched for qualification.
+- Local offline synthetic fixture: exact MD5/size matched one file, mismatched file rejected; license and save slots omitted from the plan; no network required.
+- Online Internet Archive end-to-end test used a non-game public-domain LibriVox publication (190,646 bytes); downloaded exact indexed filename into disposable APF fixture and verified index digest and declared MD5/size. No game ROMs uploaded, packaged, or used as test download.
