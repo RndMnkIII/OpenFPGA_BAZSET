@@ -29,3 +29,11 @@ Actual v0.3.3 worker installed v0.3.4 in its exact original fixture folder, rest
 - Real community package instance plan: Combatribes declares Assets/combatribes/common/combatribes.rom. Both Pupdate-compatible source indexes returned an exact matching filename (Internet Archive 4,151 index records, RetroDriven 4,977); commercial game payload was not fetched for qualification.
 - Local offline synthetic fixture: exact MD5/size matched one file, mismatched file rejected; license and save slots omitted from the plan; no network required.
 - Online Internet Archive end-to-end test used a non-game public-domain LibriVox publication (190,646 bytes); downloaded exact indexed filename into disposable APF fixture and verified index digest and declared MD5/size. No game ROMs uploaded, packaged, or used as test download.
+
+## v0.3.6 community presentation and install qualification
+- 351 friendly platform names, 839 indexed native marquee variants across 362 platform IDs, metadata only. Exact source commits and Git blob SHA-1 hashes in theme/community-platform-art.json; no art binaries redistributed.
+- Real original developer releases installed successfully into eight isolated SD-layout folders: jotego.jtbubl e379464, atrac17.combatribes 1.0.2, Spiritualized.GB 1.3.0, Spiritualized.GBC 1.3.0, Spiritualized.GBA 1.2.0, agg23.NES 1.0.1, Mazamars312.NeoGeo 0.8.1, GuardianSoul.PlayStation 0.6.3. APF files structurally validated and destination bytes verified. No physical console gameplay claims.
+- Bubble Bobble name repaired from jtbubl while preserving original platform ID and metadata fields; three artist-sourced native marquees downloaded and verified (two Dyreschlock, one Shissa43), decoded at 521x165, selected and copied. Reinstall preserved the custom title and artwork byte-for-byte. No license bypass: restricted jtsuratk is developer page only.
+- Verified FAT-compatible same-directory rename replacement with scratch files, no abandoned temporary sibling; actual physical SD card disconnected during qualification.
+- Library UI search finds Bubble Bobble by readable name; modal mouse-wheel guard regression and absence of card tooltip passed. Main UI captured at compact, standard and 1917px wide; no repeated hero or stats.
+- Install logs and copyable failure report added. No game ROM payloads downloaded or redistributed in these tests.
