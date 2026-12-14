@@ -8,7 +8,7 @@
 
 # Asuka Shoot 'em Up Collection
 
-**TAITO · 1988/1989 · ANALOGUE POCKET**
+**TAITO / VISCO · 1988–1993 · ANALOGUE POCKET**
 
 ![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-RELEASED-22863a?style=for-the-badge)
 
@@ -16,14 +16,28 @@
 
 [Download Asuka Shoot 'em Up Collection 1.0.2](Asuka_Pocket.zip) | [Windows ROM Builder](BAZSET_Asuka_ROM_Builder.exe) | [All BAZSET Cores](../)
 
-[Controls](#play-controls) &nbsp; · &nbsp; [Setup](#pocket-setup) &nbsp; · &nbsp; [Playing tips](#play-tips) &nbsp; · &nbsp; [Hardware](#arcade-board) &nbsp; · &nbsp; [Gallery](#arcade-gallery)
+[Supported games](#supported-games) &nbsp; · &nbsp; [Controls](#play-controls) &nbsp; · &nbsp; [Setup](#pocket-setup) &nbsp; · &nbsp; [Playing tips](#play-tips) &nbsp; · &nbsp; [Hardware](#arcade-board) &nbsp; · &nbsp; [Gallery](#arcade-gallery)
 
 </div>
 
 ---
 
-## December 13, 2026 – compatibility expansion
-**Asuka Shoot 'em Up Collection** replaces the single-title release in place. Three tested titles: Asuka & Asuka (asuka.zip), Earth Joker (earthjkr.zip) and Galmedes (galmedes.zip). Select in the included graphical builder and then select the built ROM in the existing core. Maze of Flott is separate. No ROMs included; no FPGA rebuild.
+## Supported games
+
+Three arcade shooters, four selectable ROM sets, one FPGA core. All three titles were tested on Analogue Pocket by BAZSET; version 1.0.2 also adds the Japanese Asuka & Asuka set.
+
+| Arcade game | Year | Manufacturer | MAME 0.289 input | Pocket ROM output |
+| --- | ---: | --- | --- | --- |
+| Asuka & Asuka (World) | 1988 | Taito | `asuka.zip` | `Asuka & Asuka (World).rom` |
+| Asuka & Asuka (Japan, rev 1) | 1988 | Taito | `asukaj.zip` (and `asuka.zip` for split sets) | `Asuka & Asuka (Japan).rom` |
+| U.N. Defense Force: Earth Joker | 1993 | Visco | `earthjkr.zip` | `Earth Joker.rom` |
+| Galmedes | 1992 | Visco | `galmedes.zip` | `Galmedes.rom` |
+
+All three shooters use the vertical orientation. Select your game in the included Windows ROM builder, then launch the resulting ROM from the same Pocket core. Maze of Flott is a separate game/core and is not part of this collection.
+
+**Updating from the original Asuka & Asuka release?** Extract the new ZIP over the old files. The core ID `bazset.Asuka`, platform ID `asuka` and download URL are unchanged, so you will not have two entries in your Pocket menu. No new FPGA build or game ROMs are included.
+
+*Arcade years, manufacturers and set identification: [MAME 0.289 — Taito Asuka hardware](https://github.com/mamedev/mame/blob/mame0289/src/mame/taito/asuka.cpp).*
 
 ## Game information
 
@@ -39,19 +53,19 @@ Try a bomb-free opening wave. Pick a gap between the first shots and make the sm
 
 ## Welcome to Asuka Shoot ’em Up Collection!
 
-Pilot a time-travelling fighter through historic battlefields in Taito's vertical shooter. Fight enemy aircraft and unusual bosses as you travel across different periods of Earth's history.
+A collection of three vertical arcade shoot ’em ups built around the same Taito hardware family. Take a time-travelling fighter through historic battlefields in **Asuka & Asuka**, or switch to Visco's **Earth Joker** and **Galmedes** without installing another FPGA core.
 
 | Pocket guide | Vertical shooter · 1.0.2 (P011) |
 | :--- | :--- |
 | Original display | Vertical |
 | Multiplayer | Owner-tested. Multiplayer not independently verified |
-| ROM input | asuka.zip, earthjkr.zip, galmedes.zip |
+| ROM input | `asuka.zip`, `asukaj.zip`, `earthjkr.zip`, `galmedes.zip` |
 
 [Compatibility dashboard](../docs/COMPATIBILITY.md) · [What’s new](../docs/WHATS_NEW.md) · [Report a core issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
 <a name="arcade-gallery"></a>
 
-## Original arcade artwork & screenshots
+## Asuka & Asuka — original arcade artwork & screenshots
 
 <details>
 <summary>View the original arcade artwork</summary>
@@ -71,7 +85,7 @@ Pilot a time-travelling fighter through historic battlefields in Taito's vertica
 
 <a name="guide-history"></a>
 
-## Did you know?
+## Did you know? — Asuka & Asuka
 
 - MAME's original board record is dated 1988; Japanese trade magazine Game Machine announced a February 20, 1989 release.
 - The four-round adventure includes ancient Egypt and World War II.
@@ -121,12 +135,12 @@ Vertical display; owner-tested on Pocket. Multiplayer and Dock have not been ind
 
 ## Release 1.0.2 (P011)
 
-The first public release uses the exact P011 bitstream confirmed working on Analogue Pocket by BAZSET. The source snapshot and builder are included in this repository.
+The collection uses the exact P011 bitstream confirmed working on Analogue Pocket by BAZSET. The source snapshot and updated multi-game builder are included in this repository.
 
 | | Details |
 | --- | --- |
-| Original manufacturer | Taito |
-| Arcade era | 1988/1989 |
+| Original manufacturers | Taito and Visco |
+| Arcade era | 1988–1993 |
 | Genre | Vertical scrolling shooter |
 | Target platform | Analogue Pocket |
 | Status | **Released** |
@@ -141,8 +155,8 @@ P011 corrects SDRAM read capture timing and sprite-cache write-data capture. Ear
 ## Installation
 
 1. Download [Asuka_Pocket.zip](Asuka_Pocket.zip) and extract Cores, Platforms and Assets to the root of your Pocket SD card.
-2. Run the [updated Windows ROM Builder](BAZSET_Asuka_ROM_Builder.exe). Select Asuka & Asuka (World), Earth Joker or Galmedes; browse to your own matching MAME 0.289 archive/folder and Pocket SD root (or a staging folder), then click Build.
-3. The builder verifies every chip CRC, exact size (2,359,296 bytes) and SHA-256. It creates `Assets/asuka/common/Asuka & Asuka (World).rom`, `Earth Joker.rom` or `Galmedes.rom` in the same folder. No numeric filename prefixes.
+2. Run the [updated Windows ROM Builder](BAZSET_Asuka_ROM_Builder.exe). Select any of the four ROM sets in the supported-games table; browse to your own matching MAME 0.289 archive/folder and Pocket SD root (or a staging folder), then click Build.
+3. The builder verifies every chip CRC, exact size (2,359,296 bytes) and SHA-256. It creates the selected game’s readable ROM filename in `Assets/asuka/common/`, as shown in the supported-games table. No numeric filename prefixes.
 4. Launch the existing Arcade / Asuka Shooters core and select the generated ROM. Existing bazset.Asuka installations update in place; Maze of Flott is not part of this collection.
 
 No game ROMs are distributed. The builder's P009 label identifies the unchanged ROM assembly baseline used by P011. See [build instructions](BUILD.md), [release verification](RELEASE_SHA256.json), and [source notices](NOTICE.txt).
@@ -151,7 +165,7 @@ No game ROMs are distributed. The builder's P009 label identifies the unchanged 
 
 ## Credits and references
 
-Original arcade title: Taito. [Arcade hardware reference](https://www.arcade-museum.com/tech-center/machine/asuka) · [Game Machine trade coverage](https://onitama.tv/gamemachine/pdf/19890201p.pdf#page=10) · [Original arcade imagery](https://gamesdb.launchbox-app.com/games/images/11637-asuka-asuka). Upstream FPGA contributor credits and licenses are preserved in the source snapshot; see [NOTICE.txt](NOTICE.txt).
+Original arcade games: Taito (Asuka & Asuka) and Visco (Earth Joker, Galmedes). [Arcade hardware reference](https://www.arcade-museum.com/tech-center/machine/asuka) · [Game Machine trade coverage](https://onitama.tv/gamemachine/pdf/19890201p.pdf#page=10) · [Original arcade imagery](https://gamesdb.launchbox-app.com/games/images/11637-asuka-asuka). Upstream FPGA contributor credits and licenses are preserved in the source snapshot; see [NOTICE.txt](NOTICE.txt).
 
 <div align="center">
 
@@ -170,12 +184,3 @@ Follow my arcade builds on [Patreon](https://www.patreon.com/c/bazset) for Quips
 **Happy Gaming!**
 
 </div>
-
-### Existing installations
-
-Extract the updated ZIP over your existing SD card. Core ID `bazset.Asuka`, platform `asuka`, and ZIP URL are unchanged. Choose the desired ROM in the updated builder. No second core is created.
-
-
-## Compatibility update
-
-Compatibility update 1.0.2: Asuka & Asuka (Japan). Existing FPGA bitstream unchanged. New ROMs are produced by the included Windows builder from your own MAME archives. No game ROMs included. The builder now uses readable game-title filenames; rebuild existing ROMs if desired.
