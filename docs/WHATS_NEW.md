@@ -3,6 +3,10 @@
 
 # What's new
 
+## December 14, 2026 - Pocket Manager v0.3.10
+
+- [Pocket Manager](pocket-manager/) prepares the documented Pocket SD layout on a blank FAT32/exFAT card; compatible cards are automatically prepared during installs and profile restores. No formatting, erasure or firmware writes.
+
 ## December 14, 2026 - Pocket Manager v0.3.9
 
 - [Pocket Manager](pocket-manager/) now defaults to a complete private SD card profile: exact files, cores and exclusions, custom marquees, settings and saves. Restore a blank card offline from the verified local backup; matching partial restores can resume. Smaller download profiles remain supported.

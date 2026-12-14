@@ -92,7 +92,7 @@ public sealed class CardClone {
  public void Verify(CancellationToken token,Action<long,long,string> progress){using(var z=ZipFile.OpenRead(FilePath)){var m=Revalidate(z,Path.GetTempPath());long done=0;var sw=System.Diagnostics.Stopwatch.StartNew();foreach(var f in m.files){token.ThrowIfCancellationRequested();using(var e=z.GetEntry(Prefix+f.path).Open()){if(CopyHash(e,null,f.size,token,n=>{done+=n;if(sw.ElapsedMilliseconds>=120){progress(done,m.bytes,"Verifying backup: "+f.path);sw.Restart();}})!=f.sha256)throw new Exception("Archive checksum mismatch: "+f.path);}}}}
  public string Restore(string sd,CancellationToken token,Action<long,long,string> progress,Action<string> log,bool sandbox=false){
   LibraryService.ValidateSD(sd,sandbox);sd=Path.GetFullPath(sd);if(Under(FilePath,sd))throw new Exception("The profile must be stored outside the destination card.");
-  using(var z=ZipFile.OpenRead(FilePath)){var m=Revalidate(z,sd);var existing=Scan(sd,token);var map=m.files.ToDictionary(x=>x.path,Ignore);var dirSet=new HashSet<string>(m.directories,Ignore);var completed=new HashSet<string>(Ignore);long done=0;
+  using(var z=ZipFile.OpenRead(FilePath)){var m=Revalidate(z,sd);var existing=Scan(sd,token);var map=m.files.ToDictionary(x=>x.path,Ignore);var dirSet=new HashSet<string>(m.directories,Ignore);foreach(string d in PocketCardSetup.RequiredFolders){if(map.ContainsKey(d))throw new Exception("Saved file blocks required Pocket directory: "+d);dirSet.Add(d);}var completed=new HashSet<string>(Ignore);long done=0;
    // Blank card or safe resume: stop before writing anything if unrelated or different files exist.
    foreach(var d in existing.Dirs)if(!dirSet.Contains(d))throw new Exception("Destination is not blank or a matching partial restore: "+d+". Use a blank card; nothing was deleted.");
    foreach(var f in existing.FileList){token.ThrowIfCancellationRequested();CloneFile expected;if(!map.TryGetValue(f.path,out expected)||expected.size!=f.size)throw new Exception("Destination has a different file: "+f.path+". Use a blank card; nothing was deleted.");using(var input=File.OpenRead(Safe(sd,f.path))){if(CopyHash(input,null,f.size,token,null)!=expected.sha256)throw new Exception("Destination file differs: "+f.path+". Nothing was overwritten.");}completed.Add(f.path);done+=f.size;}
@@ -100,6 +100,7 @@ public sealed class CardClone {
    if(!sandbox&&String.Equals(new DriveInfo(Path.GetPathRoot(sd)).DriveFormat,"FAT32",StringComparison.OrdinalIgnoreCase)&&m.files.Any(f=>f.size>UInt32.MaxValue))throw new Exception("This profile contains a file too large for FAT32. Use exFAT.");
    // Validate payloads before any destination write, even when a damaged ZIP has a valid manifest.
    Verify(token,progress);token.ThrowIfCancellationRequested();
+   PocketCardSetup.Prepare(sd,log,sandbox,token);
    foreach(string d in m.directories){token.ThrowIfCancellationRequested();Directory.CreateDirectory(Safe(sd,d));}
    int restored=0;var sw=System.Diagnostics.Stopwatch.StartNew();
    foreach(var f in m.files){token.ThrowIfCancellationRequested();if(completed.Contains(f.path))continue;string target=Safe(sd,f.path);Directory.CreateDirectory(Path.GetDirectoryName(target));string temp=Path.Combine(Path.GetDirectoryName(target),".bpm-"+Guid.NewGuid().ToString("N")+".partial");
