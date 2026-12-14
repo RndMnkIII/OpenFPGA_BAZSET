@@ -7,3 +7,5 @@ The distributed edition is named BAZSET Pocket Manager. Its core installation an
 Maintain separate catalogue and application release feeds; every future core release must update and validate both catalogues, their supported titles, pin/checksum, artwork, local converter and first-release date. Public application releases are independently qualified and never contain private code or dependencies. Keep all saves and shared files safe during asset deletion.
 
 The public application has four pages: BAZSET Collection, Marquee Gallery, My Pocket and Settings. Do not include SD Profiles or a separate Downloads page; retain install progress and local activity logs. The owner-only edition retains its existing functionality.
+
+Both editions must list every installed core in My Pocket, independently of the installation catalogue. Preserve gallery scroll after choosing or replacing artwork, identify generic developer logos as needing art and offer only grayscale choices. Do not overwrite user-selected artwork automatically. Clearly label original title cards as distinct from historical arcade artwork.
