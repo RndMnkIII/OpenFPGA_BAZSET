@@ -3,6 +3,10 @@
 
 # What's new
 
+## December 13, 2026 - Wizard of Wor released
+
+- [Wizard of Wor](../Wizard_of_Wor/) 1.0.0 (P017): standalone Astrocade core, owner-tested with the corrected start/fire matrix. Native Windows ROM builder, supplied original Midway marquee, passing timing and ROM-free ZIP.
+
 ## December 13, 2026 - curated ROM compatibility update
 
 No new FPGA compilation. Every listed new ROM and existing builder entry has passed the Windows conversion hash check. Regional variants are intentionally limited to avoid menu clutter. Rally 1 excluded because it already has an independent Library core.

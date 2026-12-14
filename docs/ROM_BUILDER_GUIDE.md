@@ -38,6 +38,7 @@ A fresh install includes the menu picture when you copy the full `Platforms` fol
 
 | Core | File inside the ZIP | 521 × 165 preview |
 | --- | --- | --- |
+| [Wizard of Wor](../Wizard_of_Wor/) | `Platforms/_images/wizardofwor.bin` | [View](assets/marquees/wizardofwor.png) |
 | [Taito F2 Arcade Collection](../Taito_F2/) | `Platforms/_images/taitof2.bin` | [View](assets/marquees/taitof2.png) |
 | [UPL Arcade Collection](../UPL_Arcade_Collection/) | `Platforms/_images/uplarcade.bin` | [View](assets/marquees/uplarcade.png) |
 | [Diamond Run](../Diamond_Run/) | `Platforms/_images/diamrun.bin` | [View](assets/marquees/diamrun.png) |
@@ -202,3 +203,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 ## December 13 expansion
 
 Asuka Shoot ’em Up Collection uses asuka.zip, earthjkr.zip or galmedes.zip and preserves Assets/asuka/common. Dyger uses dyger.zip plus turtship.zip (substitute PROMs) and outputs Assets/dyger/common/dyger.rom.
+
+### Wizard of Wor: speech-chip archive
+
+Choose both `wow.zip` and `votrsc01.zip` (SC-01, not SC-01A) in the [Wizard of Wor native builder](../Wizard_of_Wor/BAZSET_Wizard_of_Wor_ROM_Builder.exe). It writes `Assets/wizardofwor/common/Wizard of Wor.rom` to the SD root and verifies the complete output hash. No ROMs are distributed.
