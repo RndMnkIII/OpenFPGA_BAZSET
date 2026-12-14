@@ -12,7 +12,7 @@
 
 ![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-RELEASED-238636?style=for-the-badge)
 
-![CORE](https://img.shields.io/badge/CORE-1.0.0%20(P011)-8b5cf6?style=for-the-badge)
+![CORE](https://img.shields.io/badge/CORE-1.0.1%20(P011)-8b5cf6?style=for-the-badge)
 
 [![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_Core-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Bonze_Adventure/BonzeAdventure_Pocket.zip)
 
@@ -28,7 +28,7 @@
 
 [Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#bonze_adventure) · [Compatibility](../docs/COMPATIBILITY.md)
 
-**Released · 1.0.0 (P011) · Horizontal**
+**Released · 1.0.1 (P011) · Horizontal**
 
 Owner-tested; multiplayer not independently verified.
 
@@ -40,7 +40,7 @@ Keep your first projectile upgrade for as long as possible. Find a spot where yo
 
 Guide a Buddhist monk through a supernatural landscape of ghosts, snakes and strange creatures in Taito’s atmospheric 1988 action platformer.
 
-| Pocket guide | Action platformer · 1.0.0 (P011) |
+| Pocket guide | Action platformer · 1.0.1 (P011) |
 | :--- | :--- |
 | Original display | Horizontal |
 | Multiplayer | Owner-tested. Multiplayer not independently verified |
@@ -105,7 +105,7 @@ Motorola 68000, Zilog Z80 and Yamaha YM2610 audio.
 | Year | 1988 |
 | Genre | Action platformer |
 | Display | Horizontal |
-| Pocket release | 1.0.0 (P011), owner-tested |
+| Pocket release | 1.0.1 (P011), owner-tested |
 
 <a name="play-controls"></a>
 
@@ -174,3 +174,8 @@ Follow my arcade builds on [Patreon](https://www.patreon.com/c/bazset) for Quips
 **Happy Gaming!**
 
 </div>
+
+
+## Compatibility update
+
+Compatibility update 1.0.1: Jigoku Meguri (Japan). Existing FPGA bitstream unchanged. New ROMs are produced by the included Windows builder from your own MAME archives. No game ROMs included. The builder now uses readable game-title filenames; rebuild existing ROMs if desired.

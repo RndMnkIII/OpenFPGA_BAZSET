@@ -264,6 +264,182 @@
       "recipe": "<rom index=\"0\" address=\"0x30000000\" zip=\"thundfox.zip\">\n\t\t<part>03 00</part>\n\t\t\n\t\t<part>00080000</part>\n\t\t<interleave output=\"16\">\n\t\t\t<part crc=\"acb07013\" name=\"c28-13-1.51\" map=\"10\" />\n\t\t\t<part crc=\"1e43d55b\" name=\"c28-16-1.40\" map=\"01\" />\n\t\t</interleave>\n\t\t<interleave output=\"16\">\n\t\t\t<part crc=\"38e038f1\" name=\"c28-08.50\" map=\"10\" />\n\t\t\t<part crc=\"24419abb\" name=\"c28-07.39\" map=\"01\" />\n\t\t</interleave>\n\t\t\n\t\t<part>02100000</part>\n\t\t<interleave output=\"16\">\n\t\t\t<part crc=\"51bdc7af\" name=\"c28-03.29\" map=\"01\" />\n\t\t\t<part crc=\"ba7ed535\" name=\"c28-04.28\" map=\"10\" />\n\t\t</interleave>\n\t\t\n\t\t<part>01080000</part>\n\t\t<part crc=\"6230a09d\" name=\"c28-02.61\" />\n\t\t\n\t\t<part>07080000</part>\n\t\t<part crc=\"44552b25\" name=\"c28-01.63\" />\n\t\t\n\t\t<part>03010000</part>\n\t\t<part crc=\"45ef3616\" name=\"c28-14.3\" />\n\t\t\n\t\t<part>04080000</part>\n\t\t<part crc=\"db6983db\" name=\"c28-06.41\" />\n\t\t\n\t\t<part>05080000</part>\n\t\t<part crc=\"d3b238fa\" name=\"c28-05.42\" />\n\t\t\n\t\t\n\t</rom>\n",
       "size": 3735582,
       "sha256": "e712bb3b96a8cff5244a9b7eb1eae1ada78b70ebf7aa573382f5f87578eb54aa"
+    },
+    {
+      "title": "Cameltry (Japan)",
+      "output": "Cameltry (Japan).rom",
+      "archives": [
+        "cameltryj.zip",
+        "cameltry.zip"
+      ],
+      "recipe": "<rom index=\"0\" address=\"0x30000000\" zip=\"cameltry.zip\">\n\t\t<part>04 00</part>\n\t\t\n\t\t<part>00040000</part>\n\t\t<interleave output=\"16\">\n\t\t\t<part crc=\"2ae01120\" name=\"cameltryj/c38-09.bin\" map=\"10\" />\n\t\t\t<part crc=\"48d8ff56\" name=\"cameltryj/c38-10.bin\" map=\"01\" />\n\t\t</interleave>\n\t\t\n\t\t<part>02080000</part>\n\t\t<part crc=\"c170ff36\" name=\"c38-01.ic1\" />\n\t\t\n\t\t<part>06040000</part>\n\t\t<part crc=\"1a11714b\" name=\"c38-02.ic27\" />\n\t\t<part crc=\"1a11714b\" name=\"c38-02.ic29\" />\n\t\t\n\t\t<part>03010000</part>\n\t\t<part crc=\"7ff78873\" name=\"c38-08.ic25\" />\n\t\t\n\t\t<part>04020000</part>\n\t\t<part crc=\"59fa59a7\" name=\"c38-03.ic2\" />\n\t</rom>",
+      "size": 1245206,
+      "sha256": "eb494c59901def50e5029e10275f7a02a33f341c12372efaa7b66af93aad8415"
+    },
+    {
+      "title": "Dino Rex (Japan)",
+      "output": "Dino Rex (Japan).rom",
+      "archives": [
+        "dinorexj.zip",
+        "dinorex.zip"
+      ],
+      "recipe": "<rom index=\"0\" address=\"0x30000000\" zip=\"dinorex.zip\">\n\t\t<part>17 00</part>\n\t\t\n\t\t<part>00300000</part>\n\t\t<interleave output=\"16\">\n\t\t\t<part crc=\"e6aafdac\" name=\"d39-14.9\" map=\"10\" />\n\t\t\t<part crc=\"ae496b2f\" name=\"dinorexj/d39-13.8\" map=\"01\" />\n\t\t</interleave>\n\t\t<part crc=\"3800506d\" name=\"d39-04.6\" />\n\t\t<part crc=\"e2ec3b5d\" name=\"d39-05.7\" />\n\t\t\n\t\t<part>01100000</part>\n\t\t<part crc=\"52f62835\" name=\"d39-06.2\" />\n\t\t\n\t\t<part>02600000</part>\n\t\t<part crc=\"d10e9c7d\" name=\"d39-01.29\" />\n\t\t<part crc=\"6c304403\" name=\"d39-02.28\" />\n\t\t<part crc=\"fc9cdab4\" name=\"d39-03.27\" />\n\t\t\n\t\t<part>03010000</part>\n\t\t<part crc=\"8292c7c1\" name=\"d39-12.5\" />\n\t\t\n\t\t<part>04100000</part>\n\t\t<part crc=\"28262816\" name=\"d39-07.10\" />\n\t\t\n\t\t<part>05080000</part>\n\t\t<part crc=\"377b8b7b\" name=\"d39-08.4\" />\n\t</rom>",
+      "size": 12124186,
+      "sha256": "eb4541e2ea1d1d8af6e761eb5e7cb98f3701d6307f096aa5aadcb0064fed0d66"
+    },
+    {
+      "title": "Don Doko Don (Japan)",
+      "output": "Don Doko Don (Japan).rom",
+      "archives": [
+        "dondokodj.zip",
+        "dondokod.zip"
+      ],
+      "recipe": "<rom index=\"0\" address=\"0x30000000\" zip=\"dondokod.zip\">\n\t\t<part>01 00</part>\n\t\t\n\t\t<part>00080000</part>\n\t\t<interleave output=\"16\">\n\t\t\t<part crc=\"d0fce87a\" name=\"b95-12.bin\" map=\"10\" />\n\t\t\t<part crc=\"dad40cd3\" name=\"b95-11-1.bin\" map=\"01\" />\n\t\t</interleave>\n\t\t<interleave output=\"16\">\n\t\t\t<part crc=\"a46e1f0b\" name=\"b95-10.bin\" map=\"10\" />\n\t\t\t<part crc=\"d8c86d39\" name=\"dondokodj/b95-09.bin\" map=\"01\" />\n\t\t</interleave>\n\t\t\n\t\t<part>01080000</part>\n\t\t<part crc=\"67b4e979\" name=\"b95-02.bin\" />\n\t\t\n\t\t<part>02080000</part>\n\t\t<part crc=\"51c176ce\" name=\"b95-01.bin\" />\n\t\t\n\t\t<part>06080000</part>\n\t\t<part crc=\"543aa0d1\" name=\"b95-03.bin\" />\n\t\t\n\t\t<part>03010000</part>\n\t\t<part crc=\"b5aa49e1\" name=\"b95-08.bin\" />\n\t\t\n\t\t<part>04080000</part>\n\t\t<part crc=\"ac4c1716\" name=\"b95-04.bin\" />\n\t</rom>",
+      "size": 2687002,
+      "sha256": "f08b00a808262845f4e30a018a76a7d4d86620edbd313f57568938adcb745031"
+    },
+    {
+      "title": "Drift Out (Japan)",
+      "output": "Drift Out (Japan).rom",
+      "archives": [
+        "driftoutj.zip",
+        "driftout.zip"
+      ],
+      "recipe": "<rom index=\"0\" address=\"0x30000000\" zip=\"driftout.zip\">\n\t\t<part>1b 00</part>\n\t\t\n\t\t<part>00100000</part>\n\t\t<interleave output=\"16\">\n\t\t\t<part crc=\"f960363e\" name=\"driftoutj/do_46.rom\" map=\"10\" />\n\t\t\t<part crc=\"e3fe66b9\" name=\"driftoutj/do_45.rom\" map=\"01\" />\n\t\t</interleave>\n\t\t\n\t\t<part>02080000</part>\n\t\t<part crc=\"5491f1c4\" name=\"do_obj.rom\" />\n\t\t\n\t\t<part>06080000</part>\n\t\t<part crc=\"c4f012f7\" name=\"do_piv.rom\" />\n\t\t\n\t\t<part>03010000</part>\n\t\t<part crc=\"ffe10124\" name=\"do_50.rom\" />\n\t\t\n\t\t<part>04080000</part>\n\t\t<part crc=\"f2deb82b\" name=\"do_snd.rom\" />\n\t</rom>",
+      "size": 2686998,
+      "sha256": "4b86547d006010c34fc40ade713dcef79e8517e532ead76f0752bdd4843e766a"
+    },
+    {
+      "title": "Euro Champ '92 (Japan)",
+      "output": "Euro Champ '92 (Japan).rom",
+      "archives": [
+        "euroch92j.zip",
+        "euroch92.zip"
+      ],
+      "recipe": "<rom index=\"0\" address=\"0x30000000\" zip=\"euroch92.zip\">\n\t\t<part>0c 00</part>\n\t\t\n\t\t<part>00080000</part>\n\t\t<interleave output=\"16\">\n\t\t\t<part crc=\"98482202\" name=\"ec92_25.rom\" map=\"10\" />\n\t\t\t<part crc=\"ae5e75e9\" name=\"ec92_23.rom\" map=\"01\" />\n\t\t</interleave>\n\t\t<interleave output=\"16\">\n\t\t\t<part crc=\"b986ccb2\" name=\"ec92_26.rom\" map=\"10\" />\n\t\t\t<part crc=\"5d13f580\" name=\"euroch92j/c80-28.ic5\" map=\"01\" />\n\t\t</interleave>\n\t\t\n\t\t<part>07100000</part>\n\t\t<interleave output=\"32\">\n\t\t\t<part crc=\"5759ed37\" name=\"ec92_21.rom\" map=\"1200\" />\n\t\t\t<part crc=\"d9a0d38e\" name=\"ec92_22.rom\" map=\"0012\" />\n\t\t</interleave>\n\t\t\n\t\t<part>02200000</part>\n\t\t<part crc=\"219141a5\" name=\"ec92_19.rom\" />\n\t\t<part crc=\"060a8b61\" name=\"c80-02.10\" />\n\t\t\n\t\t<part>03010000</part>\n\t\t<part crc=\"2db48e65\" name=\"ec92_27.rom\" />\n\t\t\n\t\t<part>04100000</part>\n\t\t<part crc=\"609938d5\" name=\"c80-03.57\" />\n\t</rom>",
+      "size": 4784150,
+      "sha256": "e9e58e3ad4d7c85d98b142f0615e8807d39ad8aca2c547d04c37b72f862e16fa"
+    },
+    {
+      "title": "Final Blow (Japan)",
+      "output": "Final Blow (Japan).rom",
+      "archives": [
+        "finalbj.zip",
+        "finalb.zip"
+      ],
+      "recipe": "<rom index=\"0\" address=\"0x30000000\" zip=\"finalb.zip\">\n\t\t<part>00 00</part>\n\t\t\n\t\t<part>00040000</part>\n\t\t<interleave output=\"16\">\n\t\t\t<part crc=\"632f1ecd\" name=\"b82-09.ic23\" map=\"10\" />\n\t\t\t<part crc=\"07154fe5\" name=\"finalbj/b82-08.ic11\" map=\"01\" />\n\t\t</interleave>\n\t\t\n\t\t<part>01040000</part>\n\t\t<interleave output=\"16\">\n\t\t\t<part crc=\"ec3df577\" name=\"b82-07.ic34\" map=\"10\" />\n\t\t\t<part crc=\"fc450a25\" name=\"b82-06.ic33\" map=\"01\" />\n\t\t</interleave>\n\t\t\n\t\t<part>02200000</part>\n\t\t<interleave output=\"32\">\n\t\t\t<part crc=\"daa11561\" name=\"b82-03.ic9\" map=\"0010\" />\n\t\t\t<part crc=\"6346f98e\" name=\"b82-04.ic8\" map=\"0001\" />\n\t\t\t<part crc=\"aa90b93a\" name=\"b82-05.ic7\" map=\"1000\" />\n\t\t\t<part crc=\"aa90b93a\" name=\"b82-05.ic7\" map=\"0100\" />\n\t\t</interleave>\n\t\t\n\t\t<part>03010000</part>\n\t\t<part crc=\"a38aaaed\" name=\"b82_10.ic5\" />\n\t\t\n\t\t<part>04080000</part>\n\t\t<part crc=\"5dd06bdd\" name=\"b82-02.ic1\" />\n\t\t\n\t\t<part>05080000</part>\n\t\t<part crc=\"f0eb6846\" name=\"b82-01.ic2\" />\n\t\t\n\t\t\n\t</rom>",
+      "size": 3735578,
+      "sha256": "8919cf0aa34bf7f8d093242996385df0e15debe5e7bd20d39a895be45d9ca55c"
+    },
+    {
+      "title": "Hat Trick Hero (USA)",
+      "output": "Hat Trick Hero (USA).rom",
+      "archives": [
+        "htherou.zip",
+        "footchmp.zip"
+      ],
+      "recipe": "<rom index=\"0\" address=\"0x30000000\" zip=\"footchmp.zip\">\n\t\t<part>0c 00</part>\n\t\t\n\t\t<part>00080000</part>\n\t\t<interleave output=\"16\">\n\t\t\t<part crc=\"f78630fb\" name=\"c80-11.6\" map=\"10\" />\n\t\t\t<part crc=\"32c109cb\" name=\"c80-10.4\" map=\"01\" />\n\t\t</interleave>\n\t\t<interleave output=\"16\">\n\t\t\t<part crc=\"80d46fef\" name=\"c80-12.7\" map=\"10\" />\n\t\t\t<part crc=\"37ab78be\" name=\"htherou/c80-13.5\" map=\"01\" />\n\t\t</interleave>\n\t\t\n\t\t<part>07100000</part>\n\t\t<interleave output=\"32\">\n\t\t\t<part crc=\"9a17fe8c\" name=\"c80-04.1\" map=\"1200\" />\n\t\t\t<part crc=\"acde7071\" name=\"c80-05.2\" map=\"0012\" />\n\t\t</interleave>\n\t\t\n\t\t<part>02200000</part>\n\t\t<part crc=\"f43782e6\" name=\"c80-01.9\" />\n\t\t<part crc=\"060a8b61\" name=\"c80-02.10\" />\n\t\t\n\t\t<part>03010000</part>\n\t\t<part crc=\"05aa7fd7\" name=\"c80-15.70\" />\n\t\t\n\t\t<part>04100000</part>\n\t\t<part crc=\"609938d5\" name=\"c80-03.57\" />\n\t\t\n\t\t\n\t</rom>",
+      "size": 4784150,
+      "sha256": "6286d768b1844937563c40f5f40fe2ca754214d013967af0485343e4ccdcb418"
+    },
+    {
+      "title": "Runark (Japan)",
+      "output": "Runark (Japan).rom",
+      "archives": [
+        "runark.zip",
+        "growl.zip"
+      ],
+      "recipe": "<rom index=\"0\" address=\"0x30000000\" zip=\"growl.zip\">\n\t\t<part>0a 00</part>\n\t\t\n\t\t<part>00100000</part>\n\t\t<interleave output=\"16\">\n\t\t\t<part crc=\"ca81a20b\" name=\"growla/c74-10.ic59\" map=\"10\" />\n\t\t\t<part crc=\"aa35dd9e\" name=\"growla/c74-08.ic61\" map=\"01\" />\n\t\t</interleave>\n\t\t<interleave output=\"16\">\n\t\t\t<part crc=\"ee3bd6d5\" name=\"c74-11.ic58\" map=\"10\" />\n\t\t\t<part crc=\"58cc2feb\" name=\"runark/c74-09.ic14\" map=\"01\" />\n\t\t</interleave>\n\t\t\n\t\t<part>01100000</part>\n\t\t<part crc=\"3434ce80\" name=\"c74-01.ic34\" />\n\t\t\n\t\t<part>02200000</part>\n\t\t<part crc=\"1a0d8951\" name=\"c74-03.ic12\" />\n\t\t<part crc=\"15a21506\" name=\"c74-02.ic11\" />\n\t\t\n\t\t<part>03010000</part>\n\t\t<part crc=\"bb6ed668\" name=\"c74-12.ic62\" />\n\t\t\n\t\t<part>04100000</part>\n\t\t<part crc=\"2d97edf2\" name=\"c74-04.ic28\" />\n\t\t\n\t\t<part>05080000</part>\n\t\t<part crc=\"e29c0828\" name=\"c74-05.ic29\" />\n\t</rom>",
+      "size": 5832730,
+      "sha256": "e8e5ec7bcbed40b2eefda99d60319a1414b6afd6913b97a50235c27c20b2c8a1"
+    },
+    {
+      "title": "Gun & Frontier (Japan)",
+      "output": "Gun & Frontier (Japan).rom",
+      "archives": [
+        "gunfrontj.zip",
+        "gunfront.zip"
+      ],
+      "recipe": "<rom index=\"0\" address=\"0x30000000\" zip=\"gunfront.zip\">\n\t\t<part>09 00</part>\n\t\t\n\t\t<part>000c0000</part>\n\t\t<interleave output=\"16\">\n\t\t\t<part crc=\"10a544a2\" name=\"c71-09.ic42\" map=\"10\" />\n\t\t\t<part crc=\"c17dc0a0\" name=\"c71-08.ic41\" map=\"01\" />\n\t\t</interleave>\n\t\t<interleave output=\"16\">\n\t\t\t<part crc=\"f39c0a06\" name=\"c71-10.ic40\" map=\"10\" />\n\t\t\t<part crc=\"df23c11a\" name=\"gunfrontj/c71-11.ic39\" map=\"01\" />\n\t\t</interleave>\n\t\t<interleave output=\"16\">\n\t\t\t<part crc=\"1bbcc2d4\" name=\"c71-16.ic38\" map=\"10\" />\n\t\t\t<part crc=\"df3e00bb\" name=\"c71-15.ic37\" map=\"01\" />\n\t\t</interleave>\n\t\t\n\t\t<part>01100000</part>\n\t\t<part crc=\"2a600c92\" name=\"c71-02.ic59\" />\n\t\t\n\t\t<part>02100000</part>\n\t\t<part crc=\"9133c605\" name=\"c71-03.ic19\" />\n\t\t\n\t\t<part>03010000</part>\n\t\t<part crc=\"0038c7f8\" name=\"c71-12.ic49\" />\n\t\t\n\t\t<part>04100000</part>\n\t\t<part crc=\"0e73105a\" name=\"c71-01.ic29\" />\n\t</rom>",
+      "size": 3997718,
+      "sha256": "ec17460d8e159d155ee5adaf20d0ba3821d9a311ebc79371d083afc3adbfb944"
+    },
+    {
+      "title": "Mizubaku Daibouken (Japan)",
+      "output": "Mizubaku Daibouken (Japan).rom",
+      "archives": [
+        "mizubaku.zip",
+        "liquidk.zip"
+      ],
+      "recipe": "<rom index=\"0\" address=\"0x30000000\" zip=\"liquidk.zip\">\n\t\t<part>06 00</part>\n\t\t\n\t\t<part>00080000</part>\n\t\t<interleave output=\"16\">\n\t\t\t<part crc=\"6ae09eb9\" name=\"c49-09.ic47\" map=\"10\" />\n\t\t\t<part crc=\"42d2be6e\" name=\"c49-11.ic48\" map=\"01\" />\n\t\t</interleave>\n\t\t<interleave output=\"16\">\n\t\t\t<part crc=\"50bef2e0\" name=\"c49-10.ic45\" map=\"10\" />\n\t\t\t<part crc=\"2518dbf9\" name=\"mizubaku/c49-13.ic46\" map=\"01\" />\n\t\t</interleave>\n\t\t\n\t\t<part>01080000</part>\n\t\t<part crc=\"c3364f9b\" name=\"c49-03.ic76\" />\n\t\t\n\t\t<part>02100000</part>\n\t\t<part crc=\"67cc3163\" name=\"c49-01.ic54\" />\n\t\t<part crc=\"d2400710\" name=\"c49-02.ic53\" />\n\t\t\n\t\t<part>03010000</part>\n\t\t<part crc=\"413c310c\" name=\"c49-08.ic32\" />\n\t\t\n\t\t<part>04080000</part>\n\t\t<part crc=\"474d45a4\" name=\"c49-04.ic33\" />\n\t</rom>",
+      "size": 2686998,
+      "sha256": "92fe8cfcd71d0a4d1dd8044c417ccc8a1535d5c88a07f52a1e972f9da9f77f94"
+    },
+    {
+      "title": "Mega Blast (Japan)",
+      "output": "Mega Blast (Japan).rom",
+      "archives": [
+        "megablstj.zip",
+        "megablst.zip"
+      ],
+      "recipe": "<rom index=\"0\" address=\"0x30000000\" zip=\"megablst.zip\">\n\t\t<part>02 00</part>\n\t\t\n\t\t<part>00080000</part>\n\t\t<interleave output=\"16\">\n\t\t\t<part crc=\"11d228b6\" name=\"c11-07.55\" map=\"10\" />\n\t\t\t<part crc=\"a79d4dca\" name=\"c11-08.39\" map=\"01\" />\n\t\t</interleave>\n\t\t<interleave output=\"16\">\n\t\t\t<part crc=\"7c249894\" name=\"c11-06.54\" map=\"10\" />\n\t\t\t<part crc=\"c830aad5\" name=\"megablstj/c11-09.38\" map=\"01\" />\n\t\t</interleave>\n\t\t\n\t\t<part>01080000</part>\n\t\t<part crc=\"733e6d8e\" name=\"c11-05.58\" />\n\t\t\n\t\t<part>02100000</part>\n\t\t<interleave output=\"16\">\n\t\t\t<part crc=\"46718c7a\" name=\"c11-03.32\" map=\"01\" />\n\t\t\t<part crc=\"663f33cc\" name=\"c11-04.31\" map=\"10\" />\n\t\t</interleave>\n\t\t\n\t\t<part>03010000</part>\n\t\t<part crc=\"b11094f1\" name=\"c11-12.3\" />\n\t\t\n\t\t<part>04080000</part>\n\t\t<part crc=\"fd1ea532\" name=\"c11-01.29\" />\n\t\t\n\t\t<part>05080000</part>\n\t\t<part crc=\"451cc187\" name=\"c11-02.30\" />\n\t\t\n\t\t\n\t\t\n\t</rom>",
+      "size": 3211290,
+      "sha256": "b5ef61c70a3f3efc99055954f9bf59000dd86a8cabeea0091c095cd6db8d76f0"
+    },
+    {
+      "title": "Metal Black (Japan)",
+      "output": "Metal Black (Japan).rom",
+      "archives": [
+        "metalbj.zip",
+        "metalb.zip"
+      ],
+      "recipe": "<rom index=\"0\" address=\"0x30000000\" zip=\"metalb.zip\">\n\t\t<part>13 00</part>\n\t\t\n\t\t<part>000c0000</part>\n\t\t<interleave output=\"16\">\n\t\t\t<part crc=\"556f82b2\" name=\"metalba/ic48\" map=\"10\" />\n\t\t\t<part crc=\"af9ee28d\" name=\"metalbj/d12-11.7\" map=\"01\" />\n\t\t</interleave>\n\t\t<interleave output=\"16\">\n\t\t\t<part crc=\"e07f5136\" name=\"d12-07.9\" map=\"10\" />\n\t\t\t<part crc=\"131df731\" name=\"d12-06.6\" map=\"01\" />\n\t\t</interleave>\n\t\t\n\t\t<part>07100000</part>\n\t\t<interleave output=\"32\">\n\t\t\t<part crc=\"46b498c0\" name=\"d12-03.14\" map=\"1200\" />\n\t\t\t<part crc=\"ab66d141\" name=\"d12-04.13\" map=\"0012\" />\n\t\t</interleave>\n\t\t\n\t\t<part>02100000</part>\n\t\t<part crc=\"b81523b9\" name=\"d12-01.20\" />\n\t\t\n\t\t<part>03020000</part>\n\t\t<part crc=\"bcca2649\" name=\"d12-13.5\" />\n\t\t\n\t\t<part>04100000</part>\n\t\t<part crc=\"79263e74\" name=\"d12-02.10\" />\n\t\t\n\t\t<part>05080000</part>\n\t\t<part crc=\"7fd036c5\" name=\"d12-05.16\" />\n\t</rom>",
+      "size": 4587546,
+      "sha256": "c39925ae17aa0773fdf452de5a716506d314edfbe1a06b09738148bc32498a62"
+    },
+    {
+      "title": "PuLiRuLa (Japan)",
+      "output": "PuLiRuLa (Japan).rom",
+      "archives": [
+        "pulirulaj.zip",
+        "pulirula.zip"
+      ],
+      "recipe": "<rom index=\"0\" address=\"0x30000000\" zip=\"pulirula.zip\">\n\t\t<part>12 00</part>\n\t\t\n\t\t<part>000c0000</part>\n\t\t<interleave output=\"16\">\n\t\t\t<part crc=\"816d6cde\" name=\"c98-12.rom\" map=\"10\" />\n\t\t\t<part crc=\"b7d13d5b\" name=\"pulirulaj/c98-13.rom\" map=\"01\" />\n\t\t</interleave>\n\t\t<interleave output=\"16\">\n\t\t\t<part crc=\"64a71b45\" name=\"c98-06.rom\" map=\"10\" />\n\t\t\t<part crc=\"90195bc0\" name=\"c98-07.rom\" map=\"01\" />\n\t\t</interleave>\n\t\t\n\t\t<part>01100000</part>\n\t\t<part crc=\"0e1fe3b2\" name=\"c98-04.rom\" />\n\t\t\n\t\t<part>02200000</part>\n\t\t<part crc=\"4a2ad2b3\" name=\"c98-02.rom\" />\n\t\t<part crc=\"589a678f\" name=\"c98-03.rom\" />\n\t\t\n\t\t<part>06080000</part>\n\t\t<part crc=\"9ddd9c39\" name=\"c98-05.rom\" />\n\t\t\n\t\t<part>03020000</part>\n\t\t<part crc=\"a858e17c\" name=\"c98-14.rom\" />\n\t\t\n\t\t<part>04100000</part>\n\t\t<part crc=\"197f66f5\" name=\"c98-01.rom\" />\n\t</rom>",
+      "size": 5636122,
+      "sha256": "cb7c312b5a340fbf4c52dea475b9960ec28f44be1691fab43cea837ce5467246"
+    },
+    {
+      "title": "Majestic Twelve (Japan)",
+      "output": "Majestic Twelve (Japan).rom",
+      "archives": [
+        "majest12j.zip",
+        "ssi.zip"
+      ],
+      "recipe": "<rom index=\"0\" address=\"0x30000000\" zip=\"ssi.zip\">\n\t\t<part>08 00</part>\n\t\t\n\t\t<part>00080000</part>\n\t\t<interleave output=\"16\"><part crc=\"ddfd33d5\" name=\"majest12j/c64-08.11\" map=\"01\" /><part crc=\"f29ed5c9\" name=\"majest12j/c64-07.10\" map=\"10\" /></interleave><interleave output=\"16\"><part crc=\"b61866c0\" name=\"majest12j/c64-05.5\" map=\"01\" /><part crc=\"18dc71ac\" name=\"majest12j/c64-06.4\" map=\"10\" /></interleave><part>02100000</part>\n\t\t<part crc=\"a1b4f486\" name=\"c64-01.1\" />\n\t\t\n\t\t<part>03010000</part>\n\t\t<part crc=\"88d7f65c\" name=\"c64-09.13\" />\n\t\t\n\t\t<part>04020000</part>\n\t\t<part crc=\"3cb0b907\" name=\"c64-02.2\" />\n\t\t\n\t\t\n\t</rom>",
+      "size": 1769490,
+      "sha256": "242a4ca41de6c68da8459ec1c12159fbb0f5ef006837a2d01f254a5cfbe051ab"
+    },
+    {
+      "title": "The Ninja Kids (Japan)",
+      "output": "The Ninja Kids (Japan).rom",
+      "archives": [
+        "ninjakj.zip",
+        "ninjak.zip"
+      ],
+      "recipe": "<rom index=\"0\" address=\"0x30000000\" zip=\"ninjak.zip\">\n\t\t<part>0f 00</part>\n\t\t\n\t\t<part>00080000</part>\n\t\t<interleave output=\"16\">\n\t\t\t<part crc=\"ba7e6e74\" name=\"c85-10x.ic50\" map=\"10\" />\n\t\t\t<part crc=\"e4ccaa8e\" name=\"ninjakj/c85-11x.ic49\" map=\"01\" />\n\t\t</interleave>\n\t\t<interleave output=\"16\">\n\t\t\t<part crc=\"3eccfd0a\" name=\"c85-07.ic48\" map=\"10\" />\n\t\t\t<part crc=\"d126ded1\" name=\"c85-06.ic47\" map=\"01\" />\n\t\t</interleave>\n\t\t\n\t\t<part>01080000</part>\n\t\t<part crc=\"4cc7b9df\" name=\"c85-03.ic65\" />\n\t\t\n\t\t<part>02200000</part>\n\t\t<part crc=\"a711977c\" name=\"c85-01.ic19\" />\n\t\t<part crc=\"a6ad0f3d\" name=\"c85-02.ic17\" />\n\t\t\n\t\t<part>03010000</part>\n\t\t<part crc=\"f2a52a51\" name=\"c85-14.ic54\" />\n\t\t\n\t\t<part>04080000</part>\n\t\t<part crc=\"5afb747e\" name=\"c85-04.ic31\" />\n\t\t\n\t\t<part>05080000</part>\n\t\t<part crc=\"3c1b0ed0\" name=\"c85-05.ic33\" />\n\t</rom>",
+      "size": 4259866,
+      "sha256": "df53c4676ce5d3db8a20c2059fa87121fc8c9bd6926199bc96bae443ddbf2029"
+    },
+    {
+      "title": "Thunder Fox (Japan)",
+      "output": "Thunder Fox (Japan).rom",
+      "archives": [
+        "thundfoxj.zip",
+        "thundfox.zip"
+      ],
+      "recipe": "<rom index=\"0\" address=\"0x30000000\" zip=\"thundfox.zip\">\n\t\t<part>03 00</part>\n\t\t\n\t\t<part>00080000</part>\n\t\t<interleave output=\"16\">\n\t\t\t<part crc=\"acb07013\" name=\"c28-13-1.51\" map=\"10\" />\n\t\t\t<part crc=\"f04db477\" name=\"thundfoxj/c28-12-1.40\" map=\"01\" />\n\t\t</interleave>\n\t\t<interleave output=\"16\">\n\t\t\t<part crc=\"38e038f1\" name=\"c28-08.50\" map=\"10\" />\n\t\t\t<part crc=\"24419abb\" name=\"c28-07.39\" map=\"01\" />\n\t\t</interleave>\n\t\t\n\t\t<part>02100000</part>\n\t\t<interleave output=\"16\">\n\t\t\t<part crc=\"51bdc7af\" name=\"c28-03.29\" map=\"01\" />\n\t\t\t<part crc=\"ba7ed535\" name=\"c28-04.28\" map=\"10\" />\n\t\t</interleave>\n\t\t\n\t\t<part>01080000</part>\n\t\t<part crc=\"6230a09d\" name=\"c28-02.61\" />\n\t\t\n\t\t<part>07080000</part>\n\t\t<part crc=\"44552b25\" name=\"c28-01.63\" />\n\t\t\n\t\t<part>03010000</part>\n\t\t<part crc=\"45ef3616\" name=\"c28-14.3\" />\n\t\t\n\t\t<part>04080000</part>\n\t\t<part crc=\"db6983db\" name=\"c28-06.41\" />\n\t\t\n\t\t<part>05080000</part>\n\t\t<part crc=\"d3b238fa\" name=\"c28-05.42\" />\n\t\t\n\t\t\n\t</rom>",
+      "size": 3735582,
+      "sha256": "a27d24c893b4aa39235111bdd740ff711a415a89b1c298a0d26f4ec38fa43327"
     }
   ]
 }

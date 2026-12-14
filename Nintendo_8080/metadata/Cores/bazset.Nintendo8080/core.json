@@ -9,8 +9,8 @@
       "description": "Nintendo 8080 Arcade Collection",
       "author": "bazset",
       "url": "https://github.com/bazset/OpenFPGA_BAZSET",
-      "version": "1.0.0",
-      "date_release": "2026-12-12"
+      "version": "1.0.1",
+      "date_release": "2026-12-13"
     },
     "framework": {
       "target_product": "Analogue Pocket",

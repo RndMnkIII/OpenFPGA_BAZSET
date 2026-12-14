@@ -1,0 +1,91 @@
+[
+  {
+    "core": "Asuka_and_Asuka",
+    "version": "1.0.2",
+    "games": [
+      "Asuka & Asuka (Japan)"
+    ],
+    "bitstream": "4ed861193f175dd62ca64ea451519ddd74cc1dec18d5fc868eea75eb37f9a1f8",
+    "zip": "3c294325bbe6fd3eb66242e48523e546896157f71dcb11b6ac420868c4acf704"
+  },
+  {
+    "core": "Bonze_Adventure",
+    "version": "1.0.1",
+    "games": [
+      "Jigoku Meguri (Japan)"
+    ],
+    "bitstream": "4805b75310ad8fef04f7f315b5b3316f8a5f9b14e7b452b9579aac9a65231647",
+    "zip": "0bfd574e26368b4c26a87322bf7f35f7d62adbc73144e66d8b4faf0be54e03b6"
+  },
+  {
+    "core": "Great_1000_Miles_Rally_2",
+    "version": "1.0.1",
+    "games": [
+      "Great 1000 Miles Rally 2 (USA)"
+    ],
+    "bitstream": "16192da8c4bcdc836024574df3cbab92df24dd0d84ea407d15069bbb5bd3bbcf",
+    "zip": "5edc5b5779dcea14386f7ce07ce745963bbc0e98d86698d263dae664f349135a"
+  },
+  {
+    "core": "Irem_M62",
+    "version": "1.0.1",
+    "games": [
+      "Spartan X (Japan)",
+      "Spelunker (Japan)",
+      "Lode Runner III (Japan)"
+    ],
+    "bitstream": "e9c03ad7c2e88150c3ea68862febd72f7acc7c7122ea30b74bda0d9c7b6a2439",
+    "zip": "4f5d4b7cb03d2d607ef9e301e185a693e6089abdb8c7ffe99df5ba974485da6b"
+  },
+  {
+    "core": "Nintendo_8080",
+    "version": "1.0.1",
+    "games": [
+      "Bandido"
+    ],
+    "bitstream": "1af65cc274a60da68ced64ef12c412006e04c9b61c1a1778f7d18da5f47b95da",
+    "zip": "5b3780146b04aac91b19f5c1242752f8bfbe905a28646c06d09421186917c7ab"
+  },
+  {
+    "core": "Sega_System_E",
+    "version": "1.0.1",
+    "games": [
+      "Astro Flash (Japan)"
+    ],
+    "bitstream": "fcf5e8ed04adc3baa4e870b037eeb26c62799250d23cf35049d9a34a093123a0",
+    "zip": "1338143f0f04bc43ffaef034c85695d6bd4cdd9996ec24905ba67587b16bc89a"
+  },
+  {
+    "core": "Seicross",
+    "version": "1.0.2",
+    "games": [
+      "Radical Radial (Japan)"
+    ],
+    "bitstream": "651716d4f0de875342dab5cca2f6a9dc62aee717796e4b00a95e8157ad2b77cc",
+    "zip": "394552bac73c50f4f719b78d31898f2e6c5f35ab0449392e4679d8981c798dc6"
+  },
+  {
+    "core": "Taito_F2",
+    "version": "1.0.1",
+    "games": [
+      "Cameltry (Japan)",
+      "Dino Rex (Japan)",
+      "Don Doko Don (Japan)",
+      "Drift Out (Japan)",
+      "Euro Champ '92 (Japan)",
+      "Final Blow (Japan)",
+      "Hat Trick Hero (USA)",
+      "Runark (Japan)",
+      "Gun & Frontier (Japan)",
+      "Mizubaku Daibouken (Japan)",
+      "Mega Blast (Japan)",
+      "Metal Black (Japan)",
+      "PuLiRuLa (Japan)",
+      "Majestic Twelve (Japan)",
+      "The Ninja Kids (Japan)",
+      "Thunder Fox (Japan)"
+    ],
+    "bitstream": "03cefd4586ebfbc52c76ed9154d9ec06492ec1f22961916a791944c082d0ec36",
+    "zip": "e21f12728f6cdfa6229e18ef8ff34492867b3384db0b081183949a046f2c7269"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "roms/Hat Trick Hero (USA).rom",
+        "md5": "ec948bdbee2c4f8c1046ab8ad67b808d"
+      }
+    ],
+    "memory_writes": []
+  }
+}

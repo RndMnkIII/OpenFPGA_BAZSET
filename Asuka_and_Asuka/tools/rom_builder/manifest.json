@@ -1,13 +1,13 @@
 {
   "game": "Asuka Shoot 'em Up Collection",
   "publisher": "Taito, 1988",
-  "core_version": "1.0.1 (P011)",
+  "core_version": "1.0.2 (P011)",
   "mame_version": "0.289",
   "asset_directory": "Assets/asuka/common",
   "variants": [
     {
       "title": "Asuka & Asuka (World)",
-      "output": "asuka.rom",
+      "output": "Asuka & Asuka (World).rom",
       "archives": [
         "asuka.zip"
       ],
@@ -17,7 +17,7 @@
     },
     {
       "title": "Earth Joker",
-      "output": "earthjkr.rom",
+      "output": "Earth Joker.rom",
       "archives": [
         "earthjkr.zip"
       ],
@@ -27,13 +27,24 @@
     },
     {
       "title": "Galmedes",
-      "output": "galmedes.rom",
+      "output": "Galmedes.rom",
       "archives": [
         "galmedes.zip"
       ],
       "recipe": "<rom><interleave output=\"16\"><part map=\"01\" crc=\"32a70753\" name=\"gm-prg1.bin\" /><part map=\"10\" crc=\"fae546a4\" name=\"gm-prg0.bin\" /></interleave><part repeat=\"0x40000\">00</part><part crc=\"4da2a407\" name=\"gm-30.rom\" /><part crc=\"d6f56c21\" name=\"gm-snd.bin\" /><part crc=\"3bab0581\" name=\"gm-scn.bin\" /><part crc=\"7a4a1315\" name=\"gm-obj.bin\" /><part repeat=\"0x20000\">00</part><part repeat=\"0x10000\">ff</part></rom>",
       "size": 2359296,
       "sha256": "bf9576e1608a7fed1c25205ea85c5732ee392ee70137f0a511475227a7fceca5"
+    },
+    {
+      "title": "Asuka & Asuka (Japan)",
+      "output": "Asuka & Asuka (Japan).rom",
+      "archives": [
+        "asukaj.zip",
+        "asuka.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"asuka.zip\" type=\"merged\" md5=\"none\">\n        \n        <interleave output=\"16\">\n            <part name=\"asukaj/b68-09-1.ic23\" crc=\"d61be555\" map=\"01\" />\n            <part name=\"asukaj/b68-08-1.ic8\" crc=\"e916f17b\" map=\"10\" />\n        </interleave>\n        \n        <part repeat=\"0x40000\">00</part>\n        \n        <part name=\"b68-03.ic30\" crc=\"d3a59b10\" />\n        \n        <part name=\"b68-11.ic27\" crc=\"c378b508\" />\n        \n        <part name=\"b68-01.ic3\" crc=\"89f32c94\" />\n        \n        <part name=\"b68-02.ic6\" crc=\"f5018cd3\" />\n        <interleave output=\"16\">\n            <part name=\"b68-06.ic4\" crc=\"f517e64d\" map=\"01\" />\n            <part name=\"b68-07.ic5\" crc=\"c113acc8\" map=\"10\" />\n        </interleave>\n        \n        <part name=\"b68-10.ic24\" crc=\"387aaf40\" />\n    </rom>",
+      "size": 2359296,
+      "sha256": "aaacd6186c3c1f16a7c99c981b706e2a3c7995bc1a5d4d1339791de4776410ae"
     }
   ]
 }

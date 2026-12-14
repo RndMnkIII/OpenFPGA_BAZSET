@@ -1,20 +1,32 @@
-﻿{
-    "game":  "Bonze Adventure",
-    "publisher":  "Taito, 1988",
-    "core_version":  "1.0.0 (P011)",
-    "mame_version":  "0.289",
-    "asset_directory":  "Assets/bonzeadv/common",
-    "variants":  [
-                     {
-                         "title":  "Bonze Adventure (World)",
-                         "output":  "bonzeadv.rom",
-                         "archives":  [
-                                          "bonzeadv.zip",
-                                          "cchip.zip"
-                                      ],
-                         "recipe":  "\u003crom index=\"0\" zip=\"bonzeadv.zip|cchip.zip\" type=\"merged\" md5=\"none\"\u003e\n        \n        \u003cinterleave output=\"16\"\u003e\n            \u003cpart name=\"b41-09-1.17\" crc=\"af821fbc\" map=\"01\" /\u003e\n            \u003cpart name=\"b41-11-1.26\" crc=\"823fff00\" map=\"10\" /\u003e\n        \u003c/interleave\u003e\n        \u003cinterleave output=\"16\"\u003e\n            \u003cpart name=\"b41-10.16\" crc=\"4ca94d77\" map=\"01\" /\u003e\n            \u003cpart name=\"b41-15.25\" crc=\"aed7a0d0\" map=\"10\" /\u003e\n        \u003c/interleave\u003e\n        \n        \u003cpart repeat=\"0x40000\"\u003e00\u003c/part\u003e\n        \n        \u003cpart name=\"b41-01.15\" crc=\"5d072fa4\" /\u003e\n        \n        \u003cpart name=\"b41-13.20\" crc=\"9e464254\" /\u003e\n        \u003cpart name=\"b41-03.1\" crc=\"736d35d0\" /\u003e\n        \u003cpart name=\"b41-02.7\" crc=\"29f205d9\" /\u003e\n        \u003cpart name=\"b41-04.48\" crc=\"c668638f\" /\u003e\n        \n        \u003cpart name=\"cchip_upd78c11.bin\" crc=\"43021521\" /\u003e\n        \u003cpart name=\"cchip_b41-05.43\" crc=\"75c52553\" /\u003e\n    \u003c/rom\u003e\n\n    \n    ",
-                         "size":  2699264,
-                         "sha256":  "aa764e212cd200664ba3f81847cd99a71a3f626e9055f673a16b5f3ce6ce8b4c"
-                     }
-                 ]
+{
+  "game": "Bonze Adventure",
+  "publisher": "Taito, 1988",
+  "core_version": "1.0.1 (P011)",
+  "mame_version": "0.289",
+  "asset_directory": "Assets/bonzeadv/common",
+  "variants": [
+    {
+      "title": "Bonze Adventure (World)",
+      "output": "Bonze Adventure (World).rom",
+      "archives": [
+        "bonzeadv.zip",
+        "cchip.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"bonzeadv.zip|cchip.zip\" type=\"merged\" md5=\"none\">\n        \n        <interleave output=\"16\">\n            <part name=\"b41-09-1.17\" crc=\"af821fbc\" map=\"01\" />\n            <part name=\"b41-11-1.26\" crc=\"823fff00\" map=\"10\" />\n        </interleave>\n        <interleave output=\"16\">\n            <part name=\"b41-10.16\" crc=\"4ca94d77\" map=\"01\" />\n            <part name=\"b41-15.25\" crc=\"aed7a0d0\" map=\"10\" />\n        </interleave>\n        \n        <part repeat=\"0x40000\">00</part>\n        \n        <part name=\"b41-01.15\" crc=\"5d072fa4\" />\n        \n        <part name=\"b41-13.20\" crc=\"9e464254\" />\n        <part name=\"b41-03.1\" crc=\"736d35d0\" />\n        <part name=\"b41-02.7\" crc=\"29f205d9\" />\n        <part name=\"b41-04.48\" crc=\"c668638f\" />\n        \n        <part name=\"cchip_upd78c11.bin\" crc=\"43021521\" />\n        <part name=\"cchip_b41-05.43\" crc=\"75c52553\" />\n    </rom>\n\n    \n    ",
+      "size": 2699264,
+      "sha256": "aa764e212cd200664ba3f81847cd99a71a3f626e9055f673a16b5f3ce6ce8b4c"
+    },
+    {
+      "title": "Jigoku Meguri (Japan)",
+      "output": "Jigoku Meguri (Japan).rom",
+      "archives": [
+        "jigkmgri.zip",
+        "bonzeadv.zip",
+        "cchip.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"bonzeadv.zip|cchip.zip\" type=\"merged\" md5=\"none\">\n        \n        <interleave output=\"16\">\n            <part name=\"b41-09-1.17\" crc=\"af821fbc\" map=\"01\" />\n            <part name=\"b41-11-1.26\" crc=\"823fff00\" map=\"10\" />\n        </interleave>\n        <interleave output=\"16\">\n            <part name=\"b41-10.16\" crc=\"4ca94d77\" map=\"01\" />\n            <part name=\"jigkmgri/b41-12.25\" crc=\"40d9c1fc\" map=\"10\" />\n        </interleave>\n        \n        <part repeat=\"0x40000\">00</part>\n        \n        <part name=\"b41-01.15\" crc=\"5d072fa4\" />\n        \n        <part name=\"b41-13.20\" crc=\"9e464254\" />\n        <part name=\"b41-03.1\" crc=\"736d35d0\" />\n        <part name=\"b41-02.7\" crc=\"29f205d9\" />\n        <part name=\"b41-04.48\" crc=\"c668638f\" />\n        \n        <part name=\"cchip_upd78c11.bin\" crc=\"43021521\" />\n        <part name=\"cchip_b41-05.43\" crc=\"75c52553\" />\n    </rom>",
+      "size": 2699264,
+      "sha256": "3b60fdb169d6d6487a45129e014f3fa774ec88fe9367fd1dc4e62646e949b2c9"
+    }
+  ]
 }

@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "roms/Metal Black (Japan).rom",
+        "md5": "ffa260be2205eaa23249052557131092"
+      }
+    ],
+    "memory_writes": []
+  }
+}

@@ -1,16 +1,23 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "tested_candidate": "P014",
   "owner_test": "works perfect (December 12, 2026)",
-  "zip_sha256": "77d0e6963e19a8fecde8c0727b4165adff65702479c0fb020d4f6d5f2bb94121",
-  "zip_bytes": 838980,
+  "zip_sha256": "4f5d4b7cb03d2d607ef9e301e185a693e6089abdb8c7ffe99df5ba974485da6b",
+  "zip_bytes": 843341,
   "bitstream_sha256": "e9c03ad7c2e88150c3ea68862febd72f7acc7c7122ea30b74bda0d9c7b6a2439",
-  "builder_sha256": "8a3bbba9e9030c67623ee61c243d96c6e8864d8468e28b39ef1ccab754906a2a",
+  "builder_sha256": "760212616b8a7e2002704dd8503fa93e213b207e24f2fd4bd02d8b8f59249974",
   "artwork_bin_sha256": "3b75b23c5cf298b3b33006d58954ef1545c56755179c69bdbb1366666b56a45f",
   "rom_count": 0,
   "instances": 11,
   "private_bitstream_unchanged": true,
   "timing_reported_minimum_slack_ns": 0.078,
   "website_color_sha256": "e6766b38075456a2b388810b36b4b9b09fa91504c55bb42251ff4e2b6b30300c",
-  "artwork_png_sha256": "906db6bf162faffff7ec4b522168362dfc6f708b985068c42297b92ba49b6ae8"
+  "artwork_png_sha256": "906db6bf162faffff7ec4b522168362dfc6f708b985068c42297b92ba49b6ae8",
+  "roms_included": false,
+  "curated_additions": [
+    "Spartan X (Japan)",
+    "Spelunker (Japan)",
+    "Lode Runner III (Japan)"
+  ],
+  "bitstream_unchanged": true
 }

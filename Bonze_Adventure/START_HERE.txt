@@ -1,4 +1,4 @@
-BAZSET Bonze Adventure (Taito, 1988) - 1.0.0 (P011)
+BAZSET Bonze Adventure (Taito, 1988) - 1.0.1 (P011)
 Owner-tested on Analogue Pocket. No game ROMs included.
 1. Extract this ZIP. Copy Cores, Assets and Platforms to the Pocket SD card root.
 2. Run BAZSET_BonzeAdventure_ROM_Builder.exe on Windows.
@@ -12,3 +12,6 @@ All constrained timing paths passed; external I/O timing constraints remain inco
 Tested bitstream unchanged from P011. Multiplayer and Dock not independently qualified.
 Source: https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Bonze_Adventure
 Happy Gaming!
+
+
+Compatibility update 1.0.1: Jigoku Meguri (Japan). Existing FPGA bitstream unchanged. New ROMs are produced by the included Windows builder from your own MAME archives. No game ROMs included. The builder now uses readable game-title filenames; rebuild existing ROMs if desired.

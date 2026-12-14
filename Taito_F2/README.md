@@ -8,9 +8,9 @@
 
 ![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![Status](https://img.shields.io/badge/STATUS-RELEASED-16803c?style=for-the-badge)
 
-**Released · 1.0.0 (P101) · Arcade Multi · 26 selectable arcade sets**
+**Released · 1.0.1 (P101) · Arcade Multi · 26 selectable arcade sets**
 
-[![Download core](https://img.shields.io/badge/DOWNLOAD-1.0.0-16803c?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip) [![Windows ROM Builder](https://img.shields.io/badge/ROM_BUILDER-Windows-2563eb?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/BAZSET_Taito_F2_ROM_Builder.exe)
+[![Download core](https://img.shields.io/badge/DOWNLOAD-1.0.1-16803c?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip) [![Windows ROM Builder](https://img.shields.io/badge/ROM_BUILDER-Windows-2563eb?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/BAZSET_Taito_F2_ROM_Builder.exe)
 
 [Beginner ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md)
 
@@ -34,7 +34,7 @@ Taito's late-1980s and early-1990s arcade family covers a wonderfully varied ran
 | Current status | Released; owner-approved P101 hardware test |
 | Public downloads | [ROM-free core ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip) · [Windows ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/BAZSET_Taito_F2_ROM_Builder.exe) |
 
-## Release notes — 1.0.0 (P101)
+## Release notes — 1.0.1 (P101)
 
 - Owner tested P101 on Analogue Pocket and approved it for public release on December 13, 2026.
 - Final Blow: fixed the fitted 6bpp sprite-row corruption that caused vertical stripes across boxer portraits and fighters. Post-fit functional checks verified 768 row readouts and 12,288 pixels with zero mismatches, including 4bpp regression.
@@ -148,3 +148,8 @@ Original games and imagery: Taito and their respective rights holders. The colou
 [Patreon](https://www.patreon.com/c/bazset) · [X](https://x.com/bazset_)
 
 **Happy Gaming!**
+
+
+## Compatibility update
+
+Compatibility update 1.0.1: Cameltry (Japan), Dino Rex (Japan), Don Doko Don (Japan), Drift Out (Japan), Euro Champ '92 (Japan), Final Blow (Japan), Hat Trick Hero (USA), Runark (Japan), Gun & Frontier (Japan), Mizubaku Daibouken (Japan), Mega Blast (Japan), Metal Black (Japan), PuLiRuLa (Japan), Majestic Twelve (Japan), The Ninja Kids (Japan), Thunder Fox (Japan). Existing FPGA bitstream unchanged. New ROMs are produced by the included Windows builder from your own MAME archives. No game ROMs included.

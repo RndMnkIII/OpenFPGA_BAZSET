@@ -84,6 +84,17 @@
       "recipe": "<rom index=\"0\" zip=\"transfrm.zip\" type=\"merged\" md5=\"2bc658193e8e93f4d7991694547a875f\">\n\t\t\n\t\t<part crc=\"DF0F639F\" name=\"epr-7347.ic5\" />\n\t\t<part crc=\"0F38EA96\" name=\"epr-7348.ic4\" />\n\t\t<part crc=\"9D485DF6\" name=\"epr-7606.ic3\" />\n\t\t<part crc=\"0052165D\" name=\"epr-7350.ic2\" />\n\t\t<part crc=\"DF0F639F\" name=\"epr-7347.ic5\" />\n\t\t<part crc=\"0F38EA96\" name=\"epr-7348.ic4\" />\n\t\t<part crc=\"9D485DF6\" name=\"epr-7606.ic3\" />\n\t\t<part crc=\"0052165D\" name=\"epr-7350.ic2\" />\n\n\t\t\n\t\t<part crc=\"CCF1D123\" name=\"epr-7605.ic7\" />\n\t<part repeat=\"8192\">00</part><part>40 ffffff</part></rom>\n\t",
       "size": 303108,
       "sha256": "77166bf3828fd25a834d602eb3c42571fe671a72c8bd91a2b67cb3a894015ae1"
+    },
+    {
+      "title": "Astro Flash (Japan)",
+      "output": "Astro Flash (Japan).rom",
+      "archives": [
+        "astrofl.zip",
+        "transfrm.zip"
+      ],
+      "recipe": "<rom><part crc=\"df0f639f\" name=\"epr-7347.ic5\" repeat=\"1\" /><part crc=\"0f38ea96\" name=\"epr-7348.ic4\" repeat=\"1\" /><part crc=\"f8c352d5\" name=\"astrofl/epr-7349.ic3\" repeat=\"1\" /><part crc=\"0052165d\" name=\"epr-7350.ic2\" repeat=\"1\" /><part crc=\"df0f639f\" name=\"epr-7347.ic5\" repeat=\"1\" /><part crc=\"0f38ea96\" name=\"epr-7348.ic4\" repeat=\"1\" /><part crc=\"f8c352d5\" name=\"astrofl/epr-7349.ic3\" repeat=\"1\" /><part crc=\"0052165d\" name=\"epr-7350.ic2\" repeat=\"1\" /><part crc=\"66061137\" name=\"astrofl/epr-7723.ic7\" repeat=\"1\" /><part>045451154044015155104441055550144145005054114540045451154044015155104441055550144145005054114540045451154044015155104441055550140454511540440151551044410555501441450050541145400454511540440151551044410555501441450050541145400454511540440151551044410555501400000000010101010102020202020303030304040404040505050505060606060607070707070808080809090909090a0a0a0a0a0b0b0b0b0b0c0c0c0c0c0d0d0808080809090909090a0a0a0a0a0b0b0b0b0c0c0c0c0c0d0d0d0d0d0e0e0e0e0e0f0f0f0f0f1010101011111111111212121212131313131314141414141515</part><part repeat=\"7936\">00</part><part>42ffffff</part></rom>",
+      "size": 303108,
+      "sha256": "bdc9b9b8ea1812d104bab39fec88b07e4006ba8607a847ca8f3928f2a1ea9902"
     }
   ]
 }

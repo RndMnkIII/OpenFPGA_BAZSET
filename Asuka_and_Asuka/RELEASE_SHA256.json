@@ -1,8 +1,8 @@
 {
-  "zip_sha256": "1b4d593aa408332a57c5bf38a583bacbda5cece7680caa346f0a2f2cffeb177f",
+  "zip_sha256": "3c294325bbe6fd3eb66242e48523e546896157f71dcb11b6ac420868c4acf704",
   "tested_bitstream_sha256": "4ed861193f175dd62ca64ea451519ddd74cc1dec18d5fc868eea75eb37f9a1f8",
   "source_lock_sha256": "ff0b4b83d3528b1d9baad15a88cb668195f43d33927e724d6006e018833715e6",
-  "rom_builder_sha256": "86863d63e588a8d7144ddcaa026b11aebfc1be9261169ccf2e9fcdd2fa7a586f",
+  "rom_builder_sha256": "b2a0310c6d646d253ac2ba89142a1a18cb1fb46acfc5fbc5ddb6404e4a2fa99f",
   "owner_tested": "P011 owner confirmed works; FPGA bytes unchanged",
   "game_rom_included": false,
   "artwork_update": {
@@ -18,8 +18,8 @@
     "non_art_payloads_byte_identical": true,
     "quartus_invoked": false
   },
-  "zip_bytes": 1121548,
-  "version": "1.0.1",
+  "zip_bytes": 1121998,
+  "version": "1.0.2",
   "roms_included": false,
   "expansion": {
     "owner_confirmed": [
@@ -35,5 +35,9 @@
     "description": "Asuka Shoot 'em Up Collection",
     "only_core_json_changed": true,
     "original_core_id": "bazset.Asuka"
-  }
+  },
+  "curated_additions": [
+    "Asuka & Asuka (Japan)"
+  ],
+  "bitstream_unchanged": true
 }

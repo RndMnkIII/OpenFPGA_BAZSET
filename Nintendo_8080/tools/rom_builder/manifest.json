@@ -1,7 +1,7 @@
 {
   "game": "Nintendo 8080 Arcade Collection",
   "publisher": "Nintendo, 1979-1980",
-  "core_version": "1.0.0 (P008)",
+  "core_version": "1.0.1 (P008)",
   "mame_version": "0.289",
   "asset_directory": "Assets/nintendo8080/common",
   "variants": [
@@ -68,6 +68,20 @@
       "sha256": "2a5a0e5bb0aab8c16b97a2358619f7270593f780ee3e247e6d833f2f2c011b32",
       "header": "0a008000",
       "payload_md5": "bd5971d4ff237dd227c14761d7e3b63a",
+      "native_size": 19456
+    },
+    {
+      "title": "Bandido",
+      "output": "Bandido.rom",
+      "archives": [
+        "bandido.zip",
+        "sheriff.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"sheriff.zip\">\n    <part name=\"bandido/sh-a.f1\" crc=\"aec94829\" />\n    <part name=\"sh.f2\" crc=\"da67721a\" />\n    <part name=\"sh.g1\" crc=\"3fb7888e\" />\n    <part name=\"sh.g2\" crc=\"585fcfee\" />\n    <part name=\"bandido/sh-a.h1\" crc=\"5cb63677\" />\n    <part name=\"sh.h2\" crc=\"79e69a6a\" />\n    <part name=\"sh.i1\" crc=\"dda7d1e8\" />\n    <part name=\"sh.i2\" crc=\"5c5f3f86\" />\n    <part name=\"sh.j1\" crc=\"0aa8b79a\" />\n    <part crc=\"a10b848a\" name=\"bandido/sh-a.j2\" /><part repeat=\"6144\">00</part>\n    <part name=\"sh.snd\" crc=\"75731745\" />\n    <part name=\"82s137.3l\" crc=\"820f8cdd\" />\n  <part repeat=\"1024\">00</part></rom>",
+      "size": 19464,
+      "sha256": "5d9d78fc1419ce0865b33973446d08075ca24dd076b376191ec67eb1999ed771",
+      "header": "00fc0000",
+      "payload_md5": "474a00b7f0e9a256b426533d5db10d00",
       "native_size": 19456
     }
   ]

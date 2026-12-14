@@ -3,6 +3,20 @@
 
 # What's new
 
+## December 13, 2026 - curated ROM compatibility update
+
+No new FPGA compilation. Every listed new ROM and existing builder entry has passed the Windows conversion hash check. Regional variants are intentionally limited to avoid menu clutter. Rally 1 excluded because it already has an independent Library core.
+
+- **Asuka and Asuka 1.0.2**: Asuka & Asuka (Japan).
+- **Bonze Adventure 1.0.1**: Jigoku Meguri (Japan).
+- **Great 1000 Miles Rally 2 1.0.1**: Great 1000 Miles Rally 2 (USA).
+- **Irem M62 1.0.1**: Spartan X (Japan), Spelunker (Japan), Lode Runner III (Japan).
+- **Nintendo 8080 1.0.1**: Bandido.
+- **Sega System E 1.0.1**: Astro Flash (Japan).
+- **Seicross 1.0.2**: Radical Radial (Japan).
+- **Taito F2 1.0.1**: Cameltry (Japan), Dino Rex (Japan), Don Doko Don (Japan), Drift Out (Japan), Euro Champ '92 (Japan), Final Blow (Japan), Hat Trick Hero (USA), Runark (Japan), Gun & Frontier (Japan), Mizubaku Daibouken (Japan), Mega Blast (Japan), Metal Black (Japan), PuLiRuLa (Japan), Majestic Twelve (Japan), The Ninja Kids (Japan), Thunder Fox (Japan).
+
+
 ## December 13, 2026 - ROM Builder parity audit
 
 - Verified the exact published Windows builders for Asuka Shooters (3/3), Dyger (1/1), Seicross (4/4), Sunsoft (7/7) and UPL (16/16) against local lawful ROM inputs. Corrected setup documentation and direct builder links. No FPGA rebuild or ROM payload publication.

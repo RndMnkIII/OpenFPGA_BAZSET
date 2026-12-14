@@ -1,4 +1,4 @@
-BAZSET Sega System E Arcade Multi - 1.0.0 (owner-tested P003)
+BAZSET Sega System E Arcade Multi - 1.0.1 (owner-tested P003)
 Copy Cores, Platforms and Assets to your Pocket SD root.
 Run BAZSET_Sega_System_E_ROM_Builder.exe on Windows. Choose your own lawful MAME archives and SD root.
 Supported: fantzn2.zip, hangonjr.zip, megrescu.zip, opaopa.zip, ridleofp.zip, slapshtr.zip, tetrisse.zip, transfrm.zip.
@@ -8,3 +8,6 @@ D-pad move/steer, A Action 1/accelerator, B Action 2, Select coin, Start start, 
 No game ROMs included. Dock, high-score persistence, save states and multiplayer not independently qualified.
 https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Sega_System_E
 Happy Gaming!
+
+
+Compatibility update 1.0.1: Astro Flash (Japan). Existing FPGA bitstream unchanged. New ROMs are produced by the included Windows builder from your own MAME archives. No game ROMs included.

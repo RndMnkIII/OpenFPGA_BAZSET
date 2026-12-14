@@ -1,11 +1,11 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "tested_candidate": "P001",
   "owner_test": "Owner reported working on Pocket, December 12, 2026",
-  "zip_sha256": "d4331c264e4ae9284b6e66f6462b739aeb406638555ba728ab56a45b1c88c86f",
-  "zip_bytes": 474005,
+  "zip_sha256": "394552bac73c50f4f719b78d31898f2e6c5f35ab0449392e4679d8981c798dc6",
+  "zip_bytes": 474761,
   "bitstream_sha256": "651716d4f0de875342dab5cca2f6a9dc62aee717796e4b00a95e8157ad2b77cc",
-  "builder_sha256": "088eefa6a802ae96c682abad2b5a6955ff621eea7e92dc888edbeacef5ed5aec",
+  "builder_sha256": "a5c0b1965e0cc39ee394d1d92b831c3a1f04d96278040edd79deac9aca58fff5",
   "artwork_bin_sha256": "2bbf3a1bd0e30f2d0a1dde0a3d38b25ce6a1d06de6ae5b382a4ebb4bb18b383b",
   "rom_count": 0,
   "instances": 3,
@@ -29,5 +29,9 @@
     "format": "rot90,inverted little-endian 16-bit grayscale",
     "non_art_payloads_byte_identical": true,
     "quartus_invoked": false
-  }
+  },
+  "curated_additions": [
+    "Radical Radial (Japan)"
+  ],
+  "bitstream_unchanged": true
 }

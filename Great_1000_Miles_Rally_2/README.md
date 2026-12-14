@@ -10,7 +10,7 @@
 
 **KANEKO / 1995 / ANALOGUE POCKET**
 
-![Core](https://img.shields.io/badge/CORE-B01%20(1.0.0)-8b5cf6?style=for-the-badge) ![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![Release](https://img.shields.io/badge/STATUS-Hardware%20tested-2ea44f?style=for-the-badge)
+![Core](https://img.shields.io/badge/CORE-B01%20(1.0.1)-8b5cf6?style=for-the-badge) ![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![Release](https://img.shields.io/badge/STATUS-Hardware%20tested-2ea44f?style=for-the-badge)
 
 [![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_Core_B01-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Great_1000_Miles_Rally_2/Great1000MilesRally2_Pocket.zip) [![ROM Builder](https://img.shields.io/badge/ROM_BUILDER-Windows_EXE-f5bc2b?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Great_1000_Miles_Rally_2/BAZSET_Rally2_ROM_Builder.exe) [![How to install](https://img.shields.io/badge/START_HERE-ROM_Builder_Tutorial-f5bc2b?style=for-the-badge)](../docs/ROM_BUILDER_GUIDE.md)
 
@@ -26,7 +26,7 @@
 
 [Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#great_1000_miles_rally_2) · [Compatibility](../docs/COMPATIBILITY.md)
 
-**Released · 1.0.0 (B01/P001) · Horizontal**
+**Released · 1.0.1 (B01/P001) · Horizontal**
 
 Owner-tested; Dock/multiplayer not independently verified.
 
@@ -38,7 +38,7 @@ Pick one tricky corner. Brake early on your first run and a little later on your
 
 Race classic sports cars along winding, timed courses in Kaneko's 1995 overhead arcade racer. Also known as Mille Miglia 2, the sequel challenges players to complete each stage against the clock.
 
-| Pocket guide | Racing · 1.0.0 (B01/P001) |
+| Pocket guide | Racing · 1.0.1 (B01/P001) |
 | :--- | :--- |
 | Original display | Horizontal |
 | Multiplayer | Owner-tested. Dock/multiplayer not independently verified |
@@ -100,7 +100,7 @@ Watch the corner indicators, brake early for tight bends, and accelerate on the 
 | Developer / publisher | Kaneko |
 | Year | 1995 |
 | Genre | Racing |
-| Pocket core | B01 / 1.0.0 (P001) |
+| Pocket core | B01 / 1.0.1 (P001) |
 | Status | Released / owner hardware-tested |
 | Supported set | Mille Miglia 2 (gtmr2a) |
 | Dock / multiplayer | Not independently verified |
@@ -161,3 +161,8 @@ Follow my arcade builds on [Patreon](https://www.patreon.com/c/bazset) for Quips
 **Happy Gaming!**
 
 </div>
+
+
+## Compatibility update
+
+Compatibility update 1.0.1: Great 1000 Miles Rally 2 (USA). Existing FPGA bitstream unchanged. New ROMs are produced by the included Windows builder from your own MAME archives. No game ROMs included. The builder now uses readable game-title filenames; rebuild existing ROMs if desired.

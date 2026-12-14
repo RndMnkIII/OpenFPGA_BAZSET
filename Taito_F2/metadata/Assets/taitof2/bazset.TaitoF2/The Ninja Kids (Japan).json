@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "roms/The Ninja Kids (Japan).rom",
+        "md5": "1117ef539a5d38936356ef9608e4ebde"
+      }
+    ],
+    "memory_writes": []
+  }
+}

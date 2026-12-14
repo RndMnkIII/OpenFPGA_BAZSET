@@ -1,2 +1,5 @@
-Seicross 1.0.1
+Seicross 1.0.2
 Install over existing SD card. Use Windows GUI to build Seicross, Sector Zone (alternate title), Frisky Tom and Radical Radial. No game ROMs included.
+
+
+Compatibility update 1.0.2: Radical Radial (Japan). Existing FPGA bitstream unchanged. New ROMs are produced by the included Windows builder from your own MAME archives. No game ROMs included.

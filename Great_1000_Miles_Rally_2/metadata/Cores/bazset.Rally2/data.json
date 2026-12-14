@@ -11,8 +11,7 @@
           "rom"
         ],
         "size_maximum": 43122688,
-        "address": "0x00000000",
-        "filename": "gtmr2a.rom"
+        "address": "0x00000000"
       }
     ]
   }

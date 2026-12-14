@@ -1,19 +1,23 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "tested_candidate": "P008",
   "hardware_result": "Owner reported all five games working perfectly on Pocket",
-  "zip_sha256": "3ad842cc84ec17ef82c64e3b0f7f4b62047c6991f161d6eb2262ab54389adb6b",
-  "zip_bytes": 504495,
-  "builder_sha256": "df8dc1fa2fd678d7f358afe8523cd6a5a22f55740a72a341050e565ae6b60ed5",
+  "zip_sha256": "5b3780146b04aac91b19f5c1242752f8bfbe905a28646c06d09421186917c7ab",
+  "zip_bytes": 510277,
+  "builder_sha256": "58961bfe7e57119d8c023a375656a45c8402960c1c2b296d5a7a9e54e0b99763",
   "bitstream_sha256": "1af65cc274a60da68ced64ef12c412006e04c9b61c1a1778f7d18da5f47b95da",
   "bitstream_bytes": 1068352,
   "marquee_png_sha256": "fef1fd4c17f5912fc99352dfd613e6821ecf2451b886fa38345d4325d6c88280",
   "marquee_bin_sha256": "0138b61395cde9eef462ca6b6f72ab8a64f851abd3d936f8b15cf046253ea74d",
   "rom_builder_verified_games": 5,
-  "roms_included": 0,
+  "roms_included": false,
   "timing_checks": 76,
   "minimum_slack_ns": 0.118,
   "validator": "openfpga-validator@0.7.0 check: exit 0",
   "builder_negative_test": "Missing archive rejected (exit 1)",
-  "website_color_sha256": "ddb6a18cef47bd3110f3a226e5b65805b5ded4a87df54ff6c1c4d436166a7ad3"
+  "website_color_sha256": "ddb6a18cef47bd3110f3a226e5b65805b5ded4a87df54ff6c1c4d436166a7ad3",
+  "curated_additions": [
+    "Bandido"
+  ],
+  "bitstream_unchanged": true
 }

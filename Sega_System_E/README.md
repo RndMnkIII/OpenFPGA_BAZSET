@@ -9,9 +9,9 @@
 
 **SEGA &middot; 1985-1988 &middot; ANALOGUE POCKET**
 
-![Core](https://img.shields.io/badge/CORE-1.0.0-8b5cf6?style=for-the-badge) ![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![Release](https://img.shields.io/badge/POCKET-Download_available-2ea44f?style=for-the-badge)
+![Core](https://img.shields.io/badge/CORE-1.0.1-8b5cf6?style=for-the-badge) ![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![Release](https://img.shields.io/badge/POCKET-Download_available-2ea44f?style=for-the-badge)
 
-[![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_Core_1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_E/Sega_System_E_Pocket.zip)
+[![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_Core_1.0.1-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_E/Sega_System_E_Pocket.zip)
 
 [![ROM Builder EXE](https://img.shields.io/badge/DOWNLOAD-Windows_ROM_Builder_EXE-238636?style=for-the-badge&logo=windows)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_E/BAZSET_Sega_System_E_ROM_Builder.exe)
 
@@ -29,7 +29,7 @@
 
 [Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#sega_system_e) · [Compatibility](../docs/COMPATIBILITY.md)
 
-**Released · 1.0.0 (P003) · Horizontal and vertical**
+**Released · 1.0.1 (P003) · Horizontal and vertical**
 
 Owner-tested; multiplayer and Dock not independently verified.
 
@@ -112,7 +112,7 @@ Source: [MAME System E driver](https://github.com/mamedev/mame/blob/master/src/m
 | Genres | Racing, shooting, maze action and puzzles |
 | Pocket port | BAZSET for Analogue Pocket |
 | Pocket category | Arcade Multi |
-| Release | 1.0.0 (P003) |
+| Release | 1.0.1 (P003) |
 | Status | Owner-tested working |
 
 <a name="play-controls"></a>
@@ -177,3 +177,8 @@ Follow my arcade builds on [Patreon](https://www.patreon.com/c/bazset) for Quips
 **Happy Gaming!**
 
 </div>
+
+
+## Compatibility update
+
+Compatibility update 1.0.1: Astro Flash (Japan). Existing FPGA bitstream unchanged. New ROMs are produced by the included Windows builder from your own MAME archives. No game ROMs included.

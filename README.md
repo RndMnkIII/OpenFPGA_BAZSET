@@ -53,7 +53,7 @@ Pick a marquee to see the game’s history, screenshots, tips and controls. The 
 <em>Scrolling shooter · Vertical</em><br><br>
 Pilot a time-travelling fighter through historic battlefields in Taito's vertical shooter.<br><br>
 <img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"><br><br>
-<a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Asuka_and_Asuka/Asuka_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.1-395f9f?style=flat-square" alt="Download Asuka core"></a><br><br>
+<a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Asuka_and_Asuka/Asuka_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.2-395f9f?style=flat-square" alt="Download Asuka core"></a><br><br>
 <a href="Asuka_and_Asuka/#pocket-setup">Setup</a> · <a href="Asuka_and_Asuka/#play-controls">Controls</a> · <a href="https://images.launchbox-app.com/de7b0a91-8dc4-4eb3-be92-0457bb151836.jpg">Original art</a>
 </td>
 <td align="center" valign="top" width="50%">
@@ -101,7 +101,7 @@ Guide the prehistoric hero through short, colourful arcade stages, head-butting 
 <strong>Taito · 1988</strong><br>
 <em>Action platformer · Horizontal</em><br><br>
 A monk battles supernatural creatures through a colourful underworld.<br><br>
-<img src="https://img.shields.io/badge/CORE-1.0.0%20Released-238636?style=flat-square" alt="Released"><br><br>
+<img src="https://img.shields.io/badge/CORE-1.0.1%20Released-238636?style=flat-square" alt="Released"><br><br>
 <a href="Bonze_Adventure/"><img src="https://img.shields.io/badge/VIEW-GAME%20PAGE-395f9f?style=flat-square" alt="View game page"></a>
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Bonze_Adventure/BonzeAdventure_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Bonze Adventure"></a><br><br>
 <a href="Bonze_Adventure/#pocket-setup">Setup</a> · <a href="Bonze_Adventure/#play-controls">Controls</a> · <a href="https://images.launchbox-app.com/ca3c316f-0e13-4df5-aecb-e4bcf017e406.jpg">Original art</a>
@@ -153,7 +153,7 @@ Race classic sports cars along winding, timed courses in Kaneko's 1995 overhead 
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Great_1000_Miles_Rally_2/Great1000MilesRally2_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Great 1000 Miles Rally 2"></a><br><br>
 <a href="Great_1000_Miles_Rally_2/#pocket-setup">Setup</a> · <a href="Great_1000_Miles_Rally_2/#play-controls">Controls</a> · <a href="https://images.launchbox-app.com/0678875f-f426-42c9-9754-8fcc462f8d82.jpg">Original art</a>
 </td>
-<td align="center" valign="top" width="50%"><a href="Irem_M62/"><img src="docs/assets/arcade/iremm62-kungfu.png" alt="Irem M62 — Kung-Fu Master fighting scene" width="480"></a><br><h3><a href="Irem_M62/">Irem M62</a></h3><strong>Irem &middot; 1984–1986</strong><br><em>11-game Arcade Multi &middot; Horizontal and vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Irem_M62/IremM62_Pocket.zip">Download 1.0.0</a> &middot; <a href="Irem_M62/README.md">Game guide</a></td>
+<td align="center" valign="top" width="50%"><a href="Irem_M62/"><img src="docs/assets/arcade/iremm62-kungfu.png" alt="Irem M62 — Kung-Fu Master fighting scene" width="480"></a><br><h3><a href="Irem_M62/">Irem M62</a></h3><strong>Irem &middot; 1984–1986</strong><br><em>11-game Arcade Multi &middot; Horizontal and vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Irem_M62/IremM62_Pocket.zip">Download 1.0.1</a> &middot; <a href="Irem_M62/README.md">Game guide</a></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="50%">
@@ -189,7 +189,7 @@ Technos Japan · 1984 · Arcade<br>
 </td>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%"><a href="Nintendo_8080/"><img src="docs/assets/arcade/nintendo8080-sheriff.png" alt="Nintendo 8080 Arcade Collection — Sheriff western artwork" width="480"></a><br><h3><a href="Nintendo_8080/">Nintendo 8080 Arcade Collection</a></h3><strong>Nintendo &middot; 1979-1980</strong><br><em>5-game Arcade Multi &middot; Vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Nintendo_8080/Nintendo8080_Pocket.zip">Download 1.0.0</a> &middot; <a href="Nintendo_8080/README.md">Game guide</a></td>
+<td align="center" valign="top" width="50%"><a href="Nintendo_8080/"><img src="docs/assets/arcade/nintendo8080-sheriff.png" alt="Nintendo 8080 Arcade Collection — Sheriff western artwork" width="480"></a><br><h3><a href="Nintendo_8080/">Nintendo 8080 Arcade Collection</a></h3><strong>Nintendo &middot; 1979-1980</strong><br><em>5-game Arcade Multi &middot; Vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Nintendo_8080/Nintendo8080_Pocket.zip">Download 1.0.1</a> &middot; <a href="Nintendo_8080/README.md">Game guide</a></td>
 <td align="center" valign="top" width="50%">
 <a href="Pack_n_Bang_Bang/"><img src="docs/assets/readme/packbang.jpg" alt="Pack 'n Bang Bang arcade marquee" width="480"></a><br>
 <h3><a href="Pack_n_Bang_Bang/">Pack 'n Bang Bang</a></h3>
@@ -215,10 +215,10 @@ Wonder Boy, Monster Land, Flicky, Choplifter and more in one Arcade Multi core (
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_1_2/SegaSystem12_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Sega System 1 / 2"></a><br><br>
 <a href="Sega_System_1_2/#pocket-setup">Setup</a> · <a href="Sega_System_1_2/#play-controls">Controls</a> · <a href="docs/assets/sega-system12/wbml-flyer.jpg">Original art</a>
 </td>
-<td align="center" valign="top" width="50%"><a href="Sega_System_E/"><img src="docs/assets/arcade/segasysteme-opa.png" alt="Sega System E Arcade Multi — Opa-Opa over the hills" width="480"></a><br><h3><a href="Sega_System_E/">Sega System E Arcade Multi</a></h3><strong>Sega &middot; 1985-1988</strong><br><em>8-game Arcade Multi &middot; Horizontal and vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_E/Sega_System_E_Pocket.zip">Download 1.0.0</a> &middot; <a href="Sega_System_E/README.md">Game guide</a></td>
+<td align="center" valign="top" width="50%"><a href="Sega_System_E/"><img src="docs/assets/arcade/segasysteme-opa.png" alt="Sega System E Arcade Multi — Opa-Opa over the hills" width="480"></a><br><h3><a href="Sega_System_E/">Sega System E Arcade Multi</a></h3><strong>Sega &middot; 1985-1988</strong><br><em>8-game Arcade Multi &middot; Horizontal and vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_E/Sega_System_E_Pocket.zip">Download 1.0.1</a> &middot; <a href="Sega_System_E/README.md">Game guide</a></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%"><a href="Seicross/"><img src="docs/assets/marquees/seicross-color.webp" alt="Seicross arcade artwork" width="480"></a><br><h3><a href="Seicross/">Seicross Arcade Multi</a></h3><strong>Nichibutsu / Alice &middot; 1981-1984</strong><br><em>4 selectable entries &middot; Horizontal and vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seicross/Seicross_Pocket.zip">Download 1.0.1</a> &middot; <a href="Seicross/README.md">Game guide</a></td>
+<td align="center" valign="top" width="50%"><a href="Seicross/"><img src="docs/assets/marquees/seicross-color.webp" alt="Seicross arcade artwork" width="480"></a><br><h3><a href="Seicross/">Seicross Arcade Multi</a></h3><strong>Nichibutsu / Alice &middot; 1981-1984</strong><br><em>4 selectable entries &middot; Horizontal and vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seicross/Seicross_Pocket.zip">Download 1.0.2</a> &middot; <a href="Seicross/README.md">Game guide</a></td>
 <td align="center" valign="top" width="50%">
 <a href="Solomons_Key/"><img src="docs/assets/readme/solomon.jpg" alt="Solomon's Key arcade marquee" width="480"></a><br>
 <h3><a href="Solomons_Key/">Solomon's Key</a></h3>
@@ -232,7 +232,7 @@ Puzzle-platform action with Dana's block magic. Owner-tested; timing qualificati
 </tr>
 <tr>
 <td align="center" valign="top" width="50%"><a href="Sunsoft_Arcade_Collection/"><img src="docs/assets/arcade/sunsoft-markham.png" alt="Sunsoft Arcade Collection — Markham aircraft" width="480"></a><br><h3><a href="Sunsoft_Arcade_Collection/">Sunsoft Arcade Collection</a></h3><strong>Sun Electronics &middot; 1983-1985</strong><br><em>7-game Arcade Multi &middot; Horizontal</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sunsoft_Arcade_Collection/SunsoftArcadeCollection_Pocket.zip">Download 1.0.1</a> &middot; <a href="Sunsoft_Arcade_Collection/README.md">Game guide</a></td>
-<td align="center" valign="top" width="50%"><a href="Taito_F2/"><img src="docs/assets/arcade/taito-f2/marquee-20261212.webp" alt="Taito F2 Arcade Collection marquee" width="480"></a><br><h3><a href="Taito_F2/">Taito F2 Arcade Collection</a></h3><strong>Taito · 1988–1993</strong><br><em>26 selectable sets · Horizontal and vertical</em><br><br>Don Doko Don, Liquid Kids, Metal Black, Growl, Final Blow and more. Owner-tested P101; Final Blow sprite repair and timing passed.<br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip">Download 1.0.0</a> · <a href="Taito_F2/#game-and-mame-rom-catalogue">All games &amp; ROM names</a></td>
+<td align="center" valign="top" width="50%"><a href="Taito_F2/"><img src="docs/assets/arcade/taito-f2/marquee-20261212.webp" alt="Taito F2 Arcade Collection marquee" width="480"></a><br><h3><a href="Taito_F2/">Taito F2 Arcade Collection</a></h3><strong>Taito · 1988–1993</strong><br><em>26 selectable sets · Horizontal and vertical</em><br><br>Don Doko Don, Liquid Kids, Metal Black, Growl, Final Blow and more. Owner-tested P101; Final Blow sprite repair and timing passed.<br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip">Download 1.0.1</a> · <a href="Taito_F2/#game-and-mame-rom-catalogue">All games &amp; ROM names</a></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="50%"><a href="Taito_L_System/"><img src="docs/assets/arcade/taitol-bazset.webp" alt="Taito L System — Raimais racing craft and mechanical insect" width="480"></a><br><h3><a href="Taito_L_System/">Taito L System</a></h3><strong>Taito &middot; 1988-1993</strong><br><em>13 game families &middot; 35 variants &middot; Horizontal and vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_L_System/Taito_L_System_Pocket.zip">Download 1.0.0</a> &middot; <a href="Taito_L_System/README.md">Game guide</a></td>
@@ -438,3 +438,17 @@ Follow me on Patreon for conversations, Quips and sneak peeks at upcoming projec
 [Back to the arcade](#-browse-the-arcade)
 
 </div>
+
+
+## December 13, 2026 - curated ROM compatibility update
+
+No new FPGA compilation. Every listed new ROM and existing builder entry has passed the Windows conversion hash check. Regional variants are intentionally limited to avoid menu clutter. Rally 1 excluded because it already has an independent Library core.
+
+- **Asuka and Asuka 1.0.2**: Asuka & Asuka (Japan).
+- **Bonze Adventure 1.0.1**: Jigoku Meguri (Japan).
+- **Great 1000 Miles Rally 2 1.0.1**: Great 1000 Miles Rally 2 (USA).
+- **Irem M62 1.0.1**: Spartan X (Japan), Spelunker (Japan), Lode Runner III (Japan).
+- **Nintendo 8080 1.0.1**: Bandido.
+- **Sega System E 1.0.1**: Astro Flash (Japan).
+- **Seicross 1.0.2**: Radical Radial (Japan).
+- **Taito F2 1.0.1**: Cameltry (Japan), Dino Rex (Japan), Don Doko Don (Japan), Drift Out (Japan), Euro Champ '92 (Japan), Final Blow (Japan), Hat Trick Hero (USA), Runark (Japan), Gun & Frontier (Japan), Mizubaku Daibouken (Japan), Mega Blast (Japan), Metal Black (Japan), PuLiRuLa (Japan), Majestic Twelve (Japan), The Ninja Kids (Japan), Thunder Fox (Japan).

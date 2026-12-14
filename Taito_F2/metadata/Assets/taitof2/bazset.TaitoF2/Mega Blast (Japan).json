@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "roms/Mega Blast (Japan).rom",
+        "md5": "176f75d585b0d14f35297a20ef70ea43"
+      }
+    ],
+    "memory_writes": []
+  }
+}

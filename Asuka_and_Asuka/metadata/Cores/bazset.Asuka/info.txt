@@ -1,2 +1,4 @@
 Asuka Shoot 'em Up Collection
 Three owner-tested games: Asuka & Asuka, Earth Joker, Galmedes. Shared P011 FPGA image. Happy Gaming!
+
+Compatibility update 1.0.2: Asuka & Asuka (Japan). Existing FPGA bitstream unchanged. New ROMs are produced by the included Windows builder from your own MAME archives. No game ROMs included. The builder now uses readable game-title filenames; rebuild existing ROMs if desired.
