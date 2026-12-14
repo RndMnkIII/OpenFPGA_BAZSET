@@ -20,7 +20,7 @@ Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee f
 
 ## 🎮 New to Analogue Pocket? Start here!
 
-**New: [BAZSET Pocket Manager for Windows](https://bazset.github.io/OpenFPGA_BAZSET/pocket-manager/)** — install, update, repair and manage the released arcade collection, with live catalogue updates and your own MAME ZIPs. [Source and release information](Pocket_Manager/).
+**[BAZSET Pocket Manager v0.4.5 for Windows](https://bazset.github.io/OpenFPGA_BAZSET/pocket-manager/)** — install and repair BAZSET and eligible community openFPGA cores, browse a dedicated marquee gallery, run background batches, save SD profiles and safely eject your card. Live catalogue updates and authorized online/local game files. [Source and release information](Pocket_Manager/).
 
 **No FPGA compiling required.** If this is your first BAZSET arcade core, follow the illustrated guide. It shows how to install the core, choose your own arcade ZIP, run the ROM Builder, and put the generated game data on your Pocket SD card.
 

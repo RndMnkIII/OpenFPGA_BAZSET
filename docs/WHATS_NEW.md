@@ -3,6 +3,12 @@
 
 # What's new
 
+## December 14, 2026 — Pocket Manager v0.4.5
+
+- [Download Pocket Manager for Windows](pocket-manager/): streamlined navigation, readable collection while downloading, five concurrent core workers (up to 12 network file transfers), separate card and network progress, activity spinner, repair and safe cancellation.
+- Dedicated marquee gallery detects known generic Jotego placeholders and missing art, keeps private custom grayscale imports for offline reuse, and supports browsing during background work.
+- SD card checks, confirmed CHKDSK repair, safe eject, profile management and a clearer handheld taskbar icon. ROM-free portable ZIP and complete source published. Actual game compatibility remains subject to hardware testing.
+
 ## December 14, 2026 - Pocket Manager v0.3.11
 
 - [Pocket Manager](pocket-manager/) opens directly to a full compact marquee gallery. Click any thumbnail for a larger artwork picker; click a choice to save it and return immediately to the same location. Custom grayscale import and automatic backups retained.

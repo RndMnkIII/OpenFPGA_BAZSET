@@ -77,3 +77,13 @@ Actual v0.3.3 worker installed v0.3.4 in its exact original fixture folder, rest
 
 ## v0.3.11 - click-to-change gallery
 - Windows x64 test Gallery0311: cached real Bubble Bobble alternatives on a temporary SD fixture; 49 compact visible tiles at 1300 x 840, 25 present and 22 missing. No picker automatically opened, missing filter matched, clicking a real alternate verified native bytes and selection receipt, automatically closed the picker and preserved scroll. Cancelling preserved bytes. Custom image imported at 521 x 165 with correctly fitted grayscale pixels, then returned automatically. No physical SD card modified.
+
+
+## v0.4.5 qualification — December 14, 2026
+
+- Windows x64 .NET Framework compile passed.
+- Actual UI automated fixture at 900/1280/1920 pixels passed; newest-only 405 vs 437 eligible displayed variants in the cached catalogue, persistent filter/check behavior, visible collection during work, SD writes blocked with readable theme, three gallery-to-download transitions without interrupting the active token, safe stop and close.
+- Parallel offline synthetic fixture: five cores started before the first asset result; verified nine synthetic game-like payloads across a bounded package group; repeat sync retained data and used checksum receipts; no unnecessary writes; cancellation/restart checkpoints and transient retry passed. Analogizer exclusion includes repository-only alternatives.
+- Verified custom native artwork conversion/readback and offline reuse. Recognizes the exact shared Jotego placeholder; local custom art and source images are not in the published package.
+- Live owner observation of the previous private v0.4.4: CPS2 checked 320 required files (10.2 GB) in 592.8 seconds, zero network transfer and zero required missing. This is not a performance benchmark for the new version or a hardware gameplay claim. Full SD repair and gameplay must be independently tested.
+- Gallery and collection screenshots depict the actual application; any sample queue is a demonstration. No ROM files or private logs are bundled.
