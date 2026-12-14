@@ -41,3 +41,11 @@ Run from the repository root:
 - python tools/audit_public_site.py
 
 These checks do not replace game-specific ROM conversion tests, private hardware validation or permission checks.
+
+## Deployment verification
+
+- GitHub Actions catalogue check and GitHub Pages deployment both succeeded for commit 5150ab3.
+- Live website: 40 project cards, 40 common setup/project panels, 194 of 194 unique HTML image/style/script asset requests succeeded.
+- Browser QA: desktop 1365 px and mobile 390 px have no horizontal overflow. Release filter returns 31 cards. Search finds Maze of Flott, Astro Flash, Spartan X, Oedo Fight, Kaiketsu Yanchamaru and Wizard of Wor in the correct cores. Asuka game-info dialog displays Maze of Flott and the new ROM Builder content.
+- All 31 released core IDs have matching records in the public openFPGA Library. Wizard of Wor submission #2335 is closed and its platform/card is indexed.
+- MiSTer distribution: 99 MRA definitions and 76 RBF files are present in the downloader index; all 99 MRA files now parse after removing a stray XML comment terminator in Pushman. Existing RBF files and ROM recipes were not changed. The MiSTer README links to the actual BAZSET downloader rather than the generic template. Qix and Kyugo placeholder pages have updated artwork and full guide links; permission holds remain intact.
