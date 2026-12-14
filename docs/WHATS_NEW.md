@@ -3,6 +3,10 @@
 
 # What's new
 
+## December 14, 2026 - Pocket Manager v0.3.9
+
+- [Pocket Manager](pocket-manager/) now defaults to a complete private SD card profile: exact files, cores and exclusions, custom marquees, settings and saves. Restore a blank card offline from the verified local backup; matching partial restores can resume. Smaller download profiles remain supported.
+
 ## December 14, 2026 - Pocket Manager v0.3.8 and Galaxian branding
 
 - [Pocket Manager](pocket-manager/) v0.3.8: compact one-click marquee gallery with custom greyscale import, SD card profiles, simplified newest-build filter and online-first verified BAZSET game files with local MAME fallback.
