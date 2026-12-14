@@ -14,7 +14,7 @@
 
 [![Download](https://img.shields.io/badge/DOWNLOAD-Public_beta_B01-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_1_2/SegaSystem12_Pocket.zip) [![How to install](https://img.shields.io/badge/START_HERE-ROM_Builder_Tutorial-f5bc2b?style=for-the-badge&logo=bookstack&logoColor=0b1727)](../docs/ROM_BUILDER_GUIDE.md)
 
-[MiSTer source and history](https://github.com/bazset/BAZSET_CORES/tree/main/Sega_System_1_2) · [Full ROM catalogue](#game-and-mame-rom-catalogue) · [All BAZSET Cores](../)
+[Public Pocket FPGA source](source/) · [Full ROM catalogue](#game-and-mame-rom-catalogue) · [All BAZSET Cores](../)
 
 [Controls](#play-controls) &nbsp; · &nbsp; [Setup](#pocket-setup) &nbsp; · &nbsp; [Playing tips](#play-tips) &nbsp; · &nbsp; [Hardware](#arcade-board) &nbsp; · &nbsp; [Gallery](#arcade-gallery)
 

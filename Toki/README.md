@@ -63,8 +63,8 @@ A wicked spell has turned our hero into an ape! Spit magical projectiles, leap o
 
 <table>
 <tr>
-<td align="center" width="50%"><img src="https://i.blogs.es/094490/180719-mejores1989-19/450_1000.webp" alt="Arcade action" width="320"><br><b>Arcade action</b></td>
-<td align="center" width="50%"><img src="https://www.retrobros.es/wp-content/uploads/2015/04/boss3-2.jpg" alt="Boss battle" width="320"><br><b>Boss battle</b></td>
+<td align="center" width="50%"><img src="../docs/assets/references/toki/arcade-action-79e5ec02.webp" alt="Arcade action" width="320"><br><b>Arcade action</b></td>
+<td align="center" width="50%"><img src="../docs/assets/references/toki/boss-battle-536b6b59.webp" alt="Boss battle" width="320"><br><b>Boss battle</b></td>
 </tr>
 </table>
 

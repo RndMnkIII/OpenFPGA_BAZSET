@@ -54,14 +54,14 @@ Leave the everyday world behind and step into Data East’s fantasy shooting adv
 <summary>View the original arcade artwork</summary>
 
 <p align="center">
-<img src="https://images.launchbox-app.com/0907c132-df56-4af7-852c-5e293c70a071.jpg" alt="Dragon Gun — Original North American promotional flyer" width="390">
+<img src="../docs/assets/references/dragon_gun/dragon-gun-original-north-american-promotional-f-d6d88b78.webp" alt="Dragon Gun — Original North American promotional flyer" width="390">
 </p>
 
 </details>
 
 <table>
-<tr><td align="center" width="50%"><img src="https://images.launchbox-app.com/0907c132-df56-4af7-852c-5e293c70a071.jpg" alt="Original North American promotional flyer" width="320"><br><b>Original North American promotional flyer</b></td><td align="center" width="50%"><img src="https://images.launchbox-app.com/5cc561fc-5541-4d47-878a-217d02c4a2c8.png" alt="Arcade title screen" width="320"><br><b>Arcade title screen</b></td></tr>
-<tr><td align="center" width="50%"><img src="https://images.launchbox-app.com/36106feb-cc6b-4a97-931a-95c9e153d105.png" alt="Original arcade cabinet reference" width="320"><br><b>Original arcade cabinet reference</b></td><td align="center" width="50%"><img src="https://images.launchbox-app.com/10cd4df9-9771-471d-8b05-702f148f36db.png" alt="Arcade marquee" width="320"><br><b>Arcade marquee</b></td></tr>
+<tr><td align="center" width="50%"><img src="../docs/assets/references/dragon_gun/dragon-gun-original-north-american-promotional-f-d6d88b78.webp" alt="Original North American promotional flyer" width="320"><br><b>Original North American promotional flyer</b></td><td align="center" width="50%"><img src="../docs/assets/references/dragon_gun/arcade-title-screen-74c411ec.webp" alt="Arcade title screen" width="320"><br><b>Arcade title screen</b></td></tr>
+<tr><td align="center" width="50%"><img src="../docs/assets/references/dragon_gun/original-arcade-cabinet-reference-de6dceeb.webp" alt="Original arcade cabinet reference" width="320"><br><b>Original arcade cabinet reference</b></td><td align="center" width="50%"><img src="../docs/assets/references/dragon_gun/arcade-marquee-8b64102f.webp" alt="Arcade marquee" width="320"><br><b>Arcade marquee</b></td></tr>
 </table>
 
 *Images are original arcade references from the [LaunchBox Games Database](https://gamesdb.launchbox-app.com/games/details/35995-dragon-gun), not BAZSET Pocket captures. Game imagery belongs to its respective rights holders.*

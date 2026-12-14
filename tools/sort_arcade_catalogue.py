@@ -150,6 +150,11 @@ def main():
     print("Development / experimental:", " | ".join(projects[k][1] for k in development))
     print(f"{len(released)} released, {len(development)} development, {len(ordered)} total")
 
+    if args.check:
+        from audit_public_site import main as audit_public_site
+        if audit_public_site():
+            raise SystemExit(1)
+
 if __name__ == "__main__":
     main()
 

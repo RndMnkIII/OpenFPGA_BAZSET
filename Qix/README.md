@@ -26,6 +26,18 @@ Watch how the outline changes as the player claims territory. Look for the momen
 
 The player draws a boundary to claim sections of the screen. Longer lines leave more time for danger to reach the unfinished edge.
 
+
+
+## Arcade gameplay reference
+
+<img src="../docs/assets/references/qix/qix-mame-reference.webp" width="260" alt="qix original arcade gameplay reference">
+
+*Original arcade/MAME reference imagery, not a capture from the Pocket core.* [Artwork sources](../docs/assets/references/README.md)
+
+## Pocket compatibility and setup
+
+No released ZIP, public ROM Builder or installation instructions are provided until redistribution permission is secured. Do not treat the private owner test as complete multiplayer or Dock qualification.
+
 ## Follow BAZSET
 
 [Watch BAZSET Sundays on Patreon](https://www.patreon.com/collection/2550315?view=expanded) · My FPGA video roundup

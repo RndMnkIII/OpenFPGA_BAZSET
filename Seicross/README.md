@@ -58,7 +58,7 @@ Three early arcade games on one Pocket core: ride a futuristic bike in Seicross,
 <a name="arcade-gallery"></a>
 ## Screenshots and arcade artwork
 
-<table><tr><td align="center"><img src="https://images.launchbox-app.com/8d3238f1-ddb5-4b86-995f-7b2f223b4dfc.png" alt="Seicross original arcade title" width="240"><br>Original title screen</td><td align="center"><img src="https://images.launchbox-app.com/67118585-fad1-4bd3-92a6-89fa692252ab.png" alt="Seicross original arcade gameplay" width="240"><br>Original gameplay</td></tr></table>
+<table><tr><td align="center"><img src="../docs/assets/references/seicross/seicross-original-arcade-title-98805c7a.webp" alt="Seicross original arcade title" width="240"><br>Original title screen</td><td align="center"><img src="../docs/assets/references/seicross/seicross-original-arcade-gameplay-3c601d0c.webp" alt="Seicross original arcade gameplay" width="240"><br>Original gameplay</td></tr></table>
 
 Historical reference images, not Pocket captures. [LaunchBox gallery](https://gamesdb.launchbox-app.com/games/images/38779-seicross). Original title artwork and trademarks belong to their respective rights holders.
 

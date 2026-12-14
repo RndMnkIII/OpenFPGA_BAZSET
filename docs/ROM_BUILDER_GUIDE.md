@@ -132,7 +132,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 | [Great 1000 Miles Rally 2](../Great_1000_Miles_Rally_2/) - B01 | gtmr2.zip (gtmr2a merged) | Assets/gtmr2/common/gtmr2a.rom |
 | [Mug Smashers](../Mug_Smashers/) - 1.0.0 (P012) | `mugsmash.zip` | `Assets/mugsmash/common/mugsmash.rom` |
 | [Bonze Adventure](../Bonze_Adventure/) - 1.0.0 (P011) | `bonzeadv.zip` and `cchip.zip` (cchip_upd78c11.bin; CRC32 43021521) | `Assets/bonzeadv/common/bonzeadv.rom` |
-| [Gorf](../Gorf/) - 1.1.0 (B02) | `gorf.zip` (World, eight 4 KiB program chips) and `votrsc01.zip` (sc01.bin; rebuild B01 assets) | `Assets/gorf/common/gorf.rom` |
+| [Gorf](../Gorf/) - 1.1.0 (B02) | `gorf.zip` (World, eight 4 KiB program chips) and `votrsc01.zip` (sc01.bin; rebuild B01 assets) | `Assets/gorf/common/gorf.rom`; native [Windows EXE](../Gorf/BAZSET_Gorf_ROM_Builder.exe) |
 | [Irem M62](../Irem_M62/) - 1.0.0 (P014) | ldrun.zip, ldrun2.zip, ldrun3.zip, ldrun4.zip, kungfum.zip, horizon.zip, battroad.zip, kidniki.zip, spelunkr.zip, spelunk2.zip, youjyudn.zip | Assets/iremm62/bazset.IremM62/roms/<set>.rom (657,700 bytes each) |
 | [Mr. Do!](../Mr_Do/) - 1.0.0 (P014) | mrdo.zip | Assets/mrdo/common/mrdo.rom (57,751 bytes) |
 | [Asuka Shoot 'em Up Collection](../Asuka_and_Asuka/) - 1.0.1 | asuka.zip, earthjkr.zip, galmedes.zip | Assets/asuka/common/{asuka,earthjkr,galmedes}.rom (2,359,296 bytes each) |

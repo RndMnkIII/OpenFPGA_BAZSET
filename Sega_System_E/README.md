@@ -61,7 +61,7 @@ Eight arcade games, one Pocket core: the colorful worlds of Fantasy Zone II, Opa
 
 [View the colour marquee](../docs/assets/arcade/segasysteme-opa.png) · [Pocket preview](../docs/assets/marquees/segasysteme.png) · [Earlier Opa-Opa layout](https://github.com/bazset/OpenFPGA_BAZSET/blob/595ce33/docs/assets/arcade/segasysteme-marquee.webp)
 
-<table><tr><td align="center"><img src="https://images.launchbox-app.com/r2_5c9ccf4e-1aa8-48da-858a-4a12efb35e82.png" alt="Fantasy Zone II gameplay reference" width="240"><br>Fantasy Zone II</td><td align="center"><img src="https://nicole.express/assets/img/spinny/mr-die.jpg" alt="Megumi Rescue arcade gameplay" width="180"><br>Megumi Rescue</td></tr></table>
+<table><tr><td align="center"><img src="../docs/assets/references/sega_system_e/fantasy-zone-ii-gameplay-reference-6ee50d98.webp" alt="Fantasy Zone II gameplay reference" width="240"><br>Fantasy Zone II</td><td align="center"><img src="../docs/assets/references/sega_system_e/megumi-rescue-arcade-gameplay-6eeb7775.webp" alt="Megumi Rescue arcade gameplay" width="180"><br>Megumi Rescue</td></tr></table>
 
 Historical references, not Pocket captures. [Fantasy Zone II gallery](https://www.mobygames.com/game/13332/fantasy-zone-ii/screenshots/) and [Megumi Rescue history](https://nicole.express/2023/megumi-rescue-thyself.html). The marquee features Opa-Opa artwork from [SEGA Forever](https://x.com/SEGAForever/status/1391123011017773057). Original artwork and trademarks belong to their rights holders.
 

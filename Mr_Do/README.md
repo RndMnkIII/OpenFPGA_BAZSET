@@ -55,7 +55,7 @@ Dig tunnels, collect cherries, dodge monsters and use your power ball or falling
 
 [View the colour marquee](../docs/assets/arcade/mrdo-flyer.webp) · [Pocket preview](../docs/assets/marquees/mrdo.png) · [Original Mr. Do! artwork](https://images.launchbox-app.com/2d25316a-3eb2-4704-b13b-ed21313aacb5.jpg)
 
-<table><tr><td align="center"><img src="https://images.launchbox-app.com/177cdce8-0574-4079-96f8-a27d77e0fbf9.png" alt="Original Mr. Do! arcade title screen" width="192"><br>Original title</td><td align="center"><img src="https://images.launchbox-app.com/b9e6fadc-0528-48b0-b40a-08648ba49e31.png" alt="Original Mr. Do! arcade gameplay" width="192"><br>Original gameplay</td></tr></table>
+<table><tr><td align="center"><img src="../docs/assets/references/mr_do/original-mr-do-arcade-title-screen-acd1e9b0.webp" alt="Original Mr. Do! arcade title screen" width="192"><br>Original title</td><td align="center"><img src="../docs/assets/references/mr_do/original-mr-do-arcade-gameplay-2fb44467.webp" alt="Original Mr. Do! arcade gameplay" width="192"><br>Original gameplay</td></tr></table>
 
 Historical reference images, not Pocket captures. [LaunchBox arcade image gallery](https://gamesdb.launchbox-app.com/games/images/26702-mr-do) &middot; [Universal's 1982 arcade flyer](https://flyers.arcade-museum.com/videogames/show/4070). Original game art belongs to its rights holders.
 

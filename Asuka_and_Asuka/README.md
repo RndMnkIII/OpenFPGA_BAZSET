@@ -72,14 +72,14 @@ A collection of three vertical arcade shooters and bonus maze game Maze of Flott
 <summary>View the original arcade artwork</summary>
 
 <p align="center">
-<img src="https://images.launchbox-app.com/de7b0a91-8dc4-4eb3-be92-0457bb151836.jpg" alt="Asuka &amp; Asuka - Original arcade promotional flyer" width="390">
+<img src="../docs/assets/references/asuka_and_asuka/asuka-asuka-original-arcade-promotional-flyer-44a38478.webp" alt="Asuka &amp; Asuka - Original arcade promotional flyer" width="390">
 </p>
 
 </details>
 
 <table>
-<tr><td align="center" width="50%"><img src="https://images.launchbox-app.com/de7b0a91-8dc4-4eb3-be92-0457bb151836.jpg" alt="Original arcade flyer" width="320"><br><b>Original arcade flyer</b></td><td align="center" width="50%"><img src="https://images.launchbox-app.com/e2ff8b09-2020-4bb4-b250-471da126ce4a.png" alt="Original arcade gameplay" width="240"><br><b>Arcade gameplay</b></td></tr>
-<tr><td align="center" width="50%"><img src="https://images.launchbox-app.com/70be960f-4561-4b58-a9dd-50a1933ee906.png" alt="Original arcade title screen" width="240"><br><b>Arcade title screen</b></td><td align="center" width="50%"><img src="https://images.launchbox-app.com/7233c25e-7300-4ae8-bb0e-f13c6c336a7a.png" alt="Original arcade circuit board" width="320"><br><b>Original arcade PCB</b></td></tr>
+<tr><td align="center" width="50%"><img src="../docs/assets/references/asuka_and_asuka/asuka-asuka-original-arcade-promotional-flyer-44a38478.webp" alt="Original arcade flyer" width="320"><br><b>Original arcade flyer</b></td><td align="center" width="50%"><img src="../docs/assets/references/asuka_and_asuka/original-arcade-gameplay-47bb7c48.webp" alt="Original arcade gameplay" width="240"><br><b>Arcade gameplay</b></td></tr>
+<tr><td align="center" width="50%"><img src="../docs/assets/references/asuka_and_asuka/original-arcade-title-screen-72077e5a.webp" alt="Original arcade title screen" width="240"><br><b>Arcade title screen</b></td><td align="center" width="50%"><img src="../docs/assets/references/asuka_and_asuka/original-arcade-circuit-board-58d3a526.webp" alt="Original arcade circuit board" width="320"><br><b>Original arcade PCB</b></td></tr>
 </table>
 
 *Original arcade references from the [LaunchBox Games Database](https://gamesdb.launchbox-app.com/games/images/11637-asuka-asuka), not BAZSET Pocket captures. Artwork belongs to its respective rights holders.*

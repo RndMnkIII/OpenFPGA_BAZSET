@@ -39,6 +39,14 @@ The builder verifies the seven program chips and the speech chip data, assembles
 
 *Owner-supplied original Midway marquee artwork; original rights remain with their holders. The Pocket uses a 521 x 165 grayscale conversion of this same image.* [Pocket marquee preview](../docs/assets/marquees/wizardofwor.png) · [Original sales flyer](https://flyers.arcade-museum.com/videogames/show/1308) · [Arcade record and imagery](https://gamesdb.launchbox-app.com/games/images/40173-wizard-of-wor)
 
+
+
+## Arcade gameplay reference
+
+<img src="../docs/assets/references/wizard_of_wor/wow-mame-reference.webp" width="260" alt="wow original arcade gameplay reference">
+
+*Original arcade/MAME reference imagery, not a capture from the Pocket core.* [Artwork sources](../docs/assets/references/README.md)
+
 ## Playing tips
 
 Watch the radar and keep track of the maze entrances. Use corners and long corridors to line up shots before creatures approach. Two-player cooperation is part of the original arcade design.

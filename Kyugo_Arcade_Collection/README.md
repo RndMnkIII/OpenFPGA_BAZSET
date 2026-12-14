@@ -26,6 +26,18 @@ Compare the opening of Airwolf with Gyrodine. Watch the direction the scenery mo
 
 The collection covers Airwolf, Flashgal, Gyrodine, Legend, Repulse and S.R.D. Mission.
 
+
+
+## Arcade gameplay reference
+
+<img src="../docs/assets/references/kyugo_arcade_collection/airwolf-mame-reference.webp" width="260" alt="airwolf original arcade gameplay reference"> <img src="../docs/assets/references/kyugo_arcade_collection/gyrodine-mame-reference.webp" width="260" alt="gyrodine original arcade gameplay reference">
+
+*Original arcade/MAME reference imagery, not a capture from the Pocket core.* [Artwork sources](../docs/assets/references/README.md)
+
+## Pocket compatibility and setup
+
+No released ZIP, public ROM Builder or installation instructions are provided until redistribution permission is secured. Do not treat the private owner test as complete multiplayer or Dock qualification.
+
 ## Follow BAZSET
 
 [Watch BAZSET Sundays on Patreon](https://www.patreon.com/collection/2550315?view=expanded) · My FPGA video roundup

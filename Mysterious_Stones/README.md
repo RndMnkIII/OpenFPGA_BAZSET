@@ -46,6 +46,14 @@ Explore ancient temples, fight enemies and uncover mysterious artifacts in Techn
 
 These are actual RTL simulation captures, not photographs of Pocket hardware.
 
+
+
+## Arcade gameplay reference
+
+<img src="../docs/assets/references/mysterious_stones/mystston-mame-reference.webp" width="260" alt="mystston original arcade gameplay reference">
+
+*Original arcade/MAME reference imagery, not a capture from the Pocket core.* [Artwork sources](../docs/assets/references/README.md)
+
 <a name="guide-history"></a>
 
 ## Did you know?

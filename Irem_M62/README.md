@@ -64,10 +64,10 @@ Lot Lot is not included (upstream incomplete).
 <a name="arcade-gallery"></a>
 ## Screenshots and arcade artwork
 
-[View the colour marquee](../docs/assets/arcade/iremm62-kungfu.png) · [Pocket preview](../docs/assets/marquees/iremm62.png) · [Original Kung-Fu Master artwork](https://images.launchbox-app.com/4b621a28-3086-45f4-bf70-fb210777ee4a.jpg)
+[View the colour marquee](../docs/assets/arcade/iremm62-kungfu.png) · [Pocket preview](../docs/assets/marquees/iremm62.png) · [Original Kung-Fu Master artwork](../docs/assets/references/irem_m62/historical-arcade-flyer-0c9c7c00.webp)
 
-<table><tr><td align="center"><img src="https://images.launchbox-app.com/d1fa2f62-02fe-4606-936e-8ccab6a9ba1f.png" alt="Kung-Fu Master original arcade gameplay" width="320"><br>Kung-Fu Master</td><td align="center"><img src="https://images.launchbox-app.com/21276fea-c365-4875-8cda-80c0c39ddcff.png" alt="Kid Niki original arcade gameplay" width="320"><br>Kid Niki</td></tr></table>
-<details><summary>Original Kung-Fu Master arcade flyer</summary><img src="https://images.launchbox-app.com/4b621a28-3086-45f4-bf70-fb210777ee4a.jpg" width="420" alt="Historical arcade flyer"></details>
+<table><tr><td align="center"><img src="../docs/assets/references/irem_m62/kung-fu-master-original-arcade-gameplay-759a962c.webp" alt="Kung-Fu Master original arcade gameplay" width="320"><br>Kung-Fu Master</td><td align="center"><img src="../docs/assets/references/irem_m62/kid-niki-original-arcade-gameplay-f2d63c9b.webp" alt="Kid Niki original arcade gameplay" width="320"><br>Kid Niki</td></tr></table>
+<details><summary>Original Kung-Fu Master arcade flyer</summary><img src="../docs/assets/references/irem_m62/historical-arcade-flyer-0c9c7c00.webp" width="420" alt="Historical arcade flyer"></details>
 
 Historical reference images, not Pocket captures: [Kung-Fu Master gallery](https://gamesdb.launchbox-app.com/games/images/8406-kung-fu-master) and [Kid Niki gallery](https://gamesdb.launchbox-app.com/games/images/20377-kid-niki-radical-ninja). Original arcade artwork belongs to its respective rights holders. Pocket system slate is the owner-tested original BAZSET design.
 

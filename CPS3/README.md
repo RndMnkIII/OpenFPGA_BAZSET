@@ -115,7 +115,7 @@ For the original Street Fighter III games, learn the three strengths of punches 
 
 ## 🛠️ Inside the arcade hardware
 
-<img src="https://images.launchbox-app.com/d7d34fc9-2d49-4b02-8e2c-be232163627c.png" alt="Street Fighter III New Generation original arcade PCB" width="380">
+<img src="../docs/assets/references/cps3/street-fighter-iii-new-generation-original-arcad-aaa9d080.webp" alt="Street Fighter III New Generation original arcade PCB" width="380">
 
 *Original arcade circuitry reference: [LaunchBox Games Database](https://gamesdb.launchbox-app.com/games/images/12251-street-fighter-iii-new-generation).*
 

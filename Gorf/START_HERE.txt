@@ -1,12 +1,9 @@
-BAZSET Gorf - 1.1.0 (B02 / P016)
-Owner-tested on Analogue Pocket, now with independently synthesized speech.
-IMPORTANT: B02 requires a new 33,280-byte gorf.rom. The old 32,768-byte B01 asset will not load.
-1. Extract this ZIP and copy Cores and Platforms to the root of your Pocket SD card.
-2. Run ROM Builder/gorf_b02_gui.py with Python 3 and Tkinter.
-3. Choose your own Gorf World gorf.zip and your own votrsc01.zip containing sc01.bin.
-4. Build a NEW gorf.rom; back up the B01 asset and replace Assets/gorf/common/gorf.rom.
-5. Launch Gorf. D-pad move; A/B fire; Select coin; Start start.
-CLI: python "ROM Builder/gorf_b02_builder.py" gorf.zip votrsc01.zip gorf.rom
-Optional --revision program1 supports the separately verified Program 1 builder manifest; not hardware tested.
-No game ROM, chip ROM, phoneme parameters, or recorded speech samples are included.
-Happy Gaming!
+BAZSET Gorf 1.1.0 (B02 / P016) - owner-tested, with synthesized speech.
+1. Extract Cores, Platforms and Assets to the Pocket SD root.
+2. Run ROM Builder/BAZSET_Gorf_ROM_Builder.exe (Windows; no Python needed).
+3. Select your own gorf.zip and votrsc01.zip (SC-01, not SC-01A); choose the SD root.
+4. Back up any existing B01 gorf.rom. The new 33,280-byte B02 asset is required.
+5. The builder writes Assets/gorf/common/gorf.rom; it refuses to overwrite differing data.
+World is hardware tested; Program 1 is builder-verified only. Python fallback is included:
+python "ROM Builder/gorf_b02_builder.py" gorf.zip votrsc01.zip gorf.rom
+No commercial ROMs, chip ROMs or recorded speech samples included. Happy Gaming!

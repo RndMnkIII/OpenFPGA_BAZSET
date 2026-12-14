@@ -57,7 +57,7 @@ All 16 sets are selectable. The additional sets have passed local ROM conversion
 
 ### Ninja-Kid II (1987)
 
-<img src="https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_1.5/c_scale%2Cw_500/store/software/switch/70010000006264/0e91e1164708e4341d3d62311ca1692fcff06d9e4f07b846aa7569421be00b75" alt="Ninja-Kid II historical gameplay reference" width="480">
+<img src="../docs/assets/references/upl_arcade_collection/ninja-kid-ii-historical-gameplay-reference-e3b7fb93.webp" alt="Ninja-Kid II historical gameplay reference" width="480">
 
 Leap between ledges, use wall rebounds and tackle the monsters in every arena. [MAME hardware reference](https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=ninjakd2).
 
@@ -65,7 +65,7 @@ Leap between ledges, use wall rebounds and tackle the monsters in every arena. [
 
 ### Mutant Night (1987)
 
-<img src="https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_download_software_2/nswitchds_arcadearchivesmutantnight/NSwitchDS_ArcadeArchivesMutantNight_02.jpg" alt="Mutant Night historical gameplay reference" width="480">
+<img src="../docs/assets/references/upl_arcade_collection/mutant-night-historical-gameplay-reference-a72f8eee.webp" alt="Mutant Night historical gameplay reference" width="480">
 
 Guide the unusual one-eyed hero through surreal alien stages and use power-ups to overcome enemies. [MAME hardware reference](https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=mnight).
 
@@ -73,7 +73,7 @@ Guide the unusual one-eyed hero through surreal alien stages and use power-ups t
 
 ### Ark Area (1988)
 
-<img src="https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_ArcadeArchivesArkArea_image1280w.jpg" alt="Ark Area historical gameplay reference" width="480">
+<img src="../docs/assets/references/upl_arcade_collection/ark-area-historical-gameplay-reference-df753e2c.webp" alt="Ark Area historical gameplay reference" width="480">
 
 Survive waves of enemies across arena-like science-fiction battlefields. [MAME hardware reference](https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=arkarea).
 
@@ -81,7 +81,7 @@ Survive waves of enemies across arena-like science-fiction battlefields. [MAME h
 
 ### Atomic Robo-Kid (1988)
 
-<img src="https://i0.wp.com/thekingofgrabs.com/wp-content/uploads/2020/06/atomic-robo-kid-arcade-wide.png?fit=1200%2C900&amp;ssl=1" alt="Atomic Robo-Kid historical gameplay reference" width="480">
+<img src="../docs/assets/references/upl_arcade_collection/atomic-robo-kid-historical-gameplay-reference-b87ac232.webp" alt="Atomic Robo-Kid MAME arcade reference" width="480">
 
 Fly through branching mechanical worlds, collect weapons and take on enormous bosses. [MAME hardware reference](https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=robokid).
 
@@ -89,7 +89,7 @@ Fly through branching mechanical worlds, collect weapons and take on enormous bo
 
 ### Omega Fighter (1989)
 
-<img src="https://image.api.playstation.com/cdn/UP0571/CUSA13109_00/FREE_CONTENTmYFsshW08fOofH7nfG1K/RrBYlZUs_PREVIEW_SCREENSHOT4_175782.jpg" alt="Omega Fighter historical gameplay reference" width="480">
+<img src="../docs/assets/references/upl_arcade_collection/omega-fighter-historical-gameplay-reference-f63cf204.webp" alt="Omega Fighter historical gameplay reference" width="480">
 
 Risk point-blank attacks against giant enemy craft for higher scores. [MAME hardware reference](https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=omegaf).
 

@@ -54,7 +54,7 @@ Pick a marquee to see the game’s history, screenshots, tips and controls. The 
 Pilot a time-travelling fighter through historic battlefields in Taito's vertical shooter.<br><br>
 <img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"><br><br>
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Asuka_and_Asuka/Asuka_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.3-395f9f?style=flat-square" alt="Download Asuka core"></a><br><br>
-<a href="Asuka_and_Asuka/#pocket-setup">Setup</a> · <a href="Asuka_and_Asuka/#play-controls">Controls</a> · <a href="https://images.launchbox-app.com/de7b0a91-8dc4-4eb3-be92-0457bb151836.jpg">Original art</a>
+<a href="Asuka_and_Asuka/#pocket-setup">Setup</a> · <a href="Asuka_and_Asuka/#play-controls">Controls</a> · <a href="docs/assets/references/asuka_and_asuka/asuka-asuka-original-arcade-promotional-flyer-44a38478.webp">Original art</a>
 </td>
 <td align="center" valign="top" width="50%">
 <a href="B_Rap_Boys/"><img src="docs/assets/readme/brapboys.jpg" alt="B.Rap Boys arcade marquee" width="480"></a><br>
@@ -66,7 +66,7 @@ Roll into a hip-hop street brawl.<br><br>
 <a href="B_Rap_Boys/"><img src="https://img.shields.io/badge/VIEW-GAME%20PAGE-395f9f?style=flat-square" alt="View game page"></a>
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/B_Rap_Boys/BRapBoys_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download B.Rap Boys"></a>
 <br><a href="https://www.patreon.com/bazset/posts/b-rap-boys-1992-177829797"><img src="https://img.shields.io/badge/PLAY-Patreon_post-181818?style=flat-square&logo=patreon&logoColor=white" alt="BAZSET Patreon gameplay and release post"></a><br><br>
-<a href="B_Rap_Boys/#pocket-setup">Setup</a> · <a href="B_Rap_Boys/#play-controls">Controls</a> · <a href="https://rh-handhelds-content.nyc3.cdn.digitaloceanspaces.com/2025/07/brapboys-2.png">Original art</a>
+<a href="B_Rap_Boys/#pocket-setup">Setup</a> · <a href="B_Rap_Boys/#play-controls">Controls</a> · <a href="docs/assets/references/b_rap_boys/street-action-72d0845e.webp">Original art</a>
 </td>
 </tr>
 <tr>
@@ -80,7 +80,7 @@ Digitized martial artists clash in a historic arcade fighter.<br><br>
 <a href="Blood_Warrior/"><img src="https://img.shields.io/badge/VIEW-GAME%20PAGE-395f9f?style=flat-square" alt="View game page"></a>
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Blood_Warrior/BloodWarrior_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Blood Warrior"></a>
 <br><a href="https://www.patreon.com/bazset/posts/blood-warrior-177836765"><img src="https://img.shields.io/badge/PLAY-Patreon_post-181818?style=flat-square&logo=patreon&logoColor=white" alt="BAZSET Patreon gameplay and release post"></a><br><br>
-<a href="Blood_Warrior/#pocket-setup">Setup</a> · <a href="Blood_Warrior/#play-controls">Controls</a> · <a href="https://data.spludlow.co.uk/mame/machine/bloodwar.png">Original art</a>
+<a href="Blood_Warrior/#pocket-setup">Setup</a> · <a href="Blood_Warrior/#play-controls">Controls</a> · <a href="docs/assets/references/blood_warrior/arcade-combat-ninjataro-vs-kappa-ecd8ce4d.webp">Original art</a>
 </td>
 <td align="center" valign="top" width="50%">
 <a href="Bonks_Adventure/"><img src="docs/assets/readme/bonkadv.jpg" alt="Bonk's Adventure arcade marquee" width="480"></a><br>
@@ -91,7 +91,7 @@ Guide the prehistoric hero through short, colourful arcade stages, head-butting 
 <img src="https://img.shields.io/badge/CORE-B01%20Hardware%20tested-2ea44f?style=flat-square" alt="B01 Hardware tested"><br><br>
 <a href="Bonks_Adventure/"><img src="https://img.shields.io/badge/VIEW-GAME%20PAGE-395f9f?style=flat-square" alt="View game page"></a>
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Bonks_Adventure/BonksAdventure_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Bonk's Adventure"></a><br><br>
-<a href="Bonks_Adventure/#pocket-setup">Setup</a> · <a href="Bonks_Adventure/#play-controls">Controls</a> · <a href="https://images.launchbox-app.com/16827d46-7811-4a1d-a101-8c8a80e37818.jpg">Original art</a>
+<a href="Bonks_Adventure/#pocket-setup">Setup</a> · <a href="Bonks_Adventure/#play-controls">Controls</a> · <a href="docs/assets/references/bonks_adventure/bonk-s-adventure-original-european-arcade-flyer-adf1acfa.webp">Original art</a>
 </td>
 </tr>
 <tr>
@@ -104,7 +104,7 @@ A monk battles supernatural creatures through a colourful underworld.<br><br>
 <img src="https://img.shields.io/badge/CORE-1.0.1%20Released-238636?style=flat-square" alt="Released"><br><br>
 <a href="Bonze_Adventure/"><img src="https://img.shields.io/badge/VIEW-GAME%20PAGE-395f9f?style=flat-square" alt="View game page"></a>
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Bonze_Adventure/BonzeAdventure_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Bonze Adventure"></a><br><br>
-<a href="Bonze_Adventure/#pocket-setup">Setup</a> · <a href="Bonze_Adventure/#play-controls">Controls</a> · <a href="https://images.launchbox-app.com/ca3c316f-0e13-4df5-aecb-e4bcf017e406.jpg">Original art</a>
+<a href="Bonze_Adventure/#pocket-setup">Setup</a> · <a href="Bonze_Adventure/#play-controls">Controls</a> · <a href="docs/assets/references/bonze_adventure/bonze-adventure-original-japanese-promotional-fl-cd144f62.webp">Original art</a>
 </td>
 <td align="center" valign="top" width="50%">
 <a href="Chack_n_Pop/"><img src="docs/assets/readme/chaknpop.jpg" alt="Chack'n Pop arcade marquee" width="480"></a><br>
@@ -116,12 +116,12 @@ Rescue stolen hearts in a charming maze adventure.<br><br>
 <a href="Chack_n_Pop/"><img src="https://img.shields.io/badge/VIEW-GAME%20PAGE-395f9f?style=flat-square" alt="View game page"></a>
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Chack_n_Pop/ChacknPop_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Chack'n Pop"></a>
 <br><a href="https://www.patreon.com/bazset/posts/chackn-pop-taito-177447582"><img src="https://img.shields.io/badge/PLAY-Patreon_post-181818?style=flat-square&logo=patreon&logoColor=white" alt="BAZSET Patreon gameplay and release post"></a><br><br>
-<a href="Chack_n_Pop/#pocket-setup">Setup</a> · <a href="Chack_n_Pop/#play-controls">Controls</a> · <a href="https://cdn.antstream.com/drupal-files/styles/cover_fullsize/aspublic/game/chackn-pop_taito_arcade_game-image.jpg">Original art</a>
+<a href="Chack_n_Pop/#pocket-setup">Setup</a> · <a href="Chack_n_Pop/#play-controls">Controls</a> · <a href="docs/assets/references/chack_n_pop/chack-n-pop-arcade-artwork-a327ffe4.webp">Original art</a>
 </td>
 </tr>
 <tr>
 <td align="center" valign="top" width="50%">
-<a href="Diamond_Run/"><img src="https://images.launchbox-app.com/513b223f-ef53-446c-9b08-5d0ba750e0d9.jpg" alt="Diamond Run arcade marquee" width="480"></a><br>
+<a href="Diamond_Run/"><img src="docs/assets/references/diamond_run/diamond-run-original-arcade-marquee-374f9de4.webp" alt="Diamond Run arcade marquee" width="480"></a><br>
 <h3><a href="Diamond_Run/">Diamond Run</a></h3>
 <strong>KH Video · 1989</strong><br>
 <em>Maze / Digging · Horizontal</em><br><br>
@@ -138,7 +138,7 @@ Dig for gems and outsmart falling boulders. Owner-tested on Pocket.<br><br><a hr
 Defend Earth across five space battles. Owner-tested; voice disabled pending approval.<br><br>
 <img src="https://img.shields.io/badge/STATUS-RELEASED-16a34a?style=flat-square" alt="Released"><br><br>
 <a href="Gorf/Gorf_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.1.0-395f9f?style=flat-square" alt="Download Gorf core"></a><br><strong>Voice restored (B02)</strong><br><br>
-<a href="Gorf/#pocket-setup">Setup</a> · <a href="Gorf/#play-controls">Controls</a> · <a href="https://images.launchbox-app.com/ac0bda4e-a4d2-45f3-a67f-2df63cc1e806.jpg">Original art</a>
+<a href="Gorf/#pocket-setup">Setup</a> · <a href="Gorf/#play-controls">Controls</a> · <a href="docs/assets/references/gorf/gorf-original-north-american-promotional-flyer-de6196c9.webp">Original art</a>
 </td>
 </tr>
 <tr>
@@ -151,7 +151,7 @@ Race classic sports cars along winding, timed courses in Kaneko's 1995 overhead 
 <img src="https://img.shields.io/badge/CORE-B01%20Hardware%20tested-2ea44f?style=flat-square" alt="B01 Hardware tested"><br><br>
 <a href="Great_1000_Miles_Rally_2/"><img src="https://img.shields.io/badge/VIEW-GAME%20PAGE-395f9f?style=flat-square" alt="View game page"></a>
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Great_1000_Miles_Rally_2/Great1000MilesRally2_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Great 1000 Miles Rally 2"></a><br><br>
-<a href="Great_1000_Miles_Rally_2/#pocket-setup">Setup</a> · <a href="Great_1000_Miles_Rally_2/#play-controls">Controls</a> · <a href="https://images.launchbox-app.com/0678875f-f426-42c9-9754-8fcc462f8d82.jpg">Original art</a>
+<a href="Great_1000_Miles_Rally_2/#pocket-setup">Setup</a> · <a href="Great_1000_Miles_Rally_2/#play-controls">Controls</a> · <a href="docs/assets/references/great_1000_miles_rally_2/great-1000-miles-rally-2-original-arcade-flyer-8feaf691.webp">Original art</a>
 </td>
 <td align="center" valign="top" width="50%"><a href="Irem_M62/"><img src="docs/assets/arcade/iremm62-kungfu.png" alt="Irem M62 — Kung-Fu Master fighting scene" width="480"></a><br><h3><a href="Irem_M62/">Irem M62</a></h3><strong>Irem &middot; 1984–1986</strong><br><em>11-game Arcade Multi &middot; Horizontal and vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Irem_M62/IremM62_Pocket.zip">Download 1.0.2</a> &middot; <a href="Irem_M62/README.md">Game guide</a></td>
 </tr>
@@ -200,7 +200,7 @@ Jump, dodge and unleash explosive mayhem.<br><br>
 <a href="Pack_n_Bang_Bang/"><img src="https://img.shields.io/badge/VIEW-GAME%20PAGE-395f9f?style=flat-square" alt="View game page"></a>
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Pack_n_Bang_Bang/PackNBangBang_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Pack 'n Bang Bang"></a>
 <br><a href="https://www.patreon.com/bazset/posts/packn-bang-bang-177688956"><img src="https://img.shields.io/badge/PLAY-Patreon_post-181818?style=flat-square&logo=patreon&logoColor=white" alt="BAZSET Patreon gameplay and release post"></a><br><br>
-<a href="Pack_n_Bang_Bang/#pocket-setup">Setup</a> · <a href="Pack_n_Bang_Bang/#play-controls">Controls</a> · <a href="https://images.launchbox-app.com/5394ef0f-7756-4dc7-b9cb-b6e0349c6e11.jpg">Original art</a>
+<a href="Pack_n_Bang_Bang/#pocket-setup">Setup</a> · <a href="Pack_n_Bang_Bang/#play-controls">Controls</a> · <a href="docs/assets/references/pack_n_bang_bang/original-pack-n-bang-bang-arcade-flyer-9f426238.webp">Original art</a>
 </td>
 </tr>
 <tr>
@@ -227,7 +227,7 @@ Wonder Boy, Monster Land, Flicky, Choplifter and more in one Arcade Multi core (
 Puzzle-platform action with Dana's block magic. Owner-tested; timing qualification outstanding.<br><br>
 <img src="https://img.shields.io/badge/STATUS-RELEASED-16a34a?style=flat-square" alt="Released"><br><br>
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Solomons_Key/SolomonsKey_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-395f9f?style=flat-square" alt="Download Solomon's Key core"></a><br><strong>Working P002</strong><br><br>
-<a href="Solomons_Key/#pocket-setup">Setup</a> · <a href="Solomons_Key/#play-controls">Controls</a> · <a href="https://images.launchbox-app.com/b077492e-6f15-49bc-aea1-dfd18ef50840.jpg">Original art</a>
+<a href="Solomons_Key/#pocket-setup">Setup</a> · <a href="Solomons_Key/#play-controls">Controls</a> · <a href="docs/assets/references/solomons_key/solomon-s-key-original-arcade-flyer-6808b2fc.webp">Original art</a>
 </td>
 </tr>
 <tr>
@@ -244,7 +244,7 @@ Puzzle-platform action with Dana's block magic. Owner-tested; timing qualificati
 Trap monsters, break blocks and collect fruit in Kaneko’s platform puzzle.<br><br>
 <img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"><br><br>
 <a href="The_Berlin_Wall/BerlinWall_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-395f9f?style=flat-square" alt="Download Berlin Wall core"></a><br><br>
-<a href="The_Berlin_Wall/#pocket-setup">Setup</a> · <a href="The_Berlin_Wall/#play-controls">Controls</a> · <a href="https://images.launchbox-app.com/1dba1086-612e-4542-899b-bed68289f52c.jpg">Original art</a>
+<a href="The_Berlin_Wall/#pocket-setup">Setup</a> · <a href="The_Berlin_Wall/#play-controls">Controls</a> · <a href="docs/assets/references/the_berlin_wall/the-berlin-wall-original-promotional-flyer-a1019062.webp">Original art</a>
 </td>
 </tr>
 <tr>
@@ -270,7 +270,7 @@ Take to the skies in this rare scrolling arcade shooter.<br><br>
 <a href="Turtle_Ship/"><img src="https://img.shields.io/badge/VIEW-GAME%20PAGE-395f9f?style=flat-square" alt="View game page"></a>
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Turtle_Ship/TurtleShip_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Turtle Ship"></a>
 <br><a href="https://www.patreon.com/bazset/posts/turtle-ship-1988-177458428"><img src="https://img.shields.io/badge/PLAY-Patreon_post-181818?style=flat-square&logo=patreon&logoColor=white" alt="BAZSET Patreon gameplay and release post"></a><br><br>
-<a href="Turtle_Ship/#pocket-setup">Setup</a> · <a href="Turtle_Ship/#play-controls">Controls</a> · <a href="https://data.spludlow.co.uk/mame/machine/turtship.png">Original art</a>
+<a href="Turtle_Ship/#pocket-setup">Setup</a> · <a href="Turtle_Ship/#play-controls">Controls</a> · <a href="docs/assets/references/turtle_ship/arcade-gameplay-reference-f64c9919.webp">Original art</a>
 </td>
 </tr>
 <tr>
@@ -319,13 +319,13 @@ Six legendary fighters, one ambitious FPGA project.<br><br>
 <a href="CPS3/#pocket-setup">Availability</a> · <a href="CPS3/#play-controls">Controls</a> · <a href="docs/assets/cps3-third-strike-flyer.webp">Original art</a>
 </td>
 <td align="center" valign="top" width="50%">
-<a href="Chase_HQ/"><img src="https://images.launchbox-app.com/0da11eb9-b627-484e-8070-f9c097b795af.jpg" alt="Chase H.Q. arcade marquee" width="480"></a><br>
+<a href="Chase_HQ/"><img src="docs/assets/references/chase_hq/chase-h-q-original-arcade-marquee-48ba07dd.webp" alt="Chase H.Q. arcade marquee" width="480"></a><br>
 <h3><a href="Chase_HQ/">Chase H.Q.</a></h3>
 <strong>Taito &middot; 1988</strong><br>
 <em>Arcade racing &middot; Horizontal</em><br><br>Race against the clock to catch fleeing criminals. The B02-derived Pocket port is in development.<br><br>
 <img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
 <a href="Chase_HQ/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a><br><br>
-<a href="Chase_HQ/#pocket-setup">Availability</a> &middot; <a href="Chase_HQ/#play-controls">Controls</a> &middot; <a href="https://images.launchbox-app.com/f6b975c1-8bef-472c-aa88-ef63f1427625.jpg">Original art</a>
+<a href="Chase_HQ/#pocket-setup">Availability</a> &middot; <a href="Chase_HQ/#play-controls">Controls</a> &middot; <a href="docs/assets/references/chase_hq/original-north-american-flyer-026e05ac.webp">Original art</a>
 </td>
 </tr>
 <tr>
@@ -337,7 +337,7 @@ Six legendary fighters, one ambitious FPGA project.<br><br>
 Enter a magical world in Data East’s fantasy gun game.<br><br>
 <img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
 <a href="Dragon_Gun/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a><br><br>
-<a href="Dragon_Gun/#pocket-setup">Availability</a> · <a href="Dragon_Gun/#play-controls">Controls</a> · <a href="https://images.launchbox-app.com/0907c132-df56-4af7-852c-5e293c70a071.jpg">Original art</a>
+<a href="Dragon_Gun/#pocket-setup">Availability</a> · <a href="Dragon_Gun/#play-controls">Controls</a> · <a href="docs/assets/references/dragon_gun/dragon-gun-original-north-american-promotional-f-d6d88b78.webp">Original art</a>
 </td>
 <td align="center" valign="top" width="50%">
 <a href="Galaxian_Hardware/"><img src="docs/assets/readme/galaxian-hardware-marquee.webp" alt="BAZSET Galaxian Hardware development artwork" width="480"></a><br>
@@ -384,7 +384,7 @@ A multi-game arcade hardware project, starting with Galaxian. Independent P003 s
 Rescue hostages in an alien-infested spaceship.<br><br>
 <img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
 <a href="Space_Gun/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a><br><br>
-<a href="Space_Gun/#pocket-setup">Availability</a> · <a href="Space_Gun/#play-controls">Controls</a> · <a href="https://images.launchbox-app.com/984d1ef8-ddde-4c67-b68f-de5c6bbed335.jpg">Original art</a>
+<a href="Space_Gun/#pocket-setup">Availability</a> · <a href="Space_Gun/#play-controls">Controls</a> · <a href="docs/assets/references/space_gun/space-gun-original-north-american-flyer-fecc27e0.webp">Original art</a>
 </td>
 <td width="50%"></td>
 </tr>

@@ -25,3 +25,10 @@ Before starting any new Pocket port, verify and record explicit redistribution r
 ## GOLDEN RULE 61 - ROM Builder parity with supported games (owner directive 2026-12-13)
 
 Every change to the ROM sets, supported games, board profiles, revisions, ROM layout or asset naming of any BAZSET core must update and requalify the corresponding ROM Builder in the same change. The supported-game manifest, builder menu/recipes, Pocket instance metadata/data slots or MiSTer MRA, About text, README, website, compatibility table and ROM Builder guide must agree. Build the standalone graphical executable from the updated source; publish the same executable inside the ROM-free ZIP and separately, with identical SHA-256. Test every advertised set using lawful local archives (including relevant split/merged parent dependencies), exact output size/header/hash and SD path; verify GUI launch, bad-input rejection and safe overwrite behavior. Record the results and actual artifact hash before release. Do not ship a new game with a stale builder, and do not claim untested variants are supported. Where a core's ROM contract is unchanged, revalidate and reuse the exact passing builder; no unnecessary FPGA/Quartus build. Development-only core builders stay private until release gates are met.
+
+## Website quality gate
+
+- Use locally hosted, verified colour artwork and arcade reference images; document their original source in docs/assets/references/README.md. Label external MAME/upstream screenshots as references, never as Pocket captures.
+- Every game card must include its complete information within the dossier element (including curated ROM additions), and a release-quick section linking the game guide, ROM builder or installation tutorial, and compatibility/known issues.
+- Run python tools/audit_public_site.py and python tools/sort_arcade_catalogue.py --check. Both run automatically on GitHub Actions.
+- Keep released cores, experimental previews, and permission-pending projects distinct. Do not claim unverified hardware support.

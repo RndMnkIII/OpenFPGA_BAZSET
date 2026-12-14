@@ -62,15 +62,15 @@ View the original BAZSET post for gameplay footage and release information. Patr
 <summary>View the original arcade artwork</summary>
 
 <p align="center">
-<img src="https://images.launchbox-app.com/69abae97-6e89-4a1a-a41e-4c07edbb8e7e.jpg" alt="Turtle Ship reference artwork" width="520">
+<img src="../docs/assets/references/turtle_ship/turtle-ship-reference-artwork-f2cf783e.webp" alt="Turtle Ship reference artwork" width="520">
 </p>
 
 </details>
 
 <table>
 <tr>
-<td align="center" width="50%"><img src="https://data.spludlow.co.uk/mame/machine/turtship.png" alt="Arcade gameplay reference" width="320"><br><b>Arcade gameplay reference</b></td>
-<td align="center" width="50%"><img src="https://data.spludlow.co.uk/mame/machine/turtshipj.png" alt="Japanese arcade version — gameplay" width="320"><br><b>Japanese arcade version — gameplay</b></td>
+<td align="center" width="50%"><img src="../docs/assets/references/turtle_ship/arcade-gameplay-reference-f64c9919.webp" alt="Arcade gameplay reference" width="320"><br><b>Arcade gameplay reference</b></td>
+<td align="center" width="50%"><img src="../docs/assets/references/turtle_ship/japanese-arcade-version-gameplay-6a089940.webp" alt="Japanese arcade version — gameplay" width="320"><br><b>Japanese arcade version — gameplay</b></td>
 </tr>
 </table>
 

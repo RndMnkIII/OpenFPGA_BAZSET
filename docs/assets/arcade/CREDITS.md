@@ -23,3 +23,5 @@ These colour images are separate from the Pocket display files. The website uses
 | bonkadv-play.png | [Source](https://images.launchbox-app.com/b468b582-2288-4a1a-ba15-45c74eb91294.png) | 6ee1ce387e6fed8bb2df0e65c82ec0e05ead051c59fd691c07198cd8857f31d4 |
 | spacegun.png | [Source](https://images.launchbox-app.com/e295020c-4d73-4003-8aba-f0f9b6e542f8.png) | 0ffc2aa761b7ba16891208d1e9887e27febabd83bd799643fc2a299bc8987aa6 |
 | galpani2.jpg | [Source](https://www.arcade-museum.com/images-game/27/gals-panic-ii-27210.jpg) | c54431f70dd849322b2f6d52967c6e72afc65c10dd1500b113ea6ca6cf24d729 |
+
+See the [locally served reference artwork source register](../references/README.md) for additional catalogue flyers, screenshots and hardware imagery.

@@ -4,7 +4,7 @@
 
 <a href="https://bazset.github.io/OpenFPGA_BAZSET/"><img src="../docs/assets/bazset-logo-transparent.png" width="68" alt="BAZSET" align="middle"></a> &nbsp; <strong><a href="https://bazset.github.io/OpenFPGA_BAZSET/">OpenFPGA COLLECTION</a></strong>
 
-<a href="https://bazset.github.io/OpenFPGA_BAZSET/#diamond_run"><img src="https://images.launchbox-app.com/513b223f-ef53-446c-9b08-5d0ba750e0d9.jpg" alt="Diamond Run original arcade marquee" width="800"></a>
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/#diamond_run"><img src="../docs/assets/references/diamond_run/diamond-run-original-arcade-marquee-374f9de4.webp" alt="Diamond Run original arcade marquee" width="800"></a>
 
 # Diamond Run
 
@@ -57,12 +57,12 @@ My existing BAZSET MiSTer Diamond Run FPGA core is now available on Analogue Poc
 
 <details>
 <summary>View the arcade advertisement</summary>
-<p align="center"><img src="https://images.launchbox-app.com/4a09baf9-0fa5-4fdf-9a7c-ebeed3b0bfb6.png" alt="Diamond Run historical advertisement flyer" width="390"></p>
+<p align="center"><img src="../docs/assets/references/diamond_run/diamond-run-historical-advertisement-flyer-001c58dd.webp" alt="Diamond Run historical advertisement flyer" width="390"></p>
 </details>
 
 <table>
-<tr><td align="center" width="50%"><img src="https://images.launchbox-app.com/b145903a-1171-482c-8db9-6b71a4d5e13a.png" alt="Diamond Run arcade title screen" width="320"><br><b>Arcade title screen</b></td><td align="center" width="50%"><img src="https://images.launchbox-app.com/48e7e042-3507-4644-8477-46fed0ca1319.png" alt="Diamond Run arcade gameplay" width="320"><br><b>Arcade gameplay reference</b></td></tr>
-<tr><td align="center" width="50%"><img src="https://images.launchbox-app.com/4a09baf9-0fa5-4fdf-9a7c-ebeed3b0bfb6.png" alt="Diamond Run historical advertisement flyer" width="300"><br><b>Arcade advertisement</b></td><td align="center" width="50%"><img src="https://images.launchbox-app.com/513b223f-ef53-446c-9b08-5d0ba750e0d9.jpg" alt="Diamond Run original arcade marquee" width="320"><br><b>Arcade marquee</b></td></tr>
+<tr><td align="center" width="50%"><img src="../docs/assets/references/diamond_run/diamond-run-arcade-title-screen-6a4f7a67.webp" alt="Diamond Run arcade title screen" width="320"><br><b>Arcade title screen</b></td><td align="center" width="50%"><img src="../docs/assets/references/diamond_run/diamond-run-arcade-gameplay-1f92fc44.webp" alt="Diamond Run arcade gameplay" width="320"><br><b>Arcade gameplay reference</b></td></tr>
+<tr><td align="center" width="50%"><img src="../docs/assets/references/diamond_run/diamond-run-historical-advertisement-flyer-001c58dd.webp" alt="Diamond Run historical advertisement flyer" width="300"><br><b>Arcade advertisement</b></td><td align="center" width="50%"><img src="../docs/assets/references/diamond_run/diamond-run-original-arcade-marquee-374f9de4.webp" alt="Diamond Run original arcade marquee" width="320"><br><b>Arcade marquee</b></td></tr>
 </table>
 
 *Historical arcade references from the [LaunchBox Games Database](https://gamesdb.launchbox-app.com/games/images/35903-diamond-run), not BAZSET Pocket captures. Game imagery belongs to its respective rights holders.*

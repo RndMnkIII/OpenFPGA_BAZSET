@@ -62,15 +62,15 @@ View the original BAZSET post for gameplay footage and release information. Patr
 <summary>View the original arcade artwork</summary>
 
 <p align="center">
-<img src="https://images.launchbox-app.com/5394ef0f-7756-4dc7-b9cb-b6e0349c6e11.jpg" alt="Original Pack 'n Bang Bang arcade flyer" width="320">
+<img src="../docs/assets/references/pack_n_bang_bang/original-pack-n-bang-bang-arcade-flyer-9f426238.webp" alt="Original Pack 'n Bang Bang arcade flyer" width="320">
 </p>
 
 </details>
 
 <table>
 <tr>
-<td align="center" width="50%"><img src="https://images.launchbox-app.com/8bbcd931-1424-432f-b400-33eb6c18c106.png" alt="Original arcade title screen" width="320"><br><b>Original arcade title screen</b></td>
-<td align="center" width="50%"><img src="https://images.launchbox-app.com/5394ef0f-7756-4dc7-b9cb-b6e0349c6e11.jpg" alt="Original arcade promotional flyer" width="320"><br><b>Original arcade promotional flyer</b></td>
+<td align="center" width="50%"><img src="../docs/assets/references/pack_n_bang_bang/original-arcade-title-screen-6b400fc9.webp" alt="Original arcade title screen" width="320"><br><b>Original arcade title screen</b></td>
+<td align="center" width="50%"><img src="../docs/assets/references/pack_n_bang_bang/original-pack-n-bang-bang-arcade-flyer-9f426238.webp" alt="Original arcade promotional flyer" width="320"><br><b>Original arcade promotional flyer</b></td>
 </tr>
 </table>
 

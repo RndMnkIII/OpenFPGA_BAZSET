@@ -60,7 +60,7 @@ Now available on the Analogue Pocket through the BAZSET openFPGA project.
 <summary>View the original arcade artwork</summary>
 
 <p align="center">
-<img src="https://cdn.antstream.com/drupal-files/styles/cover_fullsize/aspublic/game/chackn-pop_taito_arcade_game-image.jpg" alt="Chack'n Pop arcade artwork" width="520">
+<img src="../docs/assets/references/chack_n_pop/chack-n-pop-arcade-artwork-a327ffe4.webp" alt="Chack'n Pop arcade artwork" width="520">
 </p>
 
 </details>
@@ -68,11 +68,11 @@ Now available on the Analogue Pocket through the BAZSET openFPGA project.
 <table>
 <tr>
 <td align="center" width="50%">
-<img src="https://thesplintering.files.wordpress.com/2022/07/review-chack-n-pop-the-splintering-nintendo-switch-video-game-80s-august-screenshot-1.png" alt="Chack'n Pop maze 3" width="320"><br>
+<img src="../docs/assets/references/chack_n_pop/chack-n-pop-maze-3-0be8b581.webp" alt="Chack'n Pop maze 3" width="320"><br>
 <b>Maze 3 — rescuing the hearts</b>
 </td>
 <td align="center" width="50%">
-<img src="https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_1.5/c_scale%2Cw_500/store/software/switch/70010000048285/afb82b464ffaa0f884d2fb5aa54400b3e46cc94ce244dbebaa5c8dd76564242e" alt="Chack'n Pop maze 8" width="320"><br>
+<img src="../docs/assets/references/chack_n_pop/chack-n-pop-maze-8-69814dfa.webp" alt="Chack'n Pop maze 8" width="320"><br>
 <b>Maze 8 — things get tricky!</b>
 </td>
 </tr>

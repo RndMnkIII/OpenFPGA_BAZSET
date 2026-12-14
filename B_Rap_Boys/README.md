@@ -64,15 +64,15 @@ View the original BAZSET post for gameplay footage and release information. Patr
 <summary>View the original arcade artwork</summary>
 
 <p align="center">
-<img src="https://images.launchbox-app.com/b4bf3398-7fdc-4495-a755-4aecca20a8f5.jpg" alt="B.Rap Boys reference artwork" width="520">
+<img src="../docs/assets/references/b_rap_boys/b-rap-boys-reference-artwork-33d4760d.webp" alt="B.Rap Boys reference artwork" width="520">
 </p>
 
 </details>
 
 <table>
 <tr>
-<td align="center" width="50%"><img src="https://hyperspin-fe.com/siteuploads/downloads/screenshots/monthly_06_2015/e2b2c8bfa464ea56838ac1e5f8f0b60f-brapboys.png" alt="Title screen" width="320"><br><b>Title screen</b></td>
-<td align="center" width="50%"><img src="https://rh-handhelds-content.nyc3.cdn.digitaloceanspaces.com/2025/07/brapboys-2.png" alt="Street action" width="320"><br><b>Street action</b></td>
+<td align="center" width="50%"><img src="../docs/assets/references/b_rap_boys/title-screen-766aae04.webp" alt="Title screen" width="320"><br><b>Title screen</b></td>
+<td align="center" width="50%"><img src="../docs/assets/references/b_rap_boys/street-action-72d0845e.webp" alt="Street action" width="320"><br><b>Street action</b></td>
 </tr>
 </table>
 
@@ -105,7 +105,7 @@ Use both attack and jump as you move through crowds. Select the correct World RO
 
 ## 🛠️ Inside the arcade hardware
 
-<table><tr><td align="center" width="50%"><img src="https://images.launchbox-app.com/6036a9cb-8d1a-47e9-9e6c-bf7bfce47737.png" alt="B.Rap Boys original arcade circuit board" width="320"><br><b>Original circuit board</b></td><td align="center" width="50%"><img src="https://images.launchbox-app.com/4c358c47-975b-4324-9a44-231c84ac2df0.png" alt="B.Rap Boys arcade cabinet" width="200"><br><b>Original arcade cabinet</b></td></tr></table>
+<table><tr><td align="center" width="50%"><img src="../docs/assets/references/b_rap_boys/b-rap-boys-original-arcade-circuit-board-a7b5ed88.webp" alt="B.Rap Boys original arcade circuit board" width="320"><br><b>Original circuit board</b></td><td align="center" width="50%"><img src="../docs/assets/references/b_rap_boys/b-rap-boys-arcade-cabinet-4a104bf7.webp" alt="B.Rap Boys arcade cabinet" width="200"><br><b>Original arcade cabinet</b></td></tr></table>
 
 *Historical imagery: [LaunchBox Games Database](https://gamesdb.launchbox-app.com/games/details/35031).*
 

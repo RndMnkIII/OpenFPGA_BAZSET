@@ -54,13 +54,13 @@ Race classic sports cars along winding, timed courses in Kaneko's 1995 overhead 
 <summary>View the original arcade artwork</summary>
 
 <p align="center">
-<img src="https://images.launchbox-app.com/0678875f-f426-42c9-9754-8fcc462f8d82.jpg" alt="Great 1000 Miles Rally 2 original arcade flyer" width="420">
+<img src="../docs/assets/references/great_1000_miles_rally_2/great-1000-miles-rally-2-original-arcade-flyer-8feaf691.webp" alt="Great 1000 Miles Rally 2 original arcade flyer" width="420">
 </p>
 
 </details>
 
 <table>
-<tr><td align="center" width="50%"><img src="https://images.launchbox-app.com/ee2112c7-0fa9-4a18-97a7-ad01b9043c3c.jpg" alt="Original arcade title screen" width="320"><br><b>Original arcade title screen</b></td><td align="center" width="50%"><img src="https://images.launchbox-app.com/a96a4a3c-8fe8-42bd-a1ae-5cb5028333bf.png" alt="Original arcade gameplay" width="320"><br><b>Original arcade gameplay</b></td></tr>
+<tr><td align="center" width="50%"><img src="../docs/assets/references/great_1000_miles_rally_2/original-arcade-title-screen-42b13f0a.webp" alt="Original arcade title screen" width="320"><br><b>Original arcade title screen</b></td><td align="center" width="50%"><img src="../docs/assets/references/great_1000_miles_rally_2/original-arcade-gameplay-4eed7c9e.webp" alt="Original arcade gameplay" width="320"><br><b>Original arcade gameplay</b></td></tr>
 </table>
 
 *Historical reference images, not captures of the Pocket core. Flyer, screenshots and title artwork: [LaunchBox Games Database](https://gamesdb.launchbox-app.com/games/images/31640-mille-miglia-2-great-1000-miles-rally). Game imagery belongs to its respective rights holders.*

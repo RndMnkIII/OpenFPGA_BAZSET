@@ -16,7 +16,7 @@
 
 **Pocket Library:** [Submission #2306](https://github.com/openfpga-library/analogue-pocket/issues/2306). Public experimental download is available; the Library accepted the submission and merged the source-list update. Listed in the [Pocket Library as bazset.gp2test](https://github.com/openfpga-library/analogue-pocket/blob/main/_data/cores/bazset.gp2test.yml).
 
-P029 can crash and has known percentage and background issues. P029 can crash and has known percentage and background issues. [Read the known issues](#preview-issues) before downloading.
+P029 can crash and has known percentage and background issues. [Read the known issues](#preview-issues) before downloading.
 
 [![Download](https://img.shields.io/badge/DOWNLOAD-Experimental_Pocket_ZIP-d97706?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip) [![How to install](https://img.shields.io/badge/START_HERE-ROM_Builder_Tutorial-f5bc2b?style=for-the-badge)](../docs/ROM_BUILDER_GUIDE.md)
 
@@ -79,17 +79,17 @@ The core is **in development**. P029 is an experimental preview, not a finished,
 <table>
 <tr>
 <td align="center" width="50%">
-<img src="https://www.arcade-museum.com/images-game/27/gals-panic-ii-27210.jpg" alt="Gals Panic II original arcade title screen" width="300"><br>
+<img src="../docs/assets/references/gals_panic_ii/gals-panic-ii-original-arcade-title-screen-c9e84151.webp" alt="Gals Panic II original arcade title screen" width="300"><br>
 <b>Original arcade title screen</b>
 </td>
 <td align="center" width="50%">
-<img src="https://images.launchbox-app.com/b6b11db1-4998-4343-be36-1f2a549eb212.png" alt="Gals Panic II original Kaneko arcade cabinet" width="250"><br>
+<img src="../docs/assets/references/gals_panic_ii/gals-panic-ii-original-kaneko-arcade-cabinet-d05e53a6.webp" alt="Gals Panic II original Kaneko arcade cabinet" width="250"><br>
 <b>Original arcade cabinet</b>
 </td>
 </tr>
 </table>
 
-<img src="https://images.launchbox-app.com/93fa4224-7c0b-4de4-9c9d-b846be8f7db5.png" alt="Original Gals Panic II game logo" width="440">
+<img src="../docs/assets/references/gals_panic_ii/original-gals-panic-ii-game-logo-0349b14a.webp" alt="Original Gals Panic II game logo" width="440">
 
 *Historical reference images, not Pocket captures. Original 1993 flyer: [The Arcade Flyer Archive](https://flyers.arcade-museum.com/videogames/show/5534); title-screen screenshot: [Museum of the Game](https://www.arcade-museum.com/Videogame/gals-panic-ii); cabinet and game logo: [LaunchBox Games Database](https://gamesdb.launchbox-app.com/games/images/36340-gals-panic-ii). Game imagery © Kaneko.*
 

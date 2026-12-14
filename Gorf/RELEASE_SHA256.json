@@ -2,7 +2,7 @@
   "version": "1.1.0",
   "tested_snapshot": "P016",
   "release_label": "B02",
-  "zip_sha256": "0683b551cba7666f5fc699b2c2596f02723de9ae2bcc3e6e59cce0b3485dd471",
+  "zip_sha256": "fbb265983827185adc73886a526da84c00faee7871fa97c890b66c1071a4116a",
   "bitstream_sha256": "cd530cf4a94817b88017401cb1095c7a1f03a7d229e9d048496c215841ce0df7",
   "source_files": 59,
   "rom_included": false,
@@ -23,5 +23,15 @@
     "non_art_payloads_byte_identical": true,
     "prior_hardware_and_timing_results_unchanged": true,
     "qualification_note": "Existing validator and hardware results refer to the original release; this artwork-only update passed ZIP CRC, image round-trip and exact non-art payload comparison."
+  },
+  "native_rom_builder_update": {
+    "exe_sha256": "cc9f73253f208166d5d7060f8ae75c27ed5ff4a3b9815aef84dfb4072a03cd6d",
+    "previous_zip_sha256": "0683b551cba7666f5fc699b2c2596f02723de9ae2bcc3e6e59cce0b3485dd471",
+    "bitstream_and_apf_payloads_byte_identical": true,
+    "reference_asset_sha256": {
+      "standard": "ad145ce707762236d423449b57a53bda85d42ea296c9cd83bcf057ecabf2bc0d",
+      "program1": "6df8d88b913c4e7fb81e5a0673a9122353a27a9e79b05a82536d21bde6239c43"
+    },
+    "tests": "PASS: byte-for-byte Python reference on both sets, GUI smoke, wrong speech input rejection; no ROMs included"
   }
 }

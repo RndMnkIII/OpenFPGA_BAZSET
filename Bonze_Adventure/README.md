@@ -56,14 +56,14 @@ Guide a Buddhist monk through a supernatural landscape of ghosts, snakes and str
 <summary>View the original arcade artwork</summary>
 
 <p align="center">
-<img src="https://images.launchbox-app.com/ca3c316f-0e13-4df5-aecb-e4bcf017e406.jpg" alt="Bonze Adventure — Original Japanese promotional flyer" width="390">
+<img src="../docs/assets/references/bonze_adventure/bonze-adventure-original-japanese-promotional-fl-cd144f62.webp" alt="Bonze Adventure — Original Japanese promotional flyer" width="390">
 </p>
 
 </details>
 
 <table>
-<tr><td align="center" width="50%"><img src="https://images.launchbox-app.com/ca3c316f-0e13-4df5-aecb-e4bcf017e406.jpg" alt="Original Japanese promotional flyer" width="320"><br><b>Original Japanese promotional flyer</b></td><td align="center" width="50%"><img src="https://images.launchbox-app.com/d60984cf-02c6-434d-aa59-a003f95a26ea.png" alt="Japanese arcade gameplay" width="320"><br><b>Japanese arcade gameplay</b></td></tr>
-<tr><td align="center" width="50%"><img src="https://images.launchbox-app.com/f5daa3f3-2bcb-487b-bf6c-b0e72c9696e7.png" alt="Japanese title screen" width="320"><br><b>Japanese title screen</b></td><td align="center" width="50%"><img src="https://images.launchbox-app.com/d9cdddc6-c5ce-45bc-888d-0671d4c575bc.png" alt="Original arcade circuit board" width="320"><br><b>Original arcade circuit board</b></td></tr>
+<tr><td align="center" width="50%"><img src="../docs/assets/references/bonze_adventure/bonze-adventure-original-japanese-promotional-fl-cd144f62.webp" alt="Original Japanese promotional flyer" width="320"><br><b>Original Japanese promotional flyer</b></td><td align="center" width="50%"><img src="../docs/assets/references/bonze_adventure/japanese-arcade-gameplay-44e596a1.webp" alt="Japanese arcade gameplay" width="320"><br><b>Japanese arcade gameplay</b></td></tr>
+<tr><td align="center" width="50%"><img src="../docs/assets/references/bonze_adventure/japanese-title-screen-ce0ea9ad.webp" alt="Japanese title screen" width="320"><br><b>Japanese title screen</b></td><td align="center" width="50%"><img src="../docs/assets/references/bonze_adventure/original-arcade-circuit-board-b1bfe31f.webp" alt="Original arcade circuit board" width="320"><br><b>Original arcade circuit board</b></td></tr>
 </table>
 
 *Images are original arcade references from the [LaunchBox Games Database](https://gamesdb.launchbox-app.com/games/images/11688-bonze-adventure), not BAZSET Pocket captures. Game imagery belongs to its respective rights holders.*

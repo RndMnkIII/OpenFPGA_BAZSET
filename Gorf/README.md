@@ -14,7 +14,7 @@
 
 [![Download](https://img.shields.io/badge/DOWNLOAD-Gorf_Pocket.zip-395f9f?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gorf/Gorf_Pocket.zip)
 
-[ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md) | [Build from source](BUILD.md)
+[Windows ROM Builder](BAZSET_Gorf_ROM_Builder.exe) · [ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md) | [Build from source](BUILD.md)
 
 [Patreon](https://www.patreon.com/c/bazset) • [X / Twitter](https://x.com/bazset_) • [All BAZSET Cores](../)
 
@@ -69,14 +69,14 @@ Historical arcade references and cabinet imagery: [Museum of the Game](https://w
 <summary>View the original arcade artwork</summary>
 
 <p align="center">
-<img src="https://images.launchbox-app.com/ac0bda4e-a4d2-45f3-a67f-2df63cc1e806.jpg" alt="Gorf — Original North American promotional flyer" width="390">
+<img src="../docs/assets/references/gorf/gorf-original-north-american-promotional-flyer-de6196c9.webp" alt="Gorf — Original North American promotional flyer" width="390">
 </p>
 
 </details>
 
 <table>
-<tr><td align="center" width="50%"><img src="https://images.launchbox-app.com/ac0bda4e-a4d2-45f3-a67f-2df63cc1e806.jpg" alt="Original North American promotional flyer" width="320"><br><b>Original North American promotional flyer</b></td><td align="center" width="50%"><img src="https://images.launchbox-app.com/e2ea092f-e5cb-450c-9b82-f72c38d10809.png" alt="Original arcade gameplay, mission sequence" width="320"><br><b>Original arcade gameplay, mission sequence</b></td></tr>
-<tr><td align="center" width="50%"><img src="https://images.launchbox-app.com/5f67cc52-edcf-4cac-9b9f-20e9f53c5398.png" alt="Another arcade mission" width="320"><br><b>Another arcade mission</b></td><td align="center" width="50%"><img src="https://images.launchbox-app.com/ce770a98-266d-4ba1-a50c-90c8bbdaa14e.png" alt="Original arcade circuit board" width="320"><br><b>Original arcade circuit board</b></td></tr>
+<tr><td align="center" width="50%"><img src="../docs/assets/references/gorf/gorf-original-north-american-promotional-flyer-de6196c9.webp" alt="Original North American promotional flyer" width="320"><br><b>Original North American promotional flyer</b></td><td align="center" width="50%"><img src="../docs/assets/references/gorf/original-arcade-gameplay-mission-sequence-4e9eb673.webp" alt="Original arcade gameplay, mission sequence" width="320"><br><b>Original arcade gameplay, mission sequence</b></td></tr>
+<tr><td align="center" width="50%"><img src="../docs/assets/references/gorf/another-arcade-mission-6978e66b.webp" alt="Another arcade mission" width="320"><br><b>Another arcade mission</b></td><td align="center" width="50%"><img src="../docs/assets/references/gorf/original-arcade-circuit-board-442ef720.webp" alt="Original arcade circuit board" width="320"><br><b>Original arcade circuit board</b></td></tr>
 </table>
 
 *Images are original arcade references from the [LaunchBox Games Database](https://gamesdb.launchbox-app.com/games/images/29811-gorf), not BAZSET Pocket captures. Game imagery belongs to its respective rights holders.*
@@ -157,11 +157,11 @@ The public release retains the exact FPGA bitstream confirmed on Pocket. See [re
 
 1. [Download Gorf_Pocket.zip](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gorf/Gorf_Pocket.zip) and extract it.
 2. Copy Cores and Platforms to your Pocket SD root.
-3. Run the included Python 3/Tkinter GUI (ROM Builder/gorf_b02_gui.py). Select your own World gorf.zip and votrsc01.zip (containing sc01.bin), then build gorf.rom.
+3. Run the included Windows GUI (ROM Builder/BAZSET_Gorf_ROM_Builder.exe). Select your own World gorf.zip and votrsc01.zip (containing sc01.bin), then select the SD root and build gorf.rom. The included Python 3/Tkinter GUI remains available as a fallback.
 4. Save the result at Assets/gorf/common/gorf.rom on your SD card (create the folders if necessary).
 5. Launch Gorf in openFPGA.
 
-The B02 builder produces a 33,280-byte asset. **B01 assets are incompatible and must be rebuilt.** No original ROMs are included. CLI: `python "ROM Builder/gorf_b02_builder.py" gorf.zip votrsc01.zip gorf.rom`. Optional `--revision program1` is builder-verified; World is the hardware-tested revision.
+The native B02 Windows builder reproduces both existing Python reference outputs byte-for-byte; World is owner-tested, Program 1 is builder-verified only. The B02 builder produces a 33,280-byte asset. **B01 assets are incompatible and must be rebuilt.** No original ROMs are included. CLI: `python "ROM Builder/gorf_b02_builder.py" gorf.zip votrsc01.zip gorf.rom`. Optional `--revision program1` is builder-verified; World is the hardware-tested revision.
 
 [Beginner ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md) | [Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues)
 

@@ -61,7 +61,7 @@ A bold, colourful early-1990s street brawler from Italy. Take on gangs of enemie
 </details>
 
 <table>
-<tr><td align="center" width="50%"><img src="https://images.launchbox-app.com/3b92350c-4298-4b34-a122-b253d26e4983.jpg" alt="Original arcade marquee" width="320"><br><b>Original arcade marquee</b></td><td align="center" width="50%"><img src="https://images.launchbox-app.com/ef854ba8-30de-4330-b1d5-1b4ce29be4b1.png" alt="Original arcade title screen" width="320"><br><b>Original arcade title screen</b></td></tr>
+<tr><td align="center" width="50%"><img src="../docs/assets/references/mug_smashers/original-arcade-marquee-75b4486a.webp" alt="Original arcade marquee" width="320"><br><b>Original arcade marquee</b></td><td align="center" width="50%"><img src="../docs/assets/references/mug_smashers/original-arcade-title-screen-bd0c1c60.webp" alt="Original arcade title screen" width="320"><br><b>Original arcade title screen</b></td></tr>
 </table>
 
 *Images are original arcade references from the [LaunchBox Games Database](https://gamesdb.launchbox-app.com/games/details/37755), not BAZSET Pocket captures. Game imagery belongs to its respective rights holders.*

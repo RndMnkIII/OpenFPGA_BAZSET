@@ -46,17 +46,17 @@ The design is an adaptation of ppriest's Seta MiSTer core, with Pocket-specific 
 <details>
 <summary>View the original Dragon Unit arcade marquee and flyer</summary>
 <p align="center"><a href="https://images.launchbox-app.com/4ba42157-60d0-475d-97c0-94667f77a940.jpg"><img src="../docs/assets/readme/seta-68k-dragon-unit.jpg" width="800" alt="Original Dragon Unit / Castle of Dragon arcade marquee"></a></p>
-<p align="center"><img src="https://images.launchbox-app.com/16df4232-acb5-4221-b08d-87cebb675401.jpg" width="360" alt="Dragon Unit / Castle of Dragon original North American arcade advertisement flyer"></p>
+<p align="center"><img src="../docs/assets/references/seta_68k/dragon-unit-castle-of-dragon-original-north-amer-135dfe22.webp" width="360" alt="Dragon Unit / Castle of Dragon original North American arcade advertisement flyer"></p>
 </details>
 
 <table>
 <tr>
-<td align="center" width="50%"><img src="https://raw.githubusercontent.com/ppriest/Arcade-Seta_MiSTer/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/drgnunit/20260913_165328-screen.png" alt="Dragon Unit / Castle of Dragon - MiSTer reference" width="350"><br><b>Dragon Unit / Castle of Dragon</b></td>
-<td align="center" width="50%"><img src="https://raw.githubusercontent.com/ppriest/Arcade-Seta_MiSTer/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/daioh/20260912_184844-screen.png" alt="Daioh - MiSTer reference" width="350"><br><b>Daioh</b></td>
+<td align="center" width="50%"><img src="../docs/assets/references/seta_68k/dragon-unit-castle-of-dragon-mister-reference-80c0f973.webp" alt="Dragon Unit / Castle of Dragon - MiSTer reference" width="350"><br><b>Dragon Unit / Castle of Dragon</b></td>
+<td align="center" width="50%"><img src="../docs/assets/references/seta_68k/daioh-mister-reference-40b6348c.webp" alt="Daioh - MiSTer reference" width="350"><br><b>Daioh</b></td>
 </tr>
 <tr>
-<td align="center" width="50%"><img src="https://raw.githubusercontent.com/ppriest/Arcade-Seta_MiSTer/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/gundhara/20260912_185014-screen.png" alt="Gundhara - MiSTer reference" width="350"><br><b>Gundhara</b></td>
-<td align="center" width="50%"><img src="https://raw.githubusercontent.com/ppriest/Arcade-Seta_MiSTer/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/jjsquawk/20260912_185112-screen.png" alt="J. J. Squawkers - MiSTer reference" width="350"><br><b>J. J. Squawkers</b></td>
+<td align="center" width="50%"><img src="../docs/assets/references/seta_68k/gundhara-mister-reference-9fca6ae7.webp" alt="Gundhara - MiSTer reference" width="350"><br><b>Gundhara</b></td>
+<td align="center" width="50%"><img src="../docs/assets/references/seta_68k/j-j-squawkers-mister-reference-38456d48.webp" alt="J. J. Squawkers - MiSTer reference" width="350"><br><b>J. J. Squawkers</b></td>
 </tr>
 </table>
 

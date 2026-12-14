@@ -62,15 +62,15 @@ View the original BAZSET post for gameplay footage and release information. Patr
 <summary>View the original arcade artwork</summary>
 
 <p align="center">
-<img src="https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co65af.jpg" alt="Blood Warrior reference artwork" width="520">
+<img src="../docs/assets/references/blood_warrior/blood-warrior-reference-artwork-8ea7c0ed.webp" alt="Blood Warrior reference artwork" width="520">
 </p>
 
 </details>
 
 <table>
 <tr>
-<td align="center" width="50%"><img src="https://3.bp.blogspot.com/--Hs_9QJsXE8/TnIrGMC_0_I/AAAAAAAAJA0/kh0G5WhXIv0/s1600/Blood_Warrior_%2528Arcade%2529_18.png" alt="Arcade match reference" width="320"><br><b>Arcade match reference</b></td>
-<td align="center" width="50%"><img src="https://data.spludlow.co.uk/mame/machine/bloodwar.png" alt="Arcade combat — Ninjataro vs. Kappa" width="320"><br><b>Arcade combat — Ninjataro vs. Kappa</b></td>
+<td align="center" width="50%"><img src="../docs/assets/references/blood_warrior/arcade-match-reference-0a9dd61d.webp" alt="Arcade match reference" width="320"><br><b>Arcade match reference</b></td>
+<td align="center" width="50%"><img src="../docs/assets/references/blood_warrior/arcade-combat-ninjataro-vs-kappa-ecd8ce4d.webp" alt="Arcade combat — Ninjataro vs. Kappa" width="320"><br><b>Arcade combat — Ninjataro vs. Kappa</b></td>
 </tr>
 </table>
 

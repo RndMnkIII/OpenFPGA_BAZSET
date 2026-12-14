@@ -60,8 +60,16 @@ Vertical display orientation and Dock behavior will be verified before release.
 
 [MAME Galaxian hardware driver](https://github.com/mamedev/mame/blob/master/src/mame/galaxian/galaxian.cpp) — hardware and game metadata reference. This development page contains no core source code or game ROMs. The header marquee was supplied by BAZSET and is not a gameplay screenshot.
 
+
+
+## Arcade gameplay reference
+
+<img src="../docs/assets/references/galaxian_hardware/galaxian-mame-reference.webp" width="260" alt="galaxian original arcade gameplay reference"> <img src="../docs/assets/references/galaxian_hardware/mooncrst-mame-reference.webp" width="260" alt="mooncrst original arcade gameplay reference">
+
+*Original arcade/MAME reference imagery, not a capture from the Pocket core.* [Artwork sources](../docs/assets/references/README.md)
+
 ## Follow BAZSET
 
-[Patreon](https://www.patreon.com/bazset) · [X](https://x.com/bazset_) · [GitHub](https://github.com/bazset)
+[Patreon](https://www.patreon.com/c/bazset) · [X](https://x.com/bazset_) · [GitHub](https://github.com/bazset)
 
 **Happy Gaming!**

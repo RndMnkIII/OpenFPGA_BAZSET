@@ -56,14 +56,14 @@ A colourful Kaneko platform puzzle: wield a hammer, create traps in the floor, k
 <summary>View the original arcade artwork</summary>
 
 <p align="center">
-<img src="https://images.launchbox-app.com/1dba1086-612e-4542-899b-bed68289f52c.jpg" alt="The Berlin Wall — Original promotional flyer" width="390">
+<img src="../docs/assets/references/the_berlin_wall/the-berlin-wall-original-promotional-flyer-a1019062.webp" alt="The Berlin Wall — Original promotional flyer" width="390">
 </p>
 
 </details>
 
 <table>
-<tr><td align="center" width="50%"><img src="https://images.launchbox-app.com/1dba1086-612e-4542-899b-bed68289f52c.jpg" alt="Original promotional flyer" width="320"><br><b>Original promotional flyer</b></td><td align="center" width="50%"><img src="https://images.launchbox-app.com/513db57a-caac-4ec7-9c90-2ad6d538022c.png" alt="Original arcade gameplay" width="320"><br><b>Original arcade gameplay</b></td></tr>
-<tr><td align="center" width="50%"><img src="https://images.launchbox-app.com/7d29440d-fc23-4f78-a9c6-60709fce3177.png" alt="Arcade title screen" width="320"><br><b>Arcade title screen</b></td><td align="center" width="50%"><img src="https://images.launchbox-app.com/2e83b8a8-7af4-4788-8808-457543bc9aee.png" alt="Original arcade cabinet reference" width="320"><br><b>Original arcade cabinet reference</b></td></tr>
+<tr><td align="center" width="50%"><img src="../docs/assets/references/the_berlin_wall/the-berlin-wall-original-promotional-flyer-a1019062.webp" alt="Original promotional flyer" width="320"><br><b>Original promotional flyer</b></td><td align="center" width="50%"><img src="../docs/assets/references/the_berlin_wall/original-arcade-gameplay-17e05a30.webp" alt="Original arcade gameplay" width="320"><br><b>Original arcade gameplay</b></td></tr>
+<tr><td align="center" width="50%"><img src="../docs/assets/references/the_berlin_wall/arcade-title-screen-fab2a638.webp" alt="Arcade title screen" width="320"><br><b>Arcade title screen</b></td><td align="center" width="50%"><img src="../docs/assets/references/the_berlin_wall/original-arcade-cabinet-reference-20ecdc45.webp" alt="Original arcade cabinet reference" width="320"><br><b>Original arcade cabinet reference</b></td></tr>
 </table>
 
 *Images are original arcade references from the [LaunchBox Games Database](https://gamesdb.launchbox-app.com/games/images/28841-the-berlin-wall), not BAZSET Pocket captures. Game imagery belongs to its respective rights holders.*

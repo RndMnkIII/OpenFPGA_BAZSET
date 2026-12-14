@@ -3,7 +3,7 @@
 <div align="center">
 <a href="https://bazset.github.io/OpenFPGA_BAZSET/"><img src="../docs/assets/bazset-logo-transparent.png" width="68" alt="BAZSET"></a> &nbsp; <strong><a href="https://bazset.github.io/OpenFPGA_BAZSET/">OpenFPGA COLLECTION</a></strong>
 
-<a href="https://bazset.github.io/OpenFPGA_BAZSET/#chase_hq"><img src="https://images.launchbox-app.com/0da11eb9-b627-484e-8070-f9c097b795af.jpg" alt="Chase H.Q. original arcade marquee" width="800"></a>
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/#chase_hq"><img src="../docs/assets/references/chase_hq/chase-h-q-original-arcade-marquee-48ba07dd.webp" alt="Chase H.Q. original arcade marquee" width="800"></a>
 
 # Chase H.Q.
 
@@ -39,8 +39,8 @@ Take the wheel of an undercover police car and chase suspects across winding, tr
 ## Original arcade artwork & screenshots
 
 <table>
-<tr><td align="center" width="50%"><img src="https://images.launchbox-app.com/f6b975c1-8bef-472c-aa88-ef63f1427625.jpg" alt="Original North American flyer" width="320"><br><b>Original arcade flyer</b></td><td align="center" width="50%"><img src="https://images.launchbox-app.com/252d46cd-88d8-435e-a29f-2af82f827cde.png" alt="Arcade gameplay" width="320"><br><b>Original arcade gameplay</b></td></tr>
-<tr><td align="center"><img src="https://images.launchbox-app.com/f8eb542c-ff55-4ad1-8f62-7cd4e0d4af7d.png" alt="Original title screen" width="320"><br><b>Original title screen</b></td><td align="center"><img src="https://images.launchbox-app.com/4adb8caf-dcbb-4b5b-ab56-838e5f83a0ad.jpg" alt="Original Taito board" width="320"><br><b>Original arcade circuit board</b></td></tr>
+<tr><td align="center" width="50%"><img src="../docs/assets/references/chase_hq/original-north-american-flyer-026e05ac.webp" alt="Original North American flyer" width="320"><br><b>Original arcade flyer</b></td><td align="center" width="50%"><img src="../docs/assets/references/chase_hq/arcade-gameplay-f87fca38.webp" alt="Arcade gameplay" width="320"><br><b>Original arcade gameplay</b></td></tr>
+<tr><td align="center"><img src="../docs/assets/references/chase_hq/original-title-screen-10ae7e4e.webp" alt="Original title screen" width="320"><br><b>Original title screen</b></td><td align="center"><img src="../docs/assets/references/chase_hq/original-taito-board-bec5ba19.webp" alt="Original Taito board" width="320"><br><b>Original arcade circuit board</b></td></tr>
 </table>
 
 *Historical arcade references from the [LaunchBox Games Database](https://gamesdb.launchbox-app.com/games/images/23042-chase-hq), not captures from the Pocket core. Original imagery belongs to its respective rights holders.*

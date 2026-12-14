@@ -54,14 +54,14 @@ Taito’s cinematic space-horror shooter sends a rescue team into an alien-infes
 <summary>View the original arcade artwork</summary>
 
 <p align="center">
-<img src="https://images.launchbox-app.com/984d1ef8-ddde-4c67-b68f-de5c6bbed335.jpg" alt="Space Gun — Original North American flyer" width="390">
+<img src="../docs/assets/references/space_gun/space-gun-original-north-american-flyer-fecc27e0.webp" alt="Space Gun — Original North American flyer" width="390">
 </p>
 
 </details>
 
 <table>
-<tr><td align="center" width="50%"><img src="https://images.launchbox-app.com/984d1ef8-ddde-4c67-b68f-de5c6bbed335.jpg" alt="Original North American flyer" width="320"><br><b>Original North American flyer</b></td><td align="center" width="50%"><img src="https://images.launchbox-app.com/c36156c8-f295-4bf4-b5f6-dda9fa5f244f.jpg" alt="Arcade gameplay reference" width="320"><br><b>Arcade gameplay reference</b></td></tr>
-<tr><td align="center" width="50%"><img src="https://images.launchbox-app.com/e295020c-4d73-4003-8aba-f0f9b6e542f8.png" alt="Arcade title screen" width="320"><br><b>Arcade title screen</b></td><td align="center" width="50%"><img src="https://images.launchbox-app.com/fbedba79-e9a7-4357-a6a7-d42a3db3e45e.png" alt="Original Taito arcade circuit board" width="320"><br><b>Original Taito arcade circuit board</b></td></tr>
+<tr><td align="center" width="50%"><img src="../docs/assets/references/space_gun/space-gun-original-north-american-flyer-fecc27e0.webp" alt="Original North American flyer" width="320"><br><b>Original North American flyer</b></td><td align="center" width="50%"><img src="../docs/assets/references/space_gun/arcade-gameplay-reference-4c1ef547.webp" alt="Arcade gameplay reference" width="320"><br><b>Arcade gameplay reference</b></td></tr>
+<tr><td align="center" width="50%"><img src="../docs/assets/references/space_gun/arcade-title-screen-6c31b478.webp" alt="Arcade title screen" width="320"><br><b>Arcade title screen</b></td><td align="center" width="50%"><img src="../docs/assets/references/space_gun/original-taito-arcade-circuit-board-4b15124c.webp" alt="Original Taito arcade circuit board" width="320"><br><b>Original Taito arcade circuit board</b></td></tr>
 </table>
 
 *Images are original arcade references from the [LaunchBox Games Database](https://gamesdb.launchbox-app.com/games/images/39008-space-gun), not BAZSET Pocket captures. Game imagery belongs to its respective rights holders.*

@@ -58,15 +58,15 @@ Kaneko's arcade version has its own fast-paced structure, with a selection of st
 <summary>View the original arcade artwork</summary>
 
 <p align="center">
-<img src="https://images.launchbox-app.com/16827d46-7811-4a1d-a101-8c8a80e37818.jpg" alt="Bonk's Adventure original European arcade flyer" width="420">
+<img src="../docs/assets/references/bonks_adventure/bonk-s-adventure-original-european-arcade-flyer-adf1acfa.webp" alt="Bonk's Adventure original European arcade flyer" width="420">
 </p>
 
 </details>
 
 <table>
 <tr>
-<td align="center" width="50%"><img src="https://images.launchbox-app.com/01f35cd7-a8fa-4304-acd8-c2b02dce3781.png" alt="Bonk's Adventure arcade title screen" width="320"><br><b>Original arcade title screen</b></td>
-<td align="center" width="50%"><img src="https://images.launchbox-app.com/b468b582-2288-4a1a-ba15-45c74eb91294.png" alt="Bonk's Adventure arcade gameplay" width="320"><br><b>Original arcade gameplay</b></td>
+<td align="center" width="50%"><img src="../docs/assets/references/bonks_adventure/bonk-s-adventure-arcade-title-screen-0d1ace08.webp" alt="Bonk's Adventure arcade title screen" width="320"><br><b>Original arcade title screen</b></td>
+<td align="center" width="50%"><img src="../docs/assets/references/bonks_adventure/bonk-s-adventure-arcade-gameplay-31709f95.webp" alt="Bonk's Adventure arcade gameplay" width="320"><br><b>Original arcade gameplay</b></td>
 </tr>
 </table>
 

@@ -60,18 +60,18 @@ Guide Dana through puzzle-packed rooms, create and break blocks, dodge enemies a
 <summary>View the original arcade artwork</summary>
 
 <p align="center">
-<img src="https://images.launchbox-app.com/b077492e-6f15-49bc-aea1-dfd18ef50840.jpg" alt="Solomon's Key original arcade flyer" width="520">
+<img src="../docs/assets/references/solomons_key/solomon-s-key-original-arcade-flyer-6808b2fc.webp" alt="Solomon's Key original arcade flyer" width="520">
 </p>
 
 </details>
 
 <table>
 <tr>
-<td align="center" width="50%"><img src="https://images.launchbox-app.com/f66cf5ee-6e2a-4b46-856e-b9838a6e6330.png" alt="Original arcade gameplay" width="320"><br><b>Original arcade gameplay</b></td>
-<td align="center" width="50%"><img src="https://images.launchbox-app.com/f062195d-4f4b-4397-9e30-440414605694.png" alt="Another original arcade room" width="320"><br><b>Another arcade room</b></td>
+<td align="center" width="50%"><img src="../docs/assets/references/solomons_key/original-arcade-gameplay-78890c92.webp" alt="Original arcade gameplay" width="320"><br><b>Original arcade gameplay</b></td>
+<td align="center" width="50%"><img src="../docs/assets/references/solomons_key/another-original-arcade-room-350d55d6.webp" alt="Another original arcade room" width="320"><br><b>Another arcade room</b></td>
 </tr>
 <tr>
-<td align="center" width="50%"><img src="https://images.launchbox-app.com/60b7f49e-4c22-4297-95de-e5a2dece5ae1.png" alt="Original title screen" width="320"><br><b>Original title screen</b></td>
+<td align="center" width="50%"><img src="../docs/assets/references/solomons_key/original-title-screen-b0ef25fd.webp" alt="Original title screen" width="320"><br><b>Original title screen</b></td>
 <td align="center" width="50%"><img src="../docs/assets/marquees/solomon.png" alt="Pocket grayscale title logo" width="320"><br><b>Pocket marquee</b></td>
 </tr>
 </table>
