@@ -1703,6 +1703,376 @@
       "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager/theme/live-art/fa748cd4c9e47388a5fffa1a9aa061253481dc4ab3d4934ded0a8ff0d3a3d630.jpg"
     },
     {
+      "id": "galaxian_hardware",
+      "title": "Galaxian Hardware",
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/9c0c893eed4d3890b6ca02cad31f80b67f90a541/Galaxian_Hardware/Galaxian_Hardware_Pocket.zip",
+      "package_sha256": "5a96447606e4ccc2ac6dde3cfe71e2f0b624d372b12ce190cbc76dae5475611e",
+      "package_size": 10545645,
+      "core_ids": [
+        "bazset.GalaxianHardware"
+      ],
+      "platform_ids": [
+        "galaxianhw"
+      ],
+      "files": [
+        {
+          "path": "Assets/galaxianhw/common/README.txt",
+          "sha256": "d46f6e655747db1aa82a5b772f5ed52096b9ef0b61a8fc5d6379216b480e01c8",
+          "size": 104
+        },
+        {
+          "path": "Cores/bazset.GalaxianHardware/audio.json",
+          "sha256": "5d3d74f35364df9be2096196a8e9ebf89c9d7685adffc0f33e48812dc17e2cf1",
+          "size": 51
+        },
+        {
+          "path": "Cores/bazset.GalaxianHardware/bitstream.rbf_r",
+          "sha256": "02f13edd431c347ba44abafe8e71095aed2ae8e921cc47b1c13d0e1ee7a21232",
+          "size": 1097760
+        },
+        {
+          "path": "Cores/bazset.GalaxianHardware/core.json",
+          "sha256": "d640db6eaf5e40b01e5716c0581c66bf18c4d7b2e4343a8f987e38da00a4d02e",
+          "size": 798
+        },
+        {
+          "path": "Cores/bazset.GalaxianHardware/data.json",
+          "sha256": "2dcee01cdc8119c1448fcebd079b5d133c9853c31c0447fb01ba5d474a9ada56",
+          "size": 331
+        },
+        {
+          "path": "Cores/bazset.GalaxianHardware/info.txt",
+          "sha256": "5806ce375bc4be516911ff48575380ff4329511618d0fd4de4af1ba840cde71b",
+          "size": 181
+        },
+        {
+          "path": "Cores/bazset.GalaxianHardware/input.json",
+          "sha256": "12b763496f802579682fd698759fdc464cd02d8a913488f3ff9e2757d078013d",
+          "size": 1991
+        },
+        {
+          "path": "Cores/bazset.GalaxianHardware/interact.json",
+          "sha256": "580c68b0509f23f6c9c4f8fdab56d3ae8331383e0470bd0e4b9ecf05ad126436",
+          "size": 76
+        },
+        {
+          "path": "Cores/bazset.GalaxianHardware/variants.json",
+          "sha256": "74f6e88ddfe0a4eeaf8846627625e35528cf90dc4887dbe82abb77bab48bed04",
+          "size": 79
+        },
+        {
+          "path": "Cores/bazset.GalaxianHardware/video.json",
+          "sha256": "b69c8817815d36ca833ff3ae9e6e732bfac4802ef64ce0f7c84c4217ef62cfd6",
+          "size": 379
+        },
+        {
+          "path": "Platforms/_images/galaxianhw.bin",
+          "sha256": "e34e1666691d6e9a30507a76414f75152d6b9f49eef626369c4a8dc34a243074",
+          "size": 171930
+        },
+        {
+          "path": "Platforms/galaxianhw.json",
+          "sha256": "e87bdb2f7046d292063c0f76254c7c74970147c0b58261a77964c079c782f628",
+          "size": 143
+        }
+      ],
+      "adapter": "adapters/by-sha256/7b7131188e1d8e2ab1ec930955cf5321f02fc219e74bdee5963022960b1c887d/galaxian_hardware.exe",
+      "adapter_sha256": "7b7131188e1d8e2ab1ec930955cf5321f02fc219e74bdee5963022960b1c887d",
+      "extras": [],
+      "mode": "common",
+      "release_date": "2026-12-13",
+      "games": [
+        {
+          "title": "Astrians",
+          "output": "Assets/galaxianhw/common/Astrians.rom",
+          "archives": [
+            "astrians.zip",
+            "galaxian.zip"
+          ],
+          "set": "astrians",
+          "sha256": "a8ee9d85cd8dbd1ae11247a241053257b6175fb118fa0202acb336ada1c2d7cf",
+          "size": 69728,
+          "canonical_output": "Assets/galaxianhw/common/Astrians.rom",
+          "legacy_outputs": []
+        },
+        {
+          "title": "Azurian Attack",
+          "output": "Assets/galaxianhw/common/Azurian Attack.rom",
+          "archives": [
+            "azurian.zip"
+          ],
+          "set": "azurian",
+          "sha256": "6d395cef8f03d113dcc1172b0c2be2af59d067500ef20d156b4f21d09bc238cc",
+          "size": 69728,
+          "canonical_output": "Assets/galaxianhw/common/Azurian Attack.rom",
+          "legacy_outputs": []
+        },
+        {
+          "title": "Black Hole",
+          "output": "Assets/galaxianhw/common/Black Hole.rom",
+          "archives": [
+            "blkhole.zip"
+          ],
+          "set": "blkhole",
+          "sha256": "d575506a499c60bf67460ae335ca2120fc9019d84fa80adbc0a9d44075c1f752",
+          "size": 69728,
+          "canonical_output": "Assets/galaxianhw/common/Black Hole.rom",
+          "legacy_outputs": []
+        },
+        {
+          "title": "Catacomb (Experimental)",
+          "output": "Assets/galaxianhw/common/Catacomb (Experimental).rom",
+          "archives": [
+            "catacomb.zip"
+          ],
+          "set": "catacomb",
+          "sha256": "21bc33fcee34ff48df7b5ccdf34cff565c8053926a8e293a8465fa37a901ed84",
+          "size": 69728,
+          "canonical_output": "Assets/galaxianhw/common/Catacomb (Experimental).rom",
+          "legacy_outputs": []
+        },
+        {
+          "title": "Defend The Terra Attack On The Red UFO",
+          "output": "Assets/galaxianhw/common/Defend The Terra Attack On The Red UFO.rom",
+          "archives": [
+            "redufo.zip"
+          ],
+          "set": "redufo",
+          "sha256": "d5eb7ed5439a6baefdac02a95bb4f9513da67078b59f1bada5012f4c768316ef",
+          "size": 69728,
+          "canonical_output": "Assets/galaxianhw/common/Defend The Terra Attack On The Red UFO.rom",
+          "legacy_outputs": []
+        },
+        {
+          "title": "Galaxian (Midway)",
+          "output": "Assets/galaxianhw/common/Galaxian (Midway).rom",
+          "archives": [
+            "galaxianm.zip",
+            "galaxian.zip"
+          ],
+          "set": "galaxianm",
+          "sha256": "bb6dc14b218e52112933a2dec666153bd268d039833c5de824acd756db57ad6c",
+          "size": 69728,
+          "canonical_output": "Assets/galaxianhw/common/Galaxian (Midway).rom",
+          "legacy_outputs": []
+        },
+        {
+          "title": "Galaxian (Namco set 1)",
+          "output": "Assets/galaxianhw/common/Galaxian (Namco set 1).rom",
+          "archives": [
+            "galaxian.zip"
+          ],
+          "set": "galaxian",
+          "sha256": "635140cecf288b15cf82b97e994c5e737d984a4aea9fc61b7dc4a8e6f2a24fb5",
+          "size": 69728,
+          "canonical_output": "Assets/galaxianhw/common/Galaxian (Namco set 1).rom",
+          "legacy_outputs": []
+        },
+        {
+          "title": "Galaxian (Namco set 2)",
+          "output": "Assets/galaxianhw/common/Galaxian (Namco set 2).rom",
+          "archives": [
+            "galaxiana.zip",
+            "galaxian.zip"
+          ],
+          "set": "galaxiana",
+          "sha256": "09607542ad0ebec3832a635da28f5b3c34ad94c66963934c5b1973b8483d15d5",
+          "size": 69728,
+          "canonical_output": "Assets/galaxianhw/common/Galaxian (Namco set 2).rom",
+          "legacy_outputs": []
+        },
+        {
+          "title": "Lucky Today",
+          "output": "Assets/galaxianhw/common/Lucky Today.rom",
+          "archives": [
+            "luctoday.zip"
+          ],
+          "set": "luctoday",
+          "sha256": "b120f811c08257507d52197739041bd363c3f003b3816ba0a2b6174b3ca5656d",
+          "size": 69728,
+          "canonical_output": "Assets/galaxianhw/common/Lucky Today.rom",
+          "legacy_outputs": []
+        },
+        {
+          "title": "Moon Alien",
+          "output": "Assets/galaxianhw/common/Moon Alien.rom",
+          "archives": [
+            "moonaln.zip",
+            "galaxian.zip"
+          ],
+          "set": "moonaln",
+          "sha256": "2f6edf1e4fdd0f92eea6ed4c27300d7148104d8f1c9da597fa85981be835a2c4",
+          "size": 69728,
+          "canonical_output": "Assets/galaxianhw/common/Moon Alien.rom",
+          "legacy_outputs": []
+        },
+        {
+          "title": "Moon Alien Part 2",
+          "output": "Assets/galaxianhw/common/Moon Alien Part 2.rom",
+          "archives": [
+            "moonal2.zip"
+          ],
+          "set": "moonal2",
+          "sha256": "f92985670cade4fcd1c484ecc987f3300770a49383c6731c7478968cfb256417",
+          "size": 73824,
+          "canonical_output": "Assets/galaxianhw/common/Moon Alien Part 2.rom",
+          "legacy_outputs": []
+        },
+        {
+          "title": "Moon Cresta",
+          "output": "Assets/galaxianhw/common/Moon Cresta.rom",
+          "archives": [
+            "mooncrst.zip"
+          ],
+          "set": "mooncrst",
+          "sha256": "bfa35357d99507b7e131d422ca1689f39986d61b56a8f863cab3cf2ad1435402",
+          "size": 73824,
+          "canonical_output": "Assets/galaxianhw/common/Moon Cresta.rom",
+          "legacy_outputs": []
+        },
+        {
+          "title": "Moon Quasar",
+          "output": "Assets/galaxianhw/common/Moon Quasar.rom",
+          "archives": [
+            "moonqsr.zip"
+          ],
+          "set": "moonqsr",
+          "sha256": "07bee3c05f98e8d24fba3edc3a44e41a85343814715d3e710cbf11454d93777e",
+          "size": 73824,
+          "canonical_output": "Assets/galaxianhw/common/Moon Quasar.rom",
+          "legacy_outputs": []
+        },
+        {
+          "title": "Orbitron",
+          "output": "Assets/galaxianhw/common/Orbitron.rom",
+          "archives": [
+            "orbitron.zip"
+          ],
+          "set": "orbitron",
+          "sha256": "9b71eccc3ff4bbee78926a9f2de88273a448a9beea8d16665e1034bd3e3e694f",
+          "size": 69728,
+          "canonical_output": "Assets/galaxianhw/common/Orbitron.rom",
+          "legacy_outputs": []
+        },
+        {
+          "title": "Pisces",
+          "output": "Assets/galaxianhw/common/Pisces.rom",
+          "archives": [
+            "pisces.zip"
+          ],
+          "set": "pisces",
+          "sha256": "7a55d20b6ef732a381cf8a2de8fb5ddab3f283cf212ddeae7cefaec3294692aa",
+          "size": 73824,
+          "canonical_output": "Assets/galaxianhw/common/Pisces.rom",
+          "legacy_outputs": []
+        },
+        {
+          "title": "Sky Base",
+          "output": "Assets/galaxianhw/common/Sky Base.rom",
+          "archives": [
+            "skybase.zip"
+          ],
+          "set": "skybase",
+          "sha256": "b9368ebd0051f3a79cb66fe52e5b85250515f0f9c05a7b531887ef23441092cc",
+          "size": 82016,
+          "canonical_output": "Assets/galaxianhw/common/Sky Base.rom",
+          "legacy_outputs": []
+        },
+        {
+          "title": "Streaking",
+          "output": "Assets/galaxianhw/common/Streaking.rom",
+          "archives": [
+            "streakng.zip"
+          ],
+          "set": "streakng",
+          "sha256": "54a1674fbad866961db45ad776c22f0dafd621ebcebdc58fd233340be0798c8e",
+          "size": 73824,
+          "canonical_output": "Assets/galaxianhw/common/Streaking.rom",
+          "legacy_outputs": []
+        },
+        {
+          "title": "Super Galaxians",
+          "output": "Assets/galaxianhw/common/Super Galaxians.rom",
+          "archives": [
+            "superg.zip",
+            "galaxian.zip"
+          ],
+          "set": "superg",
+          "sha256": "ada7cb6bb6cbe4666c4ff05ff848315fa1bdf1afcdfdf8f7105368ea9f127e04",
+          "size": 69728,
+          "canonical_output": "Assets/galaxianhw/common/Super Galaxians.rom",
+          "legacy_outputs": []
+        },
+        {
+          "title": "Swarm",
+          "output": "Assets/galaxianhw/common/Swarm.rom",
+          "archives": [
+            "swarm.zip",
+            "galaxian.zip"
+          ],
+          "set": "swarm",
+          "sha256": "b3803bf8e5c76fe130a06459faf3a35f31c5aa7467d37c07327e5d5485d95975",
+          "size": 69728,
+          "canonical_output": "Assets/galaxianhw/common/Swarm.rom",
+          "legacy_outputs": []
+        },
+        {
+          "title": "Triple Draw Poker",
+          "output": "Assets/galaxianhw/common/Triple Draw Poker.rom",
+          "archives": [
+            "tdpgal.zip"
+          ],
+          "set": "tdpgal",
+          "sha256": "94da0edff6f85b8d3bdc2a7af9491ccb85563783319ea6f220a0b0aa4eac48f0",
+          "size": 69728,
+          "canonical_output": "Assets/galaxianhw/common/Triple Draw Poker.rom",
+          "legacy_outputs": []
+        },
+        {
+          "title": "UniWar S",
+          "output": "Assets/galaxianhw/common/UniWar S.rom",
+          "archives": [
+            "uniwars.zip"
+          ],
+          "set": "uniwars",
+          "sha256": "0f057b28c08e717c8209cb078279fdfed9199d873f6308aaeaf83e1ff2680d77",
+          "size": 73824,
+          "canonical_output": "Assets/galaxianhw/common/UniWar S.rom",
+          "legacy_outputs": []
+        },
+        {
+          "title": "Victory (Comsoft)",
+          "output": "Assets/galaxianhw/common/Victory (Comsoft).rom",
+          "archives": [
+            "victoryc.zip"
+          ],
+          "set": "victoryc",
+          "sha256": "16e7e5d43831f723a378d3f97e4cf039d3258c8a1ae2a7b365f6b4de9102e737",
+          "size": 69728,
+          "canonical_output": "Assets/galaxianhw/common/Victory (Comsoft).rom",
+          "legacy_outputs": []
+        },
+        {
+          "title": "War Of The Bugs Or Monsterous Manouvers In A Mushroom Maze",
+          "output": "Assets/galaxianhw/common/War Of The Bugs Or Monsterous Manouvers In A Mushroom Maze.rom",
+          "archives": [
+            "warofbug.zip"
+          ],
+          "set": "warofbug",
+          "sha256": "153c08bd7c3df5eeeaa9821fe1d959e021ff80165529e8586036ba121da93ddf",
+          "size": 69728,
+          "canonical_output": "Assets/galaxianhw/common/War Of The Bugs Or Monsterous Manouvers In A Mushroom Maze.rom",
+          "legacy_outputs": []
+        }
+      ],
+      "studio": "Namco and related hardware • 1979 onward",
+      "description": "23 selectable ROM sets covering 21 named arcade games in one owner-tested Galaxian hardware core.",
+      "artwork_sha256": "bcf267e2e3ffc29ed71ec62ad12bb014a277cde3d6b2741563f30c8af0a391c8",
+      "artwork_size": 302836,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager/theme/live-art/bcf267e2e3ffc29ed71ec62ad12bb014a277cde3d6b2741563f30c8af0a391c8.jpg"
+    },
+    {
       "id": "gorf",
       "title": "Gorf",
       "version": "1.1.0",
@@ -8975,5 +9345,5 @@
       "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager/theme/live-art/07b2af7f4a93ff52c20063d472ffd5676952aac721e8fa89ec0b241ce326aa7b.jpg"
     }
   ],
-  "generated_at": "2026-12-14T03:26:01.773515+00:00"
+  "generated_at": "2026-12-14T03:33:12.665000+00:00"
 }

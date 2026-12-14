@@ -1,0 +1,1 @@
+Place your personally generated .rom files here. Use the included Windows ROM Builder. No ROMs provided.

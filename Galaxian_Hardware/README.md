@@ -1,75 +1,117 @@
 <div align="center">
 
-<img src="../docs/assets/readme/galaxian-hardware-marquee.webp" alt="BAZSET Galaxian Hardware" width="960">
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/"><img src="../docs/assets/bazset-logo-transparent.png" width="68" alt="BAZSET"></a> &nbsp; **OPENFPGA COLLECTION**
+
+<img src="../docs/assets/readme/galaxian-hardware-marquee.webp" width="800" alt="Galaxian Hardware marquee">
 
 # Galaxian Hardware — Analogue Pocket
 
-**Namco and related hardware · 1979 onward · Fixed shooters**
+**Namco and related hardware · 1979 onward · 23 selectable sets**
 
-![Status](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=for-the-badge) ![Build](https://img.shields.io/badge/ENGINEERING-P003-395f9f?style=for-the-badge)
+![Status](https://img.shields.io/badge/STATUS-RELEASED-16a34a?style=for-the-badge) ![Version](https://img.shields.io/badge/VERSION-1.0.0-395f9f?style=for-the-badge) ![Games](https://img.shields.io/badge/SETS-23-395f9f?style=for-the-badge)
+
+**Released — 1.0.0 (P117) — Owner-tested on Analogue Pocket.**
+
+[Download ROM-free core ZIP](Galaxian_Hardware_Pocket.zip) · [Windows ROM Builder](BAZSET_Galaxian_Hardware_ROM_Builder.exe) · [ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md)
 
 [Arcade collection](https://bazset.github.io/OpenFPGA_BAZSET/#galaxian_hardware) · [Compatibility](../docs/COMPATIBILITY.md) · [What's new](../docs/WHATS_NEW.md)
 
 </div>
 
-## About the hardware
+## Welcome
 
-Galaxian was introduced by Namco in 1979, with a vertical display and a Z80-based arcade board. Its fixed-screen shooter gameplay features attacking enemy formations. The related hardware family includes Moon Cresta (Nichibutsu, 1980). The goal is to bring independently implemented, qualified hardware variants to Analogue Pocket using one collection.
+Play the original Galaxian-family arcade hardware in one shared FPGA core. From Galaxian and Moon Cresta to Sky Base and Victory, this collection deliberately uses a compact shared board implementation rather than instantiating a separate board per game.
 
-## Planned game targets
+## Games
 
-| Game | Year | Company | MAME input archive | Current status |
-| --- | --- | --- | --- | --- |
-| Galaxian | 1979 | Namco | `galaxian.zip` | Initial target; not yet gameplay-qualified |
-| Moon Cresta | 1980 | Nichibutsu | `mooncrst.zip` | Follow-on candidate; not yet implemented/qualified |
+**Exactly 23 selectable ROM sets, covering 21 named titles:** Galaxian has three selectable revisions, alongside 20 other named games. The manifest is exhaustive; no other derivative board or unlisted clone is advertised.
 
-Other board variants and games will be evaluated individually. A candidate ROM list is not a compatibility list.
+| Selectable game | MAME set ID | Merged archive fallback |
+| --- | --- | --- |
+| Astrians | `astrians` | `galaxian.zip` |
+| Azurian Attack | `azurian` | `azurian.zip` |
+| Black Hole | `blkhole` | `blkhole.zip` |
+| Catacomb (Experimental) | `catacomb` | `catacomb.zip` |
+| Defend The Terra Attack On The Red UFO | `redufo` | `redufo.zip` |
+| Galaxian (Midway) | `galaxianm` | `galaxian.zip` |
+| Galaxian (Namco set 1) | `galaxian` | `galaxian.zip` |
+| Galaxian (Namco set 2) | `galaxiana` | `galaxian.zip` |
+| Lucky Today | `luctoday` | `luctoday.zip` |
+| Moon Alien | `moonaln` | `galaxian.zip` |
+| Moon Alien Part 2 | `moonal2` | `moonal2.zip` |
+| Moon Cresta | `mooncrst` | `mooncrst.zip` |
+| Moon Quasar | `moonqsr` | `moonqsr.zip` |
+| Orbitron | `orbitron` | `orbitron.zip` |
+| Pisces | `pisces` | `pisces.zip` |
+| Sky Base | `skybase` | `skybase.zip` |
+| Streaking | `streakng` | `streakng.zip` |
+| Super Galaxians | `superg` | `galaxian.zip` |
+| Swarm | `swarm` | `galaxian.zip` |
+| Triple Draw Poker | `tdpgal` | `tdpgal.zip` |
+| UniWar S | `uniwars` | `uniwars.zip` |
+| Victory (Comsoft) | `victoryc` | `victoryc.zip` |
+| War Of The Bugs Or Monsterous Manouvers In A Mushroom Maze | `warofbug` | `warofbug.zip` |
 
-## Development status
+Use the corresponding set ZIP first (for example `galaxianm.zip`), or an appropriate merged parent archive per the fallback column. The builder checks the required members by CRC and SHA-1, so incomplete split archives can be rejected. Catacomb retains its original experimental designation in the manifest.
 
-P003 is an independent simulation-first engineering foundation based on permissively licensed hardware references and components. Eleven synthetic subsystem tests passed, covering CPU-to-video tile access, address decoding, pixel timing and NMI behavior. No complete gameplay equivalence or Pocket hardware test is claimed.
+## Did you know?
 
-| Milestone | Status |
+- Galaxian was introduced by Namco in 1979 and its diving enemy formations distinguish its fixed-screen shooter gameplay.
+- Moon Cresta was released by Nichibutsu in 1980 on a related board architecture.
+- The hardware has a vertical raster, Z80 CPU and hardware starfield. The shared FPGA recreation uses one Z80, configurable address decoding, audio and graphics.
+- P117 corrects the four opposite-orientation games and Sky Base's two-bit graphics bank without duplicating the hardware engine.
+
+[Hardware reference: MAME Galaxian family driver](https://github.com/mamedev/mame/blob/afb4e147df7f6bed9d872664387fe07bf7dbbf4d/src/mame/galaxian/galaxian.cpp)
+
+## Playing tips
+
+Watch for diving enemies breaking formation in Galaxian. Time shots to avoid incoming attacks. For Moon Cresta, keep an eye on the docking phase and enemy waves. Controls differ for the poker and other board variants.
+
+## Arcade board
+
+| Feature | Implementation |
 | --- | --- |
-| Independent CPU, addressing and video foundation | Synthetic subsystem tests passed |
-| Complete tile/sprite/starfield integration | Pending |
-| Audio and gameplay qualification | Pending |
-| Pocket framework integration and controls | Pending |
-| FPGA fitting and timing closure for P003 | Pending |
-| Physical Pocket / Dock validation | Pending |
-| Windows ROM Builder and release packaging | Planned |
-
-## Pocket setup
-
-**In development — no public installable build or ROM Builder.** Do not install earlier engineering files as a release. The matching builder and SD-card instructions will be provided with a qualified public release. No game ROMs are included or distributed.
+| CPU | One shared Z80-compatible core |
+| Display | Vertical, per-game 90° / 270° rotation |
+| Hardware | Shared tile/sprite/starfield pipeline and configurable board profiles |
+| Pocket build | P117, 4,026 / 18,480 ALMs |
+| Supported sets | 23 (21 named titles) |
+| Tested | Owner-confirmed Pocket build; 23/23 exact-ROM startup simulations |
+| Dock | Not separately verified |
 
 ## Play controls
 
-Planned base-game mapping (not hardware verified):
-
-| Pocket | Arcade action |
+| Pocket | Action |
 | --- | --- |
-| D-pad left/right | Move |
+| D-pad | Direction / movement |
 | A | Fire |
-| Select | Coin |
+| B | Fire 2 / Action |
+| X / Y | Buttons 3 / 4 |
+| L | Action / Service |
+| R | Pause |
 | Start | Start |
+| Select | Coin |
 
-Vertical display orientation and Dock behavior will be verified before release.
+[Visual Pocket controller guide](../docs/assets/controls-blood_warrior.svg) (game-specific button functions vary).
 
-## Hardware reference
+## Pocket setup
 
-[MAME Galaxian hardware driver](https://github.com/mamedev/mame/blob/master/src/mame/galaxian/galaxian.cpp) — hardware and game metadata reference. This development page contains no core source code or game ROMs. The header marquee was supplied by BAZSET and is not a gameplay screenshot.
+1. Extract the [ROM-free ZIP](Galaxian_Hardware_Pocket.zip) to the root of your microSD card.
+2. Run the included standalone Windows GUI ROM Builder.
+3. Select your own MAME ROM ZIP directory and output folder `Assets/galaxianhw/common/` on the card.
+4. Build available games and check the result. Select any generated named .rom in the Galaxian Hardware core.
+5. Safely eject and launch on Pocket. No game ROMs are distributed.
 
+[Complete ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md) · [Game manifest](metadata/supported_games.json)
 
+## Development
 
-## Arcade gameplay reference
+One tested bitstream, only 4,026 ALMs (21.8% of Pocket capacity); 60 RAM blocks and 3 DSP blocks. All 80 internal reported timing rows passed, with worst slack +0.119 ns. Vendor external I/O board delays are not separately modeled. The owner confirmed the P117 build works perfectly on Pocket; full individual-game playthrough and Dock qualification are not claimed.
 
-<img src="../docs/assets/references/galaxian_hardware/galaxian-mame-reference.webp" width="260" alt="galaxian original arcade gameplay reference"> <img src="../docs/assets/references/galaxian_hardware/mooncrst-mame-reference.webp" width="260" alt="mooncrst original arcade gameplay reference">
-
-*Original arcade/MAME reference imagery, not a capture from the Pocket core.* [Artwork sources](../docs/assets/references/README.md)
+[Source/build instructions](source/BUILD.md) · [Credits](CREDITS.txt) · [T80 license](Licenses/T80-LICENSE.txt) · [Qualification and limitations](KNOWN_ISSUES.md) · [Release receipt](RELEASE_RECEIPT.json)
 
 ## Follow BAZSET
 
-[Patreon](https://www.patreon.com/c/bazset) · [X](https://x.com/bazset_) · [GitHub](https://github.com/bazset)
+[Patreon](https://www.patreon.com/c/bazset) · [X](https://x.com/bazset_) · [Arcade collection](https://bazset.github.io/OpenFPGA_BAZSET/)
 
 **Happy Gaming!**

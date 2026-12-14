@@ -1,0 +1,5 @@
+source/** -text
+metadata/** -text
+tools/** -text
+*.exe -text
+*.zip -text

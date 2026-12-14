@@ -184,5 +184,11 @@
     "studio": "Midway · 1980",
     "description": "Battle the dungeon creatures in Midway's maze shooter. Standalone owner-tested Astrocade core with corrected start and fire controls.",
     "marquee": "marquees/wizard_of_wor.jpg"
+  },
+  "galaxian_hardware": {
+    "title": "Galaxian Hardware",
+    "studio": "Namco and related hardware • 1979 onward",
+    "description": "23 selectable ROM sets covering 21 named arcade games in one owner-tested Galaxian hardware core.",
+    "marquee": "marquees/galaxian_hardware.jpg"
   }
 }

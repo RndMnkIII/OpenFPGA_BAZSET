@@ -40,6 +40,7 @@ A fresh install includes the menu picture when you copy the full `Platforms` fol
 | --- | --- | --- |
 | [Wizard of Wor](../Wizard_of_Wor/) | `Platforms/_images/wizardofwor.bin` | [View](assets/marquees/wizardofwor.png) |
 | [Taito F2 Arcade Collection](../Taito_F2/) | `Platforms/_images/taitof2.bin` | [View](assets/marquees/taitof2.png) |
+| [Galaxian Hardware](../Galaxian_Hardware/) | `Platforms/_images/galaxianhw.bin` | [View](assets/marquees/galaxianhw.png) |
 | [UPL Arcade Collection](../UPL_Arcade_Collection/) | `Platforms/_images/uplarcade.bin` | [View](assets/marquees/uplarcade.png) |
 | [Diamond Run](../Diamond_Run/) | `Platforms/_images/diamrun.bin` | [View](assets/marquees/diamrun.png) |
 | [Dooyong Arcade](../Dooyong_Arcade/) | `Platforms/_images/dooyong.bin` | [View](assets/marquees/dooyong.png) |
@@ -142,6 +143,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 | [Nintendo 8080 Arcade Collection](../Nintendo_8080/) - 1.0.0 (P008) | sheriff.zip, spacefev.zip, highsplt.zip, spacelnc.zip, helifire.zip | Assets/nintendo8080/common/&lt;set&gt;.rom (19,464 bytes each) |
 | [Sega System E Arcade Multi](../Sega_System_E/) - 1.0.0 (P003) | fantzn2.zip, hangonjr.zip, megrescu.zip, opaopa.zip, ridleofp.zip, slapshtr.zip, tetrisse.zip, transfrm.zip | Assets/segasysteme/bazset.SegaSystemE/roms/&lt;set&gt;.rom (303,108 bytes each) |
 | [Taito F2 Arcade Collection](../Taito_F2/) - 1.0.0 (P101) | 26 primary MAME 0.277 sets; see [game guide](../Taito_F2/README.md) | Assets/taitof2/common/roms/&lt;set&gt;.rom |
+| [Galaxian Hardware](../Galaxian_Hardware/) - 1.0.0 (P117) | [23 sets](../Galaxian_Hardware/#games) | Assets/galaxianhw/common/&lt;game title&gt;.rom |
 | [UPL Arcade Collection](../UPL_Arcade_Collection/) - 1.0.0 (P010) | 16 MAME 0.289 sets; see [game guide](../UPL_Arcade_Collection/README.md) | Assets/uplarcade/bazset.UPLArcade/roms/&lt;set&gt;.rom (2,260,996 bytes each) |
 | [Diamond Run](../Diamond_Run/) - 1.0.0 (P001) | `diamrun.zip` | Assets/diamrun/common/diamrun.rom (409,600 bytes) |
 | [Dooyong Arcade](../Dooyong_Arcade/) - 1.0.0 (P004) | 25 MAME 0.289 variants; see [game guide](../Dooyong_Arcade/README.md) | Assets/dooyong/bazset.Dooyong/roms/&lt;set&gt;.rom (7,602,180 bytes each) |
@@ -161,7 +163,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 
 **Development projects:** [Capcom CPS III](../CPS3/) has a separately labelled historical P066 experimental preview with its own matching ROM builder. Only use its package-specific instructions; don't mix preview assets with newer experimental builds.
 
-**Galaxian Hardware (in development):** The initial target is `galaxian.zip`; `mooncrst.zip` is a later candidate. No ROM format, Windows builder or public core package has been released. See the [development guide](../Galaxian_Hardware/) for status.
+**Galaxian Hardware (released 1.0.0):** [23 selectable sets](../Galaxian_Hardware/#games). Run the supplied Windows GUI, select your own MAME ZIP directory and write output into `Assets/galaxianhw/common/`. See the [complete setup and list](../Galaxian_Hardware/).
 
 ## 🛠️ Troubleshooting
 
