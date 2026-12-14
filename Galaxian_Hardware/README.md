@@ -8,9 +8,9 @@
 
 **Namco and related hardware · 1979 onward · 23 selectable sets**
 
-![Status](https://img.shields.io/badge/STATUS-RELEASED-16a34a?style=for-the-badge) ![Version](https://img.shields.io/badge/VERSION-1.0.0-395f9f?style=for-the-badge) ![Games](https://img.shields.io/badge/SETS-23-395f9f?style=for-the-badge)
+![Status](https://img.shields.io/badge/STATUS-RELEASED-16a34a?style=for-the-badge) ![Version](https://img.shields.io/badge/VERSION-1.0.1-395f9f?style=for-the-badge) ![Games](https://img.shields.io/badge/SETS-23-395f9f?style=for-the-badge)
 
-**Released — 1.0.0 (P117) — Owner-tested on Analogue Pocket.**
+**Released — 1.0.1 (P117, branding-only update) — Owner-tested on Analogue Pocket. v1.0.1 adds the standard BAZSET menu icon; the FPGA bitstream and ROM builder are unchanged.**
 
 [Download ROM-free core ZIP](Galaxian_Hardware_Pocket.zip) · [Windows ROM Builder](BAZSET_Galaxian_Hardware_ROM_Builder.exe) · [ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md)
 

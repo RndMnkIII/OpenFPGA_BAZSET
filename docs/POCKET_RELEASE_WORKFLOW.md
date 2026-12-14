@@ -49,3 +49,8 @@ Read [the full mandatory standard](BAZSET_NO_ROM_UPLOADS_GOLDEN_RULE_64_20261213
 ## GOLDEN RULE 65 - Mandatory Pocket Manager catalogue update for every core release (owner directive 2026-12-13)
 Every Pocket core/game release or update must update and verify the live Pocket_Manager/catalogue.json in the same release workflow, including all supported games, exact pinned ROM-free ZIP, hashes, metadata, artwork and any qualified immutable adapter. Run catalogue consistency checks and verify existing manager refresh/install. Never change manager app code, executable, application version or manager-release.json merely for a core release. Completion is blocked until catalogue parity and live refresh pass.
 Read [the full mandatory standard](BAZSET_POCKET_MANAGER_CATALOGUE_PARITY_GOLDEN_RULE_65_20261213.md).
+
+
+<!-- BAZSET_GOLDEN_RULE_66 -->
+## GOLDEN RULE 66 - Mandatory BAZSET core-menu branding (owner directive 2026-12-14)
+Every BAZSET public Pocket core and update, including previews, must contain the approved 2,592-byte BAZSET menu icon at Cores/<BAZSET core ID>/icon.bin. Canonical SHA-256: a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873. The game marquee remains the approved authentic title art; do not overlay the BAZSET logo on it. Verify the icon inside the final package and the Pocket Manager catalogue; block publication if missing or different. Artwork-only updates never rebuild or change the qualified FPGA bitstream or ROM recipe.
