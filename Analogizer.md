@@ -22,7 +22,7 @@
 
 This branch adds [Analogizer](https://github.com/RndMnkIII/Analogizer/wiki) support to five BAZSET cores. The game logic of every core is untouched: the changes are top-level wiring, Analogizer-only video taps that only observe existing signals, build-file entries and Pocket metadata. Every modified source file carries a dated modification notice, and every change is listed in [Changes made to each core](#changes-made-to-each-core).
 
-**Source integration only.** Only Pack 'n Bang Bang has been compiled so far (see [Quartus results](#quartus-results)), and it did not meet timing. No core has been timing-qualified or tested on hardware for this change. The release ZIPs and bitstreams in the repository are still the pre-Analogizer builds, and the release versions, qualifications and `RELEASE_VALIDATION.json` records still describe those builds. Do not treat any Analogizer build as a qualified release until it has its own Quartus timing check, hardware test and validated ZIP (see [Adding or changing core code](#adding-or-changing-core-code)).
+**Built in GitHub Actions, not tested on hardware.** On 2026-12-15 the cores were compiled for the first time with Quartus Prime Lite 17.0.2 in GitHub Actions (see [Quartus results](#quartus-results) and [docs/ANALOGIZER_CI.md](docs/ANALOGIZER_CI.md)): Chack'n Pop, Toki, Pack 'n Bang Bang and Blood Warrior (with a recorded fitter seed) meet timing; B.Rap Boys does not fit with the Analogizer layer. No core has been tested on hardware for this change. The release ZIPs and bitstreams in the repository are still the pre-Analogizer builds, and the release versions, qualifications and `RELEASE_VALIDATION.json` records still describe those builds. Do not treat any Analogizer build as a qualified release until it has its own Quartus timing check, hardware test and validated ZIP (see [Adding or changing core code](#adding-or-changing-core-code)).
 
 ## Where to learn more
 
@@ -245,9 +245,9 @@ These are the rules the original author documents in this repository ([AGENTS.md
 - `python verify_sources.py` (Blood Warrior), `python verify_local_inputs.py` (B.Rap Boys) and the Pack 'n Bang Bang `SOURCE_LOCK.json` comparison pass after the notices were added.
 - `openfpga-validator@0.7.0` exited 0 on test ZIPs for Blood Warrior, B.Rap Boys, Chack'n Pop and Pack 'n Bang Bang. Each test ZIP is the published release ZIP with only `core.json` and `data.json` replaced, so this checks metadata only and is not a release validation. Toki has no release ZIP in the repository.
 
-**Not done for the N64 controller type:** a Quartus compile with it (no core has been built with `analogizer_n64.sv` yet) and any test with a real N64 controller or SNAC board.
+**Not done for the N64 controller type:** any test with a real N64 controller or SNAC board, and a new run of the Verilator benches after the C-Left/C-Up change of 2026-12-15 (the bench model was edited with the RTL, but no simulator was available). The type is compiled into every core through `bazset_analogizer`, and the Quartus builds above include it.
 
-**Not done:** Quartus build, fit and timing for Blood Warrior, B.Rap Boys, Chack'n Pop and Toki; a timing-clean build of Pack 'n Bang Bang; and hardware tests of every video mode and SNAC type, especially the provisional Pack 'n Bang Bang and Chack'n Pop sync.
+**Not done:** a build of B.Rap Boys with the Analogizer layer (it does not fit, see below); and hardware tests of every video mode and SNAC type, especially the provisional Pack 'n Bang Bang and Chack'n Pop sync.
 
 ## Quartus results
 
@@ -261,7 +261,19 @@ The path report (`report_failing_paths.tcl`, see [`Pack_n_Bang_Bang/tools/TIMING
 | Setup into the game clock (all of the TNS) | `analogizer_config[*]`, `i_busyr`, bridge `reset_n` (`clk_74a`) to the `scanlines_analogizer` shift-register RAM | The first stages of `analogizer_sync` and of the reset synchroniser were merged into the same kind of RAM, with the same result. |
 | Recovery | `por[2]` to `rst_apf` | The wrapper's asynchronous clear of `rst_apf` from `pll_locked`. |
 
-A RAM input register as first stage is also not a proper synchroniser, so this was a hardware risk as well as a timing report problem. The fixes are the three revisions listed in the change log for `common/analogizer/`. They are checked only by Verilator lint and by the source manifests; **the core has not been recompiled since**, so timing is still unconfirmed. The Quartus report files themselves were not added to the repository.
+A RAM input register as first stage is also not a proper synchroniser, so this was a hardware risk as well as a timing report problem. The fixes are the three revisions listed in the change log for `common/analogizer/`. The Quartus report files themselves were not added to the repository.
+
+**GitHub Actions, 2026-12-15** (Quartus Prime Lite **17.0.2 Build 602**, image `raetro/quartus:17.0`, the version named in the cores' `.qsf`; workflow [`analogizer-build.yml`](.github/workflows/analogizer-build.yml)). The first compile of Chack'n Pop, Pack 'n Bang Bang, Toki and Blood Warrior missed timing by 6.3 to 7.1 ns on **one** path in each, the same one: `rst_apf` (clk_vid) to `i_busyr` in `openFPGA_Pocket_Analogizer` (clk_74a), an uncut crossing of a reset that belonged to the wrong clock domain. `bazset_analogizer.sv` now builds `rst_74a` (reset and PLL lock synchronised into clk_74a) and a new input `i_rst_74a` resets `i_busyr`. After that:
+
+| Core | With Analogizer | Same compile without it (`main`) |
+|---|---|---|
+| Chack'n Pop | meets timing (worst setup +2.0 ns) | meets timing |
+| Toki | meets timing | meets timing |
+| Pack 'n Bang Bang | meets timing | meets timing |
+| Blood Warrior | misses by 0.39 ns on the SDRAM data inputs (`dram_dq` to the PHY) with the project's seed; **fitter seed 2 meets timing** (worst setup +0.234 ns; seed 6 +0.157 ns; seeds 1, 3, 4 and 5 miss) | meets timing, but by only +0.107 ns |
+| B.Rap Boys | **does not fit**: the fitter needs 2164 LABs and the device has 1848 | fits, but misses timing by 0.25 ns |
+
+Each job that met timing also assembled the compressed RBF, packaged it on top of the published ZIP and passed `openfpga-validator@0.7.0`. The bitstreams are untested on hardware. B.Rap Boys needs a decision on what the Analogizer layer may give up there (the scandoubler, HQ2x and Y/C paths are always present in the layer) or on the core's own size; it is switched off in `.github/analogizer/cores.json` until then and builds only when named. A fitter seed is valid only for the exact source it was found with.
 
 ---
 

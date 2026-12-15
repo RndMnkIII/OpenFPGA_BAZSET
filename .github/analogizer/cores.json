@@ -8,6 +8,8 @@
     {
       "id": "blood-warrior",
       "name": "Blood Warrior",
+      "fit_seed": 2,
+      "note": "fit_seed 2 found with a seed sweep (1-6; 2 and 6 met timing: worst setup +0.234 / +0.157 ns). The default seed misses by 0.39 ns on the SDRAM data inputs. A seed is only valid for this exact source: redo the sweep when the RTL or the constraints change.",
       "project_dir": "Blood_Warrior/source",
       "revision": "bloodwar_pocket",
       "base_zip": "Blood_Warrior/BloodWarrior_Pocket.zip",
@@ -17,6 +19,8 @@
     {
       "id": "brap-boys",
       "name": "B.Rap Boys",
+      "enabled": false,
+      "note": "Does not fit with the Analogizer layer (Quartus 17.0.2: 2164 LABs needed, 1848 in the device); without it the original core fits but misses timing by 0.25 ns. Build it by naming the id.",
       "project_dir": "B_Rap_Boys/source/Brap_Boys_Pocket_P001/fpga_m15_runtime",
       "revision": "brap_pocket",
       "base_zip": "B_Rap_Boys/BRapBoys_Pocket.zip",

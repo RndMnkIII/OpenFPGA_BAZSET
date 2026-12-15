@@ -17,9 +17,11 @@ Actions -> **Analogizer build** -> *Run workflow*:
 | `cores` | `all` or ids such as `toki,blood-warrior` (ids are in `cores.json`) |
 | `quartus_image` | blank = the image in `cores.json` (`raetro/quartus:17.0`) |
 | `allow_timing_fail` | assemble and package anyway; the ZIP is named `...-TIMING-FAIL.zip` and is never published |
+| `baseline` | compile the author's original sources from `main` (no Analogizer) with the same tools, to compare timing and fit; nothing is packaged |
+| `seeds` | a seed sweep: comma separated Quartus fitter seeds, one job per core and seed |
 | `publish` | create a pre-release with the ZIPs that met timing |
 
-A push to `analogizer` builds only the cores whose folder changed, or all of them when
+Pushing the branches `baseline` or `sweep` does the same as those two inputs without needing the *Run workflow* button (`sweep` reads `.github/analogizer/sweep.env`, with `INPUT_CORES` and `SWEEP_SEEDS`). A push to `analogizer` builds only the enabled cores whose folder changed, or all of them when
 `common/analogizer/`, `tools/analogizer_ci/`, `.github/analogizer/` or the workflow itself changed (docs and ZIP-only pushes are ignored).
 
 ## What each job does
@@ -30,8 +32,9 @@ A push to `analogizer` builds only the cores whose folder changed, or all of the
    needed and the image has plain 17.0, build your own image and set `quartus_image`.
 2. `quartus_map`, `quartus_fit`, `quartus_sta` for the core's revision, run from the repository root.
 3. Timing gate: every slack in `<revision>.sta.summary` must be >= 0 (the rule of the cores' own
-   `BUILD.md`). If not, nothing is assembled; reports are uploaded, and `diag_tcl`
-   (Pack 'n Bang Bang) dumps the failing paths.
+   `BUILD.md`). If not, nothing is assembled; reports are uploaded, and the worst setup, hold and
+   recovery paths are printed in the job log (groups `slow85_setup_summary`, `slow85_setup_full`, ...):
+   read the *From Node* and *To Node* columns first. A core may also have its own `diag_tcl`.
 4. `quartus_asm` and `quartus_cpf -c -o bitstream_compression=on` -> `<revision>_compressed.rbf`.
 5. `package_core.py` copies the author's ZIP entry by entry and changes only `bitstream.rbf_r`
    (bits of every byte reversed, like the author's `package_local.py`), `core.json` (platform id
@@ -49,18 +52,28 @@ the ZIP.
 ## Per-core settings
 
 `cores.json` entry: `project_dir` (folder of the `.qpf`), `revision`, `base_zip`, `metadata_dir`
-(only for the comparison), optional `diag_tcl`, `watch` (push selection). Global:
+(only for the comparison), optional `diag_tcl`, `watch` (push selection), `fit_seed` (Quartus fitter
+seed; valid only for the exact source it was found with), `enabled: false` plus a `note` (left out
+of `all` and push builds; naming the id still builds it). Global:
 `config_slot_id` 10 and `config_address` `0xF7000000`. Gals Panic II already uses `0xF7000000`
 for slot 103, so a core like that needs its own address; the packager stops on any slot or address
 collision instead of guessing.
 
+## Results so far
+
+First runs on 2026-12-15, Quartus Prime Lite 17.0.2 Build 602 (the version the cores' `.qsf` name). The
+table is in [Analogizer.md](../Analogizer.md#quartus-results); in short, Chack'n Pop, Toki and
+Pack 'n Bang Bang meet timing, Blood Warrior meets it with fitter seed 2, and B.Rap Boys does not fit
+with the Analogizer layer. The runs also found a real clock-domain crossing in the shared layer, now fixed.
+
 ## Limits
 
-- It was not run in GitHub (no Quartus here). The scripts, planner, timing parser and packager were
-  run locally on the real upstream ZIPs with a dummy RBF.
-- A CI bitstream is a different binary from the author's tested one: label it a community build and
-  test it on hardware before sharing.
-- Fitting is not deterministic across machines or versions; a design with little slack can pass on
-  one machine and fail on another.
+- The ZIPs have not been tested on hardware. A CI bitstream is a different binary from the author's
+  tested one: label it a community build and test it before sharing.
+- Fitting depends on the source and the tool version: a design with little slack can pass with one
+  seed and fail with another, and a recorded `fit_seed` has to be searched again after any RTL or
+  constraint change (use the `seeds` input).
+- Start it from the Actions tab (*Run workflow*), or by pushing to `analogizer` (tooling, shared layer
+  and enabled cores), `baseline` or `sweep`.
 - The image is about 5.6 GB compressed. If the job runs out of disk, remove more preinstalled
   tools in the *Free disk space* step.

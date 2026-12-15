@@ -18,6 +18,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 CFG = json.loads((ROOT / ".github/analogizer/cores.json").read_text())
 CORES = CFG["cores"]
+# A core with "enabled": false (and a "note") is left out of 'all' and of push builds; naming its id still builds it.
+ON = [c for c in CORES if c.get("enabled", True)]
 
 
 def read_changed():
@@ -35,7 +37,7 @@ def select(event, wanted):
     if event == "workflow_dispatch" or wanted:
         wanted = (wanted or "all").strip()
         if wanted == "all":
-            return CORES
+            return ON
         picks = [w.strip() for w in wanted.split(",") if w.strip()]
         unknown = [p for p in picks if p not in ids]
         if unknown:
@@ -43,11 +45,11 @@ def select(event, wanted):
         return [c for c in CORES if c["id"] in picks]
     files = read_changed()
     if files is None:
-        return CORES
+        return ON
     shared = ("common/analogizer/", "tools/analogizer_ci/", ".github/analogizer/", ".github/workflows/analogizer-build.yml")
     if any(f.startswith(shared) for f in files):
-        return CORES  # the shared layer or the build itself changed: every Analogizer core is affected
-    return [c for c in CORES if any(f.startswith(p) for f in files for p in c.get("watch", []))]
+        return ON  # the shared layer or the build itself changed: every enabled Analogizer core is affected
+    return [c for c in ON if any(f.startswith(p) for f in files for p in c.get("watch", []))]
 
 
 def main():
