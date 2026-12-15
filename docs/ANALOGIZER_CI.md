@@ -13,6 +13,7 @@ Actions -> **Analogizer build** -> *Run workflow*:
 
 | Input | Meaning |
 |---|---|
+| `ref` | branch or commit to build (default `analogizer`). The workflow file is also kept on `main`, because GitHub only shows *Run workflow* for files on the default branch |
 | `cores` | `all` or ids such as `toki,blood-warrior` (ids are in `cores.json`) |
 | `quartus_image` | blank = the image in `cores.json` (`raetro/quartus:17.0`) |
 | `allow_timing_fail` | assemble and package anyway; the ZIP is named `...-TIMING-FAIL.zip` and is never published |

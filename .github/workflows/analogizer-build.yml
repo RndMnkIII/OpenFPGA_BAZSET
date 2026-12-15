@@ -6,6 +6,9 @@ name: Analogizer build
 on:
   workflow_dispatch:
     inputs:
+      ref:
+        description: "Branch or commit to build. The workflow file is also kept on main so GitHub lists the Run workflow button"
+        default: analogizer
       cores:
         description: "Core ids (comma separated) or 'all'. Ids: see .github/analogizer/cores.json"
         default: all
@@ -45,12 +48,17 @@ jobs:
     outputs:
       matrix: ${{ steps.plan.outputs.matrix }}
       any: ${{ steps.plan.outputs.any }}
+      sha: ${{ steps.sha.outputs.sha }}
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: ${{ github.event.inputs.ref || github.sha }}
           sparse-checkout: |
             .github/analogizer
             tools/analogizer_ci
+      - name: Resolve the commit to build
+        id: sha
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - name: Select cores
         id: plan
         env:
@@ -59,6 +67,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           BEFORE: ${{ github.event.before }}
           AFTER: ${{ github.sha }}
+          BUILD_SHA: ${{ steps.sha.outputs.sha }}
           REPO: ${{ github.repository }}
         run: |
           set -euo pipefail
@@ -86,6 +95,8 @@ jobs:
       ALLOW_TIMING_FAIL: ${{ github.event.inputs.allow_timing_fail || 'false' }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.plan.outputs.sha }}
 
       - name: Settings from cores.json
         run: |
@@ -143,7 +154,7 @@ jobs:
           mkdir -p dist
           suffix=""
           if [ "$TIMING_OK" != "true" ]; then suffix="-TIMING-FAIL"; fi
-          out="dist/${CORE_ID}-analogizer-${GITHUB_SHA::7}${suffix}.zip"
+          out="dist/${CORE_ID}-analogizer-$(git rev-parse --short=7 HEAD)${suffix}.zip"
           python3 tools/analogizer_ci/package_core.py \
             --base-zip "$BASE_ZIP" \
             --rbf "$PROJECT_DIR/output_files/${REVISION}_compressed.rbf" \
@@ -204,7 +215,7 @@ jobs:
           exit 1
 
   publish:
-    needs: build
+    needs: [plan, build]
     if: github.event.inputs.publish == 'true' && !cancelled() && needs.build.result != 'skipped'
     runs-on: ubuntu-latest
     permissions:
@@ -218,6 +229,7 @@ jobs:
       - name: Create pre-release
         env:
           GH_TOKEN: ${{ github.token }}
+          BUILD_SHA: ${{ needs.plan.outputs.sha }}
         run: |
           set -euo pipefail
           shopt -s nullglob
@@ -227,7 +239,7 @@ jobs:
             files+=("$f")
           done
           if [ "${#files[@]}" -eq 0 ]; then echo "No ZIP met timing; nothing to publish."; exit 0; fi
-          tag="analogizer-$(date -u +%Y%m%d)-${GITHUB_SHA::7}"
-          gh release create "$tag" "${files[@]}" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease \
+          tag="analogizer-$(date -u +%Y%m%d)-${BUILD_SHA::7}"
+          gh release create "$tag" "${files[@]}" --repo "$GITHUB_REPOSITORY" --target "$BUILD_SHA" --prerelease \
             --title "Analogizer community build ${tag}" \
-            --notes "Community Analogizer builds compiled in GitHub Actions from ${GITHUB_SHA}. Not the author's release and not tested on hardware. Needs an Analogizer adapter and analogizer.bin (Analogizer Toolbox). Bring your own ROMs."
+            --notes "Community Analogizer builds compiled in GitHub Actions from ${BUILD_SHA}. Not the author's release and not tested on hardware. Needs an Analogizer adapter and analogizer.bin (Analogizer Toolbox). Bring your own ROMs."
