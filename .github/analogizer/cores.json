@@ -54,6 +54,114 @@
       "metadata_dir": "Pack_n_Bang_Bang/source/metadata",
       "diag_tcl": "Pack_n_Bang_Bang/tools/report_failing_paths.tcl",
       "watch": ["Pack_n_Bang_Bang/"]
+    },
+    {
+      "id": "sega-system-e",
+      "name": "Sega System E",
+      "project_dir": "Sega_System_E/source/P003/project",
+      "revision": "ap_core",
+      "base_zip": "Sega_System_E/Sega_System_E_Pocket.zip",
+      "metadata_dir": "Sega_System_E/metadata/Cores/bazset.SegaSystemE",
+      "watch": ["Sega_System_E/"],
+      "integration": {
+        "top": "Sega_System_E/source/P003/project/core/core_top.v",
+        "glue": "Sega_System_E/source/P003/systeme_pocket_glue.sv",
+        "glue_module": "systeme_pocket_glue",
+        "glue_instance": "io",
+        "master_clk": 53693175,
+        "line_length": 256,
+        "tap": {
+          "clk": "clk",
+          "locked": "locked",
+          "ce": "ce",
+          "hs": "hs",
+          "vs": "vs",
+          "hblank": "hb",
+          "vblank": "vb",
+          "rgb": "controls[33]?{color[3:0],color[3:0],color[7:4],color[7:4],color[11:8],color[11:8]}:24'd0"
+        }
+      }
+    },
+    {
+      "id": "irem-m62",
+      "name": "Irem M62",
+      "project_dir": "Irem_M62/source/candidate",
+      "revision": "ap_core",
+      "base_zip": "Irem_M62/IremM62_Pocket.zip",
+      "metadata_dir": "Irem_M62/metadata/Cores/bazset.IremM62",
+      "watch": ["Irem_M62/"],
+      "integration": {
+        "top": "Irem_M62/source/candidate/core/core_top.v",
+        "glue": "Irem_M62/source/platform/m62_pocket_glue.sv",
+        "glue_module": "m62_pocket_glue",
+        "glue_instance": "io",
+        "master_clk": 40000000,
+        "line_length": 384,
+        "tap": {
+          "clk": "board_clk",
+          "locked": "locked",
+          "ce": "ce",
+          "hs": "hs",
+          "vs": "vs",
+          "hblank": "hb",
+          "vblank": "vb",
+          "rgb": "controls[33]?{r,r,g,g,b,b}:24'd0"
+        }
+      }
+    },
+    {
+      "id": "taito-l-system",
+      "name": "Taito L System",
+      "project_dir": "Taito_L_System/source/P005",
+      "revision": "ap_core",
+      "base_zip": "Taito_L_System/Taito_L_System_Pocket.zip",
+      "metadata_dir": "Taito_L_System/metadata/Cores/bazset.TaitoLSystem",
+      "watch": ["Taito_L_System/"],
+      "integration": {
+        "top": "Taito_L_System/source/P005/core/core_top.v",
+        "glue": "Taito_L_System/source/P005/core/taitol_pocket_glue.sv",
+        "glue_module": "taitol_pocket_glue",
+        "glue_instance": "io",
+        "master_clk": 26661120,
+        "line_length": 320,
+        "tap": {
+          "clk": "clk_vid",
+          "locked": "locked",
+          "ce": "ce_pix",
+          "hs": "hsync",
+          "vs": "vsync",
+          "hblank": "hblank",
+          "vblank": "vblank",
+          "rgb": "vid_rst?24'd0:rgb"
+        }
+      }
+    },
+    {
+      "id": "upl-arcade-collection",
+      "name": "UPL Arcade Collection",
+      "project_dir": "UPL_Arcade_Collection/source/project",
+      "revision": "ap_core",
+      "base_zip": "UPL_Arcade_Collection/UPL_Arcade_Collection_Pocket.zip",
+      "metadata_dir": "UPL_Arcade_Collection/metadata/Cores/bazset.UPLArcade",
+      "watch": ["UPL_Arcade_Collection/"],
+      "integration": {
+        "top": "UPL_Arcade_Collection/source/project/core/core_top.v",
+        "glue": "UPL_Arcade_Collection/source/rtl/licensed_upl_pocket_glue.sv",
+        "glue_module": "licensed_upl_pocket_glue",
+        "glue_instance": "io",
+        "master_clk": 24000000,
+        "line_length": 256,
+        "tap": {
+          "clk": "board_clk",
+          "locked": "locked",
+          "ce": "pixel_ce",
+          "hs": "hsync",
+          "vs": "vsync",
+          "hblank": "hblank",
+          "vblank": "vblank",
+          "rgb": "game_reset?24'd0:{red,green,blue}"
+        }
+      }
     }
   ]
 }

@@ -42,6 +42,10 @@ on:
       - "Chack_n_Pop/**"
       - "Toki/**"
       - "Pack_n_Bang_Bang/**"
+      - "Sega_System_E/**"
+      - "Irem_M62/**"
+      - "Taito_L_System/**"
+      - "UPL_Arcade_Collection/**"
       - "!**/*.md"
       - "!**/*.zip"
 
@@ -126,6 +130,17 @@ jobs:
           git fetch --depth=1 origin main
           git checkout FETCH_HEAD -- "${PROJECT_DIR%%/*}"
           echo "Original sources of ${PROJECT_DIR%%/*} taken from main $(git rev-parse --short FETCH_HEAD)"
+
+      - name: Apply the Analogizer integration to the author's sources (generated cores)
+        if: env.BASELINE != 'true'
+        env:
+          CORE_ID: ${{ matrix.id }}
+        run: |
+          set -euo pipefail
+          # Cores with an "integration" entry in cores.json get the layer applied here, on whatever
+          # the author's sources currently contain. Nothing is committed; the diff is kept as an artifact.
+          python3 -I tools/analogizer_ci/apply_analogizer.py --core "$CORE_ID" --diff | tee generated-integration.diff
+          echo "Generated diff: $(grep -c '^[+-][^+-]' generated-integration.diff || true) changed lines"
 
       - name: Settings from cores.json
         run: |
@@ -229,6 +244,9 @@ jobs:
               "worst_setup_slack_ns": os.environ["WORST"],
               "zip_sha256": rc["output_zip_sha256"],
               "bitstream_sha256": rc["rbf_sha256"],
+              "integration": ("generated from the author's sources by tools/analogizer_ci/apply_analogizer.py (diff in the workflow artifact)"
+                              if os.path.exists("generated-integration.diff") and os.path.getsize("generated-integration.diff") > 0
+                              else "hand-made, committed in this repository"),
               "hardware_tested": False,
           }
           out = "release/%s-analogizer.build.json" % os.environ["CORE_ID"]
@@ -280,6 +298,7 @@ jobs:
             dist/*.zip
             dist/*.receipt.json
             timing.json
+            generated-integration.diff
             quartus_version.txt
             validator.log
             ${{ matrix.project_dir }}/output_files/*.rpt
@@ -322,7 +341,7 @@ jobs:
           files=(release/*-analogizer.zip release/*-analogizer.build.json)
           if [ "${#files[@]}" -eq 0 ]; then echo "No core met timing and passed the validator; nothing to publish."; exit 0; fi
           ls -l release
-          notes="Community builds of the BAZSET cores with Analogizer support, compiled in GitHub Actions (Quartus Prime Lite 17.0.2). They are not the author's releases and have not been tested on hardware. Each core's .build.json names the exact source commit, Quartus version, fitter seed and worst setup slack; the source of every binary is that commit in this repository. They need an Analogizer adapter and analogizer.bin (Analogizer Toolbox). The ZIPs contain no game data: bring your own ROMs."
+          notes="Community builds of the BAZSET cores with Analogizer support, compiled in GitHub Actions (Quartus Prime Lite 17.0.2). They are not the author's releases and have not been tested on hardware. Each core's .build.json names the exact source commit, Quartus version, fitter seed and worst setup slack; the source of every binary is that commit in this repository, plus the generated Analogizer integration named in its .build.json (the diff is attached to the workflow run). They need an Analogizer adapter and analogizer.bin (Analogizer Toolbox). The ZIPs contain no game data: bring your own ROMs."
           if [ "$EVENT_NAME" = push ]; then
             tag=analogizer-latest
             if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then

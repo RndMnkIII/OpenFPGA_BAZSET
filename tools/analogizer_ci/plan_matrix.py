@@ -61,6 +61,7 @@ def main():
         for seed in seeds or [str(c.get("fit_seed", ""))]:
             e = dict(c)
             e.pop("watch", None)
+            e.pop("integration", None)  # the job reads it from cores.json (apply_analogizer.py)
             e.setdefault("diag_tcl", "")
             e.setdefault("metadata_dir", "")
             e["seed"] = seed
