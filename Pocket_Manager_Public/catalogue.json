@@ -2875,6 +2875,225 @@
       "first_release_at": "2026-12-12T14:24:42+00:00"
     },
     {
+      "id": "kyugo_arcade_collection",
+      "title": "Kyugo Arcade Collection",
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/ca4329d9791a58d2a9240691e2dd620096ba700e/Kyugo_Arcade_Collection/Kyugo_Arcade_Collection_Pocket.zip",
+      "package_sha256": "74555c85506972faa7618514e413894a8b0b6422f925d1b53cffd52fc26b53f4",
+      "package_size": 634460,
+      "core_ids": [
+        "bazset.Kyugo"
+      ],
+      "platform_ids": [
+        "kyugo"
+      ],
+      "files": [
+        {
+          "path": "Assets/kyugo/bazset.Kyugo/Airwolf.json",
+          "sha256": "26e4fca48e4330f9e5144b9ac5dd404cca5bcd0adf137fe320640382899f1c5f",
+          "size": 309
+        },
+        {
+          "path": "Assets/kyugo/bazset.Kyugo/Flashgal.json",
+          "sha256": "c0e98e423cd2cb8a1648b0594e122d4ab7e702119830231dbd8bf60991818275",
+          "size": 310
+        },
+        {
+          "path": "Assets/kyugo/bazset.Kyugo/Gyrodine.json",
+          "sha256": "9d3e4d10ec09b89e22d3da130d76df324b1f72310e95c898ed3fd7bf90144099",
+          "size": 310
+        },
+        {
+          "path": "Assets/kyugo/bazset.Kyugo/Legend.json",
+          "sha256": "fe2077579ddc99f2b7c91852b282fc0aa2b720bec6880b823588f0fca3e9e525",
+          "size": 308
+        },
+        {
+          "path": "Assets/kyugo/bazset.Kyugo/Repulse.json",
+          "sha256": "3893a4a773025d31b1e08288dcb27510312b2a5fa2b115ab42eb7c5910996d50",
+          "size": 309
+        },
+        {
+          "path": "Assets/kyugo/bazset.Kyugo/S.R.D. Mission.json",
+          "sha256": "e0b60b3f993a9877aea91a05a0ed72dd42aba38331d4e2e78ab30000dee3a654",
+          "size": 310
+        },
+        {
+          "path": "Assets/kyugo/common/README.txt",
+          "sha256": "cb7103b8c61e75a3aec8eadc13a3a91256a45d4a6ecd7720007cfcd96a5a7438",
+          "size": 99
+        },
+        {
+          "path": "Cores/bazset.Kyugo/audio.json",
+          "sha256": "5d3d74f35364df9be2096196a8e9ebf89c9d7685adffc0f33e48812dc17e2cf1",
+          "size": 51
+        },
+        {
+          "path": "Cores/bazset.Kyugo/bitstream.rbf_r",
+          "sha256": "3abededd42ab6f645f233452af5d21d8100e8f06d82695913aa0441143406816",
+          "size": 1544664
+        },
+        {
+          "path": "Cores/bazset.Kyugo/core.json",
+          "sha256": "6511a51c3307f8662e4c02200e471576e315430df4ea26a4a390c2b9d5833b35",
+          "size": 766
+        },
+        {
+          "path": "Cores/bazset.Kyugo/data.json",
+          "sha256": "bd3a62e9f73ea1a3d435a4691d0e16f33d479f1001503c43f074bc4b1eab55bc",
+          "size": 604
+        },
+        {
+          "path": "Cores/bazset.Kyugo/icon.bin",
+          "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+          "size": 2592
+        },
+        {
+          "path": "Cores/bazset.Kyugo/info.txt",
+          "sha256": "04f9ee51798640ec1b741ce7f7f4f39c562d68df1544ebc478c7e0ac9114c367",
+          "size": 178
+        },
+        {
+          "path": "Cores/bazset.Kyugo/input.json",
+          "sha256": "411cb71ae16e8ea356064c3ecf82e5c6a845b4f6df5481322a51b88cee7362b5",
+          "size": 1449
+        },
+        {
+          "path": "Cores/bazset.Kyugo/interact.json",
+          "sha256": "580c68b0509f23f6c9c4f8fdab56d3ae8331383e0470bd0e4b9ecf05ad126436",
+          "size": 76
+        },
+        {
+          "path": "Cores/bazset.Kyugo/variants.json",
+          "sha256": "74f6e88ddfe0a4eeaf8846627625e35528cf90dc4887dbe82abb77bab48bed04",
+          "size": 79
+        },
+        {
+          "path": "Cores/bazset.Kyugo/video.json",
+          "sha256": "95efbbdf6f0bd0b3dced533bc29a37fbb1f0f3c980056691d2d11cd911deafc1",
+          "size": 530
+        },
+        {
+          "path": "Platforms/_images/kyugo.bin",
+          "sha256": "99a5e17c15b0e25cf8ec18f4e09bb3d9b2bca487bd433b65733e18e2027f2f59",
+          "size": 171930
+        },
+        {
+          "path": "Platforms/kyugo.json",
+          "sha256": "bd354bd666de0b48c4dba4722c733d6e46dc8e33ec575ce67e680ebed602dfd6",
+          "size": 148
+        },
+        {
+          "path": "Presets/bazset.Kyugo/Input/kyugo/bazset.Kyugo/Airwolf.json",
+          "sha256": "411cb71ae16e8ea356064c3ecf82e5c6a845b4f6df5481322a51b88cee7362b5",
+          "size": 1449
+        },
+        {
+          "path": "Presets/bazset.Kyugo/Input/kyugo/bazset.Kyugo/Flashgal.json",
+          "sha256": "411cb71ae16e8ea356064c3ecf82e5c6a845b4f6df5481322a51b88cee7362b5",
+          "size": 1449
+        },
+        {
+          "path": "Presets/bazset.Kyugo/Input/kyugo/bazset.Kyugo/Gyrodine.json",
+          "sha256": "411cb71ae16e8ea356064c3ecf82e5c6a845b4f6df5481322a51b88cee7362b5",
+          "size": 1449
+        },
+        {
+          "path": "Presets/bazset.Kyugo/Input/kyugo/bazset.Kyugo/Legend.json",
+          "sha256": "411cb71ae16e8ea356064c3ecf82e5c6a845b4f6df5481322a51b88cee7362b5",
+          "size": 1449
+        },
+        {
+          "path": "Presets/bazset.Kyugo/Input/kyugo/bazset.Kyugo/Repulse.json",
+          "sha256": "411cb71ae16e8ea356064c3ecf82e5c6a845b4f6df5481322a51b88cee7362b5",
+          "size": 1449
+        },
+        {
+          "path": "Presets/bazset.Kyugo/Input/kyugo/bazset.Kyugo/S.R.D. Mission.json",
+          "sha256": "411cb71ae16e8ea356064c3ecf82e5c6a845b4f6df5481322a51b88cee7362b5",
+          "size": 1449
+        }
+      ],
+      "adapter": "adapters/by-sha256/175c42086eed30b74e0efdfd901b43fc825a3956b68f3ebdb52dc15f176bc7c7/kyugo_arcade_collection.exe",
+      "adapter_sha256": "175c42086eed30b74e0efdfd901b43fc825a3956b68f3ebdb52dc15f176bc7c7",
+      "extras": [],
+      "mode": "common",
+      "games": [
+        {
+          "title": "Airwolf",
+          "output": "Assets/kyugo/common/airwolf.rom",
+          "canonical_output": "Assets/kyugo/common/airwolf.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "airwolf.zip"
+          ],
+          "sha256": "fc6fe9a6771d47398cbd782d9635c9df39bcc604ce286b48ffd944171c5da101",
+          "size": 217928
+        },
+        {
+          "title": "Flashgal",
+          "output": "Assets/kyugo/common/flashgal.rom",
+          "canonical_output": "Assets/kyugo/common/flashgal.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "flashgal.zip"
+          ],
+          "sha256": "479318639993dc6bb7e3f3ed5b4518388e702937182ce8b468fa9272fd77c7ab",
+          "size": 217928
+        },
+        {
+          "title": "Gyrodine",
+          "output": "Assets/kyugo/common/gyrodine.rom",
+          "canonical_output": "Assets/kyugo/common/gyrodine.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "gyrodine.zip"
+          ],
+          "sha256": "b34bf85980e2a6fbde3df93880ac00ff91c7d080ffb3f07e4a5a5dd079cc3538",
+          "size": 217928
+        },
+        {
+          "title": "Legend",
+          "output": "Assets/kyugo/common/legend.rom",
+          "canonical_output": "Assets/kyugo/common/legend.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "legend.zip"
+          ],
+          "sha256": "51fd24606287c514009898b0cc88210589fa447b336ebe030bebc45ac6f85c58",
+          "size": 217928
+        },
+        {
+          "title": "Repulse",
+          "output": "Assets/kyugo/common/repulse.rom",
+          "canonical_output": "Assets/kyugo/common/repulse.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "repulse.zip"
+          ],
+          "sha256": "8d567dca739b912ca337a4283e64186d53f2739511a603c595e00a4da6ab9140",
+          "size": 217928
+        },
+        {
+          "title": "S.R.D. Mission",
+          "output": "Assets/kyugo/common/srdmissn.rom",
+          "canonical_output": "Assets/kyugo/common/srdmissn.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "srdmissn.zip"
+          ],
+          "sha256": "c679980a9ff1692335e6ccd1b714d4ef8d3cb0891aefa8b205ef8bd52e88327f",
+          "size": 217928
+        }
+      ],
+      "release_date": "2026-12-15",
+      "studio": "Kyugo / Orca · 1984–1987",
+      "description": "Six original arcade titles in one owner-tested Pocket Arcade Multi core, featuring Airwolf, Flashgal, Gyrodine, Legend, Repulse and S.R.D. Mission.",
+      "artwork_sha256": "af772313beec27e8ff73f56639aed6f43e85b9ce98c76df8a1cd77ce04e1ea9d",
+      "artwork_size": 30365,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/af772313beec27e8ff73f56639aed6f43e85b9ce98c76df8a1cd77ce04e1ea9d.jpg"
+    },
+    {
       "id": "meikyu_jima",
       "title": "Meikyū Jima",
       "version": "1.0.0",
@@ -3724,6 +3943,110 @@
       "artwork_size": 47440,
       "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/949ef25e2aa9bb3e3709af62830d667795af90237a43be695644b0a0f644e63b.jpg",
       "first_release_at": "2026-12-09T21:35:28+00:00"
+    },
+    {
+      "id": "qix",
+      "title": "Qix",
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/ca4329d9791a58d2a9240691e2dd620096ba700e/Qix/Qix_Pocket.zip",
+      "package_sha256": "4c4c37ce011a48f544f34f4f92eebec3e3359017807a55482e6132e4dd1d72ac",
+      "package_size": 672272,
+      "core_ids": [
+        "bazset.Qix"
+      ],
+      "platform_ids": [
+        "qix"
+      ],
+      "files": [
+        {
+          "path": "Assets/qix/common/README.txt",
+          "sha256": "25e7ad3d38143defcc8a2e6dd2272c46909252161800fa2cfdd57981eb680d6d",
+          "size": 52
+        },
+        {
+          "path": "Cores/bazset.Qix/audio.json",
+          "sha256": "5d3d74f35364df9be2096196a8e9ebf89c9d7685adffc0f33e48812dc17e2cf1",
+          "size": 51
+        },
+        {
+          "path": "Cores/bazset.Qix/bitstream.rbf_r",
+          "sha256": "cc02e9a29cbb2683fd8a04faff44fc6304c610a84b5e8816575c7c31319015b6",
+          "size": 1465868
+        },
+        {
+          "path": "Cores/bazset.Qix/core.json",
+          "sha256": "ef236ebc558c4b14034c29fbd0dbce84aae73753333c36c94243e1e72f3f00f2",
+          "size": 756
+        },
+        {
+          "path": "Cores/bazset.Qix/data.json",
+          "sha256": "dac948379215639e64932561a01de1744f4d85f20d8d9f607e6f845cb2078434",
+          "size": 377
+        },
+        {
+          "path": "Cores/bazset.Qix/icon.bin",
+          "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+          "size": 2592
+        },
+        {
+          "path": "Cores/bazset.Qix/info.txt",
+          "sha256": "0a31e4182ffa4c54f4e38ab366697e2e2e3f3c8debfca548fb1929b5b5376fba",
+          "size": 117
+        },
+        {
+          "path": "Cores/bazset.Qix/input.json",
+          "sha256": "14afcde1737319be3c74cc59c46a107bd1bbdc13d84120408e3466cad9a72adb",
+          "size": 4742
+        },
+        {
+          "path": "Cores/bazset.Qix/interact.json",
+          "sha256": "580c68b0509f23f6c9c4f8fdab56d3ae8331383e0470bd0e4b9ecf05ad126436",
+          "size": 76
+        },
+        {
+          "path": "Cores/bazset.Qix/variants.json",
+          "sha256": "74f6e88ddfe0a4eeaf8846627625e35528cf90dc4887dbe82abb77bab48bed04",
+          "size": 79
+        },
+        {
+          "path": "Cores/bazset.Qix/video.json",
+          "sha256": "438c130da6c1fdedb924a3585f1aaeb9fa660caacb855721f7f7375254508f5f",
+          "size": 242
+        },
+        {
+          "path": "Platforms/_images/qix.bin",
+          "sha256": "d12057bf85f4768402b6a92d4376dcfadcd3cc325fce0a5fb038fdab20a494ec",
+          "size": 171930
+        },
+        {
+          "path": "Platforms/qix.json",
+          "sha256": "d0c6c29c6f40399f339beededd211569d7e0d159ca851d51d36c382e2886591b",
+          "size": 123
+        }
+      ],
+      "adapter": "adapters/by-sha256/2e2b20287add47a2c74284657af5bac4d9d537a9932167d3511079611633f909/qix.exe",
+      "adapter_sha256": "2e2b20287add47a2c74284657af5bac4d9d537a9932167d3511079611633f909",
+      "extras": [],
+      "mode": "common",
+      "games": [
+        {
+          "title": "Qix",
+          "output": "Assets/qix/common/qix.rom",
+          "canonical_output": "Assets/qix/common/qix.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "qix.zip"
+          ],
+          "sha256": "12d6524972556777834a8ff2690afc4073394f96d3675ade52807ea94524703f",
+          "size": 61440
+        }
+      ],
+      "release_date": "2026-12-15",
+      "studio": "Taito · 1981",
+      "description": "The original Taito territory puzzle, owner-tested on Analogue Pocket. Draw boundaries to claim the screen while evading Qix and Sparx.",
+      "artwork_sha256": "43929f83b15b01018f824f0daf76b0b5b3ceffa7cfb1fb98012a121239c23096",
+      "artwork_size": 75802,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/43929f83b15b01018f824f0daf76b0b5b3ceffa7cfb1fb98012a121239c23096.jpg"
     },
     {
       "id": "sega_system_1_2",
@@ -9493,7 +9816,7 @@
       "first_release_at": "2026-12-14T01:21:34+00:00"
     }
   ],
-  "generated_at": "2026-12-15T04:32:24.722495Z",
+  "generated_at": "2026-12-15T16:43:11.795375Z",
   "previews": [
     {
       "id": "cps3",
