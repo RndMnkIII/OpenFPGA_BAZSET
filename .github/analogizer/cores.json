@@ -111,6 +111,8 @@
     {
       "id": "taito-l-system",
       "name": "Taito L System",
+      "enabled": false,
+      "note": "Does not fit with the Analogizer layer (Quartus 17.0.2: the design needs more than the 308 M10K blocks; the original uses 2.37 Mbit of 3.15 Mbit and 60 % of the ALMs). The original core does not meet timing in this flow either (setup -0.652 ns). Build it by naming the id.",
       "project_dir": "Taito_L_System/source/P005",
       "revision": "ap_core",
       "base_zip": "Taito_L_System/Taito_L_System_Pocket.zip",
@@ -137,6 +139,8 @@
     {
       "id": "upl-arcade-collection",
       "name": "UPL Arcade Collection",
+      "enabled": false,
+      "note": "Does not fit with the Analogizer layer (Quartus 17.0.2: 2042 LABs needed, 1848 in the device); the original core fits. Build it by naming the id.",
       "project_dir": "UPL_Arcade_Collection/source/project",
       "revision": "ap_core",
       "base_zip": "UPL_Arcade_Collection/UPL_Arcade_Collection_Pocket.zip",
@@ -235,6 +239,8 @@
     {
       "id": "sunsoft-arcade-collection",
       "name": "Sunsoft Arcade Collection",
+      "fit_seed": 2,
+      "note": "fit_seed 2 found with a seed sweep (1-6; 2 and 4 met timing: worst +0.122 / +0.062 ns). The default seed misses hold by 0.041 ns on a core-internal path (core_bridge_cmd to sunsoft_word_bridge). The layer adds about 1,900 ALMs (4,315 to 6,192). A seed is only valid for this exact source: redo the sweep when the RTL or the constraints change.",
       "project_dir": "Sunsoft_Arcade_Collection/source/apf_build",
       "revision": "ap_core",
       "base_zip": "Sunsoft_Arcade_Collection/SunsoftArcadeCollection_Pocket.zip",
