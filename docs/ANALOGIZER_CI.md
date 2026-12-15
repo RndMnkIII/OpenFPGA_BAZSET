@@ -19,10 +19,21 @@ Actions -> **Analogizer build** -> *Run workflow*:
 | `allow_timing_fail` | assemble and package anyway; the ZIP is named `...-TIMING-FAIL.zip` and is never published |
 | `baseline` | compile the author's original sources from `main` (no Analogizer) with the same tools, to compare timing and fit; nothing is packaged |
 | `seeds` | a seed sweep: comma separated Quartus fitter seeds, one job per core and seed |
-| `publish` | create a pre-release with the ZIPs that met timing |
+| `publish` | also create a separate dated pre-release (the rolling `analogizer-latest` one is already updated by every push to `analogizer`, see below) |
 
 Pushing the branches `baseline` or `sweep` does the same as those two inputs without needing the *Run workflow* button (`sweep` reads `.github/analogizer/sweep.env`, with `INPUT_CORES` and `SWEEP_SEEDS`). A push to `analogizer` builds only the enabled cores whose folder changed, or all of them when
 `common/analogizer/`, `tools/analogizer_ci/`, `.github/analogizer/` or the workflow itself changed (docs and ZIP-only pushes are ignored).
+
+## Release (automatic)
+
+After a push to `analogizer`, every core that met timing, was packaged and passed the validator sends
+a release candidate: `<core>-analogizer.zip` and `<core>-analogizer.build.json` (source commit and
+link, Quartus version, fitter seed, worst setup slack, SHA-256 of the ZIP and of the bitstream,
+`hardware_tested: false`). The `publish` job puts them in the pre-release **`analogizer-latest`**
+(Releases page of the fork). It is created on first use; later runs replace only the assets of the
+cores they built, so the other cores keep theirs, each with its own `.build.json`. Cores that miss
+timing or fail the validator, `TIMING-FAIL` ZIPs, baseline runs and sweeps never publish. Ticking
+`publish` in *Run workflow* additionally creates a dated pre-release.
 
 ## What each job does
 
