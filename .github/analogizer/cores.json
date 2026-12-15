@@ -140,7 +140,7 @@
       "id": "upl-arcade-collection",
       "name": "UPL Arcade Collection",
       "enabled": false,
-      "note": "Does not fit with the Analogizer layer (Quartus 17.0.2: 2042 LABs needed, 1848 in the device); the original core fits. Build it by naming the id.",
+      "note": "Does not fit with the Analogizer layer (Quartus 17.0.2: 2042 LABs needed, 1848 in the device); the original core fits (15,793 ALMs, 85 %, setup +1.84 ns). Build it by naming the id.",
       "project_dir": "UPL_Arcade_Collection/source/project",
       "revision": "ap_core",
       "base_zip": "UPL_Arcade_Collection/UPL_Arcade_Collection_Pocket.zip",
@@ -355,6 +355,8 @@
     {
       "id": "mr-do-castle-family",
       "name": "Mr. Do! Castle Family",
+      "enabled": false,
+      "note": "Does not fit with the Analogizer layer (Quartus 17.0.2: the design needs more than the 308 M10K blocks; map stage 2.50 Mbit of 3.15 Mbit, 51 % of the ALMs). Build it by naming the id.",
       "project_dir": "Mr_Do_Castle_Family/source/apf_build_P005",
       "revision": "ap_core",
       "base_zip": "Mr_Do_Castle_Family/DoCastleFamily_Pocket.zip",
