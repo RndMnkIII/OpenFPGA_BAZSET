@@ -2982,36 +2982,6 @@
           "path": "Platforms/kyugo.json",
           "sha256": "bd354bd666de0b48c4dba4722c733d6e46dc8e33ec575ce67e680ebed602dfd6",
           "size": 148
-        },
-        {
-          "path": "Presets/bazset.Kyugo/Input/kyugo/bazset.Kyugo/Airwolf.json",
-          "sha256": "411cb71ae16e8ea356064c3ecf82e5c6a845b4f6df5481322a51b88cee7362b5",
-          "size": 1449
-        },
-        {
-          "path": "Presets/bazset.Kyugo/Input/kyugo/bazset.Kyugo/Flashgal.json",
-          "sha256": "411cb71ae16e8ea356064c3ecf82e5c6a845b4f6df5481322a51b88cee7362b5",
-          "size": 1449
-        },
-        {
-          "path": "Presets/bazset.Kyugo/Input/kyugo/bazset.Kyugo/Gyrodine.json",
-          "sha256": "411cb71ae16e8ea356064c3ecf82e5c6a845b4f6df5481322a51b88cee7362b5",
-          "size": 1449
-        },
-        {
-          "path": "Presets/bazset.Kyugo/Input/kyugo/bazset.Kyugo/Legend.json",
-          "sha256": "411cb71ae16e8ea356064c3ecf82e5c6a845b4f6df5481322a51b88cee7362b5",
-          "size": 1449
-        },
-        {
-          "path": "Presets/bazset.Kyugo/Input/kyugo/bazset.Kyugo/Repulse.json",
-          "sha256": "411cb71ae16e8ea356064c3ecf82e5c6a845b4f6df5481322a51b88cee7362b5",
-          "size": 1449
-        },
-        {
-          "path": "Presets/bazset.Kyugo/Input/kyugo/bazset.Kyugo/S.R.D. Mission.json",
-          "sha256": "411cb71ae16e8ea356064c3ecf82e5c6a845b4f6df5481322a51b88cee7362b5",
-          "size": 1449
         }
       ],
       "adapter": "adapters/by-sha256/175c42086eed30b74e0efdfd901b43fc825a3956b68f3ebdb52dc15f176bc7c7/kyugo_arcade_collection.exe",
@@ -9816,7 +9786,7 @@
       "first_release_at": "2026-12-14T01:21:34+00:00"
     }
   ],
-  "generated_at": "2026-12-15T16:43:11.795375Z",
+  "generated_at": "2026-12-15T16:45:42.251336Z",
   "previews": [
     {
       "id": "cps3",
