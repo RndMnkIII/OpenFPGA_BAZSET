@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 16,
+        "filename": "spacefev.rom",
+        "md5": "2c5b9da88c9d6cf3c3b3015db0bf589c"
+      }
+    ],
+    "memory_writes": [],
+    "variant_select": {
+      "id": 0,
+      "select": false
+    }
+  }
+}

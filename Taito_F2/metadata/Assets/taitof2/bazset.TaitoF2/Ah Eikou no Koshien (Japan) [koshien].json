@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "roms/koshien.rom",
+        "md5": "de38675d0cff5910605c3f4c0f5301fb"
+      }
+    ],
+    "memory_writes": []
+  }
+}

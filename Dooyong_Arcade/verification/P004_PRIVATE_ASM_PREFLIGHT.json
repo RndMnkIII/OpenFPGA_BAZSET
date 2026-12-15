@@ -1,0 +1,18 @@
+{
+  "status": "PASS_PRIVATE_FIRST_BUILD_PIN_AND_SOURCE_ONLY",
+  "target": "5CEBA4F23C8",
+  "pin_count": 484,
+  "donor_sha256": "ad2ede372a8c1d86ab1d3102b556bf92b5400cc586bc629b6ea68b9e2fc81688",
+  "source_files": 146,
+  "source_lock_sha256": "381d62a4c29e8cc2ac6abd5a468523ff1f7322ccbe37ef8fbfdc1f30122a14e1",
+  "report_sha256": {
+    "map.summary": "2690d145b66dd806193c9bf3425d7ca5453ee9703fad712e513820fbdb3d1331",
+    "fit.summary": "a566f420fd8baed6ee2f988e1d7cd72c1c7d4cc473f668f4024f7883550b9b63",
+    "sta.summary": "0620ff51b79f795817d7cb78d3e99ad02afd8cacfa865f9db4d1a2f31981b964",
+    "pin": "ad2ede372a8c1d86ab1d3102b556bf92b5400cc586bc629b6ea68b9e2fc81688"
+  },
+  "timing_rows": 96,
+  "min_slack_ns": -10.791,
+  "timing_qualified": false,
+  "owner_instruction": "Do not wait for additional gameplay tests; build now. Experimental, not release or safe physical timing certification."
+}

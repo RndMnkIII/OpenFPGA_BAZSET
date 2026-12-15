@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 16,
+        "filename": "Bandido.rom",
+        "md5": "6bc1d3f32fc85cbe2b64be8493231c6b"
+      }
+    ],
+    "memory_writes": [],
+    "variant_select": {
+      "id": 0,
+      "select": false
+    }
+  }
+}

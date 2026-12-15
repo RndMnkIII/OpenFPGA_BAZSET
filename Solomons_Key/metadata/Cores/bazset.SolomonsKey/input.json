@@ -1,0 +1,67 @@
+{
+    "input":  {
+                  "magic":  "APF_VER_1",
+                  "controllers":  [
+                                      {
+                                          "type":  "default",
+                                          "mappings":  [
+                                                           {
+                                                               "key":  "pad_btn_a",
+                                                               "name":  "Block",
+                                                               "id":  0
+                                                           },
+                                                           {
+                                                               "key":  "pad_btn_b",
+                                                               "name":  "Magic",
+                                                               "id":  1
+                                                           },
+                                                           {
+                                                               "key":  "pad_btn_x",
+                                                               "name":  "Start 2P",
+                                                               "id":  2
+                                                           },
+                                                           {
+                                                               "key":  "pad_btn_start",
+                                                               "name":  "Start 1P",
+                                                               "id":  6
+                                                           },
+                                                           {
+                                                               "key":  "pad_btn_select",
+                                                               "name":  "Coin",
+                                                               "id":  7
+                                                           }
+                                                       ]
+                                      },
+                                      {
+                                          "type":  "default",
+                                          "mappings":  [
+                                                           {
+                                                               "key":  "pad_btn_a",
+                                                               "name":  "Block",
+                                                               "id":  0
+                                                           },
+                                                           {
+                                                               "key":  "pad_btn_b",
+                                                               "name":  "Magic",
+                                                               "id":  1
+                                                           },
+                                                           {
+                                                               "key":  "pad_btn_x",
+                                                               "name":  "Start 2P",
+                                                               "id":  2
+                                                           },
+                                                           {
+                                                               "key":  "pad_btn_start",
+                                                               "name":  "Start 1P",
+                                                               "id":  6
+                                                           },
+                                                           {
+                                                               "key":  "pad_btn_select",
+                                                               "name":  "Coin",
+                                                               "id":  7
+                                                           }
+                                                       ]
+                                      }
+                                  ]
+              }
+}

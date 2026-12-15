@@ -1,0 +1,17 @@
+BAZSET Bonze Adventure (Taito, 1988) - 1.0.1 (P011)
+Owner-tested on Analogue Pocket. No game ROMs included.
+1. Extract this ZIP. Copy Cores, Assets and Platforms to the Pocket SD card root.
+2. Run BAZSET_BonzeAdventure_ROM_Builder.exe on Windows.
+3. Browse for BOTH your own bonzeadv.zip and cchip.zip using the separate fields.
+   cchip.zip must contain cchip_upd78c11.bin (4096 bytes; CRC32 43021521).
+   The game-specific cchip_b41-05.43 (8192 bytes, CRC32 75c52553) belongs in bonzeadv.zip.
+4. Select the SD card root as output and click VERIFY & BUILD ROM. The builder verifies
+   the chips and final 2699264-byte ROM before writing Assets/bonzeadv/common/Bonze Adventure (World).rom.
+5. In openFPGA Arcade choose Bonze Adventure. A Fire, B Jump, Select Coin, Start Start, R Service.
+All constrained timing paths passed; external I/O timing constraints remain incomplete.
+Tested bitstream unchanged from P011. Multiplayer and Dock not independently qualified.
+Source: https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Bonze_Adventure
+Happy Gaming!
+
+
+Compatibility update 1.0.1: Jigoku Meguri (Japan). Existing FPGA bitstream unchanged. New ROMs are produced by the included Windows builder from your own MAME archives. No game ROMs included. The builder now uses readable game-title filenames; rebuild existing ROMs if desired.

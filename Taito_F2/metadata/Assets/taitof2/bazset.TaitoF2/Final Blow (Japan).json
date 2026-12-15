@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "roms/Final Blow (Japan).rom",
+        "md5": "b477109fb0cda54374f761776b10aa3b"
+      }
+    ],
+    "memory_writes": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Gorf",
+  "version": "1.1.0 (B02)",
+  "inputs": [
+    "gorf.zip",
+    "votrsc01.zip"
+  ],
+  "relative_output": "Assets/gorf/common/gorf.rom",
+  "output_size": 33280,
+  "reference_sha256": {
+    "standard": "ad145ce707762236d423449b57a53bda85d42ea296c9cd83bcf057ecabf2bc0d",
+    "program1": "6df8d88b913c4e7fb81e5a0673a9122353a27a9e79b05a82536d21bde6239c43"
+  },
+  "tests": [
+    "standard exact-byte parity",
+    "program1 exact-byte parity",
+    "GUI smoke",
+    "wrong-device rejection"
+  ],
+  "program1_status": "builder-verified only; hardware not tested"
+}

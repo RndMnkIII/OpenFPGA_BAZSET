@@ -1,0 +1,2 @@
+# BW276 official-template PLL path compatibility (outside pinned sys)
+set_global_assignment -name QIP_FILE [file join $::quartus(qip_path) pll/pll.qip]

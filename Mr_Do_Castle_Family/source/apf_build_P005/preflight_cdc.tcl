@@ -1,0 +1,6 @@
+project_open ap_core
+create_timing_netlist -post_map
+read_sdc
+update_timing_netlist
+delete_timing_netlist
+project_close

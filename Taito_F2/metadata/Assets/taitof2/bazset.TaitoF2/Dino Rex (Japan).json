@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "roms/Dino Rex (Japan).rom",
+        "md5": "830c24a598d038d60c80a752aa8d4fce"
+      }
+    ],
+    "memory_writes": []
+  }
+}

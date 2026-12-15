@@ -1,0 +1,31 @@
+{
+  "data": {
+    "magic": "APF_VER_1",
+    "data_slots": [
+      {
+        "name": "Arcade Game",
+        "id": 0,
+        "required": true,
+        "parameters": 275,
+        "extensions": [
+          "json"
+        ],
+        "address": "0x00000000",
+        "nonvolatile": false
+      },
+      {
+        "name": "Irem M62 ROM",
+        "id": 16,
+        "required": true,
+        "parameters": 10,
+        "extensions": [
+          "rom"
+        ],
+        "size_exact": 657700,
+        "size_maximum": 657700,
+        "address": "0x10000000",
+        "secondary": true
+      }
+    ]
+  }
+}

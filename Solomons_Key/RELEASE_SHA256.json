@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0 (P002)",
+  "zip_sha256": "671ce7b4eedec1f228fff0986d723e5d04b8ea0ae0ff9c14aa63335c9d512043",
+  "bitstream_sha256": "b56b02b992f5b01b0e9038df8faae81e9fbcb1084d756500070ffbecadcd3c91",
+  "rom_builder_sha256": "335ccac08c6e35f10818c0d9d81236112ef915fbdca00eb8f4de7ec4a382938e",
+  "hardware_owner_test": "working perfectly",
+  "timing_closed": false,
+  "rom_included": false,
+  "artwork_approval": "Owner approved matching monochrome title-logo style and instructed immediate correction",
+  "artwork_source": "https://images.launchbox-app.com/ab206a03-5f84-46f4-94d7-fde36e686cdb.png",
+  "rom_builder_standalone": "BAZSET_SolomonsKey_ROM_Builder.exe",
+  "previous_zip_sha256": "f0f0ca4df80a7a745f329afeb71e8297fa1f0365f9eefc7eb423a1c13327d836",
+  "builder_template": "Chack_n_Pop/tools/rom_builder/native/Builder.cs",
+  "builder_gui_smoke": "PASS"
+}

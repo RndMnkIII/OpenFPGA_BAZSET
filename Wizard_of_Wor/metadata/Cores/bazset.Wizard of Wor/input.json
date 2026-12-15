@@ -1,0 +1,62 @@
+{
+  "input": {
+    "magic": "APF_VER_1",
+    "controllers": [
+      {
+        "type": "default",
+        "mappings": [
+          {
+            "id": 0,
+            "name": "Fire",
+            "key": "pad_btn_a"
+          },
+          {
+            "id": 1,
+            "name": "Button 2",
+            "key": "pad_btn_b"
+          },
+          {
+            "id": 6,
+            "name": "Player 1 Start",
+            "key": "pad_btn_start"
+          },
+          {
+            "id": 7,
+            "name": "Coin",
+            "key": "pad_btn_select"
+          },
+          {
+            "id": 4,
+            "name": "Player 2 Start",
+            "key": "pad_trig_l"
+          }
+        ]
+      },
+      {
+        "type": "default",
+        "mappings": [
+          {
+            "id": 0,
+            "name": "Fire",
+            "key": "pad_btn_a"
+          },
+          {
+            "id": 1,
+            "name": "Button 2",
+            "key": "pad_btn_b"
+          },
+          {
+            "id": 6,
+            "name": "Player 2 Start",
+            "key": "pad_btn_start"
+          },
+          {
+            "id": 7,
+            "name": "Coin",
+            "key": "pad_btn_select"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -4,14 +4,14 @@ from pathlib import Path
 import sys, argparse, hashlib, zlib, zipfile, xml.etree.ElementTree as ET
 from char_codec_p003 import encode_image
 P=Path(__file__).resolve().parent
-B=P/'apf/src/fpga/game/hardware/T1357_FAST_ROM_RESTART_SAFE'
+B=P
 p=argparse.ArgumentParser()
 p.add_argument('region',choices=['world','japan'])
 p.add_argument('archives',nargs='+',type=Path)
 p.add_argument('--output',type=Path)
 p.add_argument('--compare',type=Path)
 a=p.parse_args()
-m=B/('Toki (World) - T1357 PRIVATE TEST.mra' if a.region=='world' else 'JuJu Densetsu (Japan) - T1357 PRIVATE TEST.mra')
+m=B/('world.mra' if a.region=='world' else 'japan.mra')
 zips=[zipfile.ZipFile(z) for z in a.archives]
 def part(e):
  crc=int(e.get('crc'),16) if e.get('crc') else None

@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Toki no Senshi - Chrono Soldier (MC-8123, 317-0040) - source staged</name>
+  <setname>tokisens</setname>
+  <rbf>Arcade-SEGASYS1_B23_FULL_20261013</rbf>
+  <mameversion>0289</mameversion>
+  <year>1987</year>
+  <manufacturer>Sega</manufacturer>
+  <players>2</players>
+  <joystick>8-way</joystick>
+  <rotation>vertical/cw</rotation>
+  <region>Japan</region>
+  <switches base="8" default="ff,fc">None<dip name="Coin A" bits="0,3" ids="1/1,1/1 2/3,1/1 4/5,1/1 5/6,2/1 4/3,2/1 5/3 6/4,2/3,4/1,3/1,2/1,1/6,1/5,1/4,1/3,1/2,1/1" />
+    <dip name="Coin B" bits="4,7" ids="1/1,1/1 2/3,1/1 4/5,1/1 5/6,2/1 4/3,2/1 5/3 6/4,2/3,4/1,3/1,2/1,1/6,1/5,1/4,1/3,1/2,1/1" />
+    <dip name="Cabinet" bits="8" ids="Upright,Cocktail" />
+    <dip name="Demo Sounds" bits="9" ids="On,Off" />
+    <dip name="Lives" bits="10,11" ids="1,4,2,3" />
+  </switches>
+  <rom index="1">
+    <part>13 00 00 A2</part>
+  </rom>
+  <rom index="0" md5="none" zip="tokisens.zip">
+    <part name="epr-10967.ic126" crc="97966bf2" />
+    <part name="epr-10961.ic90" crc="5c71c203" />
+    <part name="epr-10962.ic91" crc="db9080e3" />
+    <part name="epr-10963.ic92" crc="d17ad93f" />
+    <part name="epr-10958.ic87" crc="bb62dbc8" />
+    <part name="epr-10957.ic86" crc="4ec56860" />
+    <part name="epr-10960.ic89" crc="880e0d44" />
+    <part name="epr-10959.ic88" crc="4deda48f" />
+    <part name="epr-10964.ic4" crc="25af5c93" />
+    <part name="epr-10965.ic5" crc="cc8eb99a" />
+    <part name="epr-10966.ic6" crc="7ecf2459" />
+    <part name="pr-5317.ic28" crc="648350b8" />
+    <part name="pr10956.ic20" crc="fd1bba8a" />
+    <part name="pr10955.ic14" crc="72b35df7" />
+    <part name="pr10954.ic8" crc="b7984867" />
+    <part repeat="0x1c00">00</part>
+    <part name="317-0040.key" crc="e2b67fd6" />
+  </rom>
+  <rom index="3" md5="none">
+    <part>
+    00 0F FF FF 00 FF 00 02 00 02 00 01 00 FF 00 00
+    00 00 C0 4D 00 54 00 20 00 00 C0 A1 00 04 00 00
+  </part>
+  </rom>
+  <buttons count="2" names="Button 1,Button 2,-,-,Start 1P,Start 2P,Coin,Pause" default="A,B,X,Start,Select">None</buttons>
+  <nvram index="4" size="88" />
+</misterromdescription>

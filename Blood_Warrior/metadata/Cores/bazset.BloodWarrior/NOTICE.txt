@@ -1,0 +1,6 @@
+Blood Warrior Pocket - BAZSET
+FPGA implementation is GPL-3.0-or-later; original third-party notices in the source remain applicable.
+The Toybox decryption algorithm table (bloodwar_toybox_key.hex) is derived from MAME's BSD-3-Clause kaneko_toybox.cpp, copyright David Haywood, Luca Elia, Sebastien Volpe. It is an algorithm table from emulator source, not a copy of a cartridge or game MCU ROM. No ROM-derived descriptor table is included; descriptors are read from each user's own supplied game ROM.
+MAME reference used for verification: https://github.com/mamedev/mame/blob/ff00703ad65a44f4f4a5762bf5495f78423fdf56/src/mame/kaneko/kaneko_toybox.cpp
+ROM builder uses compatible pinned Toybox and Kaneko16 references with permission. MAME is not distributed in this package. User must supply their own lawfully obtained bloodwar.zip.
+Thanks to the original Kaneko core contributors, fx68k contributors, MAME developers, and Analogue openFPGA.

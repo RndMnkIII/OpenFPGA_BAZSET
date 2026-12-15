@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 16,
+        "filename": "ikki.rom",
+        "md5": "cf1d38a9e7aff63fe774a1869a07a96e"
+      }
+    ],
+    "memory_writes": [],
+    "variant_select": {
+      "id": 0,
+      "select": false
+    }
+  }
+}

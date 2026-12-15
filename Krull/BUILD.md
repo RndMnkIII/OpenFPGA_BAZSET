@@ -1,0 +1,1 @@
+Use Quartus Prime Lite 17.0.2, Cyclone V 5CEBA4F23C8. Open source_snapshot/apf_project/ap_core.qpf. Source is the owner-tested P020 snapshot. Build using map, fit, STA, assembly and compressed CPF; bit-reverse each output byte for Pocket. Revalidate a new build before replacing the tested snapshot. Builder source: tools/rom_builder (Windows .NET Framework). No game ROMs provided.

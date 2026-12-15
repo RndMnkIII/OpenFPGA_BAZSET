@@ -1,0 +1,2 @@
+PASS 6 stereo PCM words, including HeliFire measured nonzero samples and silence
+tb_p008_i2s.sv:31: $finish called at 899335 (1s)

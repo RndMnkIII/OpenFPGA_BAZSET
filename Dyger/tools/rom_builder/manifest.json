@@ -1,0 +1,20 @@
+{
+  "game": "Dyger",
+  "publisher": "Philko, 1989",
+  "core_version": "1.0.0",
+  "mame_version": "0.289",
+  "asset_directory": "Assets/dyger/common",
+  "variants": [
+    {
+      "title": "Dyger",
+      "output": "dyger.rom",
+      "archives": [
+        "dyger.zip",
+        "turtship.zip"
+      ],
+      "recipe": "<rom><part crc=\"bae9882e\" name=\"crc_bae9882e\" /><part crc=\"059ac4dc\" name=\"crc_059ac4dc\" /><part crc=\"d8440f66\" name=\"crc_d8440f66\" /><part crc=\"8a256c09\" name=\"crc_8a256c09\" /><interleave output=\"16\"><part offset=\"0x4000\" length=\"0x4000\" map=\"12\" crc=\"c4bc72a5\" name=\"crc_c4bc72a5\" /></interleave><interleave output=\"16\"><part map=\"01\" crc=\"4ba7a437\" name=\"crc_4ba7a437\" /><part map=\"10\" crc=\"9715880d\" name=\"crc_9715880d\" /></interleave><interleave output=\"16\"><part map=\"01\" crc=\"6c0f0e0c\" name=\"crc_6c0f0e0c\" /><part map=\"10\" crc=\"628dae72\" name=\"crc_628dae72\" /></interleave><interleave output=\"16\"><part map=\"01\" crc=\"2c50a229\" name=\"crc_2c50a229\" /><part map=\"10\" crc=\"23248db1\" name=\"crc_23248db1\" /></interleave><interleave output=\"16\"><part map=\"01\" crc=\"6c0f0e0c\" name=\"crc_6c0f0e0c\" /><part map=\"10\" crc=\"628dae72\" name=\"crc_628dae72\" /></interleave><interleave output=\"16\"><part map=\"01\" crc=\"e345705f\" name=\"crc_e345705f\" /><part map=\"10\" crc=\"99c60b26\" name=\"crc_99c60b26\" /></interleave><interleave output=\"16\"><part map=\"01\" crc=\"faf4be3a\" name=\"crc_faf4be3a\" /><part map=\"10\" crc=\"d6475ecc\" name=\"crc_d6475ecc\" /></interleave><interleave output=\"16\"><part map=\"12\" crc=\"0792e8f2\" name=\"crc_0792e8f2\" /></interleave><part crc=\"75af3553\" name=\"crc_75af3553\" /><part crc=\"c47c182a\" name=\"crc_c47c182a\" /><part crc=\"c5817816\" name=\"crc_c5817816\" /></rom>",
+      "size": 967200,
+      "sha256": "2542491ad7c5da730768b20944029357bc98ef43082d59cfc7069f1db057db8e"
+    }
+  ]
+}

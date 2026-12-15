@@ -1,0 +1,206 @@
+{
+  "asuka_and_asuka": {
+    "title": "Asuka Shoot ’em Up Collection",
+    "studio": "Taito / Visco · 1988-1993",
+    "description": "Three owner-tested vertical shooters: Asuka & Asuka, Earth Joker and Galmedes, plus bonus game Maze of Flott. Replaces the original Asuka core in place.",
+    "marquee": "marquees/asuka_and_asuka.jpg"
+  },
+  "b_rap_boys": {
+    "title": "B.Rap Boys",
+    "studio": "Kaneko · 1992",
+    "description": "Hip-hop, street brawls and three heroes on wheels.",
+    "marquee": "marquees/b_rap_boys.jpg"
+  },
+  "blood_warrior": {
+    "title": "Blood Warrior",
+    "studio": "Kaneko · 1994",
+    "description": "Digitized fighters battle in a brutal arcade tournament.",
+    "marquee": "marquees/blood_warrior.jpg"
+  },
+  "bonks_adventure": {
+    "title": "Bonk's Adventure",
+    "studio": "Kaneko • 1994",
+    "description": "Guide the prehistoric hero through short, colourful arcade stages, head-butting enemies, jumping over hazards and collecting bonuses.",
+    "marquee": "marquees/bonks_adventure.jpg"
+  },
+  "bonze_adventure": {
+    "title": "Bonze Adventure",
+    "studio": "Taito · 1988",
+    "description": "A monk battles supernatural creatures through a colourful underworld. Owner-tested on Pocket.",
+    "marquee": "marquees/bonze_adventure.jpg"
+  },
+  "chack_n_pop": {
+    "title": "Chack'n Pop",
+    "studio": "Taito · 1983 (copyright)",
+    "description": "Escape the maze, rescue the hearts and watch the hatching eggs.",
+    "marquee": "marquees/chack_n_pop.jpg"
+  },
+  "diamond_run": {
+    "title": "Diamond Run",
+    "studio": "KH Video · 1989",
+    "description": "Dig underground, collect gems and outsmart falling rocks. BAZSET’s MiSTer core is now on Analogue Pocket; owner-tested P001.",
+    "marquee": "marquees/diamond_run.jpg"
+  },
+  "dooyong_arcade": {
+    "title": "Dooyong Arcade",
+    "studio": "Dooyong - 1990-1996",
+    "description": "10 game families and 25 selectable variants. Vertical shooters and puzzle games; owner-tested P004, experimental timing.",
+    "marquee": "marquees/dooyong_arcade.jpg"
+  },
+  "dyger": {
+    "title": "Dyger",
+    "studio": "Philko · 1989",
+    "description": "Vertical scrolling shooter, tested on Pocket with the correct ROT270 orientation. Standalone core using the shared Turtle Ship FPGA logic.",
+    "marquee": "marquees/dyger.jpg"
+  },
+  "gorf": {
+    "title": "Gorf",
+    "studio": "Dave Nutting Associates / Midway · 1981",
+    "description": "Defend Earth across five space battles. Owner-tested on Pocket with synthesized speech restored.",
+    "marquee": "marquees/gorf.jpg"
+  },
+  "great_1000_miles_rally_2": {
+    "title": "Great 1000 Miles Rally 2",
+    "studio": "Kaneko - 1995",
+    "description": "Race classic sports cars along winding, timed courses in Kaneko's 1995 overhead arcade racer. Owner-tested.",
+    "marquee": "marquees/great_1000_miles_rally_2.jpg"
+  },
+  "irem_m62": {
+    "title": "Irem M62",
+    "studio": "Irem - 1984–1986",
+    "description": "Eleven arcade classics plus curated Japanese variants, including Kung-Fu Master, Kid Niki, Lode Runner I–IV and Spelunker I–II. Owner-tested on Pocket.",
+    "marquee": "marquees/irem_m62.jpg"
+  },
+  "krull": {
+    "title": "Krull",
+    "studio": "Gottlieb · 1983",
+    "description": "Enter Gottlieb's fantasy arcade adventure with four-direction combat. Hardware tested by BAZSET.",
+    "marquee": "marquees/krull.jpg"
+  },
+  "mr_do": {
+    "title": "Mr. Do!",
+    "studio": "Universal - 1982",
+    "description": "Dig tunnels, collect cherries, dodge monsters and use the power ball. Owner-tested P014 working perfectly.",
+    "marquee": "marquees/mr_do.jpg"
+  },
+  "mug_smashers": {
+    "title": "Mug Smashers",
+    "studio": "Electronic Devices · 1990",
+    "description": "A colourful Italian street brawler with weapon pickups. Owner-tested Pocket release with corrected sound effects.",
+    "marquee": "marquees/mug_smashers.jpg"
+  },
+  "mysterious_stones": {
+    "title": "Mysterious Stones",
+    "studio": "Technos Japan · 1984",
+    "description": "Explore ancient temples in the original arcade adventure. Owner-tested P001 with three ROM revisions and mappable pause.",
+    "marquee": "marquees/mysterious_stones.jpg"
+  },
+  "nintendo_8080": {
+    "title": "Nintendo 8080 Arcade Collection",
+    "studio": "Nintendo - 1979-1980",
+    "description": "Five early Nintendo arcade classics plus Bandido in one selectable core. Owner-tested on Pocket.",
+    "marquee": "marquees/nintendo_8080.jpg"
+  },
+  "pack_n_bang_bang": {
+    "title": "Pack 'n Bang Bang",
+    "studio": "Kaneko · 1994",
+    "description": "A rare vertical arcade bomb-throwing adventure.",
+    "marquee": "marquees/pack_n_bang_bang.jpg"
+  },
+  "sega_system_1_2": {
+    "title": "Sega System 1 / System 2",
+    "studio": "Sega · 1983–1987",
+    "description": "Wonder Boy, Monster Land, Flicky, Choplifter and more in one Arcade Multi core. B01 public beta; owner-tested on Pocket.",
+    "marquee": "marquees/sega_system_1_2.jpg"
+  },
+  "sega_system_e": {
+    "title": "Sega System E Arcade Multi",
+    "studio": "Sega - 1985-1988",
+    "description": "Nine selectable arcade sets, including Fantasy Zone II, Hang-On Jr., Opa Opa and Tetris. Owner-tested on Pocket.",
+    "marquee": "marquees/sega_system_e.jpg"
+  },
+  "seicross": {
+    "title": "Seicross Arcade Multi",
+    "studio": "Nichibutsu / Alice - 1981-1984",
+    "description": "Three arcade classics plus Sector Zone, an alternate title of Seicross: Seicross, Sector Zone, Frisky Tom and Radical Radial. Owner-tested on Pocket.",
+    "marquee": "marquees/seicross.jpg"
+  },
+  "solomons_key": {
+    "title": "Solomon's Key",
+    "studio": "Tecmo - 1986",
+    "description": "Create and destroy blocks, collect the key, and reach the exit. Owner-tested P002; formal timing closure outstanding.",
+    "marquee": "marquees/solomons_key.jpg"
+  },
+  "sunsoft_arcade_collection": {
+    "title": "Sunsoft Arcade Collection",
+    "studio": "Sun Electronics - 1983-1985",
+    "description": "Seven Sun Electronics arcade titles: Ikki, Markham, Strength & Skill, BanBam, Farmers Rebellion, The Guiness and Pettan Pyuu. Owner-tested on Pocket.",
+    "marquee": "marquees/sunsoft_arcade_collection.jpg"
+  },
+  "taito_f2": {
+    "title": "Taito F2 Arcade Collection",
+    "studio": "Taito · 1988–1993",
+    "description": "42 selectable arcade sets in one Pocket core: Don Doko Don, Liquid Kids, Metal Black, Growl, Final Blow, Cameltry and more. Owner-tested P101 is now released.",
+    "marquee": "marquees/taito_f2.jpg"
+  },
+  "taito_l_system": {
+    "title": "Taito L System",
+    "studio": "Taito - 1988-1993",
+    "description": "13 arcade game families and 35 selectable variants, including Plotting, Puzznic, Kuri Kinton and Fighting Hawk. Owner-tested on Pocket.",
+    "marquee": "marquees/taito_l_system.jpg"
+  },
+  "the_berlin_wall": {
+    "title": "The Berlin Wall",
+    "studio": "Kaneko · 1991",
+    "description": "Trap monsters, break blocks and collect fruit in Kaneko’s platform puzzle. Owner-tested Pocket release; crash and sprite snapshot corrections.",
+    "marquee": "marquees/the_berlin_wall.jpg"
+  },
+  "toki": {
+    "title": "Toki",
+    "studio": "TAD Corporation · 1989",
+    "description": "Owner-play-tested arcade accuracy, authentic slowdown and optional Cutting Room Floor extras.",
+    "marquee": "marquees/toki.jpg"
+  },
+  "turtle_ship": {
+    "title": "Turtle Ship",
+    "studio": "Philko · 1988",
+    "description": "A mythical warship takes to the skies.",
+    "marquee": "marquees/turtle_ship.jpg"
+  },
+  "mr_do_castle_family": {
+    "title": "Universal Do! Castle Family",
+    "studio": "Universal · 1983–1987",
+    "description": "Nine arcade classics in one Arcade Multi core. Owner-tested B01/P005; switch games and pause without manually leaving the core.",
+    "marquee": "marquees/mr_do_castle_family.jpg"
+  },
+  "upl_arcade_collection": {
+    "title": "UPL Arcade Collection",
+    "studio": "UPL · 1987–1989",
+    "description": "Five UPL arcade classics, from Ninja-Kid II to Atomic Robo-Kid and Omega Fighter, together in one owner-tested Analogue Pocket Arcade Multi core with 16 selectable sets.",
+    "marquee": "marquees/upl_arcade_collection.jpg"
+  },
+  "wizard_of_wor": {
+    "title": "Wizard of Wor",
+    "studio": "Midway · 1980",
+    "description": "Battle the dungeon creatures in Midway's maze shooter. Standalone owner-tested Astrocade core with corrected start and fire controls.",
+    "marquee": "marquees/wizard_of_wor.jpg"
+  },
+  "galaxian_hardware": {
+    "title": "Galaxian Hardware",
+    "studio": "Namco and related hardware • 1979 onward",
+    "description": "23 selectable ROM sets covering 21 named arcade games in one owner-tested Galaxian hardware core.",
+    "marquee": "marquees/galaxian_hardware.jpg"
+  },
+  "cps3": {
+    "title": "Capcom CPS III",
+    "studio": "Capcom Â· Experimental",
+    "description": "Historical P066 preview. ROM conversion verified; gameplay, speed and graphics have known limitations. Third Strike is not supported.",
+    "marquee": "marquees/cps3.jpg"
+  },
+  "gals_panic_ii": {
+    "title": "Gals Panic II",
+    "studio": "Kaneko Â· Experimental",
+    "description": "P029 experimental preview. Known crashes, percentage and background issues. Adult-themed original game. ROM conversion verified; gameplay is not fully qualified.",
+    "marquee": "marquees/gals_panic_ii.jpg"
+  }
+}

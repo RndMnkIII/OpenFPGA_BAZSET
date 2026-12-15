@@ -1,0 +1,32 @@
+{
+  "release": "1.0.0",
+  "rtl_revision": "P012",
+  "owner_hardware_result": "Owner reported Pocket version perfect",
+  "timing_min_ns": 0.107,
+  "reported_timing_rows": 144,
+  "negative_reported_rows": 0,
+  "game_rom_included": false,
+  "tested_bitstream_sha256": "801b6d8c63908e87dc4f6cf846d819f64c61e77599df1341da4c9fef8952463b",
+  "compressed_rbf_sha256": "069a33f4c0ac1db33e679412f7c52b598b6a7c4518c7217e9f655e2e60458607",
+  "public_zip_sha256": "422c1874ccd0f682ec6bb8c31b75ff9b0eb60fbf83e08806dbf9e400bf2c9421",
+  "builder_rom_sha256": "eca947987b7368d0dcd09fe4aea517314a50a4050fff6b9cf89144d86553fe00",
+  "builder_output_bytes": 6062080,
+  "builder_exe_sha256": "20f59416a7b2d547734a3bd6ea0a1c35d81a4d7714fdf6760045c2d4edbd8305",
+  "metadata_only_changes": [
+    "version",
+    "date_release",
+    "url",
+    "cartridge_adapter integer -1",
+    "platform artwork"
+  ],
+  "source_files": 150,
+  "library_validator": "openfpga-validator 0.7.0, exit 0; current toolkit uses ^0.7.0",
+  "artwork_update": {
+    "previous_zip_sha256": "92ccfb4077ef783ecd4c8a9de14e5c2c9a76a28a1a253f17d1412b5843611091",
+    "platform_image": "Platforms/_images/mugsmash.bin",
+    "platform_image_sha256": "5e5e1f5bd203a0e641ce5abe34c5f7789d3fb7d5c48c0cf72d0a8fff547ecb7b",
+    "non_art_payloads_byte_identical": true,
+    "prior_hardware_and_timing_results_unchanged": true,
+    "qualification_note": "Existing validator and hardware results refer to the original release; this artwork-only update passed ZIP CRC, image round-trip and exact non-art payload comparison."
+  }
+}

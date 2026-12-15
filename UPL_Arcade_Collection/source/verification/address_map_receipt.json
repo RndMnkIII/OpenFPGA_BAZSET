@@ -1,0 +1,2004 @@
+{
+  "reference": {
+    "ninjakd2.cpp": {
+      "sha256": "bce1086534e8ae87fd5703f17ed5d3c8957d6dc7d03fcb8b9f0a91f2d50c64c8",
+      "license": "BSD-3-Clause",
+      "source": "https://github.com/mamedev/mame/blob/f34f02505e32c1993c6a782b6814232cbfc74e36/src/mame/upl/ninjakd2.cpp"
+    },
+    "nova2001.cpp": {
+      "sha256": "508db566afd7fe92f75264456b8d2beed5c0a16953b9efc3475170ce14b6b121",
+      "license": "BSD-3-Clause",
+      "source": "https://github.com/mamedev/mame/blob/f34f02505e32c1993c6a782b6814232cbfc74e36/src/mame/upl/nova2001.cpp"
+    },
+    "xxmissio.cpp": {
+      "sha256": "8158485b5aaeb8106cd48201acc6955346b28d3742b7c683cfe8fac1b161b4d0",
+      "license": "BSD-3-Clause",
+      "source": "https://github.com/mamedev/mame/blob/f34f02505e32c1993c6a782b6814232cbfc74e36/src/mame/upl/xxmissio.cpp"
+    }
+  },
+  "profiles": [
+    {
+      "id": 0,
+      "name": "ninjakd2_main_cpu",
+      "source": "ninjakd2.cpp",
+      "mask": 65535,
+      "routes": [
+        {
+          "min": 0,
+          "max": 32767,
+          "read": true,
+          "write": false,
+          "descriptor": ".rom()",
+          "origin": "ninjakd2_main_cpu",
+          "route_id": 1
+        },
+        {
+          "min": 32768,
+          "max": 49151,
+          "read": true,
+          "write": false,
+          "descriptor": ".bankr(m_mainbank)",
+          "origin": "ninjakd2_main_cpu",
+          "route_id": 2
+        },
+        {
+          "min": 49152,
+          "max": 49152,
+          "read": true,
+          "write": false,
+          "descriptor": ".portr(\"KEYCOIN\")",
+          "origin": "ninjakd2_main_cpu",
+          "route_id": 3
+        },
+        {
+          "min": 49153,
+          "max": 49153,
+          "read": true,
+          "write": false,
+          "descriptor": ".portr(\"PAD1\")",
+          "origin": "ninjakd2_main_cpu",
+          "route_id": 4
+        },
+        {
+          "min": 49154,
+          "max": 49154,
+          "read": true,
+          "write": false,
+          "descriptor": ".portr(\"PAD2\")",
+          "origin": "ninjakd2_main_cpu",
+          "route_id": 5
+        },
+        {
+          "min": 49155,
+          "max": 49155,
+          "read": true,
+          "write": false,
+          "descriptor": ".portr(\"DIPSW1\")",
+          "origin": "ninjakd2_main_cpu",
+          "route_id": 6
+        },
+        {
+          "min": 49156,
+          "max": 49156,
+          "read": true,
+          "write": false,
+          "descriptor": ".portr(\"DIPSW2\")",
+          "origin": "ninjakd2_main_cpu",
+          "route_id": 7
+        },
+        {
+          "min": 49664,
+          "max": 49664,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(\"soundlatch\", FUNC(generic_latch_8_device::write))",
+          "origin": "ninjakd2_main_cpu",
+          "route_id": 8
+        },
+        {
+          "min": 49665,
+          "max": 49665,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(ninjakd2_state::soundreset_w))",
+          "origin": "ninjakd2_main_cpu",
+          "route_id": 9
+        },
+        {
+          "min": 49666,
+          "max": 49666,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(ninjakd2_state::bankselect_w))",
+          "origin": "ninjakd2_main_cpu",
+          "route_id": 10
+        },
+        {
+          "min": 49667,
+          "max": 49667,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(ninjakd2_state::sprite_overdraw_w))",
+          "origin": "ninjakd2_main_cpu",
+          "route_id": 11
+        },
+        {
+          "min": 49672,
+          "max": 49676,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(ninjakd2_state::ninjakd2_bg_ctrl_w))",
+          "origin": "ninjakd2_main_cpu",
+          "route_id": 12
+        },
+        {
+          "min": 51200,
+          "max": 52735,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().w(m_palette, FUNC(palette_device::write8)).share(\"palette\")",
+          "origin": "ninjakd2_main_cpu",
+          "route_id": 13
+        },
+        {
+          "min": 53248,
+          "max": 55295,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().w(FUNC(ninjakd2_state::fgvideoram_w)).share(\"fg_videoram\")",
+          "origin": "ninjakd2_main_cpu",
+          "route_id": 14
+        },
+        {
+          "min": 55296,
+          "max": 57343,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().w(FUNC(ninjakd2_state::ninjakd2_bgvideoram_w)).share(\"bg_videoram\")",
+          "origin": "ninjakd2_main_cpu",
+          "route_id": 15
+        },
+        {
+          "min": 57344,
+          "max": 63999,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram()",
+          "origin": "ninjakd2_main_cpu",
+          "route_id": 16
+        },
+        {
+          "min": 64000,
+          "max": 65535,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().share(m_spriteram)",
+          "origin": "ninjakd2_main_cpu",
+          "route_id": 17
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "mnight_main_cpu",
+      "source": "ninjakd2.cpp",
+      "mask": 65535,
+      "routes": [
+        {
+          "min": 0,
+          "max": 32767,
+          "read": true,
+          "write": false,
+          "descriptor": ".rom()",
+          "origin": "mnight_main_cpu",
+          "route_id": 18
+        },
+        {
+          "min": 32768,
+          "max": 49151,
+          "read": true,
+          "write": false,
+          "descriptor": ".bankr(m_mainbank)",
+          "origin": "mnight_main_cpu",
+          "route_id": 19
+        },
+        {
+          "min": 49152,
+          "max": 55807,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram()",
+          "origin": "mnight_main_cpu",
+          "route_id": 20
+        },
+        {
+          "min": 55808,
+          "max": 57343,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().share(m_spriteram)",
+          "origin": "mnight_main_cpu",
+          "route_id": 21
+        },
+        {
+          "min": 57344,
+          "max": 59391,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().w(FUNC(mnight_state::ninjakd2_bgvideoram_w)).share(\"bg_videoram\")",
+          "origin": "mnight_main_cpu",
+          "route_id": 22
+        },
+        {
+          "min": 59392,
+          "max": 61439,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().w(FUNC(mnight_state::fgvideoram_w)).share(\"fg_videoram\")",
+          "origin": "mnight_main_cpu",
+          "route_id": 23
+        },
+        {
+          "min": 61440,
+          "max": 62975,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().w(m_palette, FUNC(palette_device::write8)).share(\"palette\")",
+          "origin": "mnight_main_cpu",
+          "route_id": 24
+        },
+        {
+          "min": 63488,
+          "max": 63488,
+          "read": true,
+          "write": false,
+          "descriptor": ".portr(\"KEYCOIN\")",
+          "origin": "mnight_main_cpu",
+          "route_id": 25
+        },
+        {
+          "min": 63489,
+          "max": 63489,
+          "read": true,
+          "write": false,
+          "descriptor": ".portr(\"PAD1\")",
+          "origin": "mnight_main_cpu",
+          "route_id": 26
+        },
+        {
+          "min": 63490,
+          "max": 63490,
+          "read": true,
+          "write": false,
+          "descriptor": ".portr(\"PAD2\")",
+          "origin": "mnight_main_cpu",
+          "route_id": 27
+        },
+        {
+          "min": 63491,
+          "max": 63491,
+          "read": true,
+          "write": false,
+          "descriptor": ".portr(\"DIPSW1\")",
+          "origin": "mnight_main_cpu",
+          "route_id": 28
+        },
+        {
+          "min": 63492,
+          "max": 63492,
+          "read": true,
+          "write": false,
+          "descriptor": ".portr(\"DIPSW2\")",
+          "origin": "mnight_main_cpu",
+          "route_id": 29
+        },
+        {
+          "min": 64000,
+          "max": 64000,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(\"soundlatch\", FUNC(generic_latch_8_device::write))",
+          "origin": "mnight_main_cpu",
+          "route_id": 30
+        },
+        {
+          "min": 64001,
+          "max": 64001,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(mnight_state::soundreset_w))",
+          "origin": "mnight_main_cpu",
+          "route_id": 31
+        },
+        {
+          "min": 64002,
+          "max": 64002,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(mnight_state::bankselect_w))",
+          "origin": "mnight_main_cpu",
+          "route_id": 32
+        },
+        {
+          "min": 64003,
+          "max": 64003,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(mnight_state::sprite_overdraw_w))",
+          "origin": "mnight_main_cpu",
+          "route_id": 33
+        },
+        {
+          "min": 64008,
+          "max": 64012,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(mnight_state::ninjakd2_bg_ctrl_w))",
+          "origin": "mnight_main_cpu",
+          "route_id": 34
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "robokid_main_cpu",
+      "source": "ninjakd2.cpp",
+      "mask": 65535,
+      "routes": [
+        {
+          "min": 0,
+          "max": 32767,
+          "read": true,
+          "write": false,
+          "descriptor": ".rom()",
+          "origin": "robokid_main_cpu",
+          "route_id": 35
+        },
+        {
+          "min": 32768,
+          "max": 49151,
+          "read": true,
+          "write": false,
+          "descriptor": ".bankr(m_mainbank)",
+          "origin": "robokid_main_cpu",
+          "route_id": 36
+        },
+        {
+          "min": 49152,
+          "max": 51199,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().w(m_palette, FUNC(palette_device::write8)).share(\"palette\")",
+          "origin": "robokid_main_cpu",
+          "route_id": 37
+        },
+        {
+          "min": 51200,
+          "max": 53247,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().w(FUNC(robokid_state::fgvideoram_w)).share(\"fg_videoram\")",
+          "origin": "robokid_main_cpu",
+          "route_id": 38
+        },
+        {
+          "min": 53248,
+          "max": 54271,
+          "read": true,
+          "write": true,
+          "descriptor": ".rw(FUNC(robokid_state::robokid_bg_videoram_r<2>), FUNC(robokid_state::robokid_bg_videoram_w<2>))",
+          "origin": "robokid_main_cpu",
+          "route_id": 39
+        },
+        {
+          "min": 54272,
+          "max": 55295,
+          "read": true,
+          "write": true,
+          "descriptor": ".rw(FUNC(robokid_state::robokid_bg_videoram_r<1>), FUNC(robokid_state::robokid_bg_videoram_w<1>))",
+          "origin": "robokid_main_cpu",
+          "route_id": 40
+        },
+        {
+          "min": 55296,
+          "max": 56319,
+          "read": true,
+          "write": true,
+          "descriptor": ".rw(FUNC(robokid_state::robokid_bg_videoram_r<0>), FUNC(robokid_state::robokid_bg_videoram_w<0>))",
+          "origin": "robokid_main_cpu",
+          "route_id": 41
+        },
+        {
+          "min": 56320,
+          "max": 56320,
+          "read": true,
+          "write": true,
+          "descriptor": ".portr(\"KEYCOIN\").w(\"soundlatch\", FUNC(generic_latch_8_device::write))",
+          "origin": "robokid_main_cpu",
+          "route_id": 42
+        },
+        {
+          "min": 56321,
+          "max": 56321,
+          "read": true,
+          "write": true,
+          "descriptor": ".portr(\"PAD1\").w(FUNC(robokid_state::soundreset_w))",
+          "origin": "robokid_main_cpu",
+          "route_id": 43
+        },
+        {
+          "min": 56322,
+          "max": 56322,
+          "read": true,
+          "write": true,
+          "descriptor": ".portr(\"PAD2\").w(FUNC(robokid_state::bankselect_w))",
+          "origin": "robokid_main_cpu",
+          "route_id": 44
+        },
+        {
+          "min": 56323,
+          "max": 56323,
+          "read": true,
+          "write": true,
+          "descriptor": ".portr(\"DIPSW1\").w(FUNC(robokid_state::sprite_overdraw_w))",
+          "origin": "robokid_main_cpu",
+          "route_id": 45
+        },
+        {
+          "min": 56324,
+          "max": 56324,
+          "read": true,
+          "write": false,
+          "descriptor": ".portr(\"DIPSW2\")",
+          "origin": "robokid_main_cpu",
+          "route_id": 46
+        },
+        {
+          "min": 56576,
+          "max": 56580,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(robokid_state::robokid_bg_ctrl_w<0>))",
+          "origin": "robokid_main_cpu",
+          "route_id": 47
+        },
+        {
+          "min": 56581,
+          "max": 56581,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(robokid_state::robokid_bg_bank_w<0>))",
+          "origin": "robokid_main_cpu",
+          "route_id": 48
+        },
+        {
+          "min": 56832,
+          "max": 56836,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(robokid_state::robokid_bg_ctrl_w<1>))",
+          "origin": "robokid_main_cpu",
+          "route_id": 49
+        },
+        {
+          "min": 56837,
+          "max": 56837,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(robokid_state::robokid_bg_bank_w<1>))",
+          "origin": "robokid_main_cpu",
+          "route_id": 50
+        },
+        {
+          "min": 57088,
+          "max": 57092,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(robokid_state::robokid_bg_ctrl_w<2>))",
+          "origin": "robokid_main_cpu",
+          "route_id": 51
+        },
+        {
+          "min": 57093,
+          "max": 57093,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(robokid_state::robokid_bg_bank_w<2>))",
+          "origin": "robokid_main_cpu",
+          "route_id": 52
+        },
+        {
+          "min": 57344,
+          "max": 63999,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram()",
+          "origin": "robokid_main_cpu",
+          "route_id": 53
+        },
+        {
+          "min": 64000,
+          "max": 65535,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().share(m_spriteram)",
+          "origin": "robokid_main_cpu",
+          "route_id": 54
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "omegaf_main_cpu",
+      "source": "ninjakd2.cpp",
+      "mask": 65535,
+      "routes": [
+        {
+          "min": 0,
+          "max": 32767,
+          "read": true,
+          "write": false,
+          "descriptor": ".rom()",
+          "origin": "omegaf_main_cpu",
+          "route_id": 55
+        },
+        {
+          "min": 32768,
+          "max": 49151,
+          "read": true,
+          "write": false,
+          "descriptor": ".bankr(m_mainbank)",
+          "origin": "omegaf_main_cpu",
+          "route_id": 56
+        },
+        {
+          "min": 49152,
+          "max": 49152,
+          "read": true,
+          "write": true,
+          "descriptor": ".portr(\"KEYCOIN\").w(\"soundlatch\", FUNC(generic_latch_8_device::write))",
+          "origin": "omegaf_main_cpu",
+          "route_id": 57
+        },
+        {
+          "min": 49153,
+          "max": 49155,
+          "read": true,
+          "write": false,
+          "descriptor": ".r(FUNC(omegaf_state::io_protection_r))",
+          "origin": "omegaf_main_cpu",
+          "route_id": 58
+        },
+        {
+          "min": 49153,
+          "max": 49153,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(omegaf_state::soundreset_w))",
+          "origin": "omegaf_main_cpu",
+          "route_id": 59
+        },
+        {
+          "min": 49154,
+          "max": 49154,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(omegaf_state::bankselect_w))",
+          "origin": "omegaf_main_cpu",
+          "route_id": 60
+        },
+        {
+          "min": 49155,
+          "max": 49155,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(omegaf_state::sprite_overdraw_w))",
+          "origin": "omegaf_main_cpu",
+          "route_id": 61
+        },
+        {
+          "min": 49156,
+          "max": 49158,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(omegaf_state::io_protection_w))",
+          "origin": "omegaf_main_cpu",
+          "route_id": 62
+        },
+        {
+          "min": 49408,
+          "max": 49412,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(omegaf_state::robokid_bg_ctrl_w<0>))",
+          "origin": "omegaf_main_cpu",
+          "route_id": 63
+        },
+        {
+          "min": 49413,
+          "max": 49413,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(omegaf_state::robokid_bg_bank_w<0>))",
+          "origin": "omegaf_main_cpu",
+          "route_id": 64
+        },
+        {
+          "min": 49639,
+          "max": 49639,
+          "read": true,
+          "write": false,
+          "descriptor": ".r(FUNC(omegaf_state::unk_r))",
+          "origin": "omegaf_main_cpu",
+          "route_id": 65
+        },
+        {
+          "min": 49664,
+          "max": 49668,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(omegaf_state::robokid_bg_ctrl_w<1>))",
+          "origin": "omegaf_main_cpu",
+          "route_id": 66
+        },
+        {
+          "min": 49669,
+          "max": 49669,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(omegaf_state::robokid_bg_bank_w<1>))",
+          "origin": "omegaf_main_cpu",
+          "route_id": 67
+        },
+        {
+          "min": 49920,
+          "max": 49924,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(omegaf_state::robokid_bg_ctrl_w<2>))",
+          "origin": "omegaf_main_cpu",
+          "route_id": 68
+        },
+        {
+          "min": 49925,
+          "max": 49925,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(omegaf_state::robokid_bg_bank_w<2>))",
+          "origin": "omegaf_main_cpu",
+          "route_id": 69
+        },
+        {
+          "min": 50176,
+          "max": 51199,
+          "read": true,
+          "write": true,
+          "descriptor": ".rw(FUNC(omegaf_state::robokid_bg_videoram_r<0>), FUNC(omegaf_state::robokid_bg_videoram_w<0>))",
+          "origin": "omegaf_main_cpu",
+          "route_id": 70
+        },
+        {
+          "min": 51200,
+          "max": 52223,
+          "read": true,
+          "write": true,
+          "descriptor": ".rw(FUNC(omegaf_state::robokid_bg_videoram_r<1>), FUNC(omegaf_state::robokid_bg_videoram_w<1>))",
+          "origin": "omegaf_main_cpu",
+          "route_id": 71
+        },
+        {
+          "min": 52224,
+          "max": 53247,
+          "read": true,
+          "write": true,
+          "descriptor": ".rw(FUNC(omegaf_state::robokid_bg_videoram_r<2>), FUNC(omegaf_state::robokid_bg_videoram_w<2>))",
+          "origin": "omegaf_main_cpu",
+          "route_id": 72
+        },
+        {
+          "min": 53248,
+          "max": 55295,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().w(FUNC(omegaf_state::fgvideoram_w)).share(\"fg_videoram\")",
+          "origin": "omegaf_main_cpu",
+          "route_id": 73
+        },
+        {
+          "min": 55296,
+          "max": 57343,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().w(m_palette, FUNC(palette_device::write8)).share(\"palette\")",
+          "origin": "omegaf_main_cpu",
+          "route_id": 74
+        },
+        {
+          "min": 57344,
+          "max": 63999,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram()",
+          "origin": "omegaf_main_cpu",
+          "route_id": 75
+        },
+        {
+          "min": 64000,
+          "max": 65535,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().share(m_spriteram)",
+          "origin": "omegaf_main_cpu",
+          "route_id": 76
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "ninjakid_nopcm_sound_cpu",
+      "source": "ninjakd2.cpp",
+      "mask": 65535,
+      "routes": [
+        {
+          "min": 0,
+          "max": 32767,
+          "read": true,
+          "write": false,
+          "descriptor": ".rom()",
+          "origin": "ninjakid_nopcm_sound_cpu",
+          "route_id": 77
+        },
+        {
+          "min": 32768,
+          "max": 49151,
+          "read": true,
+          "write": false,
+          "descriptor": ".rom()",
+          "origin": "ninjakid_nopcm_sound_cpu",
+          "route_id": 78
+        },
+        {
+          "min": 49152,
+          "max": 51199,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram()",
+          "origin": "ninjakid_nopcm_sound_cpu",
+          "route_id": 79
+        },
+        {
+          "min": 57344,
+          "max": 57344,
+          "read": true,
+          "write": false,
+          "descriptor": ".r(\"soundlatch\", FUNC(generic_latch_8_device::read))",
+          "origin": "ninjakid_nopcm_sound_cpu",
+          "route_id": 80
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "ninjakd2_sound_cpu",
+      "source": "ninjakd2.cpp",
+      "mask": 65535,
+      "routes": [
+        {
+          "min": 0,
+          "max": 32767,
+          "read": true,
+          "write": false,
+          "descriptor": ".rom()",
+          "origin": "ninjakid_nopcm_sound_cpu",
+          "route_id": 77
+        },
+        {
+          "min": 32768,
+          "max": 49151,
+          "read": true,
+          "write": false,
+          "descriptor": ".rom()",
+          "origin": "ninjakid_nopcm_sound_cpu",
+          "route_id": 78
+        },
+        {
+          "min": 49152,
+          "max": 51199,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram()",
+          "origin": "ninjakid_nopcm_sound_cpu",
+          "route_id": 79
+        },
+        {
+          "min": 57344,
+          "max": 57344,
+          "read": true,
+          "write": false,
+          "descriptor": ".r(\"soundlatch\", FUNC(generic_latch_8_device::read))",
+          "origin": "ninjakid_nopcm_sound_cpu",
+          "route_id": 80
+        },
+        {
+          "min": 61440,
+          "max": 61440,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(ninjakd2_state::ninjakd2_pcm_play_w))",
+          "origin": "ninjakd2_sound_cpu",
+          "route_id": 81
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "decrypted_opcodes_map",
+      "source": "ninjakd2.cpp",
+      "mask": 65535,
+      "routes": [
+        {
+          "min": 0,
+          "max": 32767,
+          "read": true,
+          "write": false,
+          "descriptor": ".rom().share(m_decrypted_opcodes)",
+          "origin": "decrypted_opcodes_map",
+          "route_id": 82
+        },
+        {
+          "min": 32768,
+          "max": 49151,
+          "read": true,
+          "write": false,
+          "descriptor": ".rom().region(\"soundcpu\", 0x8000)",
+          "origin": "decrypted_opcodes_map",
+          "route_id": 83
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "ninjakd2_sound_io",
+      "source": "ninjakd2.cpp",
+      "mask": 255,
+      "routes": [
+        {
+          "min": 0,
+          "max": 1,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(\"2203.1\", FUNC(ym2203_device::write))",
+          "origin": "ninjakd2_sound_io",
+          "route_id": 84
+        },
+        {
+          "min": 128,
+          "max": 129,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(\"2203.2\", FUNC(ym2203_device::write))",
+          "origin": "ninjakd2_sound_io",
+          "route_id": 85
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "nova2001_map",
+      "source": "nova2001.cpp",
+      "mask": 65535,
+      "routes": [
+        {
+          "min": 0,
+          "max": 32767,
+          "read": true,
+          "write": false,
+          "descriptor": ".rom()",
+          "origin": "nova2001_map",
+          "route_id": 86
+        },
+        {
+          "min": 40960,
+          "max": 43007,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().w(FUNC(nova2001_state::fg_videoram_w)).share(\"fg_videoram\")",
+          "origin": "nova2001_map",
+          "route_id": 87
+        },
+        {
+          "min": 43008,
+          "max": 45055,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().w(FUNC(nova2001_state::nova2001_bg_videoram_w)).share(\"bg_videoram\")",
+          "origin": "nova2001_map",
+          "route_id": 88
+        },
+        {
+          "min": 45056,
+          "max": 47103,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().share(\"spriteram\")",
+          "origin": "nova2001_map",
+          "route_id": 89
+        },
+        {
+          "min": 47104,
+          "max": 49151,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(nova2001_state::nova2001_flipscreen_w))",
+          "origin": "nova2001_map",
+          "route_id": 90
+        },
+        {
+          "min": 49152,
+          "max": 49152,
+          "read": true,
+          "write": true,
+          "descriptor": ".rw(\"ay1\", FUNC(ay8910_device::data_r), FUNC(ay8910_device::data_w))",
+          "origin": "nova2001_map",
+          "route_id": 91
+        },
+        {
+          "min": 49153,
+          "max": 49153,
+          "read": true,
+          "write": true,
+          "descriptor": ".rw(\"ay2\", FUNC(ay8910_device::data_r), FUNC(ay8910_device::data_w))",
+          "origin": "nova2001_map",
+          "route_id": 92
+        },
+        {
+          "min": 49154,
+          "max": 49154,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(\"ay1\", FUNC(ay8910_device::address_w))",
+          "origin": "nova2001_map",
+          "route_id": 93
+        },
+        {
+          "min": 49155,
+          "max": 49155,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(\"ay2\", FUNC(ay8910_device::address_w))",
+          "origin": "nova2001_map",
+          "route_id": 94
+        },
+        {
+          "min": 49156,
+          "max": 49156,
+          "read": true,
+          "write": false,
+          "descriptor": ".r(\"watchdog\", FUNC(watchdog_timer_device::reset_r))",
+          "origin": "nova2001_map",
+          "route_id": 95
+        },
+        {
+          "min": 49158,
+          "max": 49158,
+          "read": true,
+          "write": false,
+          "descriptor": ".portr(\"IN0\")",
+          "origin": "nova2001_map",
+          "route_id": 96
+        },
+        {
+          "min": 49159,
+          "max": 49159,
+          "read": true,
+          "write": false,
+          "descriptor": ".portr(\"IN1\")",
+          "origin": "nova2001_map",
+          "route_id": 97
+        },
+        {
+          "min": 49166,
+          "max": 49166,
+          "read": true,
+          "write": false,
+          "descriptor": ".portr(\"IN2\")",
+          "origin": "nova2001_map",
+          "route_id": 98
+        },
+        {
+          "min": 57344,
+          "max": 59391,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram()",
+          "origin": "nova2001_map",
+          "route_id": 99
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "ninjakun_cpu1_map",
+      "source": "nova2001.cpp",
+      "mask": 65535,
+      "routes": [
+        {
+          "min": 8192,
+          "max": 32767,
+          "read": true,
+          "write": false,
+          "descriptor": ".rom().region(\"maincpu\", 0x2000)",
+          "origin": "ninjakun_shared_map",
+          "route_id": 100
+        },
+        {
+          "min": 32768,
+          "max": 32769,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(\"ay1\", FUNC(ay8910_device::address_data_w))",
+          "origin": "ninjakun_shared_map",
+          "route_id": 101
+        },
+        {
+          "min": 32769,
+          "max": 32769,
+          "read": true,
+          "write": false,
+          "descriptor": ".r(\"ay1\", FUNC(ay8910_device::data_r))",
+          "origin": "ninjakun_shared_map",
+          "route_id": 102
+        },
+        {
+          "min": 32770,
+          "max": 32771,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(\"ay2\", FUNC(ay8910_device::address_data_w))",
+          "origin": "ninjakun_shared_map",
+          "route_id": 103
+        },
+        {
+          "min": 32771,
+          "max": 32771,
+          "read": true,
+          "write": false,
+          "descriptor": ".r(\"ay2\", FUNC(ay8910_device::data_r))",
+          "origin": "ninjakun_shared_map",
+          "route_id": 104
+        },
+        {
+          "min": 40960,
+          "max": 40960,
+          "read": true,
+          "write": false,
+          "descriptor": ".portr(\"IN0\")",
+          "origin": "ninjakun_shared_map",
+          "route_id": 105
+        },
+        {
+          "min": 40961,
+          "max": 40961,
+          "read": true,
+          "write": false,
+          "descriptor": ".portr(\"IN1\")",
+          "origin": "ninjakun_shared_map",
+          "route_id": 106
+        },
+        {
+          "min": 40962,
+          "max": 40962,
+          "read": true,
+          "write": false,
+          "descriptor": ".portr(\"IN2\")",
+          "origin": "ninjakun_shared_map",
+          "route_id": 107
+        },
+        {
+          "min": 49152,
+          "max": 51199,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().w(FUNC(nova2001_state::fg_videoram_w)).share(\"fg_videoram\")",
+          "origin": "ninjakun_shared_map",
+          "route_id": 108
+        },
+        {
+          "min": 51200,
+          "max": 53247,
+          "read": true,
+          "write": true,
+          "descriptor": ".rw(FUNC(nova2001_state::ninjakun_bg_videoram_r), FUNC(nova2001_state::ninjakun_bg_videoram_w)).share(\"bg_videoram\")",
+          "origin": "ninjakun_shared_map",
+          "route_id": 109
+        },
+        {
+          "min": 53248,
+          "max": 55295,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().share(\"spriteram\")",
+          "origin": "ninjakun_shared_map",
+          "route_id": 110
+        },
+        {
+          "min": 55296,
+          "max": 55807,
+          "read": true,
+          "write": true,
+          "descriptor": ".rw(FUNC(nova2001_state::paletteram_r), FUNC(nova2001_state::paletteram_w))",
+          "origin": "ninjakun_shared_map",
+          "route_id": 111
+        },
+        {
+          "min": 0,
+          "max": 8191,
+          "read": true,
+          "write": false,
+          "descriptor": ".rom().region(\"maincpu\", 0)",
+          "origin": "ninjakun_cpu1_map",
+          "route_id": 112
+        },
+        {
+          "min": 40962,
+          "max": 40962,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(nova2001_state::ninjakun_cpu1_io_A002_w))",
+          "origin": "ninjakun_cpu1_map",
+          "route_id": 113
+        },
+        {
+          "min": 40963,
+          "max": 40963,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(nova2001_state::pkunwar_flipscreen_w))",
+          "origin": "ninjakun_cpu1_map",
+          "route_id": 114
+        },
+        {
+          "min": 57344,
+          "max": 58367,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().share(\"share1\")",
+          "origin": "ninjakun_cpu1_map",
+          "route_id": 115
+        },
+        {
+          "min": 58368,
+          "max": 59391,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().share(\"share2\")",
+          "origin": "ninjakun_cpu1_map",
+          "route_id": 116
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "ninjakun_cpu2_map",
+      "source": "nova2001.cpp",
+      "mask": 65535,
+      "routes": [
+        {
+          "min": 8192,
+          "max": 32767,
+          "read": true,
+          "write": false,
+          "descriptor": ".rom().region(\"maincpu\", 0x2000)",
+          "origin": "ninjakun_shared_map",
+          "route_id": 100
+        },
+        {
+          "min": 32768,
+          "max": 32769,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(\"ay1\", FUNC(ay8910_device::address_data_w))",
+          "origin": "ninjakun_shared_map",
+          "route_id": 101
+        },
+        {
+          "min": 32769,
+          "max": 32769,
+          "read": true,
+          "write": false,
+          "descriptor": ".r(\"ay1\", FUNC(ay8910_device::data_r))",
+          "origin": "ninjakun_shared_map",
+          "route_id": 102
+        },
+        {
+          "min": 32770,
+          "max": 32771,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(\"ay2\", FUNC(ay8910_device::address_data_w))",
+          "origin": "ninjakun_shared_map",
+          "route_id": 103
+        },
+        {
+          "min": 32771,
+          "max": 32771,
+          "read": true,
+          "write": false,
+          "descriptor": ".r(\"ay2\", FUNC(ay8910_device::data_r))",
+          "origin": "ninjakun_shared_map",
+          "route_id": 104
+        },
+        {
+          "min": 40960,
+          "max": 40960,
+          "read": true,
+          "write": false,
+          "descriptor": ".portr(\"IN0\")",
+          "origin": "ninjakun_shared_map",
+          "route_id": 105
+        },
+        {
+          "min": 40961,
+          "max": 40961,
+          "read": true,
+          "write": false,
+          "descriptor": ".portr(\"IN1\")",
+          "origin": "ninjakun_shared_map",
+          "route_id": 106
+        },
+        {
+          "min": 40962,
+          "max": 40962,
+          "read": true,
+          "write": false,
+          "descriptor": ".portr(\"IN2\")",
+          "origin": "ninjakun_shared_map",
+          "route_id": 107
+        },
+        {
+          "min": 49152,
+          "max": 51199,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().w(FUNC(nova2001_state::fg_videoram_w)).share(\"fg_videoram\")",
+          "origin": "ninjakun_shared_map",
+          "route_id": 108
+        },
+        {
+          "min": 51200,
+          "max": 53247,
+          "read": true,
+          "write": true,
+          "descriptor": ".rw(FUNC(nova2001_state::ninjakun_bg_videoram_r), FUNC(nova2001_state::ninjakun_bg_videoram_w)).share(\"bg_videoram\")",
+          "origin": "ninjakun_shared_map",
+          "route_id": 109
+        },
+        {
+          "min": 53248,
+          "max": 55295,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().share(\"spriteram\")",
+          "origin": "ninjakun_shared_map",
+          "route_id": 110
+        },
+        {
+          "min": 55296,
+          "max": 55807,
+          "read": true,
+          "write": true,
+          "descriptor": ".rw(FUNC(nova2001_state::paletteram_r), FUNC(nova2001_state::paletteram_w))",
+          "origin": "ninjakun_shared_map",
+          "route_id": 111
+        },
+        {
+          "min": 0,
+          "max": 8191,
+          "read": true,
+          "write": false,
+          "descriptor": ".rom().region(\"sub\", 0)",
+          "origin": "ninjakun_cpu2_map",
+          "route_id": 117
+        },
+        {
+          "min": 40962,
+          "max": 40962,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(nova2001_state::ninjakun_cpu2_io_A002_w))",
+          "origin": "ninjakun_cpu2_map",
+          "route_id": 118
+        },
+        {
+          "min": 40963,
+          "max": 40963,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(nova2001_state::nova2001_flipscreen_w))",
+          "origin": "ninjakun_cpu2_map",
+          "route_id": 119
+        },
+        {
+          "min": 57344,
+          "max": 58367,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().share(\"share2\")",
+          "origin": "ninjakun_cpu2_map",
+          "route_id": 120
+        },
+        {
+          "min": 58368,
+          "max": 59391,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().share(\"share1\")",
+          "origin": "ninjakun_cpu2_map",
+          "route_id": 121
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "pkunwar_map",
+      "source": "nova2001.cpp",
+      "mask": 65535,
+      "routes": [
+        {
+          "min": 0,
+          "max": 32767,
+          "read": true,
+          "write": false,
+          "descriptor": ".rom()",
+          "origin": "pkunwar_map",
+          "route_id": 122
+        },
+        {
+          "min": 32768,
+          "max": 34815,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().share(\"spriteram\")",
+          "origin": "pkunwar_map",
+          "route_id": 123
+        },
+        {
+          "min": 34816,
+          "max": 36863,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().w(FUNC(nova2001_state::nova2001_bg_videoram_w)).share(\"bg_videoram\")",
+          "origin": "pkunwar_map",
+          "route_id": 124
+        },
+        {
+          "min": 40960,
+          "max": 40961,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(\"ay1\", FUNC(ay8910_device::address_data_w))",
+          "origin": "pkunwar_map",
+          "route_id": 125
+        },
+        {
+          "min": 40961,
+          "max": 40961,
+          "read": true,
+          "write": false,
+          "descriptor": ".r(\"ay1\", FUNC(ay8910_device::data_r))",
+          "origin": "pkunwar_map",
+          "route_id": 126
+        },
+        {
+          "min": 40962,
+          "max": 40963,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(\"ay2\", FUNC(ay8910_device::address_data_w))",
+          "origin": "pkunwar_map",
+          "route_id": 127
+        },
+        {
+          "min": 40963,
+          "max": 40963,
+          "read": true,
+          "write": false,
+          "descriptor": ".r(\"ay2\", FUNC(ay8910_device::data_r))",
+          "origin": "pkunwar_map",
+          "route_id": 128
+        },
+        {
+          "min": 49152,
+          "max": 51199,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram()",
+          "origin": "pkunwar_map",
+          "route_id": 129
+        },
+        {
+          "min": 57344,
+          "max": 65535,
+          "read": true,
+          "write": false,
+          "descriptor": ".rom()",
+          "origin": "pkunwar_map",
+          "route_id": 130
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "pkunwar_io",
+      "source": "nova2001.cpp",
+      "mask": 255,
+      "routes": [
+        {
+          "min": 0,
+          "max": 0,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(nova2001_state::pkunwar_flipscreen_w))",
+          "origin": "pkunwar_io",
+          "route_id": 131
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "raiders5_cpu1_map",
+      "source": "nova2001.cpp",
+      "mask": 65535,
+      "routes": [
+        {
+          "min": 0,
+          "max": 32767,
+          "read": true,
+          "write": false,
+          "descriptor": ".rom()",
+          "origin": "raiders5_cpu1_map",
+          "route_id": 132
+        },
+        {
+          "min": 32768,
+          "max": 34815,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().share(\"spriteram\")",
+          "origin": "raiders5_cpu1_map",
+          "route_id": 133
+        },
+        {
+          "min": 34816,
+          "max": 36863,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().w(FUNC(nova2001_state::fg_videoram_w)).share(\"fg_videoram\")",
+          "origin": "raiders5_cpu1_map",
+          "route_id": 134
+        },
+        {
+          "min": 36864,
+          "max": 38911,
+          "read": true,
+          "write": true,
+          "descriptor": ".rw(FUNC(nova2001_state::ninjakun_bg_videoram_r), FUNC(nova2001_state::ninjakun_bg_videoram_w)).share(\"bg_videoram\")",
+          "origin": "raiders5_cpu1_map",
+          "route_id": 135
+        },
+        {
+          "min": 40960,
+          "max": 40960,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(nova2001_state::scroll_x_w))",
+          "origin": "raiders5_cpu1_map",
+          "route_id": 136
+        },
+        {
+          "min": 40961,
+          "max": 40961,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(nova2001_state::scroll_y_w))",
+          "origin": "raiders5_cpu1_map",
+          "route_id": 137
+        },
+        {
+          "min": 40962,
+          "max": 40962,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(nova2001_state::pkunwar_flipscreen_w))",
+          "origin": "raiders5_cpu1_map",
+          "route_id": 138
+        },
+        {
+          "min": 49152,
+          "max": 49153,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(\"ay1\", FUNC(ay8910_device::address_data_w))",
+          "origin": "raiders5_cpu1_map",
+          "route_id": 139
+        },
+        {
+          "min": 49153,
+          "max": 49153,
+          "read": true,
+          "write": false,
+          "descriptor": ".r(\"ay1\", FUNC(ay8910_device::data_r))",
+          "origin": "raiders5_cpu1_map",
+          "route_id": 140
+        },
+        {
+          "min": 49154,
+          "max": 49155,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(\"ay2\", FUNC(ay8910_device::address_data_w))",
+          "origin": "raiders5_cpu1_map",
+          "route_id": 141
+        },
+        {
+          "min": 49155,
+          "max": 49155,
+          "read": true,
+          "write": false,
+          "descriptor": ".r(\"ay2\", FUNC(ay8910_device::data_r))",
+          "origin": "raiders5_cpu1_map",
+          "route_id": 142
+        },
+        {
+          "min": 53248,
+          "max": 53759,
+          "read": true,
+          "write": true,
+          "descriptor": ".rw(FUNC(nova2001_state::paletteram_r), FUNC(nova2001_state::paletteram_w))",
+          "origin": "raiders5_cpu1_map",
+          "route_id": 143
+        },
+        {
+          "min": 57344,
+          "max": 59391,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().share(\"share1\")",
+          "origin": "raiders5_cpu1_map",
+          "route_id": 144
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "raiders5_cpu2_map",
+      "source": "nova2001.cpp",
+      "mask": 65535,
+      "routes": [
+        {
+          "min": 0,
+          "max": 16383,
+          "read": true,
+          "write": false,
+          "descriptor": ".rom()",
+          "origin": "raiders5_cpu2_map",
+          "route_id": 145
+        },
+        {
+          "min": 32768,
+          "max": 32769,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(\"ay1\", FUNC(ay8910_device::address_data_w))",
+          "origin": "raiders5_cpu2_map",
+          "route_id": 146
+        },
+        {
+          "min": 32769,
+          "max": 32769,
+          "read": true,
+          "write": false,
+          "descriptor": ".r(\"ay1\", FUNC(ay8910_device::data_r))",
+          "origin": "raiders5_cpu2_map",
+          "route_id": 147
+        },
+        {
+          "min": 32770,
+          "max": 32771,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(\"ay2\", FUNC(ay8910_device::address_data_w))",
+          "origin": "raiders5_cpu2_map",
+          "route_id": 148
+        },
+        {
+          "min": 32771,
+          "max": 32771,
+          "read": true,
+          "write": false,
+          "descriptor": ".r(\"ay2\", FUNC(ay8910_device::data_r))",
+          "origin": "raiders5_cpu2_map",
+          "route_id": 149
+        },
+        {
+          "min": 36864,
+          "max": 36864,
+          "read": true,
+          "write": false,
+          "descriptor": ".nopr()",
+          "origin": "raiders5_cpu2_map",
+          "route_id": 150
+        },
+        {
+          "min": 40960,
+          "max": 43007,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().share(\"share1\")",
+          "origin": "raiders5_cpu2_map",
+          "route_id": 151
+        },
+        {
+          "min": 49152,
+          "max": 49152,
+          "read": true,
+          "write": false,
+          "descriptor": ".nopr()",
+          "origin": "raiders5_cpu2_map",
+          "route_id": 152
+        },
+        {
+          "min": 51200,
+          "max": 51200,
+          "read": true,
+          "write": false,
+          "descriptor": ".nopr()",
+          "origin": "raiders5_cpu2_map",
+          "route_id": 153
+        },
+        {
+          "min": 53248,
+          "max": 53248,
+          "read": true,
+          "write": false,
+          "descriptor": ".nopr()",
+          "origin": "raiders5_cpu2_map",
+          "route_id": 154
+        },
+        {
+          "min": 57344,
+          "max": 57344,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(nova2001_state::scroll_x_w))",
+          "origin": "raiders5_cpu2_map",
+          "route_id": 155
+        },
+        {
+          "min": 57345,
+          "max": 57345,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(nova2001_state::scroll_y_w))",
+          "origin": "raiders5_cpu2_map",
+          "route_id": 156
+        },
+        {
+          "min": 57346,
+          "max": 57346,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(nova2001_state::pkunwar_flipscreen_w))",
+          "origin": "raiders5_cpu2_map",
+          "route_id": 157
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "raiders5_io",
+      "source": "nova2001.cpp",
+      "mask": 65535,
+      "routes": [
+        {
+          "min": 0,
+          "max": 0,
+          "read": true,
+          "write": false,
+          "descriptor": ".nopr()",
+          "origin": "raiders5_io",
+          "route_id": 158
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "main_map",
+      "source": "xxmissio.cpp",
+      "mask": 65535,
+      "routes": [
+        {
+          "min": 32768,
+          "max": 32769,
+          "read": true,
+          "write": true,
+          "descriptor": ".rw(\"ym1\", FUNC(ym2203_device::read), FUNC(ym2203_device::write))",
+          "origin": "base_map",
+          "route_id": 159
+        },
+        {
+          "min": 32770,
+          "max": 32771,
+          "read": true,
+          "write": true,
+          "descriptor": ".rw(\"ym2\", FUNC(ym2203_device::read), FUNC(ym2203_device::write))",
+          "origin": "base_map",
+          "route_id": 160
+        },
+        {
+          "min": 40960,
+          "max": 40960,
+          "read": true,
+          "write": false,
+          "descriptor": ".portr(\"P1\")",
+          "origin": "base_map",
+          "route_id": 161
+        },
+        {
+          "min": 40961,
+          "max": 40961,
+          "read": true,
+          "write": false,
+          "descriptor": ".portr(\"P2\")",
+          "origin": "base_map",
+          "route_id": 162
+        },
+        {
+          "min": 40962,
+          "max": 40962,
+          "read": true,
+          "write": false,
+          "descriptor": ".portr(\"STATUS\")",
+          "origin": "base_map",
+          "route_id": 163
+        },
+        {
+          "min": 40963,
+          "max": 40963,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(xxmissio_state::flipscreen_w))",
+          "origin": "base_map",
+          "route_id": 164
+        },
+        {
+          "min": 49152,
+          "max": 51199,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().w(FUNC(xxmissio_state::fgram_w)).share(m_fgram)",
+          "origin": "base_map",
+          "route_id": 165
+        },
+        {
+          "min": 51200,
+          "max": 53247,
+          "read": true,
+          "write": true,
+          "descriptor": ".rw(FUNC(xxmissio_state::bgram_r), FUNC(xxmissio_state::bgram_w)).share(m_bgram)",
+          "origin": "base_map",
+          "route_id": 166
+        },
+        {
+          "min": 53248,
+          "max": 55295,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().share(m_spriteram)",
+          "origin": "base_map",
+          "route_id": 167
+        },
+        {
+          "min": 55296,
+          "max": 56063,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().w(m_palette, FUNC(palette_device::write8)).share(\"palette\")",
+          "origin": "base_map",
+          "route_id": 168
+        },
+        {
+          "min": 0,
+          "max": 32767,
+          "read": true,
+          "write": false,
+          "descriptor": ".rom()",
+          "origin": "main_map",
+          "route_id": 169
+        },
+        {
+          "min": 40962,
+          "max": 40962,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(xxmissio_state::status_m_w))",
+          "origin": "main_map",
+          "route_id": 170
+        },
+        {
+          "min": 57344,
+          "max": 61439,
+          "read": true,
+          "write": true,
+          "descriptor": ".share(\"workram1\").ram()",
+          "origin": "main_map",
+          "route_id": 171
+        },
+        {
+          "min": 61440,
+          "max": 65535,
+          "read": true,
+          "write": true,
+          "descriptor": ".share(\"workram2\").ram()",
+          "origin": "main_map",
+          "route_id": 172
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "sub_map",
+      "source": "xxmissio.cpp",
+      "mask": 65535,
+      "routes": [
+        {
+          "min": 32768,
+          "max": 32769,
+          "read": true,
+          "write": true,
+          "descriptor": ".rw(\"ym1\", FUNC(ym2203_device::read), FUNC(ym2203_device::write))",
+          "origin": "base_map",
+          "route_id": 159
+        },
+        {
+          "min": 32770,
+          "max": 32771,
+          "read": true,
+          "write": true,
+          "descriptor": ".rw(\"ym2\", FUNC(ym2203_device::read), FUNC(ym2203_device::write))",
+          "origin": "base_map",
+          "route_id": 160
+        },
+        {
+          "min": 40960,
+          "max": 40960,
+          "read": true,
+          "write": false,
+          "descriptor": ".portr(\"P1\")",
+          "origin": "base_map",
+          "route_id": 161
+        },
+        {
+          "min": 40961,
+          "max": 40961,
+          "read": true,
+          "write": false,
+          "descriptor": ".portr(\"P2\")",
+          "origin": "base_map",
+          "route_id": 162
+        },
+        {
+          "min": 40962,
+          "max": 40962,
+          "read": true,
+          "write": false,
+          "descriptor": ".portr(\"STATUS\")",
+          "origin": "base_map",
+          "route_id": 163
+        },
+        {
+          "min": 40963,
+          "max": 40963,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(xxmissio_state::flipscreen_w))",
+          "origin": "base_map",
+          "route_id": 164
+        },
+        {
+          "min": 49152,
+          "max": 51199,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().w(FUNC(xxmissio_state::fgram_w)).share(m_fgram)",
+          "origin": "base_map",
+          "route_id": 165
+        },
+        {
+          "min": 51200,
+          "max": 53247,
+          "read": true,
+          "write": true,
+          "descriptor": ".rw(FUNC(xxmissio_state::bgram_r), FUNC(xxmissio_state::bgram_w)).share(m_bgram)",
+          "origin": "base_map",
+          "route_id": 166
+        },
+        {
+          "min": 53248,
+          "max": 55295,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().share(m_spriteram)",
+          "origin": "base_map",
+          "route_id": 167
+        },
+        {
+          "min": 55296,
+          "max": 56063,
+          "read": true,
+          "write": true,
+          "descriptor": ".ram().w(m_palette, FUNC(palette_device::write8)).share(\"palette\")",
+          "origin": "base_map",
+          "route_id": 168
+        },
+        {
+          "min": 0,
+          "max": 16383,
+          "read": true,
+          "write": false,
+          "descriptor": ".rom()",
+          "origin": "sub_map",
+          "route_id": 173
+        },
+        {
+          "min": 16384,
+          "max": 32767,
+          "read": true,
+          "write": false,
+          "descriptor": ".bankr(m_subbank)",
+          "origin": "sub_map",
+          "route_id": 174
+        },
+        {
+          "min": 32774,
+          "max": 32774,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(xxmissio_state::bank_sel_w))",
+          "origin": "sub_map",
+          "route_id": 175
+        },
+        {
+          "min": 40962,
+          "max": 40962,
+          "read": false,
+          "write": true,
+          "descriptor": ".w(FUNC(xxmissio_state::status_s_w))",
+          "origin": "sub_map",
+          "route_id": 176
+        },
+        {
+          "min": 57344,
+          "max": 61439,
+          "read": true,
+          "write": true,
+          "descriptor": ".share(\"workram2\").ram()",
+          "origin": "sub_map",
+          "route_id": 177
+        },
+        {
+          "min": 61440,
+          "max": 65535,
+          "read": true,
+          "write": true,
+          "descriptor": ".share(\"workram1\").ram()",
+          "origin": "sub_map",
+          "route_id": 178
+        }
+      ]
+    }
+  ],
+  "unique_routes": 178,
+  "vectors": 2359296,
+  "rtl_sha256": "be973459cc8aed4e8b30326e2e7a5f24f089f6dd178e0de3968f2c1412c3d7c9"
+}

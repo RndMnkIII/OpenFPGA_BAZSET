@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0 B01 P005",
+  "owner_hardware_test": "working (2026-12-12)",
+  "zip_sha256": "57dbba158144399584bf72e051a7906b431e3fe798b6ce47902c7d14a597ba7a",
+  "bitstream_sha256": "c46794c48e030a370d7f0ccc168779a8a073cd71077004eb799593da8efc19bd",
+  "builder_sha256": "cfc047f1402964269f9cdc1fbf22ce30e4718a0d6bb10d02172e0d2aedf983f2",
+  "artwork_bin_sha256": "0ded00277bef8f3561967cd444224b007cfd18f411303321bbe9660fee728de5",
+  "internal_min_slack_ns": 0.123,
+  "rom_count": 0,
+  "upstream_permission": "BAZSET confirmed permission to redistribute derived HDL and bitstream, 2026-12-12",
+  "artwork": "Authentic arcade marquee refresh; original tested bitstream preserved.",
+  "library_validator": "openfpga-validator 0.7.0 exit 0",
+  "artwork_refresh_20261212": {
+    "previous_zip_sha256": "e0556682899eb669d27aa74958219b74c003042ffec581ca64bfc3ee7cc6457f",
+    "new_zip_sha256": "57dbba158144399584bf72e051a7906b431e3fe798b6ce47902c7d14a597ba7a",
+    "artwork_bin_sha256": "0ded00277bef8f3561967cd444224b007cfd18f411303321bbe9660fee728de5",
+    "all_non_art_entries_byte_identical": true,
+    "non_art_entries_verified": 44,
+    "source_url": "https://images.launchbox-app.com/74d81af5-baad-4e7e-b5ca-152cb7f93622.jpg"
+  }
+}

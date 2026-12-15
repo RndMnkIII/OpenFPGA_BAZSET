@@ -1,0 +1,1 @@
+Owner-tested P004 experimental timing: Barry reported it seems perfect on hardware. Formal timing failed (worst STA slack -10.791 ns); external-memory timing coverage incomplete. All 25 variants are selectable, not individually hardware-certified. Dock/multiplayer and reset-free switching not independently verified. No game ROMs included.

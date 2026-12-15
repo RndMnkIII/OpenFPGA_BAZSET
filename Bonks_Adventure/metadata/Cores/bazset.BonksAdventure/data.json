@@ -1,0 +1,18 @@
+{
+  "data": {
+    "magic": "APF_VER_1",
+    "data_slots": [
+      {
+        "name": "Bonk Adventure",
+        "id": 0,
+        "required": true,
+        "parameters": 8,
+        "extensions": [
+          "rom"
+        ],
+        "size_maximum": 14811136,
+        "address": "0x00000000"
+      }
+    ]
+  }
+}

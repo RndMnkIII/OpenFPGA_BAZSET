@@ -1,0 +1,4 @@
+# P004 release notes
+
+Owner-tested P004 experimental timing: Barry reported it seems perfect on hardware. Formal timing failed (worst STA slack -10.791 ns); external-memory timing coverage incomplete. All 25 variants are selectable, not individually hardware-certified. Dock/multiplayer and reset-free switching not independently verified. No game ROMs included.
+Combined APF/SDRAM/SRAM full-image synthetic loader passed (7,602,180 bytes, all 131,072 mirrored SRAM words). 16,481/18,480 ALMs, 12 DSP, 3 PLL. Compressed bitstream 1,903,448 bytes; unchanged from the private owner-tested build. 25 variant ROM builder checksums validated, GUI tested. No Quartus rebuild for release metadata or artwork. The original 521 x 165 approved grayscale art is encoded reversibly; matching colour artwork is used on the site.

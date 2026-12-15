@@ -1,0 +1,3 @@
+BAZSET ROM BUILDER | Sunsoft Arcade Collection
+Required: ikki.zip  |  MAME 0.289 reference
+Pocket SD location: /Assets/ikkisunsoft/common/ikki.rom

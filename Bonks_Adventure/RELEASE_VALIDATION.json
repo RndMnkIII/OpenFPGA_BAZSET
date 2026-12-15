@@ -1,0 +1,22 @@
+{
+  "version": "1.0.0",
+  "source_snapshot": "P001",
+  "owner_confirmed_gameplay": "2026-12-11: works great, requested logo correction only",
+  "bitstream_sha256": "ac2b903373eaa763d8803175af3c968ba687fe60fa003317bb627b53d58e05cb",
+  "zip_sha256": "60a79e79f6bfc3de05e686deb1993a97b7e369e3621de91b21966c01a71d3671",
+  "zip_bytes": 789354,
+  "bitstream_unchanged": true,
+  "original_rom_files": 0,
+  "asset_bytes": 14811136,
+  "branding_template_sha256": "e6b307cc44418bb78fc77b35ab976d841d5ead9385f6e1444b1fa6867a4eaf17",
+  "timing": "PASS",
+  "package_validator": "openfpga-validator 0.7.0: exit 0",
+  "artwork_update": {
+    "previous_zip_sha256": "5b611b23308ba4ca7a0d98590b1ed43789f7c8df7fa9b66db7f813b96c93997b",
+    "platform_image": "Platforms/_images/bonkadv.bin",
+    "platform_image_sha256": "2499cfac93b90d361fb178f4810fc894da05a71d43c4fafc702c900fa2dbfd6f",
+    "non_art_payloads_byte_identical": true,
+    "prior_hardware_and_timing_results_unchanged": true,
+    "qualification_note": "Existing validator and hardware results refer to the original release; this artwork-only update passed ZIP CRC, image round-trip and exact non-art payload comparison."
+  }
+}

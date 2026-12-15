@@ -1,0 +1,18 @@
+{
+  "status": "PASS_P001_ACTUAL_TIMING",
+  "source_sha256": "02be3db2954579a9b44e9219950b80b1f6ca45e506104a65ff8946a43bc8a0c7",
+  "compressed_bitstream_sha256": "962015d76be8f595ef5eaab504ddf5b663c1d8640ad2a7afebd74a734b78323c",
+  "compressed_bytes": 1923164,
+  "min_reported_slack_ns": 0.087,
+  "timing_rows": 132,
+  "physical_memory_audit_failures": 0,
+  "fit_ALMs": 12056,
+  "fit_M10K": 252,
+  "report_sha256": {
+    "rally2_pocket.map.rpt": "a15daefd54e99b928dec101474726af44791753a8f77e05b26e6d447b0760c59",
+    "rally2_pocket.fit.rpt": "a9e2aefbf18cc40aff9f1794917c21c47d66249423613c5c750a0fe58e4d032e",
+    "rally2_pocket.sta.rpt": "7d1bb10272853b1e7085afd95b245c527e67328a96e5eaf827efff8ed6f65e42",
+    "rally2_pocket.sta.summary": "59963f25f67b2f7c3e221ba0bf85c37cf17f4cba6ff823277d716f7813d99821"
+  },
+  "hardware_playtest": "Owner confirmed game works perfect on Pocket; P001, 2026-12-12"
+}

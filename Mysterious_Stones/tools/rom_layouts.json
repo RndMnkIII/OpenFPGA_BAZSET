@@ -1,0 +1,350 @@
+{
+  "mystston": [
+    {
+      "name": "rom6.bin",
+      "crc": "7bd9c6cd",
+      "size": 8192,
+      "address": 16384
+    },
+    {
+      "name": "rom5.bin",
+      "crc": "a83f04a6",
+      "size": 8192,
+      "address": 24576
+    },
+    {
+      "name": "rom4.bin",
+      "crc": "46c73714",
+      "size": 8192,
+      "address": 32768
+    },
+    {
+      "name": "rom3.bin",
+      "crc": "34f8b8a3",
+      "size": 8192,
+      "address": 40960
+    },
+    {
+      "name": "rom2.bin",
+      "crc": "bfd22cfc",
+      "size": 8192,
+      "address": 49152
+    },
+    {
+      "name": "rom1.bin",
+      "crc": "fb163e38",
+      "size": 8192,
+      "address": 57344
+    },
+    {
+      "name": "ms6",
+      "crc": "85c83806",
+      "size": 8192,
+      "address": 65536
+    },
+    {
+      "name": "ms9",
+      "crc": "b146c6ab",
+      "size": 8192,
+      "address": 73728
+    },
+    {
+      "name": "ms7",
+      "crc": "d025f84d",
+      "size": 8192,
+      "address": 81920
+    },
+    {
+      "name": "ms10",
+      "crc": "d85015b5",
+      "size": 8192,
+      "address": 90112
+    },
+    {
+      "name": "ms8",
+      "crc": "53765d89",
+      "size": 8192,
+      "address": 98304
+    },
+    {
+      "name": "ms11",
+      "crc": "919ee527",
+      "size": 8192,
+      "address": 106496
+    },
+    {
+      "name": "ms12",
+      "crc": "72d8331d",
+      "size": 8192,
+      "address": 131072
+    },
+    {
+      "name": "ms13",
+      "crc": "845a1f9b",
+      "size": 8192,
+      "address": 139264
+    },
+    {
+      "name": "ms14",
+      "crc": "822874b0",
+      "size": 8192,
+      "address": 147456
+    },
+    {
+      "name": "ms15",
+      "crc": "4594e53c",
+      "size": 8192,
+      "address": 155648
+    },
+    {
+      "name": "ms16",
+      "crc": "2f470b0f",
+      "size": 8192,
+      "address": 163840
+    },
+    {
+      "name": "ms17",
+      "crc": "38966d1b",
+      "size": 8192,
+      "address": 172032
+    },
+    {
+      "name": "ic61",
+      "crc": "e802d6cf",
+      "size": 32,
+      "address": 196608
+    }
+  ],
+  "myststono": [
+    {
+      "name": "bb00.ic102",
+      "crc": "6dacc05f",
+      "size": 8192,
+      "address": 16384
+    },
+    {
+      "name": "bw01.ic90",
+      "crc": "a3546df7",
+      "size": 8192,
+      "address": 24576
+    },
+    {
+      "name": "bw02.ic76",
+      "crc": "43bc6182",
+      "size": 8192,
+      "address": 32768
+    },
+    {
+      "name": "bw03.ic75",
+      "crc": "9322222b",
+      "size": 8192,
+      "address": 40960
+    },
+    {
+      "name": "bw04.ic62",
+      "crc": "47cefe9b",
+      "size": 8192,
+      "address": 49152
+    },
+    {
+      "name": "bw05.ic61",
+      "crc": "b37ae12b",
+      "size": 8192,
+      "address": 57344
+    },
+    {
+      "name": "bw06.ic105",
+      "crc": "85c83806",
+      "size": 8192,
+      "address": 65536
+    },
+    {
+      "name": "bw09.ic93",
+      "crc": "b146c6ab",
+      "size": 8192,
+      "address": 73728
+    },
+    {
+      "name": "bw07.ic107",
+      "crc": "d025f84d",
+      "size": 8192,
+      "address": 81920
+    },
+    {
+      "name": "bw10.ic95",
+      "crc": "d85015b5",
+      "size": 8192,
+      "address": 90112
+    },
+    {
+      "name": "bw08.ic109",
+      "crc": "53765d89",
+      "size": 8192,
+      "address": 98304
+    },
+    {
+      "name": "bw11.ic97",
+      "crc": "919ee527",
+      "size": 8192,
+      "address": 106496
+    },
+    {
+      "name": "bw12.ic15",
+      "crc": "72d8331d",
+      "size": 8192,
+      "address": 131072
+    },
+    {
+      "name": "bw13.ic20",
+      "crc": "845a1f9b",
+      "size": 8192,
+      "address": 139264
+    },
+    {
+      "name": "bw14.ic24",
+      "crc": "822874b0",
+      "size": 8192,
+      "address": 147456
+    },
+    {
+      "name": "bw15.ic29",
+      "crc": "4594e53c",
+      "size": 8192,
+      "address": 155648
+    },
+    {
+      "name": "bw16.ic34",
+      "crc": "2f470b0f",
+      "size": 8192,
+      "address": 163840
+    },
+    {
+      "name": "bw17.ic38",
+      "crc": "38966d1b",
+      "size": 8192,
+      "address": 172032
+    },
+    {
+      "name": "hlo.ic61",
+      "crc": "e802d6cf",
+      "size": 32,
+      "address": 196608
+    }
+  ],
+  "myststonoi": [
+    {
+      "name": "14.bin",
+      "crc": "78bf2a58",
+      "size": 8192,
+      "address": 16384
+    },
+    {
+      "name": "13.bin",
+      "crc": "a3546df7",
+      "size": 8192,
+      "address": 24576
+    },
+    {
+      "name": "12.bin",
+      "crc": "43bc6182",
+      "size": 8192,
+      "address": 32768
+    },
+    {
+      "name": "11.bin",
+      "crc": "9322222b",
+      "size": 8192,
+      "address": 40960
+    },
+    {
+      "name": "8.bin",
+      "crc": "47cefe9b",
+      "size": 8192,
+      "address": 49152
+    },
+    {
+      "name": "7.bin",
+      "crc": "b37ae12b",
+      "size": 8192,
+      "address": 57344
+    },
+    {
+      "name": "18.bin",
+      "crc": "85c83806",
+      "size": 8192,
+      "address": 65536
+    },
+    {
+      "name": "15.bin",
+      "crc": "b146c6ab",
+      "size": 8192,
+      "address": 73728
+    },
+    {
+      "name": "19.bin",
+      "crc": "d025f84d",
+      "size": 8192,
+      "address": 81920
+    },
+    {
+      "name": "16.bin",
+      "crc": "d85015b5",
+      "size": 8192,
+      "address": 90112
+    },
+    {
+      "name": "20.bin",
+      "crc": "53765d89",
+      "size": 8192,
+      "address": 98304
+    },
+    {
+      "name": "17.bin",
+      "crc": "919ee527",
+      "size": 8192,
+      "address": 106496
+    },
+    {
+      "name": "1.bin",
+      "crc": "72d8331d",
+      "size": 8192,
+      "address": 131072
+    },
+    {
+      "name": "2.bin",
+      "crc": "845a1f9b",
+      "size": 8192,
+      "address": 139264
+    },
+    {
+      "name": "3.bin",
+      "crc": "822874b0",
+      "size": 8192,
+      "address": 147456
+    },
+    {
+      "name": "4.bin",
+      "crc": "4594e53c",
+      "size": 8192,
+      "address": 155648
+    },
+    {
+      "name": "5.bin",
+      "crc": "2f470b0f",
+      "size": 8192,
+      "address": 163840
+    },
+    {
+      "name": "6.bin",
+      "crc": "38966d1b",
+      "size": 8192,
+      "address": 172032
+    },
+    {
+      "name": "82s123.bin",
+      "crc": "e802d6cf",
+      "size": 32,
+      "address": 196608
+    }
+  ]
+}

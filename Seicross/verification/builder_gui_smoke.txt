@@ -1,0 +1,3 @@
+BAZSET ROM BUILDER | Seicross Arcade Multi
+Required: seicross.zip  |  MAME 0.289 reference
+Pocket SD location: /Assets/seicross/bazset.Seicross/roms/seicross.rom

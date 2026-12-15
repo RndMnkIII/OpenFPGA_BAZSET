@@ -1,0 +1,47 @@
+{
+  "game": "Mysterious Stones",
+  "publisher": "Technos Japan, 1984",
+  "core_version": "P001 DEV",
+  "mame_version": "0.289",
+  "asset_directory": "Assets/mystston/common",
+  "variants": [
+    {
+      "title": "Mysterious Stones - Dr. John's Adventure",
+      "output": "mystston.rom",
+      "archives": [
+        "mystston.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"mystston.zip\" md5=\"d64d7f0d8020aba3e73aae7655eb4d91\"><part repeat=\"16384\">00</part><part name=\"rom6.bin\" crc=\"7bd9c6cd\" /><part name=\"rom5.bin\" crc=\"a83f04a6\" /><part name=\"rom4.bin\" crc=\"46c73714\" /><part name=\"rom3.bin\" crc=\"34f8b8a3\" /><part name=\"rom2.bin\" crc=\"bfd22cfc\" /><part name=\"rom1.bin\" crc=\"fb163e38\" /><part name=\"ms6\" crc=\"85c83806\" /><part name=\"ms9\" crc=\"b146c6ab\" /><part name=\"ms7\" crc=\"d025f84d\" /><part name=\"ms10\" crc=\"d85015b5\" /><part name=\"ms8\" crc=\"53765d89\" /><part name=\"ms11\" crc=\"919ee527\" /><part repeat=\"16384\">00</part><part name=\"ms12\" crc=\"72d8331d\" /><part name=\"ms13\" crc=\"845a1f9b\" /><part name=\"ms14\" crc=\"822874b0\" /><part name=\"ms15\" crc=\"4594e53c\" /><part name=\"ms16\" crc=\"2f470b0f\" /><part name=\"ms17\" crc=\"38966d1b\" /><part repeat=\"16384\">00</part><part name=\"ic61\" crc=\"e802d6cf\" /></rom>",
+      "size": 196648,
+      "sha256": "64d5e507528a845226772e41843af03832224282a74bf95db0cf25a7f9850c3a",
+      "header": "00fb1f00",
+      "payload_md5": "d64d7f0d8020aba3e73aae7655eb4d91"
+    },
+    {
+      "title": "Mysterious Stones - Dr. Kick in Adventure",
+      "output": "myststono.rom",
+      "archives": [
+        "myststono.zip",
+        "mystston.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"myststono.zip|mystston.zip\" md5=\"508f8c2e767b0d827ba816de5420305e\"><part repeat=\"16384\">00</part><part name=\"bb00.ic102\" crc=\"6dacc05f\" /><part name=\"bw01.ic90\" crc=\"a3546df7\" /><part name=\"bw02.ic76\" crc=\"43bc6182\" /><part name=\"bw03.ic75\" crc=\"9322222b\" /><part name=\"bw04.ic62\" crc=\"47cefe9b\" /><part name=\"bw05.ic61\" crc=\"b37ae12b\" /><part name=\"bw06.ic105\" crc=\"85c83806\" /><part name=\"bw09.ic93\" crc=\"b146c6ab\" /><part name=\"bw07.ic107\" crc=\"d025f84d\" /><part name=\"bw10.ic95\" crc=\"d85015b5\" /><part name=\"bw08.ic109\" crc=\"53765d89\" /><part name=\"bw11.ic97\" crc=\"919ee527\" /><part repeat=\"16384\">00</part><part name=\"bw12.ic15\" crc=\"72d8331d\" /><part name=\"bw13.ic20\" crc=\"845a1f9b\" /><part name=\"bw14.ic24\" crc=\"822874b0\" /><part name=\"bw15.ic29\" crc=\"4594e53c\" /><part name=\"bw16.ic34\" crc=\"2f470b0f\" /><part name=\"bw17.ic38\" crc=\"38966d1b\" /><part repeat=\"16384\">00</part><part name=\"hlo.ic61\" crc=\"e802d6cf\" /></rom>",
+      "size": 196648,
+      "sha256": "037dcd39c1ade9d2be8787a4fc69927f325a62259dc453c1e4057c1fa32c3c04",
+      "header": "01fb1f00",
+      "payload_md5": "508f8c2e767b0d827ba816de5420305e"
+    },
+    {
+      "title": "Mysterious Stones - Dr. Kick in Adventure (Itisa PCB)",
+      "output": "myststonoi.rom",
+      "archives": [
+        "myststonoi.zip",
+        "mystston.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"myststonoi.zip|mystston.zip\" md5=\"6a7362431e2dd417670416e24691fb80\"><part repeat=\"16384\">00</part><part name=\"14.bin\" crc=\"78bf2a58\" /><part name=\"13.bin\" crc=\"a3546df7\" /><part name=\"12.bin\" crc=\"43bc6182\" /><part name=\"11.bin\" crc=\"9322222b\" /><part name=\"8.bin\" crc=\"47cefe9b\" /><part name=\"7.bin\" crc=\"b37ae12b\" /><part name=\"18.bin\" crc=\"85c83806\" /><part name=\"15.bin\" crc=\"b146c6ab\" /><part name=\"19.bin\" crc=\"d025f84d\" /><part name=\"16.bin\" crc=\"d85015b5\" /><part name=\"20.bin\" crc=\"53765d89\" /><part name=\"17.bin\" crc=\"919ee527\" /><part repeat=\"16384\">00</part><part name=\"1.bin\" crc=\"72d8331d\" /><part name=\"2.bin\" crc=\"845a1f9b\" /><part name=\"3.bin\" crc=\"822874b0\" /><part name=\"4.bin\" crc=\"4594e53c\" /><part name=\"5.bin\" crc=\"2f470b0f\" /><part name=\"6.bin\" crc=\"38966d1b\" /><part repeat=\"16384\">00</part><part name=\"82s123.bin\" crc=\"e802d6cf\" /></rom>",
+      "size": 196648,
+      "sha256": "f31b4af68b73e648d1847387431edcb59c45515f8d4dded9f949346de3e0361f",
+      "header": "02fb1f00",
+      "payload_md5": "6a7362431e2dd417670416e24691fb80"
+    }
+  ]
+}

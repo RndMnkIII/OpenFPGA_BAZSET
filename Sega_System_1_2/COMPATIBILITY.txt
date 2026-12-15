@@ -1,0 +1,192 @@
+BAZSET Sega System 1 / 2 - 1.0.1 (P001) public beta compatibility ledger
+59 game instances: 55 ordinary candidates, two experimental special-control entries (Dakkochan House, Water Match). Owner reported success on Pocket; individual games and full catalogue gameplay are not independently hardware-verified.
+Input ZIP names correspond to MAME sets; individual clone dependencies can use parent ZIPs.
+Fit and assembly succeeded; timing signoff is incomplete (timing_pass=false). Board receiver timing and full gameplay remain unqualified. All 57 local ROM assets matched their APF instance checksums.
+Cheat scope: ONLY wbmlvcd (English Virtual Console Decrypted) has seven BETA default-off nonpersistent cheats. wbmlvc is a different instance and cheat-ineligible. Other Monster Land versions receive no cheats.
+Simulation evidence is representative, not exhaustive: longer shifted-memory tests passed for Flicky and Toki no Senshi; four real-game startup/load checks passed. A later local-reset-only RTL correction passed focused combined APF DIP/cheat and storage regressions. Prior long-game evidence was not rerun with that exact reset delta.
+
+4-D Warriors (315-5162) — 4dwarrio.zip -> 4dwarrio.rom
+  NOT FULLY QUALIFIED
+  Video: 256 active (MAME 512 doubled); profile header corrected; 109960/114464 exact overlap at x-1/y0 frame65; restored actual MAME side edges; dynamic differences remain
+Brain — brain.zip -> brain.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+Bullfight (315-5065) — bullfgt.zip -> bullfgt.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+Choplifter (unprotected) — chopliftu.zip -> chopliftu.rom
+  STARTUP EXACT; full game requires ~1 minute native cold boot; not gameplay qualified
+  Video: matches doubled width/height; IC CHECK frame100 exact 114240/114240 overlap at x-2/y0; genuine cold-boot self-test through ~3500 frames in MAME
+Dakkochan House — dakkochn.zip -> dakkochn.rom
+  EXPERIMENTAL special controls; excluded from ordinary compatibility scope. Synthetic control/reset coverage only; real-game controls and hardware not qualified.
+  Video: matches doubled width/height; NOT TESTED
+Flicky (128k Version (B22 source-only candidate) — flickya.zip -> flickya.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+Flicky (128k Version (B22 source-only candidate) — flickys2.zip -> flickys2.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+Flicky (128k Version, 315-5051) — flicky.zip -> flicky.rom
+  Representative shifted physical-memory simulation PASS, 67 rasters, 16,540 sprite words and zero SDRAM pin-model errors. No hardware.
+  Video: Native frame65 exact 57344/57344 pixels versus prior B24-validated image; fixed-origin MAME overlap 110991/114016; other frames differ in animation phase.
+Flicky (64k Version (B22 source-only candidate) — flickyo.zip -> flickyo.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+Flicky (64k Version (B22 source-only candidate) — flickys1.zip -> flickys1.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+Flicky (64k Version (B22 source-only candidate) — flickyup.zip -> flickyup.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+Gardia (317-0006) — gardia.zip -> gardia.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+Gardia (317-0007? (B22 source-only candidate) — gardiab.zip -> gardiab.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+Gonbee no I'm Sorry (315-5110 (B22 source-only candidate) — imsorryj.zip -> imsorryj.rom
+  NOT FULLY QUALIFIED
+  Video: 256 active (MAME 512 doubled); profile header corrected; NOT TESTED
+Heavy Metal (315-5135) — hvymetal.zip -> hvymetal.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+I'm Sorry — imsorry.zip -> imsorry.rom
+  NOT FULLY QUALIFIED
+  Video: 256 active (MAME 512 doubled); profile header corrected; NOT TESTED
+Mister Viking (315-5041 (B22 source-only candidate) — mrvikingj.zip -> mrvikingj.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+Mister Viking (315-5041) — mrviking.zip -> mrviking.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+My Hero — myhero.zip -> myhero.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+My Hero (bootleg (B22 source-only candidate) — myherobl.zip -> myherobl.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+Ninja (315-5102) (B22 source-only candidate) — ninja.zip -> ninja.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+Noboranka (bootleg) — nobb.zip -> nobb.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+Pitfall II (315-5093 (B22 source-only candidate) — pitfall2a.zip -> pitfall2a.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+Pitfall II (315-5093) — pitfall2.zip -> pitfall2.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+Pitfall II (not encrypted) (B22 source-only candidate) — pitfall2u.zip -> pitfall2u.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+Rafflesia (315-5162) — raflesia.zip -> raflesia.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+Rafflesia (not encrypted) (B22 source-only candidate) — raflesiau.zip -> raflesiau.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+Regulus (315-5033) (B22 source-only candidate) — reguluso.zip -> reguluso.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+Regulus (315-5033, Rev A.) — regulus.zip -> regulus.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+Regulus (not encrypted) (B22 source-only candidate) — regulusu.zip -> regulusu.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+Sanrin San Chan (Japan (B22 source-only candidate) — ssanchan.zip -> ssanchan.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+Sega Ninja (315-5102) — seganinj.zip -> seganinj.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+Spatter (315-5099) (B22 source-only candidate) — spattera.zip -> spattera.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+Spatter (315-5xxx) — spatter.zip -> spatter.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+Star Jacker — starjacks.zip -> starjacks.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+Star Jacker (Sega) — starjack.zip -> starjack.rom
+  Representative shifted physical startup/load PASS; 160 neutral rasters rendered 264,480 nonblack samples and 6,641,462 tile words, but final neutral sprite coverage assertion was not satisfied. Separate earlier B24 gameplay differential with active input passed. No hardware.
+  Video: matches doubled width/height; 145 frame real production DAC 107293/107296 exact RGB; orientation/origin alignment
+SWAT (315-5048) — swat.zip -> swat.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+TeddyBoy Blues (315-5115 (B22 source-only candidate) — teddybbo.zip -> teddybbo.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+TeddyBoy Blues (315-5115, New Ver.) — teddybb.zip -> teddybb.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+The Togyu (315-5065 (B22 source-only candidate) — thetogyu.zip -> thetogyu.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+Toki no Senshi - Chrono Soldier (MC-8123, 317-0040) - source staged — tokisens.zip -> tokisens.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+Toki no Senshi - Chrono Soldier (prototype?) (B22 source-only candidate) — tokisensa.zip -> tokisensa.rom
+  Representative shifted physical-memory visible scene PASS, 82 rasters and zero SDRAM pin-model errors; live gameplay and hardware not qualified.
+  Video: Native frames78-82 exact 57344/57344 pixels each; fixed-origin doubled+rotated MAME overlap 114240/114240 each (origin y-2).
+UFO Senshi Yohko Chan (MC-8123, 317-0064) - source staged — ufosensi.zip -> ufosensi.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+Up"n Down (315-5030) — upndown.zip -> upndown.rom
+  NOT FULLY QUALIFIED
+  Video: 256 active (MAME 512 doubled); profile header corrected; NOT TESTED
+Up'n Down (not encrypted) (B22 source-only candidate) — upndownu.zip -> upndownu.rom
+  NOT FULLY QUALIFIED
+  Video: 256 active (MAME 512 doubled); profile header corrected; NOT TESTED
+Water Match (315-5064) — wmatch.zip -> wmatch.rom
+  EXPERIMENTAL special controls; excluded from ordinary compatibility scope. Synthetic control coverage only; real-game controls and hardware not qualified.
+  Video: matches doubled width/height; NOT TESTED
+Wonder Boy (315-5162 (B22 source-only candidate) — wboy4.zip -> wboy4.rom
+  NOT FULLY QUALIFIED
+  Video: 256 active (MAME 512 doubled); profile header corrected; NOT TESTED
+Wonder Boy (prototype?) (B22 source-only candidate) — wboyu.zip -> wboyu.rom
+  NOT FULLY QUALIFIED
+  Video: 256 active (MAME 512 doubled); profile header corrected; NOT TESTED
+Wonder Boy (set 1, 315-5177) — wboy.zip -> wboy.rom
+  NOT FULLY QUALIFIED
+  Video: 256 active (MAME 512 doubled); profile header corrected; NOT TESTED
+Wonder Boy (set 2 (B22 source-only candidate) — wboy2.zip -> wboy2.rom
+  NOT FULLY QUALIFIED
+  Video: 256 active (MAME 512 doubled); profile header corrected; NOT TESTED
+Wonder Boy (set 2 (B22 source-only candidate) — wboyo.zip -> wboyo.rom
+  NOT FULLY QUALIFIED
+  Video: 256 active (MAME 512 doubled); profile header corrected; NOT TESTED
+Wonder Boy (set 3 (B22 source-only candidate) — wboy3.zip -> wboy3.rom
+  NOT FULLY QUALIFIED
+  Video: 256 active (MAME 512 doubled); profile header corrected; NOT TESTED
+Wonder Boy Deluxe (B22 source-only candidate) — wbdeluxe.zip -> wbdeluxe.rom
+  NOT FULLY QUALIFIED
+  Video: 256 active (MAME 512 doubled); profile header corrected; NOT TESTED
+Wonder Boy in Monster Land (English - Virtual Console Decrypted) — wbmlvcd.zip -> wbmlvcd.rom
+  The only packaged cheat-enabled instance (seven BETA default-off, nonpersistent variables). Earlier representative actual game activity and combined cheats PASS; 235 rasters, all 7 genuine target paths, 120 forced changes, live sprites/audio, reset and epoch isolation. Timer effect not observed (natural value zero). Later combined local-reset focused APF cheat regression PASS; no hardware.
+  Video: matches doubled width/height; 200 frame legacy capture PROM resistor-normalized 114240/114240 overlapping pixels; 2-pixel origin difference
+Wonder Boy in Monster Land (Japan New Ver., MC-8123) — wbml.zip -> wbml.rom
+  Visible and audio startup/attract activity qualified; extended gameplay separate
+  Video: matches doubled width/height; 114240/114240 exact overlap (104474 foreground) frame220 vs MAME f218..222, x-2/y0
+Wonder Boy: Monster Land (English (B22 source-only candidate) — wbmlvc.zip -> wbmlvc.rom
+  Shifted physical startup/load PASS (six rasters, complete readbacks, no SDRAM pin-model errors); cheat-ineligible identity 0 (NOT wbmlvcd); gameplay and hardware not qualified.
+  Video: matches doubled width/height; NOT TESTED
+Wonder Boy: Monster Land (Japan Old Ver. (B22 source-only candidate) — wbmljo.zip -> wbmljo.rom
+  NOT FULLY QUALIFIED
+  Video: matches doubled width/height; NOT TESTED
+
+Historical rows without separate qualified instance:
+- Block Gal (b21 KNOWN BLACK SCREEN).mra (blockgal.zip): EXCLUDE conversion failed: Recipe requires unsupported operation; not converted
+- choplift - Choplifter (8751 315-5151).mra (choplift.zip): EXCLUDE protected original historical recipe substituted unprotected variant; MCU missing
+- nob - Noboranka (Japan).mra (nob.zip): EXCLUDE protected original historical recipe substituted unprotected variant; MCU missing
+- shtngmst - Shooting Master (8751 315-5159a).mra (shtngmst.zip): EXCLUDE pending protected; EXCLUDE conversion failed: Payload exceeds current P001 limit
+- Block Gal (B22 MCU source fix - NOT BUILT).mra (blockgal.zip): EXCLUDE special controls not fully qualified; not qualified for release
+- blockgalb - Block Gal (bootleg).mra (blockgalb.zip): EXCLUDE conversion failed: Recipe requires unsupported operation; not converted
+- wbmlb - Wonder Boy- Monster Land (English bootleg set 1).mra (wbmlb.zip): EXCLUDE exact bootleg needs independent banked opcode storage
+- Wonder Boy (World English, 315-5177).mra (wboy.zip): not qualified for release
+
+This list records development evidence only. No hardware-qualified claims; no ROMs included.
+
+Two additional selectable Japanese titles: Ninja Princess (Japan), Seishun Scandal (Japan). All 59 game definition ROM hashes verified with the native Windows builder. Original FPGA bitstream unchanged.

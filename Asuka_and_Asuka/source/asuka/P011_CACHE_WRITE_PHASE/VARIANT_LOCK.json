@@ -1,0 +1,6 @@
+{
+  "parent": "P010_DQ_CAPTURE_CANDIDATE",
+  "parent_source_lock_sha256": "8b7da5a37b5ceb215a7aef0eb18ea139c41f8af94e896f4b249904c66ae418e5",
+  "change": "M10K write data captured at intervening negedge, same publication posedge",
+  "scope": "private diagnostic timing fix"
+}

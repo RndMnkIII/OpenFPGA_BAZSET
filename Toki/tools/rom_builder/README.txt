@@ -1,0 +1,1 @@
+Native BAZSET Toki P024 ROM Builder. Select World or Japan, your own lawful MAME ROM ZIP or folder, and Pocket SD root. Includes CRC and exact SHA-256 verification, lossless character encoding, and non-overwrite protection. No ROM downloads or bundled game data. Build from source using build.ps1. Python fallback: ../prepare_rom.py.

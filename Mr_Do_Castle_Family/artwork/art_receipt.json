@@ -1,0 +1,27 @@
+{
+  "source": "https://gamesdb.launchbox-app.com/games/images/37744-mr-dos-castle",
+  "source_image": "https://images.launchbox-app.com/74d81af5-baad-4e7e-b5ca-152cb7f93622.jpg",
+  "attribution": "Universal original arcade marquee, LaunchBox Games Database archival scan; representative game for the shared family",
+  "source_sha256": "fde42f8ac58c49752044f34698d677e2ffbcc8a38599e2cbbbd7ee2d5fad98fe",
+  "format": "521 x 165 grayscale, inverted 16-bit little-endian, rotated CCW; exact round-trip verified",
+  "png_sha256": "2c31603e4de480430bf425bc3734e10846af4a7bd659a2f4cb0af439b0300e4a",
+  "bin_sha256": "0ded00277bef8f3561967cd444224b007cfd18f411303321bbe9660fee728de5",
+  "roundtrip": "PASS",
+  "previous_artwork": {
+    "source": "https://flyers.arcade-museum.com/videogames/show/1510",
+    "source_image": "https://flyers.arcade-museum.com/videogame-flyers/1/mr-do-s-castle-01510-02.jpg",
+    "attribution": "Universal, 1983; International Arcade Museum TAFA archival scan",
+    "source_sha256": "75f442a353f7fa2adf5da3c0f27f7756d350b5220a638ae28722ec5c24cd265f",
+    "crop": [
+      38,
+      120,
+      163,
+      150
+    ],
+    "format": "521x165 grayscale, 16-bit LE inverted rotated CCW",
+    "png_sha256": "348f13b09e170fac1d8c5d52185f6e92d22fc17f328234d5ccfdad39cafc0733",
+    "bin_sha256": "9e5b468433a69efa7b59bbdd7cb5d19ed7baf57a16497dd7d39b6f7302d95ddc",
+    "roundtrip": "PASS",
+    "status": "owner authorized reuse for public release 2026-12-12"
+  }
+}

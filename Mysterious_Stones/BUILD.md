@@ -1,0 +1,2 @@
+# Build from corresponding P001 source
+Use Quartus Prime 17.0.2 with Cyclone V support. Open source/apf_build/ap_core.qpf and run map, fit, STA and asm in order; pass timing before using the compressed RBF, bit-reverse each byte for Pocket. The source lock is relative to source/. No game ROMs are built into the project. ROM Builder source and CRC manifests are under tools/. P001 owner-tested bitstream is included unchanged. See NOTICE and LICENSES.

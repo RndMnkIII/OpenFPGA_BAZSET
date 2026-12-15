@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "build": "B01/P013",
+  "zip": "BerlinWall_Pocket.zip",
+  "sha256": "b04d3b61bb3f89d760bb3e73fd25164f9ef125f88448300a0a5caa8d099df31a",
+  "bitstream_rbf_r_sha256": "be18439841570afce55ca300acf78914b6b46d905e0388b8b11687231b73cc5d",
+  "rom_builder_sha256": "4cd5c8578ecd751a9fe7becac979bf8592965aaf0e5eae057273973d4dc41093",
+  "artwork_update": {
+    "previous_zip_sha256": "3a935fbf1ed60d6df1a3b40df1e7028a2d8ba8f183c85b8e5f99e6e414951698",
+    "platform_image": "Platforms/_images/berlwall.bin",
+    "platform_image_sha256": "ab6e64e4317d22cf7e8623aaf4bbf37a0223dabbedf0b915f8e8324cc707931a",
+    "non_art_payloads_byte_identical": true,
+    "prior_hardware_and_timing_results_unchanged": true,
+    "qualification_note": "Existing validator and hardware results refer to the original release; this artwork-only update passed ZIP CRC, image round-trip and exact non-art payload comparison."
+  }
+}

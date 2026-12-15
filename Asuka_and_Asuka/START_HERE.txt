@@ -1,0 +1,8 @@
+Asuka Shoot 'em Up Collection 1.0.3
+Extract over the existing SD card (core bazset.Asuka, platform asuka). Use the Windows ROM Builder to build one of the five selectable ROM sets. All files are saved in Assets/asuka/common. Maze of Flott is included as a bonus maze game, not a separate core. No game ROMs included.
+
+Asuka & Asuka (World).rom
+Earth Joker.rom
+Galmedes.rom
+Asuka & Asuka (Japan).rom
+Maze of Flott.rom

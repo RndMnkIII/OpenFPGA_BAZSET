@@ -1,0 +1,40 @@
+{
+  "30": {
+    "length": 656,
+    "matches_licensed_reference": true
+  },
+  "31": {
+    "length": 112,
+    "matches_licensed_reference": true
+  },
+  "32": {
+    "length": 128,
+    "matches_licensed_reference": true
+  },
+  "33": {
+    "length": 2560,
+    "matches_licensed_reference": true
+  },
+  "34": {
+    "length": 18,
+    "matches_licensed_reference": true
+  },
+  "eeprom": {
+    "matches_licensed_reference": true
+  },
+  "key": {
+    "matches_licensed_reference": true
+  },
+  "descriptor_metadata": {
+    "types": [
+      "16-bit source offsets",
+      "16-bit byte counts"
+    ],
+    "entry_counts": [
+      64,
+      64
+    ]
+  },
+  "reference_git_blob_sha1": "396d5068c9ab5fdf4db7d5bbd42e50645d8a560f",
+  "reference_license": "BSD-3-Clause"
+}

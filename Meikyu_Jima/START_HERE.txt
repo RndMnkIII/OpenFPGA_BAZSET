@@ -1,0 +1,13 @@
+BAZSET - MEIKYU JIMA (JAPAN) - v1.0.0 (B01 / P004)
+Irem 1988 arcade hardware, adapted for Analogue Pocket.
+Extract Cores, Platforms and Assets to the SD card root, merging folders.
+On a Windows PC launch ROM Builder/Meikyu_Jima_ROM_Builder.exe.
+Select a lawful original Japanese kikcubic.zip archive. Confirm lawful use.
+Save the generated 983040-byte kikcubic.rom to:
+Assets/meikyujima/bazset.MeikyuJima/roms/kikcubic.rom
+Then select Meikyu Jima in openFPGA.
+This archive includes no commercial game ROM, custom title assets or save data.
+Owner-tested P004; Dock, alternate players, pause and save features not separately qualified.
+Corresponding FPGA source, build instructions and license notices:
+https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Meikyu_Jima
+Happy Gaming!

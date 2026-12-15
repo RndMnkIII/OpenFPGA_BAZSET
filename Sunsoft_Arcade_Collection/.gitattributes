@@ -1,0 +1,6 @@
+source/** -text
+*.zip binary
+*.exe binary
+*.png binary
+*.jpg binary
+*.ico binary

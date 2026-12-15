@@ -1,0 +1,88 @@
+{
+  "game": "Nintendo 8080 Arcade Collection",
+  "publisher": "Nintendo, 1979-1980",
+  "core_version": "1.0.1 (P008)",
+  "mame_version": "0.289",
+  "asset_directory": "Assets/nintendo8080/common",
+  "variants": [
+    {
+      "title": "Sheriff",
+      "output": "sheriff.rom",
+      "archives": [
+        "sheriff.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"sheriff.zip\">\n    <part name=\"sh.f1\" crc=\"e79df6e8\" />\n    <part name=\"sh.f2\" crc=\"da67721a\" />\n    <part name=\"sh.g1\" crc=\"3fb7888e\" />\n    <part name=\"sh.g2\" crc=\"585fcfee\" />\n    <part name=\"sh.h1\" crc=\"e59eab52\" />\n    <part name=\"sh.h2\" crc=\"79e69a6a\" />\n    <part name=\"sh.i1\" crc=\"dda7d1e8\" />\n    <part name=\"sh.i2\" crc=\"5c5f3f86\" />\n    <part name=\"sh.j1\" crc=\"0aa8b79a\" />\n    <part repeat=\"7168\">00</part>\n    <part name=\"sh.snd\" crc=\"75731745\" />\n    <part name=\"82s137.3l\" crc=\"820f8cdd\" />\n  <part repeat=\"1024\">00</part></rom>\n  ",
+      "size": 19464,
+      "sha256": "5a1f7b20abffc47aca1643be5d1616637741033a1f7bedf5817408485b01dd27",
+      "header": "00fc0000",
+      "payload_md5": "325c7e20ad2c45e1982f0d2fa8524c53",
+      "native_size": 19456
+    },
+    {
+      "title": "Space Fever",
+      "output": "spacefev.rom",
+      "archives": [
+        "spacefev.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"spacefev.zip\">\n    <part name=\"f1-ro-.bin\" crc=\"35f295bd\" length=\"1024\" />\n    <part name=\"f2-ro-.bin\" crc=\"0c633f4c\" length=\"1024\" />\n    <part name=\"g1-ro-.bin\" crc=\"f3d851cb\" length=\"1024\" />\n    <part name=\"g2-ro-.bin\" crc=\"1faef63a\" length=\"1024\" />\n    <part name=\"h1-ro-.bin\" crc=\"b365389d\" length=\"1024\" />\n    <part name=\"h2-ro-.bin\" crc=\"a163e800\" length=\"1024\" />\n    <part name=\"i1-ro-p.bin\" crc=\"756b5582\" length=\"1024\" />\n    <part repeat=\"9216\">00</part>\n    <part name=\"ss3.ic2\" crc=\"95c2c1ee\" length=\"1024\" />\n    <part repeat=\"1024\">00</part>\n    <part name=\"f5-i-.bin\" crc=\"c5914ec1\" length=\"32\" />\n    <part repeat=\"992\">00</part>\n  </rom>\n  ",
+      "size": 19464,
+      "sha256": "0b20475267b6f9e5d2c0f9c8e366fd1ac6f3e8e2da85cb26319c76adaf6e4fa4",
+      "header": "01fc0000",
+      "payload_md5": "5ea627502c0f54325603ae9f2b1c36bf",
+      "native_size": 19456
+    },
+    {
+      "title": "SF-HiSplitter",
+      "output": "highsplt.rom",
+      "archives": [
+        "highsplt.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"highsplt.zip\">\n    <part name=\"f1-ha-.bin\" crc=\"b8887351\" length=\"1024\" />\n    <part name=\"f2-ha-.bin\" crc=\"cda933a7\" length=\"1024\" />\n    <part name=\"g1-ha-.bin\" crc=\"de17578a\" length=\"1024\" />\n    <part name=\"g2-ha-.bin\" crc=\"f1a90948\" length=\"1024\" />\n    <part name=\"hs.h1\" crc=\"eefb4273\" length=\"1024\" />\n    <part name=\"h2-ha-.bin\" crc=\"e91703e8\" length=\"1024\" />\n    <part name=\"hs.i1\" crc=\"41e18df9\" length=\"1024\" />\n    <part name=\"i2-ha-.bin\" crc=\"eff9f82d\" length=\"1024\" />\n    <part repeat=\"8192\">00</part>\n    <part name=\"ss4.bin\" crc=\"939e01d4\" length=\"1024\" />\n    <part repeat=\"1024\">00</part>\n    <part name=\"f5-i-.bin\" crc=\"c5914ec1\" length=\"32\" />\n    <part repeat=\"992\">00</part>\n  </rom>\n  ",
+      "size": 19464,
+      "sha256": "5055de327a51f65b83ad7ea5f01be97b408cbf3ddd8de3af3516c3f694d1e228",
+      "header": "04f00000",
+      "payload_md5": "65dc73c1de5c0097a7cd593987e7ddeb",
+      "native_size": 19456
+    },
+    {
+      "title": "Space Launcher",
+      "output": "spacelnc.rom",
+      "archives": [
+        "spacelnc.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"spacelnc.zip\">\n    <part name=\"sl.f1\" crc=\"6ad59e40\" length=\"1024\" />\n    <part name=\"sl.f2\" crc=\"2de568e2\" length=\"1024\" />\n    <part name=\"sl.g1\" crc=\"06d0ab36\" length=\"1024\" />\n    <part name=\"sl.g2\" crc=\"73ac4fe6\" length=\"1024\" />\n    <part name=\"sl.h1\" crc=\"7f42a94b\" length=\"1024\" />\n    <part name=\"sl.h2\" crc=\"04b7a5f9\" length=\"1024\" />\n    <part name=\"sl.i1\" crc=\"d30007a3\" length=\"1024\" />\n    <part name=\"sl.i2\" crc=\"640ffd2f\" length=\"1024\" />\n    <part repeat=\"8192\">00</part>\n    <part name=\"sl.snd\" crc=\"8e1ff929\" length=\"1024\" />\n    <part repeat=\"1024\">00</part>\n    <part name=\"sf.prm\" crc=\"c5914ec1\" length=\"32\" />\n    <part repeat=\"992\">00</part>\n  </rom>\n  ",
+      "size": 19464,
+      "sha256": "36202cbcfafe17db00b78dcde9a0f6b4b39c35b760f98f2d5e25892000bcae56",
+      "header": "07f00000",
+      "payload_md5": "eed3b106b5019561e6385d22607d0112",
+      "native_size": 19456
+    },
+    {
+      "title": "HeliFire",
+      "output": "helifire.rom",
+      "archives": [
+        "helifire.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"helifire.zip\">\n    <part name=\"tub_f1_b\" crc=\"032f89ca\" length=\"1024\" />\n    <part name=\"tub_f2_b\" crc=\"2774e70f\" length=\"1024\" />\n    <part name=\"tub_g1_b\" crc=\"b5ad6e8a\" length=\"1024\" />\n    <part name=\"tub_g2_b\" crc=\"5e015bf4\" length=\"1024\" />\n    <part name=\"tub_h1_b\" crc=\"23bb4e5a\" length=\"1024\" />\n    <part name=\"tub_h2_b\" crc=\"358227c6\" length=\"1024\" />\n    <part name=\"tub_i1_b\" crc=\"0c679f44\" length=\"1024\" />\n    <part name=\"tub_i2_b\" crc=\"d8b7a398\" length=\"1024\" />\n    <part name=\"tub_j1_b\" crc=\"98ef24db\" length=\"1024\" />\n    <part name=\"tub_j2_b\" crc=\"5e2b5877\" length=\"1024\" />\n    <part repeat=\"6144\">00</part>\n    <part name=\"tub-e_ic5-a\" crc=\"9d77a31f\" length=\"1024\" />\n    <part repeat=\"1024\">00</part>\n    <part repeat=\"1024\">00</part>\n  </rom>\n  ",
+      "size": 19464,
+      "sha256": "2a5a0e5bb0aab8c16b97a2358619f7270593f780ee3e247e6d833f2f2c011b32",
+      "header": "0a008000",
+      "payload_md5": "bd5971d4ff237dd227c14761d7e3b63a",
+      "native_size": 19456
+    },
+    {
+      "title": "Bandido",
+      "output": "Bandido.rom",
+      "archives": [
+        "bandido.zip",
+        "sheriff.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"sheriff.zip\">\n    <part name=\"bandido/sh-a.f1\" crc=\"aec94829\" />\n    <part name=\"sh.f2\" crc=\"da67721a\" />\n    <part name=\"sh.g1\" crc=\"3fb7888e\" />\n    <part name=\"sh.g2\" crc=\"585fcfee\" />\n    <part name=\"bandido/sh-a.h1\" crc=\"5cb63677\" />\n    <part name=\"sh.h2\" crc=\"79e69a6a\" />\n    <part name=\"sh.i1\" crc=\"dda7d1e8\" />\n    <part name=\"sh.i2\" crc=\"5c5f3f86\" />\n    <part name=\"sh.j1\" crc=\"0aa8b79a\" />\n    <part crc=\"a10b848a\" name=\"bandido/sh-a.j2\" /><part repeat=\"6144\">00</part>\n    <part name=\"sh.snd\" crc=\"75731745\" />\n    <part name=\"82s137.3l\" crc=\"820f8cdd\" />\n  <part repeat=\"1024\">00</part></rom>",
+      "size": 19464,
+      "sha256": "5d9d78fc1419ce0865b33973446d08075ca24dd076b376191ec67eb1999ed771",
+      "header": "00fc0000",
+      "payload_md5": "474a00b7f0e9a256b426533d5db10d00",
+      "native_size": 19456
+    }
+  ]
+}

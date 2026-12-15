@@ -1,0 +1,77 @@
+/* SPDX-FileCopyrightText: 2026 Jose Tejada Gomez
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ * Date: 1-5-2022 */
+
+module jtkick_scr1(
+    input         rst,
+    input         clk,
+    input         clk_cpu,
+    input         pxl_cen,
+    input         flip,
+
+    // VRAM
+    output [11:0] scan_addr,
+    input  [ 7:0] scan_dout,
+
+
+    input  [ 8:0] h,
+    input  [ 8:0] v,
+    input         hs,
+    input  [ 8:0] scrpos,
+    output [17:2] rom_addr,
+    input  [31:0] rom_data, // 32/4 = 8 pixels
+    output        rom_cs,
+    input         rom_ok,
+    input  [ 7:0] debug_bus,
+    output [ 7:0] pxl
+);
+
+reg  [ 8:0] hsum;
+reg  [31:0] pxl_data;
+reg  [ 3:0] pal;
+
+// Scan
+wire [ 9:0] hraw;
+reg  [ 7:0] pre_code, code, attr;
+
+assign rom_cs   = ~hs; // do not read while HS can occur
+assign rom_addr = { 1'b0, attr[3:0], code, v[2:0] };
+assign pxl = { pal, flip ?
+    {pxl_data[31], pxl_data[23], pxl_data[15], pxl_data[7] } :
+    {pxl_data[24], pxl_data[16], pxl_data[ 8], pxl_data[0] } };
+assign scan_addr = { v[7:3], hsum[8:3], hsum[0] };
+assign hraw = {1'b0,h} + 10'd7; // JTFRAME 8-pixel fetch pipeline: MAME raw X + 7 prefetch
+
+always @(posedge clk, posedge rst) begin
+    if( rst ) begin
+        hsum     <= 0;
+    end else if(pxl_cen) begin
+        hsum     <= { hraw[8], hraw[7:0] };
+        case( hsum[2:0] )
+            0: pre_code <= scan_dout;
+            1: if(rom_ok) begin // do not change the rom_addr while rom_ok is low
+                code <= pre_code;
+                attr <= scan_dout;
+            end
+        endcase
+    end
+end
+
+always @(posedge clk) if(pxl_cen) begin
+    case( hsum[2:0] )   // 8 pixel delay
+        7: begin
+            pxl_data <= {
+                rom_data[15:12], rom_data[31:28],
+                rom_data[11: 8], rom_data[27:24],
+                rom_data[ 7: 4], rom_data[23:20],
+                rom_data[ 3: 0], rom_data[19:16]
+            };
+            pal <= attr[7:4];
+        end
+        default: begin
+            pxl_data <= flip ? pxl_data << 1 : pxl_data >> 1;
+        end
+    endcase
+end
+
+endmodule

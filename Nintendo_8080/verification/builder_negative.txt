@@ -1,0 +1,1 @@
+ERROR: No matching MAME ZIP found. Looking only for: sheriff.zip

@@ -1,0 +1,2 @@
+Asuka Shoot 'em Up Collection 1.0.3
+Four owner-tested arcade games: Asuka & Asuka, Earth Joker, Galmedes and bonus Maze of Flott. Five selectable ROM sets including Japanese Asuka & Asuka. Shared P011 FPGA bitstream. Happy Gaming!

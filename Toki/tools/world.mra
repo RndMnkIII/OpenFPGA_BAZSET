@@ -1,0 +1,24 @@
+<misterromdescription><rom index="0" zip="toki.zip" type="merged" md5="none">
+  <interleave output="16">
+   <part name="6e.m10" crc="94015d91" map="01" />
+   <part name="4e.k10" crc="531bd3ef" map="10" />
+  </interleave>
+  <interleave output="16">
+   <part name="5.m12" crc="d6a82808" map="01" />
+   <part name="3.k12" crc="a01a5b10" map="10" />
+  </interleave>
+  <part name="9.m1" crc="ae7a6b8b" />
+  <part repeat="0x10000">00</part>
+  <part name="toki_bk1.cd8" crc="fdaa5f4b" />
+  <part name="toki_bk2.ef8" crc="d86ac664" />
+  <part name="toki_obj1.c20" crc="a27a80ba" />
+  <part name="toki_obj2.c22" crc="fa687718" />
+  <part name="1.c5" crc="8aa964a2" />
+  <part name="2.c3" crc="86e87e48" />
+  <part name="8.m3" crc="6c87c4c5" />
+  <part repeat="0xe000">FF</part>
+  <part name="7.m7" crc="a67969c4" />
+  <part name="prom26.b6" crc="ea6312c6" />
+  <part name="prom27.j3" crc="e616ae85" />
+ </rom>
+</misterromdescription>

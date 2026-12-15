@@ -1,0 +1,9 @@
+Universal Do! Castle Family 1.0.0 (B01 / P005) - BAZSET
+Copy Cores, Assets, Platforms and Presets to the root of your Pocket SD card.
+Run the included standalone Windows ROM Builder with your own compatible MAME ZIPs. Select a game and the SD root.
+Output: Assets/docastlefamily/common/<game>.rom (295944 bytes).
+Open openFPGA > Arcade Multi > Universal Do! Castle Hardware.
+Core Settings > Arcade Game lets you choose a new title; a clean FPGA reload is expected.
+R toggles Pause (remappable). Start starts, Select inserts coin. Soccer: D-pad left stick, A/B/X/Y right stick.
+No game ROMs included. Owner reported P005 working; internal timing passed, external I/O timing not constrained.
+Happy Gaming!

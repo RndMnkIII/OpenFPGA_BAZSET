@@ -1,0 +1,1 @@
+Asuka & Asuka hardware implementation: BAZSET; original arcade game Taito. fx68k, ika87ad, jt2610, jt51 and jt5205 retain their upstream license notices; see source. APF framework copyright Analogue Enterprises Limited, see source headers and https://www.analogue.link/pocket-eula. No proprietary arcade game ROMs included.

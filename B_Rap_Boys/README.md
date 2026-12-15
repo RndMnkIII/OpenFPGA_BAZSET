@@ -1,30 +1,54 @@
+<a name="cabinet"></a>
+
 <div align="center">
 
-<img src="../docs/assets/bazset-logo-transparent.png" alt="BAZSET" width="220">
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/"><img src="../docs/assets/bazset-logo-transparent.png" width="68" alt="BAZSET" align="middle"></a> &nbsp; <strong><a href="https://bazset.github.io/OpenFPGA_BAZSET/">OpenFPGA COLLECTION</a></strong>
 
-<h3>OpenFPGA COLLECTION</h3>
-
-<img src="https://images.launchbox-app.com/b4bf3398-7fdc-4495-a755-4aecca20a8f5.jpg" alt="B.Rap Boys reference artwork" width="520">
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/#b_rap_boys"><img src="../docs/assets/readme/brapboys.jpg" alt="B.Rap Boys arcade marquee" width="800"></a>
 
 # B.Rap Boys
 
 **KANEKO • 1992 • ANALOGUE POCKET**
 
-![CORE](https://img.shields.io/badge/CORE-M15%20(0.1.0--m15)-8b5cf6?style=for-the-badge)
-![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge)
-![STATUS](https://img.shields.io/badge/STATUS-Full%20release-2ea44f?style=for-the-badge)
+![CORE](https://img.shields.io/badge/CORE-M15%20(0.1.0--m15)-8b5cf6?style=for-the-badge) ![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-Full%20release-2ea44f?style=for-the-badge)
+
+M15 is a full public release. Timing closure and full hardware qualification remain unconfirmed.
 
 [![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_Core-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/B_Rap_Boys/BRapBoys_Pocket.zip)
 
+[![How to install](https://img.shields.io/badge/START_HERE-ROM_Builder_Tutorial-f5bc2b?style=for-the-badge)](../docs/ROM_BUILDER_GUIDE.md)
+
 [Game post on Patreon](https://www.patreon.com/bazset/posts/b-rap-boys-1992-177829797) • [Follow BAZSET](https://www.patreon.com/c/bazset) • [X / Twitter](https://x.com/bazset_) • [All BAZSET Cores](../)
+
+[Controls](#play-controls) &nbsp; · &nbsp; [Setup](#pocket-setup) &nbsp; · &nbsp; [Playing tips](#play-tips) &nbsp; · &nbsp; [Hardware](#arcade-board) &nbsp; · &nbsp; [Gallery](#arcade-gallery)
 
 </div>
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#b_rap_boys) · [Compatibility](../docs/COMPATIBILITY.md) · [Setup](../docs/ROM_BUILDER_GUIDE.md)
+
+**Released · M15 (0.1.0-m15) · Horizontal**
+
+Three-player mapping documented; external controllers not independently verified.
+
+**One-credit challenge**
+
+Play the opening fight with each hero. Which one lets you land a hit and get back out of trouble fastest?
+
 ## 🕹️ Welcome to B.Rap Boys!
 
 Turn up the volume and hit the streets. Kaneko's hip-hop-flavoured beat ’em up lets the crew fight their way through urban mayhem on wheels, with rap music and sampled voices.
+
+| Pocket guide | Beat ’em up · M15 (0.1.0-m15) |
+| :--- | :--- |
+| Original display | Horizontal |
+| Multiplayer | Three-player mapping documented. External controllers not independently verified |
+| ROM input | `brapboys.zip` (World) |
+
+[Compatibility dashboard](../docs/COMPATIBILITY.md) · [What’s new](../docs/WHATS_NEW.md) · [Report a core issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
 ## 🎬 BAZSET gameplay & release post
 
@@ -32,16 +56,29 @@ Turn up the volume and hit the streets. Kaneko's hip-hop-flavoured beat ’em up
 
 View the original BAZSET post for gameplay footage and release information. Patreon may require sign-in to view the media.
 
+<a name="arcade-gallery"></a>
+
 ## 📸 Screenshots & arcade history
+
+<details>
+<summary>View the original arcade artwork</summary>
+
+<p align="center">
+<img src="../docs/assets/references/b_rap_boys/b-rap-boys-reference-artwork-33d4760d.webp" alt="B.Rap Boys reference artwork" width="520">
+</p>
+
+</details>
 
 <table>
 <tr>
-<td align="center" width="50%"><img src="https://hyperspin-fe.com/siteuploads/downloads/screenshots/monthly_06_2015/e2b2c8bfa464ea56838ac1e5f8f0b60f-brapboys.png" alt="Title screen" width="320"><br><b>Title screen</b></td>
-<td align="center" width="50%"><img src="https://rh-handhelds-content.nyc3.cdn.digitaloceanspaces.com/2025/07/brapboys-2.png" alt="Street action" width="320"><br><b>Street action</b></td>
+<td align="center" width="50%"><img src="../docs/assets/references/b_rap_boys/title-screen-766aae04.webp" alt="Title screen" width="320"><br><b>Title screen</b></td>
+<td align="center" width="50%"><img src="../docs/assets/references/b_rap_boys/street-action-72d0845e.webp" alt="Street action" width="320"><br><b>Street action</b></td>
 </tr>
 </table>
 
 *Historical game and artwork references, not captures from the BAZSET Pocket core. Image sources: LaunchBox marquee imagery, HyperSpin and RH Handhelds screenshot references. Game imagery belongs to its respective rights holders.*
+
+<a name="guide-history"></a>
 
 ## 💡 Did you know?
 
@@ -51,6 +88,32 @@ View the original BAZSET post for gameplay footage and release information. Patr
 - **The DJ Boy connection:** Arcade History lists B.Rap Boys as the follow-up to DJ Boy (1989).
 
 *Game history sources: [Arcade History](https://www.arcade-history.com/game/161/).*
+
+<a name="play-tips"></a>
+
+<a name="guide-tips"></a>
+
+## 🏆 Playing tips
+
+Use both attack and jump as you move through crowds. Select the correct World ROM set and matching M15 builder.
+
+[Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+
+<a name="arcade-board"></a>
+
+<a name="guide-board"></a>
+
+## 🛠️ Inside the arcade hardware
+
+<table><tr><td align="center" width="50%"><img src="../docs/assets/references/b_rap_boys/b-rap-boys-original-arcade-circuit-board-a7b5ed88.webp" alt="B.Rap Boys original arcade circuit board" width="320"><br><b>Original circuit board</b></td><td align="center" width="50%"><img src="../docs/assets/references/b_rap_boys/b-rap-boys-arcade-cabinet-4a104bf7.webp" alt="B.Rap Boys arcade cabinet" width="200"><br><b>Original arcade cabinet</b></td></tr></table>
+
+*Historical imagery: [LaunchBox Games Database](https://gamesdb.launchbox-app.com/games/details/35031).*
+
+- **Main processor:** Motorola 68000
+- **Sound hardware:** Dual OKI6295
+- **Original display:** Horizontal.
+
+[Arcade History](https://www.arcade-history.com/game/161/) — historical arcade and hardware references. Original arcade features are not a claim of Pocket feature qualification.
 
 ## 📋 Game information
 
@@ -66,9 +129,13 @@ View the original BAZSET post for gameplay footage and release information. Patr
 | Core snapshot | M15 (0.1.0-m15) |
 | Status | Full public release |
 
+<a name="guide-source"></a>
+
 ## ⚙️ Developer information & release notes
 
 Kaneko, 1992 | Analogue Pocket | M15 (0.1.0-m15) full public release
+
+<a name="pocket-setup"></a>
 
 ### Download
 
@@ -89,7 +156,13 @@ cache reuse and manual fallback. The portable conversion was verified on Windows
 testing remains outstanding. The exact ZIP passed openFPGA Library validator 0.7.0 (exit 0).
 The M15 bitstream is unchanged from the private test. The original M15 qualification record reported static timing slack of -1.204 ns and incomplete full gameplay/hardware qualification. BAZSET has since designated M15 a full public release; this does not assert new static timing closure or change the recorded test results.
 
+<a name="play-controls"></a>
+
+<a name="guide-buttons"></a>
+
 ### Controls
+
+<img src="../docs/assets/controls-b_rap_boys.svg" alt="Illustrated B.Rap Boys control guide" width="850">
 
 | Pocket / controller | Action |
 | --- | --- |
@@ -109,10 +182,15 @@ Service Mode and Switch Test.
 
 ## Follow BAZSET
 
-Keep up with the latest arcade FPGA cores, beta releases, development news and community discussions.
+[Watch BAZSET Sundays on Patreon](https://www.patreon.com/collection/2550315?view=expanded) · My FPGA video roundup
 
-[![Patreon](https://img.shields.io/badge/FOLLOW-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset)
-[![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
+<a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
+
+Follow my arcade builds on [Patreon](https://www.patreon.com/c/bazset) for Quips and previews, catch new releases on [X](https://x.com/bazset_), or join me in [Slop Goblins](https://discord.gg/epjZXhukK) to talk arcade hardware.
+
+[![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK) [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
+
+[Explore the arcade](https://bazset.github.io/OpenFPGA_BAZSET/) · [All cores](../) · [Back to the top](#cabinet)
 
 **Happy Gaming!**
 

@@ -1,0 +1,9 @@
+BAZSET Bonk's Adventure (Kaneko, 1994) - Pocket B01 / 1.0.0
+Extract Cores, Platforms and Assets to the Pocket SD root.
+Run BAZSET_BonksAdventure_ROM_Builder.exe with your own bonkadv.zip (World).
+Copy the output Assets/bonkadv/common/bonkadv.rom to the Pocket SD card.
+Launch Bonk's Adventure in openFPGA.
+D-pad: Move; A: Head Butt; B: Jump; L: Pause; Start: Start; Select: Coin.
+No original game ROM files are included; save/high score persistence is not supported.
+Owner-tested P001 FPGA bytes unchanged; standard grayscale branding applied.
+Happy Gaming!

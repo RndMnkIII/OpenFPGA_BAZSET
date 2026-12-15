@@ -1,0 +1,7 @@
+source_snapshot/** -text
+metadata/** -text
+tools/** -text
+*.zip -text
+*.exe -text
+*.bin -text
+*.png -text

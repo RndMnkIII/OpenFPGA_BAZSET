@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "zip_sha256": "94cbb3e225ed6033ea95024c36dad1ce19de8df1f0395808e94fc1f36771a69d",
+  "bitstream_sha256": "e3497eb4d2edfde688ea448f6435eba4c4d266394e17f1f47f2a6c459fcfc55e",
+  "rom_builder_sha256": "052e6d6dc707b4fbf8960f3dab2d3c58d9e7a5d97f99e1ad8210fcef37372561",
+  "roms_included": false,
+  "rotation": 270,
+  "owner_tested": true,
+  "source": "Turtle_Ship/source (same FPGA image)",
+  "artwork": "https://gamesdb.launchbox-app.com/games/images/29059-dyger",
+  "zip_bytes": 957195,
+  "artwork_update": {
+    "previous_zip_sha256": "65fda9f5b93fd90b03583d98f315799fccd169ade68017517c29623650fa995f",
+    "platform_image": "Platforms/_images/dyger.bin",
+    "platform_image_sha256": "7e8eb6f4e0305269b7376c11eed259ed8e5d3aab8280b855b016c05ca2660d2d",
+    "source_image_sha256": "add300c1c41fd78655d3bb0e0c439292f7f7240fb01dc99cc47427de6901b14b",
+    "width": 521,
+    "height": 165,
+    "format": "rot90,inverted little-endian 16-bit grayscale",
+    "non_art_payloads_byte_identical": true,
+    "quartus_invoked": false
+  }
+}

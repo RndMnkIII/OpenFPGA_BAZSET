@@ -1,0 +1,5 @@
+BAZSET Gals Panic II -- P029 EXPERIMENTAL
+Known issues: completion percentage sometimes wrong; backgrounds sometimes fail to load. Strict FPGA timing not closed; crashes possible.
+Extract Cores, Platforms and Assets to the SD root. Run the included ROM builder with your own MAME ZIPs. Leave direct SD installation unchecked; build to a normal folder and copy resulting .rom files into Assets/gp2_bazset/common/.
+Back up the SD card. No game ROMs included. Full notes: https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Gals_Panic_II
+Happy Gaming!

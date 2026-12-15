@@ -43,3 +43,6 @@
 !Toki/**/microrom.mem
 !Toki/**/nanorom.mem
 !Toki/**/bazset_stereo_font.hex
+
+# Gorf B02 mathematical filter coefficients (not ROM data)
+!Gorf/source/P016_SC01_TIMING/generated_filter_coeffs_756000/reduced_*_bundle.hex

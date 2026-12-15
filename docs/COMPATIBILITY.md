@@ -1,0 +1,169 @@
+<div align="center">
+<img src="assets/bazset-logo-transparent.png" alt="BAZSET" width="180">
+
+# Core compatibility dashboard
+
+**Your guide to BAZSET's Analogue Pocket arcade cores**
+
+[🎮 Arcade Collection](https://bazset.github.io/OpenFPGA_BAZSET/) · [GitHub catalogue](../README.md) · [ROM Builder guide](ROM_BUILDER_GUIDE.md) · [What's new](WHATS_NEW.md)
+
+**33 released · 8 development / experimental · 41 total**
+
+</div>
+
+---
+
+## At a glance
+
+Each [game guide](../README.md) lists the build, original display and testing limits alongside a challenge or a detail to watch for. The two projects awaiting permission have no public download.
+
+This dashboard tracks **public packages**, not private test builds. Released cores are listed first, A–Z, followed by projects still in development or offered as experimental previews.
+
+- 🟢 **Released** — a public installable package is available.
+- 🟠 **Development / experimental** — not a fully qualified public release; see the individual notes.
+
+[Released cores](#released-cores) · [Development projects](#development-and-experimental) · [ROM Builder and controls](#rom-builder-and-controls)
+
+## Released cores
+
+<!-- catalogue:status:released -->
+| Core | Status | Published version | Original display | Multiplayer notes | Download |
+| --- | --- | --- | --- | --- | --- |
+| [Asuka Shoot 'em Up Collection](../Asuka_and_Asuka/) | 🟢 Released | 1.0.3 (P011) | Vertical | Four owner-tested game families, five selectable sets; multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Asuka_and_Asuka/Asuka_Pocket.zip) |
+| [B.Rap Boys](../B_Rap_Boys/) | 🟢 Released | M15 (0.1.0-m15) | Horizontal | Three-player mapping documented; external controllers not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/B_Rap_Boys/BRapBoys_Pocket.zip) |
+| [Blood Warrior](../Blood_Warrior/) | 🟢 Released | R16 (0.1.1) | Horizontal | Multiplayer not independently verified on Pocket | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Blood_Warrior/BloodWarrior_Pocket.zip) |
+| [Bonk's Adventure](../Bonks_Adventure/) | Released | 1.0.0 (B01/P001) | Horizontal | Owner-tested; multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Bonks_Adventure/BonksAdventure_Pocket.zip) |
+| [Bonze Adventure](../Bonze_Adventure/) | 🟢 Released | 1.0.1 (P011) | Horizontal | Owner-tested; multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Bonze_Adventure/BonzeAdventure_Pocket.zip) |
+| [Chack'n Pop](../Chack_n_Pop/) | 🟢 Released | B01 | Horizontal | Multiplayer not independently verified on Pocket | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Chack_n_Pop/ChacknPop_Pocket.zip) |
+| [Diamond Run](../Diamond_Run/) | Released | 1.0.0 (P001) | Horizontal | Owner-tested; timing passed; Dock and alternate-player operation not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Diamond_Run/Diamond_Run_Pocket.zip) |
+| [Dooyong Arcade](../Dooyong_Arcade/) | Released | 1.0.0 (P004) | Horizontal and vertical | Owner-tested; formal timing failed (-10.791 ns); Dock/multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Dooyong_Arcade/Dooyong_Arcade_Pocket.zip) |
+| [Dyger](../Dyger/) | Released | 1.0.0 | Vertical (ROT270) | Owner-tested; substituted PROMs | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Dyger/Dyger_Pocket.zip) |
+| [Galaxian Hardware](../Galaxian_Hardware/) | Released | 1.0.1 (P117, branding only) | Vertical | Owner-tested; 23/23 exact-ROM simulated startup; Dock not separately verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Galaxian_Hardware/Galaxian_Hardware_Pocket.zip) |
+| [Gorf](../Gorf/) | Released | 1.1.0 (B02) | Vertical | Owner-tested with speech; multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gorf/Gorf_Pocket.zip) |
+| [Great 1000 Miles Rally 2](../Great_1000_Miles_Rally_2/) | Released | 1.0.1 (B01/P001) | Horizontal | Owner-tested; Dock/multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Great_1000_Miles_Rally_2/Great1000MilesRally2_Pocket.zip) |
+| [Irem M62](../Irem_M62/) | Released | 1.0.2 (P014) | Horizontal and vertical | Owner-tested; multiplayer and Dock not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Irem_M62/IremM62_Pocket.zip) |
+| [Krull](../Krull/) | Released | 1.0.0 (P020) | Vertical | Owner-tested; Dock and multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Krull/Krull_Pocket.zip) |
+| [Meikyū Jima](../Meikyu_Jima/) | Released | 1.0.0 (B01/P004) | Horizontal | Owner-tested P004; timing passed; Dock/alternate-player operation not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Meikyu_Jima/MeikyuJima_Pocket.zip) |
+| [Mr. Do!](../Mr_Do/) | Released | 1.0.0 (P014) | Vertical | Owner-tested; formal timing closure outstanding; Dock/multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mr_Do/MrDo_Pocket.zip) |
+| [Mug Smashers](../Mug_Smashers/) | 🟢 Released | 1.0.0 (P012) | Horizontal | Owner-tested; multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mug_Smashers/MugSmashers_Pocket.zip) |
+| [Mysterious Stones](../Mysterious_Stones/) | Released | 1.0.0 (P001) | Portrait | Owner-tested; multiplayer and Dock not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mysterious_Stones/MysteriousStones_Pocket.zip) |
+| [Nintendo 8080 Arcade Collection](../Nintendo_8080/) | Released | 1.0.1 (P008) | Vertical | Owner-tested; Dock and multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Nintendo_8080/Nintendo8080_Pocket.zip) |
+| [Pack 'n Bang Bang](../Pack_n_Bang_Bang/) | 🟢 Released | B02 (1.0.1) | Vertical (original ROT90) | Original arcade supports 2; Pocket not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Pack_n_Bang_Bang/PackNBangBang_Pocket.zip) |
+| [Sega System 1 / 2](../Sega_System_1_2/) | Released | 1.0.1 (P001) | Varies by title | Owner smoke test passed; full catalogue and multiplayer unverified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_1_2/SegaSystem12_Pocket.zip) |
+| [Sega System E Arcade Multi](../Sega_System_E/) | Released | 1.0.1 (P003) | Horizontal and vertical | Owner-tested; multiplayer and Dock not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_E/Sega_System_E_Pocket.zip) |
+| [Seicross Arcade Multi](../Seicross/) | Released | 1.0.2 (P001) | Horizontal and vertical | Five selectable sets including Sector Zone and Radical Radial (Japan); owner-tested; multiplayer and Dock not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seicross/Seicross_Pocket.zip) |
+| [Solomon's Key](../Solomons_Key/) | Released | 1.0.0 (P002) | Horizontal | Owner-tested; timing unqualified; multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Solomons_Key/SolomonsKey_Pocket.zip) |
+| [Sunsoft Arcade Collection](../Sunsoft_Arcade_Collection/) | Released | 1.0.1 (P004) | Horizontal 240 x 224 | Owner-tested; seven titles; Pettan Pyuu HLE provisional; Dock/multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sunsoft_Arcade_Collection/SunsoftArcadeCollection_Pocket.zip) |
+| [Taito F2 Arcade Collection](../Taito_F2/) | Released | 1.0.1 (P101) | Horizontal and vertical | Owner-tested P101; timing and fitted sprite audit passed; Dock/multiplayer not separately verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip) |
+| [Taito L System](../Taito_L_System/) | Released | 1.0.0 (P005) | Horizontal and vertical | Owner-tested; formal timing closure outstanding; Dock/multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_L_System/Taito_L_System_Pocket.zip) |
+| [The Berlin Wall](../The_Berlin_Wall/) | 🟢 Released | 1.0.0 (B01/P013) | Horizontal | Owner-tested; multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/The_Berlin_Wall/BerlinWall_Pocket.zip) |
+| [Toki](../Toki/) | 🟢 Released | P024 (0.24.4) | Horizontal | Owner-tested baseline; multiplayer not qualified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Toki/Toki_Pocket.zip) |
+| [Turtle Ship](../Turtle_Ship/) | 🟢 Released | B01 | Horizontal | Multiplayer not independently verified on Pocket | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Turtle_Ship/TurtleShip_Pocket.zip) |
+| [Universal Do! Castle Family](../Mr_Do_Castle_Family/) | Released | 1.0.0 (B01/P005) | Per-title portrait/landscape | Owner-tested; multiplayer and Dock not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mr_Do_Castle_Family/DoCastleFamily_Pocket.zip) |
+| [UPL Arcade Collection](../UPL_Arcade_Collection/) | Released | 1.0.0 (P010) | Horizontal and vertical | Owner-tested; 16-set ROM loading and simulation passed; timing passed; Dock not separately verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/UPL_Arcade_Collection/UPL_Arcade_Collection_Pocket.zip) |
+| [Wizard of Wor](../Wizard_of_Wor/) | Released | 1.0.0 (P017) | Horizontal | Owner-tested; timing passed; Dock and multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Wizard_of_Wor/WizardOfWor_Pocket.zip) |
+
+## Development and experimental
+
+<!-- catalogue:status:development -->
+| Core | Status | Published version | Original display | Multiplayer notes | Download |
+| --- | --- | --- | --- | --- | --- |
+| [Capcom CPS III](../CPS3/) | 🟠 Experimental | P066 historical preview | Horizontal | Title-specific; unverified | [Historical ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/CPS3/CPS3_Pocket.zip) |
+| [Chase H.Q.](../Chase_HQ/) | In development | No release | Horizontal | Boot and hardware not qualified | None |
+| [Dragon Gun](../Dragon_Gun/) | 🟠 In development | No release | Not verified | Not verified on Pocket | None |
+| [Gals Panic II](../Gals_Panic_II/) | 🟠 In development — P029 experimental preview; known percentage/background issues; timing not closed | P029 (0.29.0-experimental) | Vertical | Not fully qualified | [Experimental ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip) |
+| [Kyugo Arcade Collection](../Kyugo_Arcade_Collection/) | Awaiting permission | No release (P001 tested privately) | Mixed | Owner-tested; Dock/multiplayer not independently verified | None |
+| [Qix](../Qix/) | Awaiting permission | No release (P015 tested privately) | Vertical | Owner-tested; Dock/multiplayer not independently verified | None |
+| [Seta 68K Arcade Collection](../Seta_68K/) | 🟠 In development | No release (P035 engineering fit; timing not closed) | Mixed horizontal/vertical targets | Startup simulations only; Pocket/Dock and multiplayer not verified | None |
+| [Space Gun](../Space_Gun/) | 🟠 In development | No release | Not verified | Not verified on Pocket | None |
+
+> **Released** means a public installable package, not a promise that every feature or configuration is fully qualified. B.Rap Boys M15 retains the documented timing qualification caveat; CPS III P066 is a historical, non-timing-closed experimental preview. Original arcade orientation and multiplayer do not automatically imply equivalent Pocket options.
+
+## ROM Builder and controls
+
+**Menu artwork** · The December 12 artwork update for Irem M62, Mr. Do!, Nintendo 8080, Sega System E, Sunsoft and Taito L preserves all six tested bitstreams. The compatibility notes above still apply. [Update the picture without rebuilding your ROMs](ROM_BUILDER_GUIDE.md#pocket-menu-artwork).
+
+All public packages omit game ROMs. Use the included builder where provided and supply your own compatible ROM archives. See the [illustrated ROM Builder guide](ROM_BUILDER_GUIDE.md).
+
+### Released — ROM requirements
+
+<!-- catalogue:rom:released -->
+| Core | Input archive | Control reference | ROM Builder |
+| --- | --- | --- | --- |
+| [Asuka Shoot 'em Up Collection](../Asuka_and_Asuka/) |asuka.zip, earthjkr.zip, galmedes.zip, asukaj.zip, mofflott.zip | [Guide](../Asuka_and_Asuka/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
+| [B.Rap Boys](../B_Rap_Boys/) | `brapboys.zip (World)` | [Guide](../B_Rap_Boys/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
+| [Blood Warrior](../Blood_Warrior/) | `bloodwar.zip`, `oedfight.zip` (parent `bloodwar.zip` if needed) | [Guide](../Blood_Warrior/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
+| [Bonk's Adventure](../Bonks_Adventure/) | `bonkadv.zip` (World) | [Guide](../Bonks_Adventure/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
+| [Bonze Adventure](../Bonze_Adventure/) |`bonzeadv.zip` and `cchip.zip`, jigkmgri.zip | [Guide](../Bonze_Adventure/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
+| [Chack'n Pop](../Chack_n_Pop/) | `chaknpop.zip` | [Guide](../Chack_n_Pop/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
+| [Diamond Run](../Diamond_Run/) | `diamrun.zip` | [Guide](../Diamond_Run/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
+| [Dooyong Arcade](../Dooyong_Arcade/) | 25 MAME 0.289 variants, see game guide | [Guide](../Dooyong_Arcade/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
+| [Dyger](../Dyger/) | dyger.zip, turtship.zip | [Guide](../Dyger/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
+| [Galaxian Hardware](../Galaxian_Hardware/) | 23 selectable sets (21 named titles); [exact set list](../Galaxian_Hardware/#games) | [Controls](../Galaxian_Hardware/#play-controls) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
+| [Gorf](../Gorf/) | `gorf.zip` (World, 8 chips) and `votrsc01.zip` (sc01.bin) | [Guide](../Gorf/README.md) | Included Windows GUI; Python fallback; [setup](ROM_BUILDER_GUIDE.md) |
+| [Great 1000 Miles Rally 2](../Great_1000_Miles_Rally_2/) |gtmr2.zip (gtmr2a merged), gtmr2u.zip | [Guide](../Great_1000_Miles_Rally_2/README.md) | Included native Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
+| [Irem M62](../Irem_M62/) |ldrun.zip, ldrun2.zip, ldrun3.zip, ldrun4.zip, kungfum.zip, horizon.zip, battroad.zip, kidniki.zip, spelunkr.zip, spelunk2.zip, youjyudn.zip, spartanx.zip, spelunkrj.zip, ldrun3jc.zip, yanchamr.zip | [Guide](../Irem_M62/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
+| [Krull](../Krull/) | krull.zip | [Guide](../Krull/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
+| [Meikyū Jima](../Meikyu_Jima/) | kikcubic.zip (Japan) | [Guide](../Meikyu_Jima/#play-controls) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
+| [Mr. Do!](../Mr_Do/) | mrdo.zip | [Guide](../Mr_Do/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
+| [Mug Smashers](../Mug_Smashers/) | `mugsmash.zip` | [Guide](../Mug_Smashers/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
+| [Mysterious Stones](../Mysterious_Stones/) | mystston.zip / myststono.zip / myststonoi.zip | [Guide](../Mysterious_Stones/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
+| [Nintendo 8080 Arcade Collection](../Nintendo_8080/) |sheriff.zip, spacefev.zip, highsplt.zip, spacelnc.zip, helifire.zip, bandido.zip | [Guide](../Nintendo_8080/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
+| [Pack 'n Bang Bang](../Pack_n_Bang_Bang/) | `packbang.zip` | [Guide](../Pack_n_Bang_Bang/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
+| [Sega System 1 / 2](../Sega_System_1_2/) | [59 game/version profiles](../Sega_System_1_2/#game-and-mame-rom-catalogue) | [Game guide](../Sega_System_1_2/) | Native batch builder and ROM preflight included |
+| [Sega System E Arcade Multi](../Sega_System_E/) |fantzn2.zip, hangonjr.zip, megrescu.zip, opaopa.zip, ridleofp.zip, slapshtr.zip, tetrisse.zip, transfrm.zip, astrofl.zip | [Guide](../Sega_System_E/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
+| [Seicross Arcade Multi](../Seicross/) |seicross.zip, friskyt.zip, radrad.zip, sectrzon.zip, radradj.zip | [Guide](../Seicross/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
+| [Solomon's Key](../Solomons_Key/) | solomon.zip (arcade) | [Guide](../Solomons_Key/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
+| [Sunsoft Arcade Collection](../Sunsoft_Arcade_Collection/) | ikki.zip, markham.zip, strnskil.zip, banbam.zip, farmer.zip, guiness.zip, pettanp.zip | [Guide](../Sunsoft_Arcade_Collection/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
+| [Taito F2 Arcade Collection](../Taito_F2/) |26 primary MAME archives, cameltryj.zip, dinorexj.zip, dondokodj.zip, driftoutj.zip, euroch92j.zip, finalbj.zip, htherou.zip, runark.zip, gunfrontj.zip, mizubaku.zip, megablstj.zip, metalbj.zip, pulirulaj.zip, majest12j.zip, ninjakj.zip, thundfoxj.zip | [Game and ROM catalogue](../Taito_F2/#game-and-mame-rom-catalogue) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
+| [Taito L System](../Taito_L_System/) | 35 MAME 0.289 variants, see game guide | [Guide](../Taito_L_System/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
+| [The Berlin Wall](../The_Berlin_Wall/) | `berlwall.zip` (World) | [Guide](../The_Berlin_Wall/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
+| [Toki](../Toki/) | `toki.zip` / `juju.zip` (parent if needed) | [Guide](../Toki/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
+| [Turtle Ship](../Turtle_Ship/) | `turtship.zip`, `turtshipj.zip`, `turtshipk.zip`, `turtshipkn.zip`, `turtshipko.zip` (parent `turtship.zip` if needed) | [Guide](../Turtle_Ship/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
+| [Universal Do! Castle Family](../Mr_Do_Castle_Family/) | Nine MAME sets | [Guide](../Mr_Do_Castle_Family/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
+| [UPL Arcade Collection](../UPL_Arcade_Collection/) | 16 MAME 0.289 sets; see [game guide](../UPL_Arcade_Collection/README.md) | [Guide](../UPL_Arcade_Collection/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
+| [Wizard of Wor](../Wizard_of_Wor/) | `wow.zip` and `votrsc01.zip` | [Guide](../Wizard_of_Wor/README.md) | Included native Windows builder; [setup](ROM_BUILDER_GUIDE.md) |
+
+### Development and experimental — ROM requirements
+
+<!-- catalogue:rom:development -->
+| Core | Input archive | Control reference | ROM Builder |
+| --- | --- | --- | --- |
+| [Capcom CPS III](../CPS3/) | `Package-specific` | [Guide](../CPS3/README.md) | Historical package-specific builder |
+| [Chase H.Q.](../Chase_HQ/) | `chasehq.zip` (World; planned) | [Development page](../Chase_HQ/README.md) | Not released |
+| [Dragon Gun](../Dragon_Gun/) | Not finalized | [Development page](../Dragon_Gun/README.md) | Not released |
+| [Gals Panic II](../Gals_Panic_II/) | Parent / regional MAME archives | [Guide](../Gals_Panic_II/) | Included; manual copy to Assets/gp2_bazset/common/ |
+| [Kyugo Arcade Collection](../Kyugo_Arcade_Collection/) | airwolf.zip, flashgal.zip, gyrodine.zip, legend.zip, repulse.zip, srdmissn.zip | [Status](../Kyugo_Arcade_Collection/README.md) | Not released |
+| [Qix](../Qix/) | qix.zip | [Status](../Qix/README.md) | Not released |
+| [Seta 68K Arcade Collection](../Seta_68K/) | 27 candidate primary MAME archives; [full target list](../Seta_68K/#planned-game-targets) | [Development controls](../Seta_68K/#play-controls) | Private Windows GUI: 27/27 ROM conversions verified; no public builder |
+| [Space Gun](../Space_Gun/) | Not finalized | [Development page](../Space_Gun/README.md) | Not released |
+
+High-score saving, link play, save states, filters and controller compatibility are **not assumed**. Check the individual game notes for confirmed features.
+
+---
+
+[Browse the Arcade Collection](https://bazset.github.io/OpenFPGA_BAZSET/) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+
+**Happy Gaming!**
+
+
+## December 13, 2026 - curated ROM compatibility update
+
+No new FPGA compilation. Every listed new ROM and existing builder entry has passed the Windows conversion hash check. Regional variants are intentionally limited to avoid menu clutter. Rally 1 excluded because it already has an independent Library core.
+
+- **Asuka and Asuka 1.0.2**: Asuka & Asuka (Japan).
+- **Bonze Adventure 1.0.1**: Jigoku Meguri (Japan).
+- **Great 1000 Miles Rally 2 1.0.1**: Great 1000 Miles Rally 2 (USA).
+- **Irem M62 1.0.1**: Spartan X (Japan), Spelunker (Japan), Lode Runner III (Japan).
+- **Nintendo 8080 1.0.1**: Bandido.
+- **Sega System E 1.0.1**: Astro Flash (Japan).
+- **Seicross 1.0.2**: Radical Radial (Japan).
+- **Taito F2 1.0.1**: Cameltry (Japan), Dino Rex (Japan), Don Doko Don (Japan), Drift Out (Japan), Euro Champ '92 (Japan), Final Blow (Japan), Hat Trick Hero (USA), Runark (Japan), Gun & Frontier (Japan), Mizubaku Daibouken (Japan), Mega Blast (Japan), Metal Black (Japan), PuLiRuLa (Japan), Majestic Twelve (Japan), The Ninja Kids (Japan), Thunder Fox (Japan).
+
+- Sega System 1 / 2: 1.0.1 (P001), Ninja Princess (Japan) and Seishun Scandal (Japan); 59 game definitions verified.
+
+- Blood Warrior 0.1.1: Oedo Fight (Japan) (oedfight.zip), verified native Windows ROM Builder; unchanged bitstream.
+
+- Irem M62 1.0.2: Kaiketsu Yanchamaru (Japan) (yanchamr.zip), verified native Windows ROM Builder; unchanged bitstream.
+
+- **Asuka Shoot 'em Up Collection 1.0.3**: adds Maze of Flott (Japan) as a bonus game; five verified ROM sets, unchanged P011 bitstream, core identity and approved marquee.

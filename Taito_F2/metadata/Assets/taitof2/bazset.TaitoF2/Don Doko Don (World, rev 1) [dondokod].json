@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "roms/dondokod.rom",
+        "md5": "8602f159c50c292f7ec574078eaece38"
+      }
+    ],
+    "memory_writes": []
+  }
+}

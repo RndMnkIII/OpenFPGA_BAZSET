@@ -1,0 +1,2 @@
+# Building Sunsoft Arcade Collection
+Use Quartus Prime 17.0.2 and the project in source/apf_build. Run source/build_pocket.ps1 for sequential map, fit, STA and compressed assembly. The tested P004 bitstream is unchanged in the 1.0.0 package. Run source/build_rom_builder.ps1 to compile the Windows GUI builder. See RELEASE_SHA256.json for artifact hashes and verification results. Original ROM archives are not included.

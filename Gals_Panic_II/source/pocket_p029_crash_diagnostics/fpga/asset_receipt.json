@@ -1,0 +1,113 @@
+{
+  "assets": {
+    "rtl/GP2_B23_SELECTED/gp2_m2359_zero_init_65536.mif": {
+      "sha256": "2ed64919e7119d9ef27033d6f0fdc4b7041204943f7ab78df12c9f900363e8ed",
+      "source": "C:\\Users\\bazba\\Desktop\\MisterCores\\BAZSET\\Kaneko 16\\GP2_Pocket_P001\\baseline_b06\\rtl\\GP2_B23_SELECTED\\gp2_m2359_zero_init_65536.mif"
+    },
+    "rtl/galpani2/gp2_m2384_packed_image_words.mem": {
+      "sha256": "c7a9b7842b58994ee79798c6ee3b874c30bb4e49929814c0daf02dee1ba4c5e8",
+      "source": "C:\\Users\\bazba\\Desktop\\MisterCores\\BAZSET\\Kaneko 16\\GP2_Pocket_P001\\baseline_b06\\rtl\\galpani2\\gp2_m2384_packed_image_words.mem"
+    },
+    "rtl/protection/bloodwar_desc_count.hex": {
+      "sha256": "f28e4ebaed6bafa4b1588fbd817852b12a5b2b36d70568c3faf4615874430621",
+      "source": "C:\\Users\\bazba\\Documents\\ChatGPT\\MISTER CORES\\GP2_M933_TRANSITION_CAPTURE\\GP2_M2801_B06_BACKGROUND_TEST_SOURCE\\rtl\\protection\\bloodwar_desc_count.hex"
+    },
+    "rtl/protection/bloodwar_desc_start.hex": {
+      "sha256": "19782df5d9fef47583acb4967115b8c8e14e1db38dbac605760436160adb80fb",
+      "source": "C:\\Users\\bazba\\Documents\\ChatGPT\\MISTER CORES\\GP2_M933_TRANSITION_CAPTURE\\GP2_M2801_B06_BACKGROUND_TEST_SOURCE\\rtl\\protection\\bloodwar_desc_start.hex"
+    },
+    "rtl/protection/bloodwar_toybox_key.hex": {
+      "sha256": "bdf32967545a3c538ba106a401f27f359c23a65d4ebf87272ddc7cbb84db95d4",
+      "source": "C:\\Users\\bazba\\Documents\\ChatGPT\\MISTER CORES\\GP2_M933_TRANSITION_CAPTURE\\GP2_M2801_B06_BACKGROUND_TEST_SOURCE\\rtl\\protection\\bloodwar_toybox_key.hex"
+    },
+    "rtl/protection/bonk_eeprom_default.hex": {
+      "sha256": "a77d468ad67516b1f2cba9f90779c471f3312f1c1a01ab2ae7db3c0899d7e237",
+      "source": "C:\\Users\\bazba\\Documents\\ChatGPT\\MISTER CORES\\GP2_M933_TRANSITION_CAPTURE\\GP2_M2801_B06_BACKGROUND_TEST_SOURCE\\rtl\\protection\\bonk_eeprom_default.hex"
+    },
+    "rtl/protection/bonk_mcu_4_30_bytes.hex": {
+      "sha256": "20012c174f57cfb0f012d6a25e0e18be118833fb000f1d82f67319b7d280dd4e",
+      "source": "C:\\Users\\bazba\\Documents\\ChatGPT\\MISTER CORES\\GP2_M933_TRANSITION_CAPTURE\\GP2_M2801_B06_BACKGROUND_TEST_SOURCE\\rtl\\protection\\bonk_mcu_4_30_bytes.hex"
+    },
+    "rtl/protection/bonk_mcu_4_31_bytes.hex": {
+      "sha256": "9fcf9af84d09397c920682c35f764614752f577249348fbdcf40eb5aa7091433",
+      "source": "C:\\Users\\bazba\\Documents\\ChatGPT\\MISTER CORES\\GP2_M933_TRANSITION_CAPTURE\\GP2_M2801_B06_BACKGROUND_TEST_SOURCE\\rtl\\protection\\bonk_mcu_4_31_bytes.hex"
+    },
+    "rtl/protection/bonk_mcu_4_32_bytes.hex": {
+      "sha256": "5f337bfae87b55c8dfa46e1545862d4aa68a1033c2c1a9356ac34a8a3ad44872",
+      "source": "C:\\Users\\bazba\\Documents\\ChatGPT\\MISTER CORES\\GP2_M933_TRANSITION_CAPTURE\\GP2_M2801_B06_BACKGROUND_TEST_SOURCE\\rtl\\protection\\bonk_mcu_4_32_bytes.hex"
+    },
+    "rtl/protection/bonk_mcu_4_33_bytes.hex": {
+      "sha256": "3063e73195b6b02aef750b744662814cd2fc730df860545fc9e6eb4cd5edbe31",
+      "source": "C:\\Users\\bazba\\Documents\\ChatGPT\\MISTER CORES\\GP2_M933_TRANSITION_CAPTURE\\GP2_M2801_B06_BACKGROUND_TEST_SOURCE\\rtl\\protection\\bonk_mcu_4_33_bytes.hex"
+    },
+    "rtl/protection/bonk_mcu_4_34_bytes.hex": {
+      "sha256": "794d88683f7bcaf666af7bea404b4636500dd41ac85455e01628b2844f9f921f",
+      "source": "C:\\Users\\bazba\\Documents\\ChatGPT\\MISTER CORES\\GP2_M933_TRANSITION_CAPTURE\\GP2_M2801_B06_BACKGROUND_TEST_SOURCE\\rtl\\protection\\bonk_mcu_4_34_bytes.hex"
+    },
+    "rtl/protection/bonk_toybox_desc_count.hex": {
+      "sha256": "ccf2d20804550379d3e45ae0736c9e0fd24d40a1cb180a16f1443dcbf39c79e9",
+      "source": "C:\\Users\\bazba\\Documents\\ChatGPT\\MISTER CORES\\GP2_M933_TRANSITION_CAPTURE\\GP2_M2801_B06_BACKGROUND_TEST_SOURCE\\rtl\\protection\\bonk_toybox_desc_count.hex"
+    },
+    "rtl/protection/bonk_toybox_desc_start.hex": {
+      "sha256": "d3930f59f93c969974a31d7f27e1d38c9e62961f2483af6f04a6bb0f4697f51a",
+      "source": "C:\\Users\\bazba\\Documents\\ChatGPT\\MISTER CORES\\GP2_M933_TRANSITION_CAPTURE\\GP2_M2801_B06_BACKGROUND_TEST_SOURCE\\rtl\\protection\\bonk_toybox_desc_start.hex"
+    },
+    "rtl/protection/calc3_mame_keys_sparse.hex": {
+      "sha256": "49ece4ef20883900dd00b9bd693a3d4fb1dd26ef4c2e5ebe4c2e707f4a8f6efa",
+      "source": "C:\\Users\\bazba\\Desktop\\MisterCores\\BAZSET\\Kaneko 16\\GP2_Pocket_P001\\baseline_b06\\rtl\\protection\\calc3_mame_keys_sparse.hex"
+    },
+    "rtl/protection/family_alt_toybox_key.hex": {
+      "sha256": "88f37913f3a06ceae4bf8b70f7983b45fc5c5bf257338fd7c475e4699dfbb597",
+      "source": "C:\\Users\\bazba\\Documents\\ChatGPT\\MISTER CORES\\GP2_M933_TRANSITION_CAPTURE\\GP2_M2801_B06_BACKGROUND_TEST_SOURCE\\rtl\\protection\\family_alt_toybox_key.hex"
+    },
+    "rtl/protection/family_bonkadv_desc_count.hex": {
+      "sha256": "59182c9218ac0d76814b73c401ad1d70de9b576097ca6329076788385f321f8d",
+      "source": "C:\\Users\\bazba\\Documents\\ChatGPT\\MISTER CORES\\GP2_M933_TRANSITION_CAPTURE\\GP2_M2801_B06_BACKGROUND_TEST_SOURCE\\rtl\\protection\\family_bonkadv_desc_count.hex"
+    },
+    "rtl/protection/family_bonkadv_desc_start.hex": {
+      "sha256": "a9768c41a9ba2fdd5c79bf915747463fd29a1b8c88055c68fa4c5d3c451105ac",
+      "source": "C:\\Users\\bazba\\Documents\\ChatGPT\\MISTER CORES\\GP2_M933_TRANSITION_CAPTURE\\GP2_M2801_B06_BACKGROUND_TEST_SOURCE\\rtl\\protection\\family_bonkadv_desc_start.hex"
+    },
+    "rtl/protection/family_gtmr2a_desc_count.hex": {
+      "sha256": "24bf1ff4a88b6ce4db66df75d5143695178b8b9c50b4a097447d5c70cfaa6378",
+      "source": "C:\\Users\\bazba\\Documents\\ChatGPT\\MISTER CORES\\GP2_M933_TRANSITION_CAPTURE\\GP2_M2801_B06_BACKGROUND_TEST_SOURCE\\rtl\\protection\\family_gtmr2a_desc_count.hex"
+    },
+    "rtl/protection/family_gtmr2a_desc_start.hex": {
+      "sha256": "db15cdd65e969e7ac1995b571ac94bd1ee439426653856dab27b21ebf195e5c2",
+      "source": "C:\\Users\\bazba\\Documents\\ChatGPT\\MISTER CORES\\GP2_M933_TRANSITION_CAPTURE\\GP2_M2801_B06_BACKGROUND_TEST_SOURCE\\rtl\\protection\\family_gtmr2a_desc_start.hex"
+    },
+    "rtl/protection/family_gtmr_desc_count.hex": {
+      "sha256": "24bf1ff4a88b6ce4db66df75d5143695178b8b9c50b4a097447d5c70cfaa6378",
+      "source": "C:\\Users\\bazba\\Documents\\ChatGPT\\MISTER CORES\\GP2_M933_TRANSITION_CAPTURE\\GP2_M2801_B06_BACKGROUND_TEST_SOURCE\\rtl\\protection\\family_gtmr_desc_count.hex"
+    },
+    "rtl/protection/family_gtmr_desc_start.hex": {
+      "sha256": "db15cdd65e969e7ac1995b571ac94bd1ee439426653856dab27b21ebf195e5c2",
+      "source": "C:\\Users\\bazba\\Documents\\ChatGPT\\MISTER CORES\\GP2_M933_TRANSITION_CAPTURE\\GP2_M2801_B06_BACKGROUND_TEST_SOURCE\\rtl\\protection\\family_gtmr_desc_start.hex"
+    },
+    "rtl/protection/family_gtmre_desc_count.hex": {
+      "sha256": "24bf1ff4a88b6ce4db66df75d5143695178b8b9c50b4a097447d5c70cfaa6378",
+      "source": "C:\\Users\\bazba\\Documents\\ChatGPT\\MISTER CORES\\GP2_M933_TRANSITION_CAPTURE\\GP2_M2801_B06_BACKGROUND_TEST_SOURCE\\rtl\\protection\\family_gtmre_desc_count.hex"
+    },
+    "rtl/protection/family_gtmre_desc_start.hex": {
+      "sha256": "db15cdd65e969e7ac1995b571ac94bd1ee439426653856dab27b21ebf195e5c2",
+      "source": "C:\\Users\\bazba\\Documents\\ChatGPT\\MISTER CORES\\GP2_M933_TRANSITION_CAPTURE\\GP2_M2801_B06_BACKGROUND_TEST_SOURCE\\rtl\\protection\\family_gtmre_desc_start.hex"
+    },
+    "rtl/protection/family_gtmrusa_desc_count.hex": {
+      "sha256": "24bf1ff4a88b6ce4db66df75d5143695178b8b9c50b4a097447d5c70cfaa6378",
+      "source": "C:\\Users\\bazba\\Documents\\ChatGPT\\MISTER CORES\\GP2_M933_TRANSITION_CAPTURE\\GP2_M2801_B06_BACKGROUND_TEST_SOURCE\\rtl\\protection\\family_gtmrusa_desc_count.hex"
+    },
+    "rtl/protection/family_gtmrusa_desc_start.hex": {
+      "sha256": "db15cdd65e969e7ac1995b571ac94bd1ee439426653856dab27b21ebf195e5c2",
+      "source": "C:\\Users\\bazba\\Documents\\ChatGPT\\MISTER CORES\\GP2_M933_TRANSITION_CAPTURE\\GP2_M2801_B06_BACKGROUND_TEST_SOURCE\\rtl\\protection\\family_gtmrusa_desc_start.hex"
+    },
+    "rtl/vendor/fx68k/microrom.mem": {
+      "sha256": "9d13082be0cf4b04bff887e6da23de84f9f2ee4321f3a2576b4f9540615dece6",
+      "source": "C:\\Users\\bazba\\Documents\\ChatGPT\\MISTER CORES\\GP2_M933_TRANSITION_CAPTURE\\GP2_M2801_B06_BACKGROUND_TEST_SOURCE\\rtl\\vendor\\fx68k\\microrom.mem"
+    },
+    "rtl/vendor/fx68k/nanorom.mem": {
+      "sha256": "b3998009fb10605e8468cddf22fdd799a9792ba86f449de2e30615cfcefbeece",
+      "source": "C:\\Users\\bazba\\Documents\\ChatGPT\\MISTER CORES\\GP2_M933_TRANSITION_CAPTURE\\GP2_M2801_B06_BACKGROUND_TEST_SOURCE\\rtl\\vendor\\fx68k\\nanorom.mem"
+    }
+  },
+  "missing": []
+}

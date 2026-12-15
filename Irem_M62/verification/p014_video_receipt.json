@@ -1,0 +1,72 @@
+{
+  "passed": 11,
+  "modes": [
+    {
+      "mode": 0,
+      "width": 384,
+      "height": 256,
+      "slot": 1
+    },
+    {
+      "mode": 1,
+      "width": 384,
+      "height": 256,
+      "slot": 1
+    },
+    {
+      "mode": 2,
+      "width": 384,
+      "height": 256,
+      "slot": 1
+    },
+    {
+      "mode": 3,
+      "width": 384,
+      "height": 256,
+      "slot": 1
+    },
+    {
+      "mode": 4,
+      "width": 256,
+      "height": 256,
+      "slot": 0
+    },
+    {
+      "mode": 5,
+      "width": 256,
+      "height": 256,
+      "slot": 0
+    },
+    {
+      "mode": 6,
+      "width": 256,
+      "height": 256,
+      "slot": 2
+    },
+    {
+      "mode": 7,
+      "width": 384,
+      "height": 256,
+      "slot": 1
+    },
+    {
+      "mode": 9,
+      "width": 384,
+      "height": 256,
+      "slot": 1
+    },
+    {
+      "mode": 10,
+      "width": 384,
+      "height": 256,
+      "slot": 1
+    },
+    {
+      "mode": 11,
+      "width": 256,
+      "height": 256,
+      "slot": 3
+    }
+  ],
+  "scope": "actual extracted APF glue, full synthetic raster and metadata match MAME"
+}

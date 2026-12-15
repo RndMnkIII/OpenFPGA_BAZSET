@@ -1,0 +1,2 @@
+# Asuka Shoot 'em Up Collection 1.0.1 ROM Builder
+The Windows GUI supports Asuka & Asuka (World), Earth Joker and Galmedes from your own MAME 0.289 asuka.zip, earthjkr.zip and galmedes.zip. Select the desired game and source archive/folder, choose the SD root or staging folder, and click Build. Output is 2,359,296 bytes in Assets/asuka/common/{asuka,earthjkr,galmedes}.rom. Per-chip CRC, exact output size and SHA-256 are checked; conflicting files are not overwritten. All three conversions and GUI startup were revalidated on December 13, 2026. No ROMs included.

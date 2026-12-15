@@ -1,0 +1,111 @@
+{
+  "name": "Report a Pocket core bug",
+  "description": "Report a reproducible problem with a BAZSET Pocket core.",
+  "title": "[Bug] ",
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "Please check the [ROM Builder guide](https://github.com/bazset/OpenFPGA_BAZSET/blob/main/docs/ROM_BUILDER_GUIDE.md) first. Never attach ROMs, credentials or private information."
+      }
+    },
+    {
+      "type": "dropdown",
+      "id": "core",
+      "attributes": {
+        "label": "Core",
+        "description": "Choose the core.",
+        "options": [
+          "Chack'n Pop",
+          "Turtle Ship",
+          "Pack 'n Bang Bang",
+          "B.Rap Boys",
+          "Blood Warrior",
+          "Toki",
+          "Capcom CPS III",
+          "Other"
+        ]
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "input",
+      "id": "version",
+      "attributes": {
+        "label": "Core version",
+        "description": "Example: R16, M15 or B02"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "input",
+      "id": "firmware",
+      "attributes": {
+        "label": "Pocket firmware",
+        "description": "Exact firmware version"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "input",
+      "id": "variant",
+      "attributes": {
+        "label": "ROM set / game variant",
+        "description": "Filename or region only, never upload a ROM"
+      },
+      "validations": {
+        "required": false
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "steps",
+      "attributes": {
+        "label": "Steps to reproduce",
+        "description": "Describe the smallest sequence that triggers the issue."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "expected",
+      "attributes": {
+        "label": "Expected behaviour",
+        "description": "What should happen?"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "actual",
+      "attributes": {
+        "label": "Actual behaviour",
+        "description": "Describe what happened and include exact error messages."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "evidence",
+      "attributes": {
+        "label": "Screenshots / video / logs",
+        "description": "Attach non-sensitive evidence if available."
+      },
+      "validations": {
+        "required": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Krull 1.0.0 (P020) - BAZSET
+Owner-tested working public preview.
+Copy Cores, Platforms and Assets to Pocket SD root. Run the included Windows GUI ROM builder with your own krull.zip and select the SD root. Output: Assets/krull/common/krull.rom (139264 bytes).
+Open openFPGA > Arcade > Krull. D-pad moves; A shoots right, B down, X up, Y left; Select coin, Start start. Pause via Pocket menu. Dock support not qualified.
+No game ROMs included. Happy Gaming!

@@ -1,0 +1,1 @@
+ERROR: Wrong ZIP name. Use: fantzn2.zip

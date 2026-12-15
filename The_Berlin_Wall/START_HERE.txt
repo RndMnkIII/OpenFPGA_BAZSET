@@ -1,0 +1,13 @@
+THE BERLIN WALL - BAZSET Analogue Pocket B01 (v1.0.0)
+Owner-tested P013 FPGA bitstream. ROM-free release.
+
+1. Extract this ZIP and copy Cores, Platforms and Assets to the root of the Pocket SD card.
+2. On Windows run BAZSET_BerlinWall_Pocket_ROM_Builder.exe. Select your own authentic berlwall.zip and the SD/staging root. The builder verifies all chips and writes Assets/berlwall/common/berlwall.rom (6,422,528 bytes).
+3. Launch The Berlin Wall from openFPGA. D-pad: move; A: Dig; B: Fill; X: Mystery; Start: Start; Select: Coin; R: Pause.
+4. The tested FPGA includes an unobtrusive crash recorder. If a fault occurs, exit normally (do not power off/reset), then look for BAZSET_BW_CRASH.txt on the SD card in Saves. Stop & Save in Core Settings can manually capture a report. Copy it before relaunching. Diagnostics are not an on-screen overlay.
+
+Original arcade game: Kaneko, 1991. Game ROMs not included.
+ROM Builder guide: https://github.com/bazset/OpenFPGA_BAZSET/blob/main/docs/ROM_BUILDER_GUIDE.md
+Patreon: https://www.patreon.com/bazset
+X: https://x.com/bazset_
+Happy Gaming!

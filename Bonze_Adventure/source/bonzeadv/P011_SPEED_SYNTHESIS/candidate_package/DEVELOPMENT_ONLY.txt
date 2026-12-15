@@ -1,0 +1,1 @@
+P006 source-only isolated candidate. Grouped validity exact directed renderer tests PASS; full APF fit, hardware, gameplay unverified. Do not install.

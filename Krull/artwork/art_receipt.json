@@ -1,0 +1,14 @@
+{
+  "source": "https://gamesdb.launchbox-app.com/games/images/11880-krull",
+  "source_image": "https://images.launchbox-app.com/51ed6e1e-100b-4c19-b286-3e9830853472.png",
+  "source_sha256": "3e509b0ef5150d77710d13781f141e470693430a28831e670a5fa9b9b1646327",
+  "png_sha256": "d9df6376bb31b413411777ecafbaa1dd6acfed02ab9f972d1adab35a9b6c4c5b",
+  "bin_sha256": "769dee4fafb1f154c0b5a879585e46d3d2daf1dc1407f13b6b5c2659097372f8",
+  "format": "521x165 centered authentic title logo on black; grayscale; LE inverted rotated CCW",
+  "roundtrip": "PASS",
+  "color_source": "https://images.launchbox-app.com/754ec8bc-18bb-4be0-9c5f-1e6df83104eb.jpg",
+  "marquee_source": "https://images.launchbox-app.com/754ec8bc-18bb-4be0-9c5f-1e6df83104eb.jpg",
+  "flyer_source": "https://images.launchbox-app.com/3e5d9fb2-5fd2-41d0-a8a7-a3f4bb94dc5f.jpg",
+  "title_source": "https://images.launchbox-app.com/d428a84b-acc2-4fe4-a9d4-9c64932ac0d0.png",
+  "gameplay_source": "https://images.launchbox-app.com/f69a4606-dd78-4868-95d4-70d7caaf362b.png"
+}

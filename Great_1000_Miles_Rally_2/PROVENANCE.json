@@ -1,0 +1,9 @@
+{
+  "reference": "https://github.com/mamedev/mame/blob/mame0289/src/mame/kaneko/kaneko_toybox.cpp",
+  "reference_sha256": "0dcd7c83d11f501262c47d2ab8da5145125506d245ccd2c3ed245d096d481614",
+  "key_tables_match": true,
+  "descriptor_tables": "64 16-bit offset or length entries each, metadata only",
+  "cpu_microcode_and_eeprom_match_prior_licensed_bonk": true,
+  "source_inputs": 97,
+  "rom_payloads": false
+}

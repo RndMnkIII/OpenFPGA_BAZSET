@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "roms/qjinsei.rom",
+        "md5": "3c4c61c482ba6a40a93902cc9ddb0f36"
+      }
+    ],
+    "memory_writes": []
+  }
+}

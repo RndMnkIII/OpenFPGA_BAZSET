@@ -1,0 +1,20 @@
+{
+  "data": {
+    "magic": "APF_VER_1",
+    "data_slots": [
+      {
+        "name": "Asuka & Asuka ROM image",
+        "id": 0,
+        "required": true,
+        "parameters": 8,
+        "extensions": [
+          "rom"
+        ],
+        "size_exact": 2359296,
+        "size_maximum": 2359296,
+        "address": "0x00000000",
+        "nonvolatile": false
+      }
+    ]
+  }
+}

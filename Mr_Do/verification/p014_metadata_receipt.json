@@ -1,0 +1,21 @@
+{
+  "status": "PASS_NON_INSTALLABLE_METADATA",
+  "slot_bytes": 57751,
+  "video_width": 272,
+  "video_height": 208,
+  "rotation_candidate": 270,
+  "metadata_file_sha256": {
+    "Cores/bazset.MrDo/audio.json": "5d3d74f35364df9be2096196a8e9ebf89c9d7685adffc0f33e48812dc17e2cf1",
+    "Cores/bazset.MrDo/core.json": "f44ffbff63039d88e6f0ddbf20fb5482f5702ba543360363e779fd865c3099d4",
+    "Cores/bazset.MrDo/data.json": "9aa97064c3f01e60cb953c947421eca0f5692b8644f9648c6d2310cbb40d6c86",
+    "Cores/bazset.MrDo/icon.bin": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+    "Cores/bazset.MrDo/info.txt": "118433d21ff375b47047aae3fc9a234a9409ebe036ee479384623401b6f88e76",
+    "Cores/bazset.MrDo/input.json": "bbf2cfd5e6afbed3dd1062fb3b2c2512f7ebeab718b32bcd49eb2b753a348d34",
+    "Cores/bazset.MrDo/interact.json": "580c68b0509f23f6c9c4f8fdab56d3ae8331383e0470bd0e4b9ecf05ad126436",
+    "Cores/bazset.MrDo/variants.json": "74f6e88ddfe0a4eeaf8846627625e35528cf90dc4887dbe82abb77bab48bed04",
+    "Cores/bazset.MrDo/video.json": "ef05c952a6b0916e4e7b2b8e888da5a56de5d8dac446641231de57755a39c1f7",
+    "NOT_INSTALLABLE.txt": "0db96ed92bc03660c6f19e8ac0ca0315e7f5e7dc49d6197b361a8264476feb93",
+    "Platforms/mrdo.json": "f7cec63495663635228d04ffee337a967ae68c4e574a14decd92180560e88dcb"
+  },
+  "no_bitstream_or_rom": true
+}

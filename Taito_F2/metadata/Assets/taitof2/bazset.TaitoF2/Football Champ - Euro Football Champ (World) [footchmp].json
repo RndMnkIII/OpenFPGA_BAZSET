@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "roms/footchmp.rom",
+        "md5": "564fea4a597c7bac30ce7e871909e757"
+      }
+    ],
+    "memory_writes": []
+  }
+}

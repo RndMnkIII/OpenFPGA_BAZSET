@@ -1,0 +1,2 @@
+openfpga-validator 0.7.0 check Dooyong_Arcade_Pocket.zip
+Exit code 0

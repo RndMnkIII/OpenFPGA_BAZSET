@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "roms/cameltry.rom",
+        "md5": "602331e1e860ffd8824745c1a4cfa153"
+      }
+    ],
+    "memory_writes": []
+  }
+}

@@ -1,0 +1,10 @@
+BAZSET Solomon's Key - 1.0.0 (P002)
+
+1. Extract the ZIP on Windows.
+2. Copy Cores, Platforms and Assets to the Pocket SD root.
+3. DOUBLE-CLICK BAZSET_SolomonsKey_ROM_Builder.exe (Windows 10/11 native GUI; no Python).
+4. Select your own solomon.zip, select the Pocket SD root, and press Build.
+5. Confirm Assets/solomon/common/solomon.rom (266240 bytes), then launch the core.
+
+No game ROMs included. Owner-tested working; formal timing closure outstanding.
+Happy Gaming!

@@ -1,0 +1,169 @@
+{
+  "version": "1.0.0",
+  "build": "P117",
+  "selectable_sets": 23,
+  "title_families": 21,
+  "games": [
+    {
+      "id": "astrians",
+      "title": "Astrians",
+      "archive": "galaxian.zip",
+      "preferred_archive": "astrians.zip",
+      "rotation": 90
+    },
+    {
+      "id": "azurian",
+      "title": "Azurian Attack",
+      "archive": "azurian.zip",
+      "preferred_archive": "azurian.zip",
+      "rotation": 90
+    },
+    {
+      "id": "blkhole",
+      "title": "Black Hole",
+      "archive": "blkhole.zip",
+      "preferred_archive": "blkhole.zip",
+      "rotation": 90
+    },
+    {
+      "id": "catacomb",
+      "title": "Catacomb (Experimental)",
+      "archive": "catacomb.zip",
+      "preferred_archive": "catacomb.zip",
+      "rotation": 90
+    },
+    {
+      "id": "redufo",
+      "title": "Defend The Terra Attack On The Red UFO",
+      "archive": "redufo.zip",
+      "preferred_archive": "redufo.zip",
+      "rotation": 270
+    },
+    {
+      "id": "galaxianm",
+      "title": "Galaxian (Midway)",
+      "archive": "galaxian.zip",
+      "preferred_archive": "galaxianm.zip",
+      "rotation": 90
+    },
+    {
+      "id": "galaxian",
+      "title": "Galaxian (Namco set 1)",
+      "archive": "galaxian.zip",
+      "preferred_archive": "galaxian.zip",
+      "rotation": 90
+    },
+    {
+      "id": "galaxiana",
+      "title": "Galaxian (Namco set 2)",
+      "archive": "galaxian.zip",
+      "preferred_archive": "galaxiana.zip",
+      "rotation": 90
+    },
+    {
+      "id": "luctoday",
+      "title": "Lucky Today",
+      "archive": "luctoday.zip",
+      "preferred_archive": "luctoday.zip",
+      "rotation": 270
+    },
+    {
+      "id": "moonaln",
+      "title": "Moon Alien",
+      "archive": "galaxian.zip",
+      "preferred_archive": "moonaln.zip",
+      "rotation": 90
+    },
+    {
+      "id": "moonal2",
+      "title": "Moon Alien Part 2",
+      "archive": "moonal2.zip",
+      "preferred_archive": "moonal2.zip",
+      "rotation": 90
+    },
+    {
+      "id": "mooncrst",
+      "title": "Moon Cresta",
+      "archive": "mooncrst.zip",
+      "preferred_archive": "mooncrst.zip",
+      "rotation": 90
+    },
+    {
+      "id": "moonqsr",
+      "title": "Moon Quasar",
+      "archive": "moonqsr.zip",
+      "preferred_archive": "moonqsr.zip",
+      "rotation": 90
+    },
+    {
+      "id": "orbitron",
+      "title": "Orbitron",
+      "archive": "orbitron.zip",
+      "preferred_archive": "orbitron.zip",
+      "rotation": 270
+    },
+    {
+      "id": "pisces",
+      "title": "Pisces",
+      "archive": "pisces.zip",
+      "preferred_archive": "pisces.zip",
+      "rotation": 90
+    },
+    {
+      "id": "skybase",
+      "title": "Sky Base",
+      "archive": "skybase.zip",
+      "preferred_archive": "skybase.zip",
+      "rotation": 90
+    },
+    {
+      "id": "streakng",
+      "title": "Streaking",
+      "archive": "streakng.zip",
+      "preferred_archive": "streakng.zip",
+      "rotation": 90
+    },
+    {
+      "id": "superg",
+      "title": "Super Galaxians",
+      "archive": "galaxian.zip",
+      "preferred_archive": "superg.zip",
+      "rotation": 90
+    },
+    {
+      "id": "swarm",
+      "title": "Swarm",
+      "archive": "galaxian.zip",
+      "preferred_archive": "swarm.zip",
+      "rotation": 90
+    },
+    {
+      "id": "tdpgal",
+      "title": "Triple Draw Poker",
+      "archive": "tdpgal.zip",
+      "preferred_archive": "tdpgal.zip",
+      "rotation": 90
+    },
+    {
+      "id": "uniwars",
+      "title": "UniWar S",
+      "archive": "uniwars.zip",
+      "preferred_archive": "uniwars.zip",
+      "rotation": 90
+    },
+    {
+      "id": "victoryc",
+      "title": "Victory (Comsoft)",
+      "archive": "victoryc.zip",
+      "preferred_archive": "victoryc.zip",
+      "rotation": 270
+    },
+    {
+      "id": "warofbug",
+      "title": "War Of The Bugs Or Monsterous Manouvers In A Mushroom Maze",
+      "archive": "warofbug.zip",
+      "preferred_archive": "warofbug.zip",
+      "rotation": 90
+    }
+  ]
+}

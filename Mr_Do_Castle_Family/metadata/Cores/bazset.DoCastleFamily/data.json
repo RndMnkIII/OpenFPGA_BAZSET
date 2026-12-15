@@ -1,0 +1,31 @@
+{
+  "data": {
+    "magic": "APF_VER_1",
+    "data_slots": [
+      {
+        "name": "Arcade Game",
+        "id": 0,
+        "required": true,
+        "parameters": "0x113",
+        "extensions": [
+          "json"
+        ],
+        "address": "0x00000000",
+        "nonvolatile": false
+      },
+      {
+        "name": "Arcade ROM",
+        "id": 16,
+        "required": true,
+        "parameters": "0x108",
+        "extensions": [
+          "rom"
+        ],
+        "size_exact": 295944,
+        "size_maximum": 295944,
+        "address": "0x10000000",
+        "nonvolatile": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,2 @@
+# Mug Smashers ROM Builder
+Run BAZSET_MugSmashers_Pocket_ROM_Builder.exe on Windows, select your own compatible mugsmash.zip, and select the SD root. The tool validates every input chip CRC and the final SHA-256 and refuses to replace a different existing ROM. Output: Assets/mugsmash/common/mugsmash.rom (6,062,080 bytes). No ROMs are bundled or downloaded. Rebuild using build.ps1 (.NET Framework C# compiler).

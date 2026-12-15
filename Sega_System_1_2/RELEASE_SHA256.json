@@ -1,0 +1,23 @@
+{
+  "version": "1.0.1 (P001)",
+  "zip_sha256": "4698f29b43eb567d04a8b07e050a609c9d29edfb6e6016e9683ae8b4b8359678",
+  "bitstream_sha256": "f0f45a40157ba74b7babc63ad6d7f83d3a8fd745b56b0e7c6ca82aa524bd24d5",
+  "rom_files_in_archive": 0,
+  "owner_smoke_test_pass": true,
+  "full_timing_pass": false,
+  "artwork_update": {
+    "previous_zip_sha256": "a15f676260e851a63667dd7e466b1f4364ecdf9401d0a9fe1b3725917ea8dc8a",
+    "platform_image": "Platforms/_images/segasys12.bin",
+    "platform_image_sha256": "431d7c11ea5bfd77fceb9d15858922aba793d8783e95e566f232bc768805e860",
+    "non_art_payloads_byte_identical": true,
+    "prior_hardware_and_timing_results_unchanged": true,
+    "qualification_note": "Existing validator and hardware results refer to the original release; this artwork-only update passed ZIP CRC, image round-trip and exact non-art payload comparison."
+  },
+  "zip_bytes": 712870,
+  "roms_included": false,
+  "curated_additions": [
+    "Ninja Princess (Japan)",
+    "Seishun Scandal (Japan)"
+  ],
+  "bitstream_unchanged": true
+}

@@ -1,0 +1,54 @@
+{
+  "before": "white 49152/49152 pixels; open bus FF; RST38 loop",
+  "after": "8/8 correct first instructions; Tetris I/O write observed; longer video startup still being checked",
+  "games": {
+    "fantzn2": {
+      "cart_selected": true,
+      "first_opcode": "F3",
+      "next_opcodes": "ED56",
+      "encrypted_rtl_lut": true
+    },
+    "hangonjr": {
+      "cart_selected": true,
+      "first_opcode": "F3",
+      "next_opcodes": "ED56",
+      "encrypted_rtl_lut": false
+    },
+    "megrescu": {
+      "cart_selected": true,
+      "first_opcode": "F3",
+      "next_opcodes": "ED56",
+      "encrypted_rtl_lut": false
+    },
+    "opaopa": {
+      "cart_selected": true,
+      "first_opcode": "F3",
+      "next_opcodes": "ED56",
+      "encrypted_rtl_lut": true
+    },
+    "ridleofp": {
+      "cart_selected": true,
+      "first_opcode": "F3",
+      "next_opcodes": "ED56",
+      "encrypted_rtl_lut": false
+    },
+    "slapshtr": {
+      "cart_selected": true,
+      "first_opcode": "F3",
+      "next_opcodes": "ED56",
+      "encrypted_rtl_lut": false
+    },
+    "tetrisse": {
+      "cart_selected": true,
+      "first_opcode": "F3",
+      "next_opcodes": "ED56",
+      "encrypted_rtl_lut": false
+    },
+    "transfrm": {
+      "cart_selected": true,
+      "first_opcode": "F3",
+      "next_opcodes": "ED56",
+      "encrypted_rtl_lut": false
+    }
+  }
+}

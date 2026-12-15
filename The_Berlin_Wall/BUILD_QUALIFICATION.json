@@ -1,0 +1,128 @@
+{
+  "owner_hardware_test": "Owner confirmed P013 worked on Analogue Pocket. No independent multiplayer or extended gameplay claim.",
+  "source_lock_sha256": "2b9a6624c964499cb27b3fea0185ecb00da20f222e91adb0371df5f598977ceb",
+  "simulation": {
+    "actual_gameplay_frames": 310,
+    "rom_word_checks": 11780856,
+    "sdram_bursts": 96430,
+    "original_sound_rts_fetches": 14,
+    "sprite_snapshot_overruns": 0,
+    "focused_sound_caller_returns": 800,
+    "acknowledged_read_stability_checks": 212033
+  },
+  "fit": {
+    "verdict": "PASS",
+    "source": "2b9a6624c964499cb27b3fea0185ecb00da20f222e91adb0371df5f598977ceb",
+    "values": {
+      "Logic utilization (in ALMs)": 8025,
+      "Total RAM Blocks": 298,
+      "Total DSP Blocks": 4,
+      "Total PLLs": 2,
+      "Total pins": 224
+    },
+    "report_sha256": "bb3e3ce5dcbc8cde4f2687b91a5de3f6ca4b0dfacb5652eefca6feedc0a1c574"
+  },
+  "sta": {
+    "verdict": "PASS",
+    "timing_closed": true,
+    "exception": null,
+    "source": "2b9a6624c964499cb27b3fea0185ecb00da20f222e91adb0371df5f598977ceb",
+    "minimum_reported_slack_ns": 0.035,
+    "entries": 128,
+    "physical_io_pending": true,
+    "report_sha256": "b68e77812199220dd507105349aa6ab14ffdd775802a6cc69674ef6b5a18b1b6"
+  },
+  "read_paths": {
+    "source": "2b9a6624c964499cb27b3fea0185ecb00da20f222e91adb0371df5f598977ceb",
+    "verdict": "PASS",
+    "setup": {
+      "sha256": "d5a46b5100c36bc72fcd2411d727ba2ecfd505d8e369cc12d7d3aea2560cce65",
+      "worst_slack_ns": 0.315,
+      "relationships_ns": [
+        13.964
+      ]
+    },
+    "hold": {
+      "sha256": "6289a3b92fef3863879d1834303c559e62996eb5d8eab6f8a3cc1b364fd15bc7",
+      "worst_slack_ns": 1.858,
+      "relationships_ns": [
+        3.807
+      ]
+    },
+    "physical_test_pending": true,
+    "io_bridge_setup": {
+      "sha256": "cdf7d17b6345d054b529ffe6b50f7dbac3fb6a15bac682fb5da892e058f6c664",
+      "worst_slack_ns": 3.964,
+      "relationships_ns": [
+        10.157
+      ]
+    },
+    "io_bridge_hold": {
+      "sha256": "9c94d64b23f26d773e18939def9db4baa78697b3349cd7f4408d04782bc48560",
+      "worst_slack_ns": 2.019,
+      "relationships_ns": [
+        0.0
+      ]
+    },
+    "bridge_retime_setup": {
+      "sha256": "5acf59715589042b7e6de16416f055c4c293eb116f23fe798f5165d933a27e27",
+      "worst_slack_ns": 1.748,
+      "relationships_ns": [
+        6.35
+      ]
+    },
+    "bridge_retime_hold": {
+      "sha256": "d7d8c984e35aa7eb08963222b59666c86d4e272e481527ab74fc81b7f6f8e7bf",
+      "worst_slack_ns": 4.225,
+      "relationships_ns": [
+        -3.807
+      ]
+    },
+    "crash_fast_hold": {
+      "sha256": "a5fc9d252ebf2e244248b54490933872f00701e3900a3cae942db246fad104cd",
+      "worst_slack_ns": 0.17
+    },
+    "crash_fast_setup": {
+      "sha256": "3025fd27c5db94ed2ff3e2257cef976fe41119f2a5cc9a390240fb52e514ad61",
+      "worst_slack_ns": 8.616
+    },
+    "crash_slow_hold": {
+      "sha256": "de92a60a0682559f996616856a8cb90409fe8e0d3b14bfc41d02e8cdd44bcc8a",
+      "worst_slack_ns": 0.499
+    },
+    "crash_slow_setup": {
+      "sha256": "1a98e34f3a56c79ff5a717a5e7547b4423c28ea63eef5e01d0ffa806d22ba9c7",
+      "worst_slack_ns": 3.665
+    },
+    "sram_ext_out_setup": {
+      "sha256": "74a27b3ae1c39c9cdb65556d471e12cb7ce3309d31ec5bd65b7978bed933fe75",
+      "worst_slack_ns": 1.764
+    },
+    "sram_ext_out_hold": {
+      "sha256": "1353e1847c84435a26dc104975b149a9e45eb0c6c8017d67f7e473b9db2163dc",
+      "worst_slack_ns": 6.032
+    },
+    "sram_ext_in_setup": {
+      "sha256": "bfdbff1b01d693d01f58de3a8b037ca51bba52d53145a785e61930736ecc4ee8",
+      "worst_slack_ns": 2.918
+    }
+  },
+  "cpf": {
+    "source": "2b9a6624c964499cb27b3fea0185ecb00da20f222e91adb0371df5f598977ceb",
+    "verdict": "PASS",
+    "rbf": "fpga\\output_files\\berlinwall_pocket_compressed.rbf",
+    "sha256": "b8f9ce9b34c43282021c62280bfa66c9a3d6f9fbc4216eb2a270c39f3c8a099b",
+    "size": 1909396,
+    "compressed": true,
+    "physical_test_pending": true
+  },
+  "release_metadata_only_changes": [
+    "core.json version and cartridge_adapter integer -1",
+    "START_HERE.txt and notice",
+    "GPL license text"
+  ],
+  "tested_bitstream_sha256": "be18439841570afce55ca300acf78914b6b46d905e0388b8b11687231b73cc5d",
+  "release_bitstream_sha256": "be18439841570afce55ca300acf78914b6b46d905e0388b8b11687231b73cc5d",
+  "zip_sha256": "3a935fbf1ed60d6df1a3b40df1e7028a2d8ba8f183c85b8e5f99e6e414951698",
+  "rom_free": true
+}

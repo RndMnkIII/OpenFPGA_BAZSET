@@ -1,0 +1,10 @@
+Sega System E Arcade Multi, Pocket adaptation by BAZSET. Original games and trademarks belong to their respective rights holders.
+Original FPGA implementation: Ben's Sega Master System Papilio core and SMS_MiSTer contributors, https://github.com/MiSTer-devel/SMS_MiSTer/tree/bb77fbd8deca57e384d276e0ddb0454ee0242d32.
+JT89: Jose Tejada Gomez, GPL-3.0-or-later. T80: Daniel Wallner, MikeJ, TobiFlex, Sean Riddle, Sorgelig; original terms retained in source. SMS Boot Loader 0.91: Omar Cornut (Bock), SMS Power 2001, included upstream with corresponding source; not an arcade game ROM.
+Analogue APF template and Intel generated IP retain applicable notices and terms. No blanket relicensing of third-party components.
+Corresponding source: https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Sega_System_E/source
+No affiliation implied.
+No original arcade ROMs distributed.
+
+Marquee uses the BAZSET System E illustration and the SEGA wordmark from the System 1 / 2 collection. SEGA and Opa-Opa belong to SEGA.
+Artwork source: https://github.com/bazset/OpenFPGA_BAZSET/blob/595ce33/docs/assets/arcade/segasysteme-marquee.webp

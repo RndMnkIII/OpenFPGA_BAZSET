@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "roms/Cameltry (Japan).rom",
+        "md5": "ecc852d51c81f6d89be036fb82ba00c1"
+      }
+    ],
+    "memory_writes": []
+  }
+}

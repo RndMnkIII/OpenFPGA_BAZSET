@@ -1,0 +1,23 @@
+{
+  "interact": {
+    "magic": "APF_VER_1",
+    "variables": [
+      {
+        "name": "Stop & Save",
+        "id": 1,
+        "type": "action",
+        "enabled": true,
+        "address": "0xF7000004",
+        "value": 1
+      },
+      {
+        "name": "Record Status",
+        "id": 2,
+        "type": "number_u32",
+        "enabled": false,
+        "address": "0xF7000008"
+      }
+    ],
+    "messages": []
+  }
+}

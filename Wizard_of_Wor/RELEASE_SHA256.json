@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "build": "P017",
+  "zip_sha256": "d4c252256bbc97f03f6d0a717268febc6756dda83d7f7f8946da142301b7a5f5",
+  "tested_bitstream_sha256": "eb553ce8bba3c50ce2474878ff2108cc48f7dec60811c1bef239cd6120258ba1",
+  "source_lock_sha256": "c36147ddb4f7861e24fd75f779a3f5c257155b29ee9bc0f2f8da15f2b004fcb3",
+  "rom_builder_sha256": "984e1c3e29592c4313eae54808163488ac20ef39e924712a8c25111c8ffbfeb2",
+  "rom_builder_output_sha256": "99a67b51e3f9cd4705c4d3a64120ad60f369077ebdd82b6499e9ab0dc246c3e8",
+  "rom_builder_test": "PASS exact-byte, GUI, wrong input and overwrite refusal",
+  "game_rom_included": false,
+  "minimum_slack_ns": 0.119,
+  "owner_tested": true,
+  "marquee_sha256": "d42fe1b8e9dd48f9cdfb9469eba64d084cccaf3e4a6c0a58643af2d33d248004",
+  "colour_art_sha256": "0a755043a4b4adc1137b9ae5eeeb6f367ad603044caa07d72543061ea30bd481",
+  "core_id": "bazset.Wizard of Wor",
+  "platform_id": "wizardofwor"
+}

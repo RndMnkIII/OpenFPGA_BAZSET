@@ -1,0 +1,17 @@
+{
+  "candidate": "P010",
+  "based_on": "P009; split paired sprite RAM into independent byte lanes, retaining exact logic and cache",
+  "sources": {
+    "licensed_upl_pocket_rom_ingress.sv": "544eca65bfee8fa2afbea33090c261324b77102991223a5f7c28f2a376380f3f",
+    "licensed_upl_robokid_complete.sv": "bbb372a1bbc72d852859393629cc545478dff2ec3040b3cff3155c80b5634b15",
+    "licensed_upl_robokid_rom_mux.sv": "bd3fc89efc6fffaddae0f1c78ea4e9643dd62ec56338c832b804d813e6f5ef73",
+    "licensed_upl_robokid_transport_top.sv": "2fcd16f32eae6431c859e5d913b835911dc6ffd4206fdf92054873d7b012cbef",
+    "licensed_upl_robokid_video.sv": "5188af35744f3d132d93577062a021a30ea9c12614a7e2afe182f94f9f65f2bf",
+    "licensed_upl_sprite_buffer_swap.sv": "eb036170cf54f9ed23112d8169d476186a42437bb6d29687685034ec16a08a5e",
+    "licensed_upl_sprite_engine_swap.sv": "b2df18e927898f2694712660c3b73caf1653d29c253b90852acbe40da7d383df",
+    "licensed_upl_sprite_raster.sv": "780caa9479df574e4c49c82d5cea408ee60f093493afc18b8634117cefdcdff0"
+  },
+  "changed": [
+    "licensed_upl_sprite_buffer_swap.sv"
+  ]
+}

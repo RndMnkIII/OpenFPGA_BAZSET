@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "build": "P010",
+  "owner_hardware_result": "Owner reported P010 worked on Analogue Pocket, 2026-12-13",
+  "source_files": 115,
+  "bitstream_sha256": "972a5c69cc6f441e54bbc13832f862cb152733d9d25ab7c311839fd1d4e3079b",
+  "zip_sha256": "49253d288fbdbbe8a5e94f343340abdee91c86c39cddc497337498c533b7f712",
+  "zip_bytes": 11163927,
+  "builder_sha256": "8020c2bc8392b0e2f8b1d800bcc1ff63e0fa44ef9a337c92eecb1a0becdb699a",
+  "roms_in_zip": false,
+  "selectable_sets": 16,
+  "qualification_checks_passed": 53,
+  "minimum_slack_ns": 0.086,
+  "ALMs": 15757,
+  "M10K": 303,
+  "CPU_memory_wait_baseline_pct": 23.452,
+  "CPU_memory_wait_P010_pct": 2.937,
+  "validator": "openfpga-validator@0.7.0 exit 0",
+  "builder_smoke": "16/16 ROM conversion hashes, GUI window opened",
+  "source_lock_sha256": "8d8000525935b14f76ec954ad688a7887629fcc7b50a4dffaaa19a68e8593ae9"
+}

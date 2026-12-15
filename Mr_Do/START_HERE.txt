@@ -1,0 +1,10 @@
+BAZSET Mr. Do! - B01 / 1.0.0
+Owner-tested P014 FPGA image, unchanged. No game ROMs included.
+1. Extract Cores, Platforms and Assets into Pocket SD root.
+2. Run BAZSET_MrDo_ROM_Builder.exe on Windows with your own lawful mrdo.zip.
+3. Copy the verified output to Assets/mrdo/common/mrdo.rom (57,751 bytes).
+4. Open openFPGA > Arcade > Mr. Do!
+D-pad move; A fire; Select coin; Start start; L pause.
+Formal timing closure remains outstanding; Dock, sleep and multiplayer not independently verified.
+Source: https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Mr_Do/source
+Happy Gaming!

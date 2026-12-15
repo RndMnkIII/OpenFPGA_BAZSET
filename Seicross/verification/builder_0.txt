@@ -1,0 +1,3 @@
+ee0c0b48dbff205ce84bae10cdcd008682658189120cc02bf9f3cbafcc1fbd04
+47428
+/Assets/seicross/bazset.Seicross/roms/seicross.rom

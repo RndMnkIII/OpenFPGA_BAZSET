@@ -1,0 +1,1 @@
+521 x 165 grayscale; 85965 exact round-trip pixels; 171930 bytes; sha256 a8c962b309a5f4a78e8f107935bbfd9da8ed5604836c63f8d4a801e609883a1e

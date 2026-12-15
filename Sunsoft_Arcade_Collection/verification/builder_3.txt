@@ -1,0 +1,3 @@
+e9ee87602012c19e5b297323cb0359e1d91ddacaea987175ea3db0a6a5c215fe
+176648
+/Assets/ikkisunsoft/common/banbam.rom

@@ -1,0 +1,7 @@
+BAZSET Mysterious Stones (Technos Japan, 1984) - 1.0.0 / P001
+Extract Cores, Platforms and Assets to your SD card root.
+Run the included Windows ROM Builder on your PC using your own MAME mystston.zip (merged) or matching revision archive. Select the SD card root.
+Choose openFPGA > Arcade > Mysterious Stones and select your revision.
+D-pad: move; A: Fire Pistol; B: Kick; Start: Start; Select: Coin; R: Pause.
+No game ROMs included. Owner tested P001 successfully. Internal STA positive; external APF I/O delays not fully specified.
+Happy Gaming!

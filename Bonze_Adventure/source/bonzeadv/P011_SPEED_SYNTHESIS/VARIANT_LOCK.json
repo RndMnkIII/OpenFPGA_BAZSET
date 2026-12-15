@@ -1,0 +1,8 @@
+{
+  "parent": "P010_SDC_COLLECTION_FIX",
+  "parent_source_lock_sha256": "1bec66798c3476d6ea7757e91fc21f308c69262bd488738d41b9504eb37e2bd6",
+  "changes": [
+    "Quartus synthesis OPTIMIZATION_TECHNIQUE SPEED instead of AREA; all RTL and SDC unchanged",
+    "P011 metadata"
+  ]
+}

@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Wonder Boy (315-5162 (B22 source-only candidate)</name>
+  <setname>wboy4</setname>
+  <rbf>Arcade-SEGASYS1_B23_FULL_20261013</rbf>
+  <mameversion>0229</mameversion>
+  <year>1986</year>
+  <manufacturer>Escape (Sega license)</manufacturer>
+  <players>2</players>
+  <joystick>2-way</joystick>
+  <rotation>horizontal</rotation>
+  <region>World / English</region>
+  <buttons names="Action/Run,Jump,-,-,-,Start 1P,Start 2P,Coin,Pause" default="A,B,X,R,L,Start,Select" count="2" />
+  <switches base="16" default="FF,FC">
+    <dip name="Cabinet" bits="8" ids="Upright,Cocktail" />
+    <dip name="Coin A" bits="0,3" ids="1/1,1/1 2/3,1/1 4/5,1/1 5/6,2/1 4/3,2/1 5/3 6/4,2/3,4/1,3/1,2/1,1/6,1/5,1/4,1/3,1/2,1/1" />
+    <dip name="Coin B" bits="4,7" ids="1/1,1/1 2/3,1/1 4/5,1/1 5/6,2/1 4/3,2/1 5/3 6/4,2/3,4/1,3/1,2/1,1/6,1/5,1/4,1/3,1/2,1/1" />
+    <dip name="Demo Sounds" bits="9" ids="On,Off" />
+    <dip name="Lives" bits="10,11" ids="Free Play,5,4,3" />
+    <dip name="Bonus Life" bits="12" ids="30/120/210/300k,30/100/170/240k" />
+    <dip name="Allow Continue" bits="13" ids="No,Yes" />
+    <dip name="Difficulty" bits="14" ids="Hard,Easy" />
+  </switches>
+  <rom index="1">
+    <part>
+    84 00 00 A1
+  </part>
+  </rom>
+  <rom index="0" zip="wboy4.zip|wboy.zip" type="merged" md5="none">
+    <!--CHIP-ONLY CANDIDATE: decryption not qualified; explicitly not release playable. Original mode retained for resource audit. No reference recipe MD5; do not use these as active profiles.-->
+    <part name="epr-7583.126" crc="99334b3c" />
+    <part name="epr-7622.ic1" crc="48b2c006" />
+    <part name="epr-7621.ic2" crc="466cae31" length="0x4000" />
+    <part name="epr-7621.ic2" crc="466cae31" length="0x4000" />
+    <part name="epr-7621.ic2" crc="466cae31" length="0x4000" />
+    <part name="epr-7621.ic2" crc="466cae31" length="0x4000" />
+    <part name="epr-7578.87" crc="6ff1637f" />
+    <part name="epr-7577.86" crc="58b3705e" />
+    <part name="epr-7578.87" crc="6ff1637f" />
+    <part name="epr-7577.86" crc="58b3705e" />
+    <part name="epr-7610.ic62" crc="1685d26a" />
+    <part name="epr-7610.ic62" crc="1685d26a" />
+    <part name="epr-7609.ic64" crc="87ecba53" />
+    <part name="epr-7609.ic64" crc="87ecba53" />
+    <part name="epr-7608.ic66" crc="e812b3ec" />
+    <part name="epr-7608.ic66" crc="e812b3ec" />
+    <part name="pr-5317.76" crc="648350b8" />
+    <part repeat="0x300">00</part>
+  </rom>
+  <rom index="3" md5="none">
+    <part>
+			00 0F FF FF 00 FF 00 02 00 02 00 01 00 FF 00 00
+			00 00 C1 00 01 40 20 20 00 00 E8 56 00 0F 01 10
+		</part>
+  </rom>
+  <nvram index="4" size="335" />
+</misterromdescription>

@@ -1,0 +1,4 @@
+BAZSET Gals Panic II Pocket hardware implementation, P029 experimental.
+Original source licenses and attribution remain applicable. Image-index-to-address lookup derives from the BSD-3-Clause MAME Gals Panic II driver by Luca Elia; it is an address table, not background graphics. See MAME-BSD-3-Clause.txt and https://github.com/mamedev/mame/blob/master/src/mame/kaneko/galpani2.cpp.
+The fx68k, JT and Analogue APF components retain their original upstream notices. This package contains the previously built P029 FPGA configuration and ROM preparation software; original game ROMs must be supplied separately.
+Unrelated legacy MCU/EEPROM/descriptor initialization files are not distributed (see LOCAL_DEPENDENCIES_SHA256.json). This is not a standalone reproducible build package until those dependencies are restored or removed in a newly qualified implementation.

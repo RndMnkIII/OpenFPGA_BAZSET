@@ -1,0 +1,3 @@
+6257824c9282716980c36ad53b6449eedfe8b64502ace8be6ef91c6960accb28
+176648
+/Assets/ikkisunsoft/common/ikki.rom

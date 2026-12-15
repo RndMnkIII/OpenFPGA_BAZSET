@@ -1,0 +1,31 @@
+{
+  "data": {
+    "magic": "APF_VER_1",
+    "data_slots": [
+      {
+        "name": "GP2 ROM image",
+        "id": 0,
+        "required": true,
+        "parameters": 8,
+        "extensions": [
+          "rom"
+        ],
+        "size_maximum": 44826632,
+        "address": "0x00000000"
+      },
+      {
+        "name": "Gameplay diag",
+        "id": 103,
+        "required": false,
+        "parameters": 38,
+        "nonvolatile": true,
+        "extensions": [
+          "gp2diag"
+        ],
+        "size_exact": 32,
+        "size_maximum": 32,
+        "address": "0xF7000000"
+      }
+    ]
+  }
+}

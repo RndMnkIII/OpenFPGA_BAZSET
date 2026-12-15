@@ -1,0 +1,34 @@
+{
+  "data": {
+    "magic": "APF_VER_1",
+    "data_slots": [
+      {
+        "name": "Berlin Wall ROM",
+        "id": 0,
+        "required": true,
+        "parameters": 8,
+        "extensions": [
+          "rom"
+        ],
+        "size_exact": 6422528,
+        "size_maximum": 6422528,
+        "address": "0x00000000",
+        "filename": "berlwall.rom"
+      },
+      {
+        "name": "Crash Report",
+        "id": 103,
+        "required": false,
+        "parameters": 2,
+        "extensions": [
+          "txt"
+        ],
+        "size_exact": 2112,
+        "size_maximum": 2112,
+        "address": "0x20010400",
+        "nonvolatile": true,
+        "filename": "BAZSET_BW_CRASH.txt"
+      }
+    ]
+  }
+}

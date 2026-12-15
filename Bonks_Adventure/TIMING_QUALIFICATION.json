@@ -1,0 +1,25 @@
+{
+  "status": "PASS_P001_ACTUAL_TIMING",
+  "source_sha256": "b7dcd1b2ba1070e8df785757231a4dcd9977a87b1e0c6d01a00057b496369014",
+  "sta_report_sha256": "a5681962617b6a06fd560392ffe6bb156839efa66c700b6f606a29568c26ac02",
+  "audit_sha256": "702ddd4d5cb8055910b4b6b475b54a372bdd1ffaf55ffc5230bc4b5e3df2a8f5",
+  "worst_slack_ns": 0.12,
+  "checks": {
+    "BW SRAM PATH": {
+      "count": 464,
+      "minimum_ns": 0.239
+    },
+    "BW SDRAM PATH": {
+      "count": 80,
+      "minimum_ns": 1.614
+    },
+    "BW SDRAM HANDOFF": {
+      "count": 128,
+      "minimum_ns": 1.037
+    },
+    "BW GLOBAL": {
+      "count": 8,
+      "minimum_ns": 0.12
+    }
+  }
+}

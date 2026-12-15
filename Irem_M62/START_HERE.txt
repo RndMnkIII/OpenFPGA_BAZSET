@@ -1,0 +1,16 @@
+BAZSET Irem M62 - 1.0.2 (B01 / tested P014)
+Copy Cores, Platforms and Assets to SD root.
+Run BAZSET_Irem_M62_ROM_Builder.exe on Windows. Select your own lawful MAME ZIP archives and the SD root; the builder prepares the selected game ROM.
+Supported sets: horizon.zip, kidniki.zip, kungfum.zip, ldrun.zip, ldrun2.zip, ldrun3.zip, ldrun4.zip, spelunk2.zip, spelunkr.zip, battroad.zip, youjyudn.zip.
+Output: Assets/iremm62/bazset.IremM62/roms/<set>.rom (657700 bytes each).
+Launch Arcade Multi > Irem M62 and select a game.
+This archive contains NO game ROMs. Dock and multiplayer not independently qualified.
+Upstream PACE design by Mark McDougall (tcdev), enhanced by Gyorgy Szombathelyi; MiSTer contributors and component authors (see NOTICE.txt).
+https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Irem_M62
+Happy Gaming!
+
+
+Compatibility update 1.0.2: Spartan X (Japan), Spelunker (Japan), Lode Runner III (Japan). Existing FPGA bitstream unchanged. New ROMs are produced by the included Windows builder from your own MAME archives. No game ROMs included.
+
+
+Compatibility update 1.0.2: Kaiketsu Yanchamaru (Japan). Existing FPGA bitstream unchanged. New ROMs are produced by the included Windows builder from your own MAME archives. No game ROMs included.

@@ -1,0 +1,14 @@
+{
+  "scope": "Assembled Chip32 fallback, no physical proof",
+  "assembler": "C:\\Users\\bazba\\Desktop\\MisterCores\\BAZSET\\Toki\\hardware\\Pocket_P024\\verification_p024\\pocket_boot_142305\\sdk_bass\\bass.exe",
+  "assembler_sha256": "d1487b5d86f9bd89d872d73dd237dea4f78e643b6ebb3a273a7c6ee109710336",
+  "assembly_sha256": "0002bdceb7207758cf50da9303383ebd9a25df244817e8d1dd5b237174bc0753",
+  "bytecode_sha256": "2072c71dab7a99e677b84491bbed48e4aaa7bd3d4f2a4fcc53b88084e1ffb6b5",
+  "bytes": 406,
+  "tests": 31,
+  "legal_bytes": [
+    44040200,
+    44564488,
+    44826632
+  ]
+}

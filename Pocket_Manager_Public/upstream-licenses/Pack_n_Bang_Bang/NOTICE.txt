@@ -1,0 +1,8 @@
+BAZSET Pack 'n Bang Bang Pocket B02 (v1.0.1)
+Original arcade hardware: Kaneko, 1994.
+FPGA implementation and Analogue Pocket port: bazset / BAZSET, with upstream contributors.
+FX68K (Jorge Cwik), JT49 and JT6295 (Jose Tejada Gomez), and the Kaneko memory/video modules retain their original source notices. Applicable GPL license texts are included; component-specific source notices govern.
+Analogue Pocket Framework files retain Analogue Enterprises Limited's original license notices and referenced EULA.
+CPU micro/nanorom tables are HDL CPU implementation dependencies, not arcade ROM dumps.
+No arcade game program, graphics, sample, or MCU ROMs are distributed. Game ROMs must be supplied independently.
+Corresponding source and build instructions: https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Pack_n_Bang_Bang

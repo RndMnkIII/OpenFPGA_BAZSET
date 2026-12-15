@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "package_kind": "PUBLIC_BETA_B01_P001",
+  "simulation_pass": true,
+  "fit_pass": true,
+  "assembler_pass": true,
+  "conversion_pass": true,
+  "timing_pass": false,
+  "timing_status": "INCOMPLETE",
+  "timing_incomplete_reason": "Actual four-corner fitted exact-alias review: worst global setup +0.420ns, hold +0.124ns, removal +0.270ns, SDRAM output setup +0.760ns/input +1.762ns. Reset recovery remains negative -13.210ns on unresolved reset-chain paths; board SPI receiver timing unknown. Not timing-closed or fully hardware-qualified. Public beta following owner-reported successful smoke test; full qualification is pending.",
+  "hardware_verified": false,
+  "approved_receipt_sha256": "aa0469f8d5b60321d5e5803c4e993091601bf87fdd3ef05dae543ddfa9c5aa06",
+  "frozen_source_sha256": "7394469927bac9a11d9a71c3d4d52f1e25c2b0dd0214c1c0cd68b8d4f97bd089",
+  "fit_summary_sha256": "1e138ddca14ac7da288690a16a7f3c9226dc24c08b5dcd62da7a349af63064e2",
+  "fit_report_sha256": "76fa0faa2c65588f552a3ae3812569e8766647ca83088fb4336fbea00180bd72",
+  "fit_log_sha256": "1298ae646f6efdeee9fc073e9cbb8c060daf8f7f44b44402cc2ec903a5c00c22",
+  "assembler_report_sha256": "30bfa0455fd41c3b0baf22771c00745a8086a8015916d7b4fd713a8cbb8fca41",
+  "assembler_log_sha256": "074e737c14c036de712a52bb8516d81b71d56c6e62b28981623069d625d2641e",
+  "conversion_receipt_sha256": "e4658591e9cb3bb01e7f47950ad603e2c11591455e1704d754b375726d6ab377",
+  "raw_rbf_sha256": "5037ee55048997d9863a1a30a826caf4fe4f792a8827d7488f0c608d54a0bdbb",
+  "bitstream_sha256": "f0f45a40157ba74b7babc63ad6d7f83d3a8fd745b56b0e7c6ca82aa524bd24d5",
+  "bitstream_bytes": 1680764,
+  "simulation_evidence": {
+    "simulation_receipts": [
+      {
+        "file": "verification/real_apf_sdram_pin_starjack_mem40_shifted_latest.log",
+        "sha256": "2f84bfd1f5b2880b6792de2cf8c1ca4341e602594ff725a38f0b39d8a2a40d32"
+      },
+      {
+        "file": "verification/physical_manifest_candidate/sdram_ddio_phase_candidate/mem40_feasibility/shifted_slow_both0.log",
+        "sha256": "dd44bbae255bed991b28662dc052d152956accea47f9d14b3419a1adef74dc7f"
+      },
+      {
+        "file": "verification/physical_manifest_candidate/sdram_ddio_phase_candidate/mem40_feasibility/shifted_slow_both2.log",
+        "sha256": "5855273c3af4c08bab86f6c888bdb50fe00467aa2331ce3a49db77e9c4008583"
+      },
+      {
+        "file": "verification/physical_manifest_candidate/sdram_ddio_phase_candidate/mem40_feasibility/shifted_slow_clk0_data2.log",
+        "sha256": "6ff5ef4340c7009e81ea4534d3e2700a5e40dfce76a20d8e4d5611b4141159df"
+      },
+      {
+        "file": "verification/physical_manifest_candidate/sdram_ddio_phase_candidate/mem40_feasibility/shifted_slow_clk2_data0.log",
+        "sha256": "ee3c96a4a4a2dd908c7e15c95f1028c30eed38cc551c2915d7229fcb3d424151"
+      },
+      {
+        "file": "verification/physical_manifest_candidate/sdram_ddio_phase_candidate/mem40_feasibility/shifted_fast_both0.log",
+        "sha256": "95f9b4d5cdbcf50f1d3d8ed46b7a4396f6ee41d13647e82f479233367fbc78ea"
+      },
+      {
+        "file": "verification/physical_manifest_candidate/sdram_ddio_phase_candidate/mem40_feasibility/shifted_fast_both2.log",
+        "sha256": "e286d160091eb70b60628b238f66d49bdd65438222920ee9b8fc9c1769826246"
+      },
+      {
+        "file": "verification/physical_manifest_candidate/sdram_ddio_phase_candidate/mem40_feasibility/shifted_fast_clk0_data2.log",
+        "sha256": "22ad009375c6825aa60c2b26ed0a009485fe862854a55ce34542c71358c6f592"
+      },
+      {
+        "file": "verification/physical_manifest_candidate/sdram_ddio_phase_candidate/mem40_feasibility/shifted_fast_clk2_data0.log",
+        "sha256": "447e0dafd71ed016f13544ef02f081e3347bd3f61db172305381468055502529"
+      },
+      {
+        "file": "verification/physical_manifest_candidate/sdram_ddio_phase_candidate/mem40_feasibility/apf_shell_mem40_shifted.log",
+        "sha256": "f717c5b3e75a118aa1fa59d1a2d28d51e51ba3c2b91162b7c83e550902e688c2"
+      },
+      {
+        "file": "verification/physical_manifest_candidate/sdram_ddio_phase_candidate/mem40_feasibility/shifted_graphics_fast_t0.log",
+        "sha256": "724b6278ee6ebd7ef6fc1e5f5b07ed238d169b2c209cb3bbe5b33baac4d17eca"
+      },
+      {
+        "file": "verification/physical_manifest_candidate/sdram_ddio_phase_candidate/mem40_feasibility/shifted_graphics_fast_t31.log",
+        "sha256": "c088933bd1bc997e8df59b014ffc589ced5bb177f21be651567d002beadac6ae"
+      },
+      {
+        "file": "verification/physical_manifest_candidate/sdram_ddio_phase_candidate/mem40_feasibility/shifted_graphics_slow_t0.log",
+        "sha256": "4e441f58183eb1c1fbbbbc3f242fa32ac90b0b0e246c43ad95b3260a954110d9"
+      },
+      {
+        "file": "verification/physical_manifest_candidate/sdram_ddio_phase_candidate/mem40_feasibility/shifted_graphics_slow_t31.log",
+        "sha256": "08d203cb8090e6a5b5f9fa097925cbfc5229b79325fe3acd20e9319414a2774e"
+      }
+    ],
+    "resetfix_simulation_receipts": [
+      {
+        "file": "verification/mem40_cheat_local_epoch_candidate_dec11/pin_slow.log",
+        "sha256": "1ca905e06bdf3b38adc716aa1759388fcfc3bcf27a3f71aec81554c13767aea8"
+      },
+      {
+        "file": "verification/mem40_txreset_residual_candidate_dec11/dip_pin.log",
+        "sha256": "951ca9ec565a6bcaeea83c451ca8f4e57c1ffeff0761f5d5bf426b9d4fff0c4c"
+      },
+      {
+        "file": "verification/mem40_txreset_combined_pin_regression_dec11/tb_apf_live_dips_pin.log",
+        "sha256": "951ca9ec565a6bcaeea83c451ca8f4e57c1ffeff0761f5d5bf426b9d4fff0c4c"
+      },
+      {
+        "file": "verification/mem40_txreset_combined_pin_regression_dec11/tb_apf_wbml_cheats_pin.log",
+        "sha256": "599ef7c7ced7e806e5b62da3140bfe76a09b55fbd7bd9c1bc8035ac412e4bac2"
+      }
+    ],
+    "timing_fix_simulation_receipts": [
+      {
+        "file": "verification/mem40_board_release_barriers_candidate_dec11/tb_apf_live_dips_pin.log",
+        "sha256": "dc8de810e1bbff1d491d028525d84243270d97580afeebedf273ef7e400e9f98"
+      },
+      {
+        "file": "verification/mem40_board_release_barriers_candidate_dec11/tb_apf_wbml_cheats_pin.log",
+        "sha256": "ccafa8683d442b086a3fea701db5d861a0f2d64ec121997a8adade072fd0e7ee"
+      },
+      {
+        "file": "verification/mem40_board_release_barriers_candidate_dec11/tb_board_release_contract.log",
+        "sha256": "fed8bb192b789dbe534b252533b933e46ee6af746909a878ae3762be91cc3a6b"
+      }
+    ]
+  },
+  "owner_hardware_smoke_test": "PASS: owner reported that the core works after all 57 ROM assets were installed on the SD card on 2026-12-11. Individual games and features not identified; not full catalogue verification.",
+  "rom_install_check": {
+    "game_definitions": 57,
+    "md5_matched": 57,
+    "missing": 0
+  }
+}

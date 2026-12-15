@@ -1,0 +1,100 @@
+{
+  "game": "Bonk Adventure World",
+  "bytes": 14811136,
+  "sha256": "bf72c67db17b890a0443d2ef538c02ca446b42c408abd5133de1b7bb58b40048",
+  "chips": [
+    {
+      "name": "prg.8",
+      "size": 524288,
+      "crc32": "af2e60f8",
+      "sha1": "406f79e155d1244b84f8c89c25b37188e1b4f4a6"
+    },
+    {
+      "name": "prg.7",
+      "size": 524288,
+      "crc32": "a1cc6a78",
+      "sha1": "a9cea21a6a0dfd3b0952664681c057190aa27f8c"
+    },
+    {
+      "name": "pc400104.51",
+      "size": 1048576,
+      "crc32": "3b176f84",
+      "sha1": "0ad6fd5f03d275165490881173bafcb0a94762eb"
+    },
+    {
+      "name": "pc500105.55",
+      "size": 1048576,
+      "crc32": "bebb3edc",
+      "sha1": "e0fed4307316deaeb811ec29f5022adeaf577a95"
+    },
+    {
+      "name": "pc100101.37",
+      "size": 2097152,
+      "crc32": "c96e7c10",
+      "sha1": "607cc7745abc3ff820047e8a00060ece61646623"
+    },
+    {
+      "name": "pc200102.40",
+      "size": 1048576,
+      "crc32": "c2b7a26a",
+      "sha1": "1c8783442e0ccf30c5640866c5493f1dc1dd48f8"
+    },
+    {
+      "name": "pc300103.38",
+      "size": 1048576,
+      "crc32": "51ee162c",
+      "sha1": "b33afc7d1e9f55f191e08472e8c51ca931b0389d"
+    },
+    {
+      "name": "pc600106.42",
+      "size": 524288,
+      "crc32": "25877026",
+      "sha1": "96814d97e9f9284f98c35edfe5e76677ac50dd97"
+    },
+    {
+      "name": "pc700107.43",
+      "size": 524288,
+      "crc32": "bfe21c44",
+      "sha1": "9900a6fe4182b720a90d64d368bd0fd08bf936a8"
+    },
+    {
+      "name": "pc604109.101",
+      "size": 1048576,
+      "crc32": "76025530",
+      "sha1": "e0c8192d783057798eea084aa3e87938f6e01cb7"
+    },
+    {
+      "name": "pc601106.99",
+      "size": 1048576,
+      "crc32": "a893651c",
+      "sha1": "d221ce89f19a76be497724f6c16fab82c8a52661"
+    },
+    {
+      "name": "pc602107.100",
+      "size": 1048576,
+      "crc32": "0fbb23aa",
+      "sha1": "69b620375c65246317d7105fbc414f3c36e02b2c"
+    },
+    {
+      "name": "pc603108.102",
+      "size": 1048576,
+      "crc32": "58458985",
+      "sha1": "9a846d604ba901eb2a59d2b6cd9c42e3b43adb6a"
+    },
+    {
+      "name": "mcu.124",
+      "size": 131072,
+      "crc32": "9d4e2724",
+      "sha1": "9dd43703265e39f876877020a0ac3875de6faa8d"
+    }
+  ],
+  "layout": {
+    "cpu": 0,
+    "view0": 1048576,
+    "view1": 3145728,
+    "sprites": 5242880,
+    "oki0": 10485760,
+    "oki1": 11534336,
+    "mcu": 14680064
+  }
+}

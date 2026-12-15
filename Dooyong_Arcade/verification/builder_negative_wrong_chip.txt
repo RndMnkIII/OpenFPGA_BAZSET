@@ -1,0 +1,1 @@
+ERROR: Missing or invalid chip: lday3.s5 (CRC A06DFB1E)

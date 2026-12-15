@@ -1,0 +1,27 @@
+source/db/
+source/incremental_db/
+source/output_files/
+source/*.qws
+*.rom
+*.rbf
+*.rbf_r
+*.sof
+*.exe
+__pycache__/
+
+# Explicit verified build dependencies and ROM-free release only.
+!BonksAdventure_Pocket.zip
+!metadata/Cores/bazset.BonksAdventure/icon.bin
+!metadata/Platforms/_images/bonkadv.bin
+!source/apf/build_id.mif
+!source/rtl/protection/bloodwar_toybox_key.hex
+!source/rtl/protection/bonk_eeprom_default.hex
+!source/rtl/protection/bonk_mcu_4_30_bytes.hex
+!source/rtl/protection/bonk_mcu_4_31_bytes.hex
+!source/rtl/protection/bonk_mcu_4_32_bytes.hex
+!source/rtl/protection/bonk_mcu_4_33_bytes.hex
+!source/rtl/protection/bonk_mcu_4_34_bytes.hex
+!source/rtl/protection/bonk_toybox_desc_count.hex
+!source/rtl/protection/bonk_toybox_desc_start.hex
+!source/rtl/vendor/fx68k/microrom.mem
+!source/rtl/vendor/fx68k/nanorom.mem

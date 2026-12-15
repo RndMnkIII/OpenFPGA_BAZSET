@@ -1,0 +1,19 @@
+{
+  "version": "1.0.0",
+  "build_label": "B01",
+  "tested_build": "P014",
+  "owner_hardware_result": "Works perfect, including restored HUD",
+  "hardware_verified": true,
+  "fit_success": true,
+  "timing_closed": false,
+  "min_reported_slack_ns": -11.938,
+  "rom_included": false,
+  "artwork_sha256": "0fc03680828f81c240d39d1fc38565903c423290f56f247cf810c3698af834b9",
+  "bitstream_sha256": "999693057324675c52577b1b0a752d6a24f9dfc34603e26f970224980b30fa63",
+  "builder_sha256": "19ea63240662b1a91bf89b9b7d57a59d934fc91d8d621ffa12ed592c1dbb346a",
+  "upstream_commit": "3d60852b205ded0876a3c5c604786929ae8df4e1",
+  "zip_sha256": "818d2e8874006db0ab3707492f105237a0a69828dfd22642b186d9246ca4945e",
+  "zip_bytes": 494523,
+  "website_color_sha256": "0fbc96529c0ed8e50c4995ecf514393512322452b1d628d9aad15cd1be04eb82",
+  "artwork_png_sha256": "0cbf389243c088f06d1dc234e4b5f0bc246944e1672514fe06acc9901cf16a9e"
+}

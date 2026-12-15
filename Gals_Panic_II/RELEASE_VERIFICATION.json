@@ -1,0 +1,23 @@
+{
+  "candidate": "P029",
+  "original_archive_sha256": "4d2a5a751d624b9d2a650481e648ca2e4c7166c09e22585c085e0557dc165778",
+  "public_archive_sha256": "77fbeae5b06584d18ab6cca617ad6b2ea57f1cae5d73349a6839a4ddb8019112",
+  "pocket_rbf_sha256": "64b6d960948af2db548076c104f95f1a8c0ff85074a5178ea8c7e03b1d770d37",
+  "strict_sta_pass": false,
+  "worst_setup_slack_ns": -0.764,
+  "owner_reports_playable_with_known_issues": true,
+  "exact_p029_hardware_test_documented": false,
+  "archive_crc_pass": true,
+  "included_source_files": 282,
+  "local_dependency_files": 24,
+  "archive_entries": 21,
+  "validator": "openfpga-validator@0.7.0 check: exit code 0",
+  "artwork_refresh_20261212": {
+    "previous_zip_sha256": "7586bd1b2d71ce7e9c7b15a3a2fccd16756fa6fc169c1af84425799430865bc8",
+    "new_zip_sha256": "77fbeae5b06584d18ab6cca617ad6b2ea57f1cae5d73349a6839a4ddb8019112",
+    "artwork_bin_sha256": "63371baa1383dd5629a1bdde70ab40283aadae49a7eff9e919f6a971f291fd21",
+    "all_non_art_entries_byte_identical": true,
+    "non_art_entries_verified": 20,
+    "source_url": "https://images.launchbox-app.com/93fa4224-7c0b-4de4-9c9d-b846be8f7db5.png"
+  }
+}

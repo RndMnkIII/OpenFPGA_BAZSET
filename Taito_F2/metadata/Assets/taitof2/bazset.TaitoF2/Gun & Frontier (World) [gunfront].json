@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "roms/gunfront.rom",
+        "md5": "920dc1d5501800ff55e9066f8202b46d"
+      }
+    ],
+    "memory_writes": []
+  }
+}

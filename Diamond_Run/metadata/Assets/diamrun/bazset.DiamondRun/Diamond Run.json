@@ -1,0 +1,30 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "diamrun.rom"
+      }
+    ],
+    "memory_writes": [
+      {
+        "address": "0xF9000000",
+        "data": "0x8000"
+      },
+      {
+        "address": "0xFA000000",
+        "data": "0xFFFF0781"
+      },
+      {
+        "address": "0xFC000000",
+        "data": "0xFFFFF0"
+      }
+    ],
+    "core_select": {
+      "id": 0,
+      "select": false
+    }
+  }
+}

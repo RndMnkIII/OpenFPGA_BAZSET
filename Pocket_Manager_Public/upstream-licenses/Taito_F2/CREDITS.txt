@@ -1,0 +1,5 @@
+Taito F2 Arcade Collection
+Original arcade games and artwork: Taito and respective rights holders; unofficial independent FPGA project.
+Original FPGA implementation: Martin Donlon and MiSTer-devel contributors, commit 9438df98f1ea826c5398db43587992def0124603.
+FX68K: Jorge Cwik; JT12/JT10/JT49/JT89: Jose Tejada Gomez and contributors; TV80: Guy Hutchison and Daniel Wallner; SDRAM/filter: Sorgelig; APF: Analogue. See individual source notices and licenses. GPL-compatible distribution with original notices preserved. No commercial game ROMs included.
+Pocket adaptation: BAZSET.

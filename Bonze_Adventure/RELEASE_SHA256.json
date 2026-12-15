@@ -1,0 +1,22 @@
+{
+  "zip_sha256": "b2fdb8035a86c25fcfa7e84fd94a658fac3c4ee767491801ab868f6599f2c4fa",
+  "tested_bitstream_sha256": "4805b75310ad8fef04f7f315b5b3316f8a5f9b14e7b452b9579aac9a65231647",
+  "source_lock_sha256": "4b313843a11315af59bc5f907636942a9773f1a249b244b3e598ce135719b474",
+  "rom_builder_sha256": "b92f709589d544e5f033217f3ca79034d4116576679da08c9e83bd9319a8a21a",
+  "owner_tested": "P011 owner confirmed works; release metadata/builder only",
+  "artwork_update": {
+    "previous_zip_sha256": "bd37ca43a31455624f85cbb53274cf2aeaff2f70b92633fc79f202e723c6b4c1",
+    "platform_image": "Platforms/_images/bonzeadv.bin",
+    "platform_image_sha256": "493fc60bb7579d5efda0cf5ed4a5b0de2af494c43f17558257718b328d8f56cd",
+    "non_art_payloads_byte_identical": true,
+    "prior_hardware_and_timing_results_unchanged": true,
+    "qualification_note": "Existing validator and hardware results refer to the original release; this artwork-only update passed ZIP CRC, image round-trip and exact non-art payload comparison."
+  },
+  "version": "1.0.1",
+  "zip_bytes": 830398,
+  "roms_included": false,
+  "curated_additions": [
+    "Jigoku Meguri (Japan)"
+  ],
+  "bitstream_unchanged": true
+}

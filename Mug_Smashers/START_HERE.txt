@@ -1,0 +1,8 @@
+MUG SMASHERS - BAZSET Analogue Pocket 1.0.0 (P012)
+Owner hardware tested. Audio effects corrected; music unchanged.
+1. Extract Cores, Platforms and Assets to the Pocket SD card root.
+2. Run the Windows ROM Builder, select your own mugsmash.zip, and select the SD root.
+3. Verify the output Assets/mugsmash/common/mugsmash.rom is 6,062,080 bytes.
+4. Launch Mug Smashers from openFPGA. D-pad move; B Punch; A Jump; X Kick; Start Start; Select Coin.
+No game ROMs included. Source and upstream licenses: https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Mug_Smashers
+Happy Gaming!

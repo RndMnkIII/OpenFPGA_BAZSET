@@ -1,0 +1,19 @@
+{
+  "game": "The Berlin Wall",
+  "publisher": "Kaneko, 1991",
+  "core_version": "P003",
+  "mame_version": "0.289",
+  "asset_directory": "Assets/berlwall/common",
+  "variants": [
+    {
+      "title": "The Berlin Wall (World)",
+      "output": "berlwall.rom",
+      "archives": [
+        "berlwall.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"berlwall.zip\" md5=\"none\">\n    <interleave output=\"16\">\n      <part name=\"bw100e_u23-01.u23\" crc=\"76b526ce\" map=\"01\" />\n      <part name=\"bw101e_u39-01.u39\" crc=\"78fa7ef2\" map=\"10\" />\n    </interleave>\n    <part name=\"bw001.u84\" crc=\"bc927260\" />\n    <part name=\"bw002.u83\" crc=\"223f5465\" />\n    <part repeat=\"0x20000\">00</part>\n    <part name=\"bw003.u77\" crc=\"fbb4b72d\" />\n    <interleave output=\"16\">\n      <part name=\"bw004.u73\" crc=\"5300c34d\" map=\"01\" />\n      <part name=\"bw008.u65\" crc=\"9aaf2f2f\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"bw005.u74\" crc=\"16db6d43\" map=\"01\" />\n      <part name=\"bw009.u66\" crc=\"1151a0b0\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"bw006.u75\" crc=\"73a35d1f\" map=\"01\" />\n      <part name=\"bw00a.u67\" crc=\"f447dfc2\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"bw007.u76\" crc=\"97f85c87\" map=\"01\" />\n      <part name=\"bw00b.u68\" crc=\"b0a48225\" map=\"10\" />\n    </interleave>\n    <part name=\"bw000.u46\" crc=\"d8fe869d\" />\n  </rom>\n",
+      "size": 6422528,
+      "sha256": "ff69f0fdf4fad2cb3a8b44e10dd09e69bbd75764d4e15c40497a4da6c8d374f9"
+    }
+  ]
+}

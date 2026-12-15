@@ -1,0 +1,60 @@
+# SETA 68K game screenshot sources
+
+All 54 PNG files are byte-for-byte copies of the reference screenshots published by Paul Priest (ppriest) in [Arcade-Seta_MiSTer](https://github.com/ppriest/Arcade-Seta_MiSTer/tree/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots), at commit `53db7d86194da6d9e248c4dbf49691bc38ee9634`. They document original arcade game visuals for historical reference; they are **not Pocket captures or evidence of Pocket compatibility**. Original game imagery belongs to its respective rights holders. No ROMs or playable game assets are included.
+
+| Local image | Original capture |
+| --- | --- |
+| [atehate-1.png](atehate-1.png) | [20260913_165012-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/atehate/20260913_165012-screen.png) |
+| [atehate-2.png](atehate-2.png) | [20260913_165021-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/atehate/20260913_165021-screen.png) |
+| [blandia-1.png](blandia-1.png) | [20260913_164854-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/blandia/20260913_164854-screen.png) |
+| [blandia-2.png](blandia-2.png) | [20260913_164908-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/blandia/20260913_164908-screen.png) |
+| [blockcar-1.png](blockcar-1.png) | [20260913_165041-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/blockcar/20260913_165041-screen.png) |
+| [blockcar-2.png](blockcar-2.png) | [20260913_165031-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/blockcar/20260913_165031-screen.png) |
+| [daioh-1.png](daioh-1.png) | [20260912_184844-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/daioh/20260912_184844-screen.png) |
+| [daioh-2.png](daioh-2.png) | [20260913_165125-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/daioh/20260913_165125-screen.png) |
+| [drgnunit-1.png](drgnunit-1.png) | [20260913_165328-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/drgnunit/20260913_165328-screen.png) |
+| [drgnunit-2.png](drgnunit-2.png) | [20260913_165339-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/drgnunit/20260913_165339-screen.png) |
+| [eightfrc-1.png](eightfrc-1.png) | [20260913_165553-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/eightfrc/20260913_165553-screen.png) |
+| [eightfrc-2.png](eightfrc-2.png) | [20260913_165602-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/eightfrc/20260913_165602-screen.png) |
+| [extdwnhl-1.png](extdwnhl-1.png) | [20260913_165744-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/extdwnhl/20260913_165744-screen.png) |
+| [extdwnhl-2.png](extdwnhl-2.png) | [20260913_165737-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/extdwnhl/20260913_165737-screen.png) |
+| [gundhara-1.png](gundhara-1.png) | [20260913_165917-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/gundhara/20260913_165917-screen.png) |
+| [gundhara-2.png](gundhara-2.png) | [20260912_185014-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/gundhara/20260912_185014-screen.png) |
+| [jjsquawk-1.png](jjsquawk-1.png) | [20260913_171010-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/jjsquawk/20260913_171010-screen.png) |
+| [jjsquawk-2.png](jjsquawk-2.png) | [20260912_185112-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/jjsquawk/20260912_185112-screen.png) |
+| [madshark-1.png](madshark-1.png) | [20260913_171532-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/madshark/20260913_171532-screen.png) |
+| [madshark-2.png](madshark-2.png) | [20260913_171507-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/madshark/20260913_171507-screen.png) |
+| [magspeed-1.png](magspeed-1.png) | [20260913_171640-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/magspeed/20260913_171640-screen.png) |
+| [magspeed-2.png](magspeed-2.png) | [20260913_171623-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/magspeed/20260913_171623-screen.png) |
+| [kamenrid-1.png](kamenrid-1.png) | [20260913_171740-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/kamenrid/20260913_171740-screen.png) |
+| [kamenrid-2.png](kamenrid-2.png) | [20260913_171718-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/kamenrid/20260913_171718-screen.png) |
+| [msgundam-1.png](msgundam-1.png) | [20260913_171937-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/msgundam/20260913_171937-screen.png) |
+| [msgundam-2.png](msgundam-2.png) | [20260913_171904-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/msgundam/20260913_171904-screen.png) |
+| [oisipuzl-1.png](oisipuzl-1.png) | [20260913_172104-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/oisipuzl/20260913_172104-screen.png) |
+| [oisipuzl-2.png](oisipuzl-2.png) | [20260913_172113-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/oisipuzl/20260913_172113-screen.png) |
+| [pairlove-1.png](pairlove-1.png) | [20260913_172646-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/pairlove/20260913_172646-screen.png) |
+| [pairlove-2.png](pairlove-2.png) | [20260913_172616-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/pairlove/20260913_172616-screen.png) |
+| [qzkklogy-1.png](qzkklogy-1.png) | [20260913_174612-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/qzkklogy/20260913_174612-screen.png) |
+| [qzkklogy-2.png](qzkklogy-2.png) | [20260913_174024-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/qzkklogy/20260913_174024-screen.png) |
+| [qzkklgy2-1.png](qzkklgy2-1.png) | [20260913_174701-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/qzkklgy2/20260913_174701-screen.png) |
+| [qzkklgy2-2.png](qzkklgy2-2.png) | [20260913_174706-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/qzkklgy2/20260913_174706-screen.png) |
+| [rezon-1.png](rezon-1.png) | [20260913_174735-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/rezon/20260913_174735-screen.png) |
+| [rezon-2.png](rezon-2.png) | [20260913_174841-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/rezon/20260913_174841-screen.png) |
+| [neobattl-1.png](neobattl-1.png) | [20260913_175100-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/neobattl/20260913_175100-screen.png) |
+| [neobattl-2.png](neobattl-2.png) | [20260913_175027-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/neobattl/20260913_175027-screen.png) |
+| [sokonuke-1.png](sokonuke-1.png) | [20260913_175159-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/sokonuke/20260913_175159-screen.png) |
+| [sokonuke-2.png](sokonuke-2.png) | [20260913_175154-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/sokonuke/20260913_175154-screen.png) |
+| [stg-1.png](stg-1.png) | [20260913_175315-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/stg/20260913_175315-screen.png) |
+| [stg-2.png](stg-2.png) | [20260913_175326-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/stg/20260913_175326-screen.png) |
+| [thunderl-1.png](thunderl-1.png) | [20260913_175358-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/thunderl/20260913_175358-screen.png) |
+| [thunderl-2.png](thunderl-2.png) | [20260913_175420-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/thunderl/20260913_175420-screen.png) |
+| [umanclub-1.png](umanclub-1.png) | [20260913_175457-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/umanclub/20260913_175457-screen.png) |
+| [umanclub-2.png](umanclub-2.png) | [20260913_175447-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/umanclub/20260913_175447-screen.png) |
+| [wrofaero-1.png](wrofaero-1.png) | [20260913_175642-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/wrofaero/20260913_175642-screen.png) |
+| [wrofaero-2.png](wrofaero-2.png) | [20260913_175621-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/wrofaero/20260913_175621-screen.png) |
+| [wits-1.png](wits-1.png) | [20260912_185751-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/wits/20260912_185751-screen.png) |
+| [wits-2.png](wits-2.png) | [20260912_185746-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/wits/20260912_185746-screen.png) |
+| [zingzip-1.png](zingzip-1.png) | [20260913_175727-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/zingzip/20260913_175727-screen.png) |
+| [zingzip-2.png](zingzip-2.png) | [20260913_175747-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/zingzip/20260913_175747-screen.png) |
+| [zombraid-1.png](zombraid-1.png) | [20260912_190049-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/zombraid/20260912_190049-screen.png) |
+| [zombraid-2.png](zombraid-2.png) | [20260912_190041-screen.png](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/docs/screenshots/zombraid/20260912_190041-screen.png) |

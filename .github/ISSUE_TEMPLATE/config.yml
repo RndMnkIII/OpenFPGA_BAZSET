@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: ROM Builder and installation help
+    url: https://github.com/bazset/OpenFPGA_BAZSET/blob/main/docs/ROM_BUILDER_GUIDE.md
+    about: Check the setup guide and troubleshooting before reporting a problem.
+  - name: Core compatibility dashboard
+    url: https://github.com/bazset/OpenFPGA_BAZSET/blob/main/docs/COMPATIBILITY.md
+    about: Check release status and known limitations.

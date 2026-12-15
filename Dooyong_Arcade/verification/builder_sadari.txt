@@ -1,0 +1,3 @@
+3c6c68d1fd1f018bc6158d4adbdb0aa62a04224733800fd83bcfbd5adc270fad
+7602180
+/Assets/dooyong/bazset.Dooyong/roms/sadari.rom

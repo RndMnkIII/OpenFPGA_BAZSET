@@ -1,0 +1,137 @@
+{
+    "interact":  {
+                     "magic":  "APF_VER_1",
+                     "variables":  [
+                                       {
+                                           "name":  "Demo Sounds",
+                                           "id":  1,
+                                           "type":  "list",
+                                           "enabled":  true,
+                                           "persist":  true,
+                                           "address":  "0x11000000",
+                                           "defaultval":  0,
+                                           "options":  [
+                                                           {
+                                                               "value":  1,
+                                                               "name":  "Off"
+                                                           },
+                                                           {
+                                                               "value":  0,
+                                                               "name":  "On"
+                                                           }
+                                                       ]
+                                       },
+                                       {
+                                           "name":  "Difficulty",
+                                           "id":  2,
+                                           "type":  "list",
+                                           "enabled":  true,
+                                           "persist":  true,
+                                           "address":  "0x11000004",
+                                           "defaultval":  0,
+                                           "options":  [
+                                                           {
+                                                               "value":  0,
+                                                               "name":  "Normal"
+                                                           },
+                                                           {
+                                                               "value":  2,
+                                                               "name":  "Hard"
+                                                           }
+                                                       ]
+                                       },
+                                       {
+                                           "name":  "Lives",
+                                           "id":  3,
+                                           "type":  "list",
+                                           "enabled":  true,
+                                           "persist":  true,
+                                           "address":  "0x11000008",
+                                           "defaultval":  0,
+                                           "options":  [
+                                                           {
+                                                               "value":  0,
+                                                               "name":  "3"
+                                                           },
+                                                           {
+                                                               "value":  8,
+                                                               "name":  "5"
+                                                           }
+                                                       ]
+                                       },
+                                       {
+                                           "name":  "Coinage",
+                                           "id":  4,
+                                           "type":  "list",
+                                           "enabled":  true,
+                                           "persist":  true,
+                                           "address":  "0x1100000C",
+                                           "defaultval":  0,
+                                           "options":  [
+                                                           {
+                                                               "value":  4,
+                                                               "name":  "2 Coins/1 Credit"
+                                                           },
+                                                           {
+                                                               "value":  0,
+                                                               "name":  "1 Coin/1 Credit"
+                                                           },
+                                                           {
+                                                               "value":  16,
+                                                               "name":  "1 Coin/2 Credits"
+                                                           },
+                                                           {
+                                                               "value":  20,
+                                                               "name":  "Free Play"
+                                                           }
+                                                       ]
+                                       },
+                                       {
+                                           "name":  "Hexagon",
+                                           "id":  5,
+                                           "type":  "list",
+                                           "enabled":  true,
+                                           "persist":  true,
+                                           "address":  "0x11000010",
+                                           "defaultval":  0,
+                                           "options":  [
+                                                           {
+                                                               "value":  0,
+                                                               "name":  "Roving"
+                                                           },
+                                                           {
+                                                               "value":  32,
+                                                               "name":  "Stationary"
+                                                           }
+                                                       ]
+                                       },
+                                       {
+                                           "name":  "Bonus Life",
+                                           "id":  6,
+                                           "type":  "list",
+                                           "enabled":  true,
+                                           "persist":  true,
+                                           "address":  "0x11000014",
+                                           "defaultval":  0,
+                                           "options":  [
+                                                           {
+                                                               "value":  64,
+                                                               "name":  "30k 60k and every 30k"
+                                                           },
+                                                           {
+                                                               "value":  0,
+                                                               "name":  "30k 80k and every 50k"
+                                                           },
+                                                           {
+                                                               "value":  128,
+                                                               "name":  "40k 90k and every 50k"
+                                                           },
+                                                           {
+                                                               "value":  192,
+                                                               "name":  "50k 125k and every 75k"
+                                                           }
+                                                       ]
+                                       }
+                                   ]
+                 }
+}

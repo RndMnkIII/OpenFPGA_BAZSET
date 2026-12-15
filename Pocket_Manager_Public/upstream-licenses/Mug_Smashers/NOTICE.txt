@@ -1,0 +1,2 @@
+BAZSET Mug Smashers arcade hardware implementation (P012).
+Source snapshot includes FX68K (GPL-3.0), JT51 and JT6295 by Jose Tejada (GPL-3.0), TV80 (see MIT license), and Analogue Pocket Framework (original license headers preserved). The original arcade game and its ROMs are not included. CPU micro/nanorom lookup tables are FX68K implementation dependencies, not game ROMs. Corresponding source, build instructions and individual licenses: https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Mug_Smashers

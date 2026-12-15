@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Noboranka (bootleg)</name>
+  <mameversion>0229</mameversion>
+  <setname>nobb</setname>
+  <mratimestamp>20210713000000</mratimestamp>
+  <year>1986</year>
+  <manufacturer>bootleg (Game Electronics)</manufacturer>
+  <category>Shooter</category>
+  <rbf>Arcade-SEGASYS1_B23_FULL_20261013</rbf>
+  <switches default="2F,FF">
+    <dip name="Coin A" bits="0,1" ids="2 Coins/1 Credit,1 Coin /3 Credits,1 Coin /2 Credits,1 Coin /1 Credit " />
+    <dip name="Coin B" bits="2,3" ids="2 Coins/1 Credit,1 Coin /3 Credits,1 Coin /2 Credits,1 Coin /1 Credit " />
+    <dip name="Difficulty" bits="4,5" ids="Hardest,Hard,Easy,Medium" />
+    <dip bits="8,9" name="Lives" ids="99,5,2,3" />
+    <dip bits="10,11" name="Bonus Life" ids="None,60k 120k 180k,50k 100k 150k,40k 80k 120k 160k" />
+    <dip bits="12" name="Allow Continue" ids="No,Yes" />
+    <dip bits="13" name="Free Play" ids="On,Off" />
+  </switches>
+  <buttons names="Shoot,Fly,-,-,-,Start 1P,Start 2P,Coin,Pause" default="A,B,Start,Select,R,L" count="2" />
+  <rom index="1">
+    <part>82 01</part>
+  </rom>
+  <rom index="0" md5="none" zip="nob.zip" type="merged">
+    <part crc="415adf76" name="dm03.9h" />
+    <part crc="415adf76" name="dm03.9h" />
+    <part crc="176fd168" name="nobb/nobo-t.bin" />
+    <part crc="d61cf3c9" name="nobb/nobo-r.bin" />
+    <part crc="b0e7697f" name="nobb/nobo-s.bin" />
+    <part crc="2442b86d" name="dm04.5f" />
+    <part crc="e33743a6" name="dm06.5k" />
+    <part crc="7fbba01d" name="dm05.5h" />
+    <part crc="85e7a29f" name="dm07.5l" />
+    <part crc="446fbcdd" name="dm01.12b" />
+    <part crc="f12df039" name="dm02.13b" />
+    <part crc="35f396df" name="dm00.10b" />
+    <part crc="648350b8" name="dc-11.6a" />
+    <part crc="95010ac2" name="nobo_pr.16d" />
+    <part crc="c55aac0c" name="nobo_pr.15d" />
+    <part crc="de394cee" name="dm-12.ic3" />
+    <part repeat="0x100">00</part>
+  </rom>
+  <rom index="3" md5="none">
+    <part>
+    00 0F FF FF 00 FF 00 02 00 02 00 01 00 FF 00 00
+    00 00 D3 00 00 3C 00 2E 00 00 F0 00 00 03 00 00
+  </part>
+  </rom>
+  <nvram index="4" size="63" />
+</misterromdescription>

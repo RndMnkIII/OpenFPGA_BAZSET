@@ -1,0 +1,2 @@
+PASS Heli background stable at pause 3ad754cb02b08848 and progresses on resume bca102b9a8d5ae58
+tb_heli_pause.sv:13: $finish called at 1157122 (1s)

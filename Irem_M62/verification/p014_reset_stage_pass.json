@@ -1,0 +1,14 @@
+{
+  "fifo_setup": 23.661,
+  "fifo_hold": 0.604,
+  "audio_src_setup": 1116.492,
+  "audio_src_hold": 0.3,
+  "audio_dst_setup": 80.031,
+  "audio_dst_hold": 0.609,
+  "pads_src_setup": 12.148,
+  "pads_src_hold": 0.62,
+  "pads_dst_setup": 23.988,
+  "pads_dst_hold": 0.31,
+  "sound_setup": 1115.611,
+  "sound_hold": 0.623
+}

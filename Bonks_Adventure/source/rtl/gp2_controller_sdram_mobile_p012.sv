@@ -1,0 +1,1209 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+//
+// Kaneko 16-bit arcade core for MiSTer FPGA
+// Copyright (C) 2026 alphanu1
+//
+// PORTED from an earlier core by the same author, rtl/mem/the SDRAM controller, on
+// 2026-08-20. Renamed, otherwise unchanged.
+//
+// **Ported from the later revision, NOT the earlier revision, deliberately.** The earlier file is an
+// earlier version of the same controller and was ported here first. It passes
+// its simulation suite and would fail on hardware. Four differences, every one
+// of them found on a real board:
+//
+//   1. GEOMETRY IS FIXED AT 32 MB. the earlier revision hardcodes `localparam COL_BITS = 9`
+//      and a [24:1] address. It cannot address a 64 MB module at all.
+//   2. A10 ALIASING. Column bits map to A0..A9 then A11, A12 Ã¢â‚¬â€� skipping A10,
+//      which is the auto-precharge flag. A straight slice is correct only up to
+//      nine column bits; at ten it puts a column bit where the precharge flag
+//      lives. the earlier revision never hits this because it is fixed at nine, so the bug
+//      is latent rather than absent.
+//   3. PORT 0 RETURNED A SINGLE WORD. A single-word read carries A10 on its
+//      FIRST command, because the first word is also the last, so the row
+//      closes tRCD+1 cycles after activation Ã¢â‚¬â€� inside tRAS on a real device and
+//      tolerated by a behavioural model. On the board the CPU port read zero
+//      while the other ports read correctly from the same SDRAM. All ports now
+//      burst four.
+//   4. CAPTURE DEPTH RANGE WAS TOO LATE. the earlier revision offers CL+2..CL+5; the board
+//      needs CL+1 or earlier. A write-then-read of AA55/5AA5/FF00/00FF came
+//      back shifted by exactly one 16-bit word, and NO setting in the old range
+//      could correct it Ã¢â‚¬â€� which is why cycling the option produced garbage at
+//      every position and was misread as "the phase is not involved".
+//
+// Configured for 64 MB here (COL_BITS = 10), matching the module in use.
+//
+// This program is free software: you can redistribute it and/or modify it
+// under the terms of the GNU General Public License as published by the Free
+// Software Foundation, either version 3 of the License, or (at your option)
+// any later version. See LICENSE for the full text.
+//
+// Single-chip 16-bit SDR SDRAM controller with a per-master round-robin
+// arbiter, for the port map in docs/00-decisions.md D8.
+//
+// PROVENANCE
+//
+// The state machine follows meathax's System 32 controller
+// (third_party/s32/rtl/mem/sdram.sv, GPL-3.0, so licence-compatible per D7).
+// That is deliberate. It encodes two hazards that were found the hard way and
+// are invisible from a datasheet:
+//
+//   - Requests must be latched on the REQUEST RISING EDGE, not sampled as a
+//     level qualified by !pend && !ack. The level-sampled version has a
+//     one-cycle drop window: a requester that issues its next request in
+//     direct response to an ack presents a pulse whose first cycle is blocked
+//     by the still-clearing pend and whose second by the stretched ack. The
+//     transaction vanishes and the port hangs forever. Which transactions hit
+//     the window depends on arbitration history, so it appears as "adding an
+//     unrelated master broke the CPU".
+//
+//   - Completion must clear pend on the ack RISING EDGE and must do so BEFORE
+//     the new-request latch in the same process, so a chained request landing
+//     on the very edge that clears pend wins rather than vanishing.
+//
+// Reimplementing from scratch would have meant rediscovering both.
+//
+// WHAT IS DIFFERENT HERE
+//
+//   - Ports are a generic array rather than six copy-pasted blocks. Six
+//     near-identical hand-written port blocks is six chances to transpose an
+//     index, and the arbiter becomes a loop instead of a priority ladder
+//     repeated once per rotation position.
+//   - Any port may write. D8 puts V60 work RAM in external memory, so p0
+//     needs a write path; s32's read ports are read-only because all of its
+//     RAM is internal.
+//   - DQ is split into dq_i/dq_o/dq_oe. The tri-state lives at the top level
+//     where the physical pin is, which keeps this module and the device model
+//     straightforwardly simulatable.
+//   - Timing is parameterised, in clock cycles, and the same numbers are
+//     handed to sdram_model in simulation. Hardcoded cycle counts silently
+//     stop being correct when the clock changes, and nothing catches it.
+//   - dbg_req/dbg_grant are brought out for bw_monitor, so telemetry does not
+//     have to reach inside the module.
+//
+// REQUEST CONTRACT
+//
+// One transaction per request RISING EDGE. The address, write data and byte
+// enables are sampled on that edge. A request held high is serviced exactly
+// once Ã¢â‚¬â€� a requester expecting re-service per ack from a held level will
+// hang. Requesters must be single-outstanding.
+
+// LINT WAIVERS, deliberately narrow and listed rather than blanket.
+//
+// This file is PORTED and kept diffable against its origin, so it is not edited
+// for cosmetics. These are width-of-an-int and dead-signal notes in code that
+// carries its own passing testbench.
+//
+//   WIDTHEXPAND   int arithmetic in the round-robin arbiter, and a function
+//                 argument; functionally correct, not width-matched
+//   UNUSEDPARAM / UNUSEDSIGNAL   documentation params and signals dead in the
+//                 original
+//
+// If this file is ever edited for real, fix these and drop the waivers.
+/* verilator lint_off WIDTHEXPAND */
+/* verilator lint_off UNUSEDPARAM */
+/* verilator lint_off UNUSEDSIGNAL */
+
+`timescale 1ns/1ps
+
+module kaneko_sdram #(
+  // GEOMETRY. COL_BITS is the only free variable: the MiSTer SDRAM connector
+  // gives 13 address pins and 2 bank pins, so with 13 row bits the module size is
+  // decided entirely by the column count.
+  //
+  //    9 -> 8192 x 512  x 4 =  32 MB   (the 32 MB modules)
+  //   10 -> 8192 x 1024 x 4 =  64 MB
+  //   11 -> 8192 x 2048 x 4 = 128 MB
+  //
+  // Column bits map to A0..A9 then A11, A12 -- SKIPPING A10, which is the
+  // auto-precharge flag. That is why ten column bits taken as [10:1] aliases:
+  // it puts a column bit where the precharge flag lives. See the note below.
+  parameter int unsigned COL_BITS = 9,
+  parameter int unsigned ROW_BITS = 13,
+  parameter int unsigned BA_BITS  = 2,
+  parameter int unsigned NP = 5,      // read/write ports, see D8
+  // WHICH PORTS HAVE A DEADLINE.
+  //
+  // Round-robin gives every port an equal share, which is wrong when the ports
+  // have wildly different deadlines. The tile feeder must finish a LINE before
+  // the next one starts; the sprite engine has a whole FRAME. Under equal
+  // share the sprite ports take their slots on schedule, the tile feeder
+  // misses, and the sprite engine comfortably makes its own Ã¢â‚¬â€� which is exactly
+  // what the two overrun counters showed on hardware, and turning sprites off
+  // took the tilemap overruns to zero.
+  //
+  // A one in this mask marks a port that cannot wait. Urgent ports are served
+  // first, round-robin among themselves; everything else shares what is left,
+  // also round-robin. Default is all ones, which is the old behaviour exactly,
+  // so every existing harness measures what it always measured.
+  parameter logic [NP-1:0] URGENT = '1,
+  parameter logic [NP-1:0] AUDIO_CRIT = '0,
+  parameter logic [NP-1:0] BOOST = '0,
+
+  // Device timing, in clk cycles. Defaults suit -7E parts around 100 MHz.
+  parameter int unsigned T_RCD  = 2,
+  parameter int unsigned T_RP   = 2,
+  parameter int unsigned T_RC   = 8, // Pocket AS4C32M16MSA requires tRFC >=80ns @96MHz
+  parameter int unsigned T_RAS  = 5,
+  parameter int unsigned T_WR   = 2,
+  parameter int unsigned CL     = 3, // AS4C32M16MSA CL2 is limited to 83MHz
+
+  // Refresh cadence. 8192 rows per 64 ms is one per 781 cycles at 100 MHz;
+  // the margin below that absorbs a transfer in flight when the timer fires.
+  parameter int unsigned T_REFI = 700,
+
+  // Power-up delay. JEDEC wants >100 us of NOP before the first command.
+  // Rev1.4 -6/-7 physical SDRAM spec: >=200us before PRE/MRS.
+  // At the selected 96MHz controller clock 20000 = 208.3us.
+  parameter int unsigned INIT_NOP = 20000,
+
+  // Ack hold. Requesters on a slower synchronous clock must see exactly one
+  // rising edge with ack high, so this is 2 for a clk/2 requester.
+  parameter int unsigned ACK_HOLD = 2,
+  // Selected Pocket clients are read-only and sample solely while their ACK
+  // is asserted. All other users retain independent, held port results.
+  parameter bit SHARED_ACK_DATA = 1'b0
+) (
+  input  logic                 clk,
+  input  logic                 rst_n,
+  output logic                 ready,
+
+  // Read capture depth. **0 IS CL+3, NOT CL+2**, and the ordering is that way
+  // round on purpose: an unconnected port reads as zero, and zero has to be the
+  // value that matches sdram_model, so forgetting to wire it degrades to
+  // "works" rather than to "every burst arrives one word late".
+  //
+  // It was the other way round for one commit and tb_m1_boot, which does not
+  // wire this port and is built with -Wno-PINMISSING, silently got the hardware
+  // phase against the simulation model. The V60 halted after a single
+  // instruction and the trace read "0 distinct addresses" Ã¢â‚¬â€� a testbench
+  // reporting a clean absence of the thing it was measuring.
+  //
+  //   0 -> CL+3  (sdram_model, and the safe default)
+  //   1 -> CL+2  (the board: its device is clocked on the inverse of clk_sys)
+  //   2 -> CL+4
+  //   3 -> CL+5
+  input  logic [1:0]           rd_lat_sel,
+  // BONK-102: while asserted, BOOST ports get first choice inside the non-audio urgent tier.
+   input  logic                 deadline_boost,
+   // M93 GP2 ONLY: bounded CPU/MCU P0 service under saturated urgent traffic.
+   input  logic                 gp2_p0_fair_mode,
+
+  // SDRAM device
+  output logic                 sd_cke,
+  output logic                 sd_cs_n,
+  output logic                 sd_ras_n,
+  output logic                 sd_cas_n,
+  output logic                 sd_we_n,
+  output logic [1:0]           sd_ba,
+  output logic [12:0]          sd_a,
+  output logic [1:0]           sd_dqm,
+  output logic [15:0]          sd_dq_o,
+  output logic                 sd_dq_oe,
+  input  logic [15:0]          sd_dq_i,
+
+  // ROM download. Highest priority while it is active; game logic is held in
+  // reset during download, so starving the other ports costs nothing.
+  input  logic                 wr_req,
+  input  logic [AW:1]          wr_addr,
+  input  logic [15:0]          wr_din,
+  input  logic [1:0]           wr_be,
+  output logic                 wr_ack,
+
+  // Masters. Word-addressed; a burst port's address must be burst-aligned.
+  input  logic [NP-1:0]        p_req,
+  input  logic [NP-1:0]        p_we,
+  input  logic [NP-1:0][AW:1]  p_addr,
+  input  logic [NP-1:0][15:0]  p_din,
+  input  logic [NP-1:0][1:0]   p_be,
+  output logic [NP-1:0][63:0]  p_dout,
+  output logic [NP-1:0]        p_ack
+
+`ifdef BW_SIM_DIAGNOSTICS
+  , output logic [NP-1:0] dbg_req,
+    output logic [NP-1:0] dbg_grant
+`endif
+);
+
+  // Burst length per port, in 16-bit words. D8: p1 is tile character fetch and
+  // p2 is polygon/TGP data, both of which are consumed in runs, so they burst.
+  // The rest are single-word random access.
+  //
+  // p3 is the coprocessor's read-only regions Ã¢â‚¬â€� copro_data and the math tables.
+  // A coprocessor fetch is one 32-bit word, so it needs TWO 16-bit words, and
+  // only 1 and 4 are available: the capture below assembles the non-single case
+  // from cap[2], cap[1], cap[0], so a length of 2 would take two of those from
+  // stale slots. So it bursts 4 and the requester picks its half Ã¢â‚¬â€� see
+  // m1_integrated, which aligns the address down and selects on bit 1.
+  // PORT 0 BURSTS FOUR TOO. It used to return a single word, and a single-word
+  // read carries A10 -- auto-precharge -- on its FIRST command, because the
+  // first word is also the last. The row therefore closes tRCD+1 cycles after
+  // it was activated, which is inside tRAS on a real device and tolerated by a
+  // behavioural model. Ports 1 to 3 burst four and issue the precharge on the
+  // fourth, comfortably clear of it.
+  //
+  // That is the asymmetry the board showed: the tilemap copy engine and the
+  // character fetch read correctly on ports 2 and 3 while the CPU on port 0
+  // read zero from the same SDRAM, at every capture depth the OSD offers.
+  //
+  // A 64-bit p_dout holds four words, so the CPU's 32-bit access now takes ONE
+  // transaction instead of two -- which also removes the held-acknowledge
+  // hazard of study R32 rather than working around it.
+  // EVERY READ PORT BURSTS FOUR, AND THIS IS NO LONGER A LIST.
+  //
+  // It was `case (p) 0,1,2,3,4: 4; default: 1;`, a hand-maintained list that
+  // had to be extended every time a port was added. Port 5 was added for the
+  // OKI M6295's sample fetch and this was not, so the OKI alone got a
+  // single-word burst.
+  //
+  // That does not fail cleanly. p_dout is 64 bits and the capture registers
+  // hold their previous contents, so a one-word burst returns two correct
+  // bytes and six stale ones. kaneko_tilerom treats the whole 64 bits as its
+  // cache line, and jt6295 reads a six-byte phrase header out of it to get a
+  // sample's start and stop addresses Ã¢â‚¬â€� so the chip was handed two good bytes
+  // and four bytes of the last thing another port had read, and decoded a
+  // sample from nowhere. Silence, with every link in the chain reporting that
+  // it worked.
+  //
+  // There is no port that wants one word. A write is a single word and asks
+  // for that explicitly at the call site; a read always fills all four. So the
+  // per-port form is gone rather than corrected Ã¢â‚¬â€� a default that is wrong for
+  // every future port is a trap, not a default.
+  localparam logic [3:0] RD_BLEN = 4'd4;
+
+  localparam logic [3:0] C_NOP   = 4'b0111;   // {cs,ras,cas,we}
+  localparam logic [3:0] C_ACT   = 4'b0011;
+  localparam logic [3:0] C_READ  = 4'b0101;
+  localparam logic [3:0] C_WRITE = 4'b0100;
+  localparam logic [3:0] C_PRE   = 4'b0010;
+  localparam logic [3:0] C_REF   = 4'b0001;
+  localparam logic [3:0] C_MRS   = 4'b0000;
+
+  // Round trip from the edge that issues a READ to the edge that can read the
+  // captured word, counted term by term rather than guessed:
+  //
+  //   +1  cmd is registered, so the device sees the command one edge later
+  //   +CL the device presents data CL edges after it samples the command
+  //   +1  dq_i is registered into dq_r, which is what puts the pin-to-register
+  //       path in the input IOE instead of in a core timing arc
+  //   +1  the capture logic reads dq_r, which is a register output
+  //
+  // CL+3. The first version of this said CL+2 Ã¢â‚¬â€� the outbound register was
+  // counted and the capture read was not Ã¢â‚¬â€� and every read returned zero.
+  // This off-by-one has now cost the project six debugging sessions across
+  // four modules, which is why it is spelled out instead of asserted.
+  //
+  // THAT DERIVATION IS AGAINST sdram_model, AND THE BOARD DISAGREES.
+  //
+  // The model samples commands and presents data on the same clock edge the
+  // controller uses. The board does not: SDRAM_CLK is the inverse of clk_sys,
+  // so the device samples and drives half a period away, and the model's own
+  // header says that forwarded-clock phase is "deliberately not modelled
+  // here". Every term above is right and the total is still a simulation
+  // figure.
+  //
+  // Measured on hardware: the assembled line came back shifted right by one
+  // 16-bit word Ã¢â‚¬â€� the controller tagged the burst's word 1 as word 0. The
+  // V60's reset vector read FE104E where the ROM holds 4EF3D6, which is
+  // exactly bits [39:16] of the same burst. It hid for a session because the
+  // only other address fetched is word 0, where the ROM is 000d 000d 000d
+  // 000d and a one-word shift is invisible.
+  //
+  // So the capture point is selectable at run time rather than guessed one
+  // Quartus build at a time. `rd_lat_sel` picks CL+2 through CL+5; the
+  // pipeline is always the longest of those and the tag is injected at the
+  // chosen depth. Simulation ties it to 1 and keeps CL+3, so every existing
+  // harness measures what it always measured.
+  localparam int unsigned RD_LAT     = CL + 5;   // pipeline depth, the maximum
+  localparam int unsigned RD_LAT_DEF = CL + 3;   // what the model needs
+
+  // Which stage the tag is injected at, so it reaches slot 0 after that many
+  // cycles. Registered off the selector to keep a slow OSD bit out of the
+  // command path.
+  localparam integer DEPTH_BITS=(CL>=1&&CL<=4)?3:4;
+  logic [DEPTH_BITS-1:0] cap_depth;
+  // Synchronous, like the command block below Ã¢â‚¬â€� see the note there. Mixing the two
+  // disciplines on one reset net is what verilator's SYNCASYNCNET flags, and it is
+  // a real smell rather than a nuisance: half the module would reset on a different
+  // event from the other half.
+  always_ff @(posedge clk) begin
+    if (!rst_n) cap_depth <= DEPTH_BITS'(RD_LAT_DEF);
+    else case (rd_lat_sel)
+      // RANGE MOVED EARLIER, on hardware evidence. It was CL+2..CL+5, and the
+      // board needs EARLIER than CL+2: a write-then-read self-test of AA55,
+      // 5AA5, FF00, 00FF came back as 5AA5, FF00, 00FF, 00FF -- the burst
+      // shifted by exactly one 16-bit word, meaning capture starts one cycle
+      // too late. No setting in the old range could correct that, which is why
+      // cycling the OSD option produced garbage at every position and was
+      // wrongly read as "the phase is not involved".
+      2'd0:    cap_depth <= DEPTH_BITS'(CL + 1);   // unconnected lands here, by design
+      2'd1:    cap_depth <= DEPTH_BITS'(CL + 4); // late Pocket PHY sample; qualified by actual autotrainer
+      2'd2:    cap_depth <= DEPTH_BITS'(CL + 2);
+      default: cap_depth <= DEPTH_BITS'(CL + 3);
+    endcase
+  end
+
+  localparam int unsigned WIDX = NP;          // write port's grant index
+
+  // ADDRESS DECODE
+  //
+  // A 32 MB module is 8192 rows x 512 columns x 4 banks of 16-bit words, so
+  // 13 + 9 + 2 = 24 bits, which is exactly the [AW:1] word address the ports
+  // supply. Column is therefore NINE bits.
+  //
+  // s32's controller takes the column from [10:1] Ã¢â‚¬â€� ten bits Ã¢â‚¬â€� which with 13
+  // row bits and 2 bank bits needs 25 address bits and so overlaps bit 10
+  // between row and column. Copying that here would have aliased every
+  // address pair differing only in bit 10 onto one location, which reads as
+  // sporadic data corruption rather than as an address fault.
+  // Word-address width implied by the geometry: bank + row + column.
+  localparam int unsigned AW = BA_BITS + ROW_BITS + COL_BITS;
+
+  // Column value placed on the address bus, skipping A10.
+  function automatic logic [12:0] col_a(input logic [AW:1] a);
+    logic [11:0] c;
+    c = 12'(a[COL_BITS:1]);
+    col_a       = '0;
+    col_a[9:0]  = c[9:0];
+    col_a[10]   = 1'b0;      // no auto-precharge: the row stays open
+    col_a[11]   = c[10];
+    col_a[12]   = c[11];
+  endfunction
+
+  logic [3:0]  cmd;
+  assign {sd_cs_n, sd_ras_n, sd_cas_n, sd_we_n} = cmd;
+  assign sd_cke = 1'b1;
+
+  typedef enum logic [3:0] {
+    S_INIT, S_IDLE, S_DISPATCH, S_PRE_XFER, S_ACT, S_RCD,
+    S_RD, S_WR, S_WRRC, S_PRE_REF, S_REFW
+  } state_t;
+  state_t state;
+
+  // ---------------------------------------------------------------- mailbox
+  // Metadata is captured with the request because arbitration may delay a
+  // port long after the producer moved on to its next address.
+  logic [NP-1:0]        pend;
+  logic [NP-1:0][AW:1]  addr_p;
+  logic [NP-1:0][15:0]  din_p;
+  logic [NP-1:0][1:0]   be_p;
+  logic [NP-1:0]        we_p;
+  logic                 wr_pend;
+  logic [AW:1]          wr_addr_p;
+  logic [15:0]          wr_din_p;
+  logic [1:0]           wr_be_p;
+
+  logic [NP-1:0] req_d, ack_d;
+  logic          wr_req_d, wr_ack_d;
+
+`ifdef BW_SIM_DIAGNOSTICS
+  assign dbg_req = pend;
+`endif
+
+  int unsigned i;
+  always_ff @(posedge clk) begin
+    if (!rst_n) begin
+      pend <= '0; wr_pend <= 1'b0;
+      req_d <= '0; ack_d <= '0; wr_req_d <= 1'b0; wr_ack_d <= 1'b0;
+      addr_p <= '0; din_p <= '0; be_p <= '0; we_p <= '0;
+      wr_addr_p <= '0; wr_din_p <= '0; wr_be_p <= '0;
+    end else begin
+      req_d    <= p_req;
+      ack_d    <= p_ack;
+      wr_req_d <= wr_req;
+      wr_ack_d <= wr_ack;
+
+      // Completion first, so a request edge landing on the same edge that
+      // clears pend overrides it below rather than vanishing. See the header.
+      for (i = 0; i < NP; i = i + 1)
+        if (p_ack[i] && !ack_d[i]) pend[i] <= 1'b0;
+      if (wr_ack && !wr_ack_d) wr_pend <= 1'b0;
+
+      for (i = 0; i < NP; i = i + 1) begin
+        if (p_req[i] && !req_d[i]) begin
+          pend[i]   <= 1'b1;
+          addr_p[i] <= p_addr[i];
+          din_p[i]  <= p_din[i];
+          be_p[i]   <= p_be[i];
+          we_p[i]   <= p_we[i];
+        end
+      end
+      if (wr_req && !wr_req_d) begin
+        wr_pend   <= 1'b1;
+        wr_addr_p <= wr_addr;
+        wr_din_p  <= wr_din;
+        wr_be_p   <= wr_be;
+      end
+    end
+  end
+
+  // ------------------------------------------------------------- arbitration
+  // Round-robin over pending read/write ports, rotating after every grant so a
+  // master that always has a request outstanding Ã¢â‚¬â€� the V60 during a cache miss
+  // storm Ã¢â‚¬â€� cannot hold the bus. The write port sits above the rotation and
+  // only matters during ROM download.
+  logic [$clog2(NP)-1:0] rr_next;
+  // PORT-TAG WIDTH. Derived from NP, and it must be: the read-return tag was
+  // a hard-coded [2:0] and `grant[2:0]`, which is exactly wide enough for
+  // eight ports and silently wrong for nine. Adding the Z80's fetch as port 8
+  // aliased it onto port 0 -- its burst was written into p_dout[0] and it
+  // acknowledged port 0 -- so the tile feeder received the Z80's code and the
+  // Z80 waited forever. In simulation that surfaced as "p0 got the wrong
+  // data"; on hardware it would have been a black screen with a dead sound
+  // CPU and nothing pointing at the memory controller.
+  localparam int unsigned PW = $clog2(NP);
+
+  logic [$clog2(NP)-1:0] rr_grant;
+  logic                  rr_valid;
+
+  // ROTATE THE REQUEST MASK ONCE, THEN PRIORITY-ENCODE.
+  //
+  // Two earlier forms of this loop both sat on the critical path at 96 MHz.
+  // The first indexed with `(rr_next + j) % NP`, which is free while NP is a
+  // power of two and a REAL DIVIDER once it is not -- eighteen of them, nine
+  // iterations across two passes, costing 3.023 ns the moment the Z80's fetch
+  // took NP from 8 to 9. Replacing the modulo with a compare and subtract
+  // bought 3.5 ns and left nine ADDERS in a priority chain, twice, which came
+  // back at -0.009 ns as soon as anything else was added to the design.
+  //
+  // Both were the same mistake: doing the rotation per candidate. It only has
+  // to happen once. Rotate the pending mask right by rr_next so bit 0 is the
+  // port whose turn it is, take the lowest set bit, and rotate the index back
+  // -- one barrel shift, one priority encode over single bits, one adder,
+  // instead of eighteen adders in series.
+  //
+  // The behaviour is identical: urgent tier first, round-robin from rr_next
+  // within each tier, and kaneko_sdram's 133,020 checks say so.
+  function automatic [NP-1:0] rot_r(input [NP-1:0] m, input [PW-1:0] n);
+    logic [2*NP-1:0] dbl;
+    begin
+      dbl   = {m, m};
+      rot_r = dbl[n +: NP];
+    end
+  endfunction
+
+  // SCRATCH f07: reverse-rotate the isolated one-hot winner directly.
+  function automatic [NP-1:0] arb_rot_l(input [NP-1:0] m, input [PW-1:0] n);
+    arb_rot_l = (m << n) | (m >> (NP - n));
+  endfunction
+
+  // Lowest set bit. Written high-to-low so the last assignment wins and the
+  // result is the LOWEST index set, which is the nearest port in rotation
+  // order.
+  function automatic [PW-1:0] low_idx(input [NP-1:0] m);
+    int li;                      // not `i`: that name is taken further up
+    begin
+      low_idx = '0;
+      for (li = NP-1; li >= 0; li = li - 1) if (m[li]) low_idx = PW'(li);
+    end
+  endfunction
+
+  // BONK-103: synchronize the 48 MHz line deadline hint into the 96 MHz SDRAM domain.
+  // This keeps the renderer's line_busy signal out of the combinational arbiter/address critical path.
+   logic deadline_meta, deadline_fast;
+   logic gp2_p0_meta, gp2_p0_fast;
+   logic [1:0] gp2_p0_nonzero_grants;
+  always_ff @(posedge clk) begin
+     if (!rst_n) begin
+       deadline_meta <= 1'b0; deadline_fast <= 1'b0;
+       gp2_p0_meta <= 1'b0; gp2_p0_fast <= 1'b0;
+     end else begin
+       deadline_meta <= deadline_boost; deadline_fast <= deadline_meta;
+       gp2_p0_meta <= gp2_p0_fair_mode; gp2_p0_fast <= gp2_p0_meta;
+     end
+  end
+
+  // BONK-105: select the service class BEFORE rotating or encoding. Old
+  // RTL had four parallel rotators and encoders plus a 4:1 output mux on
+  // the 96 MHz critical path. This uses one of each without changing policy.
+  // b01: tile deadline boost is a preference, not permission to starve
+  // CPU/sprite traffic. After eight boosted transfers, service one waiting
+  // nonboost urgent port. Its own cursor prevents a repeating tile cadence
+  // from always selecting the same nonboost port. Audio retains first choice.
+  logic [3:0] boost_count;
+  logic [PW-1:0] fair_next;
+  wire [NP-1:0] arb_ready = pend & ~inflight;
+  // GP2 CPU ROM is physically routed to port9, not the family CPU port1.
+  // Keep all non-GP2 profiles' priority masks identical.
+  wire [NP-1:0] active_urgent=URGENT | (gp2_p0_fast ? NP'(10'b1000000000) : '0);
+  wire [NP-1:0] arb_aud_mask = arb_ready & AUDIO_CRIT;
+  wire [NP-1:0] arb_bst_mask = arb_ready & active_urgent & ~AUDIO_CRIT & BOOST;
+  wire [NP-1:0] arb_urg_mask = arb_ready & active_urgent & ~AUDIO_CRIT &
+                               ~(deadline_fast ? BOOST : '0);
+  wire [NP-1:0] arb_slk_mask = arb_ready & ~active_urgent;
+  wire arb_aud_any = |arb_aud_mask;
+  wire arb_bst_any = deadline_fast && (|arb_bst_mask);
+  wire arb_urg_any = |arb_urg_mask;
+  wire arb_slk_any = |arb_slk_mask;
+  // U127 EXPLICIT PARALLEL FAIR ARBITRATION -- source-only timing candidate.
+  // Eagerly encode normal and fairness grants from registered cursors;
+  // boost_count chooses between *finished* one-hot grants at the final mux.
+  // This removes boost_count->class/cursor->suffix->winner->priority-encode
+  // dependence measured as U104's genuine -0.598ns 96MHz worst setup path.
+  // R16: combine fairness with service-class choice, eliminating the
+  // serial regular-versus-fair one-hot mux on the address critical path.
+  wire arb_fair_window = deadline_fast && (boost_count == 4'd8);
+  wire arb_fair_due = arb_fair_window && arb_urg_any;
+  wire reg_sel_aud = arb_aud_any;
+  wire reg_sel_bst = !arb_aud_any && arb_bst_any && !arb_fair_due;
+  wire reg_sel_urg = !arb_aud_any && !arb_bst_any && arb_urg_any && !arb_fair_window;
+  wire reg_sel_slk = !arb_aud_any && !arb_bst_any && !arb_urg_any;
+  wire fair_sel_urg = !arb_aud_any && arb_fair_window;
+  // P028 hypothesis: choose first one-hot candidate independently per class
+  // before applying class priority, shortening readiness-to-payload depth.
+  function automatic [NP-1:0] arb_pick_onehot(
+      input [NP-1:0] mask, input [NP-1:0] suffix);
+    reg [NP-1:0] after_mask, candidates;
+    begin
+      after_mask = mask & suffix;
+      candidates = (|after_mask) ? after_mask : mask;
+      arb_pick_onehot = candidates & (~candidates + 1'b1);
+    end
+  endfunction
+  wire [NP-1:0] arb_reg_suffix, arb_fair_suffix;
+  genvar gi;
+  generate
+    for (gi=0; gi<NP; gi=gi+1) begin : gen_cursor_suffix
+      assign arb_reg_suffix[gi] = (rr_next <= PW'(gi));
+      assign arb_fair_suffix[gi] = (fair_next <= PW'(gi));
+    end
+  endgenerate
+  wire [NP-1:0] arb_class_oh =
+       (arb_pick_onehot(arb_aud_mask,arb_reg_suffix) & {NP{reg_sel_aud}}) |
+       (arb_pick_onehot(arb_bst_mask,arb_reg_suffix) & {NP{reg_sel_bst}}) |
+       (arb_pick_onehot(arb_urg_mask,arb_reg_suffix) & {NP{reg_sel_urg}}) |
+       (arb_pick_onehot(arb_slk_mask,arb_reg_suffix) & {NP{reg_sel_slk}}) |
+       (arb_pick_onehot(arb_urg_mask,arb_fair_suffix) & {NP{fair_sel_urg}});
+   // GP2 protected work RAM/MCU is P0, previously SLACK. When saturated
+   // urgent audio+BG requests never drain, grant P0 at least every 16th
+   // normal transfer, preserving 15/16 for original urgent classes.
+   // M512 adaptive CPU P0 rescue: preserve existing 1/16 service while
+   // video line fetch is active; otherwise double the worst-case minimum
+   // CPU/MCU P0 share to 1/8. >= (not ==) avoids missing rescue when
+   // the video deadline bit changes mid-window.
+   wire gp2_p0_rescue_due=gp2_p0_fast && arb_ready[0] &&
+      (&gp2_p0_nonzero_grants);
+   wire [NP-1:0] arb_grant_oh = gp2_p0_rescue_due ? {{(NP-1){1'b0}},1'b1} :
+       arb_class_oh;
+  // The valid one-hot grant directly encodes the selected and successor
+  // cursors in parallel, eliminating selected-index compare/add serial depth.
+  function automatic [PW-1:0] arb_encode_onehot(input [NP-1:0] oh,
+                                              input bit successor);
+    integer k;
+    begin
+      arb_encode_onehot = '0;
+      for(k=0;k<NP;k=k+1)
+        if (oh[k])
+          arb_encode_onehot = arb_encode_onehot |
+             (successor ? PW'((k==NP-1) ? 0 : k+1) : PW'(k));
+    end
+  endfunction
+  wire [PW-1:0] arb_grant_next_idx = arb_encode_onehot(arb_grant_oh,1'b1);
+  logic [AW:1] arb_addr_selected;
+  logic [15:0] arb_din_selected;
+  logic [1:0] arb_be_selected;
+  logic arb_we_selected;
+  always_comb begin
+    arb_addr_selected='0;arb_din_selected='0;
+    arb_be_selected='0;arb_we_selected=1'b0;
+    for(int k=0;k<NP;k++)begin
+      arb_addr_selected |= (addr_p[k] & {AW{arb_grant_oh[k]}});
+      arb_din_selected |= (din_p[k] & {16{arb_grant_oh[k]}});
+      arb_be_selected |= (be_p[k] & {2{arb_grant_oh[k]}});
+      arb_we_selected |= (we_p[k] & arb_grant_oh[k]);
+    end
+  end
+
+
+  always_comb begin
+    rr_valid = arb_aud_any || arb_bst_any || arb_urg_any || arb_slk_any;
+     rr_grant = (|arb_grant_oh) ? arb_encode_onehot(arb_grant_oh,1'b0) : rr_next;
+  end
+
+  // ------------------------------------------------------------- transfer
+  logic [$clog2(NP+1)-1:0] grant;
+  logic                    grant_is_wr;
+  logic [AW:1]             xfer_addr;
+  logic [3:0]              rd_total, rd_issued, rd_captured;
+  logic                    is_write;
+  logic [15:0]             din_r;
+  logic [1:0]              be_r;
+  logic [15:0]             cap_buf [4];
+
+  // ROW STATE IS PER BANK
+  //
+  // The device holds one open row in each of its four banks, and the first
+  // version of this controller tracked a single one and closed all four with
+  // a precharge-all on every row change. With five masters interleaving, that
+  // meant p0's access evicted p1's row and almost every transfer became a row
+  // miss Ã¢â‚¬â€� a 16-cycle transfer instead of 10. Tracking each bank separately
+  // and precharging only the bank actually being reused is what lets the
+  // masters coexist, because D8 puts them in different address regions and
+  // therefore usually in different banks.
+  logic [3:0]  bank_open;
+  logic [ROW_BITS-1:0] bank_row [4];
+  // Cycles still owed to tRAS before that bank's row may be precharged. With
+  // auto-precharge the device enforced this internally; taking that back means
+  // taking the obligation back with it.
+  logic [3:0]  ras_cnt [4];
+
+  logic [1:0]  tbank;
+  logic [ROW_BITS-1:0] trow;
+  // GP2-199 private address permutation (physical bank only, all ports).
+  // Original SDRAM bank[1:0] XOR the two logical ROW bits that encode
+  // SUB 0x400000/440000/480000/4C0000 planes, leaving the original
+  // ROW and COLUMN pins unchanged. Since ROW is unchanged the mapping
+  // is reversible, with no word alias for any BANK,ROW,COL combination.
+  // Must not be promoted without original ROM/JEDEC/video/STA evidence.
+  assign tbank = xfer_addr[AW:AW-1] ^ trow[8:7];
+  assign trow  = xfer_addr[AW-2:COL_BITS+1];
+
+  // A transfer whose bank and row are already open skips PRECHARGE and
+  // ACTIVATE. This is the entire reason locality is worth anything: measured
+  // before it existed, sequential traffic ran at exactly the same rate as
+  // random Ã¢â‚¬â€� 0.263 words/cycle either way on a 4-word burst port Ã¢â‚¬â€� because
+  // every read closed the row behind itself.
+  logic        row_hit;
+  wire [3:0] row_match;
+  genvar rb;
+  generate for(rb=0;rb<4;rb=rb+1) begin: g_row_match
+    assign row_match[rb] = bank_open[rb] && (bank_row[rb] == trow);
+  end endgenerate
+  assign row_hit = row_match[tbank];
+  // SCRATCH only: sample current bank/row status at dispatch preparation edge.
+  // The selected request stays unchanged until the next S_DISPATCH cycle.
+  // Counter ready/tRAS remains live in S_DISPATCH, to avoid a 1-cycle stale edge.
+
+
+  // Refresh needs every bank closed, so it must wait for the longest
+  // outstanding tRAS rather than just the one it happens to look at.
+  logic ras_any;
+  assign ras_any = (ras_cnt[0] != 0) || (ras_cnt[1] != 0)
+                || (ras_cnt[2] != 0) || (ras_cnt[3] != 0);
+
+  logic [15:0]              init_cnt;
+  logic [$clog2(T_REFI+1)-1:0] ref_cnt;
+  logic                     ref_pend;
+  logic [3:0]               wait_cnt;
+  logic [15:0]              dq_r;
+
+  // TAGGED READ CAPTURE
+  //
+  // The first version had one shared capture buffer and stalled each transfer
+  // until its own data had drained Ã¢â‚¬â€� S_RDW waiting for the pipeline to empty.
+  // That is five dead cycles on a ten-cycle row-hit burst, 40% of the
+  // transfer, spent idle waiting for words already in flight.
+  //
+  // Instead every CAS carries a tag naming the port it belongs to and which
+  // word of that port's burst it is. Capture then depends only on the tag, so
+  // the issue side never waits: it can activate a row or issue the next
+  // transfer's CAS while earlier data is still on its way back. Per-port
+  // buffers are what make that safe Ã¢â‚¬â€� a shared one would interleave two
+  // masters' words into the same array.
+  logic [RD_LAT-1:0]        tag_v;
+  logic [RD_LAT-1:0][PW-1:0] tag_p;     // port index, PW bits -- see above
+  logic [RD_LAT-1:0][1:0]   tag_w;      // word index within the burst
+  logic [RD_LAT-1:0]        tag_last;
+  // P011: exact per-port capture scratch in small asynchronous MLABs.
+  // Keep original tag-indexed semantics even with out-of-order phase changes.
+  wire [2:0][15:0] cap_selected;
+  wire [NP-1:0] cap_port;
+  genvar cp, cw;
+  generate for(cp=0;cp<NP;cp=cp+1)begin:cap_select
+    assign cap_port[cp]=tag_v[0] && tag_p[0]==PW'(cp);
+  end endgenerate
+  wire [2:0] cap_word=3'b001<<tag_w[0];
+  generate
+    if (NP<=32) begin : cap_mlab
+      for(cw=0;cw<3;cw=cw+1) begin : lane
+        wire cap_we = tag_v[0] && cap_word[cw];
+        // Logical validity supplies reset-to-zero without clearing the RAM.
+        logic [NP-1:0] valid;
+        logic [15:0] last_data;
+        logic [PW-1:0] last_addr;
+        logic last_valid;
+        wire [15:0] ram_q;
+        always_ff @(posedge clk) begin
+          if (!rst_n) begin valid <= '0; last_valid <= 1'b0; end
+          else if (state != S_INIT && cap_we) begin
+            valid[tag_p[0]] <= 1'b1;
+            last_addr <= tag_p[0]; last_data <= dq_r; last_valid <= 1'b1;
+          end
+        end
+        wire [4:0] cap_addr = 5'(tag_p[0]);
+        altdpram #(.width(16),.widthad(5),.numwords(32),
+          .intended_device_family("Cyclone V"),.ram_block_type("MLAB"),
+          .lpm_type("altdpram"),.use_eab("ON"),
+          .indata_reg("INCLOCK"),.wraddress_reg("INCLOCK"),.wrcontrol_reg("INCLOCK"),
+          .rdaddress_reg("UNREGISTERED"),.rdcontrol_reg("UNREGISTERED"),
+          .outdata_reg("UNREGISTERED"),.read_during_write_mode_mixed_ports("DONT_CARE"),
+          .width_byteena(1)) cap_ram(
+          .wren(rst_n && state!=S_INIT && cap_we),.data(dq_r),
+          .wraddress(cap_addr),.inclock(clk),.inclocken(1'b1),
+          .rden(1'b1),.rdaddress(cap_addr),.wraddressstall(1'b0),
+          .rdaddressstall(1'b0),.byteena(1'b1),.outclock(clk),
+          .outclocken(1'b1),.aclr(1'b0),.sclr(1'b0),.q(ram_q));
+        // Latest write per lane is forwarded indefinitely until the next write,
+        // removing mixed-port same-address ambiguity from the vendor primitive.
+        wire [15:0] read_data = last_valid && last_addr == tag_p[0] ? last_data : ram_q;
+        assign cap_selected[cw] = valid[tag_p[0]] ? read_data : 16'd0;
+      end
+    end else begin : cap_generic
+      logic [NP-1:0][2:0][15:0] cap;
+      always_ff @(posedge clk) begin
+        if(!rst_n) cap <= '0;
+        else if(state!=S_INIT && tag_v[0]) begin
+          for(int cp=0;cp<NP;cp++) begin
+            for(int cw=0;cw<3;cw++) begin
+              if(cap_port[cp] && cap_word[cw]) cap[cp][cw]<=dq_r;
+            end
+          end
+        end
+      end
+      assign cap_selected=cap[tag_p[0]];
+    end
+  endgenerate
+
+
+  // Acks are per port now. A single shared hold counter was fine when only one
+  // transfer existed at a time; with two ports in flight it would clear the
+  // other port's ack early.
+  localparam integer ACK_BITS=(ACK_HOLD==1||ACK_HOLD==2)?1:2;
+  logic [NP-1:0][ACK_BITS-1:0] ack_cnt;
+  logic [ACK_BITS-1:0] wack_cnt;
+
+  // Cycles until this bank's last outstanding read data has landed. A bank may
+  // not be precharged while its own read is still returning, but other banks
+  // are free Ã¢â‚¬â€� which is the entire point of overlapping.
+  logic [DEPTH_BITS-1:0]    rd_bank_cnt [4];
+
+  // Ports with a transfer issued but not yet acknowledged.
+  //
+  // `pend` alone cannot serve this purpose. It means "wants service" and only
+  // clears on the ack, which used to be safe only because each transfer
+  // stalled until its own data had drained. Once the pipeline removed that
+  // stall, the FSM returned to arbitration while the data was still in flight,
+  // saw pend still set, and dispatched the very same transaction again Ã¢â‚¬â€�
+  // duplicate CAS commands, duplicate acks, and every port reading one
+  // delivery behind. The arbiter must therefore skip a port that is already
+  // being served, which is what this is.
+  logic [NP-1:0]            inflight;
+  logic                     wr_inflight;
+
+  logic pipe_busy;
+  assign pipe_busy = |tag_v;
+
+  // Source-only FPGA pin register candidate. Identical value as original
+  // sd_dq_oe on EVERY rising clk edge, including reset and S_WR stall.
+  // No control-flow assignment to this register from the SDRAM FSM:
+  // reset becomes combinational D input so that Quartus may use the
+  // output-enable I/O FF without incompatible load+clear controls.
+  // Async assertion of the local PLL epoch reset releases DQ even if
+  // the fast clock stops. Deassertion remains synchronized by the epoch FFs.
+  always_ff @(posedge clk or negedge rst_n) begin
+    if (!rst_n) sd_dq_oe <= 1'b0;
+    else sd_dq_oe <= (state == S_WR) && !pipe_busy;
+  end
+  always_ff @(posedge clk) begin
+    // DQM is independent on Pocket. Always drive the mask during init.
+    sd_dqm <= (!rst_n || state == S_INIT) ? 2'b11 :
+              ((state == S_WR) && !pipe_busy) ? ~be_r : 2'b00;
+  end
+
+  // GP2 M1334: unconditional pin FF for SDRAM address; one clock per command.
+  // Old monolithic reset branch inferred a register load; Quartus 176279
+  // refused to pack these address FFs into the actual I/O pin cells.
+  // SDRAM command still resets to NOP, making address during reset unused.
+  logic [12:0] sd_a_pin_next;
+  always_comb begin
+    sd_a_pin_next=13'd0;
+    case(state)
+      S_INIT: begin
+        if(init_cnt==16'd400) sd_a_pin_next=13'h400;
+        else if(init_cnt==16'd200) sd_a_pin_next=13'(CL << 4); // BL=1, sequential, programmed CL
+        // EMRS (BA=2) at count 100 selects full-array refresh, full drive.
+      end
+      S_IDLE: if(ref_pend && !pipe_busy && !ras_any) sd_a_pin_next=13'h400;
+      S_DISPATCH: if(!row_hit && bank_open[tbank] &&
+                     ras_cnt[tbank]==0 && rd_bank_cnt[tbank]==0)
+                    sd_a_pin_next=13'h000;
+      S_ACT: sd_a_pin_next=13'(xfer_addr[AW-2:COL_BITS+1]);
+      S_WR: if(!pipe_busy) sd_a_pin_next=col_a(xfer_addr); // independent Pocket DQM, A11/A12 stay zero on WRITE
+      S_RD: sd_a_pin_next=col_a(xfer_addr);
+      default: ;
+    endcase
+  end
+  // One unconditional positive-edge register per address bit. The old DDR
+  // instance sampled identical high/low inputs and repeated them at falling edge.
+  // No reset or clock enable: eligible for actual fast output IO register packing.
+  always_ff @(posedge clk) sd_a <= sd_a_pin_next;
+  // BA matters only on ACT, READ, WRITE, MRS and individual PRE.
+  // Keep the physical bank register independent of the row-hit and
+  // precharge eligibility cones; command/transaction timing is unchanged.
+  // During NOP, REF and all-bank PRE the address is don't-care.
+  always_ff @(posedge clk)
+    sd_ba <= (state == S_INIT) ? ((init_cnt == 16'd100) ? 2'b10 : 2'b00) : tbank;
+
+
+
+  // A port is "granted" for telemetry while its transfer is in flight, not
+  // merely on the cycle it was selected. Bandwidth is a question about
+  // occupancy, and counting selection edges would report a fraction of it.
+  // With the pipeline this is genuinely several ports at once, which is what
+  // the telemetry is there to show.
+`ifdef BW_SIM_DIAGNOSTICS
+  assign dbg_grant = inflight;
+`endif
+
+  // SYNCHRONOUS RESET, DELIBERATELY, and it is about the pins rather than style.
+  //
+  // Template.qsf asks for `Fast Output Register=ON` on `SDRAM_*` so the command and
+  // address registers sit in the I/O cells, where clock-to-output is short and
+  // fixed. With an ASYNC reset the fitter refuses, sixteen times:
+  //
+  //   Warning (176279): Can't pack register node "sd_a[8]" into I/O pin
+  //     "SDRAM_A[8]". The node cannot simultaneously use clear and load signals.
+  //
+  // A Cyclone V I/O register has one or the other. `sd_a` needs the load, so the
+  // asynchronous clear is what has to go Ã¢â‚¬â€� as a synchronous reset it becomes part
+  // of the D-side logic and the register itself can live in the pin.
+  //
+  // Safe here because clk_sys free-runs from the PLL and rst_n is held through
+  // lock, so the first clocked edges after lock perform the reset. Nothing in this
+  // controller needs to be reset while its clock is stopped.
+  always_ff @(posedge clk) begin
+    if (!rst_n) begin
+      // cmd IS RESET AND THE OTHERS ARE NOT, deliberately.
+      //
+      // A synchronous reset did not let these pack into the I/O cells either Ã¢â‚¬â€�
+      // Quartus counts it as a clear just the same, and the warning stayed at
+      // sixteen. The clear has to be gone, not merely synchronous.
+      //
+      // cmd keeps its reset because a garbage command at power-up would be issued
+      // to the device. sd_a, sd_ba and sd_dqm are don't-care whenever cmd is NOP,
+      // and the init sequence writes all three before the first real command, so
+      // their power-up value is unobservable.
+      cmd <= C_NOP;
+
+      sd_dq_o <= '0;
+      state <= S_INIT; ready <= 1'b0;
+      init_cnt <= 16'(INIT_NOP);
+      ref_cnt <= '0; ref_pend <= 1'b0;
+      bank_open <= '0;
+      for (int b = 0; b < 4; b++) begin bank_row[b] <= '0; ras_cnt[b] <= '0; end
+      tag_v <= '0; tag_p <= '0; tag_w <= '0; tag_last <= '0;
+      ack_cnt <= '0; wack_cnt <= '0; inflight <= '0; wr_inflight <= 1'b0;
+      for (int b = 0; b < 4; b++) rd_bank_cnt[b] <= '0;
+      p_ack <= '0; wr_ack <= 1'b0;
+      grant <= '0; grant_is_wr <= 1'b0; rr_next <= '0;
+       boost_count <= '0; fair_next <= '0;
+       gp2_p0_nonzero_grants <= 2'd0;
+      rd_total <= 4'd1; rd_issued <= '0; rd_captured <= '0;
+      is_write <= 1'b0; xfer_addr <= '0; din_r <= '0; be_r <= '0;
+      wait_cnt <= '0; dq_r <= '0;
+    end else begin
+      cmd      <= C_NOP;
+      // Proven B.Rap/Chase: deterministic NOP-cycle address enables fast I/O packing.
+      // sd_dq_oe is registered independently below; no FF enable/clear.
+      dq_r     <= sd_dq_i;
+
+      for (int q = 0; q < NP; q++) begin
+        if (ack_cnt[q] != 0) ack_cnt[q] <= ack_cnt[q] - 1'b1;
+        else p_ack[q] <= 1'b0;
+        // inflight must clear on the SAME edge as pend, not on the delivery
+        // edge one cycle earlier. The mailbox clears pend when it observes the
+        // ack rising, so clearing inflight at delivery opens a one-cycle window
+        // where pend still holds the finished transaction and inflight no
+        // longer blocks it Ã¢â‚¬â€� and the arbiter re-dispatches the completed
+        // transaction's stale address. That returned the previous word for
+        // every read, which looks like a broken data path and is not one.
+        if (p_ack[q] && !ack_d[q]) inflight[q] <= 1'b0;
+      end
+      if (wr_ack && !wr_ack_d) wr_inflight <= 1'b0;
+      if (wack_cnt != 0) wack_cnt <= wack_cnt - 1'b1;
+      else wr_ack <= 1'b0;
+
+      if (!deadline_fast || !arb_urg_any) boost_count <= '0;
+
+      if (state == S_INIT) begin
+        init_cnt <= init_cnt - 1'b1;
+        // Pocket LP SDRAM: >=200us NOP, PRE-all, eight REF, MRS, then EMRS.
+        // Spacing is generous rather than minimal; this runs once.
+        case (init_cnt)
+          16'd400: begin cmd <= C_PRE; end
+          16'd360, 16'd350, 16'd340, 16'd330,
+          16'd320, 16'd310, 16'd300, 16'd290: cmd <= C_REF;
+          16'd200: begin
+            cmd   <= C_MRS;
+          end
+          16'd100: begin cmd <= C_MRS; end // EMRS, all zero
+          16'd1: begin ready <= 1'b1; state <= S_IDLE; end
+          default: ;
+        endcase
+      end else begin
+
+        for (int b = 0; b < 4; b++)
+          if (ras_cnt[b] != 0) ras_cnt[b] <= ras_cnt[b] - 1'b1;
+
+        ref_cnt <= ref_cnt + 1'b1;
+        if (ref_cnt == ($clog2(T_REFI+1))'(T_REFI)) begin
+          ref_cnt  <= '0;
+          ref_pend <= 1'b1;
+        end
+
+        for (int b = 0; b < 4; b++)
+          if (rd_bank_cnt[b] != 0) rd_bank_cnt[b] <= rd_bank_cnt[b] - 1'b1;
+
+        // Read capture, driven entirely by the tag that travelled with the CAS.
+        tag_v    <= {1'b0, tag_v[RD_LAT-1:1]};
+        tag_p    <= {PW'(0), tag_p[RD_LAT-1:1]};
+        tag_w    <= {2'd0, tag_w[RD_LAT-1:1]};
+        tag_last <= {1'b0, tag_last[RD_LAT-1:1]};
+        if (tag_v[0]) begin
+          if (tag_last[0]) begin
+            p_ack[tag_p[0]]    <= 1'b1;
+            ack_cnt[tag_p[0]]  <= ACK_BITS'(ACK_HOLD - 1);
+          end
+        end
+
+        case (state)
+          S_IDLE: begin
+            if (ref_pend && !pipe_busy && !ras_any) begin
+              cmd       <= C_PRE;
+              bank_open <= '0;
+              wait_cnt <= 4'(T_RP - 1);
+              state    <= S_PRE_REF;
+            end else if (!ref_pend &&
+                         ((wr_pend && !wr_inflight) || rr_valid)) begin
+              // No new transfer once a refresh is due. Refresh needs every
+              // bank precharged and the read pipeline empty, and under
+              // continuous traffic the pipeline is never empty Ã¢â‚¬â€� so without
+              // this the refresh waits forever. The device model caught it
+              // immediately once the drain stall was removed; on hardware it
+              // would have been silent data decay, which is about the worst
+              // failure to debug in the field.
+              //
+              // The cost is a bubble of roughly a drain plus tRP plus tRC once
+              // every T_REFI cycles, which is a couple of percent.
+              // A write drives DQ, so it may not be issued while read data is
+              // still returning on the same wires. Reads have no such
+              // restriction, which is what lets them overlap.
+              logic [AW:1] sel;
+              if (wr_pend && !wr_inflight) begin
+                grant       <= ($clog2(NP+1))'(WIDX);
+                grant_is_wr <= 1'b1;
+                wr_inflight <= 1'b1;
+                sel         = wr_addr_p;
+                din_r       <= wr_din_p;
+                be_r        <= wr_be_p;
+                is_write    <= 1'b1;
+                rd_total    <= 4'd1;
+              end else begin
+                grant       <= ($clog2(NP+1))'(rr_grant);
+                grant_is_wr <= 1'b0;
+                sel         = arb_addr_selected;
+                din_r       <= arb_din_selected;
+                be_r        <= arb_be_selected;
+                is_write    <= arb_we_selected;
+                rd_total    <= arb_we_selected ? 4'd1 : RD_BLEN;
+                // Writes take it too: a port writing is equally in flight and
+                // equally must not be re-selected before it completes.
+                 // Preserve bitwise ACK-clears from earlier in this block.
+                 // A valid grant is one-hot: never encode then decode to set it.
+                 for (int k=0;k<NP;k++)
+                   if (arb_grant_oh[k]) inflight[k] <= 1'b1;
+                 if (!gp2_p0_fast || !arb_ready[0] || rr_grant==PW'(0))
+                   gp2_p0_nonzero_grants <= 2'd0;
+                 else if (gp2_p0_nonzero_grants<2'd3)
+                   gp2_p0_nonzero_grants <= gp2_p0_nonzero_grants+1'b1;
+                rr_next     <= arb_grant_next_idx;
+                if (deadline_fast && (|(BOOST & arb_grant_oh))) begin
+                  if (boost_count != 4'd8) boost_count <= boost_count + 1'b1;
+                end else if (|(active_urgent & ~AUDIO_CRIT & arb_grant_oh)) begin
+                  boost_count <= '0;
+                  fair_next <= arb_grant_next_idx;
+                end
+              end
+
+              xfer_addr   <= sel;
+              rd_issued   <= '0;
+              rd_captured <= '0;
+              // A dedicated dispatch cycle keeps the port mux and the row
+              // comparator out of the command-output timing cone. Requesters
+              // wait for ack, so this costs latency, not semantics.
+              state <= S_DISPATCH;
+            end
+          end
+
+          S_DISPATCH: begin
+            if (row_hit) begin
+              state <= is_write ? S_WR : S_RD;
+            end else if (bank_open[tbank]) begin
+              // Precharge only the bank being reused: A10 low with the bank
+              // address, not the precharge-all the first version used. tRAS is
+              // owed from the ACTIVATE that opened this bank's row.
+              // rd_bank_cnt is defensive and, at this FSM's spacing, not
+              // currently reachable Ã¢â‚¬â€� deleting it changes no test result. The
+              // reason is structural, not a missing case: the earliest a
+              // precharge can follow that bank's last CAS is CAS -> S_IDLE ->
+              // S_DISPATCH, which lands exactly on the cycle the data is due,
+              // never before it. It is kept because that margin is one state
+              // wide, and any future shortening of the dispatch path would
+              // start truncating read bursts silently.
+              if (ras_cnt[tbank] == 0 && rd_bank_cnt[tbank] == 0) begin
+                cmd              <= C_PRE;
+
+                bank_open[tbank] <= 1'b0;
+                wait_cnt         <= 4'(T_RP - 1);
+                state            <= S_PRE_XFER;
+              end
+            end else begin
+              state <= S_ACT;
+            end
+          end
+
+          S_PRE_XFER: begin
+            if (wait_cnt == 0) state <= S_ACT;
+            else wait_cnt <= wait_cnt - 1'b1;
+          end
+
+          S_ACT: begin
+            cmd       <= C_ACT;
+
+            bank_row[tbank]  <= trow;
+            bank_open[tbank] <= 1'b1;
+            ras_cnt[tbank]   <= 4'(T_RAS - 1);
+            wait_cnt  <= 4'(T_RCD - 1);
+            state     <= S_RCD;
+          end
+
+          S_RCD: begin
+            if (wait_cnt == 0) state <= is_write ? S_WR : S_RD;
+            else wait_cnt <= wait_cnt - 1'b1;
+          end
+
+          S_WR: begin
+            // ACT/PRE can overlap earlier READ data return, but the WRITE
+            // command and DQ drive MUST wait until the real read pipeline is empty.
+            if (!pipe_busy) begin
+            cmd      <= C_WRITE;
+
+            // Physical MiSTer XS/XS-DS byte masks are SAME pins as A11/A12.
+            // A11=LDQM and A12=UDQM during WRITE, A10 remains 0.
+            // These 2 high bits are NOT independent SDRAM_DQML/H pins
+            // on the official 40pin memory connector. For COL_BITS<=10,
+            // these address bits are unused for column READ/WRITE.
+            // Keep row address bits intact for ACTIVATE elsewhere.
+            sd_dq_o  <= din_r;
+            // DQ output-enable derives from this same S_WR / !pipe_busy condition.
+            // Hold past tWR and tRAS before anything can precharge this row.
+            // The row is left open on purpose: a download write stream is
+            // sequential and the next word usually hits the same row.
+            wait_cnt <= 4'((T_WR > T_RAS - T_RCD) ? T_WR : T_RAS - T_RCD);
+            state    <= S_WRRC;
+            end
+          end
+
+          S_WRRC: begin
+            if (wait_cnt == 4'((T_WR > T_RAS - T_RCD) ? T_WR : T_RAS - T_RCD)) begin
+              if (grant_is_wr) begin
+                wr_ack   <= 1'b1;
+                wack_cnt <= ACK_BITS'(ACK_HOLD - 1);
+              end else begin
+                p_ack[grant]    <= 1'b1;
+                ack_cnt[grant]  <= ACK_BITS'(ACK_HOLD - 1);
+              end
+            end
+            if (wait_cnt == 0) state <= S_IDLE;
+            else wait_cnt <= wait_cnt - 1'b1;
+          end
+
+          S_RD: begin
+            // One READ per cycle. The last one carries A10, requesting
+            // auto-precharge, so the row closes without a separate command.
+            cmd        <= C_READ;
+
+            // A10 low: the row stays open so the next transfer to it can skip
+            // PRECHARGE and ACTIVATE entirely. A10 is the auto-precharge bit
+            // and the column is nine bits, so A9 is padded explicitly Ã¢â‚¬â€� a
+            // packing of {3'b000, x, col} would land x on A9, which the device
+            // ignores.
+            // Injected at the selected depth, not at the top of the
+            // pipeline: the tag reaches slot 0 after cap_depth cycles, which
+            // is what decides which bus word is called word 0.
+            tag_v[cap_depth-1]    <= 1'b1;
+            tag_p[cap_depth-1]    <= grant[PW-1:0];
+            tag_w[cap_depth-1]    <= rd_issued[1:0];
+            tag_last[cap_depth-1] <= (rd_issued + 1'b1 == rd_total);
+            rd_bank_cnt[tbank]    <= cap_depth;
+            // Bursts wrap inside the open row: incrementing the full address
+            // would walk off the end of the row on the last column and read
+            // from a row that was never activated.
+            xfer_addr[COL_BITS:1] <= xfer_addr[COL_BITS:1] + 1'b1;
+            rd_issued  <= rd_issued + 1'b1;
+            if (rd_issued + 1'b1 == rd_total) begin
+              // Straight back to arbitration. The row stays open, and the data
+              // still in flight is the tag pipeline's problem, not this state
+              // machine's Ã¢â‚¬â€� which is the change that removes the drain stall.
+              state <= S_IDLE;
+            end
+          end
+
+          S_PRE_REF: begin
+            if (wait_cnt == 0) begin
+              cmd       <= C_REF;
+              bank_open <= '0;
+              ref_pend  <= 1'b0;
+              wait_cnt <= 4'(T_RC - 1);
+              state    <= S_REFW;
+            end else wait_cnt <= wait_cnt - 1'b1;
+          end
+
+          S_REFW: begin
+            if (wait_cnt == 0) state <= S_IDLE;
+            else wait_cnt <= wait_cnt - 1'b1;
+          end
+
+          default: state <= S_IDLE;
+        endcase
+      end
+    end
+  end
+
+  // The S_RD state always issues four CAS commands, then crosses S_IDLE
+  // and S_DISPATCH before another burst. Final CAS edges are >=6 clocks
+  // apart, even on row hits. Capture phase changes shift tag latency by
+  // at most three clocks, so completed read tags are >=3 clocks apart.
+  // The selected two-clock read ACK windows therefore cannot overlap.
+  // No p_we transactions or post-ACK p_dout consumers are permitted here;
+  // the independent loader wr_ack never consumes p_dout.
+  generate
+    if (SHARED_ACK_DATA && ACK_HOLD <= 3) begin : g_shared_result
+      logic [63:0] shared_result;
+      always_ff @(posedge clk) begin
+        if (!rst_n) shared_result <= '0;
+        else if (state != S_INIT && tag_v[0] && tag_last[0]) begin
+      if (tag_w[0] == 2'd0)
+        shared_result <= {48'd0, dq_r};
+      else
+        shared_result <= {dq_r, cap_selected[2], cap_selected[1], cap_selected[0]};
+        end
+      end
+      assign p_dout = {NP{shared_result}};
+    end else begin : g_held_results
+      always_ff @(posedge clk) begin
+        if (!rst_n) p_dout <= '0;
+        else if (state != S_INIT && tag_v[0] && tag_last[0]) begin
+      if (tag_w[0] == 2'd0)
+        p_dout[tag_p[0]] <= {48'd0, dq_r};
+      else
+        p_dout[tag_p[0]] <= {dq_r, cap_selected[2], cap_selected[1], cap_selected[0]};
+        end
+      end
+    end
+  endgenerate
+
+endmodule
+
+/* verilator lint_on WIDTHEXPAND */
+/* verilator lint_on UNUSEDPARAM */
+/* verilator lint_on UNUSEDSIGNAL */

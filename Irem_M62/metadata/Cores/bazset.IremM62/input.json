@@ -1,0 +1,62 @@
+{
+  "input": {
+    "magic": "APF_VER_1",
+    "controllers": [
+      {
+        "type": "default",
+        "mappings": [
+          {
+            "id": 0,
+            "name": "Action 1",
+            "key": "pad_btn_a"
+          },
+          {
+            "id": 1,
+            "name": "Action 2",
+            "key": "pad_btn_b"
+          },
+          {
+            "id": 6,
+            "name": "Start",
+            "key": "pad_btn_start"
+          },
+          {
+            "id": 7,
+            "name": "Coin",
+            "key": "pad_btn_select"
+          },
+          {
+            "id": 2,
+            "name": "Start 2P",
+            "key": "pad_btn_x"
+          }
+        ]
+      },
+      {
+        "type": "default",
+        "mappings": [
+          {
+            "id": 0,
+            "name": "Action 1",
+            "key": "pad_btn_a"
+          },
+          {
+            "id": 1,
+            "name": "Action 2",
+            "key": "pad_btn_b"
+          },
+          {
+            "id": 6,
+            "name": "Start",
+            "key": "pad_btn_start"
+          },
+          {
+            "id": 7,
+            "name": "Coin",
+            "key": "pad_btn_select"
+          }
+        ]
+      }
+    ]
+  }
+}

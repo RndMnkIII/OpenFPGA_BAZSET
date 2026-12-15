@@ -1,0 +1,20 @@
+{
+    "data":  {
+                 "magic":  "APF_VER_1",
+                 "data_slots":  [
+                                    {
+                                        "name":  "Arcade ROM",
+                                        "id":  0,
+                                        "required":  true,
+                                        "parameters":  8,
+                                        "extensions":  [
+                                                           "rom"
+                                                       ],
+                                        "size_exact":  266240,
+                                        "size_maximum":  266240,
+                                        "address":  "0x00000000",
+                                        "filename":  "solomon.rom"
+                                    }
+                                ]
+             }
+}

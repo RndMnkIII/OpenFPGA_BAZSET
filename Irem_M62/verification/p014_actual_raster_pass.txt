@@ -1,0 +1,1 @@
+PASS all 11 actual native raster and APF slot tests (Verilator)

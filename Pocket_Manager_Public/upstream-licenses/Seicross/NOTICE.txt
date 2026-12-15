@@ -1,0 +1,7 @@
+Seicross Arcade Multi, Pocket adaptation by BAZSET. Original games and trademarks belong to their rights holders.
+Original MiSTer Seicross core: Andrea Bogazzi (Meathax), https://github.com/meathax/meatsauce commit 00383ea96e0ba72af8039b32b895a952eec2d832; GPL-3.0-or-later.
+Jotego/Jose Tejada and contributors: JTFRAME, JT49, JT680x, original headers and licenses preserved; T80 and PauloBlaze retain their original terms.
+Analogue APF template and Intel generated IP retain supplied notices and applicable terms. No blanket relicensing of third-party components.
+GPL corresponding source: https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Seicross/source
+Original title logo reference: LaunchBox Games Database https://gamesdb.launchbox-app.com/games/images/38779-seicross
+No arcade ROMs distributed.

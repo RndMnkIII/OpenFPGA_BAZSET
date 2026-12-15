@@ -1,0 +1,3 @@
+WIZARD OF WOR 1.0.0 (P017)
+Extract Cores, Platforms and Assets to the Pocket SD root. On Windows run BAZSET_Wizard_of_Wor_ROM_Builder.exe. Select your own MAME 0.289 wow.zip and votrsc01.zip (SC-01, not SC-01A), then the SD root. Builder creates Assets/wizardofwor/common/Wizard of Wor.rom. No ROMs included. Select: coin, Start: P1, L: P2 start, A: fire, B: button 2.
+If you tested the older private build, its platform was wowprobe; the public version uses wizardofwor. Core ID is unchanged. Build the ROM into the new folder. Original Gorf is unaffected. Happy Gaming!

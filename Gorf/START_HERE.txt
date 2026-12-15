@@ -1,0 +1,9 @@
+BAZSET Gorf 1.1.0 (B02 / P016) - owner-tested, with synthesized speech.
+1. Extract Cores, Platforms and Assets to the Pocket SD root.
+2. Run ROM Builder/BAZSET_Gorf_ROM_Builder.exe (Windows; no Python needed).
+3. Select your own gorf.zip and votrsc01.zip (SC-01, not SC-01A); choose the SD root.
+4. Back up any existing B01 gorf.rom. The new 33,280-byte B02 asset is required.
+5. The builder writes Assets/gorf/common/gorf.rom; it refuses to overwrite differing data.
+World is hardware tested; Program 1 is builder-verified only. Python fallback is included:
+python "ROM Builder/gorf_b02_builder.py" gorf.zip votrsc01.zip gorf.rom
+No commercial ROMs, chip ROMs or recorded speech samples included. Happy Gaming!

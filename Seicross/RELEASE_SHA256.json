@@ -1,0 +1,37 @@
+{
+  "version": "1.0.2",
+  "tested_candidate": "P001",
+  "owner_test": "Owner reported working on Pocket, December 12, 2026",
+  "zip_sha256": "394552bac73c50f4f719b78d31898f2e6c5f35ab0449392e4679d8981c798dc6",
+  "zip_bytes": 474761,
+  "bitstream_sha256": "651716d4f0de875342dab5cca2f6a9dc62aee717796e4b00a95e8157ad2b77cc",
+  "builder_sha256": "a5c0b1965e0cc39ee394d1d92b831c3a1f04d96278040edd79deac9aca58fff5",
+  "artwork_bin_sha256": "2bbf3a1bd0e30f2d0a1dde0a3d38b25ce6a1d06de6ae5b382a4ebb4bb18b383b",
+  "rom_count": 0,
+  "instances": 3,
+  "private_bitstream_unchanged": true,
+  "timing_reported_minimum_slack_ns": 0.128,
+  "roms_included": false,
+  "expansion": {
+    "owner_accepted": [
+      "Sector Zone"
+    ],
+    "instances": 4,
+    "bitstream_unchanged": true
+  },
+  "artwork_update": {
+    "previous_zip_sha256": "7dcbd86ccb7d4ec99470b93c37d1a39cf5c18164e901566e943bae293662e230",
+    "platform_image": "Platforms/_images/seicross.bin",
+    "platform_image_sha256": "2bbf3a1bd0e30f2d0a1dde0a3d38b25ce6a1d06de6ae5b382a4ebb4bb18b383b",
+    "source_image_sha256": "4c150ec6c3a030daf48517b56aabef5d3f2b995a37f365444190dacb7ac52e84",
+    "width": 521,
+    "height": 165,
+    "format": "rot90,inverted little-endian 16-bit grayscale",
+    "non_art_payloads_byte_identical": true,
+    "quartus_invoked": false
+  },
+  "curated_additions": [
+    "Radical Radial (Japan)"
+  ],
+  "bitstream_unchanged": true
+}

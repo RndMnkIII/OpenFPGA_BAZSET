@@ -1,0 +1,49 @@
+{
+  "zip_sha256": "3b0f9084bae111d8398fac5bb7b8f67c750623646adb5c4c453886e0ae62d888",
+  "tested_bitstream_sha256": "4ed861193f175dd62ca64ea451519ddd74cc1dec18d5fc868eea75eb37f9a1f8",
+  "source_lock_sha256": "ff0b4b83d3528b1d9baad15a88cb668195f43d33927e724d6006e018833715e6",
+  "rom_builder_sha256": "02044ca3010c7bb34699059435b0ae0f5d2bde5d8120b47d051689ba670988d0",
+  "owner_tested": "P011 owner confirmed works; FPGA bytes unchanged",
+  "game_rom_included": false,
+  "artwork_update": {
+    "platform_image": "Platforms/_images/asuka.bin",
+    "platform_image_sha256": "9dae58797a989fd8916bf66f6576deb620101d42e91c2b19bc956f0a051c242f",
+    "owner_approved": true,
+    "original_core_id_preserved": true,
+    "previous_zip_sha256": "85da86185e1ee85cd878b023df781d928f128470785d7d4660111f507ea47910",
+    "source_image_sha256": "add50dacc18e411cbf551c714f79f029156689d3082097abc5546c11d447f47d",
+    "width": 521,
+    "height": 165,
+    "format": "rot90,inverted little-endian 16-bit grayscale",
+    "non_art_payloads_byte_identical": true,
+    "quartus_invoked": false
+  },
+  "zip_bytes": 1122102,
+  "version": "1.0.3",
+  "roms_included": false,
+  "expansion": {
+    "owner_confirmed": [
+      "Asuka & Asuka",
+      "Earth Joker",
+      "Galmedes",
+      "Maze of Flott"
+    ],
+    "bitstream_unchanged": true
+  },
+  "library_identity_repair": {
+    "previous_zip_sha256": "2536c8f26de2793a1da1c8969fd319905b08f16ef2e3fe8da1dd4a95edd5f210",
+    "shortname": "Asuka",
+    "description": "Asuka Shoot 'em Up Collection",
+    "only_core_json_changed": true,
+    "original_core_id": "bazset.Asuka"
+  },
+  "curated_additions": [
+    "Asuka & Asuka (Japan)"
+  ],
+  "bitstream_unchanged": true,
+  "maze_of_flott": {
+    "owner_confirmed": true,
+    "recipe_matches_test_rom_sha256": "0a8f1438c8aa12959652895e0052d6dfbdeeac60756134f60a87d4c7f7803a2f",
+    "native_builder_verified": true
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0 P020 public preview",
+  "owner_hardware_test": "working great (2026-12-12)",
+  "zip_sha256": "cc8548611d04e13ba2c90952b3707efa7333bccf0339af083fe3dfa99427da3a",
+  "bitstream_sha256": "e70873d085f90f44349d2d549c18c2e931a4ec44d26f04941662a92645e7d99c",
+  "rom_builder_sha256": "716d999d735dc616c6f6ecf8056bea5c5b5d628716dc487e90f20ededb66e3d2",
+  "artwork_bin_sha256": "769dee4fafb1f154c0b5a879585e46d3d2daf1dc1407f13b6b5c2659097372f8",
+  "rom_count": 0,
+  "source_count": 75,
+  "library_validator": "openfpga-validator 0.7.0 exit 0"
+}

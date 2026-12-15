@@ -1,0 +1,120 @@
+{
+  "game": "Universal Do! Castle Family",
+  "publisher": "Universal, 1983-1988",
+  "core_version": "B01 RC (P005)",
+  "mame_version": "0.288",
+  "asset_directory": "Assets/docastlefamily/common",
+  "variants": [
+    {
+      "title": "American Soccer",
+      "output": "asoccer.rom",
+      "archives": [
+        "idsoccer.zip",
+        "asoccer.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"idsoccer.zip|asoccer.zip\" md5=\"2bddb5b67b3cf1a1153bbf47ad74f21d\">\n\t\t<part name=\"as1.e10\" crc=\"e9d61bbf\" />\n\t\t<part name=\"as2.f10\" crc=\"62b2e4c8\" />\n\t\t<part repeat=\"8192\">00</part>\n\t\t<part name=\"as3.h10\" crc=\"25bbd0d8\" />\n\t\t<part name=\"as4.k10\" crc=\"8d8bdc08\" />\n\t\t<part repeat=\"24576\">00</part>\n\t\t<part name=\"as0.e2\" crc=\"05d613bf\" />\n\t\t<part name=\"200b.p8\" crc=\"2747ca77\" />\n\t\t<part name=\"as5-2.e6\" crc=\"430295c4\" />\n\t\t<part name=\"as6.p3-2\" crc=\"ae577023\" />\n\t\t<part name=\"as7.n3-2\" crc=\"a20ddd9b\" />\n\t\t<part name=\"as8.l3-2\" crc=\"dafad065\" />\n\t\t<part name=\"as9.j3-2\" crc=\"3a2ae776\" />\n\t\t<part name=\"1.ic1\" crc=\"3bb65dc7\" />\n\t\t<part repeat=\"16384\">00</part>\n\t\t<part name=\"3.ic3\" crc=\"27bebba3\" />\n\t\t<part name=\"4.ic4\" crc=\"dd5ffaa2\" />\n\t\t<part name=\"3-2d.d3-2\" crc=\"a433ff62\" />\n\t</rom>\n\t",
+      "size": 295944,
+      "sha256": "e2ea0dd675b856aca050bed69f920c77df26c2db9f91fbce5cb79ea4f7d805b0",
+      "header": "08ffff00",
+      "payload_md5": "2bddb5b67b3cf1a1153bbf47ad74f21d"
+    },
+    {
+      "title": "Do! Run Run",
+      "output": "dorunrun.rom",
+      "archives": [
+        "dorunrun.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"dorunrun.zip\" md5=\"9e8fac30bd7a76109269c55a9f3a8df5\">\n\t\t<part name=\"2764.p1\" crc=\"95c86f8e\" />\n\t\t<part repeat=\"8192\">00</part>\n\t\t<part name=\"2764.l1\" crc=\"e9a65ba7\" />\n\t\t<part name=\"2764.k1\" crc=\"b1195d3d\" />\n\t\t<part name=\"2764.n1\" crc=\"6a8160d1\" />\n\t\t<part repeat=\"24576\">00</part>\n\t\t<part name=\"27128.p7\" crc=\"8b06d461\" />\n\t\t<part name=\"bprom2.bin\" crc=\"2747ca77\" />\n\t\t<part name=\"27128.a3\" crc=\"4be96dcf\" />\n\t\t<part name=\"2764.m4\" crc=\"4bb231a0\" />\n\t\t<part name=\"2764.l4\" crc=\"0c08508a\" />\n\t\t<part name=\"2764.j4\" crc=\"79287039\" />\n\t\t<part name=\"2764.h4\" crc=\"523aa999\" />\n\t\t<part repeat=\"163840\">00</part>\n\t\t<part name=\"dorunrun.clr\" crc=\"d5bab5d5\" />\n\t\t<part repeat=\"256\">00</part>\n\t</rom>\n\t",
+      "size": 295944,
+      "sha256": "3e4eeedde0f695ab51707d7da87707de4b70f3d2efb7a5ec279d5476a2e083c4",
+      "header": "02dfff00",
+      "payload_md5": "9e8fac30bd7a76109269c55a9f3a8df5"
+    },
+    {
+      "title": "Indoor Soccer",
+      "output": "idsoccer.rom",
+      "archives": [
+        "idsoccer.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"idsoccer.zip\" md5=\"c55618be1000dd74e6024222e6d3ca3e\">\n\t\t<part name=\"id01\" crc=\"f1c3bf09\" />\n\t\t<part name=\"id02\" crc=\"184e6af0\" />\n\t\t<part repeat=\"8192\">00</part>\n\t\t<part name=\"id03\" crc=\"22524661\" />\n\t\t<part name=\"id04\" crc=\"e8cd95fd\" />\n\t\t<part repeat=\"24576\">00</part>\n\t\t<part name=\"id10\" crc=\"6c8b2037\" />\n\t\t<part name=\"id_8p\" crc=\"2747ca77\" />\n\t\t<part name=\"id05\" crc=\"a57c7a11\" />\n\t\t<part name=\"id06\" crc=\"b42a6f4a\" />\n\t\t<part name=\"id07\" crc=\"fa2b1c77\" />\n\t\t<part name=\"id08\" crc=\"5e97eab9\" />\n\t\t<part name=\"id09\" crc=\"a2a69223\" />\n\t\t<part name=\"is1\" crc=\"9eb76196\" />\n\t\t<part repeat=\"16384\">00</part>\n\t\t<part name=\"is3\" crc=\"27bebba3\" />\n\t\t<part name=\"is4\" crc=\"dd5ffaa2\" />\n\t\t<part name=\"id_3d.clr\" crc=\"a433ff62\" />\n\t</rom>\n\t",
+      "size": 295944,
+      "sha256": "ccde2b1f6ad6eb10fc3adae015400404834040ce37646237a6355b69e12a6ac0",
+      "header": "07ffff00",
+      "payload_md5": "c55618be1000dd74e6024222e6d3ca3e"
+    },
+    {
+      "title": "Jumping Jack",
+      "output": "jjack.rom",
+      "archives": [
+        "jjack.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"jjack.zip\" md5=\"f7966b3dacb09b6e8c88cd9304700262\">\n\t\t<part name=\"j1.bin\" crc=\"87f29bd2\" />\n\t\t<part repeat=\"8192\">00</part>\n\t\t<part name=\"j3.bin\" crc=\"35b0517e\" />\n\t\t<part name=\"j4.bin\" crc=\"35bb316a\" />\n\t\t<part name=\"j2.bin\" crc=\"dec52e80\" />\n\t\t<part repeat=\"24576\">00</part>\n\t\t<part name=\"j0.bin\" crc=\"ab042f04\" />\n\t\t<part name=\"bprom2.bin\" crc=\"2747ca77\" />\n\t\t<part name=\"j5.bin\" crc=\"75038ff9\" />\n\t\t<part name=\"j6.bin\" crc=\"5937bd7b\" />\n\t\t<part name=\"j7.bin\" crc=\"cf8ae8e7\" />\n\t\t<part name=\"j8.bin\" crc=\"84f6fc8c\" />\n\t\t<part name=\"j9.bin\" crc=\"3f9bb09f\" />\n\t\t<part repeat=\"163840\">00</part>\n\t\t<part name=\"bprom1.bin\" crc=\"2f0955f2\" />\n\t</rom>\n\t",
+      "size": 295944,
+      "sha256": "4e53d93ab30579062655a59d1fe94564daacdb348c6bbe396f34e750eb42e6a1",
+      "header": "04dfff00",
+      "payload_md5": "f7966b3dacb09b6e8c88cd9304700262"
+    },
+    {
+      "title": "Kick Rider",
+      "output": "kickridr.rom",
+      "archives": [
+        "kickridr.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"kickridr.zip\" md5=\"cf844e48f2f77a1237b44652d451be7e\">\n\t\t<part name=\"k1\" crc=\"dfdd1ab4\" />\n\t\t<part repeat=\"8192\">00</part>\n\t\t<part name=\"k3\" crc=\"412244da\" />\n\t\t<part name=\"k4\" crc=\"a67dd2ec\" />\n\t\t<part name=\"k2\" crc=\"e193fb5c\" />\n\t\t<part repeat=\"24576\">00</part>\n\t\t<part name=\"k10\" crc=\"6843dbc0\" />\n\t\t<part name=\"8300b-2\" crc=\"2747ca77\" />\n\t\t<part name=\"k5\" crc=\"3f7d7e49\" />\n\t\t<part name=\"k6\" crc=\"94252ed3\" />\n\t\t<part name=\"k7\" crc=\"7ef2420e\" />\n\t\t<part name=\"k8\" crc=\"29bed201\" />\n\t\t<part name=\"k9\" crc=\"847584d3\" />\n\t\t<part repeat=\"163840\">00</part>\n\t\t<part name=\"kickridr.clr\" crc=\"73ec281c\" />\n\t\t<part repeat=\"256\">00</part>\n\t</rom>\n\t",
+      "size": 295944,
+      "sha256": "223db78cb070a53440d2d23c92a921044db6c996bdf5d04f78212330b84a3065",
+      "header": "05dfff00",
+      "payload_md5": "cf844e48f2f77a1237b44652d451be7e"
+    },
+    {
+      "title": "Mr. Do! vs. Unicorns",
+      "output": "douni.rom",
+      "archives": [
+        "docastle.zip",
+        "douni.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"docastle.zip|douni.zip\" md5=\"c86dc6e9528811fd929b3672e45e063c\">\n\t\t<part name=\"dorev1.bin\" crc=\"1e2cbb3c\" />\n\t\t<part name=\"dorev2.bin\" crc=\"18418f83\" />\n\t\t<part name=\"dorev3.bin\" crc=\"7b9e2061\" />\n\t\t<part name=\"dorev4.bin\" crc=\"e013954d\" />\n\t\t<part repeat=\"32768\">00</part>\n\t\t<part name=\"dorev10.bin\" crc=\"4b1925e3\" />\n\t\t<part name=\"01d.bin\" crc=\"2747ca77\" />\n\t\t<part name=\"03a_a5.bin\" crc=\"0636b8f4\" />\n\t\t<part name=\"dorev6.bin\" crc=\"9e335bf8\" />\n\t\t<part name=\"dorev7.bin\" crc=\"f5d5701d\" />\n\t\t<part name=\"dorev8.bin\" crc=\"7143ca68\" />\n\t\t<part name=\"dorev9.bin\" crc=\"893fc004\" />\n\t\t<part repeat=\"163840\">00</part>\n\t\t<part name=\"dorevc9.bin\" crc=\"96624ebe\" />\n\t</rom>\n\t",
+      "size": 295944,
+      "sha256": "eda5a7044a50baa70eef3a565b50a47f9489af81f31999f44bb4d33ffe03a823",
+      "header": "01dfff00",
+      "payload_md5": "c86dc6e9528811fd929b3672e45e063c"
+    },
+    {
+      "title": "Mr. Do's Castle",
+      "output": "docastle.rom",
+      "archives": [
+        "docastle.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"docastle.zip\" md5=\"7a11625b7d124c7f55704fee33fe4527\">\n\t\t<part name=\"01p_a1.bin\" crc=\"17c6fc24\" />\n\t\t<part name=\"01n_a2.bin\" crc=\"1d2fc7f4\" />\n\t\t<part name=\"01l_a3.bin\" crc=\"71a70ba9\" />\n\t\t<part name=\"01k_a4.bin\" crc=\"479a745e\" />\n\t\t<part repeat=\"32768\">00</part>\n\t\t<part name=\"07n_a0.bin\" crc=\"f23b5cdb\" />\n\t\t<part name=\"01d.bin\" crc=\"2747ca77\" />\n\t\t<part name=\"03a_a5.bin\" crc=\"0636b8f4\" />\n\t\t<part name=\"04m_a6.bin\" crc=\"3bbc9b26\" />\n\t\t<part name=\"04l_a7.bin\" crc=\"3dfaa9d1\" />\n\t\t<part name=\"04j_a8.bin\" crc=\"9afb16e9\" />\n\t\t<part name=\"04h_a9.bin\" crc=\"af24bce0\" />\n\t\t<part repeat=\"163840\">00</part>\n\t\t<part name=\"09c.bin\" crc=\"066f52bc\" />\n\t</rom>\n\t",
+      "size": 295944,
+      "sha256": "34f2fcda096e0262be11d29922500c71e1cf2be04942d80b96c62bfa3396933b",
+      "header": "00dfff00",
+      "payload_md5": "7a11625b7d124c7f55704fee33fe4527"
+    },
+    {
+      "title": "Mr. Do's Wild Ride",
+      "output": "dowild.rom",
+      "archives": [
+        "dowild.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"dowild.zip\" md5=\"2332077ac06ced6e57c769a5fd9ffad6\">\n\t\t<part name=\"w1\" crc=\"097de78b\" />\n\t\t<part repeat=\"8192\">00</part>\n\t\t<part name=\"w3\" crc=\"fc6a1cbb\" />\n\t\t<part name=\"w4\" crc=\"8aac1d30\" />\n\t\t<part name=\"w2\" crc=\"0914ab69\" />\n\t\t<part repeat=\"24576\">00</part>\n\t\t<part name=\"w10\" crc=\"d1f37fba\" />\n\t\t<part name=\"8300b-2\" crc=\"2747ca77\" />\n\t\t<part name=\"w5\" crc=\"b294b151\" />\n\t\t<part name=\"w6\" crc=\"57e0208b\" />\n\t\t<part name=\"w7\" crc=\"5001a6f7\" />\n\t\t<part name=\"w8\" crc=\"ec503251\" />\n\t\t<part name=\"w9\" crc=\"af7bd7eb\" />\n\t\t<part repeat=\"163840\">00</part>\n\t\t<part name=\"dowild.clr\" crc=\"a703dea5\" />\n\t\t<part repeat=\"256\">00</part>\n\t</rom>\n\t",
+      "size": 295944,
+      "sha256": "ea54cdea72799622c48a3da00d3dd2a5f28901774e5cea0d20df44f82b363979",
+      "header": "03dfff00",
+      "payload_md5": "2332077ac06ced6e57c769a5fd9ffad6"
+    },
+    {
+      "title": "Super Pierrot",
+      "output": "spiero.rom",
+      "archives": [
+        "dorunrun.zip",
+        "spiero.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"dorunrun.zip|spiero.zip\" md5=\"2efdaaf0d28b706ad658135d0afd9315\">\n\t\t<part name=\"sp1.bin\" crc=\"08d23e38\" />\n\t\t<part repeat=\"8192\">00</part>\n\t\t<part name=\"sp3.bin\" crc=\"faa0c18c\" />\n\t\t<part name=\"sp4.bin\" crc=\"639b4e5d\" />\n\t\t<part name=\"sp2.bin\" crc=\"3a29ccb0\" />\n\t\t<part repeat=\"24576\">00</part>\n\t\t<part name=\"27128.p7\" crc=\"8b06d461\" />\n\t\t<part name=\"bprom2.bin\" crc=\"2747ca77\" />\n\t\t<part name=\"sp5.bin\" crc=\"1b704bb0\" />\n\t\t<part name=\"sp6.bin\" crc=\"00f893a7\" />\n\t\t<part name=\"sp7.bin\" crc=\"173e5c6a\" />\n\t\t<part name=\"sp8.bin\" crc=\"2e66525a\" />\n\t\t<part name=\"sp9.bin\" crc=\"9c571525\" />\n\t\t<part repeat=\"163840\">00</part>\n\t\t<part name=\"bprom1.bin\" crc=\"fc1b66ff\" />\n\t</rom>\n\t",
+      "size": 295944,
+      "sha256": "8e3be6d0d2876e6b889a2cbce40676680ae859ace4cc62cbe8046cd92989a80f",
+      "header": "06dfff00",
+      "payload_md5": "2efdaaf0d28b706ad658135d0afd9315"
+    }
+  ]
+}

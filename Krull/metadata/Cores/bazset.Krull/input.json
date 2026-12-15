@@ -1,0 +1,42 @@
+{
+    "input":  {
+                  "magic":  "APF_VER_1",
+                  "controllers":  [
+                                      {
+                                          "type":  "default",
+                                          "mappings":  [
+                                                           {
+                                                               "key":  "pad_btn_a",
+                                                               "name":  "Shoot Right",
+                                                               "id":  0
+                                                           },
+                                                           {
+                                                               "key":  "pad_btn_b",
+                                                               "name":  "Shoot Down",
+                                                               "id":  1
+                                                           },
+                                                           {
+                                                               "key":  "pad_btn_x",
+                                                               "name":  "Shoot Up",
+                                                               "id":  2
+                                                           },
+                                                           {
+                                                               "key":  "pad_btn_y",
+                                                               "name":  "Shoot Left",
+                                                               "id":  3
+                                                           },
+                                                           {
+                                                               "key":  "pad_btn_start",
+                                                               "name":  "Start",
+                                                               "id":  6
+                                                           },
+                                                           {
+                                                               "key":  "pad_btn_select",
+                                                               "name":  "Coin",
+                                                               "id":  7
+                                                           }
+                                                       ]
+                                      }
+                                  ]
+              }
+}

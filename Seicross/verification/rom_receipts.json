@@ -1,0 +1,20 @@
+[
+  {
+    "name": "friskyt",
+    "byte_length": 47428,
+    "sha256": "0e8096ae1a44861f3a4833a6f117d7b5aaef946cc3b2a5543ba955d552ef7dbe",
+    "mra_md5": "cce428631ee131810203a0194852d02e"
+  },
+  {
+    "name": "radrad",
+    "byte_length": 47428,
+    "sha256": "5b9aa4f1a12e79d5b135a1b090c7e528e3461fb0d463c38ec2f5c7cdf71a014a",
+    "mra_md5": "61cd883a76ad65993856e411f0a30021"
+  },
+  {
+    "name": "seicross",
+    "byte_length": 47428,
+    "sha256": "ee0c0b48dbff205ce84bae10cdcd008682658189120cc02bf9f3cbafcc1fbd04",
+    "mra_md5": "419bc6ae03bfc585e40e57933e4ac0d2"
+  }
+]

@@ -1,0 +1,3 @@
+BAZSET ROM BUILDER | Krull
+Required: krull.zip  |  MAME 0.228 MRA recipe reference
+Pocket SD location: /Assets/krull/common/krull.rom

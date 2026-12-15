@@ -1,0 +1,3 @@
+openfpga-validator@0.7.0 check Taito_L_System/Taito_L_System_Pocket.zip
+Exit code 0
+ZIP SHA-256: 9968bdb75940f0b44dd7595a2ee37bda630e4568960dfee8e7b66dbf19955406

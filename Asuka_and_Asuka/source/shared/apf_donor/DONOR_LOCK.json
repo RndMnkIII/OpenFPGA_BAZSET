@@ -1,0 +1,19 @@
+{
+  "donor": "C:\\Users\\bazba\\Desktop\\MisterCores\\BAZSET\\Toki\\hardware\\Pocket_P024\\apf\\src\\fpga",
+  "scope": "generic APF source and bridge only; no game logic, package or bitstream; not integrated",
+  "files": {
+    "apf/apf.qip": "94af53185dde4d51ef30e75bb1ec8df672126742af36399bd62f4efb3a84b26a",
+    "apf/apf_constraints.sdc": "18b72957181178b046c2f27711190cb426482edcd7b58fcda9cfea27e855dd2e",
+    "apf/apf_top.v": "6c24aa45a3dab52d8b86944cdd90330aa74cfdcd62e2d43e39d33d4791d173c7",
+    "apf/common.v": "c1615e2c6c12b111537f6ca11e826e5061eb91f405e349bdc649a17b48e24d4e",
+    "apf/io_bridge_peripheral.v": "2323c3fa114abf21ac6ca96375860d3530f9fc6b7b5ef3c0eb1cb68add7f840c",
+    "apf/io_pad_controller.v": "2087e191ead148fa54f9cbfba136683ae2b6f84830f3fad3a204b81cd3a633a5",
+    "apf/mf_datatable.qip": "8d4fac9c708f86c426e5241055d8000063e16dbe9b5c414f320a8b24c44a0632",
+    "apf/mf_datatable.v": "e2cc2e33ccc22b9a8be3c426141848e0ea7800abb45ce55530eebe17dd23ffd7",
+    "apf/mf_ddio_bidir_12.qip": "f0ed4e73a07d734115bbde6501b43fe5878a7409f9b3b68bb4c7e0424b31b42e",
+    "apf/mf_ddio_bidir_12.v": "31c8b62114d7bc916104a6199d919d9e2235a164aba518360b339867a08426aa",
+    "core/core_bridge_cmd.v": "9b52dd173c61ec382e5bf5bcd54f33cc4ce301d87290bc86e6384aaaec064061",
+    "core/pin_ddio_clk.v": "52fe791e70e99ed74592e50f58460293de63f16af6272d491e896bb78a1c3025",
+    "core/pin_ddio_clk.qip": "856b5ad820a3b4b3afa1b2508757b0e85b94e6c2158c294c379e7643623bfbee"
+  }
+}

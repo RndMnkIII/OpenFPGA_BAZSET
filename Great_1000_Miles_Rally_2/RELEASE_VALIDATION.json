@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "owner_hardware_test": "works perfect",
+  "zip_sha256": "892dffdac8c5b5f57ca67b0a18439b45ddba1d45fc2e5b214b957bbfb316b7de",
+  "zip_bytes": 871315,
+  "bitstream_sha256": "16192da8c4bcdc836024574df3cbab92df24dd0d84ea407d15069bbb5bd3bbcf",
+  "rom_free_exact_allowlist": true,
+  "builder_sha256": "bd5ee6c439783a63eceb14e2878ded973fc079a5654eec15f60efa0dcf670dfd",
+  "builder_bytes": 67072,
+  "builder_verified_output_sha256": "f9f4f41eeeaf690ee1ebbb1c21a45a8a23303952cd918dbff18ed7f5819fa280",
+  "builder_gui_pass": true,
+  "artwork_png_sha256": "babec5d6d0f1e272b9d84cfe0610c2a18c34e4b16b302cf3597d63f75af24147",
+  "artwork_bin_sha256": "e7f1c9ecca4261a8f06b802e9ad09347f556a27f57c252309c7f0c82d2b1fe63",
+  "artwork_roundtrip": true,
+  "source_inputs": 97,
+  "validator": "openfpga-validator@0.7.0 check",
+  "validator_exit_code": 0,
+  "builder_negative_test": "PASS missing archive refused",
+  "builder_manifest_resources": [
+    "logo.jpg",
+    "manifest.json"
+  ],
+  "standalone_builder_sha256": "bd5ee6c439783a63eceb14e2878ded973fc079a5654eec15f60efa0dcf670dfd",
+  "standalone_builder_matches_zip": true
+}

@@ -8,7 +8,7 @@
         "required": true,
         "parameters": 8,
         "extensions": [
-          "bin"
+          "rom"
         ],
         "size_exact": 2949632,
         "size_maximum": 2949632,

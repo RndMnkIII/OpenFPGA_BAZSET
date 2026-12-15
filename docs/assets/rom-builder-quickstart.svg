@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="580" viewBox="0 0 940 580" role="img" aria-labelledby="title desc">
+<title id="title">BAZSET ROM Builder illustrated quick-start</title><desc id="desc">Choose game, pick original MAME ZIP, select the SD root and verify and build the ROM.</desc>
+<rect width="940" height="580" rx="20" fill="#0b1727"/>
+<rect x="24" y="24" width="892" height="88" rx="12" fill="#142c43"/>
+<text x="48" y="59" fill="#f5bc2b" font-family="Verdana,sans-serif" font-size="25" font-weight="700">BAZSET / POCKET TOOLKIT</text>
+<text x="48" y="89" fill="#eaf2f9" font-family="Verdana,sans-serif" font-size="18">ROM BUILDER — illustrated example</text>
+<g font-family="Verdana,sans-serif">
+<rect x="24" y="128" width="892" height="112" rx="12" fill="#142c43"/>
+<circle cx="62" cy="163" r="20" fill="#f5bc2b"/><text x="62" y="170" font-size="19" text-anchor="middle" font-weight="700" fill="#0b1727">1</text>
+<text x="97" y="165" font-size="17" fill="#f5bc2b" font-weight="700">CHOOSE YOUR GAME VERSION</text>
+<rect x="97" y="182" width="786" height="37" rx="5" fill="#eaf2f9"/>
+<text x="110" y="207" fill="#0b1727" font-size="17">Chack'n Pop (example)</text><text x="852" y="207" text-anchor="middle" font-size="19" fill="#284e70">▾</text>
+<rect x="24" y="252" width="892" height="125" rx="12" fill="#142c43"/>
+<circle cx="62" cy="287" r="20" fill="#f5bc2b"/><text x="62" y="294" font-size="19" text-anchor="middle" font-weight="700" fill="#0b1727">2</text>
+<text x="97" y="289" font-size="17" fill="#f5bc2b" font-weight="700">LOCATE THE MAME ROM ZIP</text>
+<rect x="97" y="306" width="605" height="37" rx="5" fill="#eaf2f9"/><text x="110" y="330" fill="#0b1727" font-size="17">C:\My ROMs\chaknpop.zip</text>
+<rect x="715" y="306" width="168" height="37" rx="5" fill="#284e70"/><text x="799" y="330" text-anchor="middle" font-size="17" fill="#eaf2f9" font-weight="700">Choose ZIP</text>
+<text x="97" y="361" fill="#a6b9cc" font-size="13">Select your own complete arcade ZIP, not the core ZIP.</text>
+<rect x="24" y="389" width="892" height="112" rx="12" fill="#142c43"/>
+<circle cx="62" cy="424" r="20" fill="#f5bc2b"/><text x="62" y="431" font-size="19" text-anchor="middle" font-weight="700" fill="#0b1727">3</text>
+<text x="97" y="426" font-size="17" fill="#f5bc2b" font-weight="700">CHOOSE AN OUTPUT / POCKET SD ROOT</text>
+<rect x="97" y="444" width="605" height="37" rx="5" fill="#eaf2f9"/><text x="110" y="468" fill="#0b1727" font-size="17">E:\</text>
+<rect x="715" y="444" width="168" height="37" rx="5" fill="#284e70"/><text x="799" y="468" text-anchor="middle" font-size="17" fill="#eaf2f9" font-weight="700">Browse</text>
+<circle cx="62" cy="541" r="20" fill="#f5bc2b"/><text x="62" y="548" font-size="19" text-anchor="middle" font-weight="700" fill="#0b1727">4</text>
+<rect x="97" y="516" width="300" height="50" rx="7" fill="#f5bc2b"/><text x="247" y="547" text-anchor="middle" fill="#0b1727" font-size="17" font-weight="700">VERIFY &amp; BUILD ROM</text>
+<text x="420" y="535" fill="#eaf2f9" font-size="15" font-weight="700">Output: Assets/chaknpop/common/chaknpop.rom</text>
+<text x="420" y="555" fill="#a6b9cc" font-size="13">Checks complete → safely eject SD → play!</text>
+</g></svg>

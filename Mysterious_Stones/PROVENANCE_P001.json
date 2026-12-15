@@ -1,0 +1,77 @@
+{
+  "commit": "00383ea96e0ba72af8039b32b895a952eec2d832",
+  "source": "https://github.com/meathax/meatsauce",
+  "owner_permission": "Barry confirmed full permission to port Meathax MiSTer cores to Pocket on 2026-12-12",
+  "upstream_exact": {
+    "upstream_original/README.md": {
+      "source": "cores/myststones/README.md",
+      "sha256": "0e26c89fd4cc4333f44669ff6ed5828110e4778341f3621e4ae8130b4a5d9f45"
+    },
+    "upstream_original/files.qip": {
+      "source": "cores/myststones/files.qip",
+      "sha256": "b9c70826bcb7317096b97fcf1ba2d559e9f66e4fbd4fefa043554cda5e7c11e7"
+    },
+    "upstream_original/Arcade-MysteriousStones.qsf": {
+      "source": "cores/myststones/Arcade-MysteriousStones.qsf",
+      "sha256": "c551ca80607f7b89c13bdc5302cc3b7454c5377da2cec16df5c4167504029488"
+    },
+    "upstream_original/rtl/stones_board.sv": {
+      "source": "cores/myststones/rtl/stones_board.sv",
+      "sha256": "f42615d817f95f4321a531a5cb74f3c5db1d1da736e3ae41ceea2d5e5b4dc3f4"
+    },
+    "upstream_original/rtl/stones_game.sv": {
+      "source": "cores/myststones/rtl/stones_game.sv",
+      "sha256": "e83a8931a68ba7d071598990fdaf432e6196fa88897fa41a08584d8633c41e22"
+    },
+    "upstream_original/rtl/stones_video.sv": {
+      "source": "cores/myststones/rtl/stones_video.sv",
+      "sha256": "9194988867fecf7b6be47de2a2a5b7ef8bc6367431199b8d8f13104a1fc47de0"
+    },
+    "vendor/t65/T65_Pack.vhd": {
+      "source": "cores/DataEastLiberation/rtl/vendor/decocass/cpu/T65/T65_Pack.vhd",
+      "sha256": "717e1c2e09466495c15309e1d37d6386c8ec7f7f3757cf3e6837562a6467bdfb"
+    },
+    "vendor/t65/T65_ALU.vhd": {
+      "source": "cores/DataEastLiberation/rtl/vendor/decocass/cpu/T65/T65_ALU.vhd",
+      "sha256": "184073ea6afe97d0eef4fe1a730b95141a374b75c88959c7339ce3d55324bc3d"
+    },
+    "vendor/t65/T65_MCode.vhd": {
+      "source": "cores/DataEastLiberation/rtl/vendor/decocass/cpu/T65/T65_MCode.vhd",
+      "sha256": "0d47fea0d54fd8445a50f175e6351cb42129adc021ea36231e58ef20019cc3a9"
+    },
+    "vendor/t65/T65.vhd": {
+      "source": "cores/DataEastLiberation/rtl/vendor/decocass/cpu/T65/T65.vhd",
+      "sha256": "9e2688d5e2004c2dbde5f19efbb17b9ceac8244bc9f6e8ef5ac9fadd695d6705"
+    },
+    "vendor/jt49/jt49.v": {
+      "source": "cores/Daikaiju/rtl/sound_vendor/jt49/hdl/jt49.v",
+      "sha256": "0e3b51c4613b663af1527edde244f87e24a65da69e931d674a3df0d37734ac17"
+    },
+    "vendor/jt49/jt49_cen.v": {
+      "source": "cores/Daikaiju/rtl/sound_vendor/jt49/hdl/jt49_cen.v",
+      "sha256": "673c8f00033488e7da6bd4791b2467b860c3050571a8be7eb19f1969f2055fe4"
+    },
+    "vendor/jt49/jt49_div.v": {
+      "source": "cores/Daikaiju/rtl/sound_vendor/jt49/hdl/jt49_div.v",
+      "sha256": "be68732265dc230b75c23166b89216175abf2f21250fdce9a200cdc875a5b7f7"
+    },
+    "vendor/jt49/jt49_eg.v": {
+      "source": "cores/Daikaiju/rtl/sound_vendor/jt49/hdl/jt49_eg.v",
+      "sha256": "512f9bcc4729017e4b4622b105e94ad4c16a509c8d45598898f11a9f2b2d8081"
+    },
+    "vendor/jt49/jt49_exp.v": {
+      "source": "cores/Daikaiju/rtl/sound_vendor/jt49/hdl/jt49_exp.v",
+      "sha256": "c715611d46a2e214523d8e2e919d0bbf0162452462108c7e22aff92ea2adf63a"
+    },
+    "vendor/jt49/jt49_noise.v": {
+      "source": "cores/Daikaiju/rtl/sound_vendor/jt49/hdl/jt49_noise.v",
+      "sha256": "da7ce1a7682c298f791b2ee24334fbcbe6bfc7c611e10094a336fdbf76a1b0fb"
+    }
+  },
+  "changes": [
+    "T65 interface-only shim using pinned donor",
+    "JT49 raw output taps",
+    "APF wrapper from working Mr Do P005",
+    "ROM CRC container and input mapping"
+  ]
+}

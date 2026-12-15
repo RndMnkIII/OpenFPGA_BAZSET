@@ -1,0 +1,376 @@
+[
+  {
+    "set": "horizon",
+    "name": "Horizon (Irem)",
+    "hwsel": 5,
+    "dips": [
+      255,
+      253
+    ],
+    "rotation": "horizontal",
+    "archives": [
+      "horizon.zip"
+    ],
+    "expected_md5": "299eb34fb38a1a4d9d4f02e0520ad8c3",
+    "payload_bytes": 657696,
+    "missing": [],
+    "controls": "Fire,-,Start 1P,Start 2P,Coin,Pause",
+    "display": {
+      "tag": "screen",
+      "type": "raster",
+      "rotate": "0",
+      "width": "256",
+      "height": "256",
+      "refresh": "56.338028",
+      "pixclock": "6144000",
+      "htotal": "384",
+      "hbend": "128",
+      "hbstart": "384",
+      "vtotal": "284",
+      "vbend": "0",
+      "vbstart": "256",
+      "flipx": "no"
+    },
+    "year": "1985"
+  },
+  {
+    "set": "kidniki",
+    "name": "Kid Niki- Radical Ninja",
+    "hwsel": 7,
+    "dips": [
+      255,
+      253
+    ],
+    "rotation": "horizontal",
+    "archives": [
+      "kidniki.zip"
+    ],
+    "expected_md5": "8f1f3f2fed48b5256933b783bef73f7f",
+    "payload_bytes": 657696,
+    "missing": [],
+    "controls": "Fire,Jump,Start 1P,Start 2P,Coin,Pause",
+    "display": {
+      "tag": "screen",
+      "type": "raster",
+      "rotate": "0",
+      "width": "384",
+      "height": "256",
+      "refresh": "55.017606",
+      "pixclock": "8000000",
+      "htotal": "512",
+      "hbend": "64",
+      "hbstart": "448",
+      "vtotal": "284",
+      "vbend": "0",
+      "vbstart": "256",
+      "flipx": "no"
+    },
+    "year": "1986"
+  },
+  {
+    "set": "kungfum",
+    "name": "Kung-Fu Master",
+    "hwsel": 4,
+    "dips": [
+      255,
+      253
+    ],
+    "rotation": "horizontal",
+    "archives": [
+      "kungfum.zip"
+    ],
+    "expected_md5": "45e304d9089cef3a3e19f7aaf3562c64",
+    "payload_bytes": 657696,
+    "missing": [],
+    "controls": "Kick,Punch,Start 1P,Start 2P,Coin,Pause",
+    "display": {
+      "tag": "screen",
+      "type": "raster",
+      "rotate": "0",
+      "width": "256",
+      "height": "256",
+      "refresh": "56.338028",
+      "pixclock": "6144000",
+      "htotal": "384",
+      "hbend": "128",
+      "hbstart": "384",
+      "vtotal": "284",
+      "vbend": "0",
+      "vbstart": "256",
+      "flipx": "no"
+    },
+    "year": "1984"
+  },
+  {
+    "set": "ldrun",
+    "name": "Lode Runner",
+    "hwsel": 0,
+    "dips": [
+      255,
+      253
+    ],
+    "rotation": "horizontal",
+    "archives": [
+      "ldrun.zip"
+    ],
+    "expected_md5": "7e2ae6bb45bb342b6b2137d881530b0e",
+    "payload_bytes": 657696,
+    "missing": [],
+    "controls": "Dig Left,Dig Right,Start 1P,Start 2P,Coin,Pause",
+    "display": {
+      "tag": "screen",
+      "type": "raster",
+      "rotate": "0",
+      "width": "384",
+      "height": "256",
+      "refresh": "55.017606",
+      "pixclock": "8000000",
+      "htotal": "512",
+      "hbend": "64",
+      "hbstart": "448",
+      "vtotal": "284",
+      "vbend": "0",
+      "vbstart": "256",
+      "flipx": "no"
+    },
+    "year": "1984"
+  },
+  {
+    "set": "ldrun2",
+    "name": "Lode Runner II- The Bungeling Strikes Back",
+    "hwsel": 1,
+    "dips": [
+      255,
+      253
+    ],
+    "rotation": "horizontal",
+    "archives": [
+      "ldrun2.zip"
+    ],
+    "expected_md5": "cb4ee8fb7a0e0fc371f9e973ef12f6af",
+    "payload_bytes": 657696,
+    "missing": [],
+    "controls": "Dig Left,Dig Right,Start 1P,Start 2P,Coin,Pause",
+    "display": {
+      "tag": "screen",
+      "type": "raster",
+      "rotate": "0",
+      "width": "384",
+      "height": "256",
+      "refresh": "55.017606",
+      "pixclock": "8000000",
+      "htotal": "512",
+      "hbend": "64",
+      "hbstart": "448",
+      "vtotal": "284",
+      "vbend": "0",
+      "vbstart": "256",
+      "flipx": "no"
+    },
+    "year": "1984"
+  },
+  {
+    "set": "ldrun3",
+    "name": "Lode Runner III- The Golden Labyrinth",
+    "hwsel": 2,
+    "dips": [
+      255,
+      253
+    ],
+    "rotation": "horizontal",
+    "archives": [
+      "ldrun3.zip"
+    ],
+    "expected_md5": "6e2bde23805f99954fccd6215a71923b",
+    "payload_bytes": 657696,
+    "missing": [],
+    "controls": "Dig Left,Dig Right,Start 1P,Start 2P,Coin,Pause",
+    "display": {
+      "tag": "screen",
+      "type": "raster",
+      "rotate": "0",
+      "width": "384",
+      "height": "256",
+      "refresh": "55.017606",
+      "pixclock": "8000000",
+      "htotal": "512",
+      "hbend": "64",
+      "hbstart": "448",
+      "vtotal": "284",
+      "vbend": "0",
+      "vbstart": "256",
+      "flipx": "no"
+    },
+    "year": "1985"
+  },
+  {
+    "set": "ldrun4",
+    "name": "Lode Runner IV- Teikoku Karano Dasshutsu",
+    "hwsel": 3,
+    "dips": [
+      255,
+      255
+    ],
+    "rotation": "horizontal",
+    "archives": [
+      "ldrun4.zip"
+    ],
+    "expected_md5": "49e2eca9cb6d08ae86f11fc034039610",
+    "payload_bytes": 657696,
+    "missing": [],
+    "controls": "Dig Left,Dig Right,Start 1P,Start 2P,Coin,Pause",
+    "display": {
+      "tag": "screen",
+      "type": "raster",
+      "rotate": "0",
+      "width": "384",
+      "height": "256",
+      "refresh": "55.017606",
+      "pixclock": "8000000",
+      "htotal": "512",
+      "hbend": "64",
+      "hbstart": "448",
+      "vtotal": "284",
+      "vbend": "0",
+      "vbstart": "256",
+      "flipx": "no"
+    },
+    "year": "1986"
+  },
+  {
+    "set": "spelunk2",
+    "name": "Spelunker II - 23 no Kagi",
+    "hwsel": 10,
+    "dips": [
+      255,
+      253
+    ],
+    "rotation": "horizontal",
+    "archives": [
+      "spelunk2.zip"
+    ],
+    "expected_md5": "2dc2ade5687e40ccf4677e50459b7e17",
+    "payload_bytes": 657696,
+    "missing": [],
+    "controls": "Fire,Jump,Start 1P,Start 2P,Coin,Pause",
+    "display": {
+      "tag": "screen",
+      "type": "raster",
+      "rotate": "0",
+      "width": "384",
+      "height": "256",
+      "refresh": "55.017606",
+      "pixclock": "8000000",
+      "htotal": "512",
+      "hbend": "64",
+      "hbstart": "448",
+      "vtotal": "284",
+      "vbend": "0",
+      "vbstart": "256",
+      "flipx": "no"
+    },
+    "year": "1986"
+  },
+  {
+    "set": "spelunkr",
+    "name": "Spelunker",
+    "hwsel": 9,
+    "dips": [
+      255,
+      245
+    ],
+    "rotation": "horizontal",
+    "archives": [
+      "spelunkr.zip"
+    ],
+    "expected_md5": "daecfccd71e2b995a4dcca956d62e2e0",
+    "payload_bytes": 657696,
+    "missing": [],
+    "controls": "Fire,Jump,Start 1P,Start 2P,Coin,Pause",
+    "display": {
+      "tag": "screen",
+      "type": "raster",
+      "rotate": "0",
+      "width": "384",
+      "height": "256",
+      "refresh": "55.017606",
+      "pixclock": "8000000",
+      "htotal": "512",
+      "hbend": "64",
+      "hbstart": "448",
+      "vtotal": "284",
+      "vbend": "0",
+      "vbstart": "256",
+      "flipx": "no"
+    },
+    "year": "1985"
+  },
+  {
+    "set": "battroad",
+    "name": "The Battle-Road",
+    "hwsel": 6,
+    "dips": [
+      255,
+      253
+    ],
+    "rotation": "vertical (cw)",
+    "archives": [
+      "battroad.zip"
+    ],
+    "expected_md5": "c5379551c45c24ad7028efd60801cdf7",
+    "payload_bytes": 657696,
+    "missing": [],
+    "controls": "Fire Forward,Fire Right,Start 1P,Start 2P,Coin,Pause",
+    "display": {
+      "tag": "screen",
+      "type": "raster",
+      "rotate": "90",
+      "width": "256",
+      "height": "256",
+      "refresh": "56.338028",
+      "pixclock": "6144000",
+      "htotal": "384",
+      "hbend": "128",
+      "hbstart": "384",
+      "vtotal": "284",
+      "vbend": "0",
+      "vbstart": "256",
+      "flipx": "no"
+    },
+    "year": "1984"
+  },
+  {
+    "set": "youjyudn",
+    "name": "Youjyuden",
+    "hwsel": 11,
+    "dips": [
+      255,
+      253
+    ],
+    "rotation": "vertical (ccw)",
+    "archives": [
+      "youjyudn.zip"
+    ],
+    "expected_md5": "37873f2ab65dd62d44fcf02d4b1e7803",
+    "payload_bytes": 657696,
+    "missing": [],
+    "controls": "Fire,Fire Big,Start 1P,Start 2P,Coin,Pause",
+    "display": {
+      "tag": "screen",
+      "type": "raster",
+      "rotate": "270",
+      "width": "256",
+      "height": "256",
+      "refresh": "56.338028",
+      "pixclock": "6144000",
+      "htotal": "384",
+      "hbend": "128",
+      "hbstart": "384",
+      "vtotal": "284",
+      "vbend": "0",
+      "vbstart": "256",
+      "flipx": "no"
+    },
+    "year": "1986"
+  }
+]

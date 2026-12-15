@@ -1,0 +1,3 @@
+BAZSET ROM BUILDER | Nintendo 8080 Arcade Collection
+Required: sheriff.zip  |  MAME 0.289 reference
+Pocket SD location: /Assets/nintendo8080/common/sheriff.rom

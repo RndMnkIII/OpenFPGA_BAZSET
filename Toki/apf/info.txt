@@ -1,6 +1,10 @@
-BAZSET Toki - Analogue Pocket P012 (development)
-* Native 256x224, original refresh, 15 gameplay options
-* L: capture scores; R: pause; use Quit to flush
-* P003-format locally encoded ROM required
-Source candidate, not hardware qualified.
-No game ROMs included.
+Toki (TAD Corporation, 1989)
+
+SAVE HIGH SCORES
+Finish initials, select Save High Scores, resume for a few seconds, then Quit. Physical SD persistence not yet verified.
+
+Follow me:
+Patreon: https://www.patreon.com/bazset
+X: https://x.com/bazset_
+
+Happy Gaming!

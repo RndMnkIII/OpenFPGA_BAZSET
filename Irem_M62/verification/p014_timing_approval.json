@@ -1,0 +1,9 @@
+{
+  "candidate": "P014",
+  "timing_pass": true,
+  "min_slack_ns": 0.078,
+  "slacks": 120,
+  "fit_summary_sha256": "60a000eeb0c2b315433486bbea00ccf485b6c6963458b586e9d84e98b2e4241e",
+  "sta_summary_sha256": "af2265cb4f848d82968eebbc604599f12556a9ee0bef061e0e2c9a1d84964fb0",
+  "scope": "private first hardware test only; timing report checked, actual gameplay not validated"
+}

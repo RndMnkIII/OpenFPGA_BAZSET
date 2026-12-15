@@ -1,0 +1,31 @@
+BAZSET KICKLE CUBICLE / MEIKYU JIMA
+Credits and source licensing
+
+BAZSET: game-specific MiSTer adaptation, fixes, testing, release branding.
+
+Original FPGA foundation: Jose Tejada Gomez (Jotego) and the
+contributors to the open-source jtcores project. This derivative is
+based on Jotego's Vigilante (jtvigil) core, with supporting JTFRAME
+and JT51 modules.
+
+Thank you to Jotego and all upstream contributors for making their
+work available. This BAZSET adaptation is not endorsed by or
+affiliated with Jotego.
+
+Upstream: https://github.com/jotego/jtcores
+Donor revision: c68f02ea27b20040ad30407ef595c49d2dd72ef1
+
+Source license: GPL-3.0-or-later. Preserve each original module's
+copyright and SPDX notices and include the GNU GPL license.
+The complete corresponding BAZSET-modified source and build scripts
+must be made available when distributing the GPL-covered compiled
+RBF, under the applicable license terms. The upstream repository
+alone does not replace access to the BAZSET-modified source.
+
+MAME arcade hardware documentation was used as a reference.
+Game software and ROMs are not included. Their respective owners
+retain their rights.
+
+Release status: The current October 12 compressed test core is not
+a verified b01 with pause-screen, V3, high scores and cheats.
+Those features require their own implementation and testing.

@@ -1,0 +1,38 @@
+{
+  "version": "1.0.0",
+  "engineering_build": "P004",
+  "owner_hardware_result": "User confirmed P004 works; release authorized 2026-12-14",
+  "timing_min_slack_ns": 0.083,
+  "alms": 5022,
+  "bitstream_sha256": "aaa788a6e081a37b46a2618fdff8a9db7e0b194f396df85028346c837d21c142",
+  "zip_sha256": "f50e730de33b8201c71cb566b909690b6c0e732069ca68351389731ba210187c",
+  "zip_bytes": 10665535,
+  "builder_sha256": "ae1689e266a87b795d5022095f52d6de8d02116afdfd5e5bb8ad1a739fa907f3",
+  "icon_sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+  "marquee_sha256": "6c2651ed9c1129b826328a46cf2c18da89eeb9bb1b619ab31e27d77e482c437d",
+  "native_source_files": 84,
+  "entries": 26,
+  "rom_input": "original Japanese kikcubic.zip (user-supplied)",
+  "builder_output_bytes": 983040,
+  "source_donor": "https://github.com/jotego/jtcores/tree/c68f02ea27b20040ad30407ef595c49d2dd72ef1",
+  "package_scope": "ROM-free release; Dock and alternate-player operation not separately verified",
+  "metadata_adjustments": "SemVer, cartridge adapter -1, official pad_trig_l and pad_trig_r, canonical icon and About. Bitstream and ROM contract unchanged.",
+  "builder_gui": "Native Windows GUI launch observed; exact local conversion and negative cases tested",
+  "marquee_png_sha256": "2a73cf894441a90d109ffa54fa309a71edfe12f80b51cd7e0049e84d1bbe664b",
+  "marquee_png_path": "Artwork/Meikyu_Jima_Grayscale.png",
+  "artwork_update": "Standalone 521 x 165 grayscale PNG retained; APF platform marquee re-encoded as inverted luminance in low byte and zero high byte, with counterclockwise rotation. Exact round-trip verified against original PNG and Library decoder. Only the platform marquee changed in ZIP; core, bitstream and ROM contract unchanged.",
+  "metadata_update": "Core description shortened to Meikyu Jima (Japan). Bitstream, ROM contract and builder unchanged.",
+  "validator": "openfpga-validator@0.7.0: exit code 0 (artwork and description update)",
+  "artwork_validation": {
+    "dimensions": [
+      521,
+      165
+    ],
+    "pixels_verified": 85965,
+    "library_decode_exact": true,
+    "zip_changed_entries": [
+      "Platforms/_images/meikyujima.bin"
+    ],
+    "zip_integrity": "pass"
+  }
+}

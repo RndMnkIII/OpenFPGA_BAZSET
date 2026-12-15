@@ -1,0 +1,502 @@
+[
+  {
+    "path": "P001\\platform\\arcade_apf_boot_guard.sv",
+    "sha256": "bcccc8ac0dc3197e8748208b5ad6761f8b776f8a40d91c449b3548ca84d3fdca"
+  },
+  {
+    "path": "P001\\platform\\arcade_apf_loader.sv",
+    "sha256": "04626c99b6ac048f5ff74ee5752f42d0720f5a358eecc3b1d1baebefd872fe71"
+  },
+  {
+    "path": "P001\\platform\\arcade_av_boundary.sv",
+    "sha256": "33be233013b1d905b852846758ca6e37ec4fea60b09065f80da2bb38d3f38759"
+  },
+  {
+    "path": "P001\\platform\\arcade_av_mailbox.sv",
+    "sha256": "86447380cd92085f539e88f1c9c8c78ccfc59818817ec25da8ff15a094d8b4c5"
+  },
+  {
+    "path": "P001\\platform\\arcade_native_boundary.sv",
+    "sha256": "e29e902ff5748f33c8a89d14e6136f2847c88c81b8aa951b5f8a3c9b414e76fe"
+  },
+  {
+    "path": "P001\\platform\\arcade_pad_normalize.sv",
+    "sha256": "cc78d8aa7d4aabbea1c6712b11220e39e635d9b7ce4fbda6420c34852ca594bc"
+  },
+  {
+    "path": "P001\\platform\\arcade_pad_pair.sv",
+    "sha256": "a7d08b6b90a1254ce7b9ea5aefc0e653e6140bb53ef4a0ac37c1390cf4b69c86"
+  },
+  {
+    "path": "P001\\platform\\arcade_pcm_bridge.sv",
+    "sha256": "a208f50efbe740062621ebc30e90a8eaa8f43d74b0b9d1540607888dec70e3e8"
+  },
+  {
+    "path": "P001\\platform\\arcade_slot_session.sv",
+    "sha256": "761612c7e338bfc3076c724b083c152870c478623c6f61db0b605fa0d791aabe"
+  },
+  {
+    "path": "P001\\platform\\arcade_stereo_i2s.sv",
+    "sha256": "40b6c0ee35fd23adc33ba3931a87cc2590887d1e7882d5a9f9362d96211b1d78"
+  },
+  {
+    "path": "P001\\platform\\arcade_stream_guard.sv",
+    "sha256": "9daa874775732045a59e9680a211aedd5239d77fdb209521e56163eebfbe56d4"
+  },
+  {
+    "path": "P001\\platform\\arcade_video_native.sv",
+    "sha256": "4dd79181fdb4624adb41be76f031514cdac0466e938f4870211928bc892bdbfd"
+  },
+  {
+    "path": "P001\\platform\\bazset_pocket_diag_v1.sv",
+    "sha256": "69135431d8b454ab3759f4e8cc8aed5f09fe420dcfa9d856cf509ecd53a89e2f"
+  },
+  {
+    "path": "P001\\platform\\native_hardware_binding.sv",
+    "sha256": "e593617646408233750f0bf28e6857e9d2c16fc2d241b4afe00217984d0dc64d"
+  },
+  {
+    "path": "P001\\platform\\pocket_apf_boundary.sv",
+    "sha256": "4957a4a8cf57eff92faac7e2ff5399c2b7f9c8868ee0622198b3215fc817e344"
+  },
+  {
+    "path": "P001\\platform\\pocket_apf_bus_boundary.sv",
+    "sha256": "901ffc7222c5d9ee0fdeb9f710e81e3717a0e917c8aacd89a4746058694ec407"
+  },
+  {
+    "path": "P001\\platform\\pocket_clock_bank.sv",
+    "sha256": "90da2bc4f5239b1fa518ef82124d7f06e43f610af4e47230aad7e5fd62577383"
+  },
+  {
+    "path": "P001\\platform\\pocket_clocked_shell.sv",
+    "sha256": "12101ff30846d69ba0fe09f028cab8e58593e7c9fc9a4367459e3b5cdb53b24f"
+  },
+  {
+    "path": "P001\\platform\\pocket_core_shell.sv",
+    "sha256": "f04468e5c4f53d24ebd8f53972626ae8863b0e51f51248fbfcd79a3e3c4dce9f"
+  },
+  {
+    "path": "P001\\platform\\pocket_io_boundary.sv",
+    "sha256": "329f0b57bdca2193dfabd1fb49faa47e7a45d99cc3643d03838baa7e02e719fa"
+  },
+  {
+    "path": "P001\\platform\\pocket_native_attachment.sv",
+    "sha256": "d406ead97c660eaa7b42a53effc06b40c3894d1278023fbc6e5d37dd8a1d79f3"
+  },
+  {
+    "path": "P001\\platform\\pocket_native_shell.sv",
+    "sha256": "32622da5f89a48eb1e773577e2d7a6cf4e7027c0c97385bfa345a451db85a119"
+  },
+  {
+    "path": "P001\\project\\6801.uc",
+    "sha256": "0de323bee093185fd66952121e860d84e57c5be62788e81447a1d3457cdbd124"
+  },
+  {
+    "path": "P001\\project\\ap_core.qpf",
+    "sha256": "a911d8909682cd12e9d963a88f106b816f5f737f7008d7ac8f6304de138825c9"
+  },
+  {
+    "path": "P001\\project\\ap_core.qsf",
+    "sha256": "a1a1deab8c33d34cb9ec158d78a6dcc0c4ac324f81fc808f6e0558dccf730095"
+  },
+  {
+    "path": "P001\\project\\apf\\apf.qip",
+    "sha256": "94af53185dde4d51ef30e75bb1ec8df672126742af36399bd62f4efb3a84b26a"
+  },
+  {
+    "path": "P001\\project\\apf\\apf_constraints.sdc",
+    "sha256": "18b72957181178b046c2f27711190cb426482edcd7b58fcda9cfea27e855dd2e"
+  },
+  {
+    "path": "P001\\project\\apf\\apf_top.v",
+    "sha256": "6c24aa45a3dab52d8b86944cdd90330aa74cfdcd62e2d43e39d33d4791d173c7"
+  },
+  {
+    "path": "P001\\project\\apf\\build_id.mif",
+    "sha256": "f168c53f48df5e9eb4e0088683039a9dd1e58c5e66cbceb71b07a3356fe596ba"
+  },
+  {
+    "path": "P001\\project\\apf\\common.v",
+    "sha256": "c1615e2c6c12b111537f6ca11e826e5061eb91f405e349bdc649a17b48e24d4e"
+  },
+  {
+    "path": "P001\\project\\apf\\io_bridge_peripheral.v",
+    "sha256": "2323c3fa114abf21ac6ca96375860d3530f9fc6b7b5ef3c0eb1cb68add7f840c"
+  },
+  {
+    "path": "P001\\project\\apf\\io_pad_controller.v",
+    "sha256": "2087e191ead148fa54f9cbfba136683ae2b6f84830f3fad3a204b81cd3a633a5"
+  },
+  {
+    "path": "P001\\project\\apf\\mf_datatable.qip",
+    "sha256": "8d4fac9c708f86c426e5241055d8000063e16dbe9b5c414f320a8b24c44a0632"
+  },
+  {
+    "path": "P001\\project\\apf\\mf_datatable.v",
+    "sha256": "e2cc2e33ccc22b9a8be3c426141848e0ea7800abb45ce55530eebe17dd23ffd7"
+  },
+  {
+    "path": "P001\\project\\apf\\mf_ddio_bidir_12.qip",
+    "sha256": "e34079d14c4eb7dfda3b2e527c27a26d5d2ee11894d3db01598564cef24c798d"
+  },
+  {
+    "path": "P001\\project\\apf\\mf_ddio_bidir_12.v",
+    "sha256": "31c8b62114d7bc916104a6199d919d9e2235a164aba518360b339867a08426aa"
+  },
+  {
+    "path": "P001\\project\\core\\core_bridge_cmd.v",
+    "sha256": "9b52dd173c61ec382e5bf5bcd54f33cc4ce301d87290bc86e6384aaaec064061"
+  },
+  {
+    "path": "P001\\project\\core\\core_constraints.sdc",
+    "sha256": "e136f61b16d9bdf18647c38d10415ff090d804481432fb6711fcaffe8ddf63d3"
+  },
+  {
+    "path": "P001\\project\\core\\core_top.sv",
+    "sha256": "fce025bff288406c92c6002fe078bb830d0496e345df7ab14b0e04f7281faf0e"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\cores\\seicro\\hdl\\jtseicro_audio.v",
+    "sha256": "28fc9075dad8816231854b35fd1069f10041d0665d65a90cfdb795ee6f91263d"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\cores\\seicro\\hdl\\jtseicro_blanking.v",
+    "sha256": "e223f8379b8abacd46aad346576ceca1046ddbfa7164640cd4a0347705898e91"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\cores\\seicro\\hdl\\jtseicro_cab.v",
+    "sha256": "cc6be11fa2837edd84e4dbcf25f9f00e1092b6e62221d076924763bd567ddcba"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\cores\\seicro\\hdl\\jtseicro_colmix.v",
+    "sha256": "cc109321daa47af4ffeb3cc1faaeaee7abf3ed18318c270c724963e39ceb8add"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\cores\\seicro\\hdl\\jtseicro_decode.v",
+    "sha256": "3f2dfec0fd9817fa28dc70e7ef9389b6928e87b21fe0e5844e59c91b9f99d5ef"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\cores\\seicro\\hdl\\jtseicro_game.v",
+    "sha256": "783f385333689e6833e13621a69a37e59883efd2b4874d331915b4bd0d17e5ef"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\cores\\seicro\\hdl\\jtseicro_main.v",
+    "sha256": "603b783ffd98276f745dc9042e2c88b46c4f544da0d7a0d3a220a29e3cee1157"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\cores\\seicro\\hdl\\jtseicro_mcu.v",
+    "sha256": "57637b5416bec2a6132f37dcda4a9b5a96e1b01ce427cf9faede84541602acfb"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\cores\\seicro\\hdl\\jtseicro_mr.v",
+    "sha256": "49815cc5301fab7738e9a9ee12f7de8fb42165251ed4545a4a377f0b258a1895"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\cores\\seicro\\hdl\\jtseicro_obj.v",
+    "sha256": "3b92194210b8c77b9ee105dabeac1c928a6218be9ec1c402cff6ffbbae06e5c5"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\cores\\seicro\\hdl\\jtseicro_opcode.v",
+    "sha256": "9b8573d44ba2af6a0757df341b34aebab59bd29b8a5b205e1f16b34a260bd4fb"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\cores\\seicro\\hdl\\jtseicro_pal.v",
+    "sha256": "b6d05979dbac598ea9e752416d4fa37f83669348fc0823731a1c84a8c099e20d"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\cores\\seicro\\hdl\\jtseicro_pause.v",
+    "sha256": "6556b01c3690e28f8646b749ff4cf330c635f1e5211a5d5faad746b9c76f7de6"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\cores\\seicro\\hdl\\jtseicro_snd.v",
+    "sha256": "66a67d455b67115b8a545e5003089e0fac093ca71aa6cf0b42840cd74172e40b"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\cores\\seicro\\hdl\\jtseicro_video.v",
+    "sha256": "afe716574fea3c19ab728b3502acd8afe6fbd1c31c44890ac9777f02aad12cca"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\cores\\seicro\\hdl\\jtseicro_wait.v",
+    "sha256": "3bbae93015675ae49d2ecce0f6c1ac5459022e7c489fb285df20bce60e1090f2"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\cores\\seicro\\hdl\\jtseicro_watchdog.v",
+    "sha256": "d1051751e1f84da6300c4d1f80e38c4be9756f31e4a204ecd4e076d134fc119f"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jt12\\jt49\\hdl\\jt49.v",
+    "sha256": "8b0a7d72e3f3d22d06805cbe50ff6cde4c44aaee44eef5d228f9e6303f0e289a"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jt12\\jt49\\hdl\\jt49_bus.v",
+    "sha256": "191faf6f08b647b730921b92411073859d622a85a3728543bddf94e9ee1eb7ab"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jt12\\jt49\\hdl\\jt49_cen.v",
+    "sha256": "30559e72ddc232fa1e438b927554a4e32923ba5e320b6d7806ce78d3c60110c2"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jt12\\jt49\\hdl\\jt49_div.v",
+    "sha256": "1729c028e21835e7b90858ff316afc8f837d41abda457afb0587fc4af113ec47"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jt12\\jt49\\hdl\\jt49_eg.v",
+    "sha256": "e6259c88aa71ac0ddf9b53314ae8338854ce07e76dcb718e2c1c99c9a84b17dc"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jt12\\jt49\\hdl\\jt49_exp.v",
+    "sha256": "c7db1f1855bad280b005b6b7032ca3510b9585f58cbfe50430e74ad4c8c4c79e"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jt12\\jt49\\hdl\\jt49_noise.v",
+    "sha256": "58b3fc9fd4b5cf0e89be4f75a09fa33388d87ba973252a8776c3c3c04779a237"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jt680x\\hdl\\jt6802.v",
+    "sha256": "e21b11d4b7fb5282c9f5dc2fa8ca0c63107be927c40d8860096748ca16ff1d12"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jt680x\\hdl\\jt680x.v",
+    "sha256": "8662f23a2528cbae7ca8608aa2c189f209dd388373e600acb6bf8af2ff7f1de6"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jt680x\\hdl\\jt680x_alu.v",
+    "sha256": "12faa9cbec19169b35df0e25e3cb55b818a960131a264d3ae671cefd884ba6f7"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jt680x\\hdl\\jt680x_ctrl.v",
+    "sha256": "026e0f84729f08454ca22b3aa38b366045df1f1a8d1ba929564055be88e97a13"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jt680x\\hdl\\jt680x_regs.v",
+    "sha256": "fc19a3c67aafeeb60af066b843405b0e7145f79d4855a96d936024f9b9843ae9"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\clocking\\jtframe_frac_cen.v",
+    "sha256": "db8863b116d11d28279d3cc2ab2cab71556bfbf94d69886cbd00e46530e43ad9"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\clocking\\jtframe_freqinfo.v",
+    "sha256": "c8f6dc250219cb5b7eb06cfd16aad8d46b7cec63848bbed1dd2220acc6b481ab"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\clocking\\jtframe_gated_cen.v",
+    "sha256": "c55ba9757400db6b872bbc08dff9f68dc45abe7670d8217f44603a84d7570c4c"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\clocking\\jtframe_pxlcen.v",
+    "sha256": "2f756203bf17a844e043141f525dc620a4390618691139753809bee2a409e552"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\clocking\\jtframe_rst_sync.v",
+    "sha256": "ec67d1e6a09ecfb3469774c59d1d665272557901ad913fb217cb21c718afe1b5"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\clocking\\jtframe_sync.v",
+    "sha256": "cd683e8a3cc35fef916f91c0821f67d1748ddbee6f2eb3a85cf99b85f4323582"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\cpu\\jtframe_z80.v",
+    "sha256": "bcb045b3c90d4b5cbcbfa6f08764a0e6733d2c7f5fb85ffc0ce4b6bcfbd6d2ea"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\cpu\\jtframe_z80wait.v",
+    "sha256": "6d1e923db0a9adb376d64f8a7c4f6ee5664073ce57cd14ee863886d948ce23b0"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\cpu\\pauloblaze\\alu.vhd",
+    "sha256": "30488d187433eff98e2e47e96f8790e0d5c5d67e723ddabb65e4c081fb6c17c3"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\cpu\\pauloblaze\\decoder.vhd",
+    "sha256": "baf0a18f44c18e7911219278b5d18ac2cfa77be1aee51c1541a9ffc2dc3419b8"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\cpu\\pauloblaze\\io_module.vhd",
+    "sha256": "63e7fc278a96ee3344ff6eaf4cc277e651832f6ef8cab5e4802f6e645474e7fe"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\cpu\\pauloblaze\\op_codes.vhd",
+    "sha256": "0480a409b6c2c18ff57c2d544eba7d7effc8cfc1161c02ae3277fb7b6fd57aea"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\cpu\\pauloblaze\\pauloBlaze.vhd",
+    "sha256": "fa90949071a4e5a96bc2c6adedc2cf06d0fb406039f00609084984236c313d8c"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\cpu\\pauloblaze\\program_counter.vhd",
+    "sha256": "b52a7e917ea66e18ccb6a2d49dc7b5a6dbfe036057928a810516322c5c4dcf68"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\cpu\\pauloblaze\\regFile.vhd",
+    "sha256": "32ab463f4cb4f75af99c350e6713ebbc44b4db0199b1ede5925c412d7bbf48ef"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\cpu\\t80\\T80.vhd",
+    "sha256": "a2fa7f250e2f800c5ce068431852450660d6d5c335e7f4348d91393e068dbb88"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\cpu\\t80\\T80_ALU.vhd",
+    "sha256": "a395977806828d0765cbb0985725b15ae63a94f1b86c9040a1cd417c34b61788"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\cpu\\t80\\T80_MCode.vhd",
+    "sha256": "209f15e9cc836add500999c8aff29de7e0d2c8ef8e1c39f8fa2a44d5fb5acce4"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\cpu\\t80\\T80_Reg.vhd",
+    "sha256": "60fd55bbddb2fe30b2908ce0e00a9aaf28306fe05e1682c9bba3beb58f9ba480"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\cpu\\t80\\T80pa.vhd",
+    "sha256": "4e4479445a90f20b242c2dd991755889df9593296f67ead5de590289da451d9d"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\cpu\\t80\\T80s.vhd",
+    "sha256": "addb525509d734f8693dbac3377ead7697dbb41824811a1f58e4efd910088c5b"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\ram\\jtframe_bram_rom.v",
+    "sha256": "e34139b808d164c010a48610119d5d2e06168acb00eef6fd53f01c02e817997e"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\ram\\jtframe_dual_nvram.v",
+    "sha256": "94c85e735ad3f1584daa4fd89e94696881a2116f9d43a960d37a7e922dbd224a"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\ram\\jtframe_dual_ram.v",
+    "sha256": "c92fbad5e7504cdb365ccde2f8d385f2154a89b4cae37d93230fcb3ee2971d13"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\ram\\jtframe_dual_ram16.v",
+    "sha256": "b96ce0a81fe995b4f90fb79f192c10f1ea9411325d45202511f55146ffae6a5f"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\ram\\jtframe_dual_ram32.v",
+    "sha256": "b4830dfc1bd0c81f72c8a5b305414384c8f9f34abc44f3014e765ce99f7e13aa"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\ram\\jtframe_ioctl_dump.v",
+    "sha256": "39160d8764e71872a685c20c61c4009c36b7a32bb3bf1146861eec3f55282e5b"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\ram\\jtframe_obj_buffer.v",
+    "sha256": "3ea75f439a67b0f30ef48222d49bff86f496b0ab3d1f95d9931f08fa6a0f85f0"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\ram\\jtframe_prom.v",
+    "sha256": "b96c72f3e0838c6acab98efb70881dc77ede768fe2fa9328a4458afc92c68622"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\ram\\jtframe_ram.v",
+    "sha256": "65aebd281816c3464dcff89f370ef7a55be57305b54b10cebe4657fcea264e8c"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\ram\\jtframe_ram16.v",
+    "sha256": "4300f1a6a662c96835c63641301a468f2369dd49542de1b2a54bf8b67fdc1415"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\ram\\jtframe_ram32.v",
+    "sha256": "9cec292b40f89ef0181e87881908d072f27ae5e2f6fd9ac06f83c7bb53fad2e7"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\ram\\jtframe_rpwp_ram.v",
+    "sha256": "b21afe2b7a287019fae470d9231d008c822e1014bd46838e5c4b83af069c5dd3"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\sound\\jtframe_dcrm.v",
+    "sha256": "dc9dfc4fc709829e02c28c9b4645022ff178c0054236a925d2db9079edae4f21"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\sound\\jtframe_fir.v",
+    "sha256": "3eb6e80e4dd5859ff69676255af677cfab767b639bbb8456fa39788332623688"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\sound\\jtframe_gainmux.v",
+    "sha256": "a0acf8df6a490df24bba6566d9cf6a93f07123a7040d9698d47ef425fe4a355e"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\sound\\jtframe_iir2.v",
+    "sha256": "d0b4b2197fee17f452376faa5402bae19a1c0838abdd81b6ddad8bb2a72336ab"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\sound\\jtframe_limmul.v",
+    "sha256": "1807ead4f78905702bddf292fbadef49e0cd0e6ea8ba8ff3fc8cefbcffeb27ed"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\sound\\jtframe_limsum.v",
+    "sha256": "f6cdcc5fde510383043ee05f09dd3557037fd8bce0042e640c91a43ada56f074"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\sound\\jtframe_mixer.v",
+    "sha256": "3533a44bcba98c60d86d1cd6e7f2071c9a0b59c9373c6b2dbc40167e7415521d"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\sound\\jtframe_mixer_en.v",
+    "sha256": "21ae2010a8e7db3c7ca2eaf45357e965912ec1add9f6833c35e69a3889e2418d"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\sound\\jtframe_pole.v",
+    "sha256": "c034f38b42e19b6ba705f3a8c5f0d05c4d382aefde6523518412de605ad5d891"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\sound\\jtframe_rcmix.v",
+    "sha256": "cfcfba61fddb4fc0f3cd3436224396a75decb5672c0132b8b796ce9686130dd2"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\sound\\jtframe_sndchain.v",
+    "sha256": "a29c589ddb12eb8feff769a3917f003f78c7cfe0745ed5281aca6889df84e0e9"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\sound\\jtframe_st2mono.v",
+    "sha256": "6c8ae46c27d8e9e52f214f22687ae1582898d0bb6b52e7cd4dceaadf556f4426"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\sound\\jtframe_volume.v",
+    "sha256": "4fa763d20b5dd7bcc7f329e1447cf6fc6941f8e2c10ded6e89a35894325a5b9b"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\sound\\jtframe_vumeter.sv",
+    "sha256": "1c200ea2ce9a75ac3e6c2d8fd39fc5a3d0e825d3d9cd9b28bc77799e914c3abd"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\video\\jtframe_blank.v",
+    "sha256": "3338bc52708ff2ad44aec1ea6a90dd75c3dc8309b92a7ea65852fd99167b1b36"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\video\\jtframe_draw.v",
+    "sha256": "2c52e8735ddf3eb0925c42d8f893035fb4180ed69f61cd5eaa7120b519be8edc"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\video\\jtframe_objdraw.v",
+    "sha256": "5dfe4222ff3c5b657e2bde0fadf0c5279144ba5475ddc5b842d2f383a5b5f62a"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\video\\jtframe_objdraw_gate.v",
+    "sha256": "6b00596ac6729aa9243ff5f77aa0217f5f3b678e760482230b5a7d8a632c1a7b"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\video\\jtframe_objdraw_trunc.v",
+    "sha256": "0115703eee1dc5c4495c11ab171d74c7f2278315e3f345e1a1874517e958dab4"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\video\\jtframe_objscan.v",
+    "sha256": "ec856b8c971091474f122b52b0b6a656d53b014f2f867d8ddc4ea0b5f34a8725"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\video\\jtframe_vtimer.v",
+    "sha256": "e1d7a23255e2299794c858af22113ddd862704a0d78f8223b395de9e798d4d30"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\video\\tilemap\\jtframe_scroll.v",
+    "sha256": "7727dbe20ad6f8678e6f17564242fcf3edeea132e1b5a561d20dd1d053cb813f"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\video\\tilemap\\jtframe_scroll_offset.v",
+    "sha256": "7b325d4d2e6b3bf4f180616ddc0745f54a4b6b5b86062630452543c4a529d3b0"
+  },
+  {
+    "path": "upstream\\cores\\Seicross\\modules\\jtframe\\hdl\\video\\tilemap\\jtframe_tilemap.v",
+    "sha256": "645a81878bf3159a93a61dd19c54d94103dbbffd7b81bd86c8572bb82057a480"
+  }
+]

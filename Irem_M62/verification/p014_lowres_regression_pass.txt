@@ -1,0 +1,2 @@
+PASS mode 4: 65536 varied active pixels unchanged vs P012
+PASS mode 5: 65536 varied active pixels unchanged vs P012

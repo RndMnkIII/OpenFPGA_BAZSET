@@ -1,0 +1,7 @@
+BAZSET The Berlin Wall Pocket B01 (v1.0.0; P013 hardware-tested FPGA).
+Original arcade hardware: Kaneko, 1991.
+FPGA implementation and Analogue Pocket port: bazset / BAZSET, with upstream contributors.
+FX68K (Jorge Cwik), JT49 and JT6295 (Jose Tejada Gomez), and Kaneko memory/video modules retain original source notices. Applicable GPL license text is included; component-specific notices govern. Analogue Pocket Framework files retain Analogue Enterprises Limited's original license notices and referenced EULA.
+CPU micro/nanorom tables are HDL CPU implementation dependencies, not arcade ROM dumps.
+No arcade game ROMs are distributed; supply your own legally obtained ROM archive.
+Corresponding source and build instructions: https://github.com/bazset/OpenFPGA_BAZSET/tree/main/The_Berlin_Wall
