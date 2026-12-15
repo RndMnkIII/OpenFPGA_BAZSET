@@ -20,7 +20,7 @@ Actions -> **Analogizer build** -> *Run workflow*:
 | `publish` | create a pre-release with the ZIPs that met timing |
 
 A push to `analogizer` builds only the cores whose folder changed, or all of them when
-`common/analogizer/` changed (docs and ZIP-only pushes are ignored).
+`common/analogizer/`, `tools/analogizer_ci/`, `.github/analogizer/` or the workflow itself changed (docs and ZIP-only pushes are ignored).
 
 ## What each job does
 

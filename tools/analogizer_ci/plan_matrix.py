@@ -43,8 +43,9 @@ def select(event, wanted):
     files = read_changed()
     if files is None:
         return CORES
-    if any(f.startswith("common/analogizer/") for f in files):
-        return CORES  # the shared layer changed: every Analogizer core is affected
+    shared = ("common/analogizer/", "tools/analogizer_ci/", ".github/analogizer/", ".github/workflows/analogizer-build.yml")
+    if any(f.startswith(shared) for f in files):
+        return CORES  # the shared layer or the build itself changed: every Analogizer core is affected
     return [c for c in CORES if any(f.startswith(p) for f in files for p in c.get("watch", []))]
 
 

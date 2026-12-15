@@ -47,11 +47,20 @@ case "${mode}" in
     ;;
   diag)
     : "${PROJECT_DIR:?}" "${REVISION:?}"
+    # Generic dump (no clock names needed), then the core's own script if it has one.
+    q quartus_sta -t /build/tools/analogizer_ci/report_failing_paths.tcl "${REVISION}" || echo "::warning::generic timing path dump failed"
     if [ -n "${DIAG_TCL:-}" ] && [ -f "${ws}/${DIAG_TCL}" ]; then
       q quartus_sta -t "/build/${DIAG_TCL}" "${REVISION}" || echo "::warning::timing path dump failed"
-    else
-      echo "no DIAG_TCL for this core; see output_files/*.sta.rpt"
     fi
+    # Print the worst paths in the job log so they can be read without downloading the artifact.
+    d="${ws}/${PROJECT_DIR}/timing_dump"
+    for f in slow85_setup_summary slow85_setup_full slow85_recovery_full fast0_hold_summary; do
+      if [ -f "${d}/${f}.txt" ]; then
+        echo "::group::${f}"
+        head -n 260 "${d}/${f}.txt"
+        echo "::endgroup::"
+      fi
+    done
     ;;
   *)
     echo "unknown mode: ${mode}" >&2
