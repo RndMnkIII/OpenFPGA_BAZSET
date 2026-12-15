@@ -10,6 +10,9 @@ core-specific part is the "tap": the names of the core's own native raster signa
 (clock, pixel enable, syncs, blanks, RGB).  They live in .github/analogizer/cores.json
 under the core's "integration" key.
 
+"links" (optional) lists symlinks the author's own build layout needs (for example a relative
+MIF path that only resolves from another folder); they are created in the working tree only.
+
 Every edit is anchored on a pattern.  If the author changes the code so that a
 pattern no longer matches, the generator stops with an error that names the
 pattern: it never guesses.  Nothing is written to git; the CI runs it on the
@@ -304,27 +307,79 @@ bazset_analogizer #(
     return notice("instantiates bazset_analogizer (cartridge port, SNAC pads, analogizer.bin slot)") + text
 
 
-# --------------------------------------------------------------------------- glue rewrite
-def rewrite_glue(text, integ):
-    tap = integ["tap"]
-    missing = [k for k in TAP_KEYS if k not in tap]
-    if missing:
-        fail(f"integration.tap lacks {missing}")
-    code = blank_comments(text)
-    _, close, endmod = module_span(code, integ["glue_module"])
-    if re.search(r"\bana_clk\b", code):
-        fail("glue already exports ana_* (hand-made support)")
-    ports = ("\n // Analogizer export: native raster (generated).\n"
-             " output wire ana_clk,ana_locked,ana_ce,ana_hs,ana_vs,ana_hblank,ana_vblank,\n"
-             " output wire [23:0] ana_rgb\n")
-    body = ("\n // Analogizer export only (generated from .github/analogizer/cores.json).\n"
-            f" assign ana_clk={tap['clk']};\n assign ana_locked={tap['locked']};\n assign ana_ce={tap['ce']};\n"
-            f" assign ana_hs={tap['hs']};\n assign ana_vs={tap['vs']};\n"
-            f" assign ana_hblank={tap['hblank']};\n assign ana_vblank={tap['vblank']};\n"
-            f" assign ana_rgb={tap['rgb']};\n")
-    text = text[:endmod] + body.lstrip("\n") + text[endmod:]
-    text = insert_in_port_list(text, close, ports.rstrip("\n"))
-    return notice("exports native video timing for the Analogizer video path") + text
+# --------------------------------------------------------------------------- glue / adapter chain
+TAP_WIDTH = {k: ("[23:0] " if k == "rgb" else "") for k in TAP_KEYS}
+
+
+def chain_of(integ):
+    """Levels from the glue (instantiated by core_top) down to the module that owns the native raster.
+
+    Without an explicit "chain", the glue itself owns it and "tap" holds its expressions. With a chain, every
+    level lists the expressions it defines itself in its own "tap"; the other signals are forwarded from the
+    child instance ("child_module"/"child_instance"). The deepest level has no child.
+    """
+    if "chain" in integ:
+        return integ["chain"]
+    return [{"file": integ["glue"], "module": integ["glue_module"], "tap": integ["tap"]}]
+
+
+def rewrite_chain(texts, integ):
+    """Patch every module of the chain in `texts` (path -> text). Returns the set of paths changed."""
+    chain = chain_of(integ)
+    exported = []  # keys each level exports, deepest first
+    below = set()
+    for lvl in reversed(chain):
+        own = set(lvl.get("tap", {}))
+        bad = own - set(TAP_KEYS)
+        if bad:
+            fail(f"tap keys {sorted(bad)} are not valid (valid: {TAP_KEYS})")
+        below = own | below
+        exported.append(below)
+    exported.reverse()
+    if exported[0] != set(TAP_KEYS):
+        fail(f"the chain does not provide {sorted(set(TAP_KEYS) - exported[0])}")
+    touched = set()
+    for i, lvl in enumerate(chain):
+        f = lvl["file"]
+        text = texts[f]
+        if re.search(r"\bana_clk\b", blank_comments(text)) and f not in touched:
+            fail(f"{f} already exports ana_* (hand-made support)")
+        own = lvl.get("tap", {})
+        keys = [k for k in TAP_KEYS if k in exported[i]]
+        # 1) the module's own assigns, before its endmodule
+        code = blank_comments(text)
+        _, close, endmod = module_span(code, lvl["module"])
+        body = ""
+        for k in TAP_KEYS:
+            if k in own:
+                body += f" assign ana_{k}={own[k]};\n"
+        # 2) forward what the child exports into this module's ports
+        if i + 1 < len(chain):
+            nxt = chain[i + 1]
+            op, cl = instance_span(code, nxt["module"], lvl["child_instance"])
+            fwd = [k for k in TAP_KEYS if k in exported[i + 1] and k not in own]
+            conn = ",\n ".join(f".ana_{k}(ana_{k})" for k in fwd)
+            seg = text[op + 1: cl]
+            cseg = blank_comments(seg)
+            j = len(seg) - 1
+            while cseg[j].isspace():
+                j -= 1
+            seg = seg[: j + 1] + ",\n " + conn + seg[j + 1:]
+            text = text[: op + 1] + seg + text[cl:]
+            code = blank_comments(text)
+            _, close, endmod = module_span(code, lvl["module"])
+        if body:
+            text = text[:endmod] + " // Analogizer export only (generated from .github/analogizer/cores.json).\n" + body + text[endmod:]
+        # 3) output ports in the header (done last: it shifts the offsets above)
+        code = blank_comments(text)
+        _, close, _ = module_span(code, lvl["module"])
+        ports = "\n // Analogizer export: native raster (generated)."
+        for k in keys:
+            ports += f"\n output wire {TAP_WIDTH[k]}ana_{k}" + ("," if k != keys[-1] else "")
+        text = insert_in_port_list(text, close, ports)
+        texts[f] = text
+        touched.add(f)
+    return touched
 
 
 def rewrite_qsf(text, project_dir):
@@ -361,18 +416,37 @@ def main():
             print(f"{a.core}: no 'integration' (hand-made support): nothing to do", file=sys.stderr)
             return 0
         qsf = Path(core["project_dir"]) / f"{core['revision']}.qsf"
-        plan = [(Path(integ["top"]), lambda t: rewrite_top(t, integ)),
-                (Path(integ["glue"]), lambda t: rewrite_glue(t, integ)),
-                (qsf, lambda t: rewrite_qsf(t, core["project_dir"]))]
-        for rel, fn in plan:
-            p = root / rel
-            old = p.read_text(encoding="utf-8")
-            new = fn(old)
+        old = {}
+        new = {}
+        old[integ["top"]] = (root / integ["top"]).read_text(encoding="utf-8")
+        new[integ["top"]] = rewrite_top(old[integ["top"]], integ)
+        texts = {}
+        for lvl in chain_of(integ):
+            texts.setdefault(lvl["file"], (root / lvl["file"]).read_text(encoding="utf-8"))
+        old.update(texts)
+        touched = rewrite_chain(texts, integ)
+        for f in sorted(touched):
+            new[f] = notice("exports native video timing for the Analogizer video path") + texts[f]
+        q = str(qsf).replace(os.sep, "/")
+        old[q] = (root / qsf).read_text(encoding="utf-8")
+        new[q] = rewrite_qsf(old[q], core["project_dir"])
+        for ln in integ.get("links", []):
+            lp, target = root / ln["path"], ln["target"]
+            if not (lp.parent / target).exists():
+                fail(f"link target {target} (from {ln['path']}) does not exist")
+            if lp.is_symlink() and os.readlink(lp) == target:
+                continue
+            if lp.exists() or lp.is_symlink():
+                fail(f"{ln['path']} already exists and is not the expected link to {target}")
+            if not a.dry_run:
+                lp.symlink_to(target)
+            print(f"{a.core}: link {ln['path']} -> {target}", file=sys.stderr)
+        for rel in new:
             if a.diff:
-                sys.stdout.writelines(difflib.unified_diff(old.splitlines(True), new.splitlines(True),
+                sys.stdout.writelines(difflib.unified_diff(old[rel].splitlines(True), new[rel].splitlines(True),
                                                            f"a/{rel}", f"b/{rel}", n=2))
             if not a.dry_run:
-                p.write_text(new, encoding="utf-8")
+                (root / rel).write_text(new[rel], encoding="utf-8")
             print(f"{a.core}: {'checked' if a.dry_run else 'rewrote'} {rel}", file=sys.stderr)
         return 0
     except GenError as e:

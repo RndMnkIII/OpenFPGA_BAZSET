@@ -61,13 +61,13 @@
       "project_dir": "Sega_System_E/source/P003/project",
       "revision": "ap_core",
       "base_zip": "Sega_System_E/Sega_System_E_Pocket.zip",
-      "metadata_dir": "Sega_System_E/metadata/Cores/bazset.SegaSystemE",
       "watch": ["Sega_System_E/"],
       "integration": {
         "top": "Sega_System_E/source/P003/project/core/core_top.v",
         "glue": "Sega_System_E/source/P003/systeme_pocket_glue.sv",
         "glue_module": "systeme_pocket_glue",
         "glue_instance": "io",
+        "links": [{ "path": "Sega_System_E/source/P003/project/rtl", "target": "../rtl" }],
         "master_clk": 53693175,
         "line_length": 256,
         "tap": {
@@ -88,7 +88,6 @@
       "project_dir": "Irem_M62/source/candidate",
       "revision": "ap_core",
       "base_zip": "Irem_M62/IremM62_Pocket.zip",
-      "metadata_dir": "Irem_M62/metadata/Cores/bazset.IremM62",
       "watch": ["Irem_M62/"],
       "integration": {
         "top": "Irem_M62/source/candidate/core/core_top.v",
@@ -115,7 +114,6 @@
       "project_dir": "Taito_L_System/source/P005",
       "revision": "ap_core",
       "base_zip": "Taito_L_System/Taito_L_System_Pocket.zip",
-      "metadata_dir": "Taito_L_System/metadata/Cores/bazset.TaitoLSystem",
       "watch": ["Taito_L_System/"],
       "integration": {
         "top": "Taito_L_System/source/P005/core/core_top.v",
@@ -142,7 +140,6 @@
       "project_dir": "UPL_Arcade_Collection/source/project",
       "revision": "ap_core",
       "base_zip": "UPL_Arcade_Collection/UPL_Arcade_Collection_Pocket.zip",
-      "metadata_dir": "UPL_Arcade_Collection/metadata/Cores/bazset.UPLArcade",
       "watch": ["UPL_Arcade_Collection/"],
       "integration": {
         "top": "UPL_Arcade_Collection/source/project/core/core_top.v",
@@ -161,6 +158,114 @@
           "vblank": "vblank",
           "rgb": "game_reset?24'd0:{red,green,blue}"
         }
+      }
+    },
+    {
+      "id": "mysterious-stones",
+      "name": "Mysterious Stones",
+      "project_dir": "Mysterious_Stones/source/apf_build",
+      "revision": "ap_core",
+      "base_zip": "Mysterious_Stones/MysteriousStones_Pocket.zip",
+      "watch": ["Mysterious_Stones/"],
+      "integration": {
+        "top": "Mysterious_Stones/source/apf_build/core/core_top.v",
+        "glue_module": "stones_pocket_glue",
+        "glue_instance": "io",
+        "master_clk": 48000000,
+        "line_length": 256,
+        "chain": [
+          {
+            "file": "Mysterious_Stones/source/apf_build/core/stones_pocket_glue.sv",
+            "module": "stones_pocket_glue",
+            "child_instance": "board",
+            "tap": { "locked": "locked" }
+          },
+          {
+            "file": "Mysterious_Stones/source/rtl/stones_adapter.sv",
+            "module": "stones_adapter",
+            "tap": {
+              "clk": "clk",
+              "ce": "ce",
+              "hs": "hs",
+              "vs": "vs",
+              "hblank": "hb",
+              "vblank": "vb",
+              "rgb": "enabled?rgb:24'd0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "nintendo-8080",
+      "name": "Nintendo 8080",
+      "project_dir": "Nintendo_8080/source/P008/project",
+      "revision": "ap_core",
+      "base_zip": "Nintendo_8080/Nintendo8080_Pocket.zip",
+      "watch": ["Nintendo_8080/"],
+      "integration": {
+        "top": "Nintendo_8080/source/P008/project/core/core_top.v",
+        "glue_module": "stones_pocket_glue",
+        "glue_instance": "io",
+        "master_clk": 50400000,
+        "line_length": 256,
+        "chain": [
+          {
+            "file": "Nintendo_8080/source/P008/project/core/stones_pocket_glue.sv",
+            "module": "stones_pocket_glue",
+            "child_instance": "board",
+            "tap": { "locked": "locked" }
+          },
+          {
+            "file": "Nintendo_8080/source/P008/rtl/n8080_adapter.sv",
+            "module": "n8080_adapter",
+            "tap": {
+              "clk": "clk",
+              "ce": "ce",
+              "hs": "hs",
+              "vs": "vs",
+              "hblank": "hb",
+              "vblank": "vb",
+              "rgb": "enabled?rgb24:24'd0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "sunsoft-arcade-collection",
+      "name": "Sunsoft Arcade Collection",
+      "project_dir": "Sunsoft_Arcade_Collection/source/apf_build",
+      "revision": "ap_core",
+      "base_zip": "Sunsoft_Arcade_Collection/SunsoftArcadeCollection_Pocket.zip",
+      "watch": ["Sunsoft_Arcade_Collection/"],
+      "integration": {
+        "top": "Sunsoft_Arcade_Collection/source/apf_build/core/core_top.v",
+        "glue_module": "stones_pocket_glue",
+        "glue_instance": "io",
+        "master_clk": 40000000,
+        "line_length": 256,
+        "chain": [
+          {
+            "file": "Sunsoft_Arcade_Collection/source/apf_build/core/stones_pocket_glue.sv",
+            "module": "stones_pocket_glue",
+            "child_instance": "board",
+            "tap": { "locked": "locked" }
+          },
+          {
+            "file": "Sunsoft_Arcade_Collection/source/rtl/sunsoft_adapter.sv",
+            "module": "sunsoft_adapter",
+            "tap": {
+              "clk": "clk",
+              "ce": "ce",
+              "hs": "hs",
+              "vs": "vs",
+              "hblank": "hb",
+              "vblank": "vb",
+              "rgb": "enabled?{r,r,g,g,b,b}:24'd0"
+            }
+          }
+        ]
       }
     }
   ]

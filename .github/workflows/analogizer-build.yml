@@ -88,9 +88,13 @@ jobs:
         run: |
           set -euo pipefail
           echo ALL > /tmp/changed.txt
-          # A push to the 'sweep' branch reads cores and seeds from .github/analogizer/sweep.env
-          if [ "$REF_NAME" = sweep ] && [ -f .github/analogizer/sweep.env ]; then
-            set -a; . .github/analogizer/sweep.env; set +a
+          # A push to the 'sweep' branch reads cores and seeds from .github/analogizer/sweep.env;
+          # a push to 'baseline' reads the cores to compile from .github/analogizer/baseline.env
+          envfile=""
+          if [ "$REF_NAME" = sweep ]; then envfile=.github/analogizer/sweep.env; fi
+          if [ "$REF_NAME" = baseline ]; then envfile=.github/analogizer/baseline.env; fi
+          if [ -n "$envfile" ] && [ -f "$envfile" ]; then
+            set -a; . "$envfile"; set +a
             EVENT_NAME=workflow_dispatch
             export EVENT_NAME INPUT_CORES SWEEP_SEEDS
           fi
@@ -169,6 +173,13 @@ jobs:
 
       - name: Synthesis, fit and timing analysis
         run: bash tools/analogizer_ci/run_quartus.sh synth
+
+      - name: Resource summary (also when the fit fails)
+        if: always()
+        run: |
+          for f in "$PROJECT_DIR"/output_files/*.map.summary "$PROJECT_DIR"/output_files/*.fit.summary; do
+            if [ -f "$f" ]; then echo "== $f"; cat "$f"; fi
+          done
 
       - name: Timing gate
         id: timing
