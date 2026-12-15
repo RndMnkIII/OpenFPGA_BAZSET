@@ -23,12 +23,15 @@ on:
         description: "Compile the author's original sources from main (no Analogizer) with the same tools, to compare timing and fit. Nothing is packaged"
         type: boolean
         default: false
+      seeds:
+        description: "Seed sweep: comma separated Quartus fitter seeds (one job per core and seed), for a core that misses timing by a little"
+        default: ""
       publish:
         description: "Create a pre-release with the ZIPs that met timing"
         type: boolean
         default: false
   push:
-    branches: [analogizer, baseline]
+    branches: [analogizer, baseline, sweep]
     paths:
       - "common/analogizer/**"
       - "tools/analogizer_ci/**"
@@ -71,6 +74,8 @@ jobs:
         env:
           EVENT_NAME: ${{ github.event_name }}
           INPUT_CORES: ${{ github.event.inputs.cores }}
+          SWEEP_SEEDS: ${{ github.event.inputs.seeds }}
+          REF_NAME: ${{ github.ref_name }}
           GH_TOKEN: ${{ github.token }}
           BEFORE: ${{ github.event.before }}
           AFTER: ${{ github.sha }}
@@ -79,6 +84,12 @@ jobs:
         run: |
           set -euo pipefail
           echo ALL > /tmp/changed.txt
+          # A push to the 'sweep' branch reads cores and seeds from .github/analogizer/sweep.env
+          if [ "$REF_NAME" = sweep ] && [ -f .github/analogizer/sweep.env ]; then
+            set -a; . .github/analogizer/sweep.env; set +a
+            EVENT_NAME=workflow_dispatch
+            export EVENT_NAME INPUT_CORES SWEEP_SEEDS
+          fi
           if [ "$EVENT_NAME" = push ] && [ "$BEFORE" != 0000000000000000000000000000000000000000 ]; then
             if gh api --paginate "repos/$REPO/compare/$BEFORE...$AFTER" --jq '.files[].filename' > /tmp/api.txt; then
               n=$(wc -l < /tmp/api.txt)
@@ -100,6 +111,7 @@ jobs:
       PROJECT_DIR: ${{ matrix.project_dir }}
       REVISION: ${{ matrix.revision }}
       ALLOW_TIMING_FAIL: ${{ github.event.inputs.allow_timing_fail || 'false' }}
+      FIT_SEED: ${{ matrix.seed }}
       # A push to the 'baseline' branch behaves like the 'baseline' input: the author's sources, no packaging.
       BASELINE: ${{ (github.event.inputs.baseline == 'true' || github.ref_name == 'baseline') && 'true' || 'false' }}
     steps:
@@ -216,7 +228,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: ${{ matrix.id }}-${{ env.BASELINE == 'true' && 'baseline' || 'analogizer' }}
+          name: ${{ matrix.artifact }}-${{ env.BASELINE == 'true' && 'baseline' || 'analogizer' }}
           if-no-files-found: warn
           retention-days: 30
           path: |

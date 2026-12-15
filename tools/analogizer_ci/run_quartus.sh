@@ -7,7 +7,8 @@
 #   run_quartus.sh assemble   # quartus_asm + quartus_cpf (compressed RBF)
 #   run_quartus.sh diag       # optional timing path dump (DIAG_TCL), never fails the job
 #
-# Environment: IMAGE, PROJECT_DIR, REVISION (+ EXPECTED_QUARTUS for 'version', DIAG_TCL for 'diag').
+# Environment: IMAGE, PROJECT_DIR, REVISION (+ EXPECTED_QUARTUS for 'version', DIAG_TCL for 'diag',
+# FIT_SEED for a fitter seed in 'synth').
 # Everything runs from the repository root so the relative QIP paths of the cores
 # (../../../../common/analogizer/analogizer.qip) resolve exactly as on a developer's PC.
 set -euo pipefail
@@ -32,7 +33,11 @@ case "${mode}" in
     : "${PROJECT_DIR:?}" "${REVISION:?}"
     for stage in map fit sta; do
       echo "::group::quartus_${stage} ${REVISION}"
-      q "quartus_${stage}" "${REVISION}" -c "${REVISION}"
+      if [ "${stage}" = fit ] && [ -n "${FIT_SEED:-}" ]; then
+        q quartus_fit "${REVISION}" -c "${REVISION}" "--seed=${FIT_SEED}"
+      else
+        q "quartus_${stage}" "${REVISION}" -c "${REVISION}"
+      fi
       echo "::endgroup::"
     done
     ;;

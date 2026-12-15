@@ -5,6 +5,7 @@
 Environment (all optional):
   EVENT_NAME          github.event_name
   INPUT_CORES         'all' or a comma separated list of core ids (workflow_dispatch)
+  SWEEP_SEEDS         comma separated Quartus fitter seeds: one job per core and seed (a seed sweep)
   CHANGED_FILES_FILE  text file with the files changed by a push, one per line, or the single
                       word ALL when unknown (new branch, forced push, 300+ files)
 Writes matrix=<json> and any=<true|false> to $GITHUB_OUTPUT (and prints them).
@@ -51,13 +52,20 @@ def select(event, wanted):
 
 def main():
     chosen = select(os.environ.get("EVENT_NAME", ""), os.environ.get("INPUT_CORES", ""))
+    seeds = [s.strip() for s in os.environ.get("SWEEP_SEEDS", "").split(",") if s.strip()]
     include = []
     for c in chosen:
-        e = dict(c)
-        e.pop("watch", None)
-        e.setdefault("diag_tcl", "")
-        e.setdefault("metadata_dir", "")
-        include.append(e)
+        # Without a sweep a core uses its recorded "fit_seed" (empty = the project's own seed).
+        for seed in seeds or [str(c.get("fit_seed", ""))]:
+            e = dict(c)
+            e.pop("watch", None)
+            e.setdefault("diag_tcl", "")
+            e.setdefault("metadata_dir", "")
+            e["seed"] = seed
+            e["artifact"] = c["id"] + ("-seed" + seed if seeds else "")
+            if seeds:
+                e["name"] = "%s seed %s" % (c["name"], seed)
+            include.append(e)
     matrix = json.dumps({"include": include}, separators=(",", ":"))
     lines = ["matrix=" + matrix, "any=" + ("true" if include else "false")]
     dest = os.environ.get("GITHUB_OUTPUT")
