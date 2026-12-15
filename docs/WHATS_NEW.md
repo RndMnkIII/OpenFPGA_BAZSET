@@ -3,6 +3,12 @@
 
 # What's new
 
+## December 15, 2026 - Pocket Manager v0.1.3
+
+- Read-only verification recognizes valid legacy ROM filenames, distinguishes genuinely absent or incompatible ROMs, and accepts authentic original APF metadata. Detailed diagnostics are available in Settings > Open activity logs.
+- Regression fixtures and update-payload validation passed; physical Pocket and full MAME 0.289 split-set conversion testing remain outstanding.
+- [Public release and downloads](https://github.com/bazset/OpenFPGA_BAZSET/releases/tag/pocket-manager-public-v0.1.3).
+
 ## December 15, 2026 — Qix and Kyugo Arcade Collection
 
 - [Qix v1.0.0](../Qix/) — owner-tested P015, one qualified MRA.
