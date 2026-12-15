@@ -1,0 +1,245 @@
+name: Analogizer build
+
+# Compiles the Analogizer variant of the BAZSET Pocket cores in GitHub, packages it on
+# top of the author's published ZIP and validates the exact ZIP. See docs/ANALOGIZER_CI.md.
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "Branch or commit to build. The workflow file is also kept on main so GitHub lists the Run workflow button"
+        default: analogizer
+      cores:
+        description: "Core ids (comma separated) or 'all'. Ids: see .github/analogizer/cores.json"
+        default: all
+      quartus_image:
+        description: "Quartus container image. Blank = the one in .github/analogizer/cores.json"
+        default: ""
+      allow_timing_fail:
+        description: "Assemble and package even if timing is not met (the ZIP is named TIMING-FAIL)"
+        type: boolean
+        default: false
+      publish:
+        description: "Create a pre-release with the ZIPs that met timing"
+        type: boolean
+        default: false
+  push:
+    branches: [analogizer]
+    paths:
+      - "common/analogizer/**"
+      - "Blood_Warrior/**"
+      - "B_Rap_Boys/**"
+      - "Chack_n_Pop/**"
+      - "Toki/**"
+      - "Pack_n_Bang_Bang/**"
+      - "!**/*.md"
+      - "!**/*.zip"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: analogizer-build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+      any: ${{ steps.plan.outputs.any }}
+      sha: ${{ steps.sha.outputs.sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.inputs.ref || github.sha }}
+          sparse-checkout: |
+            .github/analogizer
+            tools/analogizer_ci
+      - name: Resolve the commit to build
+        id: sha
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Select cores
+        id: plan
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          INPUT_CORES: ${{ github.event.inputs.cores }}
+          GH_TOKEN: ${{ github.token }}
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+          BUILD_SHA: ${{ steps.sha.outputs.sha }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          echo ALL > /tmp/changed.txt
+          if [ "$EVENT_NAME" = push ] && [ "$BEFORE" != 0000000000000000000000000000000000000000 ]; then
+            if gh api --paginate "repos/$REPO/compare/$BEFORE...$AFTER" --jq '.files[].filename' > /tmp/api.txt; then
+              n=$(wc -l < /tmp/api.txt)
+              if [ "$n" -gt 0 ] && [ "$n" -lt 300 ]; then cp /tmp/api.txt /tmp/changed.txt; fi
+            fi
+          fi
+          CHANGED_FILES_FILE=/tmp/changed.txt python3 tools/analogizer_ci/plan_matrix.py
+
+  build:
+    needs: plan
+    if: needs.plan.outputs.any == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    name: ${{ matrix.name }}
+    env:
+      PROJECT_DIR: ${{ matrix.project_dir }}
+      REVISION: ${{ matrix.revision }}
+      ALLOW_TIMING_FAIL: ${{ github.event.inputs.allow_timing_fail || 'false' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.plan.outputs.sha }}
+
+      - name: Settings from cores.json
+        run: |
+          python3 - <<'PY' >> "$GITHUB_ENV"
+          import json, os
+          cfg = json.load(open(".github/analogizer/cores.json"))
+          image = os.environ.get("IMAGE_INPUT") or cfg["quartus_image"]
+          print("IMAGE=" + image)
+          print("EXPECTED_QUARTUS=" + cfg["expected_quartus"])
+          print("SLOT_ID=%d" % cfg["config_slot_id"])
+          print("SLOT_ADDR=" + cfg["config_address"])
+          PY
+        env:
+          IMAGE_INPUT: ${{ github.event.inputs.quartus_image }}
+
+      - name: Free disk space for the Quartus image
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
+          df -h /
+
+      - name: Pull Quartus image
+        run: docker pull "$IMAGE"
+
+      - name: Quartus version
+        run: bash tools/analogizer_ci/run_quartus.sh version
+
+      - name: Synthesis, fit and timing analysis
+        run: bash tools/analogizer_ci/run_quartus.sh synth
+
+      - name: Timing gate
+        id: timing
+        run: python3 tools/analogizer_ci/check_timing.py "$PROJECT_DIR/output_files/$REVISION.sta.summary" --out timing.json
+
+      - name: Failing timing paths (optional dump)
+        if: steps.timing.outputs.timing_ok != 'true'
+        env:
+          DIAG_TCL: ${{ matrix.diag_tcl }}
+        run: bash tools/analogizer_ci/run_quartus.sh diag
+
+      - name: Assemble and compress the bitstream
+        id: asm
+        if: steps.timing.outputs.timing_ok == 'true' || env.ALLOW_TIMING_FAIL == 'true'
+        run: bash tools/analogizer_ci/run_quartus.sh assemble
+
+      - name: Package on top of the author's ZIP
+        id: pkg
+        if: steps.asm.outcome == 'success'
+        env:
+          BASE_ZIP: ${{ matrix.base_zip }}
+          METADATA_DIR: ${{ matrix.metadata_dir }}
+          CORE_ID: ${{ matrix.id }}
+          TIMING_OK: ${{ steps.timing.outputs.timing_ok }}
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          suffix=""
+          if [ "$TIMING_OK" != "true" ]; then suffix="-TIMING-FAIL"; fi
+          out="dist/${CORE_ID}-analogizer-$(git rev-parse --short=7 HEAD)${suffix}.zip"
+          python3 tools/analogizer_ci/package_core.py \
+            --base-zip "$BASE_ZIP" \
+            --rbf "$PROJECT_DIR/output_files/${REVISION}_compressed.rbf" \
+            --out "$out" \
+            --slot-id "$SLOT_ID" --address "$SLOT_ADDR" \
+            --metadata-dir "$METADATA_DIR"
+          echo "zip=$out" >> "$GITHUB_OUTPUT"
+
+      - name: Validate the exact ZIP (openfpga-validator 0.7.0)
+        id: validate
+        if: steps.pkg.outcome == 'success'
+        run: |
+          set -o pipefail
+          npx --yes openfpga-validator@0.7.0 check "${{ steps.pkg.outputs.zip }}" 2>&1 | tee validator.log
+
+      - name: Summary
+        if: always()
+        env:
+          WORST: ${{ steps.timing.outputs.worst_slack }}
+          TIMING_OK: ${{ steps.timing.outputs.timing_ok }}
+          ZIP: ${{ steps.pkg.outputs.zip }}
+          VALIDATOR: ${{ steps.validate.outcome }}
+        run: |
+          {
+            echo "### ${{ matrix.name }}"
+            echo ""
+            echo "| Item | Result |"
+            echo "|---|---|"
+            echo "| Quartus | \`$(grep -m1 -i 'version' quartus_version.txt 2>/dev/null || echo unknown)\` |"
+            echo "| Worst slack | ${WORST:-n/a} ns (timing met: ${TIMING_OK:-n/a}) |"
+            echo "| ZIP | \`${ZIP:-not built}\` |"
+            echo "| Validator | ${VALIDATOR:-skipped} |"
+            echo ""
+            echo "Community Analogizer build. Not hardware tested and not the author's release."
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.id }}-analogizer
+          if-no-files-found: warn
+          retention-days: 30
+          path: |
+            dist/*.zip
+            dist/*.receipt.json
+            timing.json
+            quartus_version.txt
+            validator.log
+            ${{ matrix.project_dir }}/output_files/*.rpt
+            ${{ matrix.project_dir }}/output_files/*.summary
+            ${{ matrix.project_dir }}/timing_dump/**
+
+      - name: Fail when timing is not met
+        if: steps.timing.outputs.timing_ok != 'true' && env.ALLOW_TIMING_FAIL != 'true'
+        run: |
+          echo "::error::Timing not met (worst slack ${{ steps.timing.outputs.worst_slack }} ns). No bitstream was assembled; reports are in the artifact."
+          exit 1
+
+  publish:
+    needs: [plan, build]
+    if: github.event.inputs.publish == 'true' && !cancelled() && needs.build.result != 'skipped'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+          pattern: "*-analogizer"
+          merge-multiple: true
+      - name: Create pre-release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BUILD_SHA: ${{ needs.plan.outputs.sha }}
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          files=()
+          for f in artifacts/dist/*.zip artifacts/*.zip; do
+            case "$f" in *TIMING-FAIL*) continue;; esac
+            files+=("$f")
+          done
+          if [ "${#files[@]}" -eq 0 ]; then echo "No ZIP met timing; nothing to publish."; exit 0; fi
+          tag="analogizer-$(date -u +%Y%m%d)-${BUILD_SHA::7}"
+          gh release create "$tag" "${files[@]}" --repo "$GITHUB_REPOSITORY" --target "$BUILD_SHA" --prerelease \
+            --title "Analogizer community build ${tag}" \
+            --notes "Community Analogizer builds compiled in GitHub Actions from ${BUILD_SHA}. Not the author's release and not tested on hardware. Needs an Analogizer adapter and analogizer.bin (Analogizer Toolbox). Bring your own ROMs."
