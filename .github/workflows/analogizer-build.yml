@@ -19,12 +19,16 @@ on:
         description: "Assemble and package even if timing is not met (the ZIP is named TIMING-FAIL)"
         type: boolean
         default: false
+      baseline:
+        description: "Compile the author's original sources from main (no Analogizer) with the same tools, to compare timing and fit. Nothing is packaged"
+        type: boolean
+        default: false
       publish:
         description: "Create a pre-release with the ZIPs that met timing"
         type: boolean
         default: false
   push:
-    branches: [analogizer]
+    branches: [analogizer, baseline]
     paths:
       - "common/analogizer/**"
       - "tools/analogizer_ci/**"
@@ -96,10 +100,20 @@ jobs:
       PROJECT_DIR: ${{ matrix.project_dir }}
       REVISION: ${{ matrix.revision }}
       ALLOW_TIMING_FAIL: ${{ github.event.inputs.allow_timing_fail || 'false' }}
+      # A push to the 'baseline' branch behaves like the 'baseline' input: the author's sources, no packaging.
+      BASELINE: ${{ (github.event.inputs.baseline == 'true' || github.ref_name == 'baseline') && 'true' || 'false' }}
     steps:
       - uses: actions/checkout@v4
         with:
           ref: ${{ needs.plan.outputs.sha }}
+
+      - name: Baseline - use the author's original sources from main
+        if: env.BASELINE == 'true'
+        run: |
+          set -euo pipefail
+          git fetch --depth=1 origin main
+          git checkout FETCH_HEAD -- "${PROJECT_DIR%%/*}"
+          echo "Original sources of ${PROJECT_DIR%%/*} taken from main $(git rev-parse --short FETCH_HEAD)"
 
       - name: Settings from cores.json
         run: |
@@ -141,7 +155,7 @@ jobs:
 
       - name: Assemble and compress the bitstream
         id: asm
-        if: steps.timing.outputs.timing_ok == 'true' || env.ALLOW_TIMING_FAIL == 'true'
+        if: env.BASELINE != 'true' && (steps.timing.outputs.timing_ok == 'true' || env.ALLOW_TIMING_FAIL == 'true')
         run: bash tools/analogizer_ci/run_quartus.sh assemble
 
       - name: Package on top of the author's ZIP
@@ -191,14 +205,18 @@ jobs:
             echo "| ZIP | \`${ZIP:-not built}\` |"
             echo "| Validator | ${VALIDATOR:-skipped} |"
             echo ""
-            echo "Community Analogizer build. Not hardware tested and not the author's release."
+            if [ "$BASELINE" = true ]; then
+              echo "**Baseline**: the author's original sources from main, without Analogizer. Nothing was packaged."
+            else
+              echo "Community Analogizer build. Not hardware tested and not the author's release."
+            fi
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload artifacts
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: ${{ matrix.id }}-analogizer
+          name: ${{ matrix.id }}-${{ env.BASELINE == 'true' && 'baseline' || 'analogizer' }}
           if-no-files-found: warn
           retention-days: 30
           path: |

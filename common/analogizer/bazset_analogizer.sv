@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
+// Modified 2026-12-15 by Javier (RndMnkIII): rst_74a, a reset of the clk_74a domain, for the clk_74a registers of openFPGA_Pocket_Analogizer. See Analogizer.md.
 //
 // BAZSET OpenFPGA collection - common Analogizer integration layer.
 // Analogizer adapter and openFPGA_Pocket_Analogizer RTL by @RndMnkIII.
@@ -126,6 +127,14 @@ bazset_sync lock_s(.i(pll_locked), .o(pll_locked_vid), .clk(clk_vid), .rise(), .
 reg rst_apf = 1'b1;
 always @(posedge clk_vid) rst_apf <= ~reset_n_vid | ~pll_locked_vid;
 
+// openFPGA_Pocket_Analogizer also has a register that runs on clk_74a (i_busyr). It needs a reset of
+// its own clock domain: rst_apf belongs to clk_vid, and feeding it to a clk_74a register is a crossing
+// that nothing cuts (the first Quartus 17.0.2 compile in GitHub Actions reported it at about -6.7 ns).
+wire pll_locked_74;
+bazset_sync lock74_s(.i(pll_locked), .o(pll_locked_74), .clk(clk_74a), .rise(), .fall());
+reg rst_74a = 1'b1;
+always @(posedge clk_74a) rst_74a <= ~reset_n | ~pll_locked_74;
+
 // ---------------------------------------------------------------------------
 // Data slot router
 // ---------------------------------------------------------------------------
@@ -167,6 +176,7 @@ openFPGA_Pocket_Analogizer #(
     .clk_74a                   ( clk_74a               ),
     .i_clk                     ( clk_vid               ),
     .i_rst_apf                 ( rst_apf               ),
+    .i_rst_74a                 ( rst_74a               ),
     .i_rst_core                ( rst_apf               ),
     // Video
     .video_clk                 ( clk_vid               ),

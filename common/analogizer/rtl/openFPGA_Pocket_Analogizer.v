@@ -1,4 +1,5 @@
 // Modified 2026-12-10 and 2026-12-11 by Javier (RndMnkIII): Generic HS/VS/blanking sampling restored for the multi-core wrapper; the configuration synchronizer uses bazset_sync (no shift-register RAM inference); N64_PADS parameter passed to the SNAC module (N64 Joybus pads). Analogizer support only; core logic unchanged. See Analogizer.md.
+// Modified 2026-12-15 by Javier (RndMnkIII): i_busyr (clk_74a) is reset by the new input i_rst_74a, a clk_74a-domain reset, instead of i_rst_apf (clk_vid domain). See Analogizer.md.
 //This module encapsulates all Analogizer adapter signals
 // Original work by @RndMnkIII. With code modules from @MikeSimonson, @Mist-Project, @RandyS, @jotego, Scott Larson,  @tomasz and others.
 // Releases: 
@@ -74,7 +75,8 @@
 module openFPGA_Pocket_Analogizer #(parameter MASTER_CLK_FREQ=50_000_000, parameter LINE_LENGTH, parameter ADDRESS_ANALOGIZER_CONFIG=8'hF7, parameter N64_PADS=2) (
 	input  wire clk_74a,
 	input  wire i_clk,
-	input  wire i_rst_apf, //active High
+	input  wire i_rst_apf, //active High (i_clk domain)
+	input  wire i_rst_74a, //active High (clk_74a domain)
     input  wire i_rst_core,//active High
 	//Video interface
 	input  wire video_clk,
@@ -171,7 +173,7 @@ module openFPGA_Pocket_Analogizer #(parameter MASTER_CLK_FREQ=50_000_000, parame
 
 	// handle memory mapped I/O from pocket
 	always @(posedge clk_74a) begin
-		if(i_rst_apf) begin
+		if(i_rst_74a) begin
 			i_busyr <= 1'b1;
 		end
 		else begin
