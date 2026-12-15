@@ -227,6 +227,10 @@ These are the rules the original author documents in this repository ([AGENTS.md
 7. **Test on hardware** when possible. A schema pass does not prove correct gameplay or video timing.
 8. **Documentation-only changes** must not alter the core, ROM builder, source or ZIP. No game ROMs may be added to the repository. Submission to the openFPGA Library is done only on the repository maintainer's request.
 
+## Building in GitHub Actions
+
+`.github/workflows/analogizer-build.yml` compiles the Analogizer cores with Quartus in GitHub, checks timing, packages the result on top of the published ZIP of each core and runs the Library validator on the exact ZIP. Run it from **Actions → Analogizer build**. The cores and their Quartus projects are listed in `.github/analogizer/cores.json`; how it works and its limits are in [docs/ANALOGIZER_CI.md](docs/ANALOGIZER_CI.md). The ZIPs it produces are community builds: they are not the author's releases and have not been tested on hardware.
+
 ## Licenses and provenance
 
 - Each core keeps its own license files and notices. Nothing in this branch changes them. The Blood Warrior, B.Rap Boys and Chack'n Pop folders carry a GNU GPL version 2 license text, Pack 'n Bang Bang carries version 3, and individual source files carry their own SPDX identifiers. Toki has no top-level license file for the BAZSET code; its upstream component licenses and provenance notes (for example the `PROVENANCE.md` files under `game/vendor/`) apply.

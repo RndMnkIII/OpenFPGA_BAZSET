@@ -1,0 +1,71 @@
+#!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+"""Choose which cores the Analogizer CI builds and emit a GitHub Actions matrix.
+
+Environment (all optional):
+  EVENT_NAME          github.event_name
+  INPUT_CORES         'all' or a comma separated list of core ids (workflow_dispatch)
+  CHANGED_FILES_FILE  text file with the files changed by a push, one per line, or the single
+                      word ALL when unknown (new branch, forced push, 300+ files)
+Writes matrix=<json> and any=<true|false> to $GITHUB_OUTPUT (and prints them).
+"""
+import json
+import os
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+CFG = json.loads((ROOT / ".github/analogizer/cores.json").read_text())
+CORES = CFG["cores"]
+
+
+def read_changed():
+    path = os.environ.get("CHANGED_FILES_FILE")
+    if not path or not os.path.isfile(path):
+        return None
+    text = Path(path).read_text().strip()
+    if not text or text == "ALL":
+        return None
+    return [line.strip() for line in text.splitlines() if line.strip()]
+
+
+def select(event, wanted):
+    ids = [c["id"] for c in CORES]
+    if event == "workflow_dispatch" or wanted:
+        wanted = (wanted or "all").strip()
+        if wanted == "all":
+            return CORES
+        picks = [w.strip() for w in wanted.split(",") if w.strip()]
+        unknown = [p for p in picks if p not in ids]
+        if unknown:
+            sys.exit("unknown core id(s): %s (known: %s)" % (", ".join(unknown), ", ".join(ids)))
+        return [c for c in CORES if c["id"] in picks]
+    files = read_changed()
+    if files is None:
+        return CORES
+    if any(f.startswith("common/analogizer/") for f in files):
+        return CORES  # the shared layer changed: every Analogizer core is affected
+    return [c for c in CORES if any(f.startswith(p) for f in files for p in c.get("watch", []))]
+
+
+def main():
+    chosen = select(os.environ.get("EVENT_NAME", ""), os.environ.get("INPUT_CORES", ""))
+    include = []
+    for c in chosen:
+        e = dict(c)
+        e.pop("watch", None)
+        e.setdefault("diag_tcl", "")
+        e.setdefault("metadata_dir", "")
+        include.append(e)
+    matrix = json.dumps({"include": include}, separators=(",", ":"))
+    lines = ["matrix=" + matrix, "any=" + ("true" if include else "false")]
+    dest = os.environ.get("GITHUB_OUTPUT")
+    if dest:
+        with open(dest, "a") as fh:
+            fh.write("\n".join(lines) + "\n")
+    print("\n".join(lines))
+    print("selected: " + (", ".join(c["id"] for c in chosen) or "none"), file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main()

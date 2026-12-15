@@ -1,0 +1,55 @@
+{
+  "_comment": "Cores that the Analogizer CI can build. One entry per core. project_dir is the Quartus project folder (where <revision>.qpf lives), relative to the repository root. base_zip is the author's published ROM-free ZIP: the CI copies it and replaces only bitstream.rbf_r, core.json and data.json (and the matching SHA256SUMS.txt lines when the ZIP has that file). watch lists the path prefixes whose changes select this core on push.",
+  "quartus_image": "raetro/quartus:17.0",
+  "expected_quartus": "Version 17\\.0",
+  "config_slot_id": 10,
+  "config_address": "0xF7000000",
+  "cores": [
+    {
+      "id": "blood-warrior",
+      "name": "Blood Warrior",
+      "project_dir": "Blood_Warrior/source",
+      "revision": "bloodwar_pocket",
+      "base_zip": "Blood_Warrior/BloodWarrior_Pocket.zip",
+      "metadata_dir": "Blood_Warrior/metadata/Cores/bazset.BloodWarrior",
+      "watch": ["Blood_Warrior/"]
+    },
+    {
+      "id": "brap-boys",
+      "name": "B.Rap Boys",
+      "project_dir": "B_Rap_Boys/source/Brap_Boys_Pocket_P001/fpga_m15_runtime",
+      "revision": "brap_pocket",
+      "base_zip": "B_Rap_Boys/BRapBoys_Pocket.zip",
+      "metadata_dir": "B_Rap_Boys/metadata/Cores/bazset.BRapBoys",
+      "watch": ["B_Rap_Boys/"]
+    },
+    {
+      "id": "chack-n-pop",
+      "name": "Chack'n Pop",
+      "project_dir": "Chack_n_Pop/apf/src/fpga",
+      "revision": "ap_core",
+      "base_zip": "Chack_n_Pop/ChacknPop_Pocket.zip",
+      "metadata_dir": "Chack_n_Pop/apf",
+      "watch": ["Chack_n_Pop/"]
+    },
+    {
+      "id": "toki",
+      "name": "Toki",
+      "project_dir": "Toki/apf/src/fpga",
+      "revision": "ap_core",
+      "base_zip": "Toki/Toki_Pocket.zip",
+      "metadata_dir": "Toki/apf",
+      "watch": ["Toki/"]
+    },
+    {
+      "id": "pack-n-bang-bang",
+      "name": "Pack 'n Bang Bang",
+      "project_dir": "Pack_n_Bang_Bang/source",
+      "revision": "ap_core",
+      "base_zip": "Pack_n_Bang_Bang/PackNBangBang_Pocket.zip",
+      "metadata_dir": "Pack_n_Bang_Bang/source/metadata",
+      "diag_tcl": "Pack_n_Bang_Bang/tools/report_failing_paths.tcl",
+      "watch": ["Pack_n_Bang_Bang/"]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+#!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Run one Quartus stage (or the version check) for a core inside the Quartus container.
+#
+#   run_quartus.sh version
+#   run_quartus.sh synth      # quartus_map + quartus_fit + quartus_sta (the author's BUILD.md order)
+#   run_quartus.sh assemble   # quartus_asm + quartus_cpf (compressed RBF)
+#   run_quartus.sh diag       # optional timing path dump (DIAG_TCL), never fails the job
+#
+# Environment: IMAGE, PROJECT_DIR, REVISION (+ EXPECTED_QUARTUS for 'version', DIAG_TCL for 'diag').
+# Everything runs from the repository root so the relative QIP paths of the cores
+# (../../../../common/analogizer/analogizer.qip) resolve exactly as on a developer's PC.
+set -euo pipefail
+
+: "${IMAGE:?IMAGE is required}"
+mode="${1:?usage: run_quartus.sh version|synth|assemble|diag}"
+ws="$(pwd)"
+
+q() {
+  docker run --rm -e HOME=/tmp -v "${ws}:/build" -w "/build/${PROJECT_DIR:-.}" "${IMAGE}" "$@"
+}
+
+case "${mode}" in
+  version)
+    q quartus_sh --version | tee "${ws}/quartus_version.txt"
+    if [ -n "${EXPECTED_QUARTUS:-}" ] && ! grep -Eq "${EXPECTED_QUARTUS}" "${ws}/quartus_version.txt"; then
+      echo "::error::Quartus in ${IMAGE} does not match /${EXPECTED_QUARTUS}/ (see quartus_version.txt)."
+      exit 1
+    fi
+    ;;
+  synth)
+    : "${PROJECT_DIR:?}" "${REVISION:?}"
+    for stage in map fit sta; do
+      echo "::group::quartus_${stage} ${REVISION}"
+      q "quartus_${stage}" "${REVISION}" -c "${REVISION}"
+      echo "::endgroup::"
+    done
+    ;;
+  assemble)
+    : "${PROJECT_DIR:?}" "${REVISION:?}"
+    echo "::group::quartus_asm ${REVISION}"
+    q quartus_asm "${REVISION}" -c "${REVISION}"
+    echo "::endgroup::"
+    q quartus_cpf -c -o bitstream_compression=on \
+      "output_files/${REVISION}.sof" "output_files/${REVISION}_compressed.rbf"
+    ls -l "${ws}/${PROJECT_DIR}/output_files/${REVISION}_compressed.rbf"
+    ;;
+  diag)
+    : "${PROJECT_DIR:?}" "${REVISION:?}"
+    if [ -n "${DIAG_TCL:-}" ] && [ -f "${ws}/${DIAG_TCL}" ]; then
+      q quartus_sta -t "/build/${DIAG_TCL}" "${REVISION}" || echo "::warning::timing path dump failed"
+    else
+      echo "no DIAG_TCL for this core; see output_files/*.sta.rpt"
+    fi
+    ;;
+  *)
+    echo "unknown mode: ${mode}" >&2
+    exit 2
+    ;;
+esac
