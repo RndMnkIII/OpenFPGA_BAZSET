@@ -129,7 +129,7 @@ Up to four Nintendo 64 controllers can be used on the SNAC port. They are one mo
 |---|---|
 | D-pad, or stick beyond ±32 | Up, Down, Left, Right |
 | A, B | A, B |
-| C-Up, C-Left | X, Y |
+| C-Left, C-Up | X, Y |
 | C-Down, C-Right | L2, R2 |
 | L, R | L1, R1 |
 | Z | Select (the coin input in the arcade cores) |

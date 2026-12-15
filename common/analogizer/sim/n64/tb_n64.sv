@@ -155,8 +155,8 @@ module tb_n64;
         if (b[8]  || x >  32) k[3]  = 1'b1;     // right
         if (b[15]) k[4]  = 1'b1;                // A
         if (b[14]) k[5]  = 1'b1;                // B
-        if (b[3])  k[6]  = 1'b1;                // C-Up    -> X
-        if (b[1])  k[7]  = 1'b1;                // C-Left  -> Y
+        if (b[1])  k[6]  = 1'b1;                // C-Left  -> X
+        if (b[3])  k[7]  = 1'b1;                // C-Up    -> Y
         if (b[5])  k[8]  = 1'b1;                // L       -> L1
         if (b[4])  k[9]  = 1'b1;                // R       -> R1
         if (b[2])  k[10] = 1'b1;                // C-Down  -> L2
