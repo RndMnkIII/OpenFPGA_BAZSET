@@ -27,7 +27,7 @@ on:
         description: "Seed sweep: comma separated Quartus fitter seeds (one job per core and seed), for a core that misses timing by a little"
         default: ""
       publish:
-        description: "Create a pre-release with the ZIPs that met timing"
+        description: "Also create a separate dated pre-release with the ZIPs that met timing and passed the validator (a push to analogizer already updates the rolling analogizer-latest pre-release)"
         type: boolean
         default: false
   push:
@@ -199,6 +199,51 @@ jobs:
           set -o pipefail
           npx --yes openfpga-validator@0.7.0 check "${{ steps.pkg.outputs.zip }}" 2>&1 | tee validator.log
 
+      - name: Release candidate (met timing, packaged and validated)
+        id: rc
+        if: env.BASELINE != 'true' && steps.timing.outputs.timing_ok == 'true' && steps.validate.outcome == 'success'
+        env:
+          CORE_ID: ${{ matrix.id }}
+          CORE_NAME: ${{ matrix.name }}
+          ZIP: ${{ steps.pkg.outputs.zip }}
+          WORST: ${{ steps.timing.outputs.worst_slack }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          REPO_URL: ${{ github.server_url }}/${{ github.repository }}
+        run: |
+          set -euo pipefail
+          mkdir -p release
+          cp "$ZIP" "release/${CORE_ID}-analogizer.zip"
+          python3 - <<'PY'
+          import json, os, subprocess
+          zp = os.environ["ZIP"]
+          rc = json.load(open(zp + ".receipt.json"))
+          commit = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
+          quartus = [l.strip() for l in open("quartus_version.txt") if "Version" in l]
+          info = {
+              "core": os.environ["CORE_NAME"],
+              "source_commit": commit,
+              "source": os.environ["REPO_URL"] + "/tree/" + commit,
+              "workflow_run": os.environ["RUN_URL"],
+              "quartus": quartus[-1] if quartus else "unknown",
+              "fitter_seed": os.environ.get("FIT_SEED") or "project default",
+              "worst_setup_slack_ns": os.environ["WORST"],
+              "zip_sha256": rc["output_zip_sha256"],
+              "bitstream_sha256": rc["rbf_sha256"],
+              "hardware_tested": False,
+          }
+          out = "release/%s-analogizer.build.json" % os.environ["CORE_ID"]
+          json.dump(info, open(out, "w"), indent=2)
+          print(json.dumps(info, indent=2))
+          PY
+
+      - name: Upload release candidate
+        if: steps.rc.outcome == 'success'
+        uses: actions/upload-artifact@v4
+        with:
+          name: release-${{ matrix.artifact }}
+          retention-days: 7
+          path: release/*
+
       - name: Summary
         if: always()
         env:
@@ -248,31 +293,47 @@ jobs:
           exit 1
 
   publish:
+    # Runs after a push to analogizer (rolling pre-release) or when 'publish' is ticked (dated pre-release).
+    # Only cores that met timing, were packaged and passed the validator send a release candidate.
     needs: [plan, build]
-    if: github.event.inputs.publish == 'true' && !cancelled() && needs.build.result != 'skipped'
+    if: >-
+      !cancelled() && needs.build.result != 'skipped' &&
+      (github.event.inputs.publish == 'true' || (github.event_name == 'push' && github.ref_name == 'analogizer'))
     runs-on: ubuntu-latest
     permissions:
       contents: write
+    concurrency:
+      group: analogizer-publish
+      cancel-in-progress: false
     steps:
       - uses: actions/download-artifact@v4
         with:
-          path: artifacts
-          pattern: "*-analogizer"
+          path: release
+          pattern: "release-*"
           merge-multiple: true
-      - name: Create pre-release
+      - name: Publish the pre-release
         env:
           GH_TOKEN: ${{ github.token }}
           BUILD_SHA: ${{ needs.plan.outputs.sha }}
+          EVENT_NAME: ${{ github.event_name }}
         run: |
           set -euo pipefail
           shopt -s nullglob
-          files=()
-          for f in artifacts/dist/*.zip artifacts/*.zip; do
-            case "$f" in *TIMING-FAIL*) continue;; esac
-            files+=("$f")
-          done
-          if [ "${#files[@]}" -eq 0 ]; then echo "No ZIP met timing; nothing to publish."; exit 0; fi
-          tag="analogizer-$(date -u +%Y%m%d)-${BUILD_SHA::7}"
-          gh release create "$tag" "${files[@]}" --repo "$GITHUB_REPOSITORY" --target "$BUILD_SHA" --prerelease \
-            --title "Analogizer community build ${tag}" \
-            --notes "Community Analogizer builds compiled in GitHub Actions from ${BUILD_SHA}. Not the author's release and not tested on hardware. Needs an Analogizer adapter and analogizer.bin (Analogizer Toolbox). Bring your own ROMs."
+          files=(release/*-analogizer.zip release/*-analogizer.build.json)
+          if [ "${#files[@]}" -eq 0 ]; then echo "No core met timing and passed the validator; nothing to publish."; exit 0; fi
+          ls -l release
+          notes="Community builds of the BAZSET cores with Analogizer support, compiled in GitHub Actions (Quartus Prime Lite 17.0.2). They are not the author's releases and have not been tested on hardware. Each core's .build.json names the exact source commit, Quartus version, fitter seed and worst setup slack; the source of every binary is that commit in this repository. They need an Analogizer adapter and analogizer.bin (Analogizer Toolbox). The ZIPs contain no game data: bring your own ROMs."
+          if [ "$EVENT_NAME" = push ]; then
+            tag=analogizer-latest
+            if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+              gh release upload "$tag" "${files[@]}" --repo "$GITHUB_REPOSITORY" --clobber
+              gh release edit "$tag" --repo "$GITHUB_REPOSITORY" --prerelease --notes "$notes"
+            else
+              gh release create "$tag" "${files[@]}" --repo "$GITHUB_REPOSITORY" --target "$BUILD_SHA" --prerelease \
+                --title "Analogizer community builds (latest)" --notes "$notes"
+            fi
+          else
+            tag="analogizer-$(date -u +%Y%m%d)-${BUILD_SHA::7}"
+            gh release create "$tag" "${files[@]}" --repo "$GITHUB_REPOSITORY" --target "$BUILD_SHA" --prerelease \
+              --title "Analogizer community builds ${tag}" --notes "$notes"
+          fi
