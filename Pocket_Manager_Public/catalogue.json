@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": "36ecfe15378619072bce65091bc5cbbf65c7d025",
+  "revision": "ddf4a5aa19a436bf559c08af114cbfff6c7f2f2e",
   "cores": [
     {
       "id": "asuka_and_asuka",
@@ -2878,9 +2878,9 @@
       "id": "meikyu_jima",
       "title": "Meikyū Jima",
       "version": "1.0.0",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/36ecfe15378619072bce65091bc5cbbf65c7d025/Meikyu_Jima/MeikyuJima_Pocket.zip",
-      "package_sha256": "ce8671e9fe96d08b75bb1b2979a7cce0c25d9ae8ceaf398e8c4ffe3f7e8ab735",
-      "package_size": 10662732,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/ddf4a5aa19a436bf559c08af114cbfff6c7f2f2e/Meikyu_Jima/MeikyuJima_Pocket.zip",
+      "package_sha256": "f50e730de33b8201c71cb566b909690b6c0e732069ca68351389731ba210187c",
+      "package_size": 10665535,
       "core_ids": [
         "bazset.MeikyuJima"
       ],
@@ -2950,7 +2950,7 @@
         },
         {
           "path": "Platforms/_images/meikyujima.bin",
-          "sha256": "6d203efd042fe7039c177056b5ceee28a990544f1bc1267ddf65cd514cfd1a8c",
+          "sha256": "6c2651ed9c1129b826328a46cf2c18da89eeb9bb1b619ab31e27d77e482c437d",
           "size": 171930
         },
         {
@@ -9493,7 +9493,7 @@
       "first_release_at": "2026-12-14T01:21:34+00:00"
     }
   ],
-  "generated_at": "2026-12-14T22:05:17.497298Z",
+  "generated_at": "2026-12-15T04:32:24.722495Z",
   "previews": [
     {
       "id": "cps3",
