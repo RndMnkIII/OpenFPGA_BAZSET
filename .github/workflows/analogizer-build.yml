@@ -46,6 +46,13 @@ on:
       - "Irem_M62/**"
       - "Taito_L_System/**"
       - "UPL_Arcade_Collection/**"
+      - "Mysterious_Stones/**"
+      - "Nintendo_8080/**"
+      - "Sunsoft_Arcade_Collection/**"
+      - "Gorf/**"
+      - "Wizard_of_Wor/**"
+      - "Krull/**"
+      - "Mr_Do_Castle_Family/**"
       - "!**/*.md"
       - "!**/*.zip"
 

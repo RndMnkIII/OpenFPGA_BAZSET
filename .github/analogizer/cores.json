@@ -273,6 +273,120 @@
           }
         ]
       }
+    },
+    {
+      "id": "gorf",
+      "name": "Gorf",
+      "project_dir": "Gorf/source/P016_SC01_TIMING",
+      "revision": "ap_core",
+      "base_zip": "Gorf/Gorf_Pocket.zip",
+      "watch": ["Gorf/"],
+      "integration": {
+        "top": "Gorf/source/P016_SC01_TIMING/core/core_top.v",
+        "glue": "Gorf/source/P016_SC01_TIMING/core/gorf_pocket_glue.sv",
+        "glue_module": "gorf_pocket_glue",
+        "glue_instance": "io",
+        "master_clk": 14318000,
+        "line_length": 360,
+        "tap": {
+          "clk": "sys_clk",
+          "locked": "locked",
+          "ce": "ce",
+          "hs": "hs",
+          "vs": "vs",
+          "hblank": "hblank",
+          "vblank": "vblank",
+          "rgb": "game_run?{r,g,b}:24'd0"
+        }
+      }
+    },
+    {
+      "id": "wizard-of-wor",
+      "name": "Wizard of Wor",
+      "project_dir": "Wizard_of_Wor/source/P017_WIZARD_OF_WOR",
+      "revision": "ap_core",
+      "base_zip": "Wizard_of_Wor/WizardOfWor_Pocket.zip",
+      "watch": ["Wizard_of_Wor/"],
+      "integration": {
+        "top": "Wizard_of_Wor/source/P017_WIZARD_OF_WOR/core/core_top.v",
+        "glue": "Wizard_of_Wor/source/P017_WIZARD_OF_WOR/core/gorf_pocket_glue.sv",
+        "glue_module": "gorf_pocket_glue",
+        "glue_instance": "io",
+        "master_clk": 14318000,
+        "line_length": 360,
+        "tap": {
+          "clk": "sys_clk",
+          "locked": "locked",
+          "ce": "ce",
+          "hs": "hs",
+          "vs": "vs",
+          "hblank": "hblank",
+          "vblank": "vblank",
+          "rgb": "game_run?{r,g,b}:24'd0"
+        }
+      }
+    },
+    {
+      "id": "krull",
+      "name": "Krull",
+      "project_dir": "Krull/source_snapshot/apf_project",
+      "revision": "ap_core",
+      "base_zip": "Krull/Krull_Pocket.zip",
+      "watch": ["Krull/"],
+      "integration": {
+        "top": "Krull/source_snapshot/apf_project/core/core_top.v",
+        "glue": "Krull/source_snapshot/apf_project/core/krull_pocket_glue.sv",
+        "glue_module": "krull_pocket_glue",
+        "glue_instance": "io",
+        "master_clk": 40000000,
+        "line_length": 256,
+        "tap": {
+          "clk": "vidclk",
+          "locked": "locked",
+          "ce": "pixel_clk&&!px_last",
+          "hs": "hs",
+          "vs": "vs",
+          "hblank": "hblank",
+          "vblank": "vblank",
+          "rgb": "video_run[1]?native_rgb:24'd0"
+        }
+      }
+    },
+    {
+      "id": "mr-do-castle-family",
+      "name": "Mr. Do! Castle Family",
+      "project_dir": "Mr_Do_Castle_Family/source/apf_build_P005",
+      "revision": "ap_core",
+      "base_zip": "Mr_Do_Castle_Family/DoCastleFamily_Pocket.zip",
+      "watch": ["Mr_Do_Castle_Family/"],
+      "integration": {
+        "top": "Mr_Do_Castle_Family/source/apf_build_P005/core/core_top.v",
+        "glue_module": "family_pocket_glue",
+        "glue_instance": "io",
+        "master_clk": 49152000,
+        "line_length": 256,
+        "chain": [
+          {
+            "file": "Mr_Do_Castle_Family/source/apf_build_P005/core/family_pocket_glue.sv",
+            "module": "family_pocket_glue",
+            "child_instance": "board",
+            "tap": { "locked": "locked" }
+          },
+          {
+            "file": "Mr_Do_Castle_Family/source/platform_P005/family_board_adapter.sv",
+            "module": "family_board_adapter",
+            "tap": {
+              "clk": "clk",
+              "ce": "ce",
+              "hs": "hs",
+              "vs": "vs",
+              "hblank": "hb",
+              "vblank": "vb",
+              "rgb": "enable?{r,g,b}:24'd0"
+            }
+          }
+        ]
+      }
     }
   ]
 }
