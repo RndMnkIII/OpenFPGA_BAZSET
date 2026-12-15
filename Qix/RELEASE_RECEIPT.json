@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "build": "P015",
+  "owner_hardware_result": "Owner confirmed working on Analogue Pocket 2026-12-15; same bitstream originally privately tested",
+  "tested_bitstream_sha256": "cc02e9a29cbb2683fd8a04faff44fc6304c610a84b5e8816575c7c31319015b6",
+  "bitstream_unchanged": true,
+  "zip_sha256": "4c4c37ce011a48f544f34f4f92eebec3e3359017807a55482e6132e4dd1d72ac",
+  "zip_bytes": 672272,
+  "builder_sha256": "ffdfa6131662c37799765d47a7d83901b0658bba013157527e0bdab0f2ab4600",
+  "mra_sets": 1,
+  "roms_in_zip": false,
+  "original_permission": "https://github.com/MiSTer-devel/Arcade-Kyugo_MiSTer/issues/4",
+  "qix_permission": "https://github.com/MiSTer-devel/Arcade-Qix_MiSTer/issues/5",
+  "source_files": 77,
+  "validator": "openfpga-validator@0.7.0 exit 0",
+  "manager_adapter_sha256": "2e2b20287add47a2c74284657af5bac4d9d537a9932167d3511079611633f909",
+  "manager_adapter_local_sets_passed": 1
+}

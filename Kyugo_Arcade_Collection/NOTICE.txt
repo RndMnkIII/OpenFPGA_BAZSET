@@ -1,0 +1,2 @@
+
+Original MiSTer FPGA board and original recipe: RodimusFVC. Pocket adaptation: BAZSET. Permission: https://github.com/MiSTer-devel/Arcade-Kyugo_MiSTer/issues/4 (Qix confirmation: https://github.com/MiSTer-devel/Arcade-Qix_MiSTer/issues/5). Free distribution, full attribution, corresponding source available; review upstream weekly. Existing individual component license notices and Analogue APF terms apply. No game ROMs included.

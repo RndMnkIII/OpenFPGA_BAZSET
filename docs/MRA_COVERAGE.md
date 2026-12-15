@@ -2,9 +2,9 @@
 
 [Arcade collection](../README.md) · [ROM Builder guide](ROM_BUILDER_GUIDE.md) · [Release standard](MRA_STANDARD.md)
 
-Audit of all **41 public catalogue projects** (December 15, 2026). **279 offline MRA recipes** (274 in 28 released cores, plus 5 historical CPS III preview recipes). All 279 were executed on the owner's PC using a real pinned standalone MRA converter with locally held lawful archives, and every output matched its exact required size and expected digest or independent released builder output. The real Windows converter was built from mist-devel/mra-tools-c commit `cbd01ba45bd9fd6b30efe867bc3a7e8c50819a9a`. Earlier synthetic byte-for-byte tests also passed. Per-core instructions and receipts identify the reference used (including Sega System 1/2's released APF instance MD5 and independently reproduced builder SHA-256). No game ROM data was transferred or uploaded.
+Audit of all **41 public catalogue projects** (December 15, 2026). **286 offline MRA recipes** (281 in 30 released cores, plus 5 historical CPS III preview recipes). All 286 were executed on the owner's PC using a real pinned standalone MRA converter with locally held lawful archives, and every output matched its exact required size and expected digest or independent released builder output. The real Windows converter was built from mist-devel/mra-tools-c commit `cbd01ba45bd9fd6b30efe867bc3a7e8c50819a9a`. Earlier synthetic byte-for-byte tests also passed. Per-core instructions and receipts identify the reference used (including Sega System 1/2's released APF instance MD5 and independently reproduced builder SHA-256). No game ROM data was transferred or uploaded.
 
-The existing BAZSET GUI ROM Builder remains available. These are offline Pocket ROM-generation recipes, not MiSTer launchers and not files Pocket firmware loads directly. Build in a fresh directory and verify the final exact size/hash before copying; do not trust the converter exit code alone. ROM-generation parity is not new gameplay qualification or proof of FPGA timing closure. The existing install ZIPs and qualified bitstreams/builders are unchanged: this GitHub MRA delivery is separate, and future release ZIPs must include the matching `mra/` directory after the exact release-package gates.
+The existing BAZSET GUI ROM Builder remains available. These are offline Pocket ROM-generation recipes, not MiSTer launchers and not files Pocket firmware loads directly. Build in a fresh directory and verify the final exact size/hash before copying; do not trust the converter exit code alone. ROM-generation parity is not new gameplay qualification or proof of FPGA timing closure. The historical MRA delivery was separate; Qix and Kyugo v1.0.0 include their qualified MRA recipes in the ZIP. All tested bitstreams/builders are unchanged, and future release ZIPs must include the matching `mra/` directory after the exact release-package gates.
 
 ## Released cores
 
@@ -42,6 +42,8 @@ The existing BAZSET GUI ROM Builder remains available. These are offline Pocket 
 | [Turtle Ship](../Turtle_Ship/mra/README.md) | 5 | All emitted recipes passed real ROM output checks |
 | [Universal Do! Castle Family](../Mr_Do_Castle_Family/mra/README.md) | 9 | All emitted recipes passed real ROM output checks |
 | [UPL Arcade Collection](../UPL_Arcade_Collection/mra/README.md) | 12 | Partial — 12 of 16 — four MC8123 key-based decryption variants require builder |
+| [Qix](../Qix/mra/README.md) | 1 | All recipes passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
+| [Kyugo Arcade Collection](../Kyugo_Arcade_Collection/mra/README.md) | 6 | All recipes passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
 | [Wizard of Wor](../Wizard_of_Wor/mra/README.md) | 0 | Builder required — SC-01 speech decoding |
 
 ## Development and historical previews
@@ -52,11 +54,9 @@ The existing BAZSET GUI ROM Builder remains available. These are offline Pocket 
 | [Chase H.Q.](../Chase_HQ/mra/README.md) | 0 | Development only |
 | [Dragon Gun](../Dragon_Gun/mra/README.md) | 0 | Development only |
 | [Gals Panic II](../Gals_Panic_II/mra/README.md) | 0 | Experimental P029 package/ROM-builder contract reconciliation pending |
-| [Kyugo Arcade Collection](../Kyugo_Arcade_Collection/mra/README.md) | 0 | Awaiting redistribution permission |
-| [Qix](../Qix/mra/README.md) | 0 | Awaiting redistribution permission |
 | [Seta 68K Arcade Collection](../Seta_68K/mra/README.md) | 0 | Development; ROM contract not final |
 | [Space Gun](../Space_Gun/mra/README.md) | 0 | Development only |
 
 ## Future releases
 
-The new Golden Rule 67 requires one qualified MRA per compatible game or a documented exception, plus the native GUI builder, in every future ROM-free Pocket Library package. The direct-recipe generator and independent MRA/ZIP verifier are linked in the [standard](MRA_STANDARD.md). Nothing in this audit changes any project's release state, permission requirements, gameplay or timing qualification.
+The new Golden Rule 67 requires one qualified MRA per compatible game or a documented exception, plus the native GUI builder, in every future ROM-free Pocket Library package. The direct-recipe generator and independent MRA/ZIP verifier are linked in the [standard](MRA_STANDARD.md). ROM recipe qualification does not itself change gameplay or timing qualification.

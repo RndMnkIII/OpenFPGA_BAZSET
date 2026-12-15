@@ -7,7 +7,7 @@
 
 [🎮 Arcade Collection](https://bazset.github.io/OpenFPGA_BAZSET/) · [GitHub catalogue](../README.md) · [ROM Builder guide](ROM_BUILDER_GUIDE.md) · [MRA coverage](MRA_COVERAGE.md) · [What's new](WHATS_NEW.md)
 
-**33 released · 8 development / experimental · 41 total**
+**35 released · 6 development / experimental · 41 total**
 
 </div>
 
@@ -15,7 +15,7 @@
 
 ## At a glance
 
-Each [game guide](../README.md) lists the build, original display and testing limits alongside a challenge or a detail to watch for. The two projects awaiting permission have no public download.
+Each [game guide](../README.md) lists the build, original display and testing limits alongside a challenge or a detail to watch for. Qix and Kyugo Arcade Collection are now released with RodimusFVC permission.
 
 This dashboard tracks **public packages**, not private test builds. Released cores are listed first, A–Z, followed by projects still in development or offered as experimental previews.
 
@@ -43,12 +43,14 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 | [Great 1000 Miles Rally 2](../Great_1000_Miles_Rally_2/) | Released | 1.0.1 (B01/P001) | Horizontal | Owner-tested; Dock/multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Great_1000_Miles_Rally_2/Great1000MilesRally2_Pocket.zip) |
 | [Irem M62](../Irem_M62/) | Released | 1.0.2 (P014) | Horizontal and vertical | Owner-tested; multiplayer and Dock not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Irem_M62/IremM62_Pocket.zip) |
 | [Krull](../Krull/) | Released | 1.0.0 (P020) | Vertical | Owner-tested; Dock and multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Krull/Krull_Pocket.zip) |
+| [Kyugo Arcade Collection](../Kyugo_Arcade_Collection/) | Released | 1.0.0 (P001) | Mixed | Owner-tested P001; 76/76 timing checks passed, minimum slack +0.118 ns; Dock and multiplayer not independently verified. | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Kyugo_Arcade_Collection/Kyugo_Arcade_Collection_Pocket.zip) |
 | [Meikyū Jima](../Meikyu_Jima/) | Released | 1.0.0 (B01/P004) | Horizontal | Owner-tested P004; timing passed; Dock/alternate-player operation not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Meikyu_Jima/MeikyuJima_Pocket.zip) |
 | [Mr. Do!](../Mr_Do/) | Released | 1.0.0 (P014) | Vertical | Owner-tested; formal timing closure outstanding; Dock/multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mr_Do/MrDo_Pocket.zip) |
 | [Mug Smashers](../Mug_Smashers/) | 🟢 Released | 1.0.0 (P012) | Horizontal | Owner-tested; multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mug_Smashers/MugSmashers_Pocket.zip) |
 | [Mysterious Stones](../Mysterious_Stones/) | Released | 1.0.0 (P001) | Portrait | Owner-tested; multiplayer and Dock not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mysterious_Stones/MysteriousStones_Pocket.zip) |
 | [Nintendo 8080 Arcade Collection](../Nintendo_8080/) | Released | 1.0.1 (P008) | Vertical | Owner-tested; Dock and multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Nintendo_8080/Nintendo8080_Pocket.zip) |
 | [Pack 'n Bang Bang](../Pack_n_Bang_Bang/) | 🟢 Released | B02 (1.0.1) | Vertical (original ROT90) | Original arcade supports 2; Pocket not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Pack_n_Bang_Bang/PackNBangBang_Pocket.zip) |
+| [Qix](../Qix/) | Released | 1.0.0 (P015) | Vertical | Owner-tested P015; reported minimum internal timing slack +0.151 ns; Dock, multiplayer and persistent NVRAM not independently verified. | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Qix/Qix_Pocket.zip) |
 | [Sega System 1 / 2](../Sega_System_1_2/) | Released | 1.0.1 (P001) | Varies by title | Owner smoke test passed; full catalogue and multiplayer unverified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_1_2/SegaSystem12_Pocket.zip) |
 | [Sega System E Arcade Multi](../Sega_System_E/) | Released | 1.0.1 (P003) | Horizontal and vertical | Owner-tested; multiplayer and Dock not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_E/Sega_System_E_Pocket.zip) |
 | [Seicross Arcade Multi](../Seicross/) | Released | 1.0.2 (P001) | Horizontal and vertical | Five selectable sets including Sector Zone and Radical Radial (Japan); owner-tested; multiplayer and Dock not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seicross/Seicross_Pocket.zip) |
@@ -72,8 +74,6 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 | [Chase H.Q.](../Chase_HQ/) | In development | No release | Horizontal | Boot and hardware not qualified | None |
 | [Dragon Gun](../Dragon_Gun/) | 🟠 In development | No release | Not verified | Not verified on Pocket | None |
 | [Gals Panic II](../Gals_Panic_II/) | 🟠 In development — P029 experimental preview; known percentage/background issues; timing not closed | P029 (0.29.0-experimental) | Vertical | Not fully qualified | [Experimental ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip) |
-| [Kyugo Arcade Collection](../Kyugo_Arcade_Collection/) | Awaiting permission | No release (P001 tested privately) | Mixed | Owner-tested; Dock/multiplayer not independently verified | None |
-| [Qix](../Qix/) | Awaiting permission | No release (P015 tested privately) | Vertical | Owner-tested; Dock/multiplayer not independently verified | None |
 | [Seta 68K Arcade Collection](../Seta_68K/) | 🟠 In development | No release (P035 engineering fit; timing not closed) | Mixed horizontal/vertical targets | Startup simulations only; Pocket/Dock and multiplayer not verified | None |
 | [Space Gun](../Space_Gun/) | 🟠 In development | No release | Not verified | Not verified on Pocket | None |
 
@@ -104,12 +104,14 @@ All public packages omit game ROMs. Use the included builder where provided and 
 | [Great 1000 Miles Rally 2](../Great_1000_Miles_Rally_2/) |gtmr2.zip (gtmr2a merged), gtmr2u.zip | [Guide](../Great_1000_Miles_Rally_2/README.md) | Included native Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Irem M62](../Irem_M62/) |ldrun.zip, ldrun2.zip, ldrun3.zip, ldrun4.zip, kungfum.zip, horizon.zip, battroad.zip, kidniki.zip, spelunkr.zip, spelunk2.zip, youjyudn.zip, spartanx.zip, spelunkrj.zip, ldrun3jc.zip, yanchamr.zip | [Guide](../Irem_M62/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Krull](../Krull/) | krull.zip | [Guide](../Krull/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
+| [Kyugo Arcade Collection](../Kyugo_Arcade_Collection/) | airwolf.zip, flashgal.zip, gyrodine.zip, legend.zip, repulse.zip, srdmissn.zip | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Kyugo_Arcade_Collection/BAZSET_Kyugo_ROM_Builder.exe) · [MRAs](../Kyugo_Arcade_Collection/mra/README.md) | Assets/kyugo/common/ |
 | [Meikyū Jima](../Meikyu_Jima/) | kikcubic.zip (Japan) | [Guide](../Meikyu_Jima/#play-controls) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Mr. Do!](../Mr_Do/) | mrdo.zip | [Guide](../Mr_Do/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Mug Smashers](../Mug_Smashers/) | `mugsmash.zip` | [Guide](../Mug_Smashers/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
 | [Mysterious Stones](../Mysterious_Stones/) | mystston.zip / myststono.zip / myststonoi.zip | [Guide](../Mysterious_Stones/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Nintendo 8080 Arcade Collection](../Nintendo_8080/) |sheriff.zip, spacefev.zip, highsplt.zip, spacelnc.zip, helifire.zip, bandido.zip | [Guide](../Nintendo_8080/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Pack 'n Bang Bang](../Pack_n_Bang_Bang/) | `packbang.zip` | [Guide](../Pack_n_Bang_Bang/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
+| [Qix](../Qix/) | qix.zip | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Qix/BAZSET_Qix_ROM_Builder.exe) · [MRAs](../Qix/mra/README.md) | Assets/qix/common/ |
 | [Sega System 1 / 2](../Sega_System_1_2/) | [59 game/version profiles](../Sega_System_1_2/#game-and-mame-rom-catalogue) | [Game guide](../Sega_System_1_2/) | Native batch builder and ROM preflight included |
 | [Sega System E Arcade Multi](../Sega_System_E/) |fantzn2.zip, hangonjr.zip, megrescu.zip, opaopa.zip, ridleofp.zip, slapshtr.zip, tetrisse.zip, transfrm.zip, astrofl.zip | [Guide](../Sega_System_E/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Seicross Arcade Multi](../Seicross/) |seicross.zip, friskyt.zip, radrad.zip, sectrzon.zip, radradj.zip | [Guide](../Seicross/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
@@ -133,8 +135,6 @@ All public packages omit game ROMs. Use the included builder where provided and 
 | [Chase H.Q.](../Chase_HQ/) | `chasehq.zip` (World; planned) | [Development page](../Chase_HQ/README.md) | Not released |
 | [Dragon Gun](../Dragon_Gun/) | Not finalized | [Development page](../Dragon_Gun/README.md) | Not released |
 | [Gals Panic II](../Gals_Panic_II/) | Parent / regional MAME archives | [Guide](../Gals_Panic_II/) | Included; manual copy to Assets/gp2_bazset/common/ |
-| [Kyugo Arcade Collection](../Kyugo_Arcade_Collection/) | airwolf.zip, flashgal.zip, gyrodine.zip, legend.zip, repulse.zip, srdmissn.zip | [Status](../Kyugo_Arcade_Collection/README.md) | Not released |
-| [Qix](../Qix/) | qix.zip | [Status](../Qix/README.md) | Not released |
 | [Seta 68K Arcade Collection](../Seta_68K/) | 27 candidate primary MAME archives; [full target list](../Seta_68K/#planned-game-targets) | [Development controls](../Seta_68K/#play-controls) | Private Windows GUI: 27/27 ROM conversions verified; no public builder |
 | [Space Gun](../Space_Gun/) | Not finalized | [Development page](../Space_Gun/README.md) | Not released |
 

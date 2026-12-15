@@ -1,0 +1,10 @@
+{
+  "source": {
+    "original.jpg": "https://images.launchbox-app.com/673e86c8-0023-4a5d-85e6-3074ce9a0424.jpg",
+    "title.png": "https://images.launchbox-app.com/fddc08f3-227a-4dd3-92b4-aea7fa88c6ac.png",
+    "gameplay.png": "https://images.launchbox-app.com/86e5ff4f-ac63-44bc-9339-06680918b684.png"
+  },
+  "source_sha256": "5941240445b203b8c643a8c9e7b50b00961c16d7bf3f6287eeb2cbd3bf952109",
+  "bin_sha256": "d12057bf85f4768402b6a92d4376dcfadcd3cc325fce0a5fb038fdab20a494ec",
+  "roundtrip": "PASS"
+}

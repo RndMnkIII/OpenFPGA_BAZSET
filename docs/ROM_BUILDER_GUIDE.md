@@ -41,6 +41,8 @@ A fresh install includes the menu picture when you copy the full `Platforms` fol
 | [Wizard of Wor](../Wizard_of_Wor/) | `Platforms/_images/wizardofwor.bin` | [View](assets/marquees/wizardofwor.png) |
 | [Taito F2 Arcade Collection](../Taito_F2/) | `Platforms/_images/taitof2.bin` | [View](assets/marquees/taitof2.png) |
 | [Galaxian Hardware](../Galaxian_Hardware/) | `Platforms/_images/galaxianhw.bin` | [View](assets/marquees/galaxianhw.png) |
+| [Qix](../Qix/) | `Platforms/_images/qix.bin` | [View](assets/marquees/qix.png) |
+| [Kyugo Arcade Collection](../Kyugo_Arcade_Collection/) | `Platforms/_images/kyugo.bin` | [View](assets/marquees/kyugo.png) |
 | [UPL Arcade Collection](../UPL_Arcade_Collection/) | `Platforms/_images/uplarcade.bin` | [View](assets/marquees/uplarcade.png) |
 | [Diamond Run](../Diamond_Run/) | `Platforms/_images/diamrun.bin` | [View](assets/marquees/diamrun.png) |
 | [Dooyong Arcade](../Dooyong_Arcade/) | `Platforms/_images/dooyong.bin` | [View](assets/marquees/dooyong.png) |

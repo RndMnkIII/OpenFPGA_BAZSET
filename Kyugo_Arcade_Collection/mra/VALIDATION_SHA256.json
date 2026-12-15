@@ -1,0 +1,77 @@
+{
+  "build": "P001",
+  "manifest_sha256": "9b13b65a455d518b10bc78e22bf13cf4cfaab9874f744e704690667fba79b6fb",
+  "builder_sha256": "c12dd5995a5261c7aeb4d8791997a8931a7f2a57b207f3c13da95d42606ee610",
+  "converter": "mra-tools-c cbd01ba45bd9fd6b30efe867bc3a7e8c50819a9a",
+  "converter_exe_sha256": "0a1d12d45fdcc62e0b22a39a758601e95e0c1d6675be649bd19aceb9e6453c3f",
+  "sets": [
+    {
+      "setname": "airwolf",
+      "recipe_sha256": "cb3e26b988f332266b16558796ed002881f79929487658b9a4c68f28d2a479c8",
+      "output": "airwolf.rom",
+      "size": 217928,
+      "sha256": "fc6fe9a6771d47398cbd782d9635c9df39bcc604ce286b48ffd944171c5da101",
+      "native_builder": "verified hash/size/path and overwrite guard",
+      "independent_converter": "byte-identical to reference and native builder digest",
+      "synthetic": "PASS",
+      "destination": "Assets/kyugo/common/airwolf.rom"
+    },
+    {
+      "setname": "flashgal",
+      "recipe_sha256": "b0458fddc2575ce24fc96776019a4d41ae8a21c90b86d41a48f2f61471309c1f",
+      "output": "flashgal.rom",
+      "size": 217928,
+      "sha256": "479318639993dc6bb7e3f3ed5b4518388e702937182ce8b468fa9272fd77c7ab",
+      "native_builder": "verified hash/size/path and overwrite guard",
+      "independent_converter": "byte-identical to reference and native builder digest",
+      "synthetic": "PASS",
+      "destination": "Assets/kyugo/common/flashgal.rom"
+    },
+    {
+      "setname": "gyrodine",
+      "recipe_sha256": "802f08bcf637cc11d7fc516beab5edf7dda200579d2910ed07964460b49f32d0",
+      "output": "gyrodine.rom",
+      "size": 217928,
+      "sha256": "b34bf85980e2a6fbde3df93880ac00ff91c7d080ffb3f07e4a5a5dd079cc3538",
+      "native_builder": "verified hash/size/path and overwrite guard",
+      "independent_converter": "byte-identical to reference and native builder digest",
+      "synthetic": "PASS",
+      "destination": "Assets/kyugo/common/gyrodine.rom"
+    },
+    {
+      "setname": "legend",
+      "recipe_sha256": "58d7c7272d67cdbaece3974112ec37363a9b5cc7b5721c9c61a9a4542ba75c6a",
+      "output": "legend.rom",
+      "size": 217928,
+      "sha256": "51fd24606287c514009898b0cc88210589fa447b336ebe030bebc45ac6f85c58",
+      "native_builder": "verified hash/size/path and overwrite guard",
+      "independent_converter": "byte-identical to reference and native builder digest",
+      "synthetic": "PASS",
+      "destination": "Assets/kyugo/common/legend.rom"
+    },
+    {
+      "setname": "repulse",
+      "recipe_sha256": "b89f033361c12866a4b583fdff0c0a06a15cd0bad83110fb041dbda83274168b",
+      "output": "repulse.rom",
+      "size": 217928,
+      "sha256": "8d567dca739b912ca337a4283e64186d53f2739511a603c595e00a4da6ab9140",
+      "native_builder": "verified hash/size/path and overwrite guard",
+      "independent_converter": "byte-identical to reference and native builder digest",
+      "synthetic": "PASS",
+      "destination": "Assets/kyugo/common/repulse.rom"
+    },
+    {
+      "setname": "srdmissn",
+      "recipe_sha256": "e7405bdff6f0c50c4d72b05951bc794eb6e10ff4aa9c5d6b157036dc0376b58f",
+      "output": "srdmissn.rom",
+      "size": 217928,
+      "sha256": "c679980a9ff1692335e6ccd1b714d4ef8d3cb0891aefa8b205ef8bd52e88327f",
+      "native_builder": "verified hash/size/path and overwrite guard",
+      "independent_converter": "byte-identical to reference and native builder digest",
+      "synthetic": "PASS",
+      "destination": "Assets/kyugo/common/srdmissn.rom"
+    }
+  ],
+  "missing_input_native_builder": "rejected",
+  "rom_payloads_published": false
+}

@@ -1,0 +1,7 @@
+BAZSET Qix - 1.0.0 / P015
+Extract Cores, Assets and Platforms to the Pocket SD card root.
+Run BAZSET_Qix_ROM_Builder.exe on Windows with your own qix.zip archive and choose SD root.
+Open openFPGA > Arcade > Qix.
+D-pad moves, A Draw Fast, B Draw Slow, X Test Advance, L Start 2P, R Pause, Start Start 1P, Select Coin.
+Original Qix only. Owner reported the private P015 ZIP worked; detailed gameplay/Dock and NVRAM persistence not independently confirmed.
+No ROMs included. Happy Gaming!

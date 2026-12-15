@@ -3,6 +3,13 @@
 
 # What's new
 
+## December 15, 2026 — Qix and Kyugo Arcade Collection
+
+- [Qix v1.0.0](../Qix/) — owner-tested P015, one qualified MRA.
+- [Kyugo Arcade Collection v1.0.0](../Kyugo_Arcade_Collection/) — owner-tested P001, six qualified MRAs.
+
+Both releases preserve the exact prior hardware-tested bitstreams and native Windows ROM Builders; full corresponding source, credits and ROM-free ZIPs are available. Thanks to RodimusFVC for permission. No Quartus rebuild.
+
 ## December 14, 2026 - Meikyū Jima released
 
 - [Meikyū Jima](../Meikyu_Jima/) **1.0.0 (B01/P004)**: original Japanese arcade edition, owner-tested unchanged P004 bitstream, 4,999/4,999 tile deadlines, timing pass (+0.083 ns), native Windows ROM Builder, approved Japanese-title marquee, corresponding FPGA source, ROM-free verified ZIP. [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Meikyu_Jima/MeikyuJima_Pocket.zip) · [Game page](https://bazset.github.io/OpenFPGA_BAZSET/#meikyu_jima). Dock and alternate-player operation are not independently verified.
@@ -101,7 +108,7 @@ All 32 projects now have quick links and testing notes. Try a one-credit challen
 
 ## December 12, 2026 - Permission-pending Pocket ports
 
-Qix and Kyugo Arcade Collection have owner-tested Pocket builds, but public distribution is on hold pending RodimusFVC redistribution permission. The new project placeholders and arcade catalogue show **Awaiting permission**; no source, bitstream or ROM downloads are offered. [Qix request](https://github.com/MiSTer-devel/Arcade-Qix_MiSTer/issues/5) / [Kyugo request](https://github.com/MiSTer-devel/Arcade-Kyugo_MiSTer/issues/4).
+Qix and Kyugo Arcade Collection are now publicly released with RodimusFVC permission; see the December 15 release note above.
 
 ## December 12, 2026 - Six new Pocket marquees
 

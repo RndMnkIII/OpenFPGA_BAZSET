@@ -34,7 +34,7 @@ Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee f
 
 [Compatibility dashboard](docs/COMPATIBILITY.md) · [What's new](docs/WHATS_NEW.md) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
-**33 public releases · 8 development / experimental projects · 41 total**
+**35 public releases · 6 development / experimental projects · 41 total**
 
 **286 selectable ROM sets across released packages** (including regional variants; individual hardware qualification is listed on each game page).
 
@@ -219,6 +219,17 @@ Enter Gottlieb's fantasy arcade adventure with four-direction combat. Hardware t
 </tr>
 <tr>
 <td align="center" valign="top" width="50%">
+<a href="Kyugo_Arcade_Collection/"><img src="docs/assets/arcade/kyugo/marquee-color.png" alt="Kyugo Arcade Collection marquee" width="480"></a><br>
+<h3><a href="Kyugo_Arcade_Collection/">Kyugo Arcade Collection</a></h3>
+<strong>Kyugo / Orca · 1984–1987</strong><br>
+<em>Arcade Multi · Mixed</em><br>
+<strong>6 selectable games</strong><br><br>
+Six original arcade titles in one owner-tested Pocket Arcade Multi core, featuring Airwolf, Flashgal, Gyrodine, Legend, Repulse and S.R.D. Mission.<br><br>
+<img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Kyugo_Arcade_Collection/Kyugo_Arcade_Collection_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-238636?style=flat-square" alt="Download Kyugo Arcade Collection 1.0.0"></a><br>
+<sub>1.0.0 (P001) · Owner-tested</sub><br><br>
+<a href="Kyugo_Arcade_Collection/">Game guide</a> · <a href="Kyugo_Arcade_Collection/#pocket-setup">Setup</a> · <a href="Kyugo_Arcade_Collection/#play-controls">Controls</a> · <a href="Kyugo_Arcade_Collection/mra/README.md">MRAs</a> · <a href="docs/assets/arcade/kyugo/marquee-color.png">Artwork</a>
+</td>
+<td align="center" valign="top" width="50%">
 <a href="Meikyu_Jima/"><img src="docs/assets/arcade/meikyu_jima/marquee-color.webp" alt="Meikyū Jima adapted Japanese-title marquee" width="480"></a><br>
 <h3><a href="Meikyu_Jima/">Meikyū Jima</a></h3>
 <strong>Irem · 1988</strong><br>
@@ -229,6 +240,8 @@ Arrange icy blocks, dodge enemies and collect special bags. The original Japanes
 <sub>Build: 1.0.0 (B01/P004) · Owner-tested P004; timing passed; Dock/alternate-player operation not independently verified</sub><br><br>
 <a href="Meikyu_Jima/">Game guide</a> · <a href="Meikyu_Jima/#pocket-setup">Setup</a> · <a href="Meikyu_Jima/#play-controls">Controls</a> · <a href="Meikyu_Jima/#arcade-gallery">Artwork</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="Mr_Do/"><img src="docs/assets/arcade/mrdo-flyer.webp" alt="Mr. Do! — original striped Mr. Do! title" width="480"></a><br>
 <h3><a href="Mr_Do/">Mr. Do!</a></h3>
@@ -240,8 +253,6 @@ Dig tunnels, collect cherries, dodge monsters and use the power ball. Owner-test
 <sub>Build: 1.0.0 (P014) · Owner-tested; formal timing closure outstanding; Dock/multiplayer not independently verified</sub><br><br>
 <a href="Mr_Do/">Game guide</a> · <a href="Mr_Do/#pocket-setup">Setup</a> · <a href="Mr_Do/#play-controls">Controls</a> · <a href="docs/assets/arcade/mrdo-flyer.webp">Artwork</a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
 <a href="Mug_Smashers/"><img src="docs/assets/readme/mugsmash.jpg" alt="Mug Smashers arcade marquee" width="480"></a><br>
 <h3><a href="Mug_Smashers/">Mug Smashers</a></h3>
@@ -253,6 +264,8 @@ A colourful Italian street brawler with weapon pickups. Owner-tested Pocket rele
 <sub>Build: 1.0.0 (P012) · Owner-tested; multiplayer not independently verified</sub><br><br>
 <a href="Mug_Smashers/">Game guide</a> · <a href="Mug_Smashers/#pocket-setup">Setup</a> · <a href="Mug_Smashers/#play-controls">Controls</a> · <a href="docs/assets/mug-smashers-title.webp">Artwork</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="Mysterious_Stones/"><img src="docs/assets/readme/mystston.jpg" alt="Mysterious Stones arcade marquee" width="480"></a><br>
 <h3><a href="Mysterious_Stones/">Mysterious Stones</a></h3>
@@ -264,8 +277,6 @@ Explore ancient temples in the original arcade adventure. Owner-tested P001 with
 <sub>Build: 1.0.0 (P001) · Owner-tested; multiplayer and Dock not independently verified</sub><br><br>
 <a href="Mysterious_Stones/">Game guide</a> · <a href="Mysterious_Stones/#pocket-setup">Setup</a> · <a href="Mysterious_Stones/#play-controls">Controls</a> · <a href="docs/assets/marquees/mystston.png">Artwork</a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
 <a href="Nintendo_8080/"><img src="docs/assets/arcade/nintendo8080-sheriff.png" alt="Nintendo 8080 Arcade Collection — Sheriff western artwork" width="480"></a><br>
 <h3><a href="Nintendo_8080/">Nintendo 8080 Arcade Collection</a></h3>
@@ -277,6 +288,8 @@ Five early Nintendo arcade classics plus Bandido in one selectable core. Owner-t
 <sub>Build: 1.0.1 (P008) · Owner-tested; Dock and multiplayer not independently verified</sub><br><br>
 <a href="Nintendo_8080/">Game guide</a> · <a href="Nintendo_8080/#pocket-setup">Setup</a> · <a href="Nintendo_8080/#play-controls">Controls</a> · <a href="docs/assets/arcade/nintendo8080-sheriff.png">Artwork</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="Pack_n_Bang_Bang/"><img src="docs/assets/readme/packbang.jpg" alt="Pack 'n Bang Bang arcade marquee" width="480"></a><br>
 <h3><a href="Pack_n_Bang_Bang/">Pack 'n Bang Bang</a></h3>
@@ -287,6 +300,17 @@ A rare vertical arcade bomb-throwing adventure.<br><br>
 <img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Pack_n_Bang_Bang/PackNBangBang_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.1-238636?style=flat-square" alt="Download Pack 'n Bang Bang 1.0.1"></a><br>
 <sub>Build: B02 (1.0.1) · Original arcade supports 2; Pocket not verified</sub><br><br>
 <a href="Pack_n_Bang_Bang/">Game guide</a> · <a href="Pack_n_Bang_Bang/#pocket-setup">Setup</a> · <a href="Pack_n_Bang_Bang/#play-controls">Controls</a> · <a href="docs/assets/references/pack_n_bang_bang/original-pack-n-bang-bang-arcade-flyer-9f426238.webp">Artwork</a><br><a href="https://www.patreon.com/bazset/posts/packn-bang-bang-177688956">Gameplay / release post</a>
+</td>
+<td align="center" valign="top" width="50%">
+<a href="Qix/"><img src="docs/assets/arcade/qix/marquee-color.jpg" alt="Qix marquee" width="480"></a><br>
+<h3><a href="Qix/">Qix</a></h3>
+<strong>Taito · 1981</strong><br>
+<em>Territory puzzle · Vertical</em><br>
+<strong>1 game</strong><br><br>
+The original Taito territory puzzle, owner-tested on Analogue Pocket. Draw boundaries to claim the screen while evading Qix and Sparx.<br><br>
+<img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Qix/Qix_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-238636?style=flat-square" alt="Download Qix 1.0.0"></a><br>
+<sub>1.0.0 (P015) · Owner-tested</sub><br><br>
+<a href="Qix/">Game guide</a> · <a href="Qix/#pocket-setup">Setup</a> · <a href="Qix/#play-controls">Controls</a> · <a href="Qix/mra/README.md">MRAs</a> · <a href="docs/assets/arcade/qix/marquee-color.jpg">Artwork</a>
 </td>
 </tr>
 <tr>
@@ -500,30 +524,6 @@ In development; P029 experimental preview available. Completion percentage can b
 <img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-b7791f?style=flat-square" alt="In development"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip"><img src="https://img.shields.io/badge/PREVIEW-0.29.0--experimental-b7791f?style=flat-square" alt="Download experimental preview 0.29.0-experimental"></a><br>
 <sub>P029 (0.29.0-experimental) · Not fully qualified</sub><br><br>
 <a href="Gals_Panic_II/">Game guide</a> · <a href="Gals_Panic_II/#pocket-setup">Availability</a> · <a href="Gals_Panic_II/#play-controls">Control notes</a> · <a href="docs/assets/gals-panic-ii-flyer.webp">Artwork</a><br><a href="Gals_Panic_II/#preview-issues">Known issues</a>
-</td>
-</tr>
-<tr>
-<td align="center" valign="top" width="50%">
-<a href="Kyugo_Arcade_Collection/"><img src="docs/assets/arcade/kyugo/marquee-color.png" alt="Kyugo Arcade Collection marquee" width="480"></a><br>
-<h3><a href="Kyugo_Arcade_Collection/">Kyugo Arcade Collection</a></h3>
-<strong>Kyugo / Orca · 1984–1987</strong><br>
-<em>Arcade Multi · Mixed</em><br>
-<strong>6 planned selectable games (private port tested)</strong><br><br>
-Pocket port owner-tested. Public release is on hold pending redistribution permission from RodimusFVC.<br><br>
-<img src="https://img.shields.io/badge/STATUS-AWAITING%20PERMISSION-777777?style=flat-square" alt="Awaiting permission"><br>
-<sub>No release (P001 tested privately) · Owner-tested; Dock/multiplayer not independently verified</sub><br><br>
-<a href="Kyugo_Arcade_Collection/">Game guide</a> · <a href="Kyugo_Arcade_Collection/#pocket-compatibility-and-setup">Availability</a> · <a href="docs/assets/arcade/kyugo/marquee-color.png">Artwork</a><br><a href="https://github.com/bazset/Kyugo_Arcade_Collection_Pocket">Project page</a> · <a href="https://github.com/MiSTer-devel/Arcade-Kyugo_MiSTer/issues/4">Permission request</a>
-</td>
-<td align="center" valign="top" width="50%">
-<a href="Qix/"><img src="docs/assets/arcade/qix/marquee-color.jpg" alt="Qix marquee" width="480"></a><br>
-<h3><a href="Qix/">Qix</a></h3>
-<strong>Taito · 1981</strong><br>
-<em>Territory puzzle · Vertical</em><br>
-<strong>1 project target</strong><br><br>
-Pocket port owner-tested. Public release is on hold pending redistribution permission from RodimusFVC.<br><br>
-<img src="https://img.shields.io/badge/STATUS-AWAITING%20PERMISSION-777777?style=flat-square" alt="Awaiting permission"><br>
-<sub>No release (P015 tested privately) · Owner-tested; Dock/multiplayer not independently verified</sub><br><br>
-<a href="Qix/">Game guide</a> · <a href="Qix/#pocket-compatibility-and-setup">Availability</a> · <a href="docs/assets/arcade/qix/marquee-color.jpg">Artwork</a><br><a href="https://github.com/bazset/Qix_Pocket">Project page</a> · <a href="https://github.com/MiSTer-devel/Arcade-Qix_MiSTer/issues/5">Permission request</a>
 </td>
 </tr>
 <tr>

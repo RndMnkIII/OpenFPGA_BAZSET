@@ -1,0 +1,11 @@
+{
+  "candidate": "P015",
+  "owner_feedback": "Qix zip worked",
+  "private_sha256": "61b66b8e2bf7d6e69e20dd4740898cb66f6727e3f6e45f76a8d765baaf9bb8eb",
+  "public_staged_sha256": "b6fad86201f3ba706d28fe60adf9316a27c6070328b40ea98366e20bb826f035",
+  "bitstream_sha256": "cc02e9a29cbb2683fd8a04faff44fc6304c610a84b5e8816575c7c31319015b6",
+  "builder_sha256": "ffdfa6131662c37799765d47a7d83901b0658bba013157527e0bdab0f2ab4600",
+  "bitstream_unchanged": true,
+  "rom_files": 0,
+  "status": "Historical local stage receipt; superseded by RELEASE_RECEIPT.json after redistribution permission."
+}
