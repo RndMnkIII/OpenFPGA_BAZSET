@@ -19,7 +19,8 @@
     <part name="pr11026.20" crc="27057298" />
     <part name="pr11025.14" crc="41e4d86b" />
     <part name="pr11024.8" crc="08d71954" />
-    <part repeat="0x7c00">00</part>
+    <part repeat="256">00</part>
+    <part repeat="31488">00</part>
     <part name="vc.ic90" crc="093c4852" length="0x8000" />
     <part repeat="98304">00</part>
   </rom>

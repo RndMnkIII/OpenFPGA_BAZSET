@@ -9,7 +9,7 @@ These MRA files describe the exact checked-in BAZSET ROM Builder manifest (`tool
 3. **Verify the exact size and SHA-256 below before copying** (e.g. `sha256sum` on Linux, `shasum -a 256` on macOS, or `Get-FileHash -Algorithm SHA256` in PowerShell). Some MRA converters fall back to matching by filename when a CRC does not match or emit truncated output without a nonzero status; do not trust an exit code alone.
 4. Copy the verified `.rom` to `Assets/segasysteme/bazset.SegaSystemE/roms/` on the Pocket SD card, using the exact output filename from the table. Do not overwrite an existing file unless verified.
 
-The original Windows GUI ROM Builder remains supported. The standalone MRA converter was exercised against a synthetic fixture for each recipe here and compared byte-for-byte to the checked-in C# assembly algorithm. No actual game-ROM conversion or Pocket hardware playtest was performed for these MRA files. The expected sizes/hashes below are from the published BAZSET ROM Builder manifest, not new game-ROM tests.
+The original Windows GUI ROM Builder remains supported. The standalone MRA converter was exercised against a synthetic fixture for each recipe here and compared byte-for-byte to the checked-in C# assembly algorithm. Each recipe was then converted independently using lawful owner-local MAME archives on the owner’s PC: **9/9 outputs matched the exact published BAZSET ROM Builder size and SHA-256**. See [validation receipt](VALIDATION.json). Temporary generated ROMs were removed locally; no game ROM data was transferred or uploaded. This is not a new Pocket hardware playtest.
 
 | Recipe | Input ZIPs | Output filename | Bytes | Expected SHA-256 |
 |---|---|---|---:|---|
@@ -21,9 +21,8 @@ The original Windows GUI ROM Builder remains supported. The standalone MRA conve
 | `slapshtr.mra` | `slapshtr.zip` | `slapshtr.rom` | 303108 | `b1e2ebbaa834e7163b20da98669b0ee13daf010fbd014361e2969ee1a4c2c06b` |
 | `tetrisse.mra` | `tetrisse.zip` | `tetrisse.rom` | 303108 | `eb1ba43a20dc7e53a2ef0d7ed4efffacdd1e2aac46d5926552315828a716bbb1` |
 | `transfrm.mra` | `transfrm.zip` | `transfrm.rom` | 303108 | `77166bf3828fd25a834d602eb3c42571fe671a72c8bd91a2b67cb3a894015ae1` |
+| `Astro Flash (Japan).mra` | `astrofl.zip`, `transfrm.zip` | `Astro Flash (Japan).rom` | 303108 | `bdc9b9b8ea1812d104bab39fec88b07e4006ba8607a847ca8f3928f2a1ea9902` |
 
-## Not included yet
-
-- **Astro Flash (Japan):** 256-byte nontrivial inline lookup table; establish non-ROM provenance before republishing. Use the existing BAZSET ROM Builder.
+Astro Flash includes a 256-byte hardware XOR/swap table verified byte-for-byte against the MAME Sega 315-5177 implementation; this is not a game ROM. See [lookup-table source and license](NOTICE-MAME-BSD-3-Clause.txt).
 
 Original arcade games remain the property of their respective rights holders. Preserve all upstream license notices in the parent project.

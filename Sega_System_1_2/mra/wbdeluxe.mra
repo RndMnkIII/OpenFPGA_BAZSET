@@ -42,6 +42,7 @@
     <part name="epr-7492.65" crc="60f806b1" />
     <part name="pr-5317.106" crc="648350b8" />
     <part repeat="0x300">00</part>
-    <part repeat="162816">00</part>
+    <part repeat="256">00</part>
+    <part repeat="162560">00</part>
   </rom>
 </misterromdescription>

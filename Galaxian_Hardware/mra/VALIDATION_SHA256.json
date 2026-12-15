@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-15",
+  "status": "owner-local exact MRA output parity",
+  "sha256_by_set": {
+    "luctoday": "b120f811c08257507d52197739041bd363c3f003b3816ba0a2b6174b3ca5656d",
+    "galaxianm": "bb6dc14b218e52112933a2dec666153bd268d039833c5de824acd756db57ad6c",
+    "pisces": "7a55d20b6ef732a381cf8a2de8fb5ddab3f283cf212ddeae7cefaec3294692aa",
+    "uniwars": "0f057b28c08e717c8209cb078279fdfed9199d873f6308aaeaf83e1ff2680d77",
+    "moonqsr": "07bee3c05f98e8d24fba3edc3a44e41a85343814715d3e710cbf11454d93777e",
+    "moonaln": "2f6edf1e4fdd0f92eea6ed4c27300d7148104d8f1c9da597fa85981be835a2c4",
+    "galaxiana": "09607542ad0ebec3832a635da28f5b3c34ad94c66963934c5b1973b8483d15d5",
+    "galaxian": "635140cecf288b15cf82b97e994c5e737d984a4aea9fc61b7dc4a8e6f2a24fb5",
+    "warofbug": "153c08bd7c3df5eeeaa9821fe1d959e021ff80165529e8586036ba121da93ddf",
+    "astrians": "a8ee9d85cd8dbd1ae11247a241053257b6175fb118fa0202acb336ada1c2d7cf",
+    "superg": "ada7cb6bb6cbe4666c4ff05ff848315fa1bdf1afcdfdf8f7105368ea9f127e04",
+    "catacomb": "21bc33fcee34ff48df7b5ccdf34cff565c8053926a8e293a8465fa37a901ed84",
+    "tdpgal": "94da0edff6f85b8d3bdc2a7af9491ccb85563783319ea6f220a0b0aa4eac48f0",
+    "redufo": "d5eb7ed5439a6baefdac02a95bb4f9513da67078b59f1bada5012f4c768316ef",
+    "swarm": "b3803bf8e5c76fe130a06459faf3a35f31c5aa7467d37c07327e5d5485d95975",
+    "azurian": "6d395cef8f03d113dcc1172b0c2be2af59d067500ef20d156b4f21d09bc238cc",
+    "moonal2": "f92985670cade4fcd1c484ecc987f3300770a49383c6731c7478968cfb256417",
+    "skybase": "b9368ebd0051f3a79cb66fe52e5b85250515f0f9c05a7b531887ef23441092cc",
+    "blkhole": "d575506a499c60bf67460ae335ca2120fc9019d84fa80adbc0a9d44075c1f752",
+    "orbitron": "9b71eccc3ff4bbee78926a9f2de88273a448a9beea8d16665e1034bd3e3e694f",
+    "streakng": "54a1674fbad866961db45ad776c22f0dafd621ebcebdc58fd233340be0798c8e"
+  }
+}

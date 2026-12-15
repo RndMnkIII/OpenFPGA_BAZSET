@@ -9,7 +9,7 @@ These MRA files describe the exact checked-in BAZSET ROM Builder manifest (`sour
 3. **Verify the exact size and SHA-256 below before copying** (e.g. `sha256sum` on Linux, `shasum -a 256` on macOS, or `Get-FileHash -Algorithm SHA256` in PowerShell). Some MRA converters fall back to matching by filename when a CRC does not match or emit truncated output without a nonzero status; do not trust an exit code alone.
 4. Copy the verified `.rom` to `Assets/taitof2/common/roms/` on the Pocket SD card, using the exact output filename from the table. Do not overwrite an existing file unless verified.
 
-The original Windows GUI ROM Builder remains supported. The standalone MRA converter was exercised against a synthetic fixture for each recipe here and compared byte-for-byte to the checked-in C# assembly algorithm. No actual game-ROM conversion or Pocket hardware playtest was performed for these MRA files. The expected sizes/hashes below are from the published BAZSET ROM Builder manifest, not new game-ROM tests.
+The original Windows GUI ROM Builder remains supported. The standalone MRA converter was exercised against a synthetic fixture for each recipe here and compared byte-for-byte to the checked-in C# assembly algorithm. Each recipe was then converted independently using lawful owner-local MAME archives on the owner’s PC: **42/42 outputs matched the exact published BAZSET ROM Builder size and SHA-256**. See [validation receipt](VALIDATION.json). Temporary generated ROMs were removed locally; no game ROM data was transferred or uploaded. This is not a new Pocket hardware playtest.
 
 | Recipe | Input ZIPs | Output filename | Bytes | Expected SHA-256 |
 |---|---|---|---:|---|

@@ -10,7 +10,7 @@ Use [mra-tools-c](https://github.com/mist-devel/mra-tools-c) with a writable sta
 
 Replace setname.mra and EXACT_OUTPUT.rom using the table. Verify the output byte count and SHA-256 before placing that file in the SD-card destination. Linux/macOS: shasum -a 256 file.rom; Windows PowerShell: Get-FileHash file.rom -Algorithm SHA256. **Do not copy an unverified output.** The tool may return success after a missing part or fall back to matching file names. Preserve the existing ROM file if it differs.
 
-Validation: generated recipes passed the standalone mra-tools-c against deterministic synthetic chip fixtures at the exact MAME chip lengths (and split archive layout where applicable) with byte-for-byte comparison against the released builder algorithm. Real game ZIP output and Pocket hardware parity have not been re-tested as part of this MRA conversion. The output hashes below are the existing builder baseline metadata, not newly measured game ROMs.
+Validation: generated recipes passed the standalone mra-tools-c against deterministic synthetic chip fixtures at the exact MAME chip lengths (and split archive layout where applicable) with byte-for-byte comparison against the released builder algorithm. Owner-local real-ROM qualification (2026-12-15): 35/35 generated ROMs matched the existing published builder SHA-256 baselines and exact output sizes using the standalone Windows mra-tools-c. Actual hardware retest was not performed; no bitstream changes. No ROM bytes were transferred.
 
 | MRA | Exact Pocket output | ZIP archives (game / optional parent) | SHA-256 |
 |---|---|---|---|

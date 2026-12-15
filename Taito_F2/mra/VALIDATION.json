@@ -1,0 +1,429 @@
+{
+  "qualification": "Actual on-device conversion using lawful owner-local MAME archives; no game ROM data transferred or retained in this repository.",
+  "converter": "mist-devel/mra-tools-c Windows executable pinned at cbd01ba45bd9fd6b30efe867bc3a7e8c50819a9a; synthetic Linux comparison separately used sebdel/mra-tools-c at 1452b094a438bcb88405905772f6a87d54bd5e56.",
+  "scope": "Exact generated ROM size and expected published digest; not a new Pocket gameplay test.",
+  "total": 42,
+  "passed": 42,
+  "results": [
+    {
+      "name": "Cameltry (Japan).mra",
+      "size": 1245206,
+      "algo": "sha256",
+      "digest": "eb494c59901def50e5029e10275f7a02a33f341c12372efaa7b66af93aad8415",
+      "actual_size": 1245206,
+      "actual_digest": "eb494c59901def50e5029e10275f7a02a33f341c12372efaa7b66af93aad8415",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "Dino Rex (Japan).mra",
+      "size": 12124186,
+      "algo": "sha256",
+      "digest": "eb4541e2ea1d1d8af6e761eb5e7cb98f3701d6307f096aa5aadcb0064fed0d66",
+      "actual_size": 12124186,
+      "actual_digest": "eb4541e2ea1d1d8af6e761eb5e7cb98f3701d6307f096aa5aadcb0064fed0d66",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "Don Doko Don (Japan).mra",
+      "size": 2687002,
+      "algo": "sha256",
+      "digest": "f08b00a808262845f4e30a018a76a7d4d86620edbd313f57568938adcb745031",
+      "actual_size": 2687002,
+      "actual_digest": "f08b00a808262845f4e30a018a76a7d4d86620edbd313f57568938adcb745031",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "Drift Out (Japan).mra",
+      "size": 2686998,
+      "algo": "sha256",
+      "digest": "4b86547d006010c34fc40ade713dcef79e8517e532ead76f0752bdd4843e766a",
+      "actual_size": 2686998,
+      "actual_digest": "4b86547d006010c34fc40ade713dcef79e8517e532ead76f0752bdd4843e766a",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "Euro Champ '92 (Japan).mra",
+      "size": 4784150,
+      "algo": "sha256",
+      "digest": "e9e58e3ad4d7c85d98b142f0615e8807d39ad8aca2c547d04c37b72f862e16fa",
+      "actual_size": 4784150,
+      "actual_digest": "e9e58e3ad4d7c85d98b142f0615e8807d39ad8aca2c547d04c37b72f862e16fa",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "Final Blow (Japan).mra",
+      "size": 3735578,
+      "algo": "sha256",
+      "digest": "8919cf0aa34bf7f8d093242996385df0e15debe5e7bd20d39a895be45d9ca55c",
+      "actual_size": 3735578,
+      "actual_digest": "8919cf0aa34bf7f8d093242996385df0e15debe5e7bd20d39a895be45d9ca55c",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "Gun & Frontier (Japan).mra",
+      "size": 3997718,
+      "algo": "sha256",
+      "digest": "ec17460d8e159d155ee5adaf20d0ba3821d9a311ebc79371d083afc3adbfb944",
+      "actual_size": 3997718,
+      "actual_digest": "ec17460d8e159d155ee5adaf20d0ba3821d9a311ebc79371d083afc3adbfb944",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "Hat Trick Hero (USA).mra",
+      "size": 4784150,
+      "algo": "sha256",
+      "digest": "6286d768b1844937563c40f5f40fe2ca754214d013967af0485343e4ccdcb418",
+      "actual_size": 4784150,
+      "actual_digest": "6286d768b1844937563c40f5f40fe2ca754214d013967af0485343e4ccdcb418",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "Majestic Twelve (Japan).mra",
+      "size": 1769490,
+      "algo": "sha256",
+      "digest": "242a4ca41de6c68da8459ec1c12159fbb0f5ef006837a2d01f254a5cfbe051ab",
+      "actual_size": 1769490,
+      "actual_digest": "242a4ca41de6c68da8459ec1c12159fbb0f5ef006837a2d01f254a5cfbe051ab",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "Mega Blast (Japan).mra",
+      "size": 3211290,
+      "algo": "sha256",
+      "digest": "b5ef61c70a3f3efc99055954f9bf59000dd86a8cabeea0091c095cd6db8d76f0",
+      "actual_size": 3211290,
+      "actual_digest": "b5ef61c70a3f3efc99055954f9bf59000dd86a8cabeea0091c095cd6db8d76f0",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "Metal Black (Japan).mra",
+      "size": 4587546,
+      "algo": "sha256",
+      "digest": "c39925ae17aa0773fdf452de5a716506d314edfbe1a06b09738148bc32498a62",
+      "actual_size": 4587546,
+      "actual_digest": "c39925ae17aa0773fdf452de5a716506d314edfbe1a06b09738148bc32498a62",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "Mizubaku Daibouken (Japan).mra",
+      "size": 2686998,
+      "algo": "sha256",
+      "digest": "92fe8cfcd71d0a4d1dd8044c417ccc8a1535d5c88a07f52a1e972f9da9f77f94",
+      "actual_size": 2686998,
+      "actual_digest": "92fe8cfcd71d0a4d1dd8044c417ccc8a1535d5c88a07f52a1e972f9da9f77f94",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "PuLiRuLa (Japan).mra",
+      "size": 5636122,
+      "algo": "sha256",
+      "digest": "cb7c312b5a340fbf4c52dea475b9960ec28f44be1691fab43cea837ce5467246",
+      "actual_size": 5636122,
+      "actual_digest": "cb7c312b5a340fbf4c52dea475b9960ec28f44be1691fab43cea837ce5467246",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "Runark (Japan).mra",
+      "size": 5832730,
+      "algo": "sha256",
+      "digest": "e8e5ec7bcbed40b2eefda99d60319a1414b6afd6913b97a50235c27c20b2c8a1",
+      "actual_size": 5832730,
+      "actual_digest": "e8e5ec7bcbed40b2eefda99d60319a1414b6afd6913b97a50235c27c20b2c8a1",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "The Ninja Kids (Japan).mra",
+      "size": 4259866,
+      "algo": "sha256",
+      "digest": "df53c4676ce5d3db8a20c2059fa87121fc8c9bd6926199bc96bae443ddbf2029",
+      "actual_size": 4259866,
+      "actual_digest": "df53c4676ce5d3db8a20c2059fa87121fc8c9bd6926199bc96bae443ddbf2029",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "Thunder Fox (Japan).mra",
+      "size": 3735582,
+      "algo": "sha256",
+      "digest": "a27d24c893b4aa39235111bdd740ff711a415a89b1c298a0d26f4ec38fa43327",
+      "actual_size": 3735582,
+      "actual_digest": "a27d24c893b4aa39235111bdd740ff711a415a89b1c298a0d26f4ec38fa43327",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "cameltry.mra",
+      "size": 1245206,
+      "algo": "sha256",
+      "digest": "3060163f0ab23fe135383af4a9afadf3dc1173d80a8d568f7d992d227f5dadb7",
+      "actual_size": 1245206,
+      "actual_digest": "3060163f0ab23fe135383af4a9afadf3dc1173d80a8d568f7d992d227f5dadb7",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "deadconx.mra",
+      "size": 5308438,
+      "algo": "sha256",
+      "digest": "d696bb996ce758e183a6854edd1c98dfa72a5b656548ab036c961a5129df4ff3",
+      "actual_size": 5308438,
+      "actual_digest": "d696bb996ce758e183a6854edd1c98dfa72a5b656548ab036c961a5129df4ff3",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "dinorex.mra",
+      "size": 12124186,
+      "algo": "sha256",
+      "digest": "d2746471175f3e45ddd88d08a99d671b3b85ac6e8f391229e38fd979f09c4242",
+      "actual_size": 12124186,
+      "actual_digest": "d2746471175f3e45ddd88d08a99d671b3b85ac6e8f391229e38fd979f09c4242",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "dondokod.mra",
+      "size": 2687002,
+      "algo": "sha256",
+      "digest": "df7a4a05387b6e2f7688ba86f7b757e01c30776b55bc346b6eb5e557fbd10559",
+      "actual_size": 2687002,
+      "actual_digest": "df7a4a05387b6e2f7688ba86f7b757e01c30776b55bc346b6eb5e557fbd10559",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "driftout.mra",
+      "size": 2686998,
+      "algo": "sha256",
+      "digest": "bad55fae97fa079e1edcdceea683b4e0692d22d7a8f18ffbf7c3548bf89fcbfd",
+      "actual_size": 2686998,
+      "actual_digest": "bad55fae97fa079e1edcdceea683b4e0692d22d7a8f18ffbf7c3548bf89fcbfd",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "euroch92.mra",
+      "size": 4784150,
+      "algo": "sha256",
+      "digest": "26bd6d3938f5a9def581415d4c2e875a7076ff08fc22797c27525137b6b8bb0b",
+      "actual_size": 4784150,
+      "actual_digest": "26bd6d3938f5a9def581415d4c2e875a7076ff08fc22797c27525137b6b8bb0b",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "finalb.mra",
+      "size": 3735578,
+      "algo": "sha256",
+      "digest": "146bc02cd9b3258b931d75c97e2ec5602ef633a05bcc6b4ec6c6fde43de42192",
+      "actual_size": 3735578,
+      "actual_digest": "146bc02cd9b3258b931d75c97e2ec5602ef633a05bcc6b4ec6c6fde43de42192",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "footchmp.mra",
+      "size": 4784150,
+      "algo": "sha256",
+      "digest": "fa4419d7aca102ee5d696d0002095bebb783c8d55316ef04a4531cff55bf54c4",
+      "actual_size": 4784150,
+      "actual_digest": "fa4419d7aca102ee5d696d0002095bebb783c8d55316ef04a4531cff55bf54c4",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "growl.mra",
+      "size": 5832730,
+      "algo": "sha256",
+      "digest": "8611d07386a2460539132e060758b56479b125bae086738a69e52f7d1e5c22df",
+      "actual_size": 5832730,
+      "actual_digest": "8611d07386a2460539132e060758b56479b125bae086738a69e52f7d1e5c22df",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "gunfront.mra",
+      "size": 3997718,
+      "algo": "sha256",
+      "digest": "2ab23ba9ed6f972b2e5bf225524463d10b79bec0099884cbb9f603d12b3418e8",
+      "actual_size": 3997718,
+      "actual_digest": "2ab23ba9ed6f972b2e5bf225524463d10b79bec0099884cbb9f603d12b3418e8",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "koshien.mra",
+      "size": 5308442,
+      "algo": "sha256",
+      "digest": "54e0f9b02dfb81e9e36d189e6f157e5f47bb0f21026fea9a05393de9c5581f74",
+      "actual_size": 5308442,
+      "actual_digest": "54e0f9b02dfb81e9e36d189e6f157e5f47bb0f21026fea9a05393de9c5581f74",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "liquidk.mra",
+      "size": 2686998,
+      "algo": "sha256",
+      "digest": "86bcd7bc20e75334dacf4359ade15ceecd50ace4d2b75f09d0b9a233984f21b6",
+      "actual_size": 2686998,
+      "actual_digest": "86bcd7bc20e75334dacf4359ade15ceecd50ace4d2b75f09d0b9a233984f21b6",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "megablst.mra",
+      "size": 3211290,
+      "algo": "sha256",
+      "digest": "1d85826a2c36d852051ddd9ba498bbfacf5d924a42faef308156e4a02958b265",
+      "actual_size": 3211290,
+      "actual_digest": "1d85826a2c36d852051ddd9ba498bbfacf5d924a42faef308156e4a02958b265",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "metalb.mra",
+      "size": 4587546,
+      "algo": "sha256",
+      "digest": "fb03f93c7f5887a67c80911cf50b9be90d53a6351141f4973856c85a78c17787",
+      "actual_size": 4587546,
+      "actual_digest": "fb03f93c7f5887a67c80911cf50b9be90d53a6351141f4973856c85a78c17787",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "ninjak.mra",
+      "size": 4259866,
+      "algo": "sha256",
+      "digest": "5f205173f2c7ae7e373262292a42835975a54df47129dae2a619db946b039a15",
+      "actual_size": 4259866,
+      "actual_digest": "5f205173f2c7ae7e373262292a42835975a54df47129dae2a619db946b039a15",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "pulirula.mra",
+      "size": 5636122,
+      "algo": "sha256",
+      "digest": "5b8c3373898fe9d3db095e134ba3068ee318740fc2759ace0dad579a2bc2bb1a",
+      "actual_size": 5636122,
+      "actual_digest": "5b8c3373898fe9d3db095e134ba3068ee318740fc2759ace0dad579a2bc2bb1a",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "qcrayon.mra",
+      "size": 5832730,
+      "algo": "sha256",
+      "digest": "28d7430af624bcca2da4fe8707dba2c18091c1bd4f0be061647c5a5b32c059ff",
+      "actual_size": 5832730,
+      "actual_digest": "28d7430af624bcca2da4fe8707dba2c18091c1bd4f0be061647c5a5b32c059ff",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "qcrayon2.mra",
+      "size": 5308442,
+      "algo": "sha256",
+      "digest": "a1e6f3d8c3f00b946ca6bd1d34b7248c334c3d685e7d3e76c6fd391f8acd0777",
+      "actual_size": 5308442,
+      "actual_digest": "a1e6f3d8c3f00b946ca6bd1d34b7248c334c3d685e7d3e76c6fd391f8acd0777",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "qjinsei.mra",
+      "size": 5832726,
+      "algo": "sha256",
+      "digest": "d52b9a2130f742d2f5e66e6727c78d675e5aaa1a68287b3230bd2036c3b4d8e4",
+      "actual_size": 5832726,
+      "actual_digest": "d52b9a2130f742d2f5e66e6727c78d675e5aaa1a68287b3230bd2036c3b4d8e4",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "qtorimon.mra",
+      "size": 983058,
+      "algo": "sha256",
+      "digest": "85ba6a9a1d5c253e85202f2a56b3e212b526891a46f183caa5fd2b6c2dab24dc",
+      "actual_size": 983058,
+      "actual_digest": "85ba6a9a1d5c253e85202f2a56b3e212b526891a46f183caa5fd2b6c2dab24dc",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "quizhq.mra",
+      "size": 1507346,
+      "algo": "sha256",
+      "digest": "4ab7f533082c3a485efc98ded987aef74f57be7a9015dc0b35d44e28efd42467",
+      "actual_size": 1507346,
+      "actual_digest": "4ab7f533082c3a485efc98ded987aef74f57be7a9015dc0b35d44e28efd42467",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "qzchikyu.mra",
+      "size": 4259862,
+      "algo": "sha256",
+      "digest": "86a6019387a28bf6609091811e3f353d76bfd7f1cecf2d86db33ab10cb7ea044",
+      "actual_size": 4259862,
+      "actual_digest": "86a6019387a28bf6609091811e3f353d76bfd7f1cecf2d86db33ab10cb7ea044",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "qzquest.mra",
+      "size": 4259862,
+      "algo": "sha256",
+      "digest": "809d6fc7cb785de40b4ea46dbfe18e2ec6aab359b00551f87760618f67239242",
+      "actual_size": 4259862,
+      "actual_digest": "809d6fc7cb785de40b4ea46dbfe18e2ec6aab359b00551f87760618f67239242",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "solfigtr.mra",
+      "size": 4259862,
+      "algo": "sha256",
+      "digest": "11ed7877013c30da6db9542b79409b090f0f54ba7cd157f850db5aec65ec227e",
+      "actual_size": 4259862,
+      "actual_digest": "11ed7877013c30da6db9542b79409b090f0f54ba7cd157f850db5aec65ec227e",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "ssi.mra",
+      "size": 1769490,
+      "algo": "sha256",
+      "digest": "448102d21cd9086b92d419ee3ac099e832af343248dfb4324e741e20fb099dcb",
+      "actual_size": 1769490,
+      "actual_digest": "448102d21cd9086b92d419ee3ac099e832af343248dfb4324e741e20fb099dcb",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "thundfox.mra",
+      "size": 3735582,
+      "algo": "sha256",
+      "digest": "e712bb3b96a8cff5244a9b7eb1eae1ada78b70ebf7aa573382f5f87578eb54aa",
+      "actual_size": 3735582,
+      "actual_digest": "e712bb3b96a8cff5244a9b7eb1eae1ada78b70ebf7aa573382f5f87578eb54aa",
+      "returncode": 0,
+      "status": "PASS"
+    }
+  ]
+}
