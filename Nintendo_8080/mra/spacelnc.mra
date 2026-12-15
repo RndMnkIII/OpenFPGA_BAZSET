@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket recipe generated from the released ROM Builder manifest. No copyrighted ROM data. -->
+  <name>Space Launcher</name>
+  <setname>spacelnc</setname>
+  <rom index="0" zip="spacelnc.zip" md5="none">
+    <part>07 F0 00 00</part>
+    <part name="sl.f1" crc="6ad59e40" length="1024" />
+    <part name="sl.f2" crc="2de568e2" length="1024" />
+    <part name="sl.g1" crc="06d0ab36" length="1024" />
+    <part name="sl.g2" crc="73ac4fe6" length="1024" />
+    <part name="sl.h1" crc="7f42a94b" length="1024" />
+    <part name="sl.h2" crc="04b7a5f9" length="1024" />
+    <part name="sl.i1" crc="d30007a3" length="1024" />
+    <part name="sl.i2" crc="640ffd2f" length="1024" />
+    <part repeat="8192">00</part>
+    <part name="sl.snd" crc="8e1ff929" length="1024" />
+    <part repeat="1024">00</part>
+    <part name="sf.prm" crc="c5914ec1" length="32" />
+    <part repeat="992">00</part>
+    <part>73 70 EB 28</part>
+  </rom>
+</misterromdescription>

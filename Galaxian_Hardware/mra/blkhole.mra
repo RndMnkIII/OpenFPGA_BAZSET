@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Black Hole</name>
+  <setname>blkhole</setname>
+  <rom index="0" zip="blkhole.zip">
+    <part>47 58 48 57 01 00 0b 00 00 01 00 00 00 00 10 00 00 00 00 20 00 00 00 00 00 00 00 00 69 02 fe 2f a0 28 58 b7 c3 ac 94 67 00 00 00 00 00 00 00 00 00 01 10 60 5b 1f b1 72 00 00 00 00 00 00 00 00</part>
+    <part name="bh1" crc="64998819" length="2048" />
+    <part name="bh2" crc="26f26ce4" length="2048" />
+    <part name="bh3" crc="3418bc45" length="2048" />
+    <part name="bh4" crc="735ff481" length="2048" />
+    <part name="bh5" crc="3f657be9" length="2048" />
+    <part name="bh6" crc="a057ab35" length="2048" />
+    <part repeat="53248">00</part>
+    <part name="bh7" crc="975ba821" length="2048" />
+    <part name="bh8" crc="03d11020" length="2048" />
+    <part name="6l.bpr" crc="c3ac9467" length="32" />
+  </rom>
+</misterromdescription>

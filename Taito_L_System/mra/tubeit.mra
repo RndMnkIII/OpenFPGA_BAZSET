@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Tube-It</name>
+  <setname>tubeit</setname>
+  <manufacturer>Taito, 1988-1993</manufacturer>
+  <mameversion>0289</mameversion>
+  <rom index="0" zip="tubeit.zip|cachat.zip">
+    <part name="t-i_02.6" crc="54730669" />
+    <part repeat="0xE0000">00</part>
+    <interleave output="16">
+      <part name="t-i_04.9" crc="b4a6e31d" map="01" />
+      <part name="t-i_03.7" crc="e1c3fed0" map="10" />
+    </interleave>
+    <part repeat="0x100000">00</part>
+    <part repeat="0x80000">00</part>
+    <part repeat="0x20000">00</part>
+    <part repeat="0x80000">00</part>
+    <part repeat="0x800">00</part>
+    <part>03 00 40 FF 3F 00 FF FF 01 00 00 00 00 00 00 00 13 14 0F 10 11 12 05 06 01 02 03 04 08 09 0A 0B 0C 0D 00 00 00 00 00 00 FF FF FF FD FF 00 00 00</part>
+  </rom>
+</misterromdescription>

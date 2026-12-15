@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket recipe generated from the released ROM Builder manifest. No copyrighted ROM data. -->
+  <name>Mr. Do!</name>
+  <setname>mrdo</setname>
+  <rom index="0" zip="mrdo.zip" md5="none">
+    <part crc="03dcfba2" name="a4-01.bin" />
+    <part crc="0ecdd39c" name="c4-02.bin" />
+    <part crc="358f5dc2" name="e4-03.bin" />
+    <part crc="f4190cfc" name="f4-04.bin" />
+    <part crc="aa80c5b6" name="s8-09.bin" />
+    <part crc="d20ec85b" name="u8-10.bin" />
+    <part crc="dbdc9ffa" name="r8-08.bin" />
+    <part crc="4b9973db" name="n8-07.bin" />
+    <part crc="e1218cc5" name="h5-05.bin" />
+    <part crc="b1f68b04" name="k5-06.bin" />
+    <part crc="238a65d7" name="u02--2.bin" />
+    <part crc="ae263dc0" name="t02--3.bin" />
+    <part crc="16ee4ca2" name="f10--1.bin" />
+    <part crc="ff7fe284" name="j10--4.bin" />
+    <part crc="badf5876" name="j2-u001.bin" />
+  </rom>
+</misterromdescription>

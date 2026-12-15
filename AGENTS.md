@@ -122,3 +122,9 @@ The full Pocket Manager, its online game-file functionality, source, executable,
 ### Website core information synchronization
 
 After the public Pocket Manager catalogue is updated for a release, run `python tools/sync_website_core_info.py` from the repository root, followed by `python tools/sync_website_core_info.py --check` and the existing catalogue sorter and audit. The website must use the same release status, package version, build, orientation, qualification and selectable ROM-set count as the public compatibility dashboard and conversion catalogue. The generated core-info panels and ROM tables are refreshed without erasing the original artwork, game history, verified controls or technical notes. Preview packages remain explicitly experimental; never publish private builds or game ROMs.
+
+
+<!-- BAZSET_GOLDEN_RULE_67 -->
+## GOLDEN RULE 67 — Mandatory Pocket MRA generation and compatibility (owner directive 2026-12-15)
+
+Every released BAZSET Pocket core and supported game/revision must provide a standard offline `.mra` ROM-generation recipe wherever the exact Pocket ROM format is representable. Keep the native GUI ROM Builder EXE. Generate against the exact Pocket ROM contract; verify independent MRA conversion against lawful local builder output byte-for-byte, expected size, SHA-256, and exact Pocket asset path. Include the qualified `mra/` directory inside the ROM-free release ZIP and beside it in GitHub; provide a per-core/set README disclaimer and the existing builder workflow where conventional MRA cannot produce the exact final asset. Do not claim synthetic-only tests as real-ROM parity, or embed any game ROM data. Historical previews and development/permission-pending projects retain their qualifications and restrictions. Follow [the complete Pocket MRA standard](docs/MRA_STANDARD.md) and the existing Library validation, packaging and no-ROM-upload gates. No Quartus build is required for MRA-only changes.

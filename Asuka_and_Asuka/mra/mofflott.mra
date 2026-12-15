@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!--Pocket image recipe for BAZSET Asuka_and_Asuka; source: tools/rom_builder/manifest.json (1.0.3 (P011)); use with standalone MRA tool, not as a MiSTer launch descriptor.-->
+  <name>Maze of Flott (Japan)</name>
+  <setname>mofflott</setname>
+  <mameversion>0289</mameversion>
+  <manufacturer>Taito / Visco</manufacturer>
+  <year>1989</year>
+  <!--Required output: Assets/asuka/common/Maze of Flott.rom; length 2359296 bytes; SHA-256 0a8f1438c8aa12959652895e0052d6dfbdeeac60756134f60a87d4c7f7803a2f-->
+  <rom index="0" zip="mofflott.zip" md5="none">
+    <interleave output="16">
+      <part name="c17-09.bin" crc="05ee110f" map="01" />
+      <part name="c17-08.bin" crc="d0aacffd" map="10" />
+    </interleave>
+    <part repeat="0x40000">00</part>
+    <part name="c17-03.bin" crc="27047fc3" />
+    <part name="c17-07.bin" crc="cdb7bc2c" />
+    <part name="c17-01.bin" crc="e9466d42" />
+    <part name="c17-02.bin" crc="8860a8db" />
+    <interleave output="16">
+      <part name="c17-04.bin" crc="f4250410" map="01" />
+      <part name="c17-05.bin" crc="57ac4741" map="10" />
+    </interleave>
+    <part name="c17-06.bin" crc="5c332125" />
+  </rom>
+</misterromdescription>

@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>PuLiRuLa (World, dual PCB)</name>
+  <setname>pulirula</setname>
+  <rom index="0" zip="pulirula.zip" type="merged" md5="31aca23fef629860d5c24b0340ce318a">
+    <part>12 00</part>
+    <part>00 0c 00 00</part>
+    <interleave output="16">
+      <part crc="816d6cde" name="c98-12.rom" map="10" />
+      <part crc="59df5c77" name="c98-16.rom" map="01" />
+    </interleave>
+    <interleave output="16">
+      <part crc="64a71b45" name="c98-06.rom" map="10" />
+      <part crc="90195bc0" name="c98-07.rom" map="01" />
+    </interleave>
+    <part>01 10 00 00</part>
+    <part crc="0e1fe3b2" name="c98-04.rom" />
+    <part>02 20 00 00</part>
+    <part crc="4a2ad2b3" name="c98-02.rom" />
+    <part crc="589a678f" name="c98-03.rom" />
+    <part>06 08 00 00</part>
+    <part crc="9ddd9c39" name="c98-05.rom" />
+    <part>03 02 00 00</part>
+    <part crc="a858e17c" name="c98-14.rom" />
+    <part>04 10 00 00</part>
+    <part crc="197f66f5" name="c98-01.rom" />
+  </rom>
+</misterromdescription>

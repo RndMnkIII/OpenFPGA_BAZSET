@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Street Fighter III: New Generation (Asia 970204, NO CD, BIOS set 1)</name>
+  <setname>sfiiin</setname>
+  <remark>BAZSET Pocket CPS3 P066 historical experimental preview ROM contract only. Not a MiSTer launch entry; not a gameplay qualification.</remark>
+  <rom index="0" zip="sfiiin.zip|sfiii.zip" md5="none">
+    <part>00 00 01 00 11 00 31 00 51 00 59 00 59 00 00 00 b5 fe 05 3e fc 03 92 5a 01 11 00 00 00 00 00 00</part>
+    <part name="sfiii_asia_nocd.29f400.u2" crc="ca2b715f" length="0x80000" />
+    <interleave output="32">
+      <part name="sfiii-simm1.1" crc="57920546" length="0x200000" map="0001" />
+      <part name="sfiii-simm1.0" crc="cfc9e45a" length="0x200000" map="0010" />
+      <part name="sfiii-simm1.3" crc="ea4ca054" length="0x200000" map="0100" />
+      <part name="sfiii-simm1.2" crc="0d8f2680" length="0x200000" map="1000" />
+    </interleave>
+    <interleave output="16">
+      <part name="sfiii-simm3.0" crc="080b3bd3" length="0x200000" map="01" />
+      <part name="sfiii-simm3.1" crc="5c356f2f" length="0x200000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="sfiii-simm3.2" crc="f9c97a45" length="0x200000" map="01" />
+      <part name="sfiii-simm3.3" crc="09de3ead" length="0x200000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="sfiii-simm3.4" crc="7dd7e1f3" length="0x200000" map="01" />
+      <part name="sfiii-simm3.5" crc="47a03a3a" length="0x200000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="sfiii-simm3.6" crc="e9eb7a26" length="0x200000" map="01" />
+      <part name="sfiii-simm3.7" crc="7f44395c" length="0x200000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="sfiii-simm4.0" crc="9ac080fc" length="0x200000" map="01" />
+      <part name="sfiii-simm4.1" crc="6e2c4c94" length="0x200000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="sfiii-simm4.2" crc="8afc22d4" length="0x200000" map="01" />
+      <part name="sfiii-simm4.3" crc="9f3873b8" length="0x200000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="sfiii-simm4.4" crc="166b3c97" length="0x200000" map="01" />
+      <part name="sfiii-simm4.5" crc="e5ea2547" length="0x200000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="sfiii-simm4.6" crc="e85b9fdd" length="0x200000" map="01" />
+      <part name="sfiii-simm4.7" crc="362c01b7" length="0x200000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="sfiii-simm5.0" crc="9bc108b2" length="0x200000" map="01" />
+      <part name="sfiii-simm5.1" crc="c6f1c066" length="0x200000" map="10" />
+    </interleave>
+  </rom>
+</misterromdescription>

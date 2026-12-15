@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>War Of The Bugs Or Monsterous Manouvers In A Mushroom Maze</name>
+  <setname>warofbug</setname>
+  <rom index="0" zip="warofbug.zip">
+    <part>47 58 48 57 01 00 0c 00 00 01 00 00 00 00 10 00 00 00 00 20 00 00 00 00 00 00 00 00 3c 63 ce e7 32 19 47 2e 86 88 e6 4b 00 00 00 00 00 00 00 00 00 01 10 60 d3 23 7e ec 00 00 00 00 00 00 00 00</part>
+    <part name="warofbug.u" crc="b8dfb7e3" length="2048" />
+    <part name="warofbug.v" crc="fd8854e0" length="2048" />
+    <part name="warofbug.w" crc="4495aa14" length="2048" />
+    <part name="warofbug.y" crc="c14a541f" length="2048" />
+    <part name="warofbug.z" crc="c167fe55" length="2048" />
+    <part repeat="6144">00</part>
+    <part repeat="49152">00</part>
+    <part name="warofbug.1k" crc="8100fa85" length="2048" />
+    <part name="warofbug.1j" crc="d1220ae9" length="2048" />
+    <part name="warofbug.clr" crc="8688e64b" length="32" />
+  </rom>
+</misterromdescription>

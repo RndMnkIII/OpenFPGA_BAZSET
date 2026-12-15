@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Pisces</name>
+  <setname>pisces</setname>
+  <rom index="0" zip="pisces.zip">
+    <part>47 58 48 57 01 00 18 00 00 01 00 00 00 00 20 00 00 00 00 20 00 00 00 00 00 00 00 00 67 d1 58 6f 31 f9 df 98 57 a4 50 57 00 00 00 00 00 00 00 00 00 01 20 60 ed 93 3d a6 00 00 00 00 00 00 00 00</part>
+    <part name="p1.bin" crc="40c5b0e4" length="2048" />
+    <part name="p2.bin" crc="055f9762" length="2048" />
+    <part name="p3.bin" crc="3073dd04" length="2048" />
+    <part name="p4.bin" crc="44aaf525" length="2048" />
+    <part name="p5.bin" crc="fade512b" length="2048" />
+    <part name="p6.bin" crc="5ab2822f" length="2048" />
+    <part repeat="4096">00</part>
+    <part repeat="49152">00</part>
+    <part name="g09.bin" crc="9503a23a" length="2048" />
+    <part name="g11.bin" crc="0adfc3fe" length="2048" />
+    <part name="g10.bin" crc="3e61f849" length="2048" />
+    <part name="g12.bin" crc="7130e9eb" length="2048" />
+    <part name="colour.bin" crc="57a45057" length="32" />
+  </rom>
+</misterromdescription>

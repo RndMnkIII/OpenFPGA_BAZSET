@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Super Galaxians</name>
+  <setname>superg</setname>
+  <rom index="0" zip="superg.zip|galaxian.zip">
+    <part>47 58 48 57 01 00 00 00 00 01 00 00 00 00 10 00 00 00 00 20 00 00 00 00 00 00 00 00 d4 ed 64 50 c7 32 cc 5e c3 ac 94 67 00 00 00 00 00 00 00 00 00 01 10 60 89 03 90 c7 00 00 00 00 00 00 00 00</part>
+    <part name="7f.bin" crc="4335b1de" length="4096" />
+    <part name="superg.w" crc="ddeabdae" length="2048" />
+    <part name="superg.y" crc="9463f753" length="2048" />
+    <part name="superg.z" crc="e6312e35" length="2048" />
+    <part repeat="6144">ff</part>
+    <part repeat="49152">00</part>
+    <part name="galmidw.1j" crc="84decf98" length="2048" />
+    <part name="galmidw.1k" crc="c31ada9e" length="2048" />
+    <part name="6l.bpr" crc="c3ac9467" length="32" />
+  </rom>
+</misterromdescription>

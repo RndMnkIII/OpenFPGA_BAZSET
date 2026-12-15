@@ -24,6 +24,9 @@ P066 did not close timing. Only New Generation and Red Earth have been played in
 
 </div>
 
+
+**ROM generation:** [MRA recipes and compatibility notes](mra/README.md) (the existing ROM Builder remains available where applicable).
+
 ---
 
 ## At a glance

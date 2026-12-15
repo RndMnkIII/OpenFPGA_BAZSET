@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Fighting Hawk (World)</name>
+  <setname>fhawk</setname>
+  <manufacturer>Taito, 1988-1993</manufacturer>
+  <mameversion>0289</mameversion>
+  <rom index="0" zip="fhawk.zip">
+    <part name="b70-11.ic3" crc="7d9f7583" />
+    <part name="b70-03.ic2" crc="42d5a9b8" />
+    <part repeat="0x60000">FF</part>
+    <part name="b70-01.ic1" crc="fcdf67e2" />
+    <part name="b70-02.ic2" crc="35f7172e" />
+    <part repeat="0x80000">00</part>
+    <part name="b70-09.ic31" crc="85cccaa2" />
+    <part repeat="0x70000">00</part>
+    <part name="b70-08.ic12" crc="4d795f48" />
+    <part repeat="0x80000">00</part>
+    <part repeat="0x800">00</part>
+    <part>07 00 80 FF 7F 00 FF FF 0F 03 00 00 00 00 00 00 01 02 03 04 05 06 00 00 08 09 0A 0B 0C 0D 00 00 14 13 0F 10 00 00 11 12 FF FF FF FE FF 00 00 00</part>
+  </rom>
+</misterromdescription>

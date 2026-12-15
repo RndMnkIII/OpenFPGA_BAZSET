@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Kuri Kinton (World, prototype)</name>
+  <setname>kurikinta</setname>
+  <manufacturer>Taito, 1988-1993</manufacturer>
+  <mameversion>0289</mameversion>
+  <rom index="0" zip="kurikinta.zip|kurikint.zip">
+    <part name="kk_ic2.ic2" crc="908603f2" />
+    <part name="kk_ic6.ic6" crc="a4a957b1" />
+    <part repeat="0xC0000">00</part>
+    <interleave output="16">
+      <part name="kk_1-1l.rom" crc="df1d4fcd" map="01" />
+      <part name="kk_3-1h.rom" crc="71af848e" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="kk_2-2l.rom" crc="fca7f647" map="01" />
+      <part name="kk_4-2h.rom" crc="cebb5bac" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="kk_5-3l.rom" crc="d080fde1" map="01" />
+      <part name="kk_6-3h.rom" crc="322e3752" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="kk_7-4l.rom" crc="f5bf6829" map="01" />
+      <part name="kk_8-4h.rom" crc="117bde99" map="10" />
+    </interleave>
+    <part repeat="0x80000">00</part>
+    <part name="b42-07.ic22" crc="0f2719c0" />
+    <part repeat="0x70000">00</part>
+    <part repeat="0x20000">00</part>
+    <part repeat="0x80000">00</part>
+    <part repeat="0x800">00</part>
+    <part>05 00 80 FF 7F 00 FF FF 03 00 00 00 00 00 00 00 01 02 03 04 05 06 00 00 08 09 0A 0B 0C 0D 00 00 14 13 0F 10 00 00 11 12 FF FF F3 FC FF 00 00 00</part>
+  </rom>
+</misterromdescription>

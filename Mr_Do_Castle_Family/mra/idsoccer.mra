@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket recipe generated from the released ROM Builder manifest. No copyrighted ROM data. -->
+  <name>Indoor Soccer</name>
+  <setname>idsoccer</setname>
+  <rom index="0" zip="idsoccer.zip" md5="none">
+    <part>07 FF FF 00</part>
+    <part name="id01" crc="f1c3bf09" />
+    <part name="id02" crc="184e6af0" />
+    <part repeat="8192">00</part>
+    <part name="id03" crc="22524661" />
+    <part name="id04" crc="e8cd95fd" />
+    <part repeat="24576">00</part>
+    <part name="id10" crc="6c8b2037" />
+    <part name="id_8p" crc="2747ca77" />
+    <part name="id05" crc="a57c7a11" />
+    <part name="id06" crc="b42a6f4a" />
+    <part name="id07" crc="fa2b1c77" />
+    <part name="id08" crc="5e97eab9" />
+    <part name="id09" crc="a2a69223" />
+    <part name="is1" crc="9eb76196" />
+    <part repeat="16384">00</part>
+    <part name="is3" crc="27bebba3" />
+    <part name="is4" crc="dd5ffaa2" />
+    <part name="id_3d.clr" crc="a433ff62" />
+    <part>CD 73 EA 51</part>
+  </rom>
+</misterromdescription>

@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Crayon Shinchan Orato Asobo (Japan)</name>
+  <setname>qcrayon2</setname>
+  <rom index="0" zip="qcrayon2.zip" type="merged" md5="47ff12eb1261c4c57fe36e130f3bfbae">
+    <part>1a 00</part>
+    <part>00 08 00 00</part>
+    <interleave output="16">
+      <part crc="0f445a38" name="d63-12" map="10" />
+      <part crc="74455752" name="d63-13" map="01" />
+    </interleave>
+    <part>08 08 00 00</part>
+    <part crc="872e38b4" name="d63-01" />
+    <part>01 10 00 00</part>
+    <part crc="d24843af" name="d63-03" />
+    <part>02 20 00 00</part>
+    <part crc="58b1e4a8" name="d63-06" />
+    <part>03 01 00 00</part>
+    <part crc="2c7ac9e5" name="d63-11" />
+    <part>04 10 00 00</part>
+    <part crc="162ae165" name="d63-02" />
+  </rom>
+</misterromdescription>

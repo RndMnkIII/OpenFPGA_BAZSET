@@ -54,6 +54,10 @@ A fresh install includes the menu picture when you copy the full `Platforms` fol
 
 Pocket reads the grayscale `.bin` file. The colour banners and PNG previews are for browsing. You can leave your installed cores, game files and saves in place.
 
+## Alternative: offline MRA conversion
+
+For releases with a `mra/` folder, an independent standalone MRA converter can assemble your own ROM archives without using the Windows GUI. Start at the [MRA coverage and compatibility index](MRA_COVERAGE.md), then follow the core-specific instructions for exact input ZIPs, output filename, asset path and checksum. Some custom Pocket ROM formats require the existing BAZSET builder; each exception is explained in the core's MRA README. Synthetic-tested recipes are review candidates until real local ROM parity is recorded. The normal GUI installation method below remains supported.
+
 ## 2️⃣ Run the BAZSET ROM Builder
 
 Find the included ROM Builder executable in the extracted package and double-click it.

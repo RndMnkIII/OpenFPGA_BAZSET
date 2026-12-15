@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!--Pocket image recipe for BAZSET Asuka_and_Asuka; source: tools/rom_builder/manifest.json (1.0.3 (P011)); use with standalone MRA tool, not as a MiSTer launch descriptor.-->
+  <name>Earth Joker</name>
+  <setname>earthjkr</setname>
+  <mameversion>0289</mameversion>
+  <manufacturer>Taito / Visco</manufacturer>
+  <year>1993</year>
+  <!--Required output: Assets/asuka/common/Earth Joker.rom; length 2359296 bytes; SHA-256 a7a4778c45c9e0f23446fb4f1c23ca5adbb41ffe97efbb1e2973afffbf45bae4-->
+  <rom index="0" zip="earthjkr.zip" md5="none">
+    <interleave output="16">
+      <part map="01" crc="bdd86fc2" name="ej_3b.ic23" />
+      <part map="10" crc="9c8050c6" name="ej_3a.ic8" />
+    </interleave>
+    <part repeat="0x40000">00</part>
+    <part crc="49d1f77f" name="ej_30e.ic30" />
+    <part crc="42ba2566" name="ej_2.ic27" />
+    <part crc="ac675297" name="ej_chr.ic3" />
+    <part crc="5f21ac47" name="ej_obj.ic6" />
+    <interleave output="16">
+      <part map="01" crc="b612086f" name="ej_0.ic4" />
+      <part map="10" crc="cb4891db" name="ej_1.ic5" />
+    </interleave>
+    <part repeat="0x10000">ff</part>
+  </rom>
+</misterromdescription>

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Gun &amp; Frontier (World)</name>
+  <setname>gunfront</setname>
+  <rom index="0" zip="gunfront.zip" type="merged" md5="920dc1d5501800ff55e9066f8202b46d">
+    <part>09 00</part>
+    <part>00 0c 00 00</part>
+    <interleave output="16">
+      <part crc="10a544a2" name="c71-09.ic42" map="10" />
+      <part crc="c17dc0a0" name="c71-08.ic41" map="01" />
+    </interleave>
+    <interleave output="16">
+      <part crc="f39c0a06" name="c71-10.ic40" map="10" />
+      <part crc="312da036" name="c71-14.ic39" map="01" />
+    </interleave>
+    <interleave output="16">
+      <part crc="1bbcc2d4" name="c71-16.ic38" map="10" />
+      <part crc="df3e00bb" name="c71-15.ic37" map="01" />
+    </interleave>
+    <part>01 10 00 00</part>
+    <part crc="2a600c92" name="c71-02.ic59" />
+    <part>02 10 00 00</part>
+    <part crc="9133c605" name="c71-03.ic19" />
+    <part>03 01 00 00</part>
+    <part crc="0038c7f8" name="c71-12.ic49" />
+    <part>04 10 00 00</part>
+    <part crc="0e73105a" name="c71-01.ic29" />
+  </rom>
+</misterromdescription>

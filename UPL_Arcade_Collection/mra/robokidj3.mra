@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Atomic Robo-Kid (Japan)</name>
+  <setname>robokidj3</setname>
+  <manufacturer>UPL</manufacturer>
+  <rom index="0" zip="robokidj3.zip|robokid.zip">
+    <part name="robokid1.18j" crc="77a9332a" offset="0" length="32768" />
+    <part repeat="32768">00</part>
+    <part name="robokid1.18j" crc="77a9332a" offset="0" length="65536" />
+    <part name="robokid2.18k" crc="715ecee4" offset="0" length="65536" />
+    <part name="robokid3.15k" crc="ce12fa86" offset="0" length="65536" />
+    <part name="robokid4.12k" crc="97e86600" offset="0" length="65536" />
+    <part name="robokid.k7" crc="f490a2e9" offset="0" length="65536" />
+    <part name="robokid.19c" crc="02220421" offset="0" length="65536" />
+    <part name="robokid.20c" crc="02d59bc2" offset="0" length="65536" />
+    <part name="robokid.17d" crc="2fa29b99" offset="0" length="65536" />
+    <part name="robokid.18d" crc="ae15ce02" offset="0" length="65536" />
+    <part name="robokid.19d" crc="784b089e" offset="0" length="65536" />
+    <part name="robokid.20d" crc="b0b395ed" offset="0" length="65536" />
+    <part name="robokid.19f" crc="0f9071c6" offset="0" length="65536" />
+    <part repeat="65536">00</part>
+    <part name="robokid.12c" crc="0ab45f94" offset="0" length="65536" />
+    <part name="robokid.14c" crc="029bbd4a" offset="0" length="65536" />
+    <part name="robokid.15c" crc="7de67ebb" offset="0" length="65536" />
+    <part name="robokid.16c" crc="53c0e582" offset="0" length="65536" />
+    <part name="robokid.17c" crc="0cae5a1e" offset="0" length="65536" />
+    <part name="robokid.18c" crc="56ac7c8a" offset="0" length="65536" />
+    <part name="robokid.15d" crc="cd632a4d" offset="0" length="65536" />
+    <part name="robokid.16d" crc="18d92b2b" offset="0" length="65536" />
+    <part name="robokid.12a" crc="e64d1c10" offset="0" length="65536" />
+    <part name="robokid.14a" crc="8f9371e4" offset="0" length="65536" />
+    <part name="robokid.15a" crc="469204e7" offset="0" length="65536" />
+    <part name="robokid.16a" crc="4e340815" offset="0" length="65536" />
+    <part name="robokid.17a" crc="f0863106" offset="0" length="65536" />
+    <part name="robokid.18a" crc="fdff7441" offset="0" length="65536" />
+    <part repeat="131072">00</part>
+    <part name="robokid.b9" crc="fac59c3f" offset="0" length="32768" />
+    <part name="robokid.15f" crc="ba61f5ab" offset="0" length="65536" />
+    <part name="robokid.16f" crc="d9b399ce" offset="0" length="65536" />
+    <part name="robokid.17f" crc="afe432b9" offset="0" length="65536" />
+    <part name="robokid.18f" crc="a0aa2a84" offset="0" length="65536" />
+    <part>55 50 4c 02</part>
+  </rom>
+</misterromdescription>

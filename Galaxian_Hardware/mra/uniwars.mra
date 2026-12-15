@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>UniWar S</name>
+  <setname>uniwars</setname>
+  <rom index="0" zip="uniwars.zip">
+    <part>47 58 48 57 01 00 19 00 00 01 00 00 00 00 20 00 00 00 00 20 00 00 00 00 00 00 00 00 c1 62 c3 63 62 ff 5a fa 25 c7 95 18 00 00 00 00 00 00 00 00 00 01 20 60 63 d6 75 ba 00 00 00 00 00 00 00 00</part>
+    <part name="f07_1a.bin" crc="d975af10" length="2048" />
+    <part name="h07_2a.bin" crc="b2ed14c3" length="2048" />
+    <part name="k07_3a.bin" crc="945f4160" length="2048" />
+    <part name="m07_4a.bin" crc="ddc80bc5" length="2048" />
+    <part name="d08p_5a.bin" crc="62354351" length="2048" />
+    <part name="gg6" crc="270a3f4d" length="2048" />
+    <part name="m08p_7a.bin" crc="c9245346" length="2048" />
+    <part name="n08p_8a.bin" crc="797d45c7" length="2048" />
+    <part repeat="49152">00</part>
+    <part name="egg10" crc="012941e0" length="2048" />
+    <part name="h01_2.bin" crc="c26132af" length="2048" />
+    <part name="egg9" crc="fc8b58fd" length="2048" />
+    <part name="k01_2.bin" crc="dcc2b33b" length="2048" />
+    <part name="uniwars.clr" crc="25c79518" length="32" />
+  </rom>
+</misterromdescription>

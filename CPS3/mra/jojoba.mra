@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>JoJo's Bizarre Adventure (Europe 991015, NO CD)</name>
+  <setname>jojoba</setname>
+  <remark>BAZSET Pocket CPS3 P066 historical experimental preview ROM contract only. Not a MiSTer launch entry; not a gameplay qualification.</remark>
+  <rom index="0" zip="jojoba.zip" md5="none">
+    <part>00 00 01 00 21 00 41 00 61 00 81 00 81 00 00 00 23 32 3e e3 03 02 19 72 01 97 00 00 00 00 00 00</part>
+    <part name="jojoba_euro_nocd.29f400.u2" crc="1ee2d679" length="0x80000" />
+    <interleave output="32">
+      <part name="jojoba-simm1.1" crc="dab4bdc7" length="0x200000" map="0001" />
+      <part name="jojoba-simm1.0" crc="b3cc516d" length="0x200000" map="0010" />
+      <part name="jojoba-simm1.3" crc="731229ee" length="0x200000" map="0100" />
+      <part name="jojoba-simm1.2" crc="a6a4bf48" length="0x200000" map="1000" />
+    </interleave>
+    <interleave output="32">
+      <part name="jojoba-simm2.1" crc="01dd3a01" length="0x200000" map="0001" />
+      <part name="jojoba-simm2.0" crc="535f2eba" length="0x200000" map="0010" />
+      <part name="jojoba-simm2.3" crc="acdc9aca" length="0x200000" map="0100" />
+      <part name="jojoba-simm2.2" crc="61432672" length="0x200000" map="1000" />
+    </interleave>
+    <interleave output="16">
+      <part name="jojoba-simm3.0" crc="4d16e111" length="0x200000" map="01" />
+      <part name="jojoba-simm3.1" crc="9b3406d3" length="0x200000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="jojoba-simm3.2" crc="f2414997" length="0x200000" map="01" />
+      <part name="jojoba-simm3.3" crc="954b9c7d" length="0x200000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="jojoba-simm3.4" crc="625adc1d" length="0x200000" map="01" />
+      <part name="jojoba-simm3.5" crc="20a70bb4" length="0x200000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="jojoba-simm3.6" crc="a10ec5af" length="0x200000" map="01" />
+      <part name="jojoba-simm3.7" crc="0bd0de7a" length="0x200000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="jojoba-simm4.0" crc="6ea14adc" length="0x200000" map="01" />
+      <part name="jojoba-simm4.1" crc="8f4c42fb" length="0x200000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="jojoba-simm4.2" crc="ef0586d1" length="0x200000" map="01" />
+      <part name="jojoba-simm4.3" crc="93ccc470" length="0x200000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="jojoba-simm4.4" crc="3d9ec7d2" length="0x200000" map="01" />
+      <part name="jojoba-simm4.5" crc="03e66850" length="0x200000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="jojoba-simm4.6" crc="01606ac3" length="0x200000" map="01" />
+      <part name="jojoba-simm4.7" crc="36392b87" length="0x200000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="jojoba-simm5.0" crc="2ef8c60c" length="0x200000" map="01" />
+      <part name="jojoba-simm5.1" crc="cf7d7ca6" length="0x200000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="jojoba-simm5.2" crc="b7815bfa" length="0x200000" map="01" />
+      <part name="jojoba-simm5.3" crc="9bfec049" length="0x200000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="jojoba-simm5.4" crc="d167536b" length="0x200000" map="01" />
+      <part name="jojoba-simm5.5" crc="55e7a042" length="0x200000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="jojoba-simm5.6" crc="4fb32906" length="0x200000" map="01" />
+      <part name="jojoba-simm5.7" crc="8c8be520" length="0x200000" map="10" />
+    </interleave>
+  </rom>
+</misterromdescription>

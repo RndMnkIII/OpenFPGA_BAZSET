@@ -43,3 +43,6 @@ No released ZIP, public ROM Builder or installation instructions are provided un
 [Watch BAZSET Sundays on Patreon](https://www.patreon.com/collection/2550315?view=expanded) · My FPGA video roundup
 
 [Patreon](https://www.patreon.com/c/bazset) · [X](https://x.com/bazset_) · [Slop Goblins Discord](https://discord.gg/epjZXhukK)
+
+
+**ROM generation:** [MRA recipes and compatibility notes](mra/README.md) (the existing ROM Builder remains available where applicable).

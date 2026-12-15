@@ -14,7 +14,7 @@ Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee f
 
 [![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK) [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
 
-[Join the community](#-join-the-community) · [ROM Builder tutorial](docs/ROM_BUILDER_GUIDE.md) · [Compatibility](docs/COMPATIBILITY.md) · [Developer information](#-developer-information)
+[Join the community](#-join-the-community) · [ROM Builder tutorial](docs/ROM_BUILDER_GUIDE.md) · [MRA recipes](docs/MRA_COVERAGE.md) · [Compatibility](docs/COMPATIBILITY.md) · [Developer information](#-developer-information)
 
 </div>
 

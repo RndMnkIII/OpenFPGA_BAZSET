@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket recipe generated from the released ROM Builder manifest. No copyrighted ROM data. -->
+  <name>HeliFire</name>
+  <setname>helifire</setname>
+  <rom index="0" zip="helifire.zip" md5="none">
+    <part>0A 00 80 00</part>
+    <part name="tub_f1_b" crc="032f89ca" length="1024" />
+    <part name="tub_f2_b" crc="2774e70f" length="1024" />
+    <part name="tub_g1_b" crc="b5ad6e8a" length="1024" />
+    <part name="tub_g2_b" crc="5e015bf4" length="1024" />
+    <part name="tub_h1_b" crc="23bb4e5a" length="1024" />
+    <part name="tub_h2_b" crc="358227c6" length="1024" />
+    <part name="tub_i1_b" crc="0c679f44" length="1024" />
+    <part name="tub_i2_b" crc="d8b7a398" length="1024" />
+    <part name="tub_j1_b" crc="98ef24db" length="1024" />
+    <part name="tub_j2_b" crc="5e2b5877" length="1024" />
+    <part repeat="6144">00</part>
+    <part name="tub-e_ic5-a" crc="9d77a31f" length="1024" />
+    <part repeat="1024">00</part>
+    <part repeat="1024">00</part>
+    <part>40 8A 86 CD</part>
+  </rom>
+</misterromdescription>

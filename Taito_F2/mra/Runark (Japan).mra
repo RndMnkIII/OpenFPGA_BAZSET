@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Runark (Japan)</name>
+  <setname>runark</setname>
+  <rom index="0" zip="runark.zip|growl.zip" type="merged" md5="e9114ec6019c956c426c475aa0111c95">
+    <part>0a 00</part>
+    <part>00 10 00 00</part>
+    <interleave output="16">
+      <part crc="ca81a20b" name="growla/c74-10.ic59" map="10" />
+      <part crc="aa35dd9e" name="growla/c74-08.ic61" map="01" />
+    </interleave>
+    <interleave output="16">
+      <part crc="ee3bd6d5" name="c74-11.ic58" map="10" />
+      <part crc="58cc2feb" name="runark/c74-09.ic14" map="01" />
+    </interleave>
+    <part>01 10 00 00</part>
+    <part crc="3434ce80" name="c74-01.ic34" />
+    <part>02 20 00 00</part>
+    <part crc="1a0d8951" name="c74-03.ic12" />
+    <part crc="15a21506" name="c74-02.ic11" />
+    <part>03 01 00 00</part>
+    <part crc="bb6ed668" name="c74-12.ic62" />
+    <part>04 10 00 00</part>
+    <part crc="2d97edf2" name="c74-04.ic28" />
+    <part>05 08 00 00</part>
+    <part crc="e29c0828" name="c74-05.ic29" />
+  </rom>
+</misterromdescription>

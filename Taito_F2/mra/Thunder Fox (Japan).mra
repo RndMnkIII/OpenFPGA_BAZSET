@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Thunder Fox (Japan)</name>
+  <setname>thundfoxj</setname>
+  <rom index="0" zip="thundfoxj.zip|thundfox.zip" type="merged" md5="9590bb81f9bfede34aa71e4e52e512f5">
+    <part>03 00</part>
+    <part>00 08 00 00</part>
+    <interleave output="16">
+      <part crc="acb07013" name="c28-13-1.51" map="10" />
+      <part crc="f04db477" name="thundfoxj/c28-12-1.40" map="01" />
+    </interleave>
+    <interleave output="16">
+      <part crc="38e038f1" name="c28-08.50" map="10" />
+      <part crc="24419abb" name="c28-07.39" map="01" />
+    </interleave>
+    <part>02 10 00 00</part>
+    <interleave output="16">
+      <part crc="51bdc7af" name="c28-03.29" map="01" />
+      <part crc="ba7ed535" name="c28-04.28" map="10" />
+    </interleave>
+    <part>01 08 00 00</part>
+    <part crc="6230a09d" name="c28-02.61" />
+    <part>07 08 00 00</part>
+    <part crc="44552b25" name="c28-01.63" />
+    <part>03 01 00 00</part>
+    <part crc="45ef3616" name="c28-14.3" />
+    <part>04 08 00 00</part>
+    <part crc="db6983db" name="c28-06.41" />
+    <part>05 08 00 00</part>
+    <part crc="d3b238fa" name="c28-05.42" />
+  </rom>
+</misterromdescription>
