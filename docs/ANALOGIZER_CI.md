@@ -21,7 +21,7 @@ Actions -> **Analogizer build** -> *Run workflow*:
 | `seeds` | a seed sweep: comma separated Quartus fitter seeds, one job per core and seed |
 | `publish` | also create a separate dated pre-release (the rolling `analogizer-latest` one is already updated by every push to `analogizer`, see below) |
 
-Pushing the branches `baseline` or `sweep` does the same as those two inputs without needing the *Run workflow* button (`sweep` reads `.github/analogizer/sweep.env`, with `INPUT_CORES` and `SWEEP_SEEDS`). A push to `analogizer` builds only the enabled cores whose folder changed, or all of them when
+Pushing the branches `baseline` or `sweep` does the same as those two inputs without needing the *Run workflow* button (`sweep` reads `.github/analogizer/sweep.env`, with `INPUT_CORES` and `SWEEP_SEEDS`; `baseline` reads `.github/analogizer/baseline.env`, with `INPUT_CORES`). A push to `analogizer` builds only the enabled cores whose folder changed, or all of them when
 `common/analogizer/`, `tools/analogizer_ci/`, `.github/analogizer/` or the workflow itself changed (docs and ZIP-only pushes are ignored).
 
 ## Release (automatic)
@@ -63,12 +63,45 @@ the ZIP.
 ## Per-core settings
 
 `cores.json` entry: `project_dir` (folder of the `.qpf`), `revision`, `base_zip`, `metadata_dir`
-(only for the comparison), optional `diag_tcl`, `watch` (push selection), `fit_seed` (Quartus fitter
+(only for the comparison; hand-made cores), `integration` (generated cores, see above), optional `diag_tcl`, `watch` (push selection), `fit_seed` (Quartus fitter
 seed; valid only for the exact source it was found with), `enabled: false` plus a `note` (left out
 of `all` and push builds; naming the id still builds it). Global:
 `config_slot_id` 10 and `config_address` `0xF7000000`. Gals Panic II already uses `0xF7000000`
 for slot 103, so a core like that needs its own address; the packager stops on any slot or address
 collision instead of guessing.
+
+## Generated integration (no rework when the author commits)
+
+Five cores carry a hand-made integration in git (Blood Warrior, B.Rap Boys, Chack'n Pop, Toki, Pack 'n
+Bang Bang). Every other core gets the layer **at build time**: `tools/analogizer_ci/apply_analogizer.py`
+rewrites a checkout of the author's current sources right before Quartus, and nothing generated is
+committed. When the author commits, the next build starts again from his files, so there is nothing
+to merge or redo, unless he changes the exact lines the generator anchors on.
+
+What the generator does, the same for every core:
+
+- `core_top.v`: removes the standard cartridge-port block, adds the bridge read-back window, routes the data-slot
+  requests, the two pad words and `video_rgb` through `bazset_analogizer`, and instantiates it
+  (`MASTER_CLK_FREQ`, `LINE_LENGTH`, the NTSC/PAL phase increments and the colorburst window are computed from the
+  two numbers in the manifest).
+- the glue module (and the adapter below it, if the raster lives there): adds the `ana_*` output ports and
+  the assigns that export the core's own native raster.
+- the `.qsf`: adds `common/analogizer/analogizer.qip`.
+- optional `links`: symlinks the author's build layout needs (Sega System E refers to `rtl/mboot.mif`, which resolves only
+  from another folder).
+
+The only per-core knowledge is the `integration` entry in `cores.json`: the module names, `master_clk`
+(Hz of the clock that carries the raster), `line_length` (widest visible line) and the "tap", i.e. the names
+of the core's pixel enable, syncs, blanks and RGB. Syncs are used as the board makes them; the layer detects their polarity.
+
+Every edit is anchored on a pattern. If an upstream change breaks one, the step fails with the pattern that no
+longer matches, so a core is never silently built wrong. The diff that was applied is in the job log and in the
+`generated-integration.diff` artifact, and each `.build.json` says whether its integration was generated.
+The generator reproduces the hand-made Chack'n Pop integration from the author's untouched files (same lines, only
+ordering and number formatting differ).
+
+Limits: the sync timing is the board's own, provisional until checked on a monitor; and a core that was already close to the
+size of the device can fail to fit once the layer is added (see the results below).
 
 ## Results so far
 
