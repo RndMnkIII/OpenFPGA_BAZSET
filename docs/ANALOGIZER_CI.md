@@ -105,10 +105,16 @@ size of the device can fail to fit once the layer is added (see the results belo
 
 ## Results so far
 
-First runs on 2026-12-15, Quartus Prime Lite 17.0.2 Build 602 (the version the cores' `.qsf` name). The
-table is in [Analogizer.md](../Analogizer.md#quartus-results); in short, Chack'n Pop, Toki and
-Pack 'n Bang Bang meet timing, Blood Warrior meets it with fitter seed 2, and B.Rap Boys does not fit
-with the Analogizer layer. The runs also found a real clock-domain crossing in the shared layer, now fixed.
+Runs on 2026-12-15, Quartus Prime Lite 17.0.2 Build 602 (the version the cores' `.qsf` name). The
+full table is in [Analogizer.md](../Analogizer.md#quartus-results). In short:
+
+- **Meet timing, ZIP packaged and validated:** Chack'n Pop, Toki, Pack 'n Bang Bang, Blood Warrior (seed 2),
+  Irem M62, Sega System E, Mysterious Stones, Nintendo 8080, Sunsoft (seed 2), Gorf, Wizard of Wor.
+- **Do not fit with the layer (disabled, build by id):** B.Rap Boys, Taito L System, UPL Arcade Collection,
+  Mr. Do! Castle Family. The layer costs about 1,900 ALMs and a few M10K blocks.
+- **Miss timing without the layer too (disabled):** Krull (setup -6.29 ns in the original, -4.86 ns with the layer).
+
+The runs also found a real clock-domain crossing in the shared layer, now fixed.
 
 ## Limits
 

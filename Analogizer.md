@@ -22,7 +22,7 @@
 
 This branch adds [Analogizer](https://github.com/RndMnkIII/Analogizer/wiki) support to five BAZSET cores. The game logic of every core is untouched: the changes are top-level wiring, Analogizer-only video taps that only observe existing signals, build-file entries and Pocket metadata. Every modified source file carries a dated modification notice, and every change is listed in [Changes made to each core](#changes-made-to-each-core).
 
-**Built in GitHub Actions, not tested on hardware.** On 2026-12-15 the cores were compiled for the first time with Quartus Prime Lite 17.0.2 in GitHub Actions (see [Quartus results](#quartus-results) and [docs/ANALOGIZER_CI.md](docs/ANALOGIZER_CI.md)): Chack'n Pop, Toki, Pack 'n Bang Bang and Blood Warrior (with a recorded fitter seed) meet timing; B.Rap Boys does not fit with the Analogizer layer. No core has been tested on hardware for this change. The release ZIPs and bitstreams in the repository are still the pre-Analogizer builds, and the release versions, qualifications and `RELEASE_VALIDATION.json` records still describe those builds. Do not treat any Analogizer build as a qualified release until it has its own Quartus timing check, hardware test and validated ZIP (see [Adding or changing core code](#adding-or-changing-core-code)).
+**Built in GitHub Actions, not tested on hardware.** On 2026-12-15 the cores were compiled for the first time with Quartus Prime Lite 17.0.2 in GitHub Actions (see [Quartus results](#quartus-results) and [docs/ANALOGIZER_CI.md](docs/ANALOGIZER_CI.md)): Chack'n Pop, Toki, Pack 'n Bang Bang and Blood Warrior (with a recorded fitter seed) meet timing, and so do seven more cores whose support is generated at build time (Irem M62, Sega System E, Mysterious Stones, Nintendo 8080, Sunsoft with a recorded seed, Gorf, Wizard of Wor); B.Rap Boys, Taito L, UPL and Mr. Do! Castle Family do not fit with the Analogizer layer, and Krull misses timing already without it. No core has been tested on hardware for this change. The release ZIPs and bitstreams in the repository are still the pre-Analogizer builds, and the release versions, qualifications and `RELEASE_VALIDATION.json` records still describe those builds. Do not treat any Analogizer build as a qualified release until it has its own Quartus timing check, hardware test and validated ZIP (see [Adding or changing core code](#adding-or-changing-core-code)).
 
 ## Where to learn more
 
@@ -272,6 +272,24 @@ A RAM input register as first stage is also not a proper synchroniser, so this w
 | Pack 'n Bang Bang | meets timing | meets timing |
 | Blood Warrior | misses by 0.39 ns on the SDRAM data inputs (`dram_dq` to the PHY) with the project's seed; **fitter seed 2 meets timing** (worst setup +0.234 ns; seed 6 +0.157 ns; seeds 1, 3, 4 and 5 miss) | meets timing, but by only +0.107 ns |
 | B.Rap Boys | **does not fit**: the fitter needs 2164 LABs and the device has 1848 | fits, but misses timing by 0.25 ns |
+
+**The other cores, generated at build time** (same tool version, 2026-12-15). These cores carry no Analogizer code in git: [`tools/analogizer_ci/apply_analogizer.py`](tools/analogizer_ci/apply_analogizer.py) adds the layer to the author's current sources inside the job (see [docs/ANALOGIZER_CI.md](docs/ANALOGIZER_CI.md#generated-integration-no-rework-when-the-author-commits)).
+
+| Core | With Analogizer | Notes |
+|---|---|---|
+| Irem M62 | meets timing (setup +2.11 ns, hold +0.08 ns) | |
+| Sega System E | meets timing (+1.93 / +0.12 ns) | needs a link for `rtl/mboot.mif` |
+| Mysterious Stones | meets timing (+5.54 / +0.11 ns) | |
+| Nintendo 8080 | meets timing (+2.16 / +0.07 ns) | |
+| Sunsoft Arcade Collection | meets timing with fitter seed 2 (+5.36 / +0.12 ns) | the project's seed misses hold by 0.04 ns on a path inside the core |
+| Gorf | meets timing (+5.01 / +0.11 ns) | |
+| Wizard of Wor | meets timing (+3.78 / +0.12 ns) | |
+| Taito L System | **does not fit** (more than the 308 M10K blocks) | the original also misses timing by 0.65 ns in this flow |
+| UPL Arcade Collection | **does not fit** (2042 LABs needed, 1848 available) | the original fits with 85 % of the ALMs |
+| Mr. Do! Castle Family | **does not fit** (more than the 308 M10K blocks) | |
+| Krull | misses timing by 4.86 ns | the original misses by 6.29 ns, so it is not caused by the layer |
+
+The layer costs about 1,900 ALMs and a few M10K blocks (measured on Sunsoft: 4,315 to 6,192 ALMs). A core that is already close to the size of the device will not fit. Disabled cores can still be built by naming their id in *Run workflow*.
 
 Each job that met timing also assembled the compressed RBF, packaged it on top of the published ZIP and passed `openfpga-validator@0.7.0`. The bitstreams are untested on hardware. B.Rap Boys needs a decision on what the Analogizer layer may give up there (the scandoubler, HQ2x and Y/C paths are always present in the layer) or on the core's own size; it is switched off in `.github/analogizer/cores.json` until then and builds only when named. A fitter seed is valid only for the exact source it was found with.
 

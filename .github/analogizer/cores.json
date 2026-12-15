@@ -329,6 +329,8 @@
     {
       "id": "krull",
       "name": "Krull",
+      "enabled": false,
+      "note": "The original core already fails timing in this flow (Quartus 17.0.2: setup -6.29 ns without the layer, -4.86 ns with it; failing path krull_rom_ingress|lane -> i8088 BIU between two game_pll outputs). Not a layer problem. Build it by naming the id with allow_timing_fail; the result is never published.",
       "project_dir": "Krull/source_snapshot/apf_project",
       "revision": "ap_core",
       "base_zip": "Krull/Krull_Pocket.zip",
