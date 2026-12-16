@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": "7207b3bdbcfb229c45ea7985888cbe88b9aa63ea",
+  "revision": "70fa18ac92f50af07ca67bc957bc395d6d38b244",
   "cores": [
     {
       "id": "asuka_and_asuka",
@@ -6071,6 +6071,656 @@
       "first_release_at": "2026-12-12T16:35:12+00:00"
     },
     {
+      "id": "seta_68k",
+      "title": "Seta 68K Arcade Collection",
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/70fa18ac92f50af07ca67bc957bc395d6d38b244/Seta_68K/Seta_68K_Arcade_Collection_Pocket.zip",
+      "package_sha256": "2308f19cc27eb1881aa3b989d4374d8ffe105b084b52158ce7db10a528481539",
+      "package_size": 858992,
+      "core_ids": [
+        "bazset.Seta68K"
+      ],
+      "platform_ids": [
+        "seta68k"
+      ],
+      "files": [
+        {
+          "path": "Assets/seta68k/bazset.Seta68K/Athena no Hatena.json",
+          "sha256": "4d6f5e2a8c5313e1eac15a370b43efee2b72b5a9e6f5529a55775d6bbf95c9f8",
+          "size": 276
+        },
+        {
+          "path": "Assets/seta68k/bazset.Seta68K/Blandia.json",
+          "sha256": "69a61bce9bbfd870d4b3b7ee3bf2efd56951d87a7a63609859fa8a4fd04a1e8f",
+          "size": 276
+        },
+        {
+          "path": "Assets/seta68k/bazset.Seta68K/Block Carnival - Thunder & Lightning 2.json",
+          "sha256": "21446ca4b84dd124c373a0af7e1e32515e54d553fd94eff3511ee27e0a6a79e7",
+          "size": 277
+        },
+        {
+          "path": "Assets/seta68k/bazset.Seta68K/Daioh.json",
+          "sha256": "4fdf76edc3b8307b9bc25eba50ef267f12c86fa92395cff4978bcd1f0c65af55",
+          "size": 274
+        },
+        {
+          "path": "Assets/seta68k/bazset.Seta68K/Dragon Unit - Castle of Dragon.json",
+          "sha256": "7107f99099124fe5520c422d077725470b49058dd9ea0e17f63f2ec4f2eedf24",
+          "size": 277
+        },
+        {
+          "path": "Assets/seta68k/bazset.Seta68K/Eight Forces.json",
+          "sha256": "208ef103d2d820900c8b8018b8acbfe7e3f71da477e208b3efa27d7a6a4afac7",
+          "size": 277
+        },
+        {
+          "path": "Assets/seta68k/bazset.Seta68K/Extreme Downhill (v1.5).json",
+          "sha256": "73ae01b7e0719ce565db16c23d86e0bb16c518c2fde2bb30d1a72db075650547",
+          "size": 277
+        },
+        {
+          "path": "Assets/seta68k/bazset.Seta68K/Gundhara.json",
+          "sha256": "f57c708022ad4e14ad37b11044ab7053390754da17cb537f7f20d223a0190def",
+          "size": 277
+        },
+        {
+          "path": "Assets/seta68k/bazset.Seta68K/J. J. Squawkers.json",
+          "sha256": "b510f9aa2607c53b9ef2fae739d33c757a79e29ab35220a45783c2b2fa202529",
+          "size": 277
+        },
+        {
+          "path": "Assets/seta68k/bazset.Seta68K/Mad Shark.json",
+          "sha256": "87c363509d5d233c0ab53042132bac0416cbcc8403ad75a7b5642fef5a0c860b",
+          "size": 277
+        },
+        {
+          "path": "Assets/seta68k/bazset.Seta68K/Magical Speed.json",
+          "sha256": "1965d3857a26a24d49cbf55bd34d189ff08486d79b070a68383e6dc56b924131",
+          "size": 277
+        },
+        {
+          "path": "Assets/seta68k/bazset.Seta68K/Masked Riders Club Battle Race - Kamen Rider Club Battle Racer.json",
+          "sha256": "b0210d186e8f3718fae3ad1a6049f62f856c327ac9bd802fa27c44c9b0d798fd",
+          "size": 277
+        },
+        {
+          "path": "Assets/seta68k/bazset.Seta68K/Mobile Suit Gundam.json",
+          "sha256": "ce3b2efc1d7a12087bc505f0d6bbf41be371525f3ed5f065b9c1bdf29f121323",
+          "size": 277
+        },
+        {
+          "path": "Assets/seta68k/bazset.Seta68K/Oishii Puzzle Ha Irimasenka.json",
+          "sha256": "00e44555c76606c00ae62b4d64a79a61bdcb986343055b14d62a3775c1e78636",
+          "size": 277
+        },
+        {
+          "path": "Assets/seta68k/bazset.Seta68K/Pairs Love.json",
+          "sha256": "8b9c19996b18d9ff8c8409c743b393d4b2c4be4ecfd77284863956f625506ec0",
+          "size": 277
+        },
+        {
+          "path": "Assets/seta68k/bazset.Seta68K/Quiz Kokology 2.json",
+          "sha256": "76b206cbfb1b7a2541b775ff3299a4dd25fd3e16e6c27883024c3c7a9a2f3dd4",
+          "size": 277
+        },
+        {
+          "path": "Assets/seta68k/bazset.Seta68K/Quiz Kokology.json",
+          "sha256": "f4a3a5fdf56584f342d0a0593dc170e3b6290734b46f81490a1c58940e9d59b9",
+          "size": 277
+        },
+        {
+          "path": "Assets/seta68k/bazset.Seta68K/Rezon.json",
+          "sha256": "eb4fff38dd4dd508e0698a85e3d2d23994bd583b4d46143fe74ef4298ee7f064",
+          "size": 274
+        },
+        {
+          "path": "Assets/seta68k/bazset.Seta68K/SD Gundam Neo Battling (Japan).json",
+          "sha256": "c5c8d5e6497e737030256845e2370e24b5fcd348fca352e048268fa59297edf3",
+          "size": 277
+        },
+        {
+          "path": "Assets/seta68k/bazset.Seta68K/Sokonuke Taisen Game (Japan).json",
+          "sha256": "3bd4864dcd04468eb0b566695686d0dfd645af48e6b2db9ac996bf9f24a6e550",
+          "size": 277
+        },
+        {
+          "path": "Assets/seta68k/bazset.Seta68K/Strike Gunner S.T.G.json",
+          "sha256": "0d5a66c11a11bfc061964897aa1781cffe3ffb2c0b926eaa3b1996bf1ef174b5",
+          "size": 272
+        },
+        {
+          "path": "Assets/seta68k/bazset.Seta68K/Thunder & Lightning (set 1).json",
+          "sha256": "59025efe6ff0ad3c187f7d97587c53004dd611509644c2fb3cb609b6bd01b34d",
+          "size": 277
+        },
+        {
+          "path": "Assets/seta68k/bazset.Seta68K/Ultraman Club - Tatakae! Ultraman Kyoudai!!.json",
+          "sha256": "9fa710351742e0bde78295e450146a227390daade80f22e973cf595a35f682be",
+          "size": 277
+        },
+        {
+          "path": "Assets/seta68k/bazset.Seta68K/War of Aero - Project MEIOU.json",
+          "sha256": "6ec1cbc3b139e8804a5b8fe643edcf38a841a5f5de72b7498e6f0637d5b21d7b",
+          "size": 277
+        },
+        {
+          "path": "Assets/seta68k/bazset.Seta68K/Wit's (Japan).json",
+          "sha256": "4a31037d0fabee4a497d358add215330eec5d549c7087ec4bfb05d1445d4f895",
+          "size": 273
+        },
+        {
+          "path": "Assets/seta68k/bazset.Seta68K/Zing Zing Zip (World) - Zhen Zhen Ji Pao (China - ).json",
+          "sha256": "a93d729aef3fbf6c29282daf19530e6929943ac2cc5cc8b8fffa697d3f75d98d",
+          "size": 276
+        },
+        {
+          "path": "Assets/seta68k/bazset.Seta68K/Zombie Raid (9 - 28 - 95, US).json",
+          "sha256": "bb6756250d6613ed819ca442c8b1a60ef7263cfc002aca9ced69c317f007e0fd",
+          "size": 277
+        },
+        {
+          "path": "Cores/bazset.Seta68K/audio.json",
+          "sha256": "5d3d74f35364df9be2096196a8e9ebf89c9d7685adffc0f33e48812dc17e2cf1",
+          "size": 51
+        },
+        {
+          "path": "Cores/bazset.Seta68K/bitstream.rbf_r",
+          "sha256": "9fc697cc8ef52e3fef5ceb18cdc4b69d2310f48f2e1a3ed465d85975bba3153b",
+          "size": 1798852
+        },
+        {
+          "path": "Cores/bazset.Seta68K/core.json",
+          "sha256": "de42fdde57789bd215b7e0656cabfc3ecec9086e795abf222605c302516f1ec8",
+          "size": 772
+        },
+        {
+          "path": "Cores/bazset.Seta68K/data.json",
+          "sha256": "263cdb3dea202dc74c4314070986d5c84c1efb56695f439e899fa8646a6ced1a",
+          "size": 595
+        },
+        {
+          "path": "Cores/bazset.Seta68K/info.txt",
+          "sha256": "a199c52f8b9131bffd4a01d9a89245c435199e5809f6b612059867ba07ec955b",
+          "size": 251
+        },
+        {
+          "path": "Cores/bazset.Seta68K/input.json",
+          "sha256": "98c167af4f79eb0007531aafc186213737bc9686e4574566faafd1022b35261c",
+          "size": 2570
+        },
+        {
+          "path": "Cores/bazset.Seta68K/interact.json",
+          "sha256": "13306bfbc831948046638dc003eee431407dadc14b62ab1a2cdeadac8f2f21e0",
+          "size": 2626
+        },
+        {
+          "path": "Cores/bazset.Seta68K/variants.json",
+          "sha256": "74f6e88ddfe0a4eeaf8846627625e35528cf90dc4887dbe82abb77bab48bed04",
+          "size": 79
+        },
+        {
+          "path": "Cores/bazset.Seta68K/video.json",
+          "sha256": "10566e997464a29892c1362f42dd59fea8313f9802f2ba638048df92ce09ce0d",
+          "size": 1200
+        },
+        {
+          "path": "Platforms/_images/seta68k.bin",
+          "sha256": "7fa7fe02dfaf537f47d9ea6a389e9ff6271f50078ddbf66a300943e649cfcd2e",
+          "size": 171930
+        },
+        {
+          "path": "Platforms/seta68k.json",
+          "sha256": "328196fd897e6bbb9d0c4b95b8720d9f6dd539cd7f5b7c8f6d1a781d1b25f47a",
+          "size": 140
+        },
+        {
+          "path": "Presets/bazset.Seta68K/Input/seta68k/bazset.Seta68K/Athena no Hatena.json",
+          "sha256": "87a1dd71116e4adc2ceb7828d8085b8e9cc8a1581683982422ca9ff742ff8db6",
+          "size": 3026
+        },
+        {
+          "path": "Presets/bazset.Seta68K/Input/seta68k/bazset.Seta68K/Blandia.json",
+          "sha256": "eb13915cc9ae30aa3f74abbc78a5bfdbe74272f8063fc756d034b207fdb4ef36",
+          "size": 2598
+        },
+        {
+          "path": "Presets/bazset.Seta68K/Input/seta68k/bazset.Seta68K/Block Carnival - Thunder & Lightning 2.json",
+          "sha256": "9dc83595c760e2b065b4e955a9803f7570fc1e8934adac1076ecb7ce720174a0",
+          "size": 1642
+        },
+        {
+          "path": "Presets/bazset.Seta68K/Input/seta68k/bazset.Seta68K/Daioh.json",
+          "sha256": "aa38f2151499d873ea15c4ee2e2264541235e409bf379616ef630f98b63d4bc7",
+          "size": 3986
+        },
+        {
+          "path": "Presets/bazset.Seta68K/Input/seta68k/bazset.Seta68K/Dragon Unit - Castle of Dragon.json",
+          "sha256": "cf2a5de164a9865ebd01adc66e7c9eda60d4f7eed92e75246be864e221821089",
+          "size": 2570
+        },
+        {
+          "path": "Presets/bazset.Seta68K/Input/seta68k/bazset.Seta68K/Eight Forces.json",
+          "sha256": "148dc516e7f10863105fe333b75c4b3220f52665600a77594bba044bdb567708",
+          "size": 2082
+        },
+        {
+          "path": "Presets/bazset.Seta68K/Input/seta68k/bazset.Seta68K/Extreme Downhill (v1.5).json",
+          "sha256": "4e338f808768d0f9ecd04b045268c282b02328b3c380d3f93717dc2263c9bfc0",
+          "size": 1646
+        },
+        {
+          "path": "Presets/bazset.Seta68K/Input/seta68k/bazset.Seta68K/Gundhara.json",
+          "sha256": "d1e10dd3a617b636ffe06f49f252a841915ec033fea375e8459243e20ae3bf98",
+          "size": 2522
+        },
+        {
+          "path": "Presets/bazset.Seta68K/Input/seta68k/bazset.Seta68K/J. J. Squawkers.json",
+          "sha256": "8b498675ffeb4cf63b23f2f03715b2bb9582cd9c9387fa2fbc4f90d370566b41",
+          "size": 2086
+        },
+        {
+          "path": "Presets/bazset.Seta68K/Input/seta68k/bazset.Seta68K/Mad Shark.json",
+          "sha256": "148dc516e7f10863105fe333b75c4b3220f52665600a77594bba044bdb567708",
+          "size": 2082
+        },
+        {
+          "path": "Presets/bazset.Seta68K/Input/seta68k/bazset.Seta68K/Magical Speed.json",
+          "sha256": "dcaf1cc45c8cbdd89352ea40928835c1e423d04023f70163e622761a00a65b4a",
+          "size": 3802
+        },
+        {
+          "path": "Presets/bazset.Seta68K/Input/seta68k/bazset.Seta68K/Masked Riders Club Battle Race - Kamen Rider Club Battle Racer.json",
+          "sha256": "02494d5a77942b9594fb39c3012f3b24c517bf76ec47ad60bbedde5d9b0b31d0",
+          "size": 2114
+        },
+        {
+          "path": "Presets/bazset.Seta68K/Input/seta68k/bazset.Seta68K/Mobile Suit Gundam.json",
+          "sha256": "507a83baba9b7ff7aa9865128d06e186505fbfac0f718f7a4d20b28ddcb7023e",
+          "size": 2086
+        },
+        {
+          "path": "Presets/bazset.Seta68K/Input/seta68k/bazset.Seta68K/Oishii Puzzle Ha Irimasenka.json",
+          "sha256": "214b372afa0c92aac5492dc668ca96a1363c55727e87281dc3c47530e784f2b4",
+          "size": 2094
+        },
+        {
+          "path": "Presets/bazset.Seta68K/Input/seta68k/bazset.Seta68K/Pairs Love.json",
+          "sha256": "843aed285472bdf6abe92e7ec1e0a58f70818fa9ec5f0e7929804429f8063c37",
+          "size": 2094
+        },
+        {
+          "path": "Presets/bazset.Seta68K/Input/seta68k/bazset.Seta68K/Quiz Kokology 2.json",
+          "sha256": "655d8fbf77420f272d823971d580abdf0e75062a8416da25dd516e3dc413bb6e",
+          "size": 3026
+        },
+        {
+          "path": "Presets/bazset.Seta68K/Input/seta68k/bazset.Seta68K/Quiz Kokology.json",
+          "sha256": "fb0ca0adca589a2350d395fb87eae7db664f1ca82f83cb45238c2c0acf1b1411",
+          "size": 3506
+        },
+        {
+          "path": "Presets/bazset.Seta68K/Input/seta68k/bazset.Seta68K/Rezon.json",
+          "sha256": "9dc83595c760e2b065b4e955a9803f7570fc1e8934adac1076ecb7ce720174a0",
+          "size": 1642
+        },
+        {
+          "path": "Presets/bazset.Seta68K/Input/seta68k/bazset.Seta68K/SD Gundam Neo Battling (Japan).json",
+          "sha256": "6b667fec49d18f797ba1ac2cacb66871c276772d546c89ec0c8f06056e98f60d",
+          "size": 1650
+        },
+        {
+          "path": "Presets/bazset.Seta68K/Input/seta68k/bazset.Seta68K/Sokonuke Taisen Game (Japan).json",
+          "sha256": "35402b2f38aac3bdc82073d76d910824363828c241cc77a85e84889b90c4a1a3",
+          "size": 1650
+        },
+        {
+          "path": "Presets/bazset.Seta68K/Input/seta68k/bazset.Seta68K/Strike Gunner S.T.G.json",
+          "sha256": "b17c57b518ee9a9a104843e92900d3c9a06b15094eccefa5d8b7446b7cafed8e",
+          "size": 2094
+        },
+        {
+          "path": "Presets/bazset.Seta68K/Input/seta68k/bazset.Seta68K/Thunder & Lightning (set 1).json",
+          "sha256": "9dc83595c760e2b065b4e955a9803f7570fc1e8934adac1076ecb7ce720174a0",
+          "size": 1642
+        },
+        {
+          "path": "Presets/bazset.Seta68K/Input/seta68k/bazset.Seta68K/Ultraman Club - Tatakae! Ultraman Kyoudai!!.json",
+          "sha256": "d7a8c7e9b3aa64c06898dad871d3108898dfb3346422459d38a642685200722c",
+          "size": 2086
+        },
+        {
+          "path": "Presets/bazset.Seta68K/Input/seta68k/bazset.Seta68K/War of Aero - Project MEIOU.json",
+          "sha256": "f13bf7936c2d4cc94449ace34bb549f666f2ed211d39ece0d2b9d8bd40639f04",
+          "size": 2558
+        },
+        {
+          "path": "Presets/bazset.Seta68K/Input/seta68k/bazset.Seta68K/Wit's (Japan).json",
+          "sha256": "3e11852017408a8f0bd2a7e4c9c284518e1b6b3130a1a948531b3f7083c4b568",
+          "size": 2086
+        },
+        {
+          "path": "Presets/bazset.Seta68K/Input/seta68k/bazset.Seta68K/Zing Zing Zip (World) - Zhen Zhen Ji Pao (China - ).json",
+          "sha256": "14f759a9a36b0fd6f8b8079eca90e6a863b153997915f80f2c7553123a8a78d9",
+          "size": 2090
+        },
+        {
+          "path": "Presets/bazset.Seta68K/Input/seta68k/bazset.Seta68K/Zombie Raid (9 - 28 - 95, US).json",
+          "sha256": "62b37942997ec60a0660f03036ccba1b455166b405f4f20ceb0918b27d0a32ee",
+          "size": 2102
+        }
+      ],
+      "adapter": "adapters/by-sha256/89804e0e16acc3a90d5dba76f0a0e3b7a02f4c87a08cf45e4f22f93829b8dc2e/seta_68k.exe",
+      "adapter_sha256": "89804e0e16acc3a90d5dba76f0a0e3b7a02f4c87a08cf45e4f22f93829b8dc2e",
+      "extras": [],
+      "mode": "common",
+      "games": [
+        {
+          "title": "Athena no Hatena?",
+          "output": "Assets/seta68k/bazset.Seta68K/roms/atehate.rom",
+          "canonical_output": "Assets/seta68k/bazset.Seta68K/roms/atehate.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "atehate.zip"
+          ],
+          "sha256": "12b26c8c4fd98bbd0cb97a99e71fdfafc05f5aed39f3bff4abe2b4226ee6a865",
+          "size": 4194316
+        },
+        {
+          "title": "Blandia",
+          "output": "Assets/seta68k/bazset.Seta68K/roms/blandia.rom",
+          "canonical_output": "Assets/seta68k/bazset.Seta68K/roms/blandia.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "blandia.zip"
+          ],
+          "sha256": "b432ef3607d8202df3a7d4bf0b31a96b7dba3c87eaf8ddd97d9f8461e8d53f1c",
+          "size": 12582924
+        },
+        {
+          "title": "Block Carnival / Thunder & Lightning 2",
+          "output": "Assets/seta68k/bazset.Seta68K/roms/blockcar.rom",
+          "canonical_output": "Assets/seta68k/bazset.Seta68K/roms/blockcar.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "blockcar.zip"
+          ],
+          "sha256": "10a34cc4f1b13d216a72e323e194daf8aa6f9efd2cfc2d824817ecda8fbc582e",
+          "size": 4194316
+        },
+        {
+          "title": "Daioh",
+          "output": "Assets/seta68k/bazset.Seta68K/roms/daioh.rom",
+          "canonical_output": "Assets/seta68k/bazset.Seta68K/roms/daioh.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "daioh.zip"
+          ],
+          "sha256": "aaf6ba7cce5a226e628739a422680132a49f54bbfedc6c16c23edb7e44378c90",
+          "size": 11534348
+        },
+        {
+          "title": "Dragon Unit / Castle of Dragon",
+          "output": "Assets/seta68k/bazset.Seta68K/roms/drgnunit.rom",
+          "canonical_output": "Assets/seta68k/bazset.Seta68K/roms/drgnunit.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "drgnunit.zip"
+          ],
+          "sha256": "00ec0f88288c2a10dff894862f12b4177589975fd8b69109f2d0fc5645bb6f71",
+          "size": 5242892
+        },
+        {
+          "title": "Eight Forces",
+          "output": "Assets/seta68k/bazset.Seta68K/roms/eightfrc.rom",
+          "canonical_output": "Assets/seta68k/bazset.Seta68K/roms/eightfrc.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "eightfrc.zip"
+          ],
+          "sha256": "995ddf5fbf5bff1c8607ee963026f6f7421fb4de0e5200e4943399f9216bebc1",
+          "size": 12582924
+        },
+        {
+          "title": "Extreme Downhill (v1.5)",
+          "output": "Assets/seta68k/bazset.Seta68K/roms/extdwnhl.rom",
+          "canonical_output": "Assets/seta68k/bazset.Seta68K/roms/extdwnhl.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "extdwnhl.zip"
+          ],
+          "sha256": "9ee3d0ed3578b7206b0208bda3092d36ec77be0e324bb5b622718a06542e987d",
+          "size": 11534348
+        },
+        {
+          "title": "Gundhara",
+          "output": "Assets/seta68k/bazset.Seta68K/roms/gundhara.rom",
+          "canonical_output": "Assets/seta68k/bazset.Seta68K/roms/gundhara.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "gundhara.zip"
+          ],
+          "sha256": "bc02851d6b7a2d0fafe49cdfdac13bf1733122c8c2238b9538da9688b79ab8fc",
+          "size": 17825804
+        },
+        {
+          "title": "J. J. Squawkers",
+          "output": "Assets/seta68k/bazset.Seta68K/roms/jjsquawk.rom",
+          "canonical_output": "Assets/seta68k/bazset.Seta68K/roms/jjsquawk.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "jjsquawk.zip"
+          ],
+          "sha256": "d83845a66615a2e9eb06f8607548b447664e585d8d1f0ff5108e8ca30950509e",
+          "size": 11534348
+        },
+        {
+          "title": "Mad Shark",
+          "output": "Assets/seta68k/bazset.Seta68K/roms/madshark.rom",
+          "canonical_output": "Assets/seta68k/bazset.Seta68K/roms/madshark.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "madshark.zip"
+          ],
+          "sha256": "603a4b4ac6f961575d4745565ef6ecc930ed97fee94bdb5807630166a13a7121",
+          "size": 11534348
+        },
+        {
+          "title": "Magical Speed",
+          "output": "Assets/seta68k/bazset.Seta68K/roms/magspeed.rom",
+          "canonical_output": "Assets/seta68k/bazset.Seta68K/roms/magspeed.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "magspeed.zip"
+          ],
+          "sha256": "e862327f66234db08b986f4b53a18acc85dbc4850cf7fb1dffdaa832cc1fda3f",
+          "size": 11534348
+        },
+        {
+          "title": "Masked Riders Club Battle Race / Kamen Rider Club Battle Racer",
+          "output": "Assets/seta68k/bazset.Seta68K/roms/kamenrid.rom",
+          "canonical_output": "Assets/seta68k/bazset.Seta68K/roms/kamenrid.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "kamenrid.zip"
+          ],
+          "sha256": "577529e6174ed84d60f4f8cdc276d41a9bf679f6dee327350e905c0079da80c3",
+          "size": 11534348
+        },
+        {
+          "title": "Mobile Suit Gundam",
+          "output": "Assets/seta68k/bazset.Seta68K/roms/msgundam.rom",
+          "canonical_output": "Assets/seta68k/bazset.Seta68K/roms/msgundam.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "msgundam.zip"
+          ],
+          "sha256": "4c056c303591d6ac136a153d752a3a4c2c7e728bbaf54bcbddeacbfa8f28d036",
+          "size": 11534348
+        },
+        {
+          "title": "Oishii Puzzle Ha Irimasenka",
+          "output": "Assets/seta68k/bazset.Seta68K/roms/oisipuzl.rom",
+          "canonical_output": "Assets/seta68k/bazset.Seta68K/roms/oisipuzl.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "oisipuzl.zip"
+          ],
+          "sha256": "a20b9e989339f6525cb31ef1a20831a57fd9bf381c3b7a891a45e792393af5d4",
+          "size": 11534348
+        },
+        {
+          "title": "Pairs Love",
+          "output": "Assets/seta68k/bazset.Seta68K/roms/pairlove.rom",
+          "canonical_output": "Assets/seta68k/bazset.Seta68K/roms/pairlove.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "pairlove.zip"
+          ],
+          "sha256": "010323abf368f7992b527fc223b97e9fa66b12a45a7530531cfd404f62661db0",
+          "size": 4194316
+        },
+        {
+          "title": "Quiz Kokology",
+          "output": "Assets/seta68k/bazset.Seta68K/roms/qzkklogy.rom",
+          "canonical_output": "Assets/seta68k/bazset.Seta68K/roms/qzkklogy.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "qzkklogy.zip"
+          ],
+          "sha256": "f7b6fe44795d23bd5b679c47703ae37eaeb62a81022c5f105260dc8d1ed6231b",
+          "size": 5242892
+        },
+        {
+          "title": "Quiz Kokology 2",
+          "output": "Assets/seta68k/bazset.Seta68K/roms/qzkklgy2.rom",
+          "canonical_output": "Assets/seta68k/bazset.Seta68K/roms/qzkklgy2.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "qzkklgy2.zip"
+          ],
+          "sha256": "d1314d4a265147184242e502cea86b926b794bc4271d4876de5f827254c2f73d",
+          "size": 5242892
+        },
+        {
+          "title": "Rezon",
+          "output": "Assets/seta68k/bazset.Seta68K/roms/rezon.rom",
+          "canonical_output": "Assets/seta68k/bazset.Seta68K/roms/rezon.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "rezon.zip"
+          ],
+          "sha256": "09d18e867b3472f4c04b7b3693622f6eaf1530e572cce2b4d1b421a3b26570a2",
+          "size": 11534348
+        },
+        {
+          "title": "SD Gundam Neo Battling (Japan)",
+          "output": "Assets/seta68k/bazset.Seta68K/roms/neobattl.rom",
+          "canonical_output": "Assets/seta68k/bazset.Seta68K/roms/neobattl.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "neobattl.zip"
+          ],
+          "sha256": "f22d65796d4aaeeaf20f54c30beda76b457aa861f606fae5127f295d7429b629",
+          "size": 4194316
+        },
+        {
+          "title": "Sokonuke Taisen Game (Japan)",
+          "output": "Assets/seta68k/bazset.Seta68K/roms/sokonuke.rom",
+          "canonical_output": "Assets/seta68k/bazset.Seta68K/roms/sokonuke.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "sokonuke.zip"
+          ],
+          "sha256": "00feb9227ecf977e0ee73ba45ecb9e0b8d8cb1ec118528860fb7a8c4f43e40e5",
+          "size": 11534348
+        },
+        {
+          "title": "Strike Gunner S.T.G",
+          "output": "Assets/seta68k/bazset.Seta68K/roms/stg.rom",
+          "canonical_output": "Assets/seta68k/bazset.Seta68K/roms/stg.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "stg.zip"
+          ],
+          "sha256": "94a2035af037629d31eb0caf6c2a0adaf0f369a18c9db03c50db8d701672abaf",
+          "size": 5242892
+        },
+        {
+          "title": "Thunder & Lightning (set 1)",
+          "output": "Assets/seta68k/bazset.Seta68K/roms/thunderl.rom",
+          "canonical_output": "Assets/seta68k/bazset.Seta68K/roms/thunderl.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "thunderl.zip"
+          ],
+          "sha256": "ac4b09a9eb9c94a766a3b5458e0a53244ba13e765f3b75e2fc3b465a2260d37e",
+          "size": 4718604
+        },
+        {
+          "title": "Ultraman Club - Tatakae! Ultraman Kyoudai!!",
+          "output": "Assets/seta68k/bazset.Seta68K/roms/umanclub.rom",
+          "canonical_output": "Assets/seta68k/bazset.Seta68K/roms/umanclub.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "umanclub.zip"
+          ],
+          "sha256": "fc77391efff4c911e89b9b2eff46c124c6082fefc5bc3dd84d9afead9ba0149c",
+          "size": 4194316
+        },
+        {
+          "title": "War of Aero - Project MEIOU",
+          "output": "Assets/seta68k/bazset.Seta68K/roms/wrofaero.rom",
+          "canonical_output": "Assets/seta68k/bazset.Seta68K/roms/wrofaero.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "wrofaero.zip"
+          ],
+          "sha256": "c575b681df5d0f660c13c548e96423bacfb9206043917e44fb3da7252cc9bc93",
+          "size": 11534348
+        },
+        {
+          "title": "Wit's (Japan)",
+          "output": "Assets/seta68k/bazset.Seta68K/roms/wits.rom",
+          "canonical_output": "Assets/seta68k/bazset.Seta68K/roms/wits.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "wits.zip"
+          ],
+          "sha256": "374c0de8bbbd3d0d5c7918096b0517e45ccb2741845a0ab2e0027ace7922daca",
+          "size": 4718604
+        },
+        {
+          "title": "Zing Zing Zip (World) / Zhen Zhen Ji Pao (China?)",
+          "output": "Assets/seta68k/bazset.Seta68K/roms/zingzip.rom",
+          "canonical_output": "Assets/seta68k/bazset.Seta68K/roms/zingzip.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "zingzip.zip"
+          ],
+          "sha256": "cf3c14559b6cdcbc65e3cc77aae159f74d687b47c3300f972e1a5bae6506d456",
+          "size": 11534348
+        },
+        {
+          "title": "Zombie Raid (9/28/95, US)",
+          "output": "Assets/seta68k/bazset.Seta68K/roms/zombraid.rom",
+          "canonical_output": "Assets/seta68k/bazset.Seta68K/roms/zombraid.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "zombraid.zip"
+          ],
+          "sha256": "8485a8ec56ca9bafb11c619ccaf2a92beee37a7904314c528d0ea21e3c37e28d",
+          "size": 14680076
+        }
+      ],
+      "release_date": "2026-12-15",
+      "studio": "Seta hardware and partners | 1989-1995",
+      "description": "27 primary arcade sets, including Daioh, Gundhara, J. J. Squawkers and Zombie Raid.",
+      "artwork_sha256": "21930c0ba20e317438bc649420f2a0596af405490775e1d5978c9966838fa1e7",
+      "artwork_size": 269555,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/21930c0ba20e317438bc649420f2a0596af405490775e1d5978c9966838fa1e7.jpg"
+    },
+    {
       "id": "solomons_key",
       "title": "Solomon's Key",
       "version": "1.0.0",
@@ -9891,7 +10541,7 @@
       "first_release_at": "2026-12-16T00:37:00.260464Z"
     }
   ],
-  "generated_at": "2026-12-16T00:37:00.260464Z",
+  "generated_at": "2026-12-16T04:23:05.135120+00:00",
   "previews": [
     {
       "id": "cps3",
