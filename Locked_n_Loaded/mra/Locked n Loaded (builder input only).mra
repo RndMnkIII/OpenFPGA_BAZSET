@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- Raw MAME-region reference only. NOT a launchable core or Pocket ROM. Use BAZSET ROM Builder for LNL1. No ROM data embedded. -->
+  <!-- Derived from BSD-3-Clause MAME dragngun.cpp by Bryan McPhail and MAME contributors; credits preserved in the accompanying notices. -->
+  <name>Locked 'n Loaded (builder input only)</name>
+  <setname>lockloadu</setname>
+  <rbf>NOT_A_LAUNCHABLE_CORE</rbf>
+  <year>1994</year>
+  <manufacturer>Data East</manufacturer>
+  <rotation>horizontal</rotation>
+  <players>2</players>
+  <category>Lightgun</category>
+  <rom index="0" zip="lockload.zip" md5="ded5e58d2dd3c6a308f72cfae0a00db3">
+    <!-- maincpu 0x200000 bytes -->
+    <interleave output="32">
+      <part name="nh-01-0.b8" crc="e371ac50" map="0001" />
+      <part name="nh-03-0.d8" crc="d08ee9c3" map="0010" />
+      <part name="nh-00-0.b5" crc="b8a57164" map="0100" />
+      <part name="nh-02-0.d5" crc="3e361e82" map="1000" />
+    </interleave>
+    <!-- audiocpu 0x10000 bytes -->
+    <part name="nh-06-0.n25" crc="7a1af51d" />
+    <!-- tiles1 0x20000 bytes -->
+    <interleave output="16">
+      <part name="nh-04-0.b15" crc="f097b3d9" map="01" />
+      <part name="nh-05-0.b17" crc="448fec1e" map="10" />
+    </interleave>
+    <!-- tiles2 0x100000 bytes -->
+    <part name="mbm-00.d15" crc="b97de8ff" />
+    <part name="mbm-01.d17" crc="6d4b8fa0" />
+    <!-- tiles3 0x800000 bytes -->
+    <part name="mbm-02.b23" crc="e723019f" offset="0x0" length="0x40000" />
+    <part name="mbm-02.b23" crc="e723019f" offset="0x100000" length="0x40000" />
+    <part name="mbm-03.b26" crc="e0d09894" offset="0x0" length="0x40000" />
+    <part name="mbm-03.b26" crc="e0d09894" offset="0x100000" length="0x40000" />
+    <part name="mbm-04.e23" crc="9e12466f" offset="0x0" length="0x40000" />
+    <part name="mbm-04.e23" crc="9e12466f" offset="0x100000" length="0x40000" />
+    <part name="mbm-05.e26" crc="6ff02dc0" offset="0x0" length="0x40000" />
+    <part name="mbm-05.e26" crc="6ff02dc0" offset="0x100000" length="0x40000" />
+    <part name="mbm-02.b23" crc="e723019f" offset="0x40000" length="0x40000" />
+    <part name="mbm-02.b23" crc="e723019f" offset="0x140000" length="0x40000" />
+    <part name="mbm-03.b26" crc="e0d09894" offset="0x40000" length="0x40000" />
+    <part name="mbm-03.b26" crc="e0d09894" offset="0x140000" length="0x40000" />
+    <part name="mbm-04.e23" crc="9e12466f" offset="0x40000" length="0x40000" />
+    <part name="mbm-04.e23" crc="9e12466f" offset="0x140000" length="0x40000" />
+    <part name="mbm-05.e26" crc="6ff02dc0" offset="0x40000" length="0x40000" />
+    <part name="mbm-05.e26" crc="6ff02dc0" offset="0x140000" length="0x40000" />
+    <part name="mbm-02.b23" crc="e723019f" offset="0x80000" length="0x40000" />
+    <part name="mbm-02.b23" crc="e723019f" offset="0x180000" length="0x40000" />
+    <part name="mbm-03.b26" crc="e0d09894" offset="0x80000" length="0x40000" />
+    <part name="mbm-03.b26" crc="e0d09894" offset="0x180000" length="0x40000" />
+    <part name="mbm-04.e23" crc="9e12466f" offset="0x80000" length="0x40000" />
+    <part name="mbm-04.e23" crc="9e12466f" offset="0x180000" length="0x40000" />
+    <part name="mbm-05.e26" crc="6ff02dc0" offset="0x80000" length="0x40000" />
+    <part name="mbm-05.e26" crc="6ff02dc0" offset="0x180000" length="0x40000" />
+    <part name="mbm-02.b23" crc="e723019f" offset="0xc0000" length="0x40000" />
+    <part name="mbm-02.b23" crc="e723019f" offset="0x1c0000" length="0x40000" />
+    <part name="mbm-03.b26" crc="e0d09894" offset="0xc0000" length="0x40000" />
+    <part name="mbm-03.b26" crc="e0d09894" offset="0x1c0000" length="0x40000" />
+    <part name="mbm-04.e23" crc="9e12466f" offset="0xc0000" length="0x40000" />
+    <part name="mbm-04.e23" crc="9e12466f" offset="0x1c0000" length="0x40000" />
+    <part name="mbm-05.e26" crc="6ff02dc0" offset="0xc0000" length="0x40000" />
+    <part name="mbm-05.e26" crc="6ff02dc0" offset="0x1c0000" length="0x40000" />
+    <!-- c355spr 0x800000 bytes -->
+    <interleave output="32">
+      <part name="mbm-14.a23" crc="5aaaf929" map="0001" />
+      <part name="mbm-12.a21" crc="7d221d66" map="0010" />
+      <part name="mbm-10.a19" crc="232e1c91" map="0100" />
+      <part name="mbm-08.a14" crc="5358a43b" map="1000" />
+    </interleave>
+    <interleave output="32">
+      <part name="mbm-15.a25" crc="789ce7b1" map="0001" />
+      <part name="mbm-13.a22" crc="678b9052" map="0010" />
+      <part name="mbm-11.a20" crc="8a2a2a9f" map="0100" />
+      <part name="mbm-09.a16" crc="2cce162f" map="1000" />
+    </interleave>
+    <!-- oki1 0x80000 bytes -->
+    <part name="mbm-07.n21" crc="414f3793" />
+    <!-- oki2 0x100000 bytes -->
+    <part name="mbm-06.n17" crc="f34d5999" />
+  </rom>
+</misterromdescription>

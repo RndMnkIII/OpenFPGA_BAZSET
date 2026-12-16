@@ -1,0 +1,40 @@
+{
+  "status": "PASS_RAW_REFERENCE_LOCAL_XML_PARITY_ONLY_NOT_DIRECT_POCKET_MRA",
+  "recipe_sha256": "72d6063f937459437cbd85ae743ef7a04538cbfd441940955469493d57c2db4c",
+  "pinned_mame_reference_sha256": "1a0dbe75913e1cdc44a81f5129088325fa914438e213672ebc48b229257a1eb9",
+  "mra_sha256": "ef7ba241ad9bbb0fd39560e75a801aa91c6791f51031ebe81f15094b89b4c4e5",
+  "archive": "lockload.zip (merged, owner local only)",
+  "authenticated_unique_source_files": 23,
+  "source_crc32_sha1_match": true,
+  "exact_source_slice_coverage": true,
+  "all_raw_regions_match_pinned_builder_receipt": true,
+  "raw_region_order": [
+    "maincpu",
+    "audiocpu",
+    "tiles1",
+    "tiles2",
+    "tiles3",
+    "c355spr",
+    "oki1",
+    "oki2"
+  ],
+  "raw_region_sha256": {
+    "maincpu": "6bc45c31cb508a7371a726339ac34d277593831b6cdd94c4c23674ab8b4cd931",
+    "audiocpu": "acb1cab22d946fbfae7eb62d1ae1289ae96ad1685c65b875ab7bed9db8010fd2",
+    "tiles1": "279ee476cedbe80d66cac27c5998f4764bc9f035d74e076a647bf0d482696cf0",
+    "tiles2": "401f2a315afbcf928a8260afe610b64d264444d9387d514e4e5706d33a788053",
+    "tiles3": "c59321fff72dea83bca75a12b786e716865ea9bf276c63a23a856212555d6469",
+    "c355spr": "5e348a28a2f585b40eb50ba2f517559d2108034ddf45326bc0b4ad47ec88bef5",
+    "oki1": "b1f8160130358b8ab20b4aa33bcb2827f401c7f7b5bf26356c1fcb1241c4aa25",
+    "oki2": "0c0a20733e7c8e58486804c513b4b736639fe7742763d501482471327208fa42"
+  },
+  "raw_bytes": 21692416,
+  "raw_md5": "ded5e58d2dd3c6a308f72cfae0a00db3",
+  "raw_sha256": "c06f7433dc622b13fd40a56497719735a40e53c41b64d7ae3e884d419a0dff1e",
+  "mra_converter": "independent in-memory XML parser implemented for the documented subset; external standalone converter not run",
+  "qualified_pocket_builder_sha256": "2ca58cf704b1e4f534cdceb37db957bc29c94c7f030124da9b06f807e1bbe1de",
+  "qualified_pocket_builder_bytes": 22872080,
+  "plain_mra_produces_pocket_rom": false,
+  "raw_binary_written": false,
+  "public_roms": false
+}

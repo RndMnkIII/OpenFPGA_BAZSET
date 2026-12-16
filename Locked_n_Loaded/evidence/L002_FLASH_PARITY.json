@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "palette_exact_MiSTer_B01": true,
+  "player_active_exact_MiSTer_B01": true,
+  "PF1_filter_exact_MiSTer_B01": true,
+  "gun_irq_source_unchanged": true,
+  "gun_irq_instance_only_capture_export": true,
+  "scan_white_valid_rgb_expressions_exact_MiSTer_B01": true
+}

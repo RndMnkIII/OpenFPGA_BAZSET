@@ -634,5 +634,24 @@
     },
     "packaging_source": "Zero_Team_USA/metadata/Platforms/_images/zeroteamusa.bin",
     "all_non_art_entries_byte_identical": true
+  },
+  {
+    "id": "lockloadu",
+    "name": "Locked n Loaded",
+    "kind": "Owner-supplied cropped artwork, owner-approved; not independently authenticated as cabinet scan",
+    "source_url": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Locked_n_Loaded/artwork/Locked_n_Loaded_Colour.png",
+    "sha256": "4791b56a731c86a9f24a0e33dd860f89d1ba3ccf8c989ee749723fda9ca40140",
+    "core_directory": "Locked_n_Loaded",
+    "published_package": "Locked_n_Loaded/Locked_n_Loaded_Pocket.zip",
+    "platform_image": "Platforms/_images/lockloadu.bin",
+    "artwork_bin_sha256": "e0e8aa988c9c4814e24286e75aeb435a16511e140d3d356c189f3e4e25efc69b",
+    "new_zip_sha256": "76544b637d3a9d5b10e4e3c6e86293e03c5649c5e229b32b073e32e2d799c982",
+    "new_zip_bytes": 11953788,
+    "bitstream_sha256": {
+      "Cores/bazset.LockedNLoaded/bitstream.rbf_r": "1c2dc70b34959396c1a28ea428912c165678386fce44f0413884acc270904859"
+    },
+    "packaging_source": "Locked_n_Loaded/metadata/Platforms/_images/lockloadu.bin",
+    "owner_approved": true,
+    "artwork_round_trip_exact": true
   }
 ]

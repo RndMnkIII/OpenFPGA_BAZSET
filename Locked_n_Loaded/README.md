@@ -9,41 +9,45 @@
 
 **Data East • 1994 • ANALOGUE POCKET**
 
-![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=for-the-badge)
+![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-RELEASED-238636?style=for-the-badge)
 
-**In development — private Pocket testing underway. No public download.**
+**Released - 1.0.0 (L002)** | Owner accepted for release; internal timing closed.
 
-[All BAZSET Cores](../) &nbsp; • &nbsp; [Controls](#play-controls) &nbsp; • &nbsp; [Availability](#pocket-setup) &nbsp; • &nbsp; [Arcade history](#arcade-board) &nbsp; • &nbsp; [Artwork references](#arcade-gallery)
+[Download Pocket ZIP](Locked_n_Loaded_Pocket.zip) | [Windows ROM Builder](BAZSET_Locked_n_Loaded_ROM_Builder.exe) | [ROM Builder Guide](ROM_BUILDER_GUIDE.md)
+
+[All BAZSET Cores](../) &nbsp; • &nbsp; [Controls](#play-controls) &nbsp; • &nbsp; [Installation](#pocket-setup) &nbsp; • &nbsp; [Arcade history](#arcade-board) &nbsp; • &nbsp; [Artwork references](#arcade-gallery)
 
 </div>
 
 ---
 
+**ROM generation:** [MRA reference and compatibility notes](mra/README.md).
+
 ## Game information
 
 Locked 'n Loaded is a 1994 Data East light-gun arcade game. It offers cooperative, target-practice and competitive shooting challenges for one or two players. The US version shares the Dragon Gun hardware lineage, making it a natural follow-up to the existing [Dragon Gun Pocket core](../Dragon_Gun/).
 
-| Pocket guide | Current target |
+| Pocket guide | Release 1.0.0 |
 | :--- | :--- |
 | Original display | Horizontal |
-| ROM profile | US conversion, MAME short name `lockloadu` |
-| Players | One or two; second-player physical verification pending |
-| Development status | First private candidate booted on Pocket; revised candidate pending qualification |
+| ROM profile | US set, MAME short name `lockloadu` |
+| Players | Original arcade supports one or two players; two-player Pocket/Dock testing not independently recorded |
+| Release status | Owner accepted L002 for release; four internal timing corners pass |
 
-## Development progress
+## Release notes
 
-The first private candidate (L001) boots and renders attract/gameplay successfully in owner testing. The latest candidate (L002) is intended to improve the presentation and controls without disturbing the known working rendering baseline.
+L002 preserves the working Dragon Gun-related Pocket FPGA implementation and includes:
 
 - Independent player reticles, shown for active players only.
-- White shot flash instead of the grid-like flash, with an optional menu toggle.
+- White shot flash, with an optional menu toggle.
 - Normal coin/start flow instead of default free play.
-- Timing and physical-device regression qualification remain pending.
+- All four internal timing corners pass: worst setup +0.209 ns, worst hold +0.036 ns, zero failing endpoints.
 
-These are development targets, not claims of a fully qualified release. No public FPGA bitstream, source preview, ROM Builder or game ROMs are distributed on this page.
+Owner accepted L002 for release; four internal timing corners pass. Detailed two-player, Dock and external-interface checks not independently logged. Internal timing signoff does not establish physical-board or Dock qualification. The published bitstream is the exact gated L002 bitstream, unchanged for this release; the Pocket display name is simplified.
 
 <a name="play-controls"></a>
 
-## Pocket controls (planned mapping)
+## Pocket controls
 
 | Control | Function |
 | :--- | :--- |
@@ -55,15 +59,20 @@ These are development targets, not claims of a fully qualified release. No publi
 | L | Pause |
 | R | Service coin |
 
-The revised menu includes aim speed, arcade test mode and shot-flash settings. Local two-player operation and menu behavior still require Pocket/Dock verification. No physical light-gun accessory compatibility is promised.
+Menu options: Aim speed (1–10, Normal 5), Arcade Test Mode, and Shot flash (On/Off). Two-player Pocket/Dock operation has not been independently verified. No physical light-gun accessory compatibility is promised.
 
 <a name="pocket-setup"></a>
 
-## Pocket setup and availability
+## Pocket setup and installation
 
-There is no public installable package yet. The initial release target is the US conversion. The development ROM builder reads the required US files from a legally owned `lockloadu.zip` and/or merged parent `lockload.zip` and constructs the Pocket-specific data layout. World and Japanese sets are not currently supported. A Windows GUI builder and accurate MRA compatibility notes will accompany the qualified release where applicable; a standard MiSTer MRA is not assumed to produce the same packed Pocket data.
+1. Download the [ROM-free Pocket ZIP](Locked_n_Loaded_Pocket.zip) and extract its Cores, Assets and Platforms folders to the SD-card root. Keep the Windows builder on your PC.
+2. Open the [Windows ROM Builder](BAZSET_Locked_n_Loaded_ROM_Builder.exe). Choose the folder containing your own `lockloadu.zip` and/or merged parent `lockload.zip`, an output folder, confirm authorization to use those inputs and select Build verified ROM.
+3. Copy the generated file to `Assets/lockloadu/bazset.LockedNLoaded/LNL1_Locked_n_Loaded_US_Conversion.rom`. This internal filename is intentionally unchanged for existing installations. The builder verifies the exact LNL1 output (22,872,080 bytes).
+4. Launch Locked 'n Loaded from the Arcade menu and select your generated ROM. Use Select to coin up and Start to play.
 
-[Compatibility dashboard](../docs/COMPATIBILITY.md) • [What's new](../docs/WHATS_NEW.md)
+Only the supported US `lockloadu` set is qualified for the builder; World and Japanese sets are not supported. The native builder performs custom LNL1 preprocessing; the MRA describes raw reference interleaving only and is not a direct-launch recipe. No game ROMs are distributed.
+
+[Full ROM Builder Guide](ROM_BUILDER_GUIDE.md) · [Beginner ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md) · [MRA notes](mra/README.md) · [Compatibility dashboard](../docs/COMPATIBILITY.md) · [What's new](../docs/WHATS_NEW.md) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
 <a name="arcade-board"></a>
 
@@ -82,11 +91,11 @@ References: [Data East / G-MODE official title page](https://www.dataeastgames.c
 
 ## Artwork references
 
-The image above uses the owner-supplied and approved cropped title artwork. It is not independently authenticated as an original cabinet scan. View the original archival arcade references: [North American flyer](https://flyers.arcade-museum.com/videogames/show/4578) • [European flyer](https://flyers.arcade-museum.com/videogames/show/2691). The matching grayscale 521 × 165 version is prepared for the final Pocket package.
+The image above uses the owner-supplied and approved cropped title artwork. It is not independently authenticated as an original cabinet scan. View the original archival arcade references: [North American flyer](https://flyers.arcade-museum.com/videogames/show/4578) • [European flyer](https://flyers.arcade-museum.com/videogames/show/2691). The approved [521 × 165 grayscale marquee](../docs/assets/marquees/lockloadu.png) ships in the Pocket package.
 
 ## Credits
 
-Original arcade game: Data East. FPGA development and Pocket port: BAZSET. See the [Dragon Gun project](../Dragon_Gun/) for the related hardware-core lineage. Complete component licensing and attribution will accompany the source release.
+Original arcade game: Data East. FPGA development and Pocket port: BAZSET. See the [Dragon Gun project](../Dragon_Gun/) for the related hardware-core lineage. See the [build guide](BUILD.md) and [component credits and licenses](THIRD_PARTY_NOTICES.txt) for the corresponding source and preserved donor notices.
 
 [BAZSET arcade website](https://bazset.github.io/OpenFPGA_BAZSET/) • [BAZSET on GitHub](https://github.com/bazset)
 

@@ -24,6 +24,7 @@ The existing BAZSET GUI ROM Builder remains available. These are offline Pocket 
 | [Great 1000 Miles Rally 2](../Great_1000_Miles_Rally_2/mra/README.md) | 2 | All emitted recipes passed real ROM output checks |
 | [Irem M62](../Irem_M62/mra/README.md) | 15 | All emitted recipes passed real ROM output checks |
 | [Krull](../Krull/mra/README.md) | 1 | All emitted recipes passed real ROM output checks |
+| [Locked 'n Loaded](../Locked_n_Loaded/mra/README.md) | 0 direct-launch; 1 builder-input reference | LNL1 requires preprocessing; exact native builder output verified; raw MRA interleave independently checked, no direct-launch conversion verified |
 | [Meikyū Jima](../Meikyu_Jima/mra/README.md) | 0 | Builder required — Custom JTFRAME graphics address permutation |
 | [Mr. Do!](../Mr_Do/mra/README.md) | 1 | All emitted recipes passed real ROM output checks |
 | [Mug Smashers](../Mug_Smashers/mra/README.md) | 1 | All emitted recipes passed real ROM output checks |

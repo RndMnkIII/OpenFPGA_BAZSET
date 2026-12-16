@@ -1,0 +1,35 @@
+{
+  "candidate": "L002",
+  "fit_checkpoint_path": "checkpoints/build/fit/receipt.json",
+  "fit_checkpoint_sha256": "aa74ef44996f3659a996f48b45251545132c352ef91292e0798790cca2989f61",
+  "fit_summary_path": "checkpoints/build/fit/output_dragongunpocket_p007_q025_bankb48/DragonGunPocket_P007_Q025_bankb48.fit.summary",
+  "fit_summary_sha256": "b3f0441f9269e9f6038dd99e2081e9e75bff12baea04bf91beee291d2c03b627",
+  "resources": {
+    "Logic utilization (in ALMs)": {
+      "capacity": 18480,
+      "used": 15811
+    },
+    "Total DSP Blocks": {
+      "capacity": 66,
+      "used": 39
+    },
+    "Total PLLs": {
+      "capacity": 4,
+      "used": 3
+    },
+    "Total RAM Blocks": {
+      "capacity": 308,
+      "used": 302
+    },
+    "Total block memory bits": {
+      "capacity": 3153920,
+      "used": 2448146
+    },
+    "Total pins": {
+      "capacity": 224,
+      "used": 224
+    }
+  },
+  "source_manifest_sha256": "960f752ddc618fa6e20161cfb468efaafd3c584bd6915b718fb3de3155732fa8",
+  "status": "PASS"
+}

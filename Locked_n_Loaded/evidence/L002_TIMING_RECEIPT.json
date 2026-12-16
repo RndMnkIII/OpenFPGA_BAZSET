@@ -1,0 +1,126 @@
+{
+  "gate": "L002 static timing gate",
+  "candidate": "L002",
+  "report_directory": "<local validation path omitted>/reports",
+  "pass_internal_sdram_timing": true,
+  "board_signoff": false,
+  "hardware_test_required": true,
+  "notes": "Internal FPGA timing and existing SDC budgets only. Asynchronous CRAM/SRAM, APF/scaler and physical board margins require separate engineering/hardware qualification.",
+  "failures": [],
+  "results": {
+    "timing_rows": 124,
+    "corners": [
+      "Fast 0C",
+      "Fast 85C",
+      "Slow 0C",
+      "Slow 85C"
+    ],
+    "worst_setup_ns": "0.209",
+    "worst_hold_ns": "0.036",
+    "worst_recovery_ns": "5.810",
+    "worst_removal_ns": "0.491",
+    "worst_minimum_pulse_width_ns": "0.434",
+    "timing_violating_rows": 0,
+    "cdc_accepted": 1554,
+    "uncovered_negative_count": 0,
+    "physical_worst_slack_ns": {
+      "fast_0_dram_capture_setup": "4.108",
+      "fast_0_dram_capture_hold": "2.246",
+      "fast_0_capture_bank_setup": "4.882",
+      "fast_0_capture_bank_hold": "3.087",
+      "fast_0_bank_dram_setup": "2.507",
+      "fast_0_bank_dram_hold": "4.203",
+      "fast_0_io_ports": "2.246",
+      "fast_85_dram_capture_setup": "3.912",
+      "fast_85_dram_capture_hold": "2.387",
+      "fast_85_capture_bank_setup": "4.744",
+      "fast_85_capture_bank_hold": "3.092",
+      "fast_85_bank_dram_setup": "2.504",
+      "fast_85_bank_dram_hold": "4.194",
+      "fast_85_io_ports": "2.387",
+      "slow_0_dram_capture_setup": "0.589",
+      "slow_0_dram_capture_hold": "4.433",
+      "slow_0_capture_bank_setup": "0.574",
+      "slow_0_capture_bank_hold": "4.065",
+      "slow_0_bank_dram_setup": "2.020",
+      "slow_0_bank_dram_hold": "3.981",
+      "slow_0_io_ports": "0.589",
+      "slow_85_dram_capture_setup": "0.462",
+      "slow_85_dram_capture_hold": "4.416",
+      "slow_85_capture_bank_setup": "0.488",
+      "slow_85_capture_bank_hold": "4.012",
+      "slow_85_bank_dram_setup": "2.047",
+      "slow_85_bank_dram_hold": "3.922",
+      "slow_85_io_ports": "0.462"
+    },
+    "physical_report_file_count": 135,
+    "phase_shadow_worst_slack_ns": {
+      "fast_0_phase_source_shadow_setup": "16.796",
+      "fast_0_phase_source_shadow_hold": "18.057",
+      "fast_0_phase_shadow_cpu_setup": "17.065",
+      "fast_0_phase_shadow_cpu_hold": "17.763",
+      "fast_85_phase_source_shadow_setup": "16.704",
+      "fast_85_phase_source_shadow_hold": "18.072",
+      "fast_85_phase_shadow_cpu_setup": "16.926",
+      "fast_85_phase_shadow_cpu_hold": "17.805",
+      "slow_0_phase_source_shadow_setup": "15.296",
+      "slow_0_phase_source_shadow_hold": "18.244",
+      "slow_0_phase_shadow_cpu_setup": "16.076",
+      "slow_0_phase_shadow_cpu_hold": "17.724",
+      "slow_85_phase_source_shadow_setup": "15.243",
+      "slow_85_phase_source_shadow_hold": "18.270",
+      "slow_85_phase_shadow_cpu_setup": "15.851",
+      "slow_85_phase_shadow_cpu_hold": "17.840"
+    },
+    "unconstrained_coverage_setup_hold": {
+      "Illegal Clocks": [
+        0,
+        0
+      ],
+      "Unconstrained Clocks": [
+        0,
+        0
+      ],
+      "Unconstrained Input Ports": [
+        52,
+        52
+      ],
+      "Unconstrained Input Port Paths": [
+        390,
+        390
+      ],
+      "Unconstrained Output Ports": [
+        118,
+        118
+      ],
+      "Unconstrained Output Port Paths": [
+        759,
+        759
+      ]
+    }
+  },
+  "evidence": {
+    "audit_run_receipt_sha256": "983167e5f2fe489b6a422a907b20188d883450120f0d161d642fe7bd425eec59",
+    "qualified_fit_receipt_sha256": "b325cf4444fada9e86e315c9fc6fdee1f8c886de09ff265220f3a0db3467a314",
+    "manifest_sha256": "960f752ddc618fa6e20161cfb468efaafd3c584bd6915b718fb3de3155732fa8",
+    "fit_receipt_sha256": "aa74ef44996f3659a996f48b45251545132c352ef91292e0798790cca2989f61",
+    "fit_summary_sha256": "b3f0441f9269e9f6038dd99e2081e9e75bff12baea04bf91beee291d2c03b627",
+    "sta_summary_sha256": "85e063499c4c41f219095283aaceccf8e5879b861040d83648a665321ca1d39e",
+    "audit_sdc_sha256": "4eaea512b2a52f927c13045caf0e9abd920c3600a683950cc893326c04b9e000",
+    "sta_log_sha256": "f5596bc594c5e56b72938ea61ed6fb8df9b51ff41aa5504c0b892accab98b664",
+    "inventory_sha256": "81fe93ce59bf9610b33068d49cd4d1eacf96686c9564990dde2a66037157e012",
+    "physical_log_sha256": "9ab45cdec7b14a17670f228b1a608f8003fd6c6fc10ed1a8148a61d2ebab9b31",
+    "physical_report_hashes_sha256": "9e8df491ba3bacbd43643ad801ca98047b8f62d544ca9d892c6d9345ef819ffd",
+    "sta_rpt_sha256": "d4728a116201ac7e5e86aba893633f7f2f81b249ed64d2d94f8405ef628ac553"
+  },
+  "status": "PASS",
+  "source_manifest_sha256": "960f752ddc618fa6e20161cfb468efaafd3c584bd6915b718fb3de3155732fa8",
+  "fit_receipt_sha256": "b325cf4444fada9e86e315c9fc6fdee1f8c886de09ff265220f3a0db3467a314",
+  "fit_checkpoint_sha256": "aa74ef44996f3659a996f48b45251545132c352ef91292e0798790cca2989f61",
+  "all_required_corners_pass": true,
+  "failing_endpoints": 0,
+  "worst_setup_slack_ns": 0.209,
+  "worst_hold_slack_ns": 0.036,
+  "audit_clone": "source_postfit_audit",
+  "isolated_sdc_sha256": "4eaea512b2a52f927c13045caf0e9abd920c3600a683950cc893326c04b9e000"
+}
