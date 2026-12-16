@@ -54,6 +54,24 @@ timing or fail the validator, `TIMING-FAIL` ZIPs, baseline runs and sweeps never
    EXE and everything else stay byte-identical (Golden Rule 61: the ROM contract is unchanged).
    Metadata is derived from the ZIP's own JSON, so upstream version/date bumps are kept; the repo
    copy is only compared (warning).
+
+   **The package is a separate core** that installs next to the original one. The workflow passes
+   `--author RndMnkIII --name-suffix _Analogizer --url https://github.com/RndMnkIII --icon
+   common/analogizer/pocket/icon.bin`, so the core folder becomes `Cores/RndMnkIII.<Name>_Analogizer`
+   (`core.json` author and shortname follow; the validator limits both to 31 characters and the
+   packager stops if a name would exceed it). `icon.bin` (the author icon) is the one of the
+   Analogizer Toolbox core. `info.txt` gets a notice in front (it is not the original author's
+   build), `ANALOGIZER_BUILD.txt` is added, and platform ids are unchanged, so the original and the
+   Analogizer core share the platform and its `Assets/<platform>/common/` folder.
+
+   **Assets.** A folder `Assets/<platform>/<original core id>/` is renamed to the new core id,
+   because the Pocket looks for a core's own game files in the folder named after the core.
+   Files in `Assets/<platform>/common/` are not renamed: both cores read them. Cores that keep
+   their ROMs in `common` (Blood Warrior, Chack'n Pop, Toki, Pack 'n Bang Bang, Gorf, Wizard of
+   Wor) need nothing; for the others (Irem M62, Sega System E, Mysterious Stones, Nintendo 8080,
+   Sunsoft) the `roms` folder made for the original core has to be copied into the new folder, or
+   made again. The included ROM Builder is the original one and still writes to the original
+   folder. The renamed folders are listed in each `.build.json` (`assets_folders_renamed`).
 6. `npx openfpga-validator@0.7.0 check <zip>` must exit 0.
 
 The package step refuses ROM-like entries (`.rom .sof .nv .eep .zip .7z .rbf`) and unusually large

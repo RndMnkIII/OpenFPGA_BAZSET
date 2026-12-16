@@ -8,6 +8,11 @@ It copies the author's ROM-free ZIP entry by entry and changes only:
   * Cores/<id>/core.json        -> platform id "analogizer" added, cartridge_adapter = 0;
   * Cores/<id>/data.json        -> data slot 10 "analogizer.bin" at 0xF7000000 added;
   * SHA256SUMS.txt (if the ZIP has one) -> the lines of the entries above.
+With --author / --name-suffix the package becomes a separate core that installs next to the
+original one: Cores/<author>.<shortname><suffix>/, and any Assets/<platform>/<old id>/ folder
+is renamed to the new id (Assets/<platform>/common/ is shared and stays). core.json gets the
+new author and shortname (and --url), --icon replaces the author icon (icon.bin), info.txt
+gets a notice in front and ANALOGIZER_BUILD.txt is added. Platform ids are not changed.
 The ROM Builder EXE, START_HERE, artwork, licences and every other entry are copied
 byte for byte, so the builder keeps the SHA-256 it was validated with (Golden Rule 61:
 the ROM contract does not change, so the passing builder is reused).
@@ -60,6 +65,50 @@ def slot_def(slot_id, address):
     }
 
 
+MAX_NAME = 31  # openfpga-validator 0.7.0: shortname and author at most 31 characters
+ICON_SIZE = 2592  # 36 x 36 pixels, 16 bits each, in the Pocket's icon.bin layout
+
+
+def new_identity(md, author, suffix):
+    """Return (author, shortname) of the Analogizer variant; fail if the validator would."""
+    short = md["shortname"]
+    if suffix and not short.endswith(suffix):
+        short += suffix
+    author = author or md["author"]
+    if len(short) > MAX_NAME or len(author) > MAX_NAME:
+        fail("%r / %r is longer than %d characters (the validator rejects it); shorten the suffix or the name" % (author, short, MAX_NAME))
+    return author, short
+
+
+def build_notice(old_id, new_id, display, renamed_assets, has_common):
+    lines = [
+        "%s - Analogizer build" % display,
+        "Core folder: Cores/%s (the original core is Cores/%s)" % (new_id, old_id),
+        "",
+        "Community build of the core with Analogizer support (analog video and SNAC",
+        "controllers, including N64 pads), made by RndMnkIII. It was not made, tested or",
+        "supported by the original author, and it has not been tested on hardware.",
+        "It installs next to the original core; it does not replace it.",
+        "",
+        "Settings: put analogizer.bin (Analogizer Toolbox) in Assets/analogizer/common/.",
+        "Without it the core behaves as a normal Pocket core.",
+        "",
+        "Game data: this ZIP contains no game ROMs. The ROM Builder and START_HERE.txt are",
+        "those of the original core and still name the original folders.",
+    ]
+    if renamed_assets:
+        lines += ["This core reads its own game files from:"]
+        for old, new in renamed_assets:
+            lines += ["  %s  (the original core uses %s)" % (new, old)]
+        lines += ["If the games do not show up, copy the roms folder that was made for the",
+                  "original core into the new folder."]
+    if has_common:
+        lines += ["Files in Assets/<platform>/common/ are shared with the original core and",
+                  "need no copy."]
+    lines += ["", "Source and build record: https://github.com/RndMnkIII/OpenFPGA_BAZSET", ""]
+    return "\n".join(lines).encode()
+
+
 def to_core_json(obj):
     changes = []
     md = obj["core"]["metadata"]
@@ -96,8 +145,8 @@ def to_data_json(obj, slot_id, address):
 def norm_core(obj):
     obj = json.loads(json.dumps(obj))
     md = obj["core"]["metadata"]
-    md.pop("version", None)
-    md.pop("date_release", None)
+    for k in ("version", "date_release", "author", "shortname", "url"):
+        md.pop(k, None)
     return obj
 
 
@@ -109,6 +158,10 @@ def main():
     ap.add_argument("--slot-id", type=int, default=10)
     ap.add_argument("--address", default="0xF7000000")
     ap.add_argument("--metadata-dir", default="", help="repo folder with core.json/data.json to compare")
+    ap.add_argument("--author", default="", help="author of the Analogizer variant (core folder <author>.<shortname><suffix>)")
+    ap.add_argument("--name-suffix", default="", help="appended to the core's shortname, e.g. _Analogizer")
+    ap.add_argument("--url", default="", help="metadata url of the variant (at most 63 characters)")
+    ap.add_argument("--icon", default="", help="author icon (icon.bin, %d bytes) for the variant" % ICON_SIZE)
     args = ap.parse_args()
 
     base_path, rbf_path, out = Path(args.base_zip), Path(args.rbf), Path(args.out)
@@ -170,49 +223,122 @@ def main():
                     "(version/date ignored). The ZIP uses the derived one; sync the repository copy." % f
                 )
 
+    # Identity of the variant: a separate core that installs next to the original one.
+    old_id = core_dir.split("/")[1]
+    new_id = old_id
+    rename_map = {}
+    renamed_assets = []
+    md_core = core_obj["core"]["metadata"]
+    display = md_core.get("description") or md_core["shortname"]
+    if args.author or args.name_suffix:
+        author, short = new_identity(md_core, args.author, args.name_suffix)
+        md_core["author"], md_core["shortname"] = author, short
+        if args.url:
+            if len(args.url) > 63:
+                fail("--url is longer than 63 characters")
+            md_core["url"] = args.url
+        new_id = "%s.%s" % (author, short)
+        c1.append("author %r, shortname %r (core folder %s)" % (author, short, new_id))
+    if new_id != old_id:
+        for n in names:
+            parts = n.split("/")
+            if parts[0] == "Cores" and len(parts) > 1 and parts[1] == old_id:
+                parts[1] = new_id
+            elif parts[0] == "Assets" and len(parts) > 2 and parts[2] == old_id:
+                parts[2] = new_id
+                folder = "/".join(parts[:3])
+                pair = ("/".join(n.split("/")[:3]), folder)
+                if pair not in renamed_assets:
+                    renamed_assets.append(pair)
+            rename_map[n] = "/".join(parts)
+        if len(set(rename_map.values())) != len(names):
+            fail("renaming the core folder made two entries collide")
+        for other in rename_map.values():
+            if other not in names and other in data:
+                fail("entry %s already exists" % other)
+    else:
+        rename_map = {n: n for n in names}
+    out_core_dir = rename_map[p_core].rsplit("/", 1)[0] + "/"
+
     new = {
-        p_core: dump(core_obj),
-        p_data: dump(data_obj),
-        p_bit: raw.translate(REV),
+        rename_map[p_core]: dump(core_obj),
+        rename_map[p_data]: dump(data_obj),
+        rename_map[p_bit]: raw.translate(REV),
     }
+
+    extra_names = []
+    if args.icon:
+        icon = Path(args.icon)
+        if not icon.is_file():
+            fail("icon not found: %s" % icon)
+        ib = icon.read_bytes()
+        if len(ib) != ICON_SIZE:
+            fail("icon %s is %d bytes, expected %d (36x36 icon.bin)" % (icon, len(ib), ICON_SIZE))
+        new[out_core_dir + "icon.bin"] = ib
+        c1.append("author icon replaced")
+    if new_id != old_id:
+        info_path = core_dir + "info.txt"
+        head = (
+            "Analogizer build by RndMnkIII of the core below.\n"
+            "Not made, tested or supported by the original author.\n\n"
+        ).encode()
+        new[out_core_dir + "info.txt"] = head + data.get(info_path, b"")
+        has_common = any(n.startswith("Assets/") and n.split("/")[2:3] == ["common"] for n in names)
+        notice_name = "ANALOGIZER_BUILD.txt"
+        if notice_name in data or notice_name in rename_map.values():
+            fail("the base ZIP already has %s" % notice_name)
+        new[notice_name] = build_notice(old_id, new_id, display, renamed_assets, has_common)
+        extra_names.append(notice_name)
 
     sums = "SHA256SUMS.txt"
     if sums in data:
         lines = []
         for line in data[sums].decode().splitlines():
             h, _, path = line.partition("  ")
-            lines.append("%s  %s" % (sha(new[path]), path) if path in new else line)
+            out_path = rename_map.get(path, path)
+            lines.append("%s  %s" % (sha(new[out_path]), out_path) if out_path in new else "%s  %s" % (h, out_path))
+        for e in extra_names:
+            lines.append("%s  %s" % (sha(new[e]), e))
         new[sums] = ("\n".join(lines) + "\n").encode()
 
+    out_names = [rename_map[n] for n in names] + extra_names
     with zipfile.ZipFile(out, "x") as zout:
         for info in infos:
-            zi = zipfile.ZipInfo(info.filename, info.date_time)
+            out_name = rename_map[info.filename]
+            zi = zipfile.ZipInfo(out_name, info.date_time)
             zi.compress_type = info.compress_type
             zi.external_attr = info.external_attr
-            zout.writestr(zi, new.get(info.filename, data[info.filename]))
+            zout.writestr(zi, new.get(out_name, data[info.filename]))
+        for e in extra_names:
+            zi = zipfile.ZipInfo(e, infos[0].date_time)
+            zi.compress_type = zipfile.ZIP_DEFLATED
+            zi.external_attr = 0o644 << 16
+            zout.writestr(zi, new[e])
 
     with zipfile.ZipFile(out) as z:
         if z.testzip() is not None:
             fail("ZIP integrity check failed")
-        if [i.filename for i in z.infolist()] != names:
+        if [i.filename for i in z.infolist()] != out_names:
             fail("entry list changed")
         for n in names:
-            want = new.get(n, data[n])
-            if z.read(n) != want:
+            want = new.get(rename_map[n], data[n])
+            if z.read(rename_map[n]) != want:
                 fail("verification mismatch: %s" % n)
 
     receipt = {
-        "core_dir": core_dir,
+        "core_dir": out_core_dir,
+        "base_core_dir": core_dir,
+        "assets_renamed": [list(p) for p in renamed_assets],
         "base_zip": str(base_path),
         "base_zip_sha256": sha(base_path.read_bytes()),
         "output_zip": out.name,
         "output_zip_sha256": sha(out.read_bytes()),
         "rbf_sha256": sha(raw),
         "rbf_size": len(raw),
-        "bitstream_entry_sha256": sha(new[p_bit]),
+        "bitstream_entry_sha256": sha(new[rename_map[p_bit]]),
         "base_bitstream_size": len(data[p_bit]),
         "changed_entries": sorted(new),
-        "copied_byte_identical": len(names) - len(new),
+        "copied_byte_identical": len([n for n in names if rename_map[n] not in new]),
         "metadata_changes": c1 + c2,
     }
     Path(str(out) + ".receipt.json").write_text(json.dumps(receipt, indent=2) + "\n")
