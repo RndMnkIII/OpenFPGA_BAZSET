@@ -28,7 +28,7 @@ Pushing the branches `baseline` or `sweep` does the same as those two inputs wit
 
 After a push to `analogizer`, every core that met timing, was packaged and passed the validator sends
 a release candidate: `<core>-analogizer.zip` and `<core>-analogizer.build.json` (source commit and
-link, Quartus version, fitter seed, worst setup slack, SHA-256 of the ZIP and of the bitstream,
+link, Quartus version, fitter seed, worst slack (setup, hold, recovery and removal), SHA-256 of the ZIP and of the bitstream,
 `hardware_tested: false`). The `publish` job puts them in the pre-release **`analogizer-latest`**
 (Releases page of the fork). It is created on first use; later runs replace only the assets of the
 cores they built, so the other cores keep theirs, each with its own `.build.json`. Cores that miss
