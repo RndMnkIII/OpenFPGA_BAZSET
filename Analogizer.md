@@ -9,8 +9,8 @@
 **Analog video and original-controller (SNAC) support for the BAZSET Analogue Pocket arcade cores.**
 
 ![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge)
-![Analogizer](https://img.shields.io/badge/ANALOGIZER-Source_integration-d97706?style=for-the-badge)
-![Hardware](https://img.shields.io/badge/BUILD_%26_HARDWARE_TEST-Pending-555?style=for-the-badge)
+![Analogizer](https://img.shields.io/badge/ANALOGIZER-11_cores_build_in_CI-d97706?style=for-the-badge)
+![Hardware](https://img.shields.io/badge/HARDWARE_TEST-Pending-555?style=for-the-badge)
 
 [📚 Analogizer wiki](https://github.com/RndMnkIII/Analogizer/wiki) · [🧾 Supported cores and configuration](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them) · [RndMnkIII on X](https://x.com/RndMnkIII)
 
@@ -20,7 +20,7 @@
 
 ## Status
 
-This branch adds [Analogizer](https://github.com/RndMnkIII/Analogizer/wiki) support to five BAZSET cores. The game logic of every core is untouched: the changes are top-level wiring, Analogizer-only video taps that only observe existing signals, build-file entries and Pocket metadata. Every modified source file carries a dated modification notice, and every change is listed in [Changes made to each core](#changes-made-to-each-core).
+This repository adds [Analogizer](https://github.com/RndMnkIII/Analogizer/wiki) support to twelve BAZSET cores. Five carry the integration in git (Blood Warrior, B.Rap Boys, Chack'n Pop, Toki, Pack 'n Bang Bang); the other seven (Irem M62, Sega System E, Mysterious Stones, Nintendo 8080, Sunsoft Arcade Collection, Gorf, Wizard of Wor) get it generated at build time from the author's current sources (see [docs/ANALOGIZER_CI.md](docs/ANALOGIZER_CI.md)). The game logic of every core is untouched: the changes are top-level wiring, Analogizer-only video taps that only observe existing signals, build-file entries and Pocket metadata. Every modified source file carries a dated modification notice, and every change is listed in [Changes made to each core](#changes-made-to-each-core).
 
 **Built in GitHub Actions, not tested on hardware.** On 2026-12-15 the cores were compiled for the first time with Quartus Prime Lite 17.0.2 in GitHub Actions (see [Quartus results](#quartus-results) and [docs/ANALOGIZER_CI.md](docs/ANALOGIZER_CI.md)): Chack'n Pop, Toki, Pack 'n Bang Bang and Blood Warrior (with a recorded fitter seed) meet timing, and so do seven more cores whose support is generated at build time (Irem M62, Sega System E, Mysterious Stones, Nintendo 8080, Sunsoft with a recorded seed, Gorf, Wizard of Wor); B.Rap Boys, Taito L, UPL and Mr. Do! Castle Family do not fit with the Analogizer layer, and Krull misses timing already without it. No core has been tested on hardware for this change. The release ZIPs and bitstreams in the repository are still the pre-Analogizer builds, and the release versions, qualifications and `RELEASE_VALIDATION.json` records still describe those builds. Do not treat any Analogizer build as a qualified release until it has its own Quartus timing check, hardware test and validated ZIP (see [Adding or changing core code](#adding-or-changing-core-code)).
 
@@ -79,9 +79,58 @@ The wiki is the authoritative reference for the adapter itself. This page docume
 <td>New <code>rtl/packbang_analogizer_video.sv</code> observes the native pixel stream (fractional 4.9152 MHz enable, 320 × 256 total).</td>
 <td><strong>Provisional sync.</strong> The core defines no HS or VS, so the module places HS at h = 272–295 and VS at lines 244–246 inside the existing blanking. <code>SOURCE_LOCK.json</code> re-hashed.</td>
 </tr>
+<tr>
+<td><a href="Irem_M62/">Irem M62</a></td>
+<td>40 MHz</td>
+<td>384</td>
+<td><strong>Generated at build time</strong> from the author's sources. <code>m62_pocket_glue</code> exports the board clock, pixel enable, syncs, blanks and RGB.</td>
+<td>Meets timing in CI (setup +2.11 ns).</td>
+</tr>
+<tr>
+<td><a href="Sega_System_E/">Sega System E</a></td>
+<td>53.693175 MHz</td>
+<td>256</td>
+<td><strong>Generated at build time</strong> from the author's sources. <code>systeme_pocket_glue</code> exports the clock, pixel enable, syncs, blanks and the 12-bit colour widened to RGB.</td>
+<td>Meets timing in CI (setup +1.93 ns). The build adds a link for <code>rtl/mboot.mif</code>.</td>
+</tr>
+<tr>
+<td><a href="Mysterious_Stones/">Mysterious Stones</a></td>
+<td>48 MHz</td>
+<td>256</td>
+<td><strong>Generated at build time</strong> from the author's sources. <code>stones_adapter</code> exports the raster, passed up through <code>stones_pocket_glue</code>.</td>
+<td>Meets timing in CI (setup +5.54 ns).</td>
+</tr>
+<tr>
+<td><a href="Nintendo_8080/">Nintendo 8080</a></td>
+<td>50.4 MHz</td>
+<td>256</td>
+<td><strong>Generated at build time</strong> from the author's sources. <code>n8080_adapter</code> exports the native raster (clock, pixel enable, syncs, blanks and RGB).</td>
+<td>Meets timing in CI (setup +2.16 ns).</td>
+</tr>
+<tr>
+<td><a href="Sunsoft_Arcade_Collection/">Sunsoft Arcade Collection</a></td>
+<td>40 MHz</td>
+<td>256</td>
+<td><strong>Generated at build time</strong> from the author's sources. <code>sunsoft_adapter</code> exports the native raster (clock, pixel enable, syncs, blanks and RGB).</td>
+<td>Meets timing in CI with fitter seed 2 (setup +5.36 ns).</td>
+</tr>
+<tr>
+<td><a href="Gorf/">Gorf</a></td>
+<td>14.318 MHz</td>
+<td>360</td>
+<td><strong>Generated at build time</strong> from the author's sources. <code>gorf_pocket_glue</code> exports the clock, pixel enable, syncs, blanks and RGB.</td>
+<td>Meets timing in CI (setup +5.01 ns).</td>
+</tr>
+<tr>
+<td><a href="Wizard_of_Wor/">Wizard of Wor</a></td>
+<td>14.318 MHz</td>
+<td>360</td>
+<td><strong>Generated at build time</strong> from the author's sources. The same <code>gorf_pocket_glue</code> module of its own project.</td>
+<td>Meets timing in CI (setup +3.78 ns).</td>
+</tr>
 </table>
 
-**Not included in this branch:** [Turtle Ship](Turtle_Ship/) (a jtframe core, left exactly as in `main`) and [Capcom CPS III](CPS3/) (out of scope).
+**No build:** Taito L System, UPL Arcade Collection and Mr. Do! Castle Family do not fit in the device with the Analogizer layer, and Krull does not meet timing even without it (see [Quartus results](#quartus-results)). **Not included:** [Turtle Ship](Turtle_Ship/) (a jtframe core), [Capcom CPS III](CPS3/) (out of scope) and the cores not listed here.
 
 Every Analogizer core lists `"analogizer"` as its second platform id and uses the integer `0` for `core.framework.hardware.cartridge_adapter`, because the Analogizer needs cartridge-port power. This follows the [BAZSET release rules](AGENTS.md).
 

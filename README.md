@@ -558,17 +558,24 @@ Rescue hostages in an alien-infested spaceship. In development; no public instal
 
 ## 🎛️ Analogizer support
 
-Five cores in this collection can drive the [Analogizer](https://github.com/RndMnkIII/Analogizer/wiki) adapter on the Pocket's cartridge port for analog video (RGBS, RGsB, YPbPr, Y/C and scandoubler modes) and original SNAC controllers. The game logic of every core is unchanged.
+Twelve cores in this collection are prepared for the [Analogizer](https://github.com/RndMnkIII/Analogizer/wiki) adapter on the Pocket's cartridge port for analog video (RGBS, RGsB, YPbPr, Y/C and scandoubler modes) and original SNAC controllers (including N64 pads). The game logic of every core is unchanged. Eleven of them have a community build that meets timing in GitHub Actions.
 
 | Core | Analogizer support |
 |---|---|
-| [Blood Warrior](Blood_Warrior/) | Source integration |
-| [B.Rap Boys](B_Rap_Boys/) | Source integration |
-| [Chack'n Pop](Chack_n_Pop/) | Source integration |
-| [Pack 'n Bang Bang](Pack_n_Bang_Bang/) | Source integration, provisional sync |
-| [Toki](Toki/) | Source integration (development preview) |
+| [Blood Warrior](Blood_Warrior/) | Source integration; CI build meets timing (fitter seed 2) |
+| [B.Rap Boys](B_Rap_Boys/) | Source integration; **does not fit** in the device with the Analogizer layer |
+| [Chack'n Pop](Chack_n_Pop/) | Source integration; CI build meets timing |
+| [Pack 'n Bang Bang](Pack_n_Bang_Bang/) | Source integration, provisional sync; CI build meets timing |
+| [Toki](Toki/) | Source integration (development preview); CI build meets timing |
+| [Irem M62](Irem_M62/) | Generated at build time; CI build meets timing |
+| [Sega System E](Sega_System_E/) | Generated at build time; CI build meets timing |
+| [Mysterious Stones](Mysterious_Stones/) | Generated at build time; CI build meets timing |
+| [Nintendo 8080](Nintendo_8080/) | Generated at build time; CI build meets timing |
+| [Sunsoft Arcade Collection](Sunsoft_Arcade_Collection/) | Generated at build time; CI build meets timing (fitter seed 2) |
+| [Gorf](Gorf/) | Generated at build time; CI build meets timing |
+| [Wizard of Wor](Wizard_of_Wor/) | Generated at build time; CI build meets timing |
 
-**Status:** source integration only. Pack 'n Bang Bang has been compiled once and did not yet meet timing; the other cores have not been rebuilt, and none has been tested on hardware, and the downloadable ZIPs are still the previous builds. Community Analogizer builds are compiled in GitHub Actions and packaged on top of the published ZIPs: see [docs/ANALOGIZER_CI.md](docs/ANALOGIZER_CI.md). [Turtle Ship](Turtle_Ship/) and [Capcom CPS III](CPS3/) are not included.
+**Status:** community builds are compiled in GitHub Actions (Quartus Prime Lite 17.0.2) on top of the published ZIPs and published as a pre-release, [analogizer-latest](https://github.com/RndMnkIII/OpenFPGA_BAZSET/releases/tag/analogizer-latest). None has been tested on hardware, and the ZIPs in this repository are still the previous builds. Taito L System, UPL Arcade Collection and Mr. Do! Castle Family do not fit in the device with the Analogizer layer, and Krull does not meet timing even without it, so they have no build. [Turtle Ship](Turtle_Ship/) and [Capcom CPS III](CPS3/) are not included; the other cores are not covered yet. Details and how it is built: [docs/ANALOGIZER_CI.md](docs/ANALOGIZER_CI.md).
 
 Read [Analogizer.md](Analogizer.md) for per-core details, the `analogizer.bin` setup, the list of changed files and how to change core code. See also the [Analogizer wiki](https://github.com/RndMnkIII/Analogizer/wiki), its [supported cores and configuration page](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them) and follow its author, RndMnkIII, on [X](https://x.com/RndMnkIII).
 
