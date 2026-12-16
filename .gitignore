@@ -41,6 +41,7 @@
 !Turtle_Ship/build/msg.bin
 !Turtle_Ship/source/cores/turtship/cfg/msg.bin
 !Toki/**/microrom.mem
+!common/analogizer/pocket/icon.bin
 !Toki/**/nanorom.mem
 !Toki/**/bazset_stereo_font.hex
 
