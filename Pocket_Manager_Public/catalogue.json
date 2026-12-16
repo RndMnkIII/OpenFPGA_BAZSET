@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": "ddf4a5aa19a436bf559c08af114cbfff6c7f2f2e",
+  "revision": "7207b3bdbcfb229c45ea7985888cbe88b9aa63ea",
   "cores": [
     {
       "id": "asuka_and_asuka",
@@ -9784,9 +9784,114 @@
       "artwork_size": 77777,
       "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/07b2af7f4a93ff52c20063d472ffd5676952aac721e8fa89ec0b241ce326aa7b.jpg",
       "first_release_at": "2026-12-14T01:21:34+00:00"
+    },
+    {
+      "id": "zero_team_usa",
+      "title": "Zero Team USA",
+      "version": "0.1.0",
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/7207b3bdbcfb229c45ea7985888cbe88b9aa63ea/Zero_Team_USA/ZeroTeamUSA_Pocket.zip",
+      "package_sha256": "0ac1beee15accc6e9a5c0729c1ab2ecdb5216be4af10da61e83eacdb82a2ed31",
+      "package_size": 888254,
+      "core_ids": [
+        "bazset.ZeroTeamUSA"
+      ],
+      "platform_ids": [
+        "zeroteamusa"
+      ],
+      "files": [
+        {
+          "path": "Assets/zeroteamusa/common/README.txt",
+          "sha256": "eb359e32041de36fc383a033069050c923087fb3113062e8ca53e7fcbaa6030c",
+          "size": 89
+        },
+        {
+          "path": "Cores/bazset.ZeroTeamUSA/audio.json",
+          "sha256": "5d3d74f35364df9be2096196a8e9ebf89c9d7685adffc0f33e48812dc17e2cf1",
+          "size": 51
+        },
+        {
+          "path": "Cores/bazset.ZeroTeamUSA/bitstream.rbf_r",
+          "sha256": "f5c76fc6021de2b3dfe02ba2961c0a490dbd60526406eb0b8f2d1dabb06ba440",
+          "size": 1857996
+        },
+        {
+          "path": "Cores/bazset.ZeroTeamUSA/core.json",
+          "sha256": "88f24a4661ca25c7d74165e32304f1ccdb617f8286ab2a6faeee0817aea6ee37",
+          "size": 804
+        },
+        {
+          "path": "Cores/bazset.ZeroTeamUSA/data.json",
+          "sha256": "74c333f9a26bead47c135322289b4a17341dbdd2fabfda2189fde6312129dc7b",
+          "size": 425
+        },
+        {
+          "path": "Cores/bazset.ZeroTeamUSA/icon.bin",
+          "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+          "size": 2592
+        },
+        {
+          "path": "Cores/bazset.ZeroTeamUSA/info.txt",
+          "sha256": "a181fa660da666aae67cae9f71fa3cb8acf7d89a5436c1918ede9332032cb11c",
+          "size": 145
+        },
+        {
+          "path": "Cores/bazset.ZeroTeamUSA/input.json",
+          "sha256": "fe9d3ed76d8b60ddfae1dffd4d362dc542632093994bc0598145b86aa47feccf",
+          "size": 8533
+        },
+        {
+          "path": "Cores/bazset.ZeroTeamUSA/interact.json",
+          "sha256": "580c68b0509f23f6c9c4f8fdab56d3ae8331383e0470bd0e4b9ecf05ad126436",
+          "size": 76
+        },
+        {
+          "path": "Cores/bazset.ZeroTeamUSA/variants.json",
+          "sha256": "74f6e88ddfe0a4eeaf8846627625e35528cf90dc4887dbe82abb77bab48bed04",
+          "size": 79
+        },
+        {
+          "path": "Cores/bazset.ZeroTeamUSA/video.json",
+          "sha256": "5142346fa00aa09f4fe6f79045d0f8661dbaacd34d80cfb0d28896fbe879feb6",
+          "size": 596
+        },
+        {
+          "path": "Platforms/_images/zeroteamusa.bin",
+          "sha256": "c7982db87a108aeeee58624b6c3c38d9e27c30fa3d6538d4d22b01965ca2b2fd",
+          "size": 171930
+        },
+        {
+          "path": "Platforms/zeroteamusa.json",
+          "sha256": "2ca52447c2886c92b536db98848c88f7f87a3798a0718b7cbaaf954b9402c270",
+          "size": 159
+        }
+      ],
+      "adapter": "adapters/by-sha256/0dcea0c92e0f8fe0dc3ccf005b3e4e11c0f756f2ec97644e07695d12023830ab/zero_team_usa.exe",
+      "adapter_sha256": "0dcea0c92e0f8fe0dc3ccf005b3e4e11c0f756f2ec97644e07695d12023830ab",
+      "extras": [],
+      "mode": "common",
+      "games": [
+        {
+          "title": "Zero Team USA",
+          "output": "Assets/zeroteamusa/common/zeroteamusa.rom",
+          "canonical_output": "Assets/zeroteamusa/common/zeroteamusa.rom",
+          "archives": [
+            "zeroteam.zip"
+          ],
+          "sha256": "97e23be4e1effc74ceb66d9ae9d4dbd4f6c3300cb28eb78f5850cd506ab917ee",
+          "size": 14680064,
+          "legacy_outputs": []
+        }
+      ],
+      "release_date": "2026-12-15",
+      "studio": "Seibu Kaihatsu · 1993",
+      "description": "A team-based arcade brawler.",
+      "artwork_sha256": "2df8e67c41fbc070e3de8c6b65e01b4ce4f82ce330fa14bc0b0367c9880d5630",
+      "artwork_size": 100902,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/2df8e67c41fbc070e3de8c6b65e01b4ce4f82ce330fa14bc0b0367c9880d5630.jpg",
+      "first_release_at": "2026-12-16T00:37:00.260464Z"
     }
   ],
-  "generated_at": "2026-12-15T16:45:42.251336Z",
+  "generated_at": "2026-12-16T00:37:00.260464Z",
   "previews": [
     {
       "id": "cps3",
