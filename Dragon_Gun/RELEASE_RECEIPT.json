@@ -125,5 +125,13 @@
   ],
   "openfpga_validator_version": "0.7.0",
   "openfpga_validator_exit_code": 0,
-  "independent_board_checklist_pass": false
+  "independent_board_checklist_pass": false,
+  "frozen_windows_builder_both_regions_verified": true,
+  "library_submission": {
+    "issue": 2383,
+    "workflow": 49804370871,
+    "download_validator_exit_code": 0,
+    "source_path_registered": true,
+    "inventory_update_run": 49804498954
+  }
 }
