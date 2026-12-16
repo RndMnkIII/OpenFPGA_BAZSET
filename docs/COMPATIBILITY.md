@@ -7,7 +7,7 @@
 
 [🎮 Arcade Collection](https://bazset.github.io/OpenFPGA_BAZSET/) · [GitHub catalogue](../README.md) · [ROM Builder guide](ROM_BUILDER_GUIDE.md) · [MRA coverage](MRA_COVERAGE.md) · [What's new](WHATS_NEW.md)
 
-**36 released · 6 development / experimental · 42 total**
+**37 released · 5 development / experimental · 42 total**
 
 </div>
 
@@ -54,6 +54,7 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 | [Sega System 1 / 2](../Sega_System_1_2/) | Released | 1.0.1 (P001) | Varies by title | Owner smoke test passed; full catalogue and multiplayer unverified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_1_2/SegaSystem12_Pocket.zip) |
 | [Sega System E Arcade Multi](../Sega_System_E/) | Released | 1.0.1 (P003) | Horizontal and vertical | Owner-tested; multiplayer and Dock not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_E/Sega_System_E_Pocket.zip) |
 | [Seicross Arcade Multi](../Seicross/) | Released | 1.0.2 (P001) | Horizontal and vertical | Five selectable sets including Sector Zone and Radical Radial (Japan); owner-tested; multiplayer and Dock not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seicross/Seicross_Pocket.zip) |
+| [Seta 68K Arcade Collection](../Seta_68K/) | Released | 1.0.0 (P069R) | Mixed horizontal/vertical | Timing closed; owner-tested Pocket; Dock not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seta_68K/Seta_68K_Arcade_Collection_Pocket.zip) |
 | [Solomon's Key](../Solomons_Key/) | Released | 1.0.0 (P002) | Horizontal | Owner-tested; timing unqualified; multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Solomons_Key/SolomonsKey_Pocket.zip) |
 | [Sunsoft Arcade Collection](../Sunsoft_Arcade_Collection/) | Released | 1.0.1 (P004) | Horizontal 240 x 224 | Owner-tested; seven titles; Pettan Pyuu HLE provisional; Dock/multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sunsoft_Arcade_Collection/SunsoftArcadeCollection_Pocket.zip) |
 | [Taito F2 Arcade Collection](../Taito_F2/) | Released | 1.0.1 (P101) | Horizontal and vertical | Owner-tested P101; timing and fitted sprite audit passed; Dock/multiplayer not separately verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip) |
@@ -75,7 +76,6 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 | [Chase H.Q.](../Chase_HQ/) | In development | No release | Horizontal | Boot and hardware not qualified | None |
 | [Dragon Gun](../Dragon_Gun/) | 🟠 In development | No release | Not verified | Not verified on Pocket | None |
 | [Gals Panic II](../Gals_Panic_II/) | 🟠 In development — P029 experimental preview; known percentage/background issues; timing not closed | P029 (0.29.0-experimental) | Vertical | Not fully qualified | [Experimental ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip) |
-| [Seta 68K Arcade Collection](../Seta_68K/) | 🟠 In development | No release (P035 engineering fit; timing not closed) | Mixed horizontal/vertical targets | Startup simulations only; Pocket/Dock and multiplayer not verified | None |
 | [Space Gun](../Space_Gun/) | 🟠 In development | No release | Not verified | Not verified on Pocket | None |
 
 > **Released** means a public installable package, not a promise that every feature or configuration is fully qualified. B.Rap Boys M15 retains the documented timing qualification caveat; CPS III P066 is a historical, non-timing-closed experimental preview. Original arcade orientation and multiplayer do not automatically imply equivalent Pocket options.
@@ -116,6 +116,7 @@ All public packages omit game ROMs. Use the included builder where provided and 
 | [Sega System 1 / 2](../Sega_System_1_2/) | [59 game/version profiles](../Sega_System_1_2/#game-and-mame-rom-catalogue) | [Game guide](../Sega_System_1_2/) | Native batch builder and ROM preflight included |
 | [Sega System E Arcade Multi](../Sega_System_E/) |fantzn2.zip, hangonjr.zip, megrescu.zip, opaopa.zip, ridleofp.zip, slapshtr.zip, tetrisse.zip, transfrm.zip, astrofl.zip | [Guide](../Sega_System_E/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Seicross Arcade Multi](../Seicross/) |seicross.zip, friskyt.zip, radrad.zip, sectrzon.zip, radradj.zip | [Guide](../Seicross/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
+| [Seta 68K Arcade Collection](../Seta_68K/) | 27 primary MAME sets; [game list](../Seta_68K/#planned-game-targets) | [Controls](../Seta_68K/#play-controls) | [ROM Builder and MRA](../Seta_68K/mra/) |
 | [Solomon's Key](../Solomons_Key/) | solomon.zip (arcade) | [Guide](../Solomons_Key/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Sunsoft Arcade Collection](../Sunsoft_Arcade_Collection/) | ikki.zip, markham.zip, strnskil.zip, banbam.zip, farmer.zip, guiness.zip, pettanp.zip | [Guide](../Sunsoft_Arcade_Collection/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Taito F2 Arcade Collection](../Taito_F2/) |26 primary MAME archives, cameltryj.zip, dinorexj.zip, dondokodj.zip, driftoutj.zip, euroch92j.zip, finalbj.zip, htherou.zip, runark.zip, gunfrontj.zip, mizubaku.zip, megablstj.zip, metalbj.zip, pulirulaj.zip, majest12j.zip, ninjakj.zip, thundfoxj.zip | [Game and ROM catalogue](../Taito_F2/#game-and-mame-rom-catalogue) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
@@ -137,7 +138,6 @@ All public packages omit game ROMs. Use the included builder where provided and 
 | [Chase H.Q.](../Chase_HQ/) | `chasehq.zip` (World; planned) | [Development page](../Chase_HQ/README.md) | Not released |
 | [Dragon Gun](../Dragon_Gun/) | Not finalized | [Development page](../Dragon_Gun/README.md) | Not released |
 | [Gals Panic II](../Gals_Panic_II/) | Parent / regional MAME archives | [Guide](../Gals_Panic_II/) | Included; manual copy to Assets/gp2_bazset/common/ |
-| [Seta 68K Arcade Collection](../Seta_68K/) | 27 candidate primary MAME archives; [full target list](../Seta_68K/#planned-game-targets) | [Development controls](../Seta_68K/#play-controls) | Private Windows GUI: 27/27 ROM conversions verified; no public builder |
 | [Space Gun](../Space_Gun/) | Not finalized | [Development page](../Space_Gun/README.md) | Not released |
 
 High-score saving, link play, save states, filters and controller compatibility are **not assumed**. Check the individual game notes for confirmed features.

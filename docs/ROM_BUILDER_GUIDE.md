@@ -220,3 +220,6 @@ Asuka Shoot ’em Up Collection includes five selectable sets: Asuka & Asuka (Wo
 ### Wizard of Wor: speech-chip archive
 
 Choose both `wow.zip` and `votrsc01.zip` (SC-01, not SC-01A) in the [Wizard of Wor native builder](../Wizard_of_Wor/BAZSET_Wizard_of_Wor_ROM_Builder.exe). It writes `Assets/wizardofwor/common/Wizard of Wor.rom` to the SD root and verifies the complete output hash. No ROMs are distributed.
+
+## Seta 68K Arcade Collection
+The [ROM-free ZIP](../Seta_68K/Seta_68K_Arcade_Collection_Pocket.zip) includes the Windows ROM builder and 27 MRA reference recipes. The Pocket Manager builds and installs the same ST69 prepacked format using your own MAME sets.

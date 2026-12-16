@@ -1,4 +1,9 @@
 <div align="center">
+
+## December 15, 2026 - Seta 68K Arcade Collection 1.0.0
+
+- Owner-tested P069R: timing closed; 27 primary game profiles. ROM-free package includes Windows builder, 27 MRA reference recipes and greyscale Pocket marquee.
+
 <img src="assets/bazset-logo-transparent.png" alt="BAZSET" width="180">
 
 # What's new

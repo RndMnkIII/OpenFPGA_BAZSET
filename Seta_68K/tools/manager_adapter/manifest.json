@@ -1,0 +1,576 @@
+{
+  "game": "Seta 68K Arcade",
+  "publisher": "Seta / arcade collection",
+  "core_version": "P022 scaffold (NOT INSTALLABLE)",
+  "mame_version": "0.289",
+  "asset_directory": "Assets/seta68k/bazset.Seta68K/roms",
+  "variants": [
+    {
+      "title": "Athena no Hatena?",
+      "output": "atehate.rom",
+      "archives": [
+        "atehate.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"atehate.zip\" md5=\"none\" address=\"0x30000000\">\n        \n        <interleave output=\"16\">\n            <part name=\"fs001001.evn\" crc=\"4af1f273\" map=\"01\" />\n            <part name=\"fs001002.odd\" crc=\"c7ca7a85\" map=\"10\" />\n        </interleave>\n        \n        <part name=\"fs001003.gfx\" crc=\"8b17e431\" />\n        \n        <part name=\"fs001004.pcm\" crc=\"f9344ce5\" />\n    </rom>\n\n    ",
+      "size": 4194316,
+      "payload_size": 4194304,
+      "sha256": "55c9657954c4a327fb961a90c7178825e23271f2a5498eddd02d5742f2fb70db",
+      "game": 6,
+      "layout": 0,
+      "half": 524288,
+      "invert": 0,
+      "dips": [
+        255,
+        255,
+        255
+      ],
+      "flip": 0
+    },
+    {
+      "title": "Blandia",
+      "output": "blandia.rom",
+      "archives": [
+        "blandia.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"blandia.zip\" md5=\"none\" address=\"0x30000000\">\n        \n        <interleave output=\"16\">\n            <part name=\"ux001001.u3\" crc=\"2376a1f3\" map=\"01\" />\n            <part name=\"ux001002.u4\" crc=\"b915e172\" map=\"10\" />\n        </interleave>\n        <part repeat=\"524288\">00</part>\n        <interleave output=\"16\">\n            <part name=\"ux001003.u202\" crc=\"98052c63\" map=\"12\" />\n        </interleave>\n        \n        <part name=\"ux001008.u64\" crc=\"413647b6\" />\n        <part name=\"ux001007.u201\" crc=\"4440fdd1\" />\n        <part name=\"ux001006.u63\" crc=\"abc01cf7\" />\n        <part name=\"ux001005.u200\" crc=\"bea0c4a5\" />\n        \n        <interleave output=\"24\">\n            <part name=\"ux001009.u65\" crc=\"bc6f6aea\" offset=\"0x0\" length=\"0x40000\" map=\"001\" />\n            <part name=\"ux001010.u66\" crc=\"bd7f7614\" offset=\"0x0\" length=\"0x80000\" map=\"120\" />\n        </interleave>\n        <part repeat=\"262144\">FF 00 00</part>\n        \n        <part repeat=\"524288\">00</part>\n        \n        <interleave output=\"24\">\n            <part name=\"ux001011.u67\" crc=\"5efe0397\" offset=\"0x0\" length=\"0x40000\" map=\"001\" />\n            <part name=\"ux001012.u068\" crc=\"f29959f6\" offset=\"0x0\" length=\"0x80000\" map=\"120\" />\n        </interleave>\n        <part repeat=\"262144\">FF 00 00</part>\n        \n        <part repeat=\"524288\">00</part>\n        \n        <part name=\"ux001013.u69\" crc=\"5cd273cd\" />\n        <part name=\"ux001014.u70\" crc=\"86b49b4e\" />\n        <part repeat=\"524288\">00</part>\n    </rom>\n\n    ",
+      "size": 12582924,
+      "payload_size": 12582912,
+      "sha256": "c411ab197b7767b45701bad46ea3602df0553721c5f7b2bd1c7a4859c5a5fe55",
+      "game": 26,
+      "layout": 2,
+      "half": 1048576,
+      "invert": 0,
+      "dips": [
+        255,
+        255,
+        255
+      ],
+      "flip": 0
+    },
+    {
+      "title": "Block Carnival / Thunder & Lightning 2",
+      "output": "blockcar.rom",
+      "archives": [
+        "blockcar.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"blockcar.zip\" md5=\"none\" address=\"0x30000000\">\n        \n        <interleave output=\"16\">\n            <part name=\"u1.a1\" crc=\"4313fb00\" map=\"01\" />\n            <part name=\"u4.a3\" crc=\"2237196d\" map=\"10\" />\n        </interleave>\n        \n        <part repeat=\"786432\">00</part>\n        \n        <part name=\"bl-chr-0.u6.j3\" crc=\"a33300ca\" />\n        <part name=\"bl-chr-1.u9.l3\" crc=\"563de808\" />\n        \n        <part repeat=\"1048576\">00</part>\n        \n        <part name=\"bl-snd-0.u39.a13\" crc=\"9c2130a2\" />\n    </rom>\n\n    ",
+      "size": 4194316,
+      "payload_size": 4194304,
+      "sha256": "483d533895e823510a33b40786428828fa00341d0b1e9df0a13a7a788b38b1ce",
+      "game": 3,
+      "layout": 0,
+      "half": 262144,
+      "invert": 0,
+      "dips": [
+        255,
+        255,
+        239
+      ],
+      "flip": 0
+    },
+    {
+      "title": "Daioh",
+      "output": "daioh.rom",
+      "archives": [
+        "daioh.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"daioh.zip\" md5=\"none\" address=\"0x30000000\">\n        \n        <interleave output=\"16\">\n            <part name=\"fg001001.u3\" crc=\"e1ef3007\" map=\"01\" />\n            <part name=\"fg001002.u4\" crc=\"5e3481f9\" map=\"10\" />\n        </interleave>\n        \n        <part repeat=\"1048576\">00</part>\n        \n        <part name=\"fg-001-004\" crc=\"9ab0533e\" />\n        <part name=\"fg-001-003\" crc=\"1c9d51e2\" />\n        \n        <part repeat=\"2097152\">00</part>\n        \n        <interleave output=\"16\">\n            <part name=\"fg-001-005\" crc=\"c25159b9\" map=\"12\" />\n        </interleave>\n        \n        <interleave output=\"16\">\n            <part name=\"fg-001-006\" crc=\"2052c39a\" map=\"12\" />\n        </interleave>\n        \n        <part name=\"fg-001-007\" crc=\"4a2fe9e0\" />\n    </rom>\n\n    ",
+      "size": 11534348,
+      "payload_size": 11534336,
+      "sha256": "9feeb7efec225cac4955fad201b7c9fbcac3efb7c6d7fccd95df67be0b8f835b",
+      "game": 12,
+      "layout": 2,
+      "half": 524288,
+      "invert": 0,
+      "dips": [
+        255,
+        127,
+        255
+      ],
+      "flip": 0
+    },
+    {
+      "title": "Dragon Unit / Castle of Dragon",
+      "output": "drgnunit.rom",
+      "archives": [
+        "drgnunit.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"drgnunit.zip\" md5=\"none\" address=\"0x30000000\">\n        \n        <interleave output=\"16\">\n            <part name=\"prg-e.bin\" crc=\"728447df\" map=\"01\" />\n            <part name=\"prg-o.bin\" crc=\"b2f58ecf\" map=\"10\" />\n        </interleave>\n        <part repeat=\"524288\">00</part>\n        \n        <part repeat=\"262144\">00</part>\n        \n        <interleave output=\"16\">\n            <part name=\"obj-2.bin\" crc=\"d7f6ab5a\" map=\"01\" />\n            <part name=\"obj-1.bin\" crc=\"53a95b13\" map=\"10\" />\n        </interleave>\n        <interleave output=\"16\">\n            <part name=\"obj-6.bin\" crc=\"80b801f7\" map=\"01\" />\n            <part name=\"obj-5.bin\" crc=\"6b87bc20\" map=\"10\" />\n        </interleave>\n        <interleave output=\"16\">\n            <part name=\"obj-4.bin\" crc=\"60d17771\" map=\"01\" />\n            <part name=\"obj-3.bin\" crc=\"0bccd4d5\" map=\"10\" />\n        </interleave>\n        <interleave output=\"16\">\n            <part name=\"obj-8.bin\" crc=\"826c1543\" map=\"01\" />\n            <part name=\"obj-7.bin\" crc=\"cbaa7f6a\" map=\"10\" />\n        </interleave>\n        \n        <interleave output=\"16\">\n            <part name=\"scr-1o.bin\" crc=\"671525db\" map=\"01\" />\n            <part name=\"scr-1e.bin\" crc=\"dc9cd8c9\" map=\"10\" />\n        </interleave>\n        <interleave output=\"16\">\n            <part name=\"scr-2o.bin\" crc=\"2a3f2ed8\" map=\"01\" />\n            <part name=\"scr-2e.bin\" crc=\"b6126b41\" map=\"10\" />\n        </interleave>\n        <interleave output=\"16\">\n            <part name=\"scr-3o.bin\" crc=\"4d33a92d\" map=\"01\" />\n            <part name=\"scr-3e.bin\" crc=\"1592b8c2\" map=\"10\" />\n        </interleave>\n        <interleave output=\"16\">\n            <part name=\"scr-4o.bin\" crc=\"79a0aa61\" map=\"01\" />\n            <part name=\"scr-4e.bin\" crc=\"8201681c\" map=\"10\" />\n        </interleave>\n        \n        <part repeat=\"1048576\">00</part>\n        \n        <part name=\"snd-1.bin\" crc=\"8f47bd0d\" />\n        <part name=\"snd-2.bin\" crc=\"65c40ef5\" />\n        <part name=\"snd-3.bin\" crc=\"71fbd54e\" />\n        <part name=\"snd-4.bin\" crc=\"ac50133f\" />\n        <part name=\"snd-5.bin\" crc=\"70652f2c\" />\n        <part name=\"snd-6.bin\" crc=\"10a1039d\" />\n        <part name=\"snd-7.bin\" crc=\"decbc8b0\" />\n        <part name=\"snd-8.bin\" crc=\"3ac51bee\" />\n    </rom>\n\n    ",
+      "size": 5242892,
+      "payload_size": 5242880,
+      "sha256": "d270e8a76f64ebf700ff9efadee35ba68f03f67fd022369f9b34f4387012fa2c",
+      "game": 8,
+      "layout": 1,
+      "half": 262144,
+      "invert": 0,
+      "dips": [
+        255,
+        254,
+        255
+      ],
+      "flip": 0
+    },
+    {
+      "title": "Eight Forces",
+      "output": "eightfrc.rom",
+      "archives": [
+        "eightfrc.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"eightfrc.zip\" md5=\"none\" address=\"0x30000000\">\n        \n        <interleave output=\"16\">\n            <part name=\"uy2-u4.u3\" crc=\"f1f249c5\" map=\"01\" />\n            <part name=\"uy2-u3.u4\" crc=\"6f2d8618\" map=\"10\" />\n        </interleave>\n        <part repeat=\"1572864\">00</part>\n        \n        <part name=\"u64.bin\" crc=\"f561ff2e\" />\n        <part name=\"u63.bin\" crc=\"4c3f8366\" />\n        \n        <part repeat=\"3145728\">00</part>\n        \n        <interleave output=\"16\">\n            <part name=\"u66.bin\" crc=\"6fad2b7f\" map=\"12\" />\n        </interleave>\n        \n        <part repeat=\"1048576\">00</part>\n        \n        <interleave output=\"16\">\n            <part name=\"u68.bin\" crc=\"c17aad22\" map=\"12\" />\n        </interleave>\n        \n        <part repeat=\"1048576\">00</part>\n        \n        <part name=\"u70.bin\" crc=\"dfdb67a3\" />\n        <part name=\"u69.bin\" crc=\"82ec08f1\" />\n    </rom>\n\n    ",
+      "size": 12582924,
+      "payload_size": 12582912,
+      "sha256": "d6028fcfa77f9d3ce2eee27385f23d951c24e7598580a85a76d41482981a7d5b",
+      "game": 16,
+      "layout": 2,
+      "half": 262144,
+      "invert": 0,
+      "dips": [
+        123,
+        255,
+        255
+      ],
+      "flip": 0
+    },
+    {
+      "title": "Extreme Downhill (v1.5)",
+      "output": "extdwnhl.rom",
+      "archives": [
+        "extdwnhl.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"extdwnhl.zip\" md5=\"none\" address=\"0x30000000\">\n        \n        <interleave output=\"16\">\n            <part name=\"fw001002.201\" crc=\"24d21924\" map=\"01\" />\n            <part name=\"fw001001.200\" crc=\"fb12a28b\" map=\"10\" />\n        </interleave>\n        \n        <part repeat=\"1048576\">00</part>\n        \n        <part name=\"fw001003.202\" crc=\"ac9b31d5\" />\n        \n        <interleave output=\"24\">\n            <part name=\"fw001005.205\" crc=\"5c33b2f1\" offset=\"0x0\" length=\"0x100000\" map=\"001\" />\n            <part name=\"fw001004.206\" crc=\"0dcb1d72\" offset=\"0x0\" length=\"0x200000\" map=\"120\" />\n        </interleave>\n        <part repeat=\"1048576\">00</part>\n        \n        <interleave output=\"16\">\n            <part name=\"fw001006.152\" crc=\"d00e8ddd\" map=\"12\" />\n        </interleave>\n        \n        <part name=\"fw001007.026\" crc=\"16d84d7a\" offset=\"0x80000\" length=\"0x80000\" />\n        <part name=\"fw001007.026\" crc=\"16d84d7a\" offset=\"0x0\" length=\"0x80000\" />\n    </rom>\n\n    ",
+      "size": 11534348,
+      "payload_size": 11534336,
+      "sha256": "65c1ae7547b7eb95731727e3b345f62afc8e5dc209bc37b404d2692764afca84",
+      "game": 23,
+      "layout": 3,
+      "half": 524288,
+      "invert": 0,
+      "dips": [
+        255,
+        255,
+        255
+      ],
+      "flip": 0
+    },
+    {
+      "title": "Gundhara",
+      "output": "gundhara.rom",
+      "archives": [
+        "gundhara.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"gundhara.zip\" md5=\"none\" address=\"0x30000000\">\n        \n        <interleave output=\"16\">\n            <part name=\"bpgh-003.u3\" crc=\"14e9970a\" map=\"01\" />\n            <part name=\"bpgh-004.u4\" crc=\"96dfc658\" map=\"10\" />\n        </interleave>\n        <interleave output=\"16\">\n            <part name=\"bpgh-002.103\" crc=\"312f58e2\" map=\"01\" />\n            <part name=\"bpgh-001.102\" crc=\"8d23a23c\" map=\"10\" />\n        </interleave>\n        \n        <part name=\"bpgh-008.u64\" crc=\"7ed9d272\" />\n        <part name=\"bpgh-006.201\" crc=\"5a81411d\" />\n        <part name=\"bpgh-007.u63\" crc=\"aa49ce7b\" />\n        <part name=\"bpgh-005.200\" crc=\"74138266\" />\n        \n        <interleave output=\"24\">\n            <part name=\"bpgh-009.u65\" crc=\"b768e666\" offset=\"0x0\" length=\"0x80000\" map=\"001\" />\n            <part name=\"bpgh-010.u66\" crc=\"b742f0b8\" offset=\"0x0\" length=\"0x100000\" map=\"120\" />\n        </interleave>\n        \n        <part repeat=\"524288\">00</part>\n        \n        <interleave output=\"24\">\n            <part name=\"bpgh-011.u67\" crc=\"49aff270\" offset=\"0x0\" length=\"0x100000\" map=\"001\" />\n            <part name=\"bpgh-012.u68\" crc=\"edfda595\" offset=\"0x0\" length=\"0x200000\" map=\"120\" />\n        </interleave>\n        \n        <part repeat=\"1048576\">00</part>\n        \n        <part name=\"bpgh-013.u70\" crc=\"0fa5d503\" offset=\"0x80000\" length=\"0x80000\" />\n        <part name=\"bpgh-013.u70\" crc=\"0fa5d503\" offset=\"0x0\" length=\"0x80000\" />\n    </rom>\n\n    ",
+      "size": 17825804,
+      "payload_size": 17825792,
+      "sha256": "521b1777b5f2ab127abfc57bbb68f42bb9efdb1878fb775ebe78aff9c7adae32",
+      "game": 20,
+      "layout": 4,
+      "half": 2097152,
+      "invert": 0,
+      "dips": [
+        255,
+        255,
+        255
+      ],
+      "flip": 0
+    },
+    {
+      "title": "J. J. Squawkers",
+      "output": "jjsquawk.rom",
+      "archives": [
+        "jjsquawk.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"jjsquawk.zip\" md5=\"none\" address=\"0x30000000\">\n        \n        <interleave output=\"16\">\n            <part name=\"fe2002001.u3\" crc=\"7b9af960\" offset=\"0x0\" length=\"0x40000\" map=\"01\" />\n            <part name=\"fe2002002.u4\" crc=\"47dd71a3\" offset=\"0x0\" length=\"0x40000\" map=\"10\" />\n        </interleave>\n        <part repeat=\"524288\">00</part>\n        <interleave output=\"16\">\n            <part name=\"fe2002001.u3\" crc=\"7b9af960\" offset=\"0x40000\" length=\"0x40000\" map=\"01\" />\n            <part name=\"fe2002002.u4\" crc=\"47dd71a3\" offset=\"0x40000\" length=\"0x40000\" map=\"10\" />\n        </interleave>\n        <part repeat=\"524288\">00</part>\n        \n        <part name=\"fe2001009\" crc=\"27441cd3\" />\n        <part name=\"fe2001010\" crc=\"ca2b42c4\" />\n        <part name=\"fe2001007\" crc=\"62c45658\" />\n        <part name=\"fe2001008\" crc=\"2690c57b\" />\n        \n        <interleave output=\"24\">\n            <part name=\"fe2001003\" crc=\"a5a35caf\" offset=\"0x0\" length=\"0x40000\" map=\"001\" />\n            <part name=\"fe2001011\" crc=\"98b9f4b4\" offset=\"0x0\" length=\"0x80000\" map=\"120\" />\n        </interleave>\n        <interleave output=\"24\">\n            <part name=\"fe2001003\" crc=\"a5a35caf\" offset=\"0x40000\" length=\"0x40000\" map=\"001\" />\n            <part name=\"fe2001012\" crc=\"d4aa916c\" offset=\"0x0\" length=\"0x80000\" map=\"120\" />\n        </interleave>\n        \n        <part repeat=\"2621440\">00</part>\n        \n        <interleave output=\"24\">\n            <part name=\"fe2001004\" crc=\"a235488e\" offset=\"0x0\" length=\"0x40000\" map=\"001\" />\n            <part name=\"fe2001014\" crc=\"274bbb48\" offset=\"0x0\" length=\"0x80000\" map=\"120\" />\n        </interleave>\n        <interleave output=\"24\">\n            <part name=\"fe2001004\" crc=\"a235488e\" offset=\"0x40000\" length=\"0x40000\" map=\"001\" />\n            <part name=\"fe2001013\" crc=\"51e29871\" offset=\"0x0\" length=\"0x80000\" map=\"120\" />\n        </interleave>\n        \n        <part repeat=\"524288\">00</part>\n        \n        <part name=\"fe2001005.u69\" crc=\"d99f2879\" />\n        <part name=\"fe2001006.u70\" crc=\"9df1e478\" />\n    </rom>\n\n    ",
+      "size": 11534348,
+      "payload_size": 11534336,
+      "sha256": "4f8bdd6f2b161846e170ee05324bb80a6271b3b7d0b808cf650ea11b86f4c936",
+      "game": 22,
+      "layout": 3,
+      "half": 524288,
+      "invert": 0,
+      "dips": [
+        239,
+        191,
+        255
+      ],
+      "flip": 0
+    },
+    {
+      "title": "Mad Shark",
+      "output": "madshark.rom",
+      "archives": [
+        "madshark.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"madshark.zip\" md5=\"none\" address=\"0x30000000\">\n        \n        <interleave output=\"16\">\n            <part name=\"fq001002.201\" crc=\"4286a811\" map=\"01\" />\n            <part name=\"fq001001.200\" crc=\"38bfa0ad\" map=\"10\" />\n        </interleave>\n        \n        <part repeat=\"1048576\">00</part>\n        \n        <part name=\"fq001004.202\" crc=\"e56a1b5e\" offset=\"0x100000\" length=\"0x100000\" />\n        <part name=\"fq001004.202\" crc=\"e56a1b5e\" offset=\"0x0\" length=\"0x100000\" />\n        \n        <interleave output=\"24\">\n            <part name=\"fq001005.205\" crc=\"5f6c6d4a\" offset=\"0x0\" length=\"0x80000\" map=\"001\" />\n            <part name=\"fq001006.152\" crc=\"3bc5e8e4\" offset=\"0x0\" length=\"0x100000\" map=\"120\" />\n        </interleave>\n        \n        <part repeat=\"2621440\">00</part>\n        \n        <interleave output=\"24\">\n            <part name=\"fq001005.205\" crc=\"5f6c6d4a\" offset=\"0x80000\" length=\"0x80000\" map=\"001\" />\n            <part name=\"fq001006.152\" crc=\"3bc5e8e4\" offset=\"0x100000\" length=\"0x100000\" map=\"120\" />\n        </interleave>\n        \n        <part repeat=\"524288\">00</part>\n        \n        <part name=\"fq001007.26\" crc=\"e4b33c13\" />\n    </rom>\n\n    ",
+      "size": 11534348,
+      "payload_size": 11534336,
+      "sha256": "91686869969ad0d8f5851f4ab3571dfd07f4425b8256c33b64acd27bb227e1ca",
+      "game": 25,
+      "layout": 3,
+      "half": 524288,
+      "invert": 0,
+      "dips": [
+        255,
+        255,
+        255
+      ],
+      "flip": 0
+    },
+    {
+      "title": "Magical Speed",
+      "output": "magspeed.rom",
+      "archives": [
+        "magspeed.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"magspeed.zip\" md5=\"none\" address=\"0x30000000\">\n        \n        <interleave output=\"16\">\n            <part name=\"fu001002.201\" crc=\"bdeb3fcc\" map=\"01\" />\n            <part name=\"fu001001.200\" crc=\"9b873d46\" map=\"10\" />\n        </interleave>\n        <part repeat=\"524288\">00</part>\n        \n        <part repeat=\"1048576\">00</part>\n        \n        <part name=\"fu001004.21\" crc=\"7582c5a8\" />\n        <part name=\"fu001005.22\" crc=\"fd4b1ff6\" />\n        \n        <part repeat=\"2097152\">00</part>\n        \n        <interleave output=\"16\">\n            <part name=\"fu001006.152\" crc=\"70855139\" offset=\"0x0\" length=\"0x80000\" map=\"12\" />\n        </interleave>\n        \n        <part repeat=\"1572864\">00</part>\n        \n        <interleave output=\"16\">\n            <part name=\"fu001006.152\" crc=\"70855139\" offset=\"0x80000\" length=\"0x80000\" map=\"12\" />\n        </interleave>\n        \n        <part repeat=\"1572864\">00</part>\n        \n        <part name=\"fu001007.26\" crc=\"173463c2\" />\n    </rom>\n\n    ",
+      "size": 11534348,
+      "payload_size": 11534336,
+      "sha256": "8f5de236cad9b6e89ca34fe9d7d5b2094a5076b13d9f8d11d9033d9f59e6a157",
+      "game": 19,
+      "layout": 2,
+      "half": 524288,
+      "invert": 0,
+      "dips": [
+        255,
+        255,
+        255
+      ],
+      "flip": 0
+    },
+    {
+      "title": "Masked Riders Club Battle Race / Kamen Rider Club Battle Racer",
+      "output": "kamenrid.rom",
+      "archives": [
+        "kamenrid.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"kamenrid.zip\" md5=\"none\" address=\"0x30000000\">\n        \n        <interleave output=\"16\">\n            <part name=\"fj001003.25\" crc=\"9b65d1b9\" map=\"12\" />\n        </interleave>\n        \n        <part repeat=\"1572864\">00</part>\n        \n        <part name=\"fj001005.21\" crc=\"5d031333\" />\n        <part name=\"fj001006.22\" crc=\"cf28eb78\" />\n        \n        <part repeat=\"2097152\">00</part>\n        \n        <interleave output=\"16\">\n            <part name=\"fj001007.152\" crc=\"d9ffe80b\" offset=\"0x0\" length=\"0x40000\" map=\"12\" />\n        </interleave>\n        \n        <part repeat=\"1835008\">00</part>\n        \n        <interleave output=\"16\">\n            <part name=\"fj001007.152\" crc=\"d9ffe80b\" offset=\"0x40000\" length=\"0x40000\" map=\"12\" />\n        </interleave>\n        \n        <part repeat=\"1835008\">00</part>\n        \n        <part name=\"fj001008.26\" crc=\"45e2b329\" />\n    </rom>\n\n    ",
+      "size": 11534348,
+      "payload_size": 11534336,
+      "sha256": "ab26690e8618040d1bfd38fa28cffe6dc0bf9599a73c1e7cbe7fe9c5a62980e8",
+      "game": 18,
+      "layout": 2,
+      "half": 524288,
+      "invert": 0,
+      "dips": [
+        255,
+        255,
+        255
+      ],
+      "flip": 0
+    },
+    {
+      "title": "Mobile Suit Gundam",
+      "output": "msgundam.rom",
+      "archives": [
+        "msgundam.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"msgundam.zip\" md5=\"none\" address=\"0x30000000\">\n        \n        <interleave output=\"16\">\n            <part name=\"fa003002.u25\" crc=\"1cc72d4c\" map=\"12\" />\n        </interleave>\n        <part repeat=\"524288\">00</part>\n        <interleave output=\"16\">\n            <part name=\"fa001001.u20\" crc=\"fca139d0\" map=\"12\" />\n        </interleave>\n        \n        <part name=\"fa001008.u21\" crc=\"e7accf48\" />\n        <part name=\"fa001007.u22\" crc=\"793198a6\" />\n        \n        <interleave output=\"16\">\n            <part name=\"fa001006.u23\" crc=\"3b60365c\" map=\"12\" />\n        </interleave>\n        \n        <part repeat=\"1048576\">00</part>\n        \n        <interleave output=\"16\">\n            <part name=\"fa001005.u24\" crc=\"8cd7ff86\" map=\"12\" />\n        </interleave>\n        \n        <part repeat=\"1572864\">00</part>\n        \n        <part name=\"fa001004.u26\" crc=\"b965f07c\" />\n    </rom>\n\n    ",
+      "size": 11534348,
+      "payload_size": 11534336,
+      "sha256": "ce4fbdade45a3d67c90481cf4411eb42585adcc9be0f60ee6510cd1e4fc49caf",
+      "game": 15,
+      "layout": 2,
+      "half": 1048576,
+      "invert": 0,
+      "dips": [
+        255,
+        255,
+        255
+      ],
+      "flip": 0
+    },
+    {
+      "title": "Oishii Puzzle Ha Irimasenka",
+      "output": "oisipuzl.rom",
+      "archives": [
+        "oisipuzl.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"oisipuzl.zip\" md5=\"none\" address=\"0x30000000\">\n        \n        <interleave output=\"16\">\n            <part name=\"ss1u200.v10\" crc=\"f5e53baf\" map=\"12\" />\n        </interleave>\n        <part repeat=\"524288\">00</part>\n        <interleave output=\"16\">\n            <part name=\"ss1u201.v10\" crc=\"7a7ff5ae\" map=\"12\" />\n        </interleave>\n        \n        <part repeat=\"524288\">00</part>\n        \n        <part name=\"ss1u306.v10\" crc=\"ce43a754\" />\n        <part name=\"ss1u307.v10\" crc=\"2170b7ec\" />\n        <part name=\"ss1u304.v10\" crc=\"546ab541\" />\n        <part name=\"ss1u305.v10\" crc=\"2a33e08b\" />\n        \n        <part repeat=\"2097152\">00</part>\n        \n        <interleave output=\"16\">\n            <part name=\"ss1u23.v10\" crc=\"9fa60901\" map=\"12\" />\n        </interleave>\n        <interleave output=\"16\">\n            <part name=\"ss1u24.v10\" crc=\"c10eb4b3\" map=\"12\" />\n        </interleave>\n        \n        <part repeat=\"1048576\">00</part>\n        \n        <interleave output=\"16\">\n            <part name=\"ss1u25.v10\" crc=\"56840728\" map=\"12\" />\n        </interleave>\n        \n        <part repeat=\"1572864\">00</part>\n        \n        <part name=\"ss1u26.v10\" crc=\"d452336b\" />\n        <part name=\"ss1u27.v10\" crc=\"17fe921d\" />\n    </rom>\n\n    ",
+      "size": 11534348,
+      "payload_size": 11534336,
+      "sha256": "20076d01ebb19b10732f53ec71b66c37dae5f6053b7bff758ffba1a5e84056bd",
+      "game": 17,
+      "layout": 2,
+      "half": 524288,
+      "invert": 1,
+      "dips": [
+        255,
+        251,
+        255
+      ],
+      "flip": 0
+    },
+    {
+      "title": "Pairs Love",
+      "output": "pairlove.rom",
+      "archives": [
+        "pairlove.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"pairlove.zip\" md5=\"none\" address=\"0x30000000\">\n        \n        <interleave output=\"16\">\n            <part name=\"ut2-001-001.1a\" crc=\"083338b7\" map=\"01\" />\n            <part name=\"ut2-001-002.3a\" crc=\"39d88aae\" map=\"10\" />\n        </interleave>\n        <part repeat=\"131072\">00</part>\n        \n        <part repeat=\"786432\">00</part>\n        \n        <part name=\"ut2-001-004.5j\" crc=\"fdc47b26\" />\n        <part name=\"ut2-001-005.5l\" crc=\"076f94a2\" />\n        \n        <part repeat=\"1048576\">00</part>\n        \n        <part name=\"ut2-001-003.12a\" crc=\"900219a9\" />\n    </rom>\n\n    ",
+      "size": 4194316,
+      "payload_size": 4194304,
+      "sha256": "62d10b2e71e922aafe09042bfcaa8b5c94130be8c1bb243b7b269d220e2e50e2",
+      "game": 7,
+      "layout": 0,
+      "half": 262144,
+      "invert": 0,
+      "dips": [
+        255,
+        253,
+        255
+      ],
+      "flip": 0
+    },
+    {
+      "title": "Quiz Kokology",
+      "output": "qzkklogy.rom",
+      "archives": [
+        "qzkklogy.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"qzkklogy.zip\" md5=\"none\" address=\"0x30000000\">\n        \n        <interleave output=\"16\">\n            <part name=\"3.u27\" crc=\"b8c27cde\" map=\"01\" />\n            <part name=\"1.u9\" crc=\"ce01cd54\" map=\"10\" />\n        </interleave>\n        <interleave output=\"16\">\n            <part name=\"4.u33\" crc=\"4f5c554c\" map=\"01\" />\n            <part name=\"2.u17\" crc=\"65fa1b8d\" map=\"10\" />\n        </interleave>\n        <part repeat=\"262144\">00</part>\n        \n        <part repeat=\"262144\">00</part>\n        \n        <part name=\"t2709u32.u32\" crc=\"900f196c\" />\n        <part name=\"t2709u26.u26\" crc=\"416ac849\" />\n        \n        <interleave output=\"16\">\n            <part name=\"t2709u42.u39\" crc=\"194d5704\" map=\"01\" />\n            <part name=\"t2709u39.u42\" crc=\"6f95a76d\" map=\"10\" />\n        </interleave>\n        \n        <part repeat=\"1048576\">00</part>\n        \n        <part name=\"t2709u47.u47\" crc=\"0ebdad40\" />\n        <part name=\"t2709u55.u55\" crc=\"43960c68\" />\n    </rom>\n\n    ",
+      "size": 5242892,
+      "payload_size": 5242880,
+      "sha256": "855db8a8735255971cfcbb652bc80a3d84cd100fa14afab44a3bc2c5ba036699",
+      "game": 10,
+      "layout": 1,
+      "half": 262144,
+      "invert": 0,
+      "dips": [
+        255,
+        255,
+        255
+      ],
+      "flip": 0
+    },
+    {
+      "title": "Quiz Kokology 2",
+      "output": "qzkklgy2.rom",
+      "archives": [
+        "qzkklgy2.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"qzkklgy2.zip\" md5=\"none\" address=\"0x30000000\">\n        \n        <interleave output=\"16\">\n            <part name=\"fn001001.106\" crc=\"7bf8eb17\" map=\"12\" />\n        </interleave>\n        <interleave output=\"16\">\n            <part name=\"fn001003.107\" crc=\"ee6ef111\" map=\"12\" />\n        </interleave>\n        \n        <part repeat=\"262144\">00</part>\n        \n        <part name=\"fn001004.100\" crc=\"5ba139a2\" />\n        \n        <interleave output=\"16\">\n            <part name=\"fn001005.104\" crc=\"95726a63\" map=\"12\" />\n        </interleave>\n        \n        <part name=\"fn001006.105\" crc=\"83f201e6\" />\n    </rom>\n\n    ",
+      "size": 5242892,
+      "payload_size": 5242880,
+      "sha256": "ebdb24c7594aa32a4cd83d36b27b8bc20c0155efd3008e8edb6633c5944e21d2",
+      "game": 11,
+      "layout": 1,
+      "half": 262144,
+      "invert": 0,
+      "dips": [
+        255,
+        255,
+        255
+      ],
+      "flip": 0
+    },
+    {
+      "title": "Rezon",
+      "output": "rezon.rom",
+      "archives": [
+        "rezon.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"rezon.zip\" md5=\"none\" address=\"0x30000000\">\n        \n        <interleave output=\"16\">\n            <part name=\"us001001.u3\" crc=\"ab923052\" map=\"01\" />\n            <part name=\"rezon_1_p.u4\" crc=\"9ed32f8c\" map=\"10\" />\n        </interleave>\n        <part repeat=\"786432\">00</part>\n        <interleave output=\"16\">\n            <part name=\"us001004.103\" crc=\"54871c7c\" map=\"01\" />\n            <part name=\"us001003.102\" crc=\"1ac3d272\" map=\"10\" />\n        </interleave>\n        <part repeat=\"786432\">00</part>\n        \n        <part name=\"us001006.u64\" crc=\"a4916e96\" />\n        <part name=\"us001005.u63\" crc=\"e6251ebc\" />\n        \n        <part repeat=\"3145728\">00</part>\n        \n        <interleave output=\"16\">\n            <part name=\"us001007.u66\" crc=\"3760b935\" map=\"12\" />\n        </interleave>\n        \n        <part repeat=\"1572864\">00</part>\n        \n        <interleave output=\"16\">\n            <part name=\"us001008.u68\" crc=\"0ab73910\" map=\"12\" />\n        </interleave>\n        \n        <part repeat=\"1572864\">00</part>\n        \n        <interleave output=\"16\">\n            <part name=\"us001009.u70\" crc=\"0d7d2e2b\" map=\"12\" />\n        </interleave>\n    </rom>\n\n    ",
+      "size": 11534348,
+      "payload_size": 11534336,
+      "sha256": "1ce1afe11c57f38e5501cebc4748fbe24e54542b66bc43220ae51f8124e16058",
+      "game": 13,
+      "layout": 2,
+      "half": 262144,
+      "invert": 0,
+      "dips": [
+        255,
+        255,
+        255
+      ],
+      "flip": 0
+    },
+    {
+      "title": "SD Gundam Neo Battling (Japan)",
+      "output": "neobattl.rom",
+      "archives": [
+        "neobattl.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"neobattl.zip\" md5=\"none\" address=\"0x30000000\">\n        \n        <interleave output=\"16\">\n            <part name=\"bp923001.u45\" crc=\"0d0aeb73\" map=\"01\" />\n            <part name=\"bp923002.u46\" crc=\"9731fbbc\" map=\"10\" />\n        </interleave>\n        <part repeat=\"786432\">00</part>\n        \n        <part name=\"bp923-003.u15\" crc=\"91ca98a1\" />\n        <part name=\"bp923-004.u9\" crc=\"15c678e3\" />\n        \n        <part repeat=\"1048576\">00</part>\n        \n        <part name=\"bp923-005.u4\" crc=\"7c0e37be\" />\n    </rom>\n\n    ",
+      "size": 4194316,
+      "payload_size": 4194304,
+      "sha256": "5e243c1587eb5eb491bcc22831ebb52bd2d057b52a4f4c9d8e91b56a2323bcc8",
+      "game": 5,
+      "layout": 0,
+      "half": 262144,
+      "invert": 0,
+      "dips": [
+        255,
+        255,
+        255
+      ],
+      "flip": 0
+    },
+    {
+      "title": "Sokonuke Taisen Game (Japan)",
+      "output": "sokonuke.rom",
+      "archives": [
+        "sokonuke.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"sokonuke.zip\" md5=\"none\" address=\"0x30000000\">\n        \n        <interleave output=\"16\">\n            <part name=\"001-001.bin\" crc=\"9d0aa3ca\" map=\"01\" />\n            <part name=\"001-002.bin\" crc=\"96f2ef5f\" map=\"10\" />\n        </interleave>\n        \n        <part repeat=\"1048576\">00</part>\n        \n        <part name=\"001-003.bin\" crc=\"ab9ba897\" />\n        \n        <interleave output=\"24\">\n            <part name=\"001-005.bin\" crc=\"2b95d68d\" offset=\"0x0\" length=\"0x80000\" map=\"001\" />\n            <part name=\"001-004.bin\" crc=\"34ca3540\" offset=\"0x0\" length=\"0x100000\" map=\"120\" />\n        </interleave>\n        \n        <part repeat=\"2621440\">00</part>\n        \n        <part repeat=\"256\">00</part>\n        \n        <part repeat=\"2096896\">00</part>\n        \n        <part name=\"001-006.bin\" crc=\"ecfac767\" offset=\"0x80000\" length=\"0x80000\" />\n        <part name=\"001-006.bin\" crc=\"ecfac767\" offset=\"0x0\" length=\"0x80000\" />\n    </rom>\n\n    ",
+      "size": 11534348,
+      "payload_size": 11534336,
+      "sha256": "9d4975db9dcd5a3cd0bcd14fd5ff12b82e9e4edfffd681c5fc0d2aec0e99430f",
+      "game": 24,
+      "layout": 3,
+      "half": 524288,
+      "invert": 0,
+      "dips": [
+        255,
+        255,
+        255
+      ],
+      "flip": 0
+    },
+    {
+      "title": "Strike Gunner S.T.G",
+      "output": "stg.rom",
+      "archives": [
+        "stg.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"stg.zip\" md5=\"none\" address=\"0x30000000\">\n        \n        <interleave output=\"16\">\n            <part name=\"att01003.u27\" crc=\"7a640a93\" map=\"01\" />\n            <part name=\"att01001.u9\" crc=\"4fa88ad3\" map=\"10\" />\n        </interleave>\n        <interleave output=\"16\">\n            <part name=\"att01004.u33\" crc=\"bbd45ca1\" map=\"01\" />\n            <part name=\"att01002.u17\" crc=\"2f8fd80c\" map=\"10\" />\n        </interleave>\n        <part repeat=\"262144\">00</part>\n        \n        <part repeat=\"262144\">00</part>\n        \n        <part name=\"att01006.u32\" crc=\"6ad78ea2\" />\n        <part name=\"att01005.u26\" crc=\"a347ff00\" />\n        \n        <interleave output=\"16\">\n            <part name=\"att01008.u39\" crc=\"20c47457\" map=\"01\" />\n            <part name=\"att01007.u42\" crc=\"ac975544\" map=\"10\" />\n        </interleave>\n        \n        <part repeat=\"1048576\">00</part>\n        \n        <part name=\"att01009.u47\" crc=\"4276b58d\" />\n        <part name=\"att01010.u55\" crc=\"fffb2f53\" />\n    </rom>\n\n    ",
+      "size": 5242892,
+      "payload_size": 5242880,
+      "sha256": "d0472c228a6d19e8b13fd9efc297ddd2c1403e4e6f7f78df1d8c72a3bc854a6d",
+      "game": 9,
+      "layout": 1,
+      "half": 262144,
+      "invert": 0,
+      "dips": [
+        255,
+        255,
+        255
+      ],
+      "flip": 0
+    },
+    {
+      "title": "Thunder & Lightning (set 1)",
+      "output": "thunderl.rom",
+      "archives": [
+        "thunderl.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"thunderl.zip\" md5=\"none\" address=\"0x30000000\">\n        \n        <interleave output=\"16\">\n            <part name=\"m4\" crc=\"1e6b9462\" map=\"01\" />\n            <part name=\"m5\" crc=\"7e82793e\" map=\"10\" />\n        </interleave>\n        \n        <part repeat=\"983040\">00</part>\n        \n        <interleave output=\"16\">\n            <part name=\"t17\" crc=\"599a632a\" map=\"01\" />\n            <part name=\"t16\" crc=\"3aeef91c\" map=\"10\" />\n        </interleave>\n        <interleave output=\"16\">\n            <part name=\"t15\" crc=\"b97a7b56\" map=\"01\" />\n            <part name=\"t14\" crc=\"79c707be\" map=\"10\" />\n        </interleave>\n        \n        <part repeat=\"1572864\">00</part>\n        \n        <part name=\"r28\" crc=\"a043615d\" />\n        <part name=\"r27\" crc=\"cb8425a3\" />\n    </rom>\n\n    ",
+      "size": 4718604,
+      "payload_size": 4718592,
+      "sha256": "cf714dcd70a7b5eb30776edb574dae9df728bd6aefe38b672d4868973af09092",
+      "game": 0,
+      "layout": 0,
+      "half": 131072,
+      "invert": 0,
+      "dips": [
+        233,
+        255,
+        239
+      ],
+      "flip": 0
+    },
+    {
+      "title": "Ultraman Club - Tatakae! Ultraman Kyoudai!!",
+      "output": "umanclub.rom",
+      "archives": [
+        "umanclub.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"umanclub.zip\" md5=\"none\" address=\"0x30000000\">\n        \n        <interleave output=\"16\">\n            <part name=\"uw001006.u48\" crc=\"3dae1e9d\" map=\"01\" />\n            <part name=\"uw001007.u49\" crc=\"5c21e702\" map=\"10\" />\n        </interleave>\n        \n        <part repeat=\"786432\">00</part>\n        \n        <part name=\"bp-u-002.u2\" crc=\"936cbaaa\" />\n        <part name=\"bp-u-001.u1\" crc=\"87813c48\" />\n        \n        <part repeat=\"1048576\">00</part>\n        \n        <part name=\"uw003.u13\" crc=\"e2f718eb\" />\n    </rom>\n\n    ",
+      "size": 4194316,
+      "payload_size": 4194304,
+      "sha256": "3f50b2e57f7ef1061ac171bdfb829065d60ec0d7e42d6111d5d4e2c7e48b49e7",
+      "game": 4,
+      "layout": 0,
+      "half": 262144,
+      "invert": 0,
+      "dips": [
+        255,
+        255,
+        255
+      ],
+      "flip": 0
+    },
+    {
+      "title": "War of Aero - Project MEIOU",
+      "output": "wrofaero.rom",
+      "archives": [
+        "wrofaero.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"wrofaero.zip\" md5=\"none\" address=\"0x30000000\">\n        \n        <interleave output=\"16\">\n            <part name=\"u3.bin\" crc=\"9b896a97\" map=\"01\" />\n            <part name=\"u4.bin\" crc=\"dda84846\" map=\"10\" />\n        </interleave>\n        <part repeat=\"1572864\">00</part>\n        \n        <part name=\"u64.bin\" crc=\"f06ccd78\" />\n        <part name=\"u63.bin\" crc=\"2a602a1b\" />\n        \n        <part repeat=\"3145728\">00</part>\n        \n        <interleave output=\"16\">\n            <part name=\"u66.bin\" crc=\"c9fc6a0c\" map=\"12\" />\n        </interleave>\n        \n        <part repeat=\"1572864\">00</part>\n        \n        <interleave output=\"16\">\n            <part name=\"u68.bin\" crc=\"25c0c483\" map=\"12\" />\n        </interleave>\n        \n        <part repeat=\"1572864\">00</part>\n        \n        <part name=\"u69.bin\" crc=\"957ecd41\" />\n        <part name=\"u70.bin\" crc=\"8d756fdf\" />\n    </rom>\n\n    ",
+      "size": 11534348,
+      "payload_size": 11534336,
+      "sha256": "9827232c6c7383c9359df708ca31e74c504ca9871431a755c1542cd61d216c4f",
+      "game": 14,
+      "layout": 2,
+      "half": 262144,
+      "invert": 0,
+      "dips": [
+        255,
+        255,
+        255
+      ],
+      "flip": 0
+    },
+    {
+      "title": "Wit's (Japan)",
+      "output": "wits.rom",
+      "archives": [
+        "wits.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"wits.zip\" md5=\"none\" address=\"0x30000000\">\n        \n        <interleave output=\"16\">\n            <part name=\"un001001.u1\" crc=\"416c567e\" map=\"01\" />\n            <part name=\"un001002.u4\" crc=\"497a3fa6\" map=\"10\" />\n        </interleave>\n        \n        <part repeat=\"983040\">00</part>\n        \n        <interleave output=\"16\">\n            <part name=\"un001008.7l\" crc=\"1d5d0b2b\" map=\"01\" />\n            <part name=\"un001007.5l\" crc=\"9e1e6d51\" map=\"10\" />\n        </interleave>\n        <interleave output=\"16\">\n            <part name=\"un001006.4l\" crc=\"98a980d4\" map=\"01\" />\n            <part name=\"un001005.2l\" crc=\"6f2ce3c0\" map=\"10\" />\n        </interleave>\n        \n        <part repeat=\"1572864\">00</part>\n        \n        <part name=\"un001004.12a\" crc=\"a15ff938\" />\n        <part name=\"un001003.10a\" crc=\"3f4b9e55\" />\n    </rom>\n\n    ",
+      "size": 4718604,
+      "payload_size": 4718592,
+      "sha256": "fe72d49b023b96a44d9a860ab488250bd6e3288d05da845541dd542fd38765ed",
+      "game": 2,
+      "layout": 0,
+      "half": 131072,
+      "invert": 0,
+      "dips": [
+        255,
+        255,
+        127
+      ],
+      "flip": 0
+    },
+    {
+      "title": "Zing Zing Zip (World) / Zhen Zhen Ji Pao (China?)",
+      "output": "zingzip.rom",
+      "archives": [
+        "zingzip.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"zingzip.zip\" md5=\"none\" address=\"0x30000000\">\n        \n        <interleave output=\"16\">\n            <part name=\"uy001001.3\" crc=\"1a1687ec\" map=\"01\" />\n            <part name=\"uy001002.4\" crc=\"62e3b0c4\" map=\"10\" />\n        </interleave>\n        <part repeat=\"1572864\">00</part>\n        \n        <part name=\"uy001006.64\" crc=\"46e4a7d8\" />\n        <part name=\"uy001005.63\" crc=\"4aac128e\" />\n        \n        <part repeat=\"1048576\">00</part>\n        \n        <interleave output=\"24\">\n            <part name=\"uy001007.65\" crc=\"ec5b3ab9\" offset=\"0x0\" length=\"0x80000\" map=\"001\" />\n            <part name=\"uy001008.66\" crc=\"1dff7c4b\" offset=\"0x0\" length=\"0x100000\" map=\"120\" />\n        </interleave>\n        <part repeat=\"524288\">00</part>\n        \n        <part repeat=\"2097152\">00</part>\n        \n        <interleave output=\"16\">\n            <part name=\"uy001010.68\" crc=\"bdbcdf03\" map=\"12\" />\n        </interleave>\n        <part repeat=\"1048576\">00</part>\n        \n        <part name=\"uy001011.70\" crc=\"bd845f55\" />\n    </rom>\n\n    ",
+      "size": 11534348,
+      "payload_size": 11534336,
+      "sha256": "4f063aaba7ba8fa034cdcd987932b42ca1ff86bf4b13d2c20ecc1df9ac3ca157",
+      "game": 21,
+      "layout": 3,
+      "half": 262144,
+      "invert": 0,
+      "dips": [
+        255,
+        255,
+        255
+      ],
+      "flip": 0
+    },
+    {
+      "title": "Zombie Raid (9/28/95, US)",
+      "output": "zombraid.rom",
+      "archives": [
+        "zombraid.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"zombraid.zip\" md5=\"none\" address=\"0x30000000\">\n        \n        <interleave output=\"16\">\n            <part name=\"fy001003.3\" crc=\"0b34b8f7\" map=\"01\" />\n            <part name=\"fy001004.4\" crc=\"71bfeb1a\" map=\"10\" />\n        </interleave>\n        <interleave output=\"16\">\n            <part name=\"fy001002.103\" crc=\"313fd68f\" map=\"01\" />\n            <part name=\"fy001001.102\" crc=\"a0f61f13\" map=\"10\" />\n        </interleave>\n        \n        <part name=\"fy001006.200\" crc=\"e9ae99f7\" />\n        \n        <interleave output=\"24\">\n            <part name=\"fy001007.65\" crc=\"b2fc2c81\" offset=\"0x0\" length=\"0x100000\" map=\"001\" />\n            <part name=\"fy001008.66\" crc=\"73d7b0e1\" offset=\"0x0\" length=\"0x200000\" map=\"120\" />\n        </interleave>\n        \n        <interleave output=\"24\">\n            <part name=\"fy001009.67\" crc=\"6bcca641\" offset=\"0x0\" length=\"0x100000\" map=\"001\" />\n            <part name=\"fy001010.68\" crc=\"8b40ed7a\" offset=\"0x0\" length=\"0x200000\" map=\"120\" />\n        </interleave>\n        \n        <part name=\"fy001012.b\" crc=\"fd30e102\" />\n        <part name=\"fy001011.a\" crc=\"e3c431de\" />\n    </rom>\n\n    ",
+      "size": 14680076,
+      "payload_size": 14680064,
+      "sha256": "3c2ae5a9d71ef09ce3a31e2f8ee5dc4799b4758536c8a7ecec07b264aecc217c",
+      "game": 28,
+      "layout": 5,
+      "half": 524288,
+      "invert": 0,
+      "dips": [
+        255,
+        253,
+        255
+      ],
+      "flip": 0
+    }
+  ]
+}
