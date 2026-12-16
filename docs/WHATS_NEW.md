@@ -1,7 +1,29 @@
 <div align="center">
+
+## December 15, 2026 - Seta 68K Arcade Collection 1.0.0
+
+- Owner-tested P069R: timing closed; 27 primary game profiles. ROM-free package includes Windows builder, 27 MRA reference recipes and greyscale Pocket marquee.
+
 <img src="assets/bazset-logo-transparent.png" alt="BAZSET" width="180">
 
 # What's new
+
+## December 15, 2026 — Zero Team USA released
+
+- [Zero Team USA v0.1.0](../Zero_Team_USA/) — native Windows ROM Builder, single canonical ROM recipe and MRA. No ROM files distributed. Owner-tested on Pocket.
+
+## December 15, 2026 - Pocket Manager v0.1.3
+
+- Read-only verification recognizes valid legacy ROM filenames, distinguishes genuinely absent or incompatible ROMs, and accepts authentic original APF metadata. Detailed diagnostics are available in Settings > Open activity logs.
+- Regression fixtures and update-payload validation passed; physical Pocket and full MAME 0.289 split-set conversion testing remain outstanding.
+- [Public release and downloads](https://github.com/bazset/OpenFPGA_BAZSET/releases/tag/pocket-manager-public-v0.1.3).
+
+## December 15, 2026 — Qix and Kyugo Arcade Collection
+
+- [Qix v1.0.0](../Qix/) — owner-tested P015, one qualified MRA.
+- [Kyugo Arcade Collection v1.0.0](../Kyugo_Arcade_Collection/) — owner-tested P001, six qualified MRAs.
+
+Both releases preserve the exact prior hardware-tested bitstreams and native Windows ROM Builders; full corresponding source, credits and ROM-free ZIPs are available. Thanks to RodimusFVC for permission. No Quartus rebuild.
 
 ## December 14, 2026 - Meikyū Jima released
 
@@ -101,7 +123,7 @@ All 32 projects now have quick links and testing notes. Try a one-credit challen
 
 ## December 12, 2026 - Permission-pending Pocket ports
 
-Qix and Kyugo Arcade Collection have owner-tested Pocket builds, but public distribution is on hold pending RodimusFVC redistribution permission. The new project placeholders and arcade catalogue show **Awaiting permission**; no source, bitstream or ROM downloads are offered. [Qix request](https://github.com/MiSTer-devel/Arcade-Qix_MiSTer/issues/5) / [Kyugo request](https://github.com/MiSTer-devel/Arcade-Kyugo_MiSTer/issues/4).
+Qix and Kyugo Arcade Collection are now publicly released with RodimusFVC permission; see the December 15 release note above.
 
 ## December 12, 2026 - Six new Pocket marquees
 

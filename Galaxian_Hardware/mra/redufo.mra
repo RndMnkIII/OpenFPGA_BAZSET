@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Defend The Terra Attack On The Red UFO</name>
+  <setname>redufo</setname>
+  <rom index="0" zip="redufo.zip">
+    <part>47 58 48 57 01 00 0d 00 00 01 00 00 00 00 10 00 00 00 00 20 00 00 00 00 00 00 00 00 7d a7 ad a0 00 46 6d 5e 6a 0c 7d 87 00 00 00 00 00 00 00 00 00 01 10 60 ce 29 9b 06 00 00 00 00 00 00 00 00</part>
+    <part name="redufo.1" crc="6a3b873c" length="2048" />
+    <part name="redufo.2" crc="202eda3b" length="2048" />
+    <part name="redufo.3" crc="bf7030e8" length="2048" />
+    <part name="redufo.4" crc="8c1c2ef9" length="2048" />
+    <part name="redufo.5" crc="ef965b24" length="2048" />
+    <part name="redufo.6" crc="58b3e39b" length="2048" />
+    <part name="redufo.7" crc="fd07d811" length="2048" />
+    <part repeat="2048">00</part>
+    <part repeat="49152">00</part>
+    <part name="redufo.8" crc="b34c7cb4" length="2048" />
+    <part name="redufo.9" crc="50a2d447" length="2048" />
+    <part name="tbp18s030n.6l" crc="6a0c7d87" length="32" />
+  </rom>
+</misterromdescription>

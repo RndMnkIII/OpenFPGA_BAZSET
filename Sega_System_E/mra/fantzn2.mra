@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Fantasy Zone II - The Tears of Opa-Opa (MC-8123, 317-0057)</name>
+  <setname>fantzn2</setname>
+  <rom index="0" zip="fantzn2.zip" type="merged" md5="b2a30dbfbf4547642bd33b538a978096">
+    <part crc="57B45681" name="epr-11415.ic5" />
+    <part crc="A231DC85" name="epr-11413.ic3" />
+    <part crc="6F7A9F5F" name="epr-11414.ic4" />
+    <part crc="B14DB5AF" name="epr-11412.ic2" />
+    <part crc="76DB7B7B" name="epr-11416.ic7" />
+    <part crc="EE43D0F0" name="317-0057.key" />
+    <part>41 ff ff ff</part>
+  </rom>
+</misterromdescription>

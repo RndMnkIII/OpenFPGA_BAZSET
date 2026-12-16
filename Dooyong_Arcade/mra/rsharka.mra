@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>R-Shark (set 2)</name>
+  <setname>rsharka</setname>
+  <manufacturer>Dooyong, 1990-1996</manufacturer>
+  <mameversion>0289</mameversion>
+  <rom index="0" zip="rsharka.zip|rshark.zip">
+    <part>08 FF FF 00</part>
+    <interleave output="16">
+      <part name="9.1" crc="dafa38df" offset="0x0" length="0x20000" map="01" />
+      <part name="8.2" crc="31bd7b90" offset="0x0" length="0x20000" map="10" />
+    </interleave>
+    <part name="1.15" crc="8be49bc1" offset="0x0" length="0x10000" />
+    <part repeat="0x30000">00</part>
+    <part name="2.16" crc="dbe5632b" offset="0x0" length="0x20000" />
+    <part name="3.17" crc="0dcd3ffb" offset="0x0" length="0x20000" />
+    <part name="12.14" crc="d5cab49c" offset="0x0" length="0x20000" />
+    <part name="13.11" crc="323d4df6" offset="0x0" length="0x20000" />
+    <part name="18.8" crc="5e0091a1" offset="0x0" length="0x20000" />
+    <part name="19.5" crc="e5ae7112" offset="0x0" length="0x20000" />
+    <interleave output="16">
+      <part name="4.19" crc="b857e411" offset="0x0" length="0x80000" map="01" />
+      <part name="5.18" crc="7822d77a" offset="0x0" length="0x80000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="6.21" crc="80215c52" offset="0x0" length="0x80000" map="01" />
+      <part name="7.20" crc="bd28bbdc" offset="0x0" length="0x80000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="21.4" crc="0b7b6cc4" offset="0x0" length="0x80000" map="01" />
+      <part name="20.3" crc="31f218bf" offset="0x0" length="0x80000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="17.7" crc="f47e164c" offset="0x0" length="0x80000" map="01" />
+      <part name="16.6" crc="52fae286" offset="0x0" length="0x80000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="15.10" crc="d188134d" offset="0x0" length="0x80000" map="01" />
+      <part name="14.9" crc="0ef637a7" offset="0x0" length="0x80000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="11.13" crc="b5912b55" offset="0x0" length="0x80000" map="01" />
+      <part name="10.12" crc="345456af" offset="0x0" length="0x80000" map="10" />
+    </interleave>
+  </rom>
+</misterromdescription>

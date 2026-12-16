@@ -129,6 +129,9 @@ Port of [Meathax's MiSTer source](https://github.com/meathax/meatsauce) with his
 
 [Compatibility](../docs/COMPATIBILITY.md) · [What's new](../docs/WHATS_NEW.md) · [Report a core issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
+
+**ROM generation:** [MRA recipes and compatibility notes](mra/README.md) (the existing ROM Builder remains available where applicable).
+
 ---
 
 <div align="center">

@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>LA Girl</name>
+  <setname>lagirl</setname>
+  <manufacturer>Taito, 1988-1993</manufacturer>
+  <mameversion>0289</mameversion>
+  <rom index="0" zip="lagirl.zip|plgirls.zip">
+    <part name="rom1" crc="ba1acfdb" />
+    <part repeat="0xC0000">00</part>
+    <interleave output="32">
+      <part name="rom5" crc="b1782816" map="0001" />
+      <part name="rom3" crc="4cf22a4b" map="0010" />
+      <part name="rom4" crc="7dcd6696" map="0100" />
+      <part name="rom2" crc="4c739a30" map="1000" />
+    </interleave>
+    <part repeat="0x100000">00</part>
+    <part repeat="0x80000">00</part>
+    <part repeat="0x20000">00</part>
+    <part repeat="0x80000">00</part>
+    <part repeat="0x800">00</part>
+    <part>03 00 40 FF 3F 00 FF FF 03 03 00 00 00 00 00 00 13 14 0F 10 11 12 05 06 01 02 03 04 08 09 0A 0B 0C 0D 00 00 00 00 00 00 FF FF FF FF FF 00 00 00</part>
+  </rom>
+</misterromdescription>

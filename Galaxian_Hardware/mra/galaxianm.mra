@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Galaxian (Midway)</name>
+  <setname>galaxianm</setname>
+  <rom index="0" zip="galaxianm.zip|galaxian.zip">
+    <part>47 58 48 57 01 00 00 00 00 01 00 00 00 00 10 00 00 00 00 20 00 00 00 00 00 00 00 00 9b a8 18 38 c7 32 cc 5e c3 ac 94 67 00 00 00 00 00 00 00 00 00 01 10 60 9a 30 1c d6 00 00 00 00 00 00 00 00</part>
+    <part name="galmidw.u" crc="745e2d61" length="2048" />
+    <part name="galmidw.v" crc="9c999a40" length="2048" />
+    <part name="galmidw.w" crc="b5894925" length="2048" />
+    <part name="galmidw.y" crc="6b3ca10b" length="2048" />
+    <part name="galmidw.z" crc="cb24f797" length="2048" />
+    <part repeat="6144">ff</part>
+    <part repeat="49152">00</part>
+    <part name="galaxian.j1" crc="84decf98" length="2048" />
+    <part name="galaxian.l1" crc="c31ada9e" length="2048" />
+    <part name="6l.bpr" crc="c3ac9467" length="32" />
+  </rom>
+</misterromdescription>

@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket recipe generated from the released ROM Builder manifest. No copyrighted ROM data. -->
+  <name>Super Pierrot</name>
+  <setname>spiero</setname>
+  <rom index="0" zip="dorunrun.zip|spiero.zip" md5="none">
+    <part>06 DF FF 00</part>
+    <part name="sp1.bin" crc="08d23e38" />
+    <part repeat="8192">00</part>
+    <part name="sp3.bin" crc="faa0c18c" />
+    <part name="sp4.bin" crc="639b4e5d" />
+    <part name="sp2.bin" crc="3a29ccb0" />
+    <part repeat="24576">00</part>
+    <part name="27128.p7" crc="8b06d461" />
+    <part name="bprom2.bin" crc="2747ca77" />
+    <part name="sp5.bin" crc="1b704bb0" />
+    <part name="sp6.bin" crc="00f893a7" />
+    <part name="sp7.bin" crc="173e5c6a" />
+    <part name="sp8.bin" crc="2e66525a" />
+    <part name="sp9.bin" crc="9c571525" />
+    <part repeat="163840">00</part>
+    <part name="bprom1.bin" crc="fc1b66ff" />
+    <part>3D 5A 91 3C</part>
+  </rom>
+</misterromdescription>

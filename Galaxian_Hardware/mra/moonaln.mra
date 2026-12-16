@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Moon Alien</name>
+  <setname>moonaln</setname>
+  <rom index="0" zip="moonaln.zip|galaxian.zip">
+    <part>47 58 48 57 01 00 00 00 00 01 00 00 00 00 10 00 00 00 00 20 00 00 00 00 00 00 00 00 25 2d e7 5b 55 8f 2d 6a c3 ac 94 67 00 00 00 00 00 00 00 00 00 01 10 60 f1 d4 bb be 00 00 00 00 00 00 00 00</part>
+    <part name="galx.u" crc="79e4007d" length="2048" />
+    <part name="prg2.bin" crc="59580b30" length="2048" />
+    <part name="prg3.bin" crc="b64e9d12" length="2048" />
+    <part name="superg.y" crc="9463f753" length="2048" />
+    <part name="prg5.bin" crc="8bb78987" length="2048" />
+    <part repeat="6144">ff</part>
+    <part repeat="49152">00</part>
+    <part name="ca1.bin" crc="074271dd" length="2048" />
+    <part name="ca2.bin" crc="84d90397" length="2048" />
+    <part name="6l.bpr" crc="c3ac9467" length="32" />
+  </rom>
+</misterromdescription>

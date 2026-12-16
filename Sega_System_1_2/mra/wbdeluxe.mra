@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Wonder Boy Deluxe (B22 source-only candidate)</name>
+  <setname>wbdeluxe</setname>
+  <rom index="0" zip="wbdeluxe.zip|wboy.zip" type="merged" md5="8fd639e579e5e41c6173822d06f4f2cf">
+    <part>53 31 80 00 00 a1 ff fc</part>
+    <part name="epr7498a.3" crc="c198205c" />
+    <part name="epr7498a.3" crc="c198205c" />
+    <part name="epr7498a.3" crc="c198205c" />
+    <part name="epr7498a.3" crc="c198205c" />
+    <part name="wbd1.bin" crc="a1bedbd7" />
+    <part name="ic130_03.bin" crc="56463ede" />
+    <part name="wbd3.bin" crc="6fcdbd4c" />
+    <part name="ic132_05.bin" crc="7b922708" />
+    <part name="wbd5.bin" crc="f6b02902" />
+    <part name="wbd6.bin" crc="43df21fe" />
+    <part name="wbd5.bin" crc="f6b02902" />
+    <part name="wbd6.bin" crc="43df21fe" />
+    <part name="wbd5.bin" crc="f6b02902" />
+    <part name="wbd6.bin" crc="43df21fe" />
+    <part name="wbd5.bin" crc="f6b02902" />
+    <part name="wbd6.bin" crc="43df21fe" />
+    <part name="epr-7485.117" crc="c2891722" />
+    <part name="epr-7487.04" crc="2d3a421b" />
+    <part name="epr-7486.110" crc="8d622c50" />
+    <part name="epr-7488.05" crc="007c2f1b" />
+    <part name="epr-7485.117" crc="c2891722" />
+    <part name="epr-7487.04" crc="2d3a421b" />
+    <part name="epr-7486.110" crc="8d622c50" />
+    <part name="epr-7488.05" crc="007c2f1b" />
+    <part name="epr-7497.62" crc="08d609ca" />
+    <part name="epr-7496.61" crc="6f61fdf1" />
+    <part name="epr-7497.62" crc="08d609ca" />
+    <part name="epr-7496.61" crc="6f61fdf1" />
+    <part name="epr-7495.64" crc="6a0d2c2d" />
+    <part name="epr-7494.63" crc="a8e281c7" />
+    <part name="epr-7495.64" crc="6a0d2c2d" />
+    <part name="epr-7494.63" crc="a8e281c7" />
+    <part name="epr-7493.66" crc="89305df4" />
+    <part name="epr-7492.65" crc="60f806b1" />
+    <part name="epr-7493.66" crc="89305df4" />
+    <part name="epr-7492.65" crc="60f806b1" />
+    <part name="pr-5317.106" crc="648350b8" />
+    <part repeat="0x300">00</part>
+    <part repeat="256">00</part>
+    <part repeat="162560">00</part>
+  </rom>
+</misterromdescription>

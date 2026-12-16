@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Evil Stone</name>
+  <setname>evilston</setname>
+  <manufacturer>Taito, 1988-1993</manufacturer>
+  <mameversion>0289</mameversion>
+  <rom index="0" zip="evilston.zip">
+    <part name="c67-03.ic2" crc="53419982" />
+    <part name="c67-04.ic6" crc="55d57e19" />
+    <part repeat="0xC0000">00</part>
+    <part name="c67-01.ic1" crc="2f351bf4" />
+    <part name="c67-02.ic5" crc="eb4f895c" />
+    <part repeat="0x80000">00</part>
+    <part name="c67-05.ic22" crc="94d3a642" />
+    <part repeat="0x60000">00</part>
+    <part repeat="0x20000">00</part>
+    <part repeat="0x80000">00</part>
+    <part repeat="0x800">00</part>
+    <part>06 00 80 FF 7F 00 FF FF 03 03 00 00 00 00 00 00 05 06 00 11 0C 0D 00 12 14 13 0F 10 00 00 00 00 01 02 03 04 08 09 0A 0B BB 0F FF FE 3F 00 00 00</part>
+  </rom>
+</misterromdescription>

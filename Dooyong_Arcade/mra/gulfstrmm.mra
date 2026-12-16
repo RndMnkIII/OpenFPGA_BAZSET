@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Gulf Storm (Japan, Media Shoji license)</name>
+  <setname>gulfstrmm</setname>
+  <manufacturer>Dooyong, 1990-1996</manufacturer>
+  <mameversion>0289</mameversion>
+  <rom index="0" zip="gulfstrmm.zip|gulfstrm.zip">
+    <part>01 FF FF 00</part>
+    <part name="18.l4" crc="d38e2667" offset="0x0" length="0x20000" />
+    <part repeat="0x20000">00</part>
+    <part name="3.c5" crc="c029b015" offset="0x0" length="0x10000" />
+    <part name="2.bin" crc="cb555d96" offset="0x8000" length="0x8000" />
+    <part repeat="0x68000">00</part>
+    <interleave output="16">
+      <part name="8.e8" crc="8d7f4693" offset="0x0" length="0x10000" map="01" />
+      <part name="9.e9" crc="34d440c4" offset="0x0" length="0x10000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="10.bin" crc="08149140" offset="0x0" length="0x10000" map="01" />
+      <part name="11.bin" crc="2ed7545b" offset="0x0" length="0x10000" map="10" />
+    </interleave>
+    <part repeat="0x40000">00</part>
+    <interleave output="16">
+      <part name="14.b1" crc="67bdf73d" offset="0x0" length="0x20000" map="01" />
+      <part name="16.c1" crc="7770a76f" offset="0x0" length="0x20000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="15.b1" crc="84803f7e" offset="0x0" length="0x20000" map="01" />
+      <part name="17.e1" crc="94706500" offset="0x0" length="0x20000" map="10" />
+    </interleave>
+    <part repeat="0x180000">00</part>
+    <interleave output="16">
+      <part name="4.d8" crc="858fdbb6" offset="0x0" length="0x20000" map="01" />
+      <part name="5.b9" crc="c0a552e8" offset="0x0" length="0x20000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="6.d8" crc="20eedda3" offset="0x0" length="0x20000" map="01" />
+      <part name="7.d9" crc="294f8c40" offset="0x0" length="0x20000" map="10" />
+    </interleave>
+    <part repeat="0x180000">00</part>
+    <interleave output="16">
+      <part name="12.bin" crc="3e3d3b57" offset="0x0" length="0x20000" map="01" />
+      <part name="13.bin" crc="66fcce80" offset="0x0" length="0x20000" map="10" />
+    </interleave>
+    <part repeat="0x1c0000">00</part>
+  </rom>
+</misterromdescription>

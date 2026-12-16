@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Diamond Run</name>
+  <setname>diamrun</setname>
+  <remark>BAZSET Pocket 1.0.0 P001 B01 stream. ROM generation only; not a MiSTer launch entry.</remark>
+  <rom index="0" zip="diamrun.zip" md5="none">
+    <part repeat="0x4000">00</part>
+    <part name="d3o" crc="ba4bf9f1" length="0x4000" />
+    <part name="d3" crc="f436d6fa" length="0x8000" />
+    <part name="d5o" crc="ae58bd3a" length="0x8000" />
+    <part name="d5" crc="453f3f9e" length="0x8000" />
+    <part name="d1" crc="3a24e504" length="0x4000" />
+    <part name="d2" crc="615f5b6f" length="0x8000" />
+    <part name="d11" crc="754357d7" length="0x4000" />
+    <part name="d10" crc="7531edcd" length="0x4000" />
+    <part name="d9" crc="22eeca08" length="0x4000" />
+    <part name="d8" crc="6b61be60" length="0x4000" />
+    <part name="d7" crc="fd595274" length="0x4000" />
+    <part name="d6" crc="7f51dcd2" length="0x4000" />
+    <part name="d17" crc="8164b005" length="0x4000" />
+    <part repeat="0xc000">FF</part>
+    <part name="d14" crc="6f132163" length="0x4000" />
+    <part repeat="0xc000">FF</part>
+  </rom>
+</misterromdescription>

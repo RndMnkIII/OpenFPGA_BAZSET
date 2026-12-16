@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Lucky Today</name>
+  <setname>luctoday</setname>
+  <rom index="0" zip="luctoday.zip">
+    <part>47 58 48 57 01 00 09 00 00 01 00 00 00 00 10 00 00 00 00 20 00 00 00 00 00 00 00 00 07 6f 91 65 65 b7 28 80 24 65 2b c4 00 00 00 00 00 00 00 00 00 01 10 60 fc 70 02 14 00 00 00 00 00 00 00 00</part>
+    <part name="ltprog1.bin" crc="59c389b9" length="2048" />
+    <part repeat="6144">00</part>
+    <part name="ltprog2.bin" crc="ac3893b1" length="2048" />
+    <part repeat="55296">00</part>
+    <part name="ltchar2.bin" crc="8cd73bdc" length="2048" />
+    <part name="ltchar1.bin" crc="b5ba9946" length="2048" />
+    <part name="74s288.ch" crc="24652bc4" length="32" />
+  </rom>
+</misterromdescription>

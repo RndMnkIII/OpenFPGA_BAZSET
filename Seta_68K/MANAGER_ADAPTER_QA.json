@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "games": 27,
+  "adapter_sha256": "89804e0e16acc3a90d5dba76f0a0e3b7a02f4c87a08cf45e4f22f93829b8dc2e",
+  "all_output_hashes_match_private_P069R": true,
+  "private_temp_removed": true
+}

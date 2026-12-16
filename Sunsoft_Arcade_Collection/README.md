@@ -23,6 +23,9 @@
 
 </div>
 
+
+**ROM generation:** [MRA recipes and compatibility notes](mra/README.md) (the existing ROM Builder remains available where applicable).
+
 ---
 
 ## December 13, 2026 – compatibility expansion

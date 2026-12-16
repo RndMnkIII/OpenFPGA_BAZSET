@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Tetris (Japan, System E)</name>
+  <setname>tetrisse</setname>
+  <rom index="0" zip="tetrisse.zip" type="merged" md5="5ea87dc49d7dcc026f73a0506b3cf6da">
+    <part crc="28B550BF" name="epr-12212.5" />
+    <part crc="5AA114E9" name="epr-12211.4" />
+    <part crc="28B550BF" name="epr-12212.5" />
+    <part crc="5AA114E9" name="epr-12211.4" />
+    <part crc="28B550BF" name="epr-12212.5" />
+    <part crc="5AA114E9" name="epr-12211.4" />
+    <part crc="28B550BF" name="epr-12212.5" />
+    <part crc="5AA114E9" name="epr-12211.4" />
+    <part crc="EF3C7A38" name="epr-12213.7" />
+    <part repeat="8192">00</part>
+    <part>c0 ff ff ff</part>
+  </rom>
+</misterromdescription>

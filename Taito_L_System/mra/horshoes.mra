@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>American Horseshoes (US)</name>
+  <setname>horshoes</setname>
+  <manufacturer>Taito, 1988-1993</manufacturer>
+  <mameversion>0289</mameversion>
+  <rom index="0" zip="horshoes.zip">
+    <part name="c47-03.ic6" crc="37e15b20" />
+    <part repeat="0xE0000">00</part>
+    <interleave output="16">
+      <part name="c47-02.ic5" crc="35f96526" offset="0x0" length="0x10000" map="01" />
+      <part name="c47-04.ic4" crc="aeac7121" offset="0x0" length="0x10000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="c47-01.ic11" crc="031c73d8" offset="0x0" length="0x10000" map="01" />
+      <part name="c47-05.ic10" crc="b2a3dafe" offset="0x0" length="0x10000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="c47-02.ic5" crc="35f96526" offset="0x10000" length="0x10000" map="01" />
+      <part name="c47-04.ic4" crc="aeac7121" offset="0x10000" length="0x10000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="c47-01.ic11" crc="031c73d8" offset="0x10000" length="0x10000" map="01" />
+      <part name="c47-05.ic10" crc="b2a3dafe" offset="0x10000" length="0x10000" map="10" />
+    </interleave>
+    <part repeat="0x100000">00</part>
+    <part repeat="0x80000">00</part>
+    <part repeat="0x20000">00</part>
+    <part repeat="0x80000">00</part>
+    <part repeat="0x800">00</part>
+    <part>04 00 40 FF 3F 00 FF FF 01 03 00 00 00 00 00 00 13 0F 00 00 00 00 00 05 14 10 00 00 00 00 00 06 00 00 00 00 00 00 00 00 FF FF FF FF FF 00 00 00</part>
+  </rom>
+</misterromdescription>

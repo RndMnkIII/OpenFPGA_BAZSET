@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Azurian Attack</name>
+  <setname>azurian</setname>
+  <rom index="0" zip="azurian.zip">
+    <part>47 58 48 57 01 00 0e 00 00 01 00 00 00 00 10 00 00 00 00 20 00 00 00 00 00 00 00 00 2a c7 be 16 73 ab 98 27 6a 0c 7d 87 00 00 00 00 00 00 00 00 00 01 10 60 89 f8 45 95 00 00 00 00 00 00 00 00</part>
+    <part name="pgm.1" crc="17a0fca7" length="4096" />
+    <part name="pgm.2" crc="14659848" length="4096" />
+    <part name="pgm.3" crc="8f60fb97" length="4096" />
+    <part repeat="53248">00</part>
+    <part name="gfx.1" crc="f5afb803" length="2048" />
+    <part name="gfx.2" crc="ae96e5d1" length="2048" />
+    <part name="l06_prom.bin" crc="6a0c7d87" length="32" />
+  </rom>
+</misterromdescription>

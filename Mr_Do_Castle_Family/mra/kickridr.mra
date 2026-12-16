@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket recipe generated from the released ROM Builder manifest. No copyrighted ROM data. -->
+  <name>Kick Rider</name>
+  <setname>kickridr</setname>
+  <rom index="0" zip="kickridr.zip" md5="none">
+    <part>05 DF FF 00</part>
+    <part name="k1" crc="dfdd1ab4" />
+    <part repeat="8192">00</part>
+    <part name="k3" crc="412244da" />
+    <part name="k4" crc="a67dd2ec" />
+    <part name="k2" crc="e193fb5c" />
+    <part repeat="24576">00</part>
+    <part name="k10" crc="6843dbc0" />
+    <part name="8300b-2" crc="2747ca77" />
+    <part name="k5" crc="3f7d7e49" />
+    <part name="k6" crc="94252ed3" />
+    <part name="k7" crc="7ef2420e" />
+    <part name="k8" crc="29bed201" />
+    <part name="k9" crc="847584d3" />
+    <part repeat="163840">00</part>
+    <part name="kickridr.clr" crc="73ec281c" />
+    <part repeat="256">00</part>
+    <part>D4 C6 8A 80</part>
+  </rom>
+</misterromdescription>

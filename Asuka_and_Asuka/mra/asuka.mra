@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!--Pocket image recipe for BAZSET Asuka_and_Asuka; source: tools/rom_builder/manifest.json (1.0.3 (P011)); use with standalone MRA tool, not as a MiSTer launch descriptor.-->
+  <name>Asuka &amp; Asuka (World)</name>
+  <setname>asuka</setname>
+  <mameversion>0289</mameversion>
+  <manufacturer>Taito / Visco</manufacturer>
+  <year>1988</year>
+  <!--Required output: Assets/asuka/common/Asuka & Asuka (World).rom; length 2359296 bytes; SHA-256 d2e666d4ac336bd3ec9f4a14917f43f411e9e1b33667fdf5827ac100b58afdd6-->
+  <rom index="0" zip="asuka.zip" type="merged" md5="none">
+    <interleave output="16">
+      <part name="b68-13.ic23" crc="855efb3e" map="01" />
+      <part name="b68-12.ic8" crc="271eeee9" map="10" />
+    </interleave>
+    <part repeat="0x40000">00</part>
+    <part name="b68-03.ic30" crc="d3a59b10" />
+    <part name="b68-11.ic27" crc="c378b508" />
+    <part name="b68-01.ic3" crc="89f32c94" />
+    <part name="b68-02.ic6" crc="f5018cd3" />
+    <interleave output="16">
+      <part name="b68-06.ic4" crc="f517e64d" map="01" />
+      <part name="b68-07.ic5" crc="c113acc8" map="10" />
+    </interleave>
+    <part name="b68-10.ic24" crc="387aaf40" />
+  </rom>
+</misterromdescription>

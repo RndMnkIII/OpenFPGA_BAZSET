@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Dead Connection (World)</name>
+  <setname>deadconx</setname>
+  <rom index="0" zip="deadconx.zip" type="merged" md5="8b3c36f66e0d8242ba206301e65eb5a3">
+    <part>16 00</part>
+    <part>00 10 00 00</part>
+    <interleave output="16">
+      <part crc="5b4bff51" name="d28-06.3" map="10" />
+      <part crc="9b74e631" name="d28-12.5" map="01" />
+    </interleave>
+    <interleave output="16">
+      <part crc="143a0cc1" name="d28-09.2" map="10" />
+      <part crc="4c872bd9" name="d28-08.4" map="01" />
+    </interleave>
+    <part>07 10 00 00</part>
+    <interleave output="32">
+      <part crc="dcabc26b" name="d28-04.16" map="1200" />
+      <part crc="862f9665" name="d28-05.17" map="0012" />
+    </interleave>
+    <part>02 20 00 00</part>
+    <part crc="181d7b69" name="d28-01.8" />
+    <part crc="d301771c" name="d28-02.9" />
+    <part>03 01 00 00</part>
+    <part crc="40805d74" name="d28-10.6" />
+    <part>04 10 00 00</part>
+    <part crc="a1804b52" name="d28-03.10" />
+  </rom>
+</misterromdescription>

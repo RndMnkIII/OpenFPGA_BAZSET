@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Moon Alien Part 2</name>
+  <setname>moonal2</setname>
+  <rom index="0" zip="moonal2.zip">
+    <part>47 58 48 57 01 01 12 00 00 01 00 00 00 00 20 00 00 00 00 20 00 00 00 00 00 00 00 00 68 d1 71 f1 c2 85 a1 5b c3 ac 94 67 00 00 00 00 00 00 00 00 00 01 20 60 d6 5b 34 51 00 00 00 00 00 00 00 00</part>
+    <part name="ali1" crc="0dcecab4" length="1024" />
+    <part name="ali2" crc="c6ee75a7" length="1024" />
+    <part name="ali3" crc="cd1be7e9" length="1024" />
+    <part name="ali4" crc="83b03f08" length="1024" />
+    <part name="ali5" crc="6f3cf61d" length="1024" />
+    <part name="ali6" crc="e169d432" length="1024" />
+    <part name="ali7" crc="41f64b73" length="1024" />
+    <part name="ali8" crc="f72ee876" length="1024" />
+    <part name="ali9" crc="b7fb763c" length="1024" />
+    <part name="ali10" crc="b1059179" length="1024" />
+    <part name="ali11" crc="9e79a1c6" length="1024" />
+    <part repeat="54272">00</part>
+    <part name="ali13.1h" crc="a1287bf6" length="2048" />
+    <part name="ali13.1h" crc="a1287bf6" length="2048" />
+    <part name="ali12.1k" crc="528f1481" length="2048" />
+    <part name="ali12.1k" crc="528f1481" length="2048" />
+    <part name="6l.bpr" crc="c3ac9467" length="32" />
+  </rom>
+</misterromdescription>

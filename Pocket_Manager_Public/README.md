@@ -1,10 +1,16 @@
 # BAZSET Pocket Manager
 
-Windows x64 | v0.1.2
+Windows x64 | v0.1.3
 
-[Download application](https://github.com/bazset/OpenFPGA_BAZSET/releases/download/pocket-manager-public-v0.1.2/BAZSET_Pocket_Manager.zip) · [Release and source](https://github.com/bazset/OpenFPGA_BAZSET/releases/tag/pocket-manager-public-v0.1.2) · [Setup guide and screenshots](https://bazset.github.io/OpenFPGA_BAZSET/pocket-manager/)
+[Download application](https://github.com/bazset/OpenFPGA_BAZSET/releases/download/pocket-manager-public-v0.1.3/BAZSET_Pocket_Manager.zip) · [Release and source](https://github.com/bazset/OpenFPGA_BAZSET/releases/tag/pocket-manager-public-v0.1.3) · [Setup guide and screenshots](https://bazset.github.io/OpenFPGA_BAZSET/pocket-manager/)
 
 Install, update and verify official BAZSET cores; convert your own lawfully obtained local ROM ZIPs. No game-file downloading, third-party core installer or game ROMs included. The local authorization agreement is recorded locally.
+
+## Verify an existing collection
+
+Verify is read-only. It recognizes matching ROM contents under supported legacy filenames and case variants, and accepts authentic original APF metadata as well as the renamed version. Absent or incompatible ROMs, changed or missing APF files, filename/reference warnings and actual scan errors are reported separately. Source MAME ZIP-name checks are advisory; Verify does not build ROMs or validate the contents of a split set. Use Install/Repair for conversion or naming migration when needed. Detailed logs are available under **Settings > Open activity logs**.
+
+v0.1.3 passed synthetic verification regression fixtures and public update extraction; physical Pocket and complete MAME 0.289 split-set conversion tests remain outstanding.
 
 ## Universal marquee gallery
 

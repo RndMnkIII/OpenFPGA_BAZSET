@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Cameltry (World, YM2610)</name>
+  <setname>cameltry</setname>
+  <rom index="0" zip="cameltry.zip" type="merged" md5="602331e1e860ffd8824745c1a4cfa153">
+    <part>04 00</part>
+    <part>00 04 00 00</part>
+    <interleave output="16">
+      <part crc="be172da0" name="c38-11.ic10" map="10" />
+      <part crc="2c6a6ef7" name="c38-13.ic11" map="01" />
+    </interleave>
+    <part>02 08 00 00</part>
+    <part crc="c170ff36" name="c38-01.ic1" />
+    <part>06 04 00 00</part>
+    <part crc="1a11714b" name="c38-02.ic27" />
+    <part crc="1a11714b" name="c38-02.ic29" />
+    <part>03 01 00 00</part>
+    <part crc="7ff78873" name="c38-08.ic25" />
+    <part>04 02 00 00</part>
+    <part crc="59fa59a7" name="c38-03.ic2" />
+  </rom>
+</misterromdescription>

@@ -10,7 +10,7 @@
 
 **Seta hardware and partner developers · 1989–1995 · ANALOGUE POCKET**
 
-![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![Status](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=for-the-badge) ![Targets](https://img.shields.io/badge/TARGETS-27%20arcade%20sets-395f9f?style=for-the-badge)
+![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![Status](https://img.shields.io/badge/STATUS-RELEASED-238636?style=for-the-badge) ![Targets](https://img.shields.io/badge/GAMES-27%20arcade%20sets-395f9f?style=for-the-badge)
 
 **Under development · No public installable release.**
 
@@ -20,24 +20,27 @@
 
 </div>
 
+
+**ROM generation:** [MRA recipes and compatibility notes](mra/README.md) (the existing ROM Builder remains available where applicable).
+
 ---
 
 ## At a glance
 
 | | Details |
 | --- | --- |
-| Status | In development; simulation and implementation testing |
+| Status | Released 1.0.0 (P069R) |
 | Hardware family | Seta X1 custom chipset with Motorola 68000 |
-| Candidate game profiles | 27 primary arcade sets, not a hardware-qualified compatibility list |
+| Supported game profiles | 27 primary arcade sets, owner reports the build works perfectly |
 | Original display | Mixed horizontal and vertical |
-| Physical Pocket / Dock | Not verified |
-| Download | None |
+| Physical Pocket / Dock | Owner-tested on Pocket; Dock not separately verified |
+| Download | [ROM-free ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seta_68K/Seta_68K_Arcade_Collection_Pocket.zip) |
 
 ## 🕹️ Welcome to Seta 68K!
 
 An arcade multi-core project for Analogue Pocket spanning side-scrolling action, shoot-'em-ups, fighters, puzzles and arcade sports/racing games. Dragon Unit / Castle of Dragon, Daioh, J. J. Squawkers and Gundhara illustrate the varied games on this hardware family.
 
-The design is an adaptation of ppriest's Seta MiSTer core, with Pocket-specific memory, video, audio, input and openFPGA interface work. The 27 games below are targets, not a promise of complete playability.
+The design is an adaptation of ppriest's Seta MiSTer core, with Pocket-specific memory, video, audio, input and openFPGA interface work. The collection supports 27 primary game profiles; the owner confirmed P069R works perfectly.
 
 <a name="arcade-gallery"></a>
 
@@ -86,13 +89,13 @@ For Dragon Unit, experiment with attack, jump and crouch in short bursts against
 | X1-012 | Tilemap graphics |
 | uPD71054C / ADC0834 | Timer and selected board-specific input functions |
 
-The upstream reference uses a nominal 8 MHz pixel clock, 512 dots per line and 272 lines per frame (approximately 57.44 Hz); original board timings vary. The planned Pocket profiles use horizontal and rotated vertical output, with 320/384 by 224/240 active source geometries. Physical display alignment and refresh remain unverified.
+The upstream reference uses a nominal 8 MHz pixel clock, 512 dots per line and 272 lines per frame (approximately 57.44 Hz); original board timings vary. The supported Pocket profiles use horizontal and rotated vertical output, with 320/384 by 224/240 active source geometries. Physical display alignment and refresh remain unverified.
 
 The separate Seta DownTown / Twin Eagle / Thundercade boards with the W65C02 sub-CPU are outside this project's present scope.
 
 <a name="planned-game-targets"></a>
 
-## 📋 Planned game targets
+## 📋 Supported games
 
 The current development metadata contains 27 primary MRA-derived ROM profiles. The target archive names are provided for identification only. Alternate sets and clones are not promised.
 
@@ -531,30 +534,20 @@ Per-title input labels have been staged. Daioh uses six actions, Magical Speed u
 
 <a name="development-status"></a>
 
-## 🧪 Development status
+## Engineering qualification
 
-This is an announcement for the development lab, **not a public FPGA build**.
-
-| Milestone | Current engineering evidence |
-| --- | --- |
-| 27 primary profiles | Startup-screen simulations exercised; not full game completion |
-| ROM conversion | Private Windows GUI builder revalidated: 27/27 primary ST69 ROM conversions and GUI smoke passed (December 13, 2026). This does not qualify FPGA gameplay. |
-| Integrated testing | CPU, sprite/tile, ROM ingress, audio and input simulation regressions |
-| FPGA resources | P035 fits at 7,099 ALMs |
-| Timing | P035 still has a reported -0.028 ns input-hold violation; not timing closed |
-| Physical Pocket / Dock | Not verified |
-| Public package / builder / source snapshot | Not available |
-
-Dragon Unit simulation includes credit/button reads and PCM activity, but simulation is not proof of gameplay on hardware. Remaining work includes timing closure, hardware boot and SDRAM tests, display orientation, per-game controls/audio and end-to-end validation. No game ROMs, bitstream, builder executable or upstream code snapshot are offered on this page.
+P069R passed all 128 timing checks (worst setup +0.120 ns, worst hold +0.015 ns). The owner tested the private build on Pocket and reported it works perfectly. The release preserves that exact bitstream. All 27 ROM builder/manager outputs match the tested ROM checksums. Dock and exhaustive every-game gameplay qualification are not independently established.
 
 <a name="pocket-setup"></a>
 <a name="guide-install"></a>
 
-## 📥 Installation and availability
+## Installation and ROM Builder
 
-**No public installable package or ROM Builder is available.** Do not copy engineering scaffolds to an SD card as releases. A release, if qualified, will require your own lawful arcade ROM archives and matching per-title conversion instructions.
+1. Download the [ROM-free Pocket ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seta_68K/Seta_68K_Arcade_Collection_Pocket.zip) and extract the Cores, Platforms, Assets and Presets folders to your Pocket SD root.
+2. Run [BAZSET Seta 68K ROM Builder](BAZSET_Seta_68K_ROM_Builder.exe). Choose your legally obtained local MAME archives, a game and your SD root; press Verify & Build.
+3. Select Seta 68K Arcade in openFPGA and choose a game.
 
-For existing released BAZSET cores, see the [illustrated ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md).
+The builder verifies all 27 recipes and writes the ST69 container to Assets/seta68k/bazset.Seta68K/roms/. See [MRA recipes and exact output checksums](mra/README.md), and the [ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md). The MRA recipes are reference input recipes; use the builder for the complete Pocket output.
 
 <a name="guide-source"></a>
 
@@ -565,7 +558,7 @@ For existing released BAZSET cores, see the [illustrated ROM Builder tutorial](.
 - Original FPGA hardware implementation: [ppriest / Arcade-Seta_MiSTer](https://github.com/ppriest/Arcade-Seta_MiSTer), reference snapshot [53db7d8](https://github.com/ppriest/Arcade-Seta_MiSTer/commit/53db7d86194da6d9e248c4dbf49691bc38ee9634) licensed GPLv3. The upstream project maintains component-specific notices.
 - [fx68k](https://github.com/ijor/fx68k) (Jorge Cwik), 68000 CPU implementation.
 - Sorgelig and MiSTer-devel, MAME developers including Luca Elia and David Haywood, Tobias Gubener (TobiFlex, legacy upstream TG68K.C), Umberto Parisi (rmonic79), and other contributors acknowledged by the upstream project.
-- Pocket adaptation and validation: BAZSET. No source or bitstream is published with this development announcement. Any future distribution must retain applicable license notices and meet provenance and source requirements.
+- Pocket adaptation and validation: BAZSET. See [source](source/), [build instructions](BUILD.md) and [license notices](SOURCE_PROVENANCE.md).
 - Original game names, artwork and ROMs remain their respective owners' material. No game ROMs are included.
 
 [Upstream GPLv3 license](https://github.com/ppriest/Arcade-Seta_MiSTer/blob/53db7d86194da6d9e248c4dbf49691bc38ee9634/LICENSE) · [Analogue openFPGA documentation](https://www.analogue.co/developer/docs/overview) · [Compatibility dashboard](../docs/COMPATIBILITY.md) · [What's new](../docs/WHATS_NEW.md)

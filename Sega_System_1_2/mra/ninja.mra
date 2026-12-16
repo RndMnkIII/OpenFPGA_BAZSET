@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Ninja (315-5102) (B22 source-only candidate)</name>
+  <setname>ninja</setname>
+  <rom index="0" zip="ninja.zip|seganinj.zip" type="merged" md5="8ed9e742acb5b1c126eea1776c82ee8d">
+    <part>53 31 00 00 00 00 ff dc</part>
+    <part crc="5a1570ee" name="epr-6559.120" />
+    <part crc="5a1570ee" name="epr-6559.120" />
+    <part crc="5a1570ee" name="epr-6559.120" />
+    <part crc="5a1570ee" name="epr-6559.120" />
+    <part crc="3ef0e5fc" name="ninja/epr-6594.116" />
+    <part crc="b16f13cd" name="ninja/epr-6595.109" />
+    <part crc="f2eeb0d8" name="epr-6596a.96" />
+    <part crc="f2eeb0d8" name="epr-6596a.96" />
+    <part crc="f2eeb0d8" name="epr-6596a.96" />
+    <part crc="f2eeb0d8" name="epr-6596a.96" />
+    <part crc="a4785692" name="epr-6546.117" />
+    <part crc="bdf278c1" name="epr-6548.04" />
+    <part crc="34451b08" name="epr-6547.110" />
+    <part crc="d2057668" name="ninja/epr-6549.05" />
+    <part crc="a4785692" name="epr-6546.117" />
+    <part crc="bdf278c1" name="epr-6548.04" />
+    <part crc="34451b08" name="epr-6547.110" />
+    <part crc="d2057668" name="ninja/epr-6549.05" />
+    <part crc="2af9eaeb" name="epr-6558.62" />
+    <part crc="88d0c7a1" name="ninja/epr-6592.61" />
+    <part crc="2af9eaeb" name="epr-6558.62" />
+    <part crc="88d0c7a1" name="ninja/epr-6592.61" />
+    <part crc="79fd26f7" name="epr-6556.64" />
+    <part crc="956e3b61" name="ninja/epr-6590.63" />
+    <part crc="79fd26f7" name="epr-6556.64" />
+    <part crc="956e3b61" name="ninja/epr-6590.63" />
+    <part crc="5ac9d205" name="epr-6554.66" />
+    <part crc="023a14a3" name="ninja/epr-6588.65" />
+    <part crc="5ac9d205" name="epr-6554.66" />
+    <part crc="023a14a3" name="ninja/epr-6588.65" />
+    <part crc="648350b8" name="pr-5317.76" />
+    <part repeat="0x300">00</part>
+    <part>88 a8 80 a0 88 08 80 00 28 a8 08 88 a0 a8 80 88 a8 a0 28 20 a8 a0 28 20 28 a8 08 88 a0 a8 80 88 28 08 a8 88 28 08 a8 88 28 a8 08 88 88 08 80 00 28 08 a8 88 28 08 a8 88 28 a8 08 88 a8 a0 28 20 88 08 80 00 88 a8 80 a0 a0 a8 80 88 28 a8 08 88 a8 a0 28 20 88 a8 80 a0 a8 a0 28 20 28 a8 08 88 28 08 a8 88 88 a8 80 a0 28 08 a8 88 28 08 a8 88 88 a8 80 a0 88 a8 80 a0 a8 a0 28 20 28 08 a8 88</part>
+    <part repeat="162688">00</part>
+  </rom>
+</misterromdescription>

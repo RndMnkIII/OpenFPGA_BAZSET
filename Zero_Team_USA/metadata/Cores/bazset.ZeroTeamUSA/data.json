@@ -1,0 +1,21 @@
+{
+  "data": {
+    "magic": "APF_VER_1",
+    "data_slots": [
+      {
+        "name": "Arcade ROM",
+        "id": 0,
+        "required": true,
+        "parameters": 8,
+        "extensions": [
+          "rom"
+        ],
+        "size_exact": 14680064,
+        "size_maximum": 14680064,
+        "address": "0x10000000",
+        "filename": "zeroteamusa.rom",
+        "nonvolatile": false
+      }
+    ]
+  }
+}

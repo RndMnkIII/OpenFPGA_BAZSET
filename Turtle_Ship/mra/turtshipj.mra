@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!--Pocket image recipe for BAZSET Turtle_Ship; source: tools/rom_builder/manifest.json (B01); use with standalone MRA tool, not as a MiSTer launch descriptor.-->
+  <name>Turtle Ship (Japan)</name>
+  <setname>turtshipj</setname>
+  <mameversion>0289</mameversion>
+  <manufacturer>Philko</manufacturer>
+  <year>1988</year>
+  <!--Required output: Assets/turtship/common/turtshipj.rom; length 967200 bytes; SHA-256 67b3ce5b7f659728dc84ea1e2b45da6e8e9b626fcfa736dbe600ee96ecc4a1e0-->
+  <rom index="0" zip="turtshipj.zip|turtship.zip" md5="none">
+    <part name="t-3.5g" crc="0863fc1c" />
+    <part name="t-2.3g" crc="2327b35a" />
+    <part name="t-1.3e" crc="845a9ab0" />
+    <part name="t-4.8a" crc="1cbe48e8" />
+    <interleave output="16">
+      <part name="t-5.8k" crc="35c3dbc5" map="12" length="0x4000" />
+    </interleave>
+    <interleave output="16">
+      <part name="t-6.1a" crc="45ce41ad" map="01" />
+      <part name="t-8.1d" crc="30a857f0" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="t-7.1c" crc="3ccf11b9" map="01" />
+      <part name="t-10.3c" crc="76bb73bb" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="t-9.3a" crc="44762916" map="01" />
+      <part name="t-11.3d" crc="53da6cb1" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="t-7.1c" crc="3ccf11b9" map="01" />
+      <part name="t-10.3c" crc="76bb73bb" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="t-12.1g" crc="fb54cd33" map="01" />
+      <part name="t-13.1i" crc="599f5246" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="t-14.3g" crc="d636873c" map="01" />
+      <part name="t-15.3i" crc="f30cfa90" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="t-16.9f" crc="1a5a45d7" map="12" />
+    </interleave>
+    <part name="82s129.11p" crc="75af3553" />
+    <part name="82s129.11r" crc="c47c182a" />
+    <part name="82s123.9e" crc="c5817816" />
+  </rom>
+</misterromdescription>

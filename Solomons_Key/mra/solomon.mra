@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!--Pocket image recipe for BAZSET Solomons_Key; source: tools/rom_builder/manifest.json (1.0.0 (P002)); use with standalone MRA tool, not as a MiSTer launch descriptor.-->
+  <name>Solomon's Key (arcade)</name>
+  <setname>solomon</setname>
+  <mameversion>0289</mameversion>
+  <manufacturer>Tecmo</manufacturer>
+  <year>1986</year>
+  <!--Required output: Assets/solomon/common/solomon.rom; length 266240 bytes; SHA-256 6b7d1075ab426fc01c7ae11e8d8c48f51762beee83014ce331ba94b1be078121-->
+  <rom index="0" md5="75ac218ad31ae027184c2d0185ea969f" zip="solomon.zip">
+    <part crc="80fa2be3" name="2.5lm" />
+    <part crc="236106b4" name="3.6lm" />
+    <part crc="088fe5d9" name="4.7lm" />
+    <part crc="8366232a" name="5.8lm" />
+    <part crc="b371291c" name="12.3t" />
+    <part crc="6f94d2af" name="11.3r" />
+    <part crc="8310c2a1" name="10.3p" />
+    <part crc="ab7e6c42" name="9.3m" />
+    <part crc="fa6e562e" name="1.3jk" />
+    <part crc="645eb0f3" name="6.3f" />
+    <part crc="1bf5c482" name="7.3h" />
+    <part crc="0a6cdefc" length="4096" name="8.3jk" offset="0" />
+  </rom>
+</misterromdescription>

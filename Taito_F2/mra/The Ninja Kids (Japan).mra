@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>The Ninja Kids (Japan)</name>
+  <setname>ninjakj</setname>
+  <rom index="0" zip="ninjakj.zip|ninjak.zip" type="merged" md5="1117ef539a5d38936356ef9608e4ebde">
+    <part>0f 00</part>
+    <part>00 08 00 00</part>
+    <interleave output="16">
+      <part crc="ba7e6e74" name="c85-10x.ic50" map="10" />
+      <part crc="e4ccaa8e" name="ninjakj/c85-11x.ic49" map="01" />
+    </interleave>
+    <interleave output="16">
+      <part crc="3eccfd0a" name="c85-07.ic48" map="10" />
+      <part crc="d126ded1" name="c85-06.ic47" map="01" />
+    </interleave>
+    <part>01 08 00 00</part>
+    <part crc="4cc7b9df" name="c85-03.ic65" />
+    <part>02 20 00 00</part>
+    <part crc="a711977c" name="c85-01.ic19" />
+    <part crc="a6ad0f3d" name="c85-02.ic17" />
+    <part>03 01 00 00</part>
+    <part crc="f2a52a51" name="c85-14.ic54" />
+    <part>04 08 00 00</part>
+    <part crc="5afb747e" name="c85-04.ic31" />
+    <part>05 08 00 00</part>
+    <part crc="3c1b0ed0" name="c85-05.ic33" />
+  </rom>
+</misterromdescription>

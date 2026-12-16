@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Drift Out (Europe)</name>
+  <setname>driftout</setname>
+  <rom index="0" zip="driftout.zip" type="merged" md5="8f7e9a4617f837e73b0d46e1df44e74c">
+    <part>1b 00</part>
+    <part>00 10 00 00</part>
+    <interleave output="16">
+      <part crc="71303738" name="ic46.rom" map="10" />
+      <part crc="43f81eca" name="ic45.rom" map="01" />
+    </interleave>
+    <part>02 08 00 00</part>
+    <part crc="5491f1c4" name="do_obj.rom" />
+    <part>06 08 00 00</part>
+    <part crc="c4f012f7" name="do_piv.rom" />
+    <part>03 01 00 00</part>
+    <part crc="ffe10124" name="do_50.rom" />
+    <part>04 08 00 00</part>
+    <part crc="f2deb82b" name="do_snd.rom" />
+  </rom>
+</misterromdescription>

@@ -1,0 +1,73 @@
+{
+  "status": "QUALIFIED OFFLINE ROM RECIPE ONLY; NOT RELEASE QUALIFIED",
+  "p011r_manifest_sha256": "97e990f995a0bf529d829d0940fa1b71110fddd727a20433931bfdf4c353249e",
+  "builder_manifest_sha256": "02bf001b935214210ed1b3092c224e0ef7c17751f7244a2ef3bb131f1344881c",
+  "builder_executable_sha256": "1ee007b259cbec47a41ef949aee0e6daffe0e9e8b130f8320a4c011bd070031d",
+  "converter_version_stdout": "MRA Tool (bbc6a1994f52c352eb0bc83957632d092392e522) (Aug 10 2026)",
+  "converter_repo_head": "cbd01ba45bd9fd6b30efe867bc3a7e8c50819a9a",
+  "converter_tracked_executable_blob": "7b89a96862e23a1f5b4467ac4864afa76429c63c",
+  "converter_executable_sha256": "b6d46fa285daad4b8354748d83c4371022319d6df1c3dbf4744a8ad32d8cbe8b",
+  "converter_reported_source_commit_not_in_local_checkout": true,
+  "mra_sha256": "f97fe3b7f2f2d29372001918e15afe81c7ff0fe33a2663fafae05d39e9ce1bd7",
+  "output_name": "zeroteamusa.rom",
+  "output_bytes": 14680064,
+  "output_sha256": "97e23be4e1effc74ceb66d9ae9d4dbd4f6c3300cb28eb78f5850cd506ab917ee",
+  "destination": "Assets/zeroteamusa/common/zeroteamusa.rom",
+  "fresh_native_builder_verification": true,
+  "fresh_converter_byte_comparison_with_verified_owner_startup_asset": true,
+  "fresh_builder_native_receipt_exact_size_hash_and_save_readback_verified": true,
+  "fresh_raw_builder_output_not_directly_compared_reason": "Exact Windows EXE verification CLI self-deletes transient output; hash and size matched converter, separately byte-for-byte compared converter with verified owner-local startup asset.",
+  "synthetic_fixtures_match_reference_ordering": true,
+  "parent_bios_dependencies": [],
+  "required_archives": [
+    "zeroteam.zip"
+  ],
+  "cases": [
+    {
+      "case": "synthetic_exact",
+      "exit": 0,
+      "files": [
+        "zeroteamusa.rom"
+      ],
+      "bytes": 138,
+      "sha256": "f5d298444aa13c339bbc6642aeebfc233f977c3103cb3b4e90a0b1513ecd708b",
+      "exact_acceptance": true,
+      "expected_acceptance": true
+    },
+    {
+      "case": "synthetic_bad_crc",
+      "exit": 0,
+      "files": [
+        "zeroteamusa.rom"
+      ],
+      "bytes": 138,
+      "sha256": "0394e744a52b33a3f93bab12e31b07b615a363f7052e4e97097fdbfba17f7178",
+      "exact_acceptance": false,
+      "expected_acceptance": false
+    },
+    {
+      "case": "synthetic_missing",
+      "exit": 0,
+      "files": [
+        "zeroteamusa.rom"
+      ],
+      "bytes": 42,
+      "sha256": "2114443f2d48087f12614b1e3383fd2eedc02185042cb2ff5359ec44bcb52ce3",
+      "exact_acceptance": false,
+      "expected_acceptance": false
+    },
+    {
+      "case": "real_owner_archive",
+      "exit": 0,
+      "files": [
+        "zeroteamusa.rom"
+      ],
+      "bytes": 14680064,
+      "sha256": "97e23be4e1effc74ceb66d9ae9d4dbd4f6c3300cb28eb78f5850cd506ab917ee",
+      "exact_acceptance": true,
+      "expected_acceptance": true
+    }
+  ],
+  "all_transient_game_outputs_removed": true,
+  "no_rom_export_no_publication": true
+}

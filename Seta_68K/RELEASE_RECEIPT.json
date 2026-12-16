@@ -1,0 +1,18 @@
+{
+  "status": "RELEASE_PACKAGE_VERIFIED",
+  "zip": "Seta_68K_Arcade_Collection_Pocket.zip",
+  "sha256": "2308f19cc27eb1881aa3b989d4374d8ffe105b084b52158ce7db10a528481539",
+  "bytes": 858992,
+  "members": 99,
+  "roms": 0,
+  "instances": 27,
+  "mra": 27,
+  "source_lock_files": 75,
+  "artwork": "521x165 grayscale; Pocket .bin exact round-trip",
+  "hardware": "owner reported works perfectly",
+  "version": "1.0.0",
+  "bitstream": "unchanged P069R",
+  "artwork_bin_bytes": 171930,
+  "mra_manifest_structure_matches": 27,
+  "mra_in_zip": 27
+}

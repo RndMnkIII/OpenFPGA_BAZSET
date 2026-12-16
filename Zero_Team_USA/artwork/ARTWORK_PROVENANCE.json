@@ -1,0 +1,19 @@
+{
+  "source": "Owner-supplied original marquee (343434.webp), explicitly approved for Library release in chat, 2026-12-15",
+  "source_sha256": "408b92ee1a1faeb84f01518b9011c8740928b39b7ad447e6d3a0b0aa3514df9f",
+  "source_size": [
+    1080,
+    367
+  ],
+  "rights_attribution": "Seibu Kaihatsu / Fabtek, original embedded marks retained",
+  "conversion": "Native-resolution center crop with proportional resizing, grayscale, mild autocontrast",
+  "png_sha256": "a65ec84b6a07f9e01774b94c8a9eaa78f65f4397629887b2e3c316f62d8a7f42",
+  "png_size": [
+    521,
+    165
+  ],
+  "png_mode": "L",
+  "bin_sha256": "c7982db87a108aeeee58624b6c3c38d9e27c30fa3d6538d4d22b01965ca2b2fd",
+  "bin_bytes": 171930,
+  "pixel_roundtrip": true
+}

@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Majestic Twelve (Japan)</name>
+  <setname>majest12j</setname>
+  <rom index="0" zip="majest12j.zip|ssi.zip" type="merged" md5="a93947861e410471aec01d82b3a8bf31">
+    <part>08 00</part>
+    <part>00 08 00 00</part>
+    <interleave output="16">
+      <part crc="ddfd33d5" name="majest12j/c64-08.11" map="01" />
+      <part crc="f29ed5c9" name="majest12j/c64-07.10" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part crc="b61866c0" name="majest12j/c64-05.5" map="01" />
+      <part crc="18dc71ac" name="majest12j/c64-06.4" map="10" />
+    </interleave>
+    <part>02 10 00 00</part>
+    <part crc="a1b4f486" name="c64-01.1" />
+    <part>03 01 00 00</part>
+    <part crc="88d7f65c" name="c64-09.13" />
+    <part>04 02 00 00</part>
+    <part crc="3cb0b907" name="c64-02.2" />
+  </rom>
+</misterromdescription>

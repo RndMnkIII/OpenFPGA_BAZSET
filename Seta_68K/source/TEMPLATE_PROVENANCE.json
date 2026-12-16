@@ -1,0 +1,117 @@
+{
+  "template_commit": "da3a021b1eaf742604d86d8dc9b33a6666263e6a",
+  "files": [
+    {
+      "path": "apf/apf.qip",
+      "template": "src/fpga/apf/apf.qip",
+      "classification": "exact",
+      "blob": "f6786a86b2ad44ad99407bfbd7fc86d69fa7a29b",
+      "sha256": "94af53185dde4d51ef30e75bb1ec8df672126742af36399bd62f4efb3a84b26a"
+    },
+    {
+      "path": "apf/apf_constraints.sdc",
+      "template": "src/fpga/apf/apf_constraints.sdc",
+      "classification": "exact",
+      "blob": "048ddcf02a4d656c9a583689faa7b969d2f9db83",
+      "sha256": "18b72957181178b046c2f27711190cb426482edcd7b58fcda9cfea27e855dd2e"
+    },
+    {
+      "path": "apf/apf_top.v",
+      "template": "src/fpga/apf/apf_top.v",
+      "classification": "exact",
+      "blob": "f0deb04de19ad06494111cafa307b796574ac7fc",
+      "sha256": "6c24aa45a3dab52d8b86944cdd90330aa74cfdcd62e2d43e39d33d4791d173c7"
+    },
+    {
+      "path": "apf/build_id.mif",
+      "template": "src/fpga/apf/build_id.mif",
+      "classification": "modified",
+      "blob": "a0841bc284833a0f336373bfbafb0e508f5e0032",
+      "sha256": "33f2846a96dfd37dad87c92d4824bb92c1b1f451ba573dde9795903fd386b109"
+    },
+    {
+      "path": "apf/common.v",
+      "template": "src/fpga/apf/common.v",
+      "classification": "exact",
+      "blob": "64817889459da66c75e79b0277f6c5c91a97c96d",
+      "sha256": "c1615e2c6c12b111537f6ca11e826e5061eb91f405e349bdc649a17b48e24d4e"
+    },
+    {
+      "path": "apf/io_bridge_peripheral.v",
+      "template": "src/fpga/apf/io_bridge_peripheral.v",
+      "classification": "modified",
+      "blob": "eda3bb04cc28154b1641a95827baa7e2c1cbadf6",
+      "sha256": "03d3e1e1be59d315c89998c9ecec514228e43072b5da73502e50fe3a0ba9b9d6"
+    },
+    {
+      "path": "apf/io_pad_controller.v",
+      "template": "src/fpga/apf/io_pad_controller.v",
+      "classification": "LF equal",
+      "blob": "d14b33cee1ebf8c01739f46a38d8d27f9f970ea9",
+      "sha256": "2087e191ead148fa54f9cbfba136683ae2b6f84830f3fad3a204b81cd3a633a5"
+    },
+    {
+      "path": "apf/mf_datatable.qip",
+      "template": "src/fpga/apf/mf_datatable.qip",
+      "classification": "exact",
+      "blob": "66ff6a6cfa94ddee6f00558f7c2024ac434dbc4b",
+      "sha256": "8d4fac9c708f86c426e5241055d8000063e16dbe9b5c414f320a8b24c44a0632"
+    },
+    {
+      "path": "apf/mf_datatable.v",
+      "template": "src/fpga/apf/mf_datatable.v",
+      "classification": "exact",
+      "blob": "c285fd9ea65c8f4c9f64d5096272a4e801d5dada",
+      "sha256": "e2cc2e33ccc22b9a8be3c426141848e0ea7800abb45ce55530eebe17dd23ffd7"
+    },
+    {
+      "path": "apf/mf_ddio_bidir_12.qip",
+      "template": "src/fpga/apf/mf_ddio_bidir_12.qip",
+      "classification": "exact",
+      "blob": "18ae54d6dd36626e831832d7524330539b41b774",
+      "sha256": "f0ed4e73a07d734115bbde6501b43fe5878a7409f9b3b68bb4c7e0424b31b42e"
+    },
+    {
+      "path": "apf/mf_ddio_bidir_12.v",
+      "template": "src/fpga/apf/mf_ddio_bidir_12.v",
+      "classification": "exact",
+      "blob": "6851f86f5e05479b948733b202ed5b38a1ec9832",
+      "sha256": "31c8b62114d7bc916104a6199d919d9e2235a164aba518360b339867a08426aa"
+    },
+    {
+      "path": "core/core_bridge_cmd.v",
+      "template": "src/fpga/core/core_bridge_cmd.v",
+      "classification": "modified",
+      "blob": "7858a62443d7f4dc103ec15fcc66c2675a1b03a9",
+      "sha256": "bff18ee5a26a5c261b3967d162df49ad36929c573361a4d05d5061034a931f39"
+    },
+    {
+      "path": "core/core_top.v",
+      "template": "src/fpga/core/core_top.v",
+      "classification": "modified",
+      "blob": "001895679d036c76f304ef59a4f6c2abb349ab5c",
+      "sha256": "0ff3cfb601438378d1b1f167d3522837ae785dec3d1f630d0062ff9538fc7f39"
+    },
+    {
+      "path": "core/core_constraints.sdc",
+      "template": "src/fpga/core/core_constraints.sdc",
+      "classification": "modified",
+      "blob": "0319d091505f7ba77715af7b4427b7f2cfafc53e",
+      "sha256": "ab72d2e1d1f243547801f11c389c6851e551032dff6d40dac29e413b0d11cc01"
+    },
+    {
+      "path": "ap_core.qsf",
+      "template": "src/fpga/ap_core.qsf",
+      "classification": "modified",
+      "blob": "422084a636603e5cb17c0e0b948050d25145982c",
+      "sha256": "b0f168040b32e643139f2f5ce4659d24093e4dc0288d582568abcbca483a8ad2"
+    },
+    {
+      "path": "ap_core.qpf",
+      "template": "src/fpga/ap_core.qpf",
+      "classification": "modified",
+      "blob": "dce59fc103fa6b6f8c2ba9682550e5658c4ebd6d",
+      "sha256": "2a00df41867af14b6ad36a5e1561d20b74986476292b1b182839ed8e859ff793"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Astrians</name>
+  <setname>astrians</setname>
+  <rom index="0" zip="astrians.zip|galaxian.zip">
+    <part>47 58 48 57 01 00 00 00 00 01 00 00 00 00 10 00 00 00 00 20 00 00 00 00 00 00 00 00 e9 14 08 73 84 ae c0 03 6a 0c 7d 87 00 00 00 00 00 00 00 00 00 01 10 60 07 77 73 cf 00 00 00 00 00 00 00 00</part>
+    <part name="astrians.7h" crc="21eba3d0" length="2048" />
+    <part name="astrians.7j" crc="f3a436cd" length="2048" />
+    <part name="astrians.7k" crc="2915e38b" length="2048" />
+    <part name="astrians.7l" crc="2db56b2f" length="2048" />
+    <part name="astrians.7m" crc="41075efb" length="2048" />
+    <part repeat="6144">ff</part>
+    <part repeat="49152">00</part>
+    <part name="astrians.1h" crc="77c074b4" length="2048" />
+    <part name="astrians.1k" crc="c30fcc46" length="2048" />
+    <part name="prom.6l" crc="6a0c7d87" length="32" />
+  </rom>
+</misterromdescription>

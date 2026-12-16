@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket ROM recipe from the verified original RodimusFVC recipe and BAZSET builder; no game ROM data. Not a MiSTer launcher. -->
+  <name>Repulse</name>
+  <setname>repulse</setname>
+  <mameversion>0289</mameversion>
+  <manufacturer>Kyugo / Orca</manufacturer>
+  <year>1985</year>
+  <!-- Exact Pocket output: repulse.rom; 217928 bytes; SHA-256 8d567dca739b912ca337a4283e64186d53f2739511a603c595e00a4da6ab9140 -->
+  <rom index="0" zip="repulse.zip" md5="none">
+    <part>09bfbf00</part>
+    <part crc="fb2b7c9d" name="repulse.b5" />
+    <part crc="99129918" name="repulse.b6" />
+    <part crc="57a8e900" name="7.j4" />
+    <part repeat="8192"> 00 </part>
+    <part crc="c485c621" name="1.f2" />
+    <part crc="b3c6a886" name="2.h2" />
+    <part crc="197e314c" name="3.j2" />
+    <part crc="86b267f3" name="repulse.b4" />
+    <part crc="8e1de90a" name="repulse.a11" />
+    <part crc="c9213469" name="15.9h" />
+    <part repeat="8192"> 00 </part>
+    <part crc="7de5d39e" name="16.10h" />
+    <part repeat="8192"> 00 </part>
+    <part crc="0ba5f72c" name="17.11h" />
+    <part repeat="8192"> 00 </part>
+    <part crc="0e9f757e" name="8.6a" />
+    <part crc="f7d2e650" name="9.7a" />
+    <part crc="e717baf4" name="10.8a" />
+    <part crc="04b2250b" name="11.9a" />
+    <part crc="d110e140" name="12.10a" />
+    <part crc="8fdc713c" name="13.11a" />
+    <part crc="3ea35431" name="b.1j" />
+    <part crc="acd7a69e" name="g.1h" />
+    <part crc="b7f48b41" name="r.1f" />
+    <part repeat="32"> 00 </part>
+    <part crc="83a39201" name="m1.2c" />
+    <part>c18de6b8</part>
+  </rom>
+</misterromdescription>

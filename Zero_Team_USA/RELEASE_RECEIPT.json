@@ -1,0 +1,20 @@
+{
+  "core": "bazset.ZeroTeamUSA",
+  "version": "0.1.0",
+  "build": "P011ZA",
+  "released_on": "2026-12-15",
+  "owner_confirmed_working_exact_private_zip": true,
+  "owner_confirmation": "it works",
+  "tested_zip_sha256": "0ac1beee15accc6e9a5c0729c1ab2ecdb5216be4af10da61e83eacdb82a2ed31",
+  "release_zip_sha256": "0ac1beee15accc6e9a5c0729c1ab2ecdb5216be4af10da61e83eacdb82a2ed31",
+  "bitstream_sha256": "f5c76fc6021de2b3dfe02ba2961c0a490dbd60526406eb0b8f2d1dabb06ba440",
+  "frozen_source_manifest_sha256": "5310f9ff2dfbd599c0cfb0dbbec93eb59bbf026f4c71d9bd50782a6dc068f793",
+  "rom_free": true,
+  "source_hashes_verified": 276,
+  "library_validator_exit": 0,
+  "structural_boot_gate_pass": true,
+  "hardware_scope": "Owner-confirmed working; Dock and multiplayer not independently verified.",
+  "mra_recipe_sha256": "f97fe3b7f2f2d29372001918e15afe81c7ff0fe33a2663fafae05d39e9ce1bd7",
+  "marquee_bin_sha256": "c7982db87a108aeeee58624b6c3c38d9e27c30fa3d6538d4d22b01965ca2b2fd",
+  "manager_adapter_sha256": "0dcea0c92e0f8fe0dc3ccf005b3e4e11c0f756f2ec97644e07695d12023830ab"
+}

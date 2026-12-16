@@ -1,0 +1,5 @@
+Zero Team USA - BAZSET Pocket
+
+Use your own authorized zeroteam.zip with the native Windows GUI ROM Builder. Select the Pocket SD-card root. The builder verifies and creates Assets/zeroteamusa/common/zeroteamusa.rom. No game ROM is supplied.
+Controls: A Attack; B Jump; Select Coin; Start Start; R Pause.
+Happy Gaming!

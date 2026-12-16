@@ -39,8 +39,11 @@ A fresh install includes the menu picture when you copy the full `Platforms` fol
 | Core | File inside the ZIP | 521 × 165 preview |
 | --- | --- | --- |
 | [Wizard of Wor](../Wizard_of_Wor/) | `Platforms/_images/wizardofwor.bin` | [View](assets/marquees/wizardofwor.png) |
+| [Zero Team USA](../Zero_Team_USA/) | `Platforms/_images/zeroteamusa.bin` | [View](assets/marquees/zeroteamusa.png) |
 | [Taito F2 Arcade Collection](../Taito_F2/) | `Platforms/_images/taitof2.bin` | [View](assets/marquees/taitof2.png) |
 | [Galaxian Hardware](../Galaxian_Hardware/) | `Platforms/_images/galaxianhw.bin` | [View](assets/marquees/galaxianhw.png) |
+| [Qix](../Qix/) | `Platforms/_images/qix.bin` | [View](assets/marquees/qix.png) |
+| [Kyugo Arcade Collection](../Kyugo_Arcade_Collection/) | `Platforms/_images/kyugo.bin` | [View](assets/marquees/kyugo.png) |
 | [UPL Arcade Collection](../UPL_Arcade_Collection/) | `Platforms/_images/uplarcade.bin` | [View](assets/marquees/uplarcade.png) |
 | [Diamond Run](../Diamond_Run/) | `Platforms/_images/diamrun.bin` | [View](assets/marquees/diamrun.png) |
 | [Dooyong Arcade](../Dooyong_Arcade/) | `Platforms/_images/dooyong.bin` | [View](assets/marquees/dooyong.png) |
@@ -53,6 +56,10 @@ A fresh install includes the menu picture when you copy the full `Platforms` fol
 | [Taito L System](../Taito_L_System/) | `Platforms/_images/taitol.bin` | [View](assets/marquees/taitol.png) |
 
 Pocket reads the grayscale `.bin` file. The colour banners and PNG previews are for browsing. You can leave your installed cores, game files and saves in place.
+
+## Alternative: offline MRA conversion
+
+For releases with a `mra/` folder, an independent standalone MRA converter can assemble your own ROM archives without using the Windows GUI. Start at the [MRA coverage and compatibility index](MRA_COVERAGE.md), then follow the core-specific instructions for exact input ZIPs, output filename, asset path and checksum. Some custom Pocket ROM formats require the existing BAZSET builder; each exception is explained in the core's MRA README. Synthetic-tested recipes are review candidates until real local ROM parity is recorded. The normal GUI installation method below remains supported.
 
 ## 2️⃣ Run the BAZSET ROM Builder
 
@@ -153,6 +160,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 | [Universal Do! Castle Family](../Mr_Do_Castle_Family/) — 1.0.0 | [9 selectable sets — matching archives](../Mr_Do_Castle_Family/README.md) | `Assets/docastlefamily/common/` — use the builder’s exact generated filenames |
 | [UPL Arcade Collection](../UPL_Arcade_Collection/) — 1.0.0 | [16 selectable sets — matching archives](../UPL_Arcade_Collection/README.md) | `Assets/uplarcade/common/roms/` — use the builder’s exact generated filenames |
 | [Wizard of Wor](../Wizard_of_Wor/) — 1.0.0 | `wow.zip` + `votrsc01.zip` | `Assets/wizardofwor/common/Wizard of Wor.rom` |
+| [Zero Team USA](../Zero_Team_USA/) — 0.1.0 | `zeroteam.zip` | `Assets/zeroteamusa/common/zeroteamusa.rom` |
 
 **Special requirements:** Bonze Adventure needs `cchip.zip` (`cchip_upd78c11.bin`, CRC32 43021521); Gorf needs the eight-chip World `gorf.zip` and `votrsc01.zip` (`sc01.bin`), and B01 assets must be rebuilt using the [native Windows builder](../Gorf/BAZSET_Gorf_ROM_Builder.exe). Dyger uses substituted PROMs from `turtship.zip` if required.
 
@@ -212,3 +220,6 @@ Asuka Shoot ’em Up Collection includes five selectable sets: Asuka & Asuka (Wo
 ### Wizard of Wor: speech-chip archive
 
 Choose both `wow.zip` and `votrsc01.zip` (SC-01, not SC-01A) in the [Wizard of Wor native builder](../Wizard_of_Wor/BAZSET_Wizard_of_Wor_ROM_Builder.exe). It writes `Assets/wizardofwor/common/Wizard of Wor.rom` to the SD root and verifies the complete output hash. No ROMs are distributed.
+
+## Seta 68K Arcade Collection
+The [ROM-free ZIP](../Seta_68K/Seta_68K_Arcade_Collection_Pocket.zip) includes the Windows ROM builder and 27 MRA reference recipes. The Pocket Manager builds and installs the same ST69 prepacked format using your own MAME sets.

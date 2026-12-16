@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Gun Dealer '94</name>
+  <setname>gundl94</setname>
+  <manufacturer>Dooyong, 1990-1996</manufacturer>
+  <mameversion>0289</mameversion>
+  <rom index="0" zip="gundl94.zip">
+    <part>06 FF FD 00</part>
+    <part name="gd94_001.d3" crc="3a5cc045" offset="0x0" length="0x20000" />
+    <part repeat="0x20000">00</part>
+    <part name="gd94_003.r6" crc="ea41c4ad" offset="0x0" length="0x10000" />
+    <part name="gd94_002.c5" crc="8575e64b" offset="0x0" length="0x20000" />
+    <part repeat="0x10000">00</part>
+    <part name="gd94_008.r9" crc="f92e5803" offset="0x0" length="0x20000" />
+    <part repeat="0x2A0000">00</part>
+    <interleave output="16">
+      <part name="gd94_009.n9" crc="40eabf55" offset="0x0" length="0x20000" map="01" />
+      <part name="gd94_004.n7" crc="0654abb9" offset="0x0" length="0x20000" map="10" />
+    </interleave>
+    <part repeat="0x1C0000">00</part>
+    <interleave output="16">
+      <part name="gd94_012.g9" crc="117c693c" offset="0x0" length="0x20000" map="01" />
+      <part name="gd94_007.g7" crc="96a72c6d" offset="0x0" length="0x20000" map="10" />
+    </interleave>
+    <part repeat="0x1c0000">00</part>
+  </rom>
+</misterromdescription>

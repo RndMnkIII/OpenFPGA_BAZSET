@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket recipe generated from the released ROM Builder manifest. No copyrighted ROM data. -->
+  <name>Bandido</name>
+  <setname>Bandido</setname>
+  <rom index="0" zip="sheriff.zip" md5="none">
+    <part>00 FC 00 00</part>
+    <part name="bandido/sh-a.f1" crc="aec94829" />
+    <part name="sh.f2" crc="da67721a" />
+    <part name="sh.g1" crc="3fb7888e" />
+    <part name="sh.g2" crc="585fcfee" />
+    <part name="bandido/sh-a.h1" crc="5cb63677" />
+    <part name="sh.h2" crc="79e69a6a" />
+    <part name="sh.i1" crc="dda7d1e8" />
+    <part name="sh.i2" crc="5c5f3f86" />
+    <part name="sh.j1" crc="0aa8b79a" />
+    <part crc="a10b848a" name="bandido/sh-a.j2" />
+    <part repeat="6144">00</part>
+    <part name="sh.snd" crc="75731745" />
+    <part name="82s137.3l" crc="820f8cdd" />
+    <part repeat="1024">00</part>
+    <part>67 5E F5 42</part>
+  </rom>
+</misterromdescription>

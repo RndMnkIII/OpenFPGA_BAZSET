@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Transformer</name>
+  <setname>transfrm</setname>
+  <rom index="0" zip="transfrm.zip" type="merged" md5="2bc658193e8e93f4d7991694547a875f">
+    <part crc="DF0F639F" name="epr-7347.ic5" />
+    <part crc="0F38EA96" name="epr-7348.ic4" />
+    <part crc="9D485DF6" name="epr-7606.ic3" />
+    <part crc="0052165D" name="epr-7350.ic2" />
+    <part crc="DF0F639F" name="epr-7347.ic5" />
+    <part crc="0F38EA96" name="epr-7348.ic4" />
+    <part crc="9D485DF6" name="epr-7606.ic3" />
+    <part crc="0052165D" name="epr-7350.ic2" />
+    <part crc="CCF1D123" name="epr-7605.ic7" />
+    <part repeat="8192">00</part>
+    <part>40 ff ff ff</part>
+  </rom>
+</misterromdescription>
