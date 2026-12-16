@@ -1,0 +1,112 @@
+{
+  "gate": "Q205 static timing gate",
+  "candidate": "C:\\Users\\bazba\\Desktop\\MisterCores\\BAZSET\\Data East DECO32 Gun\\Dragon_Gun_Pocket_P001\\reports\\q205_rightpreclip_audiohold",
+  "pass_internal_sdram_timing": true,
+  "board_signoff": false,
+  "hardware_test_required": true,
+  "notes": "Internal FPGA timing and existing SDC budgets only. Asynchronous CRAM/SRAM, APF/scaler and physical board margins require separate engineering/hardware qualification.",
+  "failures": [],
+  "results": {
+    "timing_rows": 124,
+    "corners": [
+      "Fast 0C",
+      "Fast 85C",
+      "Slow 0C",
+      "Slow 85C"
+    ],
+    "worst_setup_ns": "0.055",
+    "worst_hold_ns": "0.109",
+    "worst_recovery_ns": "5.257",
+    "worst_removal_ns": "0.361",
+    "worst_minimum_pulse_width_ns": "0.434",
+    "cdc_accepted": 1556,
+    "uncovered_negative_count": 0,
+    "physical_worst_slack_ns": {
+      "fast_0_dram_capture_setup": "4.098",
+      "fast_0_dram_capture_hold": "2.201",
+      "fast_0_capture_bank_setup": "5.004",
+      "fast_0_capture_bank_hold": "3.145",
+      "fast_0_bank_dram_setup": "2.514",
+      "fast_0_bank_dram_hold": "4.210",
+      "fast_0_io_ports": "2.201",
+      "fast_85_dram_capture_setup": "3.904",
+      "fast_85_dram_capture_hold": "2.356",
+      "fast_85_capture_bank_setup": "4.898",
+      "fast_85_capture_bank_hold": "3.163",
+      "fast_85_bank_dram_setup": "2.530",
+      "fast_85_bank_dram_hold": "4.205",
+      "fast_85_io_ports": "2.356",
+      "slow_0_dram_capture_setup": "0.568",
+      "slow_0_dram_capture_hold": "4.360",
+      "slow_0_capture_bank_setup": "0.633",
+      "slow_0_capture_bank_hold": "4.192",
+      "slow_0_bank_dram_setup": "2.055",
+      "slow_0_bank_dram_hold": "4.000",
+      "slow_0_io_ports": "0.568",
+      "slow_85_dram_capture_setup": "0.442",
+      "slow_85_dram_capture_hold": "4.341",
+      "slow_85_capture_bank_setup": "0.610",
+      "slow_85_capture_bank_hold": "4.064",
+      "slow_85_bank_dram_setup": "2.091",
+      "slow_85_bank_dram_hold": "3.939",
+      "slow_85_io_ports": "0.442"
+    },
+    "physical_report_file_count": 135,
+    "phase_shadow_worst_slack_ns": {
+      "fast_0_phase_source_shadow_setup": "16.819",
+      "fast_0_phase_source_shadow_hold": "18.130",
+      "fast_0_phase_shadow_cpu_setup": "17.096",
+      "fast_0_phase_shadow_cpu_hold": "17.676",
+      "fast_85_phase_source_shadow_setup": "16.730",
+      "fast_85_phase_source_shadow_hold": "18.136",
+      "fast_85_phase_shadow_cpu_setup": "16.964",
+      "fast_85_phase_shadow_cpu_hold": "17.705",
+      "slow_0_phase_source_shadow_setup": "15.485",
+      "slow_0_phase_source_shadow_hold": "18.416",
+      "slow_0_phase_shadow_cpu_setup": "16.127",
+      "slow_0_phase_shadow_cpu_hold": "17.576",
+      "slow_85_phase_source_shadow_setup": "15.448",
+      "slow_85_phase_source_shadow_hold": "18.358",
+      "slow_85_phase_shadow_cpu_setup": "15.930",
+      "slow_85_phase_shadow_cpu_hold": "17.811"
+    },
+    "unconstrained_coverage_setup_hold": {
+      "Illegal Clocks": [
+        0,
+        0
+      ],
+      "Unconstrained Clocks": [
+        0,
+        0
+      ],
+      "Unconstrained Input Ports": [
+        52,
+        52
+      ],
+      "Unconstrained Input Port Paths": [
+        391,
+        391
+      ],
+      "Unconstrained Output Ports": [
+        118,
+        118
+      ],
+      "Unconstrained Output Port Paths": [
+        764,
+        764
+      ]
+    }
+  },
+  "evidence": {
+    "manifest_sha256": "23aa837fcd2851a2285a2d0d72b0d7673818b4c90b3f4e072c7c13208ef576cf",
+    "fit_receipt_sha256": "11e3f321e596bb5b46505937e0847386afa57b3476e50e6a28df763ab71609de",
+    "fit_summary_sha256": "2b40ddf7c649f4cf9d15b130343370611b88dd94aa9d9863f6d0298c7a699efc",
+    "sta_summary_sha256": "6fbd9268d898391915d0ae38a24623a416f81bc9ab247f49fbabefe42b14b9ef",
+    "audit_sdc_sha256": "f972a2fcd1cd62311907f1b1edf1d7775f7e4d9ee78fad5fcbf31cac8eed5ddc",
+    "sta_log_sha256": "797b91e3b7aaafe658e346048a7dc245e393327aa28951b7bf31f429cf42f87a",
+    "inventory_sha256": "52ff2330d2053e15c09c139bfdacc1db70f96abb53b8efb3355d17a4330b534a",
+    "physical_log_sha256": "0585d8c46f90bbc86bd26618db0a5227ff6728523dd169498006418c2e649ecb",
+    "physical_report_hashes_sha256": "0ed6fc70c6fe24b0c53cbc04869feda5506ee6450f21afb42a19a7e924577cb0",
+    "sta_rpt_sha256": "b8868980abf7d1acf1dceea64c7a46c099a708d84f1c57b3fa0e2a152bc6f9f2"
+  }
+}

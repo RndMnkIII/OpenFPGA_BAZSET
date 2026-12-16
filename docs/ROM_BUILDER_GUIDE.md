@@ -135,6 +135,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 | [Chack'n Pop](../Chack_n_Pop/) — B01 | `chaknpop.zip` | `Assets/chaknpop/common/chaknpop.rom` |
 | [Diamond Run](../Diamond_Run/) — 1.0.0 | `diamrun.zip` | `Assets/diamrun/common/diamrun.rom` |
 | [Dooyong Arcade](../Dooyong_Arcade/) — 1.0.0 | [25 selectable sets — matching archives](../Dooyong_Arcade/README.md) | `Assets/dooyong/bazset.Dooyong/roms/` — use the builder’s exact generated filenames |
+| [Dragon Gun](../Dragon_Gun/) - 1.0.0 | [US and Japan DGR2 builder](../Dragon_Gun/ROM_BUILDER_GUIDE.md) | Assets/dragngun/bazset.DragonGun/ - exact .rom files |
 | [Dyger](../Dyger/) — 1.0.0 | `dyger.zip` + `turtship.zip` | `Assets/dyger/common/dyger.rom` |
 | [Galaxian Hardware](../Galaxian_Hardware/) — 1.0.1 | [23 selectable sets — matching archives](../Galaxian_Hardware/README.md) | `Assets/galaxianhw/common/` — use the builder’s exact generated filenames |
 | [Gorf](../Gorf/) — 1.1.0 | `gorf.zip` + `votrsc01.zip` | `Assets/gorf/common/gorf.rom` |

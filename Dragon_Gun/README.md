@@ -10,13 +10,13 @@
 
 **Data East • 1992 • ANALOGUE POCKET**
 
-![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=for-the-badge)
+![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-RELEASED-238636?style=for-the-badge)
 
-**In development** · No installable Pocket release yet.
+**Released - 1.0.0 (Q205)** ? Owner-tested on Pocket; internal timing closed.
 
-[All BAZSET Cores](../)
+[Download Pocket ZIP](Dragon_Gun_Pocket.zip) ? [Windows ROM Builder](BAZSET_Dragon_Gun_ROM_Builder.exe) ? [All BAZSET Cores](../)
 
-[Controls](#play-controls) &nbsp; · &nbsp; [Availability](#pocket-setup) &nbsp; · &nbsp; [Playing tips](#play-tips) &nbsp; · &nbsp; [Hardware](#arcade-board) &nbsp; · &nbsp; [Gallery](#arcade-gallery)
+[Controls](#play-controls) &nbsp; · &nbsp; [Installation](#pocket-setup) &nbsp; · &nbsp; [Playing tips](#play-tips) &nbsp; · &nbsp; [Hardware](#arcade-board) &nbsp; · &nbsp; [Gallery](#arcade-gallery)
 
 </div>
 
@@ -29,9 +29,9 @@
 
 [Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#dragon_gun) · [Compatibility](../docs/COMPATIBILITY.md)
 
-**In development · No release · Not verified**
+**Released - 1.0.0 (Q205) - Owner-tested**
 
-Not verified on Pocket.
+Owner reports Q205 works perfectly on Pocket. Specific regional and external-interface hardware checks were not separately logged.
 
 **What to watch for**
 
@@ -43,9 +43,9 @@ Leave the everyday world behind and step into Data East’s fantasy shooting adv
 
 | Pocket guide | Arcade shooter · Development |
 | :--- | :--- |
-| Original display | Not verified |
-| Multiplayer | Not verified on Pocket |
-| ROM input | Not finalized |
+| Original display | Horizontal |
+| Multiplayer | Arcade supports two players; Dock multiplayer not independently verified |
+| ROM input | DGR2, 42,795,016 bytes; US and Japan builder parity verified |
 
 [Compatibility dashboard](../docs/COMPATIBILITY.md) · [What’s new](../docs/WHATS_NEW.md) · [Report a core issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
@@ -104,11 +104,11 @@ Original horizontal arcade display; Data East gun-game hardware, with an additio
 
 ## 🎮 Pocket controls
 
-Original arcade: gun aiming and firing. Pocket mapping and accessory support are not finalized.
+Pocket: D-pad aim; A Fire; B Bomb/Reload; L Pause; R Service Coin; Start; Select Coin. Aim Speed and Arcade Test Mode available. External gun accessories are not independently verified.
 
-## 🧪 Development Lab
+## 🧪 Release and build information
 
-Dragon Gun is in development for the BAZSET Analogue Pocket collection. This is a project announcement, not a hardware-qualified or installable release.
+Dragon Gun is released for the BAZSET Analogue Pocket collection. Version 1.0.0 uses the exact Q205 owner-tested bitstream.
 
 | | Details |
 | --- | --- |
@@ -116,11 +116,11 @@ Dragon Gun is in development for the BAZSET Analogue Pocket collection. This is 
 | Original arcade era | 1992 |
 | Genre | Arcade shooter |
 | Target platform | Analogue Pocket |
-| Status | In development |
+| Status | Released (1.0.0 Q205) |
 
-Focus: Pocket resource optimization, data loading and hardware/control qualification; no installable build has been published.
+Q205 closes the four internal timing corners (setup +0.055 ns, hold +0.109 ns); diagnostics removed. The owner reports the Pocket test works perfectly. Specific board-interface and region hardware tests were not separately recorded.
 
-No public bitstream, ROM Builder or installation instructions are available in this folder yet. No game ROMs are distributed.
+[Build notes](BUILD.md) ? [Exact source](source/) ? [Timing evidence](evidence/release_timing_gate.json) ? [Third-party notices](THIRD_PARTY_NOTICES.txt). No game ROMs are distributed.
 
 <a name="pocket-setup"></a>
 
@@ -128,13 +128,16 @@ No public bitstream, ROM Builder or installation instructions are available in t
 
 ## 📥 Installation
 
-There is currently no installable public package for this project. For the released cores, use the [illustrated ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md).
+1. Download [Dragon_Gun_Pocket.zip](Dragon_Gun_Pocket.zip) and extract Cores, Platforms, and Assets to your SD card root.
+2. Use the [Windows ROM Builder](BAZSET_Dragon_Gun_ROM_Builder.exe) and your own local archives; supply the authenticated DVI lookup from a local archive or separate file.
+3. Copy the generated DGR2 ROM(s) to Assets/dragngun/bazset.DragonGun/. See [detailed ROM Builder guide](ROM_BUILDER_GUIDE.md) and [MRA limitation](mra/README.md).
+4. Launch Dragon Gun and pick the ROM. No game ROMs included.
 
 <a name="guide-source"></a>
 
 ## Credits and references
 
-Original arcade title: Data East. [Museum of the Game — Dragon Gun](https://www.arcade-museum.com/Videogame/dragon-gun) provides historical reference information. Any upstream FPGA hardware source and applicable contributor credits will be documented when the corresponding source snapshot is published. Game names and historical references belong to their respective rights holders.
+Original arcade title: Data East. [Museum of the Game — Dragon Gun](https://www.arcade-museum.com/Videogame/dragon-gun) provides historical reference information. FPGA and tool sources, upstream contributor credits and licenses: [third-party notices](THIRD_PARTY_NOTICES.txt). Game names and historical references belong to their respective rights holders.
 
 <div align="center">
 

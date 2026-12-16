@@ -52,7 +52,7 @@ The existing BAZSET GUI ROM Builder remains available. These are offline Pocket 
 |---|---:|---|
 | [Capcom CPS III](../CPS3/mra/README.md) | 5 | Historical P066 preview only; all five pass ROM parity, not later private formats |
 | [Chase H.Q.](../Chase_HQ/mra/README.md) | 0 | Development only |
-| [Dragon Gun](../Dragon_Gun/mra/README.md) | 0 | Development only |
+| [Dragon Gun](../Dragon_Gun/mra/README.md) | 0 direct-launch; 1 builder-input | DGR2 requires preprocessing; exact US/Japan builder output parity verified |
 | [Gals Panic II](../Gals_Panic_II/mra/README.md) | 0 | Experimental P029 package/ROM-builder contract reconciliation pending |
 | [Seta 68K Arcade Collection](../Seta_68K/mra/README.md) | 27 reference recipes | ST69 prepacked ROM format; use the included builder or Pocket Manager rather than raw MRA output. |
 | [Space Gun](../Space_Gun/mra/README.md) | 0 | Development only |

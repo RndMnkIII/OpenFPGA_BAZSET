@@ -1,0 +1,19 @@
+{
+  "status": "PASS_LOCAL_DGR2_BOTH_REGIONS",
+  "generated_roms_retained": false,
+  "local_inputs_only": true,
+  "outputs": [
+    {
+      "region": "US",
+      "filename": "Dragon Gun (US).rom",
+      "bytes": 42795016,
+      "sha256": "1061d476e5825a18afafdff02650a57154e1a467776325cdd86bd1d239e7fc89"
+    },
+    {
+      "region": "Japan",
+      "filename": "Dragon Gun (Japan).rom",
+      "bytes": 42795016,
+      "sha256": "cea25fc7385c2a1cd5ee0c6bcff0793afcb15685f9bb75e96bc053799c18dadd"
+    }
+  ]
+}

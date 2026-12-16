@@ -1,0 +1,129 @@
+{
+  "status": "VALIDATED_OWNER_AUTHORIZED_RELEASE_PACKAGE",
+  "version": "1.0.0",
+  "source_manifest_sha256": "23aa837fcd2851a2285a2d0d72b0d7673818b4c90b3f4e072c7c13208ef576cf",
+  "bitstream_sha256": "5e8cdf8f19df6fd79044f31409f8679daebcddfd0bf98f4ea6eba6db490af5c5",
+  "zip_sha256": "d7e84cf6df5e1a98149e089032b3e9611868b7f73a0b5e778417cc8427e2b21e",
+  "zip_size": 11902056,
+  "owner_test_report": "works perfectly",
+  "owner_publication_authorized": true,
+  "independent_detailed_board_signoff": false,
+  "rom_builder_both_regions_verified": true,
+  "manager_adapter_both_regions_verified": true,
+  "no_rom_contents": true,
+  "files": [
+    {
+      "path": "Assets/dragngun/bazset.DragonGun/README.txt",
+      "sha256": "72edcaa5e8fc763b22538498023b5b2e438a1fb0a7ae03c896010eb15d155c53",
+      "size": 200
+    },
+    {
+      "path": "Cores/bazset.DragonGun/audio.json",
+      "sha256": "5d3d74f35364df9be2096196a8e9ebf89c9d7685adffc0f33e48812dc17e2cf1",
+      "size": 51
+    },
+    {
+      "path": "Cores/bazset.DragonGun/bitstream.rbf_r",
+      "sha256": "5e8cdf8f19df6fd79044f31409f8679daebcddfd0bf98f4ea6eba6db490af5c5",
+      "size": 2141796
+    },
+    {
+      "path": "Cores/bazset.DragonGun/core.json",
+      "sha256": "a0a9207489693abd6beb6565a9aa5f98c378a7d095e5b5cb2cb5a354470332ab",
+      "size": 753
+    },
+    {
+      "path": "Cores/bazset.DragonGun/data.json",
+      "sha256": "ffb262aff967f44759028ed5e31c4de207d9558f14daa1fb661bb70481bea4f0",
+      "size": 393
+    },
+    {
+      "path": "Cores/bazset.DragonGun/icon.bin",
+      "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+      "size": 2592
+    },
+    {
+      "path": "Cores/bazset.DragonGun/info.txt",
+      "sha256": "bdc3d17e7225e9621e713ca35a4e9c32bb3d296518f00a339beb8398fe5bf869",
+      "size": 126
+    },
+    {
+      "path": "Cores/bazset.DragonGun/input.json",
+      "sha256": "73590c1e51c2f6eeed6695ca0ba82758ae763b44696ead245235c4b572d3ccb2",
+      "size": 1620
+    },
+    {
+      "path": "Cores/bazset.DragonGun/interact.json",
+      "sha256": "1a5b3e4068e4786ded0ab29b6eb0874d2c73f7baf743cfac0a5406fb1ec6f3d8",
+      "size": 1559
+    },
+    {
+      "path": "Cores/bazset.DragonGun/variants.json",
+      "sha256": "2c69bdff29586e2e6e32a9dfc1efb7b77b18ba367187713de5c655b843b716ea",
+      "size": 73
+    },
+    {
+      "path": "Cores/bazset.DragonGun/video.json",
+      "sha256": "f1a2e1273c65cc0db20ccc75de89cfc1dee6b219a9c2b513918f62a6d9f85a7a",
+      "size": 394
+    },
+    {
+      "path": "Licenses/BSD-3-Clause.txt",
+      "sha256": "c22648d410b78863096f777e0d31f3e6343c01645fc83b23ed5259b15928876d",
+      "size": 1474
+    },
+    {
+      "path": "Licenses/BoogieWings-original-LICENSE.txt",
+      "sha256": "189b1af95d661151e054cea10c91b3d754e4de4d3fecfb074c1fb29476f7167b",
+      "size": 18431
+    },
+    {
+      "path": "Licenses/GPL-3.0.txt",
+      "sha256": "53927bd0b739d38c87a0a82236fd9b070c2dfff11c0c119be50372005d5047ad",
+      "size": 35815
+    },
+    {
+      "path": "Licenses/LGPL-2.1-or-later.txt",
+      "sha256": "225bee8264024a4cb9c984b48c6cc2793b55ff383741e9e98ed05dc214533f3e",
+      "size": 26180
+    },
+    {
+      "path": "Platforms/_images/dragngun.bin",
+      "sha256": "04e6da7a453bc4d76b74294cb605ecbd13dac76699994810b02e837a01d7be1c",
+      "size": 171930
+    },
+    {
+      "path": "Platforms/dragngun.json",
+      "sha256": "13db7894d66073514f251a14fc94b9084b0947bdaef2cf7a338bff5c3f0cec2d",
+      "size": 134
+    },
+    {
+      "path": "README.txt",
+      "sha256": "79f708fe3388f5e509e3ffeea5d43a3c9f5e22eb4e7577ebec834bf4280d946a",
+      "size": 1564
+    },
+    {
+      "path": "ROM Builder/BAZSET_Dragon_Gun_ROM_Builder.exe",
+      "sha256": "f0e1f9c9cb7ab89bd9f47e7dee83b398074206f9509fa5ae00b631711d0934db",
+      "size": 11194541
+    },
+    {
+      "path": "ROM Builder/Dragon Gun (builder input only).mra",
+      "sha256": "a68e50b4fa43d8e2e8d52e82412079ae535f2d721f40d865bcba43c81a63eaee",
+      "size": 4561
+    },
+    {
+      "path": "ROM Builder/README.md",
+      "sha256": "857ad6d74ff2f7f1ff1d198e2715f8ff886e492f80e291d2736217f94ac28963",
+      "size": 294
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "sha256": "6da7fcd759bfc55262efe2d86570d0fb0e684e3677120cbc532da585a3aa0d4b",
+      "size": 1428
+    }
+  ],
+  "openfpga_validator_version": "0.7.0",
+  "openfpga_validator_exit_code": 0,
+  "independent_board_checklist_pass": false
+}

@@ -1,3 +1,7 @@
+## December 16, 2026 - Dragon Gun 1.0.0
+
+- [Dragon Gun](../Dragon_Gun/) - exact owner-tested Q205 build, four-corner internal timing pass, Windows builder, greyscale Pocket marquee and builder-input MRA. No ROMs included.
+
 <div align="center">
 
 ## December 15, 2026 - Seta 68K Arcade Collection 1.0.0
