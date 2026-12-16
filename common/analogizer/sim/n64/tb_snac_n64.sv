@@ -89,6 +89,11 @@ module tb_snac_n64;
         if (p1_btn !== 16'h000C) fail($sformatf("p1_btn=%04h expected 000C (left+right)", p1_btn));
         if (p1_joy !== 32'h80807F4E) fail($sformatf("p1_joy=%08h expected 80807F4E", p1_joy));
 
+        // the three C buttons that are not C-right: C-left -> X, C-up -> Y, C-down -> L2
+        pad0.btn = 16'h000E; pad0.sx = 8'sd0; pad0.sy = 8'sd0;         // C-down, C-left, C-up
+        wait_us(N64_PADS * 250.0 * 3);
+        if (p1_btn !== 16'h04C0) fail($sformatf("p1_btn=%04h expected 04C0 (X, Y, L2)", p1_btn));
+
         // the type changes away: the engine lets go of the pins at once
         ctype = 5'h0;
         wait_us(20);

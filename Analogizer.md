@@ -294,7 +294,7 @@ These are the rules the original author documents in this repository ([AGENTS.md
 - `python verify_sources.py` (Blood Warrior), `python verify_local_inputs.py` (B.Rap Boys) and the Pack 'n Bang Bang `SOURCE_LOCK.json` comparison pass after the notices were added.
 - `openfpga-validator@0.7.0` exited 0 on test ZIPs for Blood Warrior, B.Rap Boys, Chack'n Pop and Pack 'n Bang Bang. Each test ZIP is the published release ZIP with only `core.json` and `data.json` replaced, so this checks metadata only and is not a release validation. Toki has no release ZIP in the repository.
 
-**Not done for the N64 controller type:** any test with a real N64 controller or SNAC board, and a new run of the Verilator benches after the C-Left/C-Up change of 2026-12-15 (the bench model was edited with the RTL, but no simulator was available). The type is compiled into every core through `bazset_analogizer`, and the Quartus builds above include it.
+**N64 benches, re-run on 2026-12-16** (Verilator 5.054; with g++ 13 the build needs `-CFLAGS "-std=c++20 -fcoroutines"` for `--timing`): the engine bench passes in its six clock and pad-count configurations and the SNAC-connection bench in its four. The SNAC bench now also checks the C-Left, C-Up and C-Down mapping (X, Y, L2). **Not done for the N64 controller type:** any test with a real N64 controller or SNAC board. The type is compiled into every core through `bazset_analogizer`, and the Quartus builds above include it.
 
 **Not done:** a build of B.Rap Boys with the Analogizer layer (it does not fit, see below); and hardware tests of every video mode and SNAC type, especially the provisional Pack 'n Bang Bang and Chack'n Pop sync.
 
