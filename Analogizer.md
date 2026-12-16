@@ -138,7 +138,7 @@ Every Analogizer core lists `"analogizer"` as its second platform id and uses th
 
 1. An Analogizer adapter on the Pocket's cartridge port. See the [wiki](https://github.com/RndMnkIII/Analogizer/wiki) for details of the adapter. A game cartridge cannot be used at the same time.
 2. An `analogizer.bin` configuration file made with **Pupdate**, placed on the SD card in `Assets/analogizer/common/`. The [wiki page on supported cores](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them) explains this and the other configuration methods.
-3. Your own lawful game ROMs, prepared with the core's ROM Builder as before. No game ROMs are distributed here. The community builds install as their own core, `RndMnkIII.<Name>_Analogizer`, next to the original one; a core that keeps its ROMs in its own `Assets/<platform>/<core>/` folder needs that `roms` folder copied to the new folder (see [docs/ANALOGIZER_CI.md](docs/ANALOGIZER_CI.md)).
+3. Your own lawful game ROMs, prepared with the core's ROM Builder as before. No game ROMs are distributed here. The community builds install as their own core, `RndMnkIII.<Name>_Analogizer`, next to the original one; only Irem M62 and Sega System E read their ROMs from the core's own folder, so their `roms` folder has to be copied from the original core's folder to the new one (the other cores use `Assets/<platform>/common/`, which both cores share; see [docs/ANALOGIZER_CI.md](docs/ANALOGIZER_CI.md)).
 
 Without `analogizer.bin` the Analogizer configuration register stays at 0 and the core behaves as a normal Pocket core. There is no build macro: the support is always compiled in.
 

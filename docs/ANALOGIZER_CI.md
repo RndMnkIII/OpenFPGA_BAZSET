@@ -66,12 +66,24 @@ timing or fail the validator, `TIMING-FAIL` ZIPs, baseline runs and sweeps never
 
    **Assets.** A folder `Assets/<platform>/<original core id>/` is renamed to the new core id,
    because the Pocket looks for a core's own game files in the folder named after the core.
-   Files in `Assets/<platform>/common/` are not renamed: both cores read them. Cores that keep
-   their ROMs in `common` (Blood Warrior, Chack'n Pop, Toki, Pack 'n Bang Bang, Gorf, Wizard of
-   Wor) need nothing; for the others (Irem M62, Sega System E, Mysterious Stones, Nintendo 8080,
-   Sunsoft) the `roms` folder made for the original core has to be copied into the new folder, or
-   made again. The included ROM Builder is the original one and still writes to the original
-   folder. The renamed folders are listed in each `.build.json` (`assets_folders_renamed`).
+   Files in `Assets/<platform>/common/` are not renamed: both cores read them. Where the ROMs go
+   is set by the core's ROM data slot (`data.json`, parameters bit 1) and by the original ROM
+   Builder, which is not changed:
+   - Blood Warrior, Chack'n Pop, Toki, Pack 'n Bang Bang, Gorf and Wizard of Wor keep everything in
+     `common`: nothing to rename, nothing to copy.
+   - Mysterious Stones, Nintendo 8080 and Sunsoft keep only the game list (`.json` files) in the
+     renamed folder; the ROM Builder writes the ROMs to `common` (`asset_directory` of the
+     builder), so the new core finds them: nothing to copy.
+   - Irem M62 and Sega System E read the ROMs from `Assets/<platform>/<core id>/roms/` and the
+     original builder writes them to `Assets/<platform>/bazset.<Core>/roms/`, so that `roms`
+     folder has to be copied into the new folder once the ROMs are built. Moving these two to
+     `common` would not remove the copy (the builder would still write to the original folder) and
+     would change the core's data slot flags, so the packager does not do it.
+
+   `package_core.py` works this out from the ZIP itself (a renamed folder with anything besides
+   `.json` files, and the slot flags), writes the exact instructions into `ANALOGIZER_BUILD.txt`,
+   and lists the renamed folders and the folders to copy in each `.build.json`
+   (`assets_folders_renamed`, `assets_to_copy`).
 6. `npx openfpga-validator@0.7.0 check <zip>` must exit 0.
 
 The package step refuses ROM-like entries (`.rom .sof .nv .eep .zip .7z .rbf`) and unusually large

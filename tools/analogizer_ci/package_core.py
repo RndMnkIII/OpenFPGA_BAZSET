@@ -80,7 +80,38 @@ def new_identity(md, author, suffix):
     return author, short
 
 
-def build_notice(old_id, new_id, display, renamed_assets, has_common):
+def asset_folder_report(names, renamed_assets, data_obj, analogizer_slot):
+    """Say, for every renamed Assets folder, whether anything has to be copied.
+
+    A renamed folder that holds only instance JSON files (the game list) needs no copy when no
+    data slot other than the instance-JSON slot and the Analogizer slot is flagged
+    core-specific (bit 1 of the slot parameters): the ROMs are then common assets, which the
+    original ROM Builder writes to Assets/<platform>/common/ and both cores read. A renamed
+    folder that holds anything else (for example roms/) is the folder the ROM Builder fills for
+    the original core, so that part has to be copied to the new folder.
+    Returns (copy_parts, roms_in_common): copy_parts is a list of (old path, new path) pairs.
+    """
+    copy_parts = []
+    for old, new in renamed_assets:
+        firsts = set()
+        for n in names:
+            if n.startswith(old + "/") and not n.endswith("/"):
+                rest = n[len(old) + 1:]
+                if "/" in rest or not rest.lower().endswith(".json"):
+                    firsts.add(rest.split("/")[0])
+        for first in sorted(firsts):
+            copy_parts.append(("%s/%s" % (old, first), "%s/%s" % (new, first)))
+    core_specific = False
+    for s in data_obj["data"]["data_slots"]:
+        params = int(str(s.get("parameters", 0)), 0)
+        if s.get("id") == analogizer_slot or params & 0x10:
+            continue
+        if params & 0x2:
+            core_specific = True
+    return copy_parts, not core_specific
+
+
+def build_notice(old_id, new_id, display, renamed_assets, has_common, copy_parts, roms_in_common):
     lines = [
         "%s - Analogizer build" % display,
         "Core folder: Cores/%s (the original core is Cores/%s)" % (new_id, old_id),
@@ -97,11 +128,26 @@ def build_notice(old_id, new_id, display, renamed_assets, has_common):
         "those of the original core and still name the original folders.",
     ]
     if renamed_assets:
-        lines += ["This core reads its own game files from:"]
+        lines += ["This core has its own Assets folder, named after the core folder:"]
         for old, new in renamed_assets:
             lines += ["  %s  (the original core uses %s)" % (new, old)]
-        lines += ["If the games do not show up, copy the roms folder that was made for the",
-                  "original core into the new folder."]
+        if copy_parts:
+            lines += [
+                "It reads these game files from its own folder, but the original ROM Builder",
+                "writes them to the original core's folder. After building the ROMs, copy:",
+            ]
+            for old, new in copy_parts:
+                lines += ["  %s  ->  %s" % (old, new)]
+        elif roms_in_common:
+            platform = renamed_assets[0][0].split("/")[1]
+            lines += [
+                "That folder only holds the game list (.json files). The ROM files are read",
+                "from Assets/%s/common/, where the original ROM Builder writes them and" % platform,
+                "both cores read them: nothing to copy.",
+            ]
+        else:
+            lines += ["If the games do not show up, copy the files that were made for the",
+                      "original core into the new folder."]
     if has_common:
         lines += ["Files in Assets/<platform>/common/ are shared with the original core and",
                   "need no copy."]
@@ -267,6 +313,7 @@ def main():
     }
 
     extra_names = []
+    copy_parts, roms_in_common = [], None
     if args.icon:
         icon = Path(args.icon)
         if not icon.is_file():
@@ -287,7 +334,9 @@ def main():
         notice_name = "ANALOGIZER_BUILD.txt"
         if notice_name in data or notice_name in rename_map.values():
             fail("the base ZIP already has %s" % notice_name)
-        new[notice_name] = build_notice(old_id, new_id, display, renamed_assets, has_common)
+        copy_parts, roms_in_common = asset_folder_report(names, renamed_assets, data_obj, args.slot_id)
+        new[notice_name] = build_notice(old_id, new_id, display, renamed_assets, has_common,
+                                        copy_parts, roms_in_common)
         extra_names.append(notice_name)
 
     sums = "SHA256SUMS.txt"
@@ -329,6 +378,8 @@ def main():
         "core_dir": out_core_dir,
         "base_core_dir": core_dir,
         "assets_renamed": [list(p) for p in renamed_assets],
+        "assets_to_copy": [list(p) for p in copy_parts],
+        "roms_in_common": roms_in_common,
         "base_zip": str(base_path),
         "base_zip_sha256": sha(base_path.read_bytes()),
         "output_zip": out.name,

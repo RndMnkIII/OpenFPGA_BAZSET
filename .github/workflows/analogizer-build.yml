@@ -270,6 +270,7 @@ jobs:
               "core_folder": rc["core_dir"].split("/")[1],
               "original_core_folder": rc["base_core_dir"].split("/")[1],
               "assets_folders_renamed": rc["assets_renamed"],
+              "assets_to_copy": rc.get("assets_to_copy", []),
               "zip_sha256": rc["output_zip_sha256"],
               "bitstream_sha256": rc["rbf_sha256"],
               "integration": ("generated from the author's sources by tools/analogizer_ci/apply_analogizer.py (diff in the workflow artifact)"
