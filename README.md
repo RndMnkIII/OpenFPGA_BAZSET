@@ -4,13 +4,13 @@
 
 # OpenFPGA COLLECTION
 
-**[Explore the BAZSET arcade](https://bazset.github.io/OpenFPGA_BAZSET/)** &nbsp;·&nbsp; [Browse 36 releases](#-browse-the-arcade) &nbsp;·&nbsp; [Development lab](#-development-lab) &nbsp;·&nbsp; [First install](#-getting-started)
+**[Explore the BAZSET arcade](https://bazset.github.io/OpenFPGA_BAZSET/)** &nbsp;·&nbsp; [Browse 37 releases](#-browse-the-arcade) &nbsp;·&nbsp; [Development lab](#-development-lab) &nbsp;·&nbsp; [First install](#-getting-started)
 
 **[Download BAZSET Pocket Manager for Windows](https://bazset.github.io/OpenFPGA_BAZSET/pocket-manager/)** — manage BAZSET cores and convert your own local game archives.
 
 Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee for the game's story, controls and setup guide, or [search the full collection](https://bazset.github.io/OpenFPGA_BAZSET/).
 
-![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge) ![Projects](https://img.shields.io/badge/PROJECTS-42-eab308?style=for-the-badge) ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
+![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge) ![Projects](https://img.shields.io/badge/PROJECTS-43-eab308?style=for-the-badge) ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
 
 [![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK) [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
 
@@ -34,7 +34,7 @@ Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee f
 
 [Compatibility dashboard](docs/COMPATIBILITY.md) · [What's new](docs/WHATS_NEW.md) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
-**37 public releases · 5 development / experimental projects · 42 total**
+**38 public releases · 5 development / experimental projects · 43 total**
 
 **286 selectable ROM sets across released packages** (including regional variants; individual hardware qualification is listed on each game page).
 
@@ -545,6 +545,19 @@ In development; P029 experimental preview available. Completion percentage can b
 <a href="Gals_Panic_II/">Game guide</a> · <a href="Gals_Panic_II/#pocket-setup">Availability</a> · <a href="Gals_Panic_II/#play-controls">Control notes</a> · <a href="docs/assets/gals-panic-ii-flyer.webp">Artwork</a><br><a href="Gals_Panic_II/#preview-issues">Known issues</a>
 </td>
 <td align="center" valign="top" width="50%">
+<a href="Locked_n_Loaded/"><img src="docs/assets/readme/lockednloaded.png" alt="Locked 'n Loaded approved cropped marquee" width="480"></a><br>
+<h3><a href="Locked_n_Loaded/">Locked 'n Loaded</a></h3>
+<strong>Data East • 1994</strong><br>
+<em>Arcade shooter • Horizontal</em><br>
+<strong>Development project</strong><br><br>
+Two-player shooting challenges on Dragon Gun-related hardware. Private Pocket boot verified; revised controls and timing qualification pending.<br><br>
+<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-b7791f?style=flat-square" alt="In development"><br>
+<sub>No public release • Revised candidate qualification pending</sub><br><br>
+<a href="Locked_n_Loaded/">Game guide</a> • <a href="Locked_n_Loaded/#pocket-setup">Availability</a> • <a href="Locked_n_Loaded/#play-controls">Control notes</a> • <a href="Locked_n_Loaded/#arcade-gallery">Artwork references</a>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%">
 <a href="Space_Gun/"><img src="docs/assets/readme/spacegun.jpg" alt="Space Gun arcade marquee" width="480"></a><br>
 <h3><a href="Space_Gun/">Space Gun</a></h3>
 <strong>Taito · 1990</strong><br>
@@ -555,6 +568,7 @@ Rescue hostages in an alien-infested spaceship. In development; no public instal
 <sub>No release · Not verified on Pocket</sub><br><br>
 <a href="Space_Gun/">Game guide</a> · <a href="Space_Gun/#pocket-setup">Availability</a> · <a href="Space_Gun/#play-controls">Control notes</a> · <a href="docs/assets/references/space_gun/space-gun-original-north-american-flyer-fecc27e0.webp">Artwork</a>
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 

@@ -1,3 +1,7 @@
+## December 16, 2026 - Locked 'n Loaded (in development)
+
+- Added [Locked 'n Loaded](../Locked_n_Loaded/) to the development lab. A first private candidate booted on Pocket. Revised player reticles, optional white shot flash and coin controls are undergoing qualification. No public download, source preview or ROMs. [Arcade website](https://bazset.github.io/OpenFPGA_BAZSET/#locked_n_loaded).
+
 ## December 16, 2026 - Dragon Gun 1.0.0
 
 - [Dragon Gun](../Dragon_Gun/) - exact owner-tested Q205 build, four-corner internal timing pass, Windows builder, greyscale Pocket marquee and builder-input MRA. No ROMs included.
