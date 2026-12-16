@@ -150,12 +150,12 @@ Dig underground, collect gems and outsmart falling rocks. BAZSET’s MiSTer core
 <a href="Dragon_Gun/"><img src="docs/assets/readme/dragngun.jpg" alt="Dragon Gun arcade marquee" width="480"></a><br>
 <h3><a href="Dragon_Gun/">Dragon Gun</a></h3>
 <strong>Data East · 1992</strong><br>
-<em>Arcade shooter ? Horizontal</em><br>
-<strong>Released ? 1.0.0 (Q205)</strong><br><br>
+<em>Arcade shooter | Horizontal</em><br>
+<strong>Released | 1.0.0 (Q205)</strong><br><br>
 Enter a magical world in Data East’s fantasy gun game. Owner-tested Pocket release; internal timing closed.<br><br>
 <img src="https://img.shields.io/badge/STATUS-RELEASED-238636?style=flat-square" alt="Released"><br>
-<sub>1.0.0 ? Owner-tested ? Timing closed</sub><br><br>
-<a href="Dragon_Gun/Dragon_Gun_Pocket.zip">Download ZIP</a> ? <a href="Dragon_Gun/">Game guide</a> · <a href="Dragon_Gun/#pocket-setup">Availability</a> · <a href="Dragon_Gun/#play-controls">Control notes</a> · <a href="docs/assets/references/dragon_gun/dragon-gun-original-north-american-promotional-f-d6d88b78.webp">Artwork</a>
+<sub>1.0.0 | Owner-tested | Timing closed</sub><br><br>
+<a href="Dragon_Gun/Dragon_Gun_Pocket.zip">Download ZIP</a> | <a href="Dragon_Gun/">Game guide</a> · <a href="Dragon_Gun/#pocket-setup">Availability</a> · <a href="Dragon_Gun/#play-controls">Control notes</a> · <a href="docs/assets/references/dragon_gun/dragon-gun-original-north-american-promotional-f-d6d88b78.webp">Artwork</a>
 </td>
 <td align="center" valign="top" width="50%">
 <a href="Dyger/"><img src="docs/assets/readme/dyger.jpg" alt="Dyger arcade marquee" width="480"></a><br>

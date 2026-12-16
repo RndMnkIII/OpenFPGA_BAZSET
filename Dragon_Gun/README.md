@@ -12,9 +12,9 @@
 
 ![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-RELEASED-238636?style=for-the-badge)
 
-**Released - 1.0.0 (Q205)** ? Owner-tested on Pocket; internal timing closed.
+**Released - 1.0.0 (Q205)** | Owner-tested on Pocket; internal timing closed.
 
-[Download Pocket ZIP](Dragon_Gun_Pocket.zip) ? [Windows ROM Builder](BAZSET_Dragon_Gun_ROM_Builder.exe) ? [All BAZSET Cores](../)
+[Download Pocket ZIP](Dragon_Gun_Pocket.zip) | [Windows ROM Builder](BAZSET_Dragon_Gun_ROM_Builder.exe) | [All BAZSET Cores](../)
 
 [Controls](#play-controls) &nbsp; · &nbsp; [Installation](#pocket-setup) &nbsp; · &nbsp; [Playing tips](#play-tips) &nbsp; · &nbsp; [Hardware](#arcade-board) &nbsp; · &nbsp; [Gallery](#arcade-gallery)
 
@@ -106,7 +106,7 @@ Original horizontal arcade display; Data East gun-game hardware, with an additio
 
 Pocket: D-pad aim; A Fire; B Bomb/Reload; L Pause; R Service Coin; Start; Select Coin. Aim Speed and Arcade Test Mode available. External gun accessories are not independently verified.
 
-## 🧪 Release and build information
+## Release and build information
 
 Dragon Gun is released for the BAZSET Analogue Pocket collection. Version 1.0.0 uses the exact Q205 owner-tested bitstream.
 
@@ -120,7 +120,7 @@ Dragon Gun is released for the BAZSET Analogue Pocket collection. Version 1.0.0 
 
 Q205 closes the four internal timing corners (setup +0.055 ns, hold +0.109 ns); diagnostics removed. The owner reports the Pocket test works perfectly. Specific board-interface and region hardware tests were not separately recorded.
 
-[Build notes](BUILD.md) ? [Exact source](source/) ? [Timing evidence](evidence/release_timing_gate.json) ? [Third-party notices](THIRD_PARTY_NOTICES.txt). No game ROMs are distributed.
+[Build notes](BUILD.md) | [Exact source](source/) | [Timing evidence](evidence/release_timing_gate.json) | [Third-party notices](THIRD_PARTY_NOTICES.txt). No game ROMs are distributed.
 
 <a name="pocket-setup"></a>
 
