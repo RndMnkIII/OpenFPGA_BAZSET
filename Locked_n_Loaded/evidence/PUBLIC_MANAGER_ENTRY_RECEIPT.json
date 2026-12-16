@@ -1,0 +1,115 @@
+{
+  "status": "PASS_STAGED_PUBLIC_MANAGER_ENTRY",
+  "package_commit": "91f7377d37ddbc0495f72064da0114bf92d7d284",
+  "entry": {
+    "id": "locked_n_loaded",
+    "title": "Locked 'n Loaded",
+    "version": "1.0.0",
+    "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/91f7377d37ddbc0495f72064da0114bf92d7d284/Locked_n_Loaded/Locked_n_Loaded_Pocket.zip",
+    "package_sha256": "76544b637d3a9d5b10e4e3c6e86293e03c5649c5e229b32b073e32e2d799c982",
+    "package_size": 11953788,
+    "core_ids": [
+      "bazset.LockedNLoaded"
+    ],
+    "platform_ids": [
+      "lockloadu"
+    ],
+    "files": [
+      {
+        "path": "Assets/lockloadu/bazset.LockedNLoaded/README.txt",
+        "sha256": "aa1a8d121238a193ea20a74bcf6fdc4453dfe08de66ab0f08452a65692fccc8d",
+        "size": 176
+      },
+      {
+        "path": "Cores/bazset.LockedNLoaded/audio.json",
+        "sha256": "5d3d74f35364df9be2096196a8e9ebf89c9d7685adffc0f33e48812dc17e2cf1",
+        "size": 51
+      },
+      {
+        "path": "Cores/bazset.LockedNLoaded/bitstream.rbf_r",
+        "sha256": "1c2dc70b34959396c1a28ea428912c165678386fce44f0413884acc270904859",
+        "size": 2138216
+      },
+      {
+        "path": "Cores/bazset.LockedNLoaded/core.json",
+        "sha256": "d1c3631724bb3b8da4cbd628874f3442bf7e7e2eb5bb7f20aaf0a77866542645",
+        "size": 796
+      },
+      {
+        "path": "Cores/bazset.LockedNLoaded/data.json",
+        "sha256": "9f1bf52a4954b26995c5322616c90366b05d52c4f012ea6d1498dc6fca628adc",
+        "size": 374
+      },
+      {
+        "path": "Cores/bazset.LockedNLoaded/icon.bin",
+        "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+        "size": 2592
+      },
+      {
+        "path": "Cores/bazset.LockedNLoaded/info.txt",
+        "sha256": "6cc7677ebbb93defa01ed0a8ea5addedf8f4469bbb470a44054033594a788a41",
+        "size": 183
+      },
+      {
+        "path": "Cores/bazset.LockedNLoaded/input.json",
+        "sha256": "63bf3367d0ea8b53203a87a5fe0798693f0aaca9cf3d1c5e57b51ded8b658307",
+        "size": 1606
+      },
+      {
+        "path": "Cores/bazset.LockedNLoaded/interact.json",
+        "sha256": "b02853723f32e3825a04d2436385d87ebfd4bdc0fe521c89f5a12cce42139740",
+        "size": 1914
+      },
+      {
+        "path": "Cores/bazset.LockedNLoaded/variants.json",
+        "sha256": "2c69bdff29586e2e6e32a9dfc1efb7b77b18ba367187713de5c655b843b716ea",
+        "size": 73
+      },
+      {
+        "path": "Cores/bazset.LockedNLoaded/video.json",
+        "sha256": "f1a2e1273c65cc0db20ccc75de89cfc1dee6b219a9c2b513918f62a6d9f85a7a",
+        "size": 394
+      },
+      {
+        "path": "Platforms/_images/lockloadu.bin",
+        "sha256": "e0e8aa988c9c4814e24286e75aeb435a16511e140d3d356c189f3e4e25efc69b",
+        "size": 171930
+      },
+      {
+        "path": "Platforms/lockloadu.json",
+        "sha256": "aebb0d36baf32f7156abfc8df6dfcb014ad5234ac0d578d832ca58dbfe81e6b1",
+        "size": 131
+      }
+    ],
+    "adapter": "adapters/by-sha256/cbef852635da410642260e16f6f68815007ec7daa98dacdc47f10c48f52fd1c6/locked_n_loaded.exe",
+    "adapter_sha256": "cbef852635da410642260e16f6f68815007ec7daa98dacdc47f10c48f52fd1c6",
+    "extras": [],
+    "mode": "common",
+    "games": [
+      {
+        "title": "Locked 'n Loaded",
+        "output": "Assets/lockloadu/bazset.LockedNLoaded/LNL1_Locked_n_Loaded_US_Conversion.rom",
+        "canonical_output": "Assets/lockloadu/bazset.LockedNLoaded/LNL1_Locked_n_Loaded_US_Conversion.rom",
+        "legacy_outputs": [],
+        "archives": [
+          "lockloadu.zip",
+          "lockload.zip"
+        ],
+        "sha256": "2ca58cf704b1e4f534cdceb37db957bc29c94c7f030124da9b06f807e1bbe1de",
+        "size": 22872080
+      }
+    ],
+    "release_date": "2026-12-16",
+    "studio": "Data East | 1994",
+    "description": "Arcade shooter on Dragon Gun-related hardware. L002 internal timing closed; locally supplied supported archive(s) are verified and packed as LNL1.",
+    "artwork_sha256": "47a4329c1abfeecf323a570c91c5735e4c5af41921bbf4d476d86b781c3fde59",
+    "artwork_size": 58747,
+    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/47a4329c1abfeecf323a570c91c5735e4c5af41921bbf4d476d86b781c3fde59.jpg"
+  },
+  "adapter_path": "Pocket_Manager_Public/adapters/by-sha256/cbef852635da410642260e16f6f68815007ec7daa98dacdc47f10c48f52fd1c6/locked_n_loaded.exe",
+  "artwork_path": "Pocket_Manager_Public/theme/live-art/47a4329c1abfeecf323a570c91c5735e4c5af41921bbf4d476d86b781c3fde59.jpg",
+  "catalogue_path": "Pocket_Manager_Public/catalogue.json",
+  "no_game_roms": true,
+  "adapter_functional_verification": "See separately qualified builder adapter receipt.",
+  "next": "git add exact staged paths; run sync_website_core_info.py, --check and catalogue sorter audit before committing/pushing"
+}

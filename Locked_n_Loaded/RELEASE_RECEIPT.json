@@ -1,157 +1,162 @@
 {
-    "status":  "VALIDATED_OWNER_AUTHORIZED_RELEASE_PACKAGE",
-    "version":  "1.0.0",
-    "candidate":  "L002",
-    "owner_publication_authorized":  true,
-    "owner_test_report":  "Owner inspected L002 on Pocket, requested removal of US CONVERSION label and indicated ready for release; detailed test checklist not independently recorded.",
-    "independent_detailed_board_signoff":  false,
-    "bitstream_sha256":  "1c2dc70b34959396c1a28ea428912c165678386fce44f0413884acc270904859",
-    "source_manifest_sha256":  "960f752ddc618fa6e20161cfb468efaafd3c584bd6915b718fb3de3155732fa8",
-    "timing_receipt_sha256":  "8b12c9d6ee79d1f9df983b07d8a9af5c0bef71a250b3003ed7439cb0bc986781",
-    "timing_all_four_internal_corners_pass":  true,
-    "worst_setup_ns":  0.209,
-    "worst_hold_ns":  0.036,
-    "failing_endpoints":  0,
-    "rom_input_sha256":  "2ca58cf704b1e4f534cdceb37db957bc29c94c7f030124da9b06f807e1bbe1de",
-    "rom_input_bytes":  22872080,
-    "no_rom_contents":  true,
-    "zip_sha256":  "76544b637d3a9d5b10e4e3c6e86293e03c5649c5e229b32b073e32e2d799c982",
-    "zip_size":  11953788,
-    "builder_sha256":  "9f9e9f0337a8ba1313586612a1bd132cd3d89229e8905ebd142cb9427e81f58a",
-    "manager_adapter_sha256":  "cbef852635da410642260e16f6f68815007ec7daa98dacdc47f10c48f52fd1c6",
-    "approved_art_sha256":  "e0e8aa988c9c4814e24286e75aeb435a16511e140d3d356c189f3e4e25efc69b",
-    "files":  [
-                  {
-                      "path":  "Assets/lockloadu/bazset.LockedNLoaded/README.txt",
-                      "sha256":  "aa1a8d121238a193ea20a74bcf6fdc4453dfe08de66ab0f08452a65692fccc8d",
-                      "size":  176
-                  },
-                  {
-                      "path":  "BAZSET_Locked_n_Loaded_ROM_Builder.exe",
-                      "sha256":  "9f9e9f0337a8ba1313586612a1bd132cd3d89229e8905ebd142cb9427e81f58a",
-                      "size":  11198289
-                  },
-                  {
-                      "path":  "Cores/bazset.LockedNLoaded/audio.json",
-                      "sha256":  "5d3d74f35364df9be2096196a8e9ebf89c9d7685adffc0f33e48812dc17e2cf1",
-                      "size":  51
-                  },
-                  {
-                      "path":  "Cores/bazset.LockedNLoaded/bitstream.rbf_r",
-                      "sha256":  "1c2dc70b34959396c1a28ea428912c165678386fce44f0413884acc270904859",
-                      "size":  2138216
-                  },
-                  {
-                      "path":  "Cores/bazset.LockedNLoaded/core.json",
-                      "sha256":  "d1c3631724bb3b8da4cbd628874f3442bf7e7e2eb5bb7f20aaf0a77866542645",
-                      "size":  796
-                  },
-                  {
-                      "path":  "Cores/bazset.LockedNLoaded/data.json",
-                      "sha256":  "9f1bf52a4954b26995c5322616c90366b05d52c4f012ea6d1498dc6fca628adc",
-                      "size":  374
-                  },
-                  {
-                      "path":  "Cores/bazset.LockedNLoaded/icon.bin",
-                      "sha256":  "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
-                      "size":  2592
-                  },
-                  {
-                      "path":  "Cores/bazset.LockedNLoaded/info.txt",
-                      "sha256":  "6cc7677ebbb93defa01ed0a8ea5addedf8f4469bbb470a44054033594a788a41",
-                      "size":  183
-                  },
-                  {
-                      "path":  "Cores/bazset.LockedNLoaded/input.json",
-                      "sha256":  "63bf3367d0ea8b53203a87a5fe0798693f0aaca9cf3d1c5e57b51ded8b658307",
-                      "size":  1606
-                  },
-                  {
-                      "path":  "Cores/bazset.LockedNLoaded/interact.json",
-                      "sha256":  "b02853723f32e3825a04d2436385d87ebfd4bdc0fe521c89f5a12cce42139740",
-                      "size":  1914
-                  },
-                  {
-                      "path":  "Cores/bazset.LockedNLoaded/variants.json",
-                      "sha256":  "2c69bdff29586e2e6e32a9dfc1efb7b77b18ba367187713de5c655b843b716ea",
-                      "size":  73
-                  },
-                  {
-                      "path":  "Cores/bazset.LockedNLoaded/video.json",
-                      "sha256":  "f1a2e1273c65cc0db20ccc75de89cfc1dee6b219a9c2b513918f62a6d9f85a7a",
-                      "size":  394
-                  },
-                  {
-                      "path":  "Licenses/BSD-3-Clause.txt",
-                      "sha256":  "c22648d410b78863096f777e0d31f3e6343c01645fc83b23ed5259b15928876d",
-                      "size":  1474
-                  },
-                  {
-                      "path":  "Licenses/BoogieWings-AUTHORS.md",
-                      "sha256":  "0adac2da43026f4bb131a9f45fbfb9a5c9d73f6f4ec8ca91d9626ddb4bef3291",
-                      "size":  2907
-                  },
-                  {
-                      "path":  "Licenses/BoogieWings-original-LICENSE.txt",
-                      "sha256":  "189b1af95d661151e054cea10c91b3d754e4de4d3fecfb074c1fb29476f7167b",
-                      "size":  18431
-                  },
-                  {
-                      "path":  "Licenses/GPL-3.0.txt",
-                      "sha256":  "53927bd0b739d38c87a0a82236fd9b070c2dfff11c0c119be50372005d5047ad",
-                      "size":  35815
-                  },
-                  {
-                      "path":  "Licenses/LGPL-2.1-or-later.txt",
-                      "sha256":  "225bee8264024a4cb9c984b48c6cc2793b55ff383741e9e98ed05dc214533f3e",
-                      "size":  26180
-                  },
-                  {
-                      "path":  "Licenses/MAME-reference-attribution.txt",
-                      "sha256":  "f5c368e5eeb712105d5812244a49b744a2621c6e2b782fe4549a3ce7c48e844a",
-                      "size":  367
-                  },
-                  {
-                      "path":  "Licenses/NightSlashers-README.md",
-                      "sha256":  "86eac1d73ed7cd448f8bf8e1c6a723a06e37c6b202a27d894a7e8acc3597db9d",
-                      "size":  7794
-                  },
-                  {
-                      "path":  "Platforms/_images/lockloadu.bin",
-                      "sha256":  "e0e8aa988c9c4814e24286e75aeb435a16511e140d3d356c189f3e4e25efc69b",
-                      "size":  171930
-                  },
-                  {
-                      "path":  "Platforms/lockloadu.json",
-                      "sha256":  "aebb0d36baf32f7156abfc8df6dfcb014ad5234ac0d578d832ca58dbfe81e6b1",
-                      "size":  131
-                  },
-                  {
-                      "path":  "START_HERE.txt",
-                      "sha256":  "fdcef0f4e372261e69814b897fb81c4ce3c9d2b0bdd4cdadce96dbba1138ef12",
-                      "size":  1252
-                  },
-                  {
-                      "path":  "THIRD_PARTY_NOTICES.txt",
-                      "sha256":  "a64b350b17b425b893aecd3239db63bb92c6bc36664026c111c25240b95e259c",
-                      "size":  2028
-                  },
-                  {
-                      "path":  "mra/Locked n Loaded (builder input only).mra",
-                      "sha256":  "ef7ba241ad9bbb0fd39560e75a801aa91c6791f51031ebe81f15094b89b4c4e5",
-                      "size":  4797
-                  },
-                  {
-                      "path":  "mra/RAW_REFERENCE_RECEIPT.json",
-                      "sha256":  "263b7e9d89ba2e44a5445f3208b10098518f49379167a3bdac1ff900f7cba4b5",
-                      "size":  1946
-                  },
-                  {
-                      "path":  "mra/README.md",
-                      "sha256":  "01ef302d188d0ff2f4674b8246a9917c8e38526115a5245ab6f87eef70c3b78f",
-                      "size":  2413
-                  }
-              ],
-    "library_validator_exit_code":  0,
-    "library_validator_version":  "openfpga-validator 0.7.0 / toolkit v0 8bf341d6c1167fcd4f9f34c2045bb30eee567d38"
+  "status": "VALIDATED_OWNER_AUTHORIZED_RELEASE_PACKAGE",
+  "version": "1.0.0",
+  "candidate": "L002",
+  "owner_publication_authorized": true,
+  "owner_test_report": "Owner inspected L002 on Pocket, requested removal of US CONVERSION label and indicated ready for release; detailed test checklist not independently recorded.",
+  "independent_detailed_board_signoff": false,
+  "bitstream_sha256": "1c2dc70b34959396c1a28ea428912c165678386fce44f0413884acc270904859",
+  "source_manifest_sha256": "960f752ddc618fa6e20161cfb468efaafd3c584bd6915b718fb3de3155732fa8",
+  "timing_receipt_sha256": "8b12c9d6ee79d1f9df983b07d8a9af5c0bef71a250b3003ed7439cb0bc986781",
+  "timing_all_four_internal_corners_pass": true,
+  "worst_setup_ns": 0.209,
+  "worst_hold_ns": 0.036,
+  "failing_endpoints": 0,
+  "rom_input_sha256": "2ca58cf704b1e4f534cdceb37db957bc29c94c7f030124da9b06f807e1bbe1de",
+  "rom_input_bytes": 22872080,
+  "no_rom_contents": true,
+  "zip_sha256": "76544b637d3a9d5b10e4e3c6e86293e03c5649c5e229b32b073e32e2d799c982",
+  "zip_size": 11953788,
+  "builder_sha256": "9f9e9f0337a8ba1313586612a1bd132cd3d89229e8905ebd142cb9427e81f58a",
+  "manager_adapter_sha256": "cbef852635da410642260e16f6f68815007ec7daa98dacdc47f10c48f52fd1c6",
+  "approved_art_sha256": "e0e8aa988c9c4814e24286e75aeb435a16511e140d3d356c189f3e4e25efc69b",
+  "files": [
+    {
+      "path": "Assets/lockloadu/bazset.LockedNLoaded/README.txt",
+      "sha256": "aa1a8d121238a193ea20a74bcf6fdc4453dfe08de66ab0f08452a65692fccc8d",
+      "size": 176
+    },
+    {
+      "path": "BAZSET_Locked_n_Loaded_ROM_Builder.exe",
+      "sha256": "9f9e9f0337a8ba1313586612a1bd132cd3d89229e8905ebd142cb9427e81f58a",
+      "size": 11198289
+    },
+    {
+      "path": "Cores/bazset.LockedNLoaded/audio.json",
+      "sha256": "5d3d74f35364df9be2096196a8e9ebf89c9d7685adffc0f33e48812dc17e2cf1",
+      "size": 51
+    },
+    {
+      "path": "Cores/bazset.LockedNLoaded/bitstream.rbf_r",
+      "sha256": "1c2dc70b34959396c1a28ea428912c165678386fce44f0413884acc270904859",
+      "size": 2138216
+    },
+    {
+      "path": "Cores/bazset.LockedNLoaded/core.json",
+      "sha256": "d1c3631724bb3b8da4cbd628874f3442bf7e7e2eb5bb7f20aaf0a77866542645",
+      "size": 796
+    },
+    {
+      "path": "Cores/bazset.LockedNLoaded/data.json",
+      "sha256": "9f1bf52a4954b26995c5322616c90366b05d52c4f012ea6d1498dc6fca628adc",
+      "size": 374
+    },
+    {
+      "path": "Cores/bazset.LockedNLoaded/icon.bin",
+      "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+      "size": 2592
+    },
+    {
+      "path": "Cores/bazset.LockedNLoaded/info.txt",
+      "sha256": "6cc7677ebbb93defa01ed0a8ea5addedf8f4469bbb470a44054033594a788a41",
+      "size": 183
+    },
+    {
+      "path": "Cores/bazset.LockedNLoaded/input.json",
+      "sha256": "63bf3367d0ea8b53203a87a5fe0798693f0aaca9cf3d1c5e57b51ded8b658307",
+      "size": 1606
+    },
+    {
+      "path": "Cores/bazset.LockedNLoaded/interact.json",
+      "sha256": "b02853723f32e3825a04d2436385d87ebfd4bdc0fe521c89f5a12cce42139740",
+      "size": 1914
+    },
+    {
+      "path": "Cores/bazset.LockedNLoaded/variants.json",
+      "sha256": "2c69bdff29586e2e6e32a9dfc1efb7b77b18ba367187713de5c655b843b716ea",
+      "size": 73
+    },
+    {
+      "path": "Cores/bazset.LockedNLoaded/video.json",
+      "sha256": "f1a2e1273c65cc0db20ccc75de89cfc1dee6b219a9c2b513918f62a6d9f85a7a",
+      "size": 394
+    },
+    {
+      "path": "Licenses/BSD-3-Clause.txt",
+      "sha256": "c22648d410b78863096f777e0d31f3e6343c01645fc83b23ed5259b15928876d",
+      "size": 1474
+    },
+    {
+      "path": "Licenses/BoogieWings-AUTHORS.md",
+      "sha256": "0adac2da43026f4bb131a9f45fbfb9a5c9d73f6f4ec8ca91d9626ddb4bef3291",
+      "size": 2907
+    },
+    {
+      "path": "Licenses/BoogieWings-original-LICENSE.txt",
+      "sha256": "189b1af95d661151e054cea10c91b3d754e4de4d3fecfb074c1fb29476f7167b",
+      "size": 18431
+    },
+    {
+      "path": "Licenses/GPL-3.0.txt",
+      "sha256": "53927bd0b739d38c87a0a82236fd9b070c2dfff11c0c119be50372005d5047ad",
+      "size": 35815
+    },
+    {
+      "path": "Licenses/LGPL-2.1-or-later.txt",
+      "sha256": "225bee8264024a4cb9c984b48c6cc2793b55ff383741e9e98ed05dc214533f3e",
+      "size": 26180
+    },
+    {
+      "path": "Licenses/MAME-reference-attribution.txt",
+      "sha256": "f5c368e5eeb712105d5812244a49b744a2621c6e2b782fe4549a3ce7c48e844a",
+      "size": 367
+    },
+    {
+      "path": "Licenses/NightSlashers-README.md",
+      "sha256": "86eac1d73ed7cd448f8bf8e1c6a723a06e37c6b202a27d894a7e8acc3597db9d",
+      "size": 7794
+    },
+    {
+      "path": "Platforms/_images/lockloadu.bin",
+      "sha256": "e0e8aa988c9c4814e24286e75aeb435a16511e140d3d356c189f3e4e25efc69b",
+      "size": 171930
+    },
+    {
+      "path": "Platforms/lockloadu.json",
+      "sha256": "aebb0d36baf32f7156abfc8df6dfcb014ad5234ac0d578d832ca58dbfe81e6b1",
+      "size": 131
+    },
+    {
+      "path": "START_HERE.txt",
+      "sha256": "fdcef0f4e372261e69814b897fb81c4ce3c9d2b0bdd4cdadce96dbba1138ef12",
+      "size": 1252
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "sha256": "a64b350b17b425b893aecd3239db63bb92c6bc36664026c111c25240b95e259c",
+      "size": 2028
+    },
+    {
+      "path": "mra/Locked n Loaded (builder input only).mra",
+      "sha256": "ef7ba241ad9bbb0fd39560e75a801aa91c6791f51031ebe81f15094b89b4c4e5",
+      "size": 4797
+    },
+    {
+      "path": "mra/RAW_REFERENCE_RECEIPT.json",
+      "sha256": "263b7e9d89ba2e44a5445f3208b10098518f49379167a3bdac1ff900f7cba4b5",
+      "size": 1946
+    },
+    {
+      "path": "mra/README.md",
+      "sha256": "01ef302d188d0ff2f4674b8246a9917c8e38526115a5245ab6f87eef70c3b78f",
+      "size": 2413
+    }
+  ],
+  "library_validator_exit_code": 0,
+  "library_validator_version": "openfpga-validator 0.7.0 / toolkit v0 8bf341d6c1167fcd4f9f34c2045bb30eee567d38",
+  "public_manager_catalogue_load_verified": true,
+  "manager_package_commit": "91f7377d37ddbc0495f72064da0114bf92d7d284",
+  "manager_catalogue_entry_id": "locked_n_loaded",
+  "website_bug_report_links_verified": 86,
+  "website_catalogue_projects": 43
 }

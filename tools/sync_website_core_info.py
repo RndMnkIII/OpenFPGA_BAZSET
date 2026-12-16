@@ -9,6 +9,7 @@ import html
 import json
 import re
 from pathlib import Path, PurePosixPath
+from urllib.parse import urlencode, quote
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "docs/index.html"
@@ -23,6 +24,14 @@ def plain(s):
     return html.unescape(re.sub(r"<[^>]+>", "", s)).strip()
 def link(url, name, cls=""):
     return f'<a{f" class={chr(34)}{cls}{chr(34)}" if cls else ""} href="{ESC(url)}">{ESC(name)}</a>'
+def report_link(game, scope):
+    """Link to a user-submitted report; exact game name is a custom text field."""
+    url=REPO+"/issues/new?"+urlencode(
+        {"template":"core_bug.yml","title":"[Bug] "+game+": ","core":game},
+        quote_via=quote)
+    return (f'<a class="button quiet report-bug" data-bug-report="{scope}" href="{ESC(url)}" '
+            f'target="_blank" rel="noopener noreferrer" '
+            f'aria-label="{ESC("Report a bug for "+game+" (opens in a new tab)")}">Report a bug</a>')
 def root_cards():
     out = {}
     for cell in re.findall(r'<td\b[^>]*>.*?</td>', (ROOT/"README.md").read_text(encoding="utf-8"), re.S):
@@ -75,6 +84,7 @@ def sync(site, root, compat, manifests):
         ident=re.search(r'\bid="([^"]+)"',s)[1].casefold()
         status=re.search(r'\bdata-status="([^"]+)"',s)[1]
         g=root[ident]
+        game_title=plain(re.search(r"<h3>(.*?)</h3>",s,re.S)[1])
         d=compat[ident]
         pkg=manifests.get(ident)
         released=status=="Released"
@@ -109,7 +119,7 @@ def sync(site, root, compat, manifests):
         action_label="Download core" if released else "Historical preview" if ident=="cps3" else "Experimental preview" if pkg else "Project guide"
         action_url=d["download"] or external_project or guide
         action_class="button primary" if released else "button secondary"
-        s=re.sub(r'(<div class="card-actions">).*?(<details>)',lambda x:x[1]+link(action_url,action_label,action_class)+x[2],s,count=1,flags=re.S)
+        s=re.sub(r'(<div class="card-actions">).*?(<details>)',lambda x:x[1]+link(action_url,action_label,action_class)+report_link(game_title,"card")+x[2],s,count=1,flags=re.S)
         s=re.sub(r'<summary>.*?</summary>',"<summary>Game info</summary>",s,count=1,flags=re.S)
         s=QUICK.sub("",s,count=1)
         s=ROM_SECTION.sub("",s,count=1)
@@ -133,6 +143,7 @@ def sync(site, root, compat, manifests):
             buttons+=link(guide,"Full game guide","button quiet")+" "
         if permissions:
             buttons+=link(permissions,"Permission request","button quiet")+" "
+        buttons+=report_link(game_title,"dossier")+" "
         references=[link(COMPAT,"Compatibility"),link(artwork,"Full colour artwork")]
         if pkg:
             references.insert(0,link(GUIDE,"Installation tutorial"))
