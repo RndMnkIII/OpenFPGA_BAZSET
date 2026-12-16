@@ -7,7 +7,7 @@
 
 [🎮 Arcade Collection](https://bazset.github.io/OpenFPGA_BAZSET/) · [GitHub catalogue](../README.md) · [ROM Builder guide](ROM_BUILDER_GUIDE.md) · [MRA coverage](MRA_COVERAGE.md) · [What's new](WHATS_NEW.md)
 
-**35 released · 6 development / experimental · 41 total**
+**36 released · 6 development / experimental · 42 total**
 
 </div>
 
@@ -64,6 +64,7 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 | [Universal Do! Castle Family](../Mr_Do_Castle_Family/) | Released | 1.0.0 (B01/P005) | Per-title portrait/landscape | Owner-tested; multiplayer and Dock not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mr_Do_Castle_Family/DoCastleFamily_Pocket.zip) |
 | [UPL Arcade Collection](../UPL_Arcade_Collection/) | Released | 1.0.0 (P010) | Horizontal and vertical | Owner-tested; 16-set ROM loading and simulation passed; timing passed; Dock not separately verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/UPL_Arcade_Collection/UPL_Arcade_Collection_Pocket.zip) |
 | [Wizard of Wor](../Wizard_of_Wor/) | Released | 1.0.0 (P017) | Horizontal | Owner-tested; timing passed; Dock and multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Wizard_of_Wor/WizardOfWor_Pocket.zip) |
+| [Zero Team USA](../Zero_Team_USA/) | Released | 0.1.0 (P011ZA) | Horizontal | Owner-tested on Pocket; Dock and multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Zero_Team_USA/ZeroTeamUSA_Pocket.zip) |
 
 ## Development and experimental
 
@@ -125,6 +126,7 @@ All public packages omit game ROMs. Use the included builder where provided and 
 | [Universal Do! Castle Family](../Mr_Do_Castle_Family/) | Nine MAME sets | [Guide](../Mr_Do_Castle_Family/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [UPL Arcade Collection](../UPL_Arcade_Collection/) | 16 MAME 0.289 sets; see [game guide](../UPL_Arcade_Collection/README.md) | [Guide](../UPL_Arcade_Collection/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Wizard of Wor](../Wizard_of_Wor/) | `wow.zip` and `votrsc01.zip` | [Guide](../Wizard_of_Wor/README.md) | Included native Windows builder; [setup](ROM_BUILDER_GUIDE.md) |
+| [Zero Team USA](../Zero_Team_USA/) | `zeroteam.zip` | [Guide](../Zero_Team_USA/README.md) | Included native Windows builder and MRA; [setup](ROM_BUILDER_GUIDE.md) |
 
 ### Development and experimental — ROM requirements
 

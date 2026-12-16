@@ -39,6 +39,7 @@ A fresh install includes the menu picture when you copy the full `Platforms` fol
 | Core | File inside the ZIP | 521 × 165 preview |
 | --- | --- | --- |
 | [Wizard of Wor](../Wizard_of_Wor/) | `Platforms/_images/wizardofwor.bin` | [View](assets/marquees/wizardofwor.png) |
+| [Zero Team USA](../Zero_Team_USA/) | `Platforms/_images/zeroteamusa.bin` | [View](assets/marquees/zeroteamusa.png) |
 | [Taito F2 Arcade Collection](../Taito_F2/) | `Platforms/_images/taitof2.bin` | [View](assets/marquees/taitof2.png) |
 | [Galaxian Hardware](../Galaxian_Hardware/) | `Platforms/_images/galaxianhw.bin` | [View](assets/marquees/galaxianhw.png) |
 | [Qix](../Qix/) | `Platforms/_images/qix.bin` | [View](assets/marquees/qix.png) |
@@ -159,6 +160,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 | [Universal Do! Castle Family](../Mr_Do_Castle_Family/) — 1.0.0 | [9 selectable sets — matching archives](../Mr_Do_Castle_Family/README.md) | `Assets/docastlefamily/common/` — use the builder’s exact generated filenames |
 | [UPL Arcade Collection](../UPL_Arcade_Collection/) — 1.0.0 | [16 selectable sets — matching archives](../UPL_Arcade_Collection/README.md) | `Assets/uplarcade/common/roms/` — use the builder’s exact generated filenames |
 | [Wizard of Wor](../Wizard_of_Wor/) — 1.0.0 | `wow.zip` + `votrsc01.zip` | `Assets/wizardofwor/common/Wizard of Wor.rom` |
+| [Zero Team USA](../Zero_Team_USA/) — 0.1.0 | `zeroteam.zip` | `Assets/zeroteamusa/common/zeroteamusa.rom` |
 
 **Special requirements:** Bonze Adventure needs `cchip.zip` (`cchip_upd78c11.bin`, CRC32 43021521); Gorf needs the eight-chip World `gorf.zip` and `votrsc01.zip` (`sc01.bin`), and B01 assets must be rebuilt using the [native Windows builder](../Gorf/BAZSET_Gorf_ROM_Builder.exe). Dyger uses substituted PROMs from `turtship.zip` if required.
 

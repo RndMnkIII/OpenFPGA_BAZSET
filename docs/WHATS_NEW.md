@@ -3,6 +3,10 @@
 
 # What's new
 
+## December 15, 2026 — Zero Team USA released
+
+- [Zero Team USA v0.1.0](../Zero_Team_USA/) — native Windows ROM Builder, single canonical ROM recipe and MRA. No ROM files distributed. Owner-tested on Pocket.
+
 ## December 15, 2026 - Pocket Manager v0.1.3
 
 - Read-only verification recognizes valid legacy ROM filenames, distinguishes genuinely absent or incompatible ROMs, and accepts authentic original APF metadata. Detailed diagnostics are available in Settings > Open activity logs.

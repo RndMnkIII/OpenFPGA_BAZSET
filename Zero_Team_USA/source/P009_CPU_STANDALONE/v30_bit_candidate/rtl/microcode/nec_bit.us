@@ -1,0 +1,130 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Original BAZSET V30 bit-operation microprogram. Semantics cross-checked against BSD MAME reference.
+.at 0x200;
+    mar_write, mar_wr_sel EA, width WAUTO, ra_modrm_rm_reg, rb_cl, segment DS, jmp_rm_reg_mem necbit_00_reg;
+.auto_address;
+necbit_00_reg:
+    width WAUTO, a_sel RA, b_sel RB, rb_cl, alu_op V30TEST, update_flags CF PF AF ZF SF OF, next_instruction;
+necbit_00_mem:
+    width WAUTO, ra_modrm_rm_reg, rb_cl, segment DS, mem_read;
+    width WAUTO, a_sel MDR, b_sel RB, rb_cl, alu_op V30TEST, segment DS, update_flags CF PF AF ZF SF OF, next_instruction;
+.at 0x201;
+    mar_write, mar_wr_sel EA, width WAUTO, ra_modrm_rm_reg, rb_cl, segment DS, jmp_rm_reg_mem necbit_01_reg;
+.auto_address;
+necbit_01_reg:
+    width WAUTO, a_sel RA, b_sel RB, rb_cl, alu_op V30TEST, update_flags CF PF AF ZF SF OF, next_instruction;
+necbit_01_mem:
+    width WAUTO, ra_modrm_rm_reg, rb_cl, segment DS, mem_read;
+    width WAUTO, a_sel MDR, b_sel RB, rb_cl, alu_op V30TEST, segment DS, update_flags CF PF AF ZF SF OF, next_instruction;
+.at 0x202;
+    mar_write, mar_wr_sel EA, width WAUTO, ra_modrm_rm_reg, rb_cl, segment DS, jmp_rm_reg_mem necbit_02_reg;
+.auto_address;
+necbit_02_reg:
+    width WAUTO, a_sel RA, b_sel RB, rb_cl, alu_op V30CLR, rd_sel_source MODRM_RM_REG, next_instruction;
+necbit_02_mem:
+    width WAUTO, ra_modrm_rm_reg, rb_cl, segment DS, mem_read;
+    width WAUTO, a_sel MDR, b_sel RB, rb_cl, alu_op V30CLR, segment DS, mdr_write, jmp write_complete;
+.at 0x203;
+    mar_write, mar_wr_sel EA, width WAUTO, ra_modrm_rm_reg, rb_cl, segment DS, jmp_rm_reg_mem necbit_03_reg;
+.auto_address;
+necbit_03_reg:
+    width WAUTO, a_sel RA, b_sel RB, rb_cl, alu_op V30CLR, rd_sel_source MODRM_RM_REG, next_instruction;
+necbit_03_mem:
+    width WAUTO, ra_modrm_rm_reg, rb_cl, segment DS, mem_read;
+    width WAUTO, a_sel MDR, b_sel RB, rb_cl, alu_op V30CLR, segment DS, mdr_write, jmp write_complete;
+.at 0x204;
+    mar_write, mar_wr_sel EA, width WAUTO, ra_modrm_rm_reg, rb_cl, segment DS, jmp_rm_reg_mem necbit_04_reg;
+.auto_address;
+necbit_04_reg:
+    width WAUTO, a_sel RA, b_sel RB, rb_cl, alu_op V30SET, rd_sel_source MODRM_RM_REG, next_instruction;
+necbit_04_mem:
+    width WAUTO, ra_modrm_rm_reg, rb_cl, segment DS, mem_read;
+    width WAUTO, a_sel MDR, b_sel RB, rb_cl, alu_op V30SET, segment DS, mdr_write, jmp write_complete;
+.at 0x205;
+    mar_write, mar_wr_sel EA, width WAUTO, ra_modrm_rm_reg, rb_cl, segment DS, jmp_rm_reg_mem necbit_05_reg;
+.auto_address;
+necbit_05_reg:
+    width WAUTO, a_sel RA, b_sel RB, rb_cl, alu_op V30SET, rd_sel_source MODRM_RM_REG, next_instruction;
+necbit_05_mem:
+    width WAUTO, ra_modrm_rm_reg, rb_cl, segment DS, mem_read;
+    width WAUTO, a_sel MDR, b_sel RB, rb_cl, alu_op V30SET, segment DS, mdr_write, jmp write_complete;
+.at 0x206;
+    mar_write, mar_wr_sel EA, width WAUTO, ra_modrm_rm_reg, rb_cl, segment DS, jmp_rm_reg_mem necbit_06_reg;
+.auto_address;
+necbit_06_reg:
+    width WAUTO, a_sel RA, b_sel RB, rb_cl, alu_op V30NOT, rd_sel_source MODRM_RM_REG, next_instruction;
+necbit_06_mem:
+    width WAUTO, ra_modrm_rm_reg, rb_cl, segment DS, mem_read;
+    width WAUTO, a_sel MDR, b_sel RB, rb_cl, alu_op V30NOT, segment DS, mdr_write, jmp write_complete;
+.at 0x207;
+    mar_write, mar_wr_sel EA, width WAUTO, ra_modrm_rm_reg, rb_cl, segment DS, jmp_rm_reg_mem necbit_07_reg;
+.auto_address;
+necbit_07_reg:
+    width WAUTO, a_sel RA, b_sel RB, rb_cl, alu_op V30NOT, rd_sel_source MODRM_RM_REG, next_instruction;
+necbit_07_mem:
+    width WAUTO, ra_modrm_rm_reg, rb_cl, segment DS, mem_read;
+    width WAUTO, a_sel MDR, b_sel RB, rb_cl, alu_op V30NOT, segment DS, mdr_write, jmp write_complete;
+.at 0x208;
+    mar_write, mar_wr_sel EA, width WAUTO, ra_modrm_rm_reg, rb_cl, segment DS, jmp_rm_reg_mem necbit_08_reg;
+.auto_address;
+necbit_08_reg:
+    width WAUTO, a_sel RA, b_sel IMMEDIATE, alu_op V30TEST, update_flags CF PF AF ZF SF OF, next_instruction;
+necbit_08_mem:
+    width WAUTO, ra_modrm_rm_reg, rb_cl, segment DS, mem_read;
+    width WAUTO, a_sel MDR, b_sel IMMEDIATE, alu_op V30TEST, segment DS, update_flags CF PF AF ZF SF OF, next_instruction;
+.at 0x209;
+    mar_write, mar_wr_sel EA, width WAUTO, ra_modrm_rm_reg, rb_cl, segment DS, jmp_rm_reg_mem necbit_09_reg;
+.auto_address;
+necbit_09_reg:
+    width WAUTO, a_sel RA, b_sel IMMEDIATE, alu_op V30TEST, update_flags CF PF AF ZF SF OF, next_instruction;
+necbit_09_mem:
+    width WAUTO, ra_modrm_rm_reg, rb_cl, segment DS, mem_read;
+    width WAUTO, a_sel MDR, b_sel IMMEDIATE, alu_op V30TEST, segment DS, update_flags CF PF AF ZF SF OF, next_instruction;
+.at 0x20a;
+    mar_write, mar_wr_sel EA, width WAUTO, ra_modrm_rm_reg, rb_cl, segment DS, jmp_rm_reg_mem necbit_0a_reg;
+.auto_address;
+necbit_0a_reg:
+    width WAUTO, a_sel RA, b_sel IMMEDIATE, alu_op V30CLR, rd_sel_source MODRM_RM_REG, next_instruction;
+necbit_0a_mem:
+    width WAUTO, ra_modrm_rm_reg, rb_cl, segment DS, mem_read;
+    width WAUTO, a_sel MDR, b_sel IMMEDIATE, alu_op V30CLR, segment DS, mdr_write, jmp write_complete;
+.at 0x20b;
+    mar_write, mar_wr_sel EA, width WAUTO, ra_modrm_rm_reg, rb_cl, segment DS, jmp_rm_reg_mem necbit_0b_reg;
+.auto_address;
+necbit_0b_reg:
+    width WAUTO, a_sel RA, b_sel IMMEDIATE, alu_op V30CLR, rd_sel_source MODRM_RM_REG, next_instruction;
+necbit_0b_mem:
+    width WAUTO, ra_modrm_rm_reg, rb_cl, segment DS, mem_read;
+    width WAUTO, a_sel MDR, b_sel IMMEDIATE, alu_op V30CLR, segment DS, mdr_write, jmp write_complete;
+.at 0x20c;
+    mar_write, mar_wr_sel EA, width WAUTO, ra_modrm_rm_reg, rb_cl, segment DS, jmp_rm_reg_mem necbit_0c_reg;
+.auto_address;
+necbit_0c_reg:
+    width WAUTO, a_sel RA, b_sel IMMEDIATE, alu_op V30SET, rd_sel_source MODRM_RM_REG, next_instruction;
+necbit_0c_mem:
+    width WAUTO, ra_modrm_rm_reg, rb_cl, segment DS, mem_read;
+    width WAUTO, a_sel MDR, b_sel IMMEDIATE, alu_op V30SET, segment DS, mdr_write, jmp write_complete;
+.at 0x20d;
+    mar_write, mar_wr_sel EA, width WAUTO, ra_modrm_rm_reg, rb_cl, segment DS, jmp_rm_reg_mem necbit_0d_reg;
+.auto_address;
+necbit_0d_reg:
+    width WAUTO, a_sel RA, b_sel IMMEDIATE, alu_op V30SET, rd_sel_source MODRM_RM_REG, next_instruction;
+necbit_0d_mem:
+    width WAUTO, ra_modrm_rm_reg, rb_cl, segment DS, mem_read;
+    width WAUTO, a_sel MDR, b_sel IMMEDIATE, alu_op V30SET, segment DS, mdr_write, jmp write_complete;
+.at 0x20e;
+    mar_write, mar_wr_sel EA, width WAUTO, ra_modrm_rm_reg, rb_cl, segment DS, jmp_rm_reg_mem necbit_0e_reg;
+.auto_address;
+necbit_0e_reg:
+    width WAUTO, a_sel RA, b_sel IMMEDIATE, alu_op V30NOT, rd_sel_source MODRM_RM_REG, next_instruction;
+necbit_0e_mem:
+    width WAUTO, ra_modrm_rm_reg, rb_cl, segment DS, mem_read;
+    width WAUTO, a_sel MDR, b_sel IMMEDIATE, alu_op V30NOT, segment DS, mdr_write, jmp write_complete;
+.at 0x20f;
+    mar_write, mar_wr_sel EA, width WAUTO, ra_modrm_rm_reg, rb_cl, segment DS, jmp_rm_reg_mem necbit_0f_reg;
+.auto_address;
+necbit_0f_reg:
+    width WAUTO, a_sel RA, b_sel IMMEDIATE, alu_op V30NOT, rd_sel_source MODRM_RM_REG, next_instruction;
+necbit_0f_mem:
+    width WAUTO, ra_modrm_rm_reg, rb_cl, segment DS, mem_read;
+    width WAUTO, a_sel MDR, b_sel IMMEDIATE, alu_op V30NOT, segment DS, mdr_write, jmp write_complete;

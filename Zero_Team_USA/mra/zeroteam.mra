@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Zero Team USA (US)</name>
+  <setname>zeroteam</setname>
+  <mameversion>0289</mameversion>
+  <year>1993</year>
+  <manufacturer>Seibu Kaihatsu (Fabtek license)</manufacturer>
+  <category>Beat em up</category>
+  <rotation>horizontal</rotation>
+  <players>4</players>
+  <num_buttons>2</num_buttons>
+  <!--Pocket offline ROM assembly only. Derived from Meathax upstream MRA and the exact BAZSET native builder recipe; no MiSTer core compatibility implied. ROM index 3 and NVRAM from the upstream MiSTer descriptor are not Pocket ROM assets.-->
+  <rom index="0" zip="zeroteam.zip" md5="None">
+    <interleave output="32">
+      <part name="seibu__1.u024.5k" crc="25aa5ba4" map="0001" />
+      <part name="seibu__2.u025.6l" crc="54f3d359" map="0010" />
+      <part name="seibu__3.u023.6k" crc="ec79a12b" map="0100" />
+      <part name="seibu__4.u026.5l" crc="a017b8d0" map="1000" />
+    </interleave>
+    <interleave output="16">
+      <part name="seibu__7.u072.5s" crc="9f6aa0f0" map="01" />
+      <part name="seibu__8.u077.5r" crc="68f7dddc" map="10" />
+    </interleave>
+    <part name="musha_back-1.u075.4s" crc="8b7f9219" />
+    <part name="musha_back-2.u0714.2s" crc="ce61c952" />
+    <part repeat="0x280000">00</part>
+    <part name="seibu__6.u105.4a" crc="48be32b1" />
+    <part name="seibu__5.u1110.5b" crc="7ec1fbc3" />
+    <part repeat="0x90000">00</part>
+    <interleave output="32">
+      <part name="musha_obj-1.u0811.6f" crc="45be8029" map="0021" />
+      <part name="musha_obj-2.u082.5f" crc="cb61c19d" map="2100" />
+    </interleave>
+    <part repeat="0x400000">FF</part>
+  </rom>
+</misterromdescription>

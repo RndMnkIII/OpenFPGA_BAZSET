@@ -613,5 +613,26 @@
       "Cores/bazset.DiamondRun/bitstream.rbf_r": "dc9111e5d139936e2be12817c4d7e0d838c14f571299084995768e46681b92d3"
     },
     "packaging_source": "Diamond_Run/metadata/Platforms/_images/diamrun.bin"
+  },
+  {
+    "id": "zeroteamusa",
+    "name": "Zero Team USA",
+    "kind": "Owner-supplied authentic original marquee",
+    "source_url": "https://gamesdb.launchbox-app.com/games/images/40273-zero-team-usa",
+    "source_sha256": "408b92ee1a1faeb84f01518b9011c8740928b39b7ad447e6d3a0b0aa3514df9f",
+    "sha256": "a65ec84b6a07f9e01774b94c8a9eaa78f65f4397629887b2e3c316f62d8a7f42",
+    "core_directory": "Zero_Team_USA",
+    "published_package": "Zero_Team_USA/ZeroTeamUSA_Pocket.zip",
+    "platform_image": "Platforms/_images/zeroteamusa.bin",
+    "artwork_bin_sha256": "c7982db87a108aeeee58624b6c3c38d9e27c30fa3d6538d4d22b01965ca2b2fd",
+    "new_zip_sha256": "0ac1beee15accc6e9a5c0729c1ab2ecdb5216be4af10da61e83eacdb82a2ed31",
+    "new_zip_bytes": 888254,
+    "artwork_existed_before": false,
+    "non_art_entries_verified": 25,
+    "bitstream_sha256": {
+      "Cores/bazset.ZeroTeamUSA/bitstream.rbf_r": "f5c76fc6021de2b3dfe02ba2961c0a490dbd60526406eb0b8f2d1dabb06ba440"
+    },
+    "packaging_source": "Zero_Team_USA/metadata/Platforms/_images/zeroteamusa.bin",
+    "all_non_art_entries_byte_identical": true
   }
 ]
