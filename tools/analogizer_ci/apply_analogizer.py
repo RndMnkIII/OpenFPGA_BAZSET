@@ -30,7 +30,9 @@ every level: name, width, expr evaluated in the origin module, levels = origin f
 naming the instance of the previous level's module).
 
 "links" (optional) lists symlinks the author's own build layout needs (for example a relative
-MIF path that only resolves from another folder); they are created in the working tree only.
+MIF path that only resolves from another folder); they are created in the working tree only. With "if_missing": true
+a link is made only when the author's tree does not have the file (the four unmodified APF template files that Seta
+68K leaves out are taken from the identical copies in Qix; once the author adds them the link is skipped).
 
 Every edit is anchored on a pattern.  If the author changes the code so that a
 pattern no longer matches, the generator stops with an error that names the
@@ -628,6 +630,9 @@ def main():
             if not (lp.parent / target).exists():
                 fail(f"link target {target} (from {ln['path']}) does not exist")
             if lp.is_symlink() and os.readlink(lp) == target:
+                continue
+            if ln.get("if_missing") and (lp.exists() or lp.is_symlink()):
+                print(f"{a.core}: {ln['path']} is present in the author's sources: not linked", file=sys.stderr)
                 continue
             if lp.exists() or lp.is_symlink():
                 fail(f"{ln['path']} already exists and is not the expected link to {target}")
