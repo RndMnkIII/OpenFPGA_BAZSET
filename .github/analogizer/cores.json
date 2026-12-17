@@ -495,7 +495,8 @@
       "id": "bonks-adventure",
       "name": "Bonk's Adventure",
       "candidate": true,
-      "note": "Candidate: author's fit 8,934 / 18,480 ALMs, 202 / 308 M10K, +0.120 ns. Kaneko family like Blood Warrior (320x240 raster, 48 MHz clk_sys, 6 MHz pixel enable). Blank signals are delayed two clk_sys cycles like the author's own sync/enable signals.",
+      "fit_seed": 3,
+      "note": "Candidate: author's fit 8,934 / 18,480 ALMs, 202 / 308 M10K, +0.120 ns. Kaneko family like Blood Warrior (320x240 raster, 48 MHz clk_sys, 6 MHz pixel enable). Blank signals are delayed two clk_sys cycles like the author's own sync/enable signals. fit_seed 3 found with a seed sweep (1-6; 3, 5 and 6 met timing, 1, 2 and 4 miss by 0.394 ns on the SDRAM data inputs, the same path as Blood Warrior): worst slack +0.067 ns (setup), hold +0.093 ns. A seed is only valid for this exact source: redo the sweep when the RTL or the constraints change.",
       "project_dir": "Bonks_Adventure/source",
       "revision": "bonk_pocket",
       "base_zip": "Bonks_Adventure/BonksAdventure_Pocket.zip",
@@ -1103,14 +1104,65 @@
     {
       "id": "mug-smashers",
       "name": "Mug Smashers",
-      "enabled": false,
       "candidate": true,
-      "integration_pending": true,
-      "note": "Integration pending: the author's original sources are compiled with the baseline option to see whether the core fits and closes timing on its own. It is never packaged without the Analogizer layer.",
+      "note": "Candidate: the original fits (7,840 / 18,480 ALMs, 144 / 308 RAM blocks) and meets timing in the baseline run (setup +0.669 ns, hold +0.065 ns). Flat core_top with its own shorthand port connections, so the integration is exact text patches. The native raster is taken inside baz_pocket_port_boundary: 62.88 MHz clk_sys, a pixel enable every 10th cycle (6.288 MHz), 320 visible pixels of 400, 262 lines (provisional CRT-safe raster, as the author says); the blanks come from the platform's own video_hblank / video_vblank, which the author leaves unconnected.",
       "project_dir": "Mug_Smashers/source/pocket/P011_apf_ready/apf_project",
       "revision": "ap_core",
       "base_zip": "Mug_Smashers/MugSmashers_Pocket.zip",
-      "watch": ["Mug_Smashers/"]
+      "watch": ["Mug_Smashers/"],
+      "integration": {
+        "top": "Mug_Smashers/source/pocket/P011_apf_ready/apf_project/core/core_top.sv",
+        "glue": "Mug_Smashers/source/pocket/P011_apf_ready/rtl/baz_pocket_port_boundary.sv",
+        "glue_module": "baz_pocket_port_boundary",
+        "glue_instance": "port_boundary",
+        "master_clk": 62880000,
+        "line_length": 320,
+        "top_tap": {
+          "clk": "sys_clk",
+          "locked": "pll_locked"
+        },
+        "tap": {
+          "ce": "native_ce",
+          "hs": "native_hs",
+          "vs": "native_vs",
+          "hblank": "native_hb",
+          "vblank": "native_vb",
+          "rgb": "native_rgb"
+        },
+        "rewire": [],
+        "patches": [
+          {
+            "old": ".slot_request(slot_req),.slot_id,.slot_size,",
+            "new": ".slot_request(loader_slot_req),.slot_id,.slot_size,"
+          },
+          {
+            "old": ".slot_ack,.slot_ok,.boot_done,",
+            "new": ".slot_ack(loader_slot_ack),.slot_ok(loader_slot_ok),.boot_done,"
+          },
+          {
+            "old": ".key1(cont1_key),.key2(cont2_key),",
+            "new": ".key1(cont1_key_ana),.key2(cont2_key_ana),"
+          },
+          {
+            "old": "assign {video_rgb,video_de,video_hs,video_vs,video_skip}=video_bundle;",
+            "new": "assign {video_rgb_core,video_de,video_hs,video_vs,video_skip}=video_bundle;"
+          },
+          {
+            "old": "default: bridge_rd_data=0;",
+            "new": "default: bridge_rd_data=ana_bridge_hit?ana_bridge_rd_data:32'd0;"
+          },
+          {
+            "file": "Mug_Smashers/source/pocket/P011_apf_ready/rtl/baz_pocket_port_boundary.sv",
+            "old": "wire native_ce,native_de,native_hs,native_vs;",
+            "new": "wire native_ce,native_de,native_hs,native_vs,native_hb,native_vb;"
+          },
+          {
+            "file": "Mug_Smashers/source/pocket/P011_apf_ready/rtl/baz_pocket_port_boundary.sv",
+            "old": ".video_hblank(),.video_vblank(),",
+            "new": ".video_hblank(native_hb),.video_vblank(native_vb),"
+          }
+        ]
+      }
     },
     {
       "id": "the-berlin-wall",
