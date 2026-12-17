@@ -1,0 +1,427 @@
+{
+  "target": "lockloadu",
+  "source_sha256": "1a0dbe75913e1cdc44a81f5129088325fa914438e213672ebc48b229257a1eb9",
+  "regions": {
+    "maincpu": 2097152,
+    "audiocpu": 65536,
+    "tiles1": 131072,
+    "tiles2": 1048576,
+    "tiles3": 8388608,
+    "c355spr": 8388608,
+    "oki1": 524288,
+    "oki2": 1048576
+  },
+  "files": [
+    {
+      "region": "maincpu",
+      "name": "nh-00-0.b5",
+      "crc32": "b8a57164",
+      "sha1": "b700a08db2ad1aa1bf0a32635ffbd5d3f08713ee",
+      "stride": 4,
+      "segments": [
+        [
+          2,
+          524288
+        ]
+      ]
+    },
+    {
+      "region": "maincpu",
+      "name": "nh-01-0.b8",
+      "crc32": "e371ac50",
+      "sha1": "c448b54bc8962844b490994607b21b0c806d7714",
+      "stride": 4,
+      "segments": [
+        [
+          0,
+          524288
+        ]
+      ]
+    },
+    {
+      "region": "maincpu",
+      "name": "nh-02-0.d5",
+      "crc32": "3e361e82",
+      "sha1": "b5445d44f2a775c141fdc561d5489234c39445a4",
+      "stride": 4,
+      "segments": [
+        [
+          3,
+          524288
+        ]
+      ]
+    },
+    {
+      "region": "maincpu",
+      "name": "nh-03-0.d8",
+      "crc32": "d08ee9c3",
+      "sha1": "9a85710a11940df047e83e8d5977a23d6c67d665",
+      "stride": 4,
+      "segments": [
+        [
+          1,
+          524288
+        ]
+      ]
+    },
+    {
+      "region": "audiocpu",
+      "name": "nh-06-0.n25",
+      "crc32": "7a1af51d",
+      "sha1": "54e6b16d3f5b787d3c6eb7203d8854e6e0fb9803",
+      "stride": 1,
+      "segments": [
+        [
+          0,
+          65536
+        ]
+      ]
+    },
+    {
+      "region": "tiles1",
+      "name": "nh-04-0.b15",
+      "crc32": "f097b3d9",
+      "sha1": "5748de9a796afddd78dad7f5c184269ee533c51c",
+      "stride": 2,
+      "segments": [
+        [
+          0,
+          65536
+        ]
+      ]
+    },
+    {
+      "region": "tiles1",
+      "name": "nh-05-0.b17",
+      "crc32": "448fec1e",
+      "sha1": "9a107959621cbb3688fd3ad9a8320aa5584f7d13",
+      "stride": 2,
+      "segments": [
+        [
+          1,
+          65536
+        ]
+      ]
+    },
+    {
+      "region": "tiles2",
+      "name": "mbm-00.d15",
+      "crc32": "b97de8ff",
+      "sha1": "59508f7135af22c2ac89db78874b1e8a68c53434",
+      "stride": 1,
+      "segments": [
+        [
+          0,
+          524288
+        ]
+      ]
+    },
+    {
+      "region": "tiles2",
+      "name": "mbm-01.d17",
+      "crc32": "6d4b8fa0",
+      "sha1": "56e2b9adb4d010ba2592eccba654a24141441141",
+      "stride": 1,
+      "segments": [
+        [
+          524288,
+          524288
+        ]
+      ]
+    },
+    {
+      "region": "tiles3",
+      "name": "mbm-02.b23",
+      "crc32": "e723019f",
+      "sha1": "15361d3e6db5707a7f0ead4254463c50163c864c",
+      "stride": 1,
+      "segments": [
+        [
+          0,
+          262144
+        ],
+        [
+          2097152,
+          262144
+        ],
+        [
+          4194304,
+          262144
+        ],
+        [
+          6291456,
+          262144
+        ],
+        [
+          262144,
+          262144
+        ],
+        [
+          2359296,
+          262144
+        ],
+        [
+          4456448,
+          262144
+        ],
+        [
+          6553600,
+          262144
+        ]
+      ]
+    },
+    {
+      "region": "tiles3",
+      "name": "mbm-03.b26",
+      "crc32": "e0d09894",
+      "sha1": "be2faa81cf92b6fadfb2ec4ca2173157b05071ec",
+      "stride": 1,
+      "segments": [
+        [
+          524288,
+          262144
+        ],
+        [
+          2621440,
+          262144
+        ],
+        [
+          4718592,
+          262144
+        ],
+        [
+          6815744,
+          262144
+        ],
+        [
+          786432,
+          262144
+        ],
+        [
+          2883584,
+          262144
+        ],
+        [
+          4980736,
+          262144
+        ],
+        [
+          7077888,
+          262144
+        ]
+      ]
+    },
+    {
+      "region": "tiles3",
+      "name": "mbm-04.e23",
+      "crc32": "9e12466f",
+      "sha1": "51eaadfaf45d02d72b61052a606f97f36b3964fd",
+      "stride": 1,
+      "segments": [
+        [
+          1048576,
+          262144
+        ],
+        [
+          3145728,
+          262144
+        ],
+        [
+          5242880,
+          262144
+        ],
+        [
+          7340032,
+          262144
+        ],
+        [
+          1310720,
+          262144
+        ],
+        [
+          3407872,
+          262144
+        ],
+        [
+          5505024,
+          262144
+        ],
+        [
+          7602176,
+          262144
+        ]
+      ]
+    },
+    {
+      "region": "tiles3",
+      "name": "mbm-05.e26",
+      "crc32": "6ff02dc0",
+      "sha1": "5862e2189a09f963d5ec58ca4aa1c06210a3c7ef",
+      "stride": 1,
+      "segments": [
+        [
+          1572864,
+          262144
+        ],
+        [
+          3670016,
+          262144
+        ],
+        [
+          5767168,
+          262144
+        ],
+        [
+          7864320,
+          262144
+        ],
+        [
+          1835008,
+          262144
+        ],
+        [
+          3932160,
+          262144
+        ],
+        [
+          6029312,
+          262144
+        ],
+        [
+          8126464,
+          262144
+        ]
+      ]
+    },
+    {
+      "region": "c355spr",
+      "name": "mbm-14.a23",
+      "crc32": "5aaaf929",
+      "sha1": "5ee30db9b83db664d77e6b5e0988ce3366460df6",
+      "stride": 4,
+      "segments": [
+        [
+          0,
+          1048576
+        ]
+      ]
+    },
+    {
+      "region": "c355spr",
+      "name": "mbm-12.a21",
+      "crc32": "7d221d66",
+      "sha1": "25c9c20485e443969c0bf4d74c4211c3881dabcd",
+      "stride": 4,
+      "segments": [
+        [
+          1,
+          1048576
+        ]
+      ]
+    },
+    {
+      "region": "c355spr",
+      "name": "mbm-10.a19",
+      "crc32": "232e1c91",
+      "sha1": "868d4eb4873ecc210cbb3a266cae0b6ad8f11add",
+      "stride": 4,
+      "segments": [
+        [
+          2,
+          1048576
+        ]
+      ]
+    },
+    {
+      "region": "c355spr",
+      "name": "mbm-08.a14",
+      "crc32": "5358a43b",
+      "sha1": "778637fc63a0957338c7da3adb2555ffada177c4",
+      "stride": 4,
+      "segments": [
+        [
+          3,
+          1048576
+        ]
+      ]
+    },
+    {
+      "region": "c355spr",
+      "name": "mbm-15.a25",
+      "crc32": "789ce7b1",
+      "sha1": "3fb390ce0620ce7a63f7f46eac1ff0eb8ed76d26",
+      "stride": 4,
+      "segments": [
+        [
+          4194304,
+          1048576
+        ]
+      ]
+    },
+    {
+      "region": "c355spr",
+      "name": "mbm-13.a22",
+      "crc32": "678b9052",
+      "sha1": "ae8fc921813e53e9dbc3960e772c1c4de94c22a7",
+      "stride": 4,
+      "segments": [
+        [
+          4194305,
+          1048576
+        ]
+      ]
+    },
+    {
+      "region": "c355spr",
+      "name": "mbm-11.a20",
+      "crc32": "8a2a2a9f",
+      "sha1": "d11e0ea2785e35123bc56a8f18ce22f58432b599",
+      "stride": 4,
+      "segments": [
+        [
+          4194306,
+          1048576
+        ]
+      ]
+    },
+    {
+      "region": "c355spr",
+      "name": "mbm-09.a16",
+      "crc32": "2cce162f",
+      "sha1": "db5795465a36971861e8fb7436db0805717ad101",
+      "stride": 4,
+      "segments": [
+        [
+          4194307,
+          1048576
+        ]
+      ]
+    },
+    {
+      "region": "oki1",
+      "name": "mbm-07.n21",
+      "crc32": "414f3793",
+      "sha1": "ed5f63e57390d503193fd1e9f7294ae1da6d3539",
+      "stride": 1,
+      "segments": [
+        [
+          0,
+          524288
+        ]
+      ]
+    },
+    {
+      "region": "oki2",
+      "name": "mbm-06.n17",
+      "crc32": "f34d5999",
+      "sha1": "265b5f4e8598bcf9183bf9bd95db69b01536acb2",
+      "stride": 1,
+      "segments": [
+        [
+          0,
+          1048576
+        ]
+      ]
+    }
+  ]
+}

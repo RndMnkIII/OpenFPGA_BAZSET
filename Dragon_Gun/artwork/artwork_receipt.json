@@ -1,0 +1,18 @@
+{
+  "id": "dragngun",
+  "name": "Dragon Gun",
+  "kind": "Authentic archived arcade title logo",
+  "source_url": "https://images.launchbox-app.com/r2_04abf095-4948-44c7-b760-c2629ae03769.png",
+  "source_gallery": "https://gamesdb.launchbox-app.com/games/images/35995-dragon-gun",
+  "source_sha256": "d848dae8856e547fd8f3701511dc7d44db668629c3c5124a19422efc81f9f620",
+  "sha256": "3252d096f72d39163a0d2c97958c115184faa9e5bb11495a2ffe9f5d31042c67",
+  "colour_sha256": "9f4af8084f0e3b62b3cb07553dcaa04b9e7f877aabc1bb5588835219c5d29d72",
+  "core_directory": "Dragon_Gun",
+  "published_package": null,
+  "platform_image": "Platforms/_images/dragngun.bin",
+  "artwork_bin_sha256": "04e6da7a453bc4d76b74294cb605ecbd13dac76699994810b02e837a01d7be1c",
+  "packaging_source": "Dragon_Gun/metadata/Platforms/_images/dragngun.bin",
+  "revision": "2026-12-12 quality refresh",
+  "format": "521 x 165 grayscale, inverted 16-bit little-endian, rotated CCW; exact round-trip verified",
+  "status": "In development; no public installable ZIP. Artwork staged for future packaging."
+}

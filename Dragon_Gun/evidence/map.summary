@@ -1,0 +1,17 @@
+Analysis & Synthesis Status : Successful - Wed Dec 16 00:00:22 2026
+Quartus Prime Version : 17.0.2 Build 602 07/19/2017 SJ Lite Edition
+Revision Name : DragonGunPocket_P007_Q025_bankb48
+Top-level Entity Name : dg_pocket_apf_top_resource_p006
+Family : Cyclone V
+Logic utilization (in ALMs) : N/A
+Total registers : 15918
+Total pins : 224
+Total virtual pins : 0
+Total block memory bits : 2,448,146
+Total DSP Blocks : 43
+Total HSSI RX PCSs : 0
+Total HSSI PMA RX Deserializers : 0
+Total HSSI TX PCSs : 0
+Total HSSI PMA TX Serializers : 0
+Total PLLs : 3
+Total DLLs : 0

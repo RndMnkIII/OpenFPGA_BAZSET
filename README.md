@@ -4,13 +4,13 @@
 
 # OpenFPGA COLLECTION
 
-**[Explore the BAZSET arcade](https://bazset.github.io/OpenFPGA_BAZSET/)** &nbsp;·&nbsp; [Browse 36 releases](#-browse-the-arcade) &nbsp;·&nbsp; [Development lab](#-development-lab) &nbsp;·&nbsp; [First install](#-getting-started)
+**[Explore the BAZSET arcade](https://bazset.github.io/OpenFPGA_BAZSET/)** &nbsp;·&nbsp; [Browse 37 releases](#-browse-the-arcade) &nbsp;·&nbsp; [Development lab](#-development-lab) &nbsp;·&nbsp; [First install](#-getting-started)
 
 **[Download BAZSET Pocket Manager for Windows](https://bazset.github.io/OpenFPGA_BAZSET/pocket-manager/)** — manage BAZSET cores and convert your own local game archives.
 
 Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee for the game's story, controls and setup guide, or [search the full collection](https://bazset.github.io/OpenFPGA_BAZSET/).
 
-![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge) ![Projects](https://img.shields.io/badge/PROJECTS-42-eab308?style=for-the-badge) ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
+![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge) ![Projects](https://img.shields.io/badge/PROJECTS-43-eab308?style=for-the-badge) ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
 
 [![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK) [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
 
@@ -34,7 +34,7 @@ Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee f
 
 [Compatibility dashboard](docs/COMPATIBILITY.md) · [What's new](docs/WHATS_NEW.md) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
-**37 public releases · 5 development / experimental projects · 42 total**
+**39 public releases · 4 development / experimental projects · 43 total**
 
 **286 selectable ROM sets across released packages** (including regional variants; individual hardware qualification is listed on each game page).
 
@@ -147,6 +147,17 @@ Dig underground, collect gems and outsmart falling rocks. BAZSET’s MiSTer core
 </tr>
 <tr>
 <td align="center" valign="top" width="50%">
+<a href="Dragon_Gun/"><img src="docs/assets/readme/dragngun.jpg" alt="Dragon Gun arcade marquee" width="480"></a><br>
+<h3><a href="Dragon_Gun/">Dragon Gun</a></h3>
+<strong>Data East · 1992</strong><br>
+<em>Arcade shooter | Horizontal</em><br>
+<strong>Released | 1.0.0 (Q205)</strong><br><br>
+Enter a magical world in Data East’s fantasy gun game. Owner-tested Pocket release; internal timing closed.<br><br>
+<img src="https://img.shields.io/badge/STATUS-RELEASED-238636?style=flat-square" alt="Released"><br>
+<sub>1.0.0 | Owner-tested | Timing closed</sub><br><br>
+<a href="Dragon_Gun/Dragon_Gun_Pocket.zip">Download ZIP</a> | <a href="Dragon_Gun/">Game guide</a> · <a href="Dragon_Gun/#pocket-setup">Availability</a> · <a href="Dragon_Gun/#play-controls">Control notes</a> · <a href="docs/assets/references/dragon_gun/dragon-gun-original-north-american-promotional-f-d6d88b78.webp">Artwork</a>
+</td>
+<td align="center" valign="top" width="50%">
 <a href="Dyger/"><img src="docs/assets/readme/dyger.jpg" alt="Dyger arcade marquee" width="480"></a><br>
 <h3><a href="Dyger/">Dyger</a></h3>
 <strong>Philko · 1989</strong><br>
@@ -157,6 +168,8 @@ Vertical scrolling shooter, tested on Pocket with the correct ROT270 orientation
 <sub>Build: 1.0.0 · Owner-tested; substituted PROMs</sub><br><br>
 <a href="Dyger/">Game guide</a> · <a href="Dyger/#pocket-setup">Setup</a> · <a href="Dyger/#hardware-and-controls">Controls</a> · <a href="docs/assets/readme/dyger.jpg">Artwork</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="Galaxian_Hardware/"><img src="docs/assets/readme/galaxian-hardware-marquee.webp" alt="Galaxian Hardware marquee" width="480"></a><br>
 <h3><a href="Galaxian_Hardware/">Galaxian Hardware</a></h3>
@@ -168,8 +181,6 @@ Vertical scrolling shooter, tested on Pocket with the correct ROT270 orientation
 <sub>Build: 1.0.1 (P117, branding only) · Owner-tested; 23/23 exact-ROM simulated startup; Dock not separately verified</sub><br><br>
 <a href="Galaxian_Hardware/">Game guide</a> · <a href="Galaxian_Hardware/#pocket-setup">Setup</a> · <a href="Galaxian_Hardware/#play-controls">Controls</a> · <a href="docs/assets/readme/galaxian-hardware-marquee.webp">Artwork</a><br><a href="Galaxian_Hardware/#games">All 23 game sets</a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
 <a href="Gorf/"><img src="docs/assets/readme/gorf.jpg" alt="Gorf arcade marquee" width="480"></a><br>
 <h3><a href="Gorf/">Gorf</a></h3>
@@ -181,6 +192,8 @@ Defend Earth across five space battles. Owner-tested on Pocket with synthesized 
 <sub>Build: 1.1.0 (B02) · Owner-tested with speech; multiplayer not independently verified</sub><br><br>
 <a href="Gorf/">Game guide</a> · <a href="Gorf/#pocket-setup">Setup</a> · <a href="Gorf/#play-controls">Controls</a> · <a href="docs/assets/references/gorf/gorf-original-north-american-promotional-flyer-de6196c9.webp">Artwork</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="Great_1000_Miles_Rally_2/"><img src="docs/assets/readme/gtmr2.jpg" alt="Great 1000 Miles Rally 2 arcade marquee" width="480"></a><br>
 <h3><a href="Great_1000_Miles_Rally_2/">Great 1000 Miles Rally 2</a></h3>
@@ -192,8 +205,6 @@ Race classic sports cars along winding, timed courses in Kaneko's 1995 overhead 
 <sub>Build: 1.0.1 (B01/P001) · Owner-tested; Dock/multiplayer not independently verified</sub><br><br>
 <a href="Great_1000_Miles_Rally_2/">Game guide</a> · <a href="Great_1000_Miles_Rally_2/#pocket-setup">Setup</a> · <a href="Great_1000_Miles_Rally_2/#play-controls">Controls</a> · <a href="docs/assets/references/great_1000_miles_rally_2/great-1000-miles-rally-2-original-arcade-flyer-8feaf691.webp">Artwork</a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
 <a href="Irem_M62/"><img src="docs/assets/arcade/iremm62-kungfu.png" alt="Irem M62 — Kung-Fu Master fighting scene" width="480"></a><br>
 <h3><a href="Irem_M62/">Irem M62</a></h3>
@@ -205,6 +216,8 @@ Eleven arcade classics plus four curated regional variants, including Kung-Fu Ma
 <sub>Build: 1.0.2 (P014) · Owner-tested; multiplayer and Dock not independently verified</sub><br><br>
 <a href="Irem_M62/">Game guide</a> · <a href="Irem_M62/#pocket-setup">Setup</a> · <a href="Irem_M62/#play-controls">Controls</a> · <a href="docs/assets/arcade/iremm62-kungfu.png">Artwork</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="Krull/"><img src="docs/assets/readme/krull.jpg" alt="Krull original arcade marquee" width="480"></a><br>
 <h3><a href="Krull/">Krull</a></h3>
@@ -216,8 +229,6 @@ Enter Gottlieb's fantasy arcade adventure with four-direction combat. Hardware t
 <sub>Build: 1.0.0 (P020) · Owner-tested; Dock and multiplayer not independently verified</sub><br><br>
 <a href="Krull/">Game guide</a> · <a href="Krull/#pocket-setup">Setup</a> · <a href="Krull/#play-controls">Controls</a> · <a href="https://flyers.arcade-museum.com/videogames/show/4452">Artwork</a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
 <a href="Kyugo_Arcade_Collection/"><img src="docs/assets/arcade/kyugo/marquee-color.png" alt="Kyugo Arcade Collection marquee" width="480"></a><br>
 <h3><a href="Kyugo_Arcade_Collection/">Kyugo Arcade Collection</a></h3>
@@ -228,6 +239,19 @@ Six original arcade titles in one owner-tested Pocket Arcade Multi core, featuri
 <img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Kyugo_Arcade_Collection/Kyugo_Arcade_Collection_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-238636?style=flat-square" alt="Download Kyugo Arcade Collection 1.0.0"></a><br>
 <sub>1.0.0 (P001) · Owner-tested</sub><br><br>
 <a href="Kyugo_Arcade_Collection/">Game guide</a> · <a href="Kyugo_Arcade_Collection/#pocket-setup">Setup</a> · <a href="Kyugo_Arcade_Collection/#play-controls">Controls</a> · <a href="Kyugo_Arcade_Collection/mra/README.md">MRAs</a> · <a href="docs/assets/arcade/kyugo/marquee-color.png">Artwork</a>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%">
+<a href="Locked_n_Loaded/"><img src="docs/assets/readme/lockednloaded.png" alt="Locked 'n Loaded approved cropped marquee" width="480"></a><br>
+<h3><a href="Locked_n_Loaded/">Locked 'n Loaded</a></h3>
+<strong>Data East • 1994</strong><br>
+<em>Arcade shooter • Horizontal</em><br>
+<strong>Released | 1.0.0 (L002)</strong><br><br>
+Two-player arcade shooting challenges on Dragon Gun-related hardware. Owner accepted L002 for release; four internal timing corners pass.<br><br>
+<img src="https://img.shields.io/badge/STATUS-RELEASED-238636?style=flat-square" alt="Released"><br>
+<sub>1.0.0 · L002 · Internal timing closed</sub><br><br>
+<a href="Locked_n_Loaded/Locked_n_Loaded_Pocket.zip">Download ZIP</a> | <a href="Locked_n_Loaded/BAZSET_Locked_n_Loaded_ROM_Builder.exe">ROM Builder</a> | <a href="Locked_n_Loaded/">Game guide</a> • <a href="Locked_n_Loaded/#pocket-setup">Installation</a> • <a href="Locked_n_Loaded/#play-controls">Control notes</a> • <a href="Locked_n_Loaded/#arcade-gallery">Artwork references</a>
 </td>
 <td align="center" valign="top" width="50%">
 <a href="Meikyu_Jima/"><img src="docs/assets/arcade/meikyu_jima/marquee-color.webp" alt="Meikyū Jima adapted Japanese-title marquee" width="480"></a><br>
@@ -524,17 +548,6 @@ Take the wheel of an undercover police car, race against the clock and stop flee
 </tr>
 <tr>
 <td align="center" valign="top" width="50%">
-<a href="Dragon_Gun/"><img src="docs/assets/readme/dragngun.jpg" alt="Dragon Gun arcade marquee" width="480"></a><br>
-<h3><a href="Dragon_Gun/">Dragon Gun</a></h3>
-<strong>Data East · 1992</strong><br>
-<em>Arcade shooter · Orientation not verified</em><br>
-<strong>Development project</strong><br><br>
-Enter a magical world in Data East’s fantasy gun game. In development; no public installable release.<br><br>
-<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-b7791f?style=flat-square" alt="In development"><br>
-<sub>No release · Not verified on Pocket</sub><br><br>
-<a href="Dragon_Gun/">Game guide</a> · <a href="Dragon_Gun/#pocket-setup">Availability</a> · <a href="Dragon_Gun/#play-controls">Control notes</a> · <a href="docs/assets/references/dragon_gun/dragon-gun-original-north-american-promotional-f-d6d88b78.webp">Artwork</a>
-</td>
-<td align="center" valign="top" width="50%">
 <a href="Gals_Panic_II/"><img src="docs/assets/readme/galpani2.jpg" alt="Gals Panic II arcade marquee" width="480"></a><br>
 <h3><a href="Gals_Panic_II/">Gals Panic II</a></h3>
 <strong>Kaneko · 1993</strong><br>
@@ -545,8 +558,6 @@ In development; P029 experimental preview available. Completion percentage can b
 <sub>P029 (0.29.0-experimental) · Not fully qualified</sub><br><br>
 <a href="Gals_Panic_II/">Game guide</a> · <a href="Gals_Panic_II/#pocket-setup">Availability</a> · <a href="Gals_Panic_II/#play-controls">Control notes</a> · <a href="docs/assets/gals-panic-ii-flyer.webp">Artwork</a><br><a href="Gals_Panic_II/#preview-issues">Known issues</a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
 <a href="Space_Gun/"><img src="docs/assets/readme/spacegun.jpg" alt="Space Gun arcade marquee" width="480"></a><br>
 <h3><a href="Space_Gun/">Space Gun</a></h3>
@@ -558,7 +569,6 @@ Rescue hostages in an alien-infested spaceship. In development; no public instal
 <sub>No release · Not verified on Pocket</sub><br><br>
 <a href="Space_Gun/">Game guide</a> · <a href="Space_Gun/#pocket-setup">Availability</a> · <a href="Space_Gun/#play-controls">Control notes</a> · <a href="docs/assets/references/space_gun/space-gun-original-north-american-flyer-fecc27e0.webp">Artwork</a>
 </td>
-<td width="50%"></td>
 </tr>
 </table>
 

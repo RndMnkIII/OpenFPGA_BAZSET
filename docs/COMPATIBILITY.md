@@ -7,7 +7,7 @@
 
 [🎮 Arcade Collection](https://bazset.github.io/OpenFPGA_BAZSET/) · [GitHub catalogue](../README.md) · [ROM Builder guide](ROM_BUILDER_GUIDE.md) · [MRA coverage](MRA_COVERAGE.md) · [What's new](WHATS_NEW.md)
 
-**37 released · 5 development / experimental · 42 total**
+**39 released · 4 development / experimental · 43 total**
 
 </div>
 
@@ -37,6 +37,7 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 | [Chack'n Pop](../Chack_n_Pop/) | 🟢 Released | B01 | Horizontal | Multiplayer not independently verified on Pocket | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Chack_n_Pop/ChacknPop_Pocket.zip) |
 | [Diamond Run](../Diamond_Run/) | Released | 1.0.0 (P001) | Horizontal | Owner-tested; timing passed; Dock and alternate-player operation not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Diamond_Run/Diamond_Run_Pocket.zip) |
 | [Dooyong Arcade](../Dooyong_Arcade/) | Released | 1.0.0 (P004) | Horizontal and vertical | Owner-tested; formal timing failed (-10.791 ns); Dock/multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Dooyong_Arcade/Dooyong_Arcade_Pocket.zip) |
+| [Dragon Gun](../Dragon_Gun/) | Released | 1.0.0 (Q205) | Horizontal | Owner-tested; four internal timing corners pass. Detailed board/region checklist not independently recorded. | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Dragon_Gun/Dragon_Gun_Pocket.zip) |
 | [Dyger](../Dyger/) | Released | 1.0.0 | Vertical (ROT270) | Owner-tested; substituted PROMs | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Dyger/Dyger_Pocket.zip) |
 | [Galaxian Hardware](../Galaxian_Hardware/) | Released | 1.0.1 (P117, branding only) | Vertical | Owner-tested; 23/23 exact-ROM simulated startup; Dock not separately verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Galaxian_Hardware/Galaxian_Hardware_Pocket.zip) |
 | [Gorf](../Gorf/) | Released | 1.1.0 (B02) | Vertical | Owner-tested with speech; multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gorf/Gorf_Pocket.zip) |
@@ -44,6 +45,7 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 | [Irem M62](../Irem_M62/) | Released | 1.0.2 (P014) | Horizontal and vertical | Owner-tested; multiplayer and Dock not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Irem_M62/IremM62_Pocket.zip) |
 | [Krull](../Krull/) | Released | 1.0.0 (P020) | Vertical | Owner-tested; Dock and multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Krull/Krull_Pocket.zip) |
 | [Kyugo Arcade Collection](../Kyugo_Arcade_Collection/) | Released | 1.0.0 (P001) | Mixed | Owner-tested P001; 76/76 timing checks passed, minimum slack +0.118 ns; Dock and multiplayer not independently verified. | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Kyugo_Arcade_Collection/Kyugo_Arcade_Collection_Pocket.zip) |
+| [Locked 'n Loaded](../Locked_n_Loaded/) | Released | 1.0.0 (L002) | Horizontal | Owner accepted L002 for release; four internal timing corners pass. Detailed two-player, Dock and external-interface checks not independently logged. | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Locked_n_Loaded/Locked_n_Loaded_Pocket.zip) |
 | [Meikyū Jima](../Meikyu_Jima/) | Released | 1.0.0 (B01/P004) | Horizontal | Owner-tested P004; timing passed; Dock/alternate-player operation not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Meikyu_Jima/MeikyuJima_Pocket.zip) |
 | [Mr. Do!](../Mr_Do/) | Released | 1.0.0 (P014) | Vertical | Owner-tested; formal timing closure outstanding; Dock/multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mr_Do/MrDo_Pocket.zip) |
 | [Mug Smashers](../Mug_Smashers/) | 🟢 Released | 1.0.0 (P012) | Horizontal | Owner-tested; multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mug_Smashers/MugSmashers_Pocket.zip) |
@@ -74,7 +76,6 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 | --- | --- | --- | --- | --- | --- |
 | [Capcom CPS III](../CPS3/) | 🟠 Experimental | P066 historical preview | Horizontal | Title-specific; unverified | [Historical ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/CPS3/CPS3_Pocket.zip) |
 | [Chase H.Q.](../Chase_HQ/) | In development | No release | Horizontal | Boot and hardware not qualified | None |
-| [Dragon Gun](../Dragon_Gun/) | 🟠 In development | No release | Not verified | Not verified on Pocket | None |
 | [Gals Panic II](../Gals_Panic_II/) | 🟠 In development — P029 experimental preview; known percentage/background issues; timing not closed | P029 (0.29.0-experimental) | Vertical | Not fully qualified | [Experimental ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip) |
 | [Space Gun](../Space_Gun/) | 🟠 In development | No release | Not verified | Not verified on Pocket | None |
 
@@ -99,6 +100,7 @@ All public packages omit game ROMs. Use the included builder where provided and 
 | [Chack'n Pop](../Chack_n_Pop/) | `chaknpop.zip` | [Guide](../Chack_n_Pop/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
 | [Diamond Run](../Diamond_Run/) | `diamrun.zip` | [Guide](../Diamond_Run/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Dooyong Arcade](../Dooyong_Arcade/) | 25 MAME 0.289 variants, see game guide | [Guide](../Dooyong_Arcade/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
+| [Dragon Gun](../Dragon_Gun/) | US/Japan authenticated DGR2 | [Guide](../Dragon_Gun/ROM_BUILDER_GUIDE.md) | Windows GUI; builder-only MRA (custom preprocessing required) |
 | [Dyger](../Dyger/) | dyger.zip, turtship.zip | [Guide](../Dyger/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Galaxian Hardware](../Galaxian_Hardware/) | 23 selectable sets (21 named titles); [exact set list](../Galaxian_Hardware/#games) | [Controls](../Galaxian_Hardware/#play-controls) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Gorf](../Gorf/) | `gorf.zip` (World, 8 chips) and `votrsc01.zip` (sc01.bin) | [Guide](../Gorf/README.md) | Included Windows GUI; Python fallback; [setup](ROM_BUILDER_GUIDE.md) |
@@ -106,6 +108,7 @@ All public packages omit game ROMs. Use the included builder where provided and 
 | [Irem M62](../Irem_M62/) |ldrun.zip, ldrun2.zip, ldrun3.zip, ldrun4.zip, kungfum.zip, horizon.zip, battroad.zip, kidniki.zip, spelunkr.zip, spelunk2.zip, youjyudn.zip, spartanx.zip, spelunkrj.zip, ldrun3jc.zip, yanchamr.zip | [Guide](../Irem_M62/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Krull](../Krull/) | krull.zip | [Guide](../Krull/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Kyugo Arcade Collection](../Kyugo_Arcade_Collection/) | airwolf.zip, flashgal.zip, gyrodine.zip, legend.zip, repulse.zip, srdmissn.zip | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Kyugo_Arcade_Collection/BAZSET_Kyugo_ROM_Builder.exe) · [MRAs](../Kyugo_Arcade_Collection/mra/README.md) | Assets/kyugo/common/ |
+| [Locked 'n Loaded](../Locked_n_Loaded/) | `lockloadu.zip` (US; merged parent `lockload.zip` where required) | [Guide](../Locked_n_Loaded/ROM_BUILDER_GUIDE.md) | Windows GUI; LNL1 builder required (MRA raw reference only) |
 | [Meikyū Jima](../Meikyu_Jima/) | kikcubic.zip (Japan) | [Guide](../Meikyu_Jima/#play-controls) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Mr. Do!](../Mr_Do/) | mrdo.zip | [Guide](../Mr_Do/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Mug Smashers](../Mug_Smashers/) | `mugsmash.zip` | [Guide](../Mug_Smashers/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
@@ -136,7 +139,6 @@ All public packages omit game ROMs. Use the included builder where provided and 
 | --- | --- | --- | --- |
 | [Capcom CPS III](../CPS3/) | `Package-specific` | [Guide](../CPS3/README.md) | Historical package-specific builder |
 | [Chase H.Q.](../Chase_HQ/) | `chasehq.zip` (World; planned) | [Development page](../Chase_HQ/README.md) | Not released |
-| [Dragon Gun](../Dragon_Gun/) | Not finalized | [Development page](../Dragon_Gun/README.md) | Not released |
 | [Gals Panic II](../Gals_Panic_II/) | Parent / regional MAME archives | [Guide](../Gals_Panic_II/) | Included; manual copy to Assets/gp2_bazset/common/ |
 | [Space Gun](../Space_Gun/) | Not finalized | [Development page](../Space_Gun/README.md) | Not released |
 

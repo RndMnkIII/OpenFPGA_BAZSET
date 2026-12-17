@@ -1,0 +1,20 @@
+Fitter Status : Successful - Wed Dec 16 00:20:03 2026
+Quartus Prime Version : 17.0.2 Build 602 07/19/2017 SJ Lite Edition
+Revision Name : DragonGunPocket_P007_Q025_bankb48
+Top-level Entity Name : dg_pocket_apf_top_resource_p006
+Family : Cyclone V
+Device : 5CEBA4F23C8
+Timing Models : Final
+Logic utilization (in ALMs) : 15,840 / 18,480 ( 86 % )
+Total registers : 16812
+Total pins : 224 / 224 ( 100 % )
+Total virtual pins : 0
+Total block memory bits : 2,448,146 / 3,153,920 ( 78 % )
+Total RAM Blocks : 302 / 308 ( 98 % )
+Total DSP Blocks : 43 / 66 ( 65 % )
+Total HSSI RX PCSs : 0
+Total HSSI PMA RX Deserializers : 0
+Total HSSI TX PCSs : 0
+Total HSSI PMA TX Serializers : 0
+Total PLLs : 3 / 4 ( 75 % )
+Total DLLs : 0 / 4 ( 0 % )

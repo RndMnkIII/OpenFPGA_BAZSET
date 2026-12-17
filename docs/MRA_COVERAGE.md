@@ -24,6 +24,7 @@ The existing BAZSET GUI ROM Builder remains available. These are offline Pocket 
 | [Great 1000 Miles Rally 2](../Great_1000_Miles_Rally_2/mra/README.md) | 2 | All emitted recipes passed real ROM output checks |
 | [Irem M62](../Irem_M62/mra/README.md) | 15 | All emitted recipes passed real ROM output checks |
 | [Krull](../Krull/mra/README.md) | 1 | All emitted recipes passed real ROM output checks |
+| [Locked 'n Loaded](../Locked_n_Loaded/mra/README.md) | 0 direct-launch; 1 builder-input reference | LNL1 requires preprocessing; exact native builder output verified; raw MRA interleave independently checked, no direct-launch conversion verified |
 | [Meikyū Jima](../Meikyu_Jima/mra/README.md) | 0 | Builder required — Custom JTFRAME graphics address permutation |
 | [Mr. Do!](../Mr_Do/mra/README.md) | 1 | All emitted recipes passed real ROM output checks |
 | [Mug Smashers](../Mug_Smashers/mra/README.md) | 1 | All emitted recipes passed real ROM output checks |
@@ -52,7 +53,7 @@ The existing BAZSET GUI ROM Builder remains available. These are offline Pocket 
 |---|---:|---|
 | [Capcom CPS III](../CPS3/mra/README.md) | 5 | Historical P066 preview only; all five pass ROM parity, not later private formats |
 | [Chase H.Q.](../Chase_HQ/mra/README.md) | 0 | Development only |
-| [Dragon Gun](../Dragon_Gun/mra/README.md) | 0 | Development only |
+| [Dragon Gun](../Dragon_Gun/mra/README.md) | 0 direct-launch; 1 builder-input | DGR2 requires preprocessing; exact US/Japan builder output parity verified |
 | [Gals Panic II](../Gals_Panic_II/mra/README.md) | 0 | Experimental P029 package/ROM-builder contract reconciliation pending |
 | [Seta 68K Arcade Collection](../Seta_68K/mra/README.md) | 27 reference recipes | ST69 prepacked ROM format; use the included builder or Pocket Manager rather than raw MRA output. |
 | [Space Gun](../Space_Gun/mra/README.md) | 0 | Development only |

@@ -1,0 +1,168 @@
+{
+  "status": "PASS_EXACT_L002_PUBLIC_ROM_FREE_PACKAGE",
+  "candidate": "L002",
+  "version": "1.0.0",
+  "public_package": "Locked_n_Loaded/Locked_n_Loaded_Pocket.zip",
+  "zip_sha256": "76544b637d3a9d5b10e4e3c6e86293e03c5649c5e229b32b073e32e2d799c982",
+  "zip_size": 11953788,
+  "zip_crc_pass": true,
+  "member_whitelist_pass": true,
+  "visible_title": "Locked n Loaded",
+  "bitstream_sha256": "1c2dc70b34959396c1a28ea428912c165678386fce44f0413884acc270904859",
+  "bitstream_matches_verified_L002": true,
+  "all_seven_apf_json_parse": true,
+  "data_slot_matches_tested_contract_except_label": true,
+  "canonical_icon_sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+  "platform_art_sha256": "e0e8aa988c9c4814e24286e75aeb435a16511e140d3d356c189f3e4e25efc69b",
+  "approved_png_sha256": "4791b56a731c86a9f24a0e33dd860f89d1ba3ccf8c989ee749723fda9ca40140",
+  "platform_art_roundtrip_pixels_exact": 85965,
+  "gui_builder_sha256": "9f9e9f0337a8ba1313586612a1bd132cd3d89229e8905ebd142cb9427e81f58a",
+  "gui_builder_standalone_identical": true,
+  "gui_builder_local_output_parity": true,
+  "mra_package_exact": true,
+  "mra_direct_pocket_supported": false,
+  "mra_raw_reference_only": true,
+  "internal_timing_pass": true,
+  "setup_slack_ns": 0.209,
+  "hold_slack_ns": 0.036,
+  "internal_failing_endpoints": 0,
+  "independent_board_signoff": false,
+  "game_rom_members": 0,
+  "no_public_game_rom_data": true,
+  "official_library_toolkit_commit": "8bf341d6c1167fcd4f9f34c2045bb30eee567d38",
+  "official_library_validator_version": "0.7.0",
+  "official_library_action_exit_code": 0,
+  "official_library_validator_log_sha256": "977a99584bb7878e61acc7ac789a8e1dc03a5a0be8b3a93d13d5c689736f3cd6",
+  "files": [
+    {
+      "path": "Assets/lockloadu/bazset.LockedNLoaded/README.txt",
+      "size": 176,
+      "sha256": "aa1a8d121238a193ea20a74bcf6fdc4453dfe08de66ab0f08452a65692fccc8d"
+    },
+    {
+      "path": "BAZSET_Locked_n_Loaded_ROM_Builder.exe",
+      "size": 11198289,
+      "sha256": "9f9e9f0337a8ba1313586612a1bd132cd3d89229e8905ebd142cb9427e81f58a"
+    },
+    {
+      "path": "Cores/bazset.LockedNLoaded/audio.json",
+      "size": 51,
+      "sha256": "5d3d74f35364df9be2096196a8e9ebf89c9d7685adffc0f33e48812dc17e2cf1"
+    },
+    {
+      "path": "Cores/bazset.LockedNLoaded/bitstream.rbf_r",
+      "size": 2138216,
+      "sha256": "1c2dc70b34959396c1a28ea428912c165678386fce44f0413884acc270904859"
+    },
+    {
+      "path": "Cores/bazset.LockedNLoaded/core.json",
+      "size": 796,
+      "sha256": "d1c3631724bb3b8da4cbd628874f3442bf7e7e2eb5bb7f20aaf0a77866542645"
+    },
+    {
+      "path": "Cores/bazset.LockedNLoaded/data.json",
+      "size": 374,
+      "sha256": "9f1bf52a4954b26995c5322616c90366b05d52c4f012ea6d1498dc6fca628adc"
+    },
+    {
+      "path": "Cores/bazset.LockedNLoaded/icon.bin",
+      "size": 2592,
+      "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873"
+    },
+    {
+      "path": "Cores/bazset.LockedNLoaded/info.txt",
+      "size": 183,
+      "sha256": "6cc7677ebbb93defa01ed0a8ea5addedf8f4469bbb470a44054033594a788a41"
+    },
+    {
+      "path": "Cores/bazset.LockedNLoaded/input.json",
+      "size": 1606,
+      "sha256": "63bf3367d0ea8b53203a87a5fe0798693f0aaca9cf3d1c5e57b51ded8b658307"
+    },
+    {
+      "path": "Cores/bazset.LockedNLoaded/interact.json",
+      "size": 1914,
+      "sha256": "b02853723f32e3825a04d2436385d87ebfd4bdc0fe521c89f5a12cce42139740"
+    },
+    {
+      "path": "Cores/bazset.LockedNLoaded/variants.json",
+      "size": 73,
+      "sha256": "2c69bdff29586e2e6e32a9dfc1efb7b77b18ba367187713de5c655b843b716ea"
+    },
+    {
+      "path": "Cores/bazset.LockedNLoaded/video.json",
+      "size": 394,
+      "sha256": "f1a2e1273c65cc0db20ccc75de89cfc1dee6b219a9c2b513918f62a6d9f85a7a"
+    },
+    {
+      "path": "Licenses/BSD-3-Clause.txt",
+      "size": 1474,
+      "sha256": "c22648d410b78863096f777e0d31f3e6343c01645fc83b23ed5259b15928876d"
+    },
+    {
+      "path": "Licenses/BoogieWings-AUTHORS.md",
+      "size": 2907,
+      "sha256": "0adac2da43026f4bb131a9f45fbfb9a5c9d73f6f4ec8ca91d9626ddb4bef3291"
+    },
+    {
+      "path": "Licenses/BoogieWings-original-LICENSE.txt",
+      "size": 18431,
+      "sha256": "189b1af95d661151e054cea10c91b3d754e4de4d3fecfb074c1fb29476f7167b"
+    },
+    {
+      "path": "Licenses/GPL-3.0.txt",
+      "size": 35815,
+      "sha256": "53927bd0b739d38c87a0a82236fd9b070c2dfff11c0c119be50372005d5047ad"
+    },
+    {
+      "path": "Licenses/LGPL-2.1-or-later.txt",
+      "size": 26180,
+      "sha256": "225bee8264024a4cb9c984b48c6cc2793b55ff383741e9e98ed05dc214533f3e"
+    },
+    {
+      "path": "Licenses/MAME-reference-attribution.txt",
+      "size": 367,
+      "sha256": "f5c368e5eeb712105d5812244a49b744a2621c6e2b782fe4549a3ce7c48e844a"
+    },
+    {
+      "path": "Licenses/NightSlashers-README.md",
+      "size": 7794,
+      "sha256": "86eac1d73ed7cd448f8bf8e1c6a723a06e37c6b202a27d894a7e8acc3597db9d"
+    },
+    {
+      "path": "Platforms/_images/lockloadu.bin",
+      "size": 171930,
+      "sha256": "e0e8aa988c9c4814e24286e75aeb435a16511e140d3d356c189f3e4e25efc69b"
+    },
+    {
+      "path": "Platforms/lockloadu.json",
+      "size": 131,
+      "sha256": "aebb0d36baf32f7156abfc8df6dfcb014ad5234ac0d578d832ca58dbfe81e6b1"
+    },
+    {
+      "path": "START_HERE.txt",
+      "size": 1252,
+      "sha256": "fdcef0f4e372261e69814b897fb81c4ce3c9d2b0bdd4cdadce96dbba1138ef12"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "size": 2028,
+      "sha256": "a64b350b17b425b893aecd3239db63bb92c6bc36664026c111c25240b95e259c"
+    },
+    {
+      "path": "mra/Locked n Loaded (builder input only).mra",
+      "size": 4797,
+      "sha256": "ef7ba241ad9bbb0fd39560e75a801aa91c6791f51031ebe81f15094b89b4c4e5"
+    },
+    {
+      "path": "mra/RAW_REFERENCE_RECEIPT.json",
+      "size": 1946,
+      "sha256": "263b7e9d89ba2e44a5445f3208b10098518f49379167a3bdac1ff900f7cba4b5"
+    },
+    {
+      "path": "mra/README.md",
+      "size": 2413,
+      "sha256": "01ef302d188d0ff2f4674b8246a9917c8e38526115a5245ab6f87eef70c3b78f"
+    }
+  ]
+}

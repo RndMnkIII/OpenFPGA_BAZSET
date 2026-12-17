@@ -619,3 +619,8 @@ footer .footer-social-arrow{font-size:12px;justify-self:end;text-align:center;op
  .dossier .detail-actions .button { flex-basis:100%; }
  .dossier .release-facts { grid-template-columns:minmax(0,1fr); }
 }
+
+/* BAZSET per-core bug report actions */
+.game-card .card-actions > .report-bug { order:1;grid-column:1/-1;min-height:36px;color:#e6d9fa; }
+.game-card .card-actions > .report-bug:hover,
+.dossier .detail-actions .report-bug:hover { border-color:var(--cyan);color:var(--paper); }

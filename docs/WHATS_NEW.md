@@ -1,3 +1,11 @@
+## December 16, 2026 - Locked 'n Loaded 1.0.0
+
+- [Locked 'n Loaded](../Locked_n_Loaded/) released using the exact owner-accepted L002 bitstream. All four internal timing corners pass, active-player reticles, optional white shot flash and normal coin controls. ROM-free Pocket ZIP, verified Windows builder, grayscale marquee and builder-input MRA. Detailed external hardware and Dock qualification not independently logged. [Arcade website](https://bazset.github.io/OpenFPGA_BAZSET/#locked_n_loaded).
+
+## December 16, 2026 - Dragon Gun 1.0.0
+
+- [Dragon Gun](../Dragon_Gun/) - exact owner-tested Q205 build, four-corner internal timing pass, Windows builder, greyscale Pocket marquee and builder-input MRA. No ROMs included.
+
 <div align="center">
 
 ## December 15, 2026 - Seta 68K Arcade Collection 1.0.0

@@ -1,0 +1,37 @@
+{
+  "added": [
+    [
+      [
+        "TIMESCALEMOD",
+        "rtl\\deco32_video_scan_short_drain.sv",
+        "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)"
+      ],
+      1
+    ],
+    [
+      [
+        "WIDTHTRUNC",
+        "rtl/pocket\\dg_pocket_native_video.sv",
+        "Operator ASSIGNDLY expects 9 bits on the Assign RHS, but Assign RHS's SHIFTR generates 11 bits."
+      ],
+      2
+    ],
+    [
+      [
+        "WIDTHEXPAND",
+        "rtl/pocket\\dg_pocket_native_video.sv",
+        "Operator ADD expects 12 bits on the LHS, but LHS's CONST '9'h8' generates 9 bits."
+      ],
+      2
+    ],
+    [
+      [
+        "WIDTHTRUNC",
+        "rtl/pocket\\dg_pocket_native_video.sv",
+        "Operator ASSIGNDLY expects 9 bits on the Assign RHS, but Assign RHS's ADD generates 12 bits."
+      ],
+      2
+    ]
+  ],
+  "removed": []
+}

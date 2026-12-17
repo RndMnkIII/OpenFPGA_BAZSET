@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": "70fa18ac92f50af07ca67bc957bc395d6d38b244",
+  "revision": "91f7377d37ddbc0495f72064da0114bf92d7d284",
   "cores": [
     {
       "id": "asuka_and_asuka",
@@ -1584,6 +1584,121 @@
       "first_release_at": "2026-12-13T02:00:52+00:00"
     },
     {
+      "id": "dragon_gun",
+      "title": "Dragon Gun",
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/5591232bd9714b35d305bd3f0969c9c7bd966955/Dragon_Gun/Dragon_Gun_Pocket.zip",
+      "package_sha256": "d7e84cf6df5e1a98149e089032b3e9611868b7f73a0b5e778417cc8427e2b21e",
+      "package_size": 11902056,
+      "core_ids": [
+        "bazset.DragonGun"
+      ],
+      "platform_ids": [
+        "dragngun"
+      ],
+      "files": [
+        {
+          "path": "Assets/dragngun/bazset.DragonGun/README.txt",
+          "sha256": "72edcaa5e8fc763b22538498023b5b2e438a1fb0a7ae03c896010eb15d155c53",
+          "size": 200
+        },
+        {
+          "path": "Cores/bazset.DragonGun/audio.json",
+          "sha256": "5d3d74f35364df9be2096196a8e9ebf89c9d7685adffc0f33e48812dc17e2cf1",
+          "size": 51
+        },
+        {
+          "path": "Cores/bazset.DragonGun/bitstream.rbf_r",
+          "sha256": "5e8cdf8f19df6fd79044f31409f8679daebcddfd0bf98f4ea6eba6db490af5c5",
+          "size": 2141796
+        },
+        {
+          "path": "Cores/bazset.DragonGun/core.json",
+          "sha256": "a0a9207489693abd6beb6565a9aa5f98c378a7d095e5b5cb2cb5a354470332ab",
+          "size": 753
+        },
+        {
+          "path": "Cores/bazset.DragonGun/data.json",
+          "sha256": "ffb262aff967f44759028ed5e31c4de207d9558f14daa1fb661bb70481bea4f0",
+          "size": 393
+        },
+        {
+          "path": "Cores/bazset.DragonGun/icon.bin",
+          "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+          "size": 2592
+        },
+        {
+          "path": "Cores/bazset.DragonGun/info.txt",
+          "sha256": "bdc3d17e7225e9621e713ca35a4e9c32bb3d296518f00a339beb8398fe5bf869",
+          "size": 126
+        },
+        {
+          "path": "Cores/bazset.DragonGun/input.json",
+          "sha256": "73590c1e51c2f6eeed6695ca0ba82758ae763b44696ead245235c4b572d3ccb2",
+          "size": 1620
+        },
+        {
+          "path": "Cores/bazset.DragonGun/interact.json",
+          "sha256": "1a5b3e4068e4786ded0ab29b6eb0874d2c73f7baf743cfac0a5406fb1ec6f3d8",
+          "size": 1559
+        },
+        {
+          "path": "Cores/bazset.DragonGun/variants.json",
+          "sha256": "2c69bdff29586e2e6e32a9dfc1efb7b77b18ba367187713de5c655b843b716ea",
+          "size": 73
+        },
+        {
+          "path": "Cores/bazset.DragonGun/video.json",
+          "sha256": "f1a2e1273c65cc0db20ccc75de89cfc1dee6b219a9c2b513918f62a6d9f85a7a",
+          "size": 394
+        },
+        {
+          "path": "Platforms/_images/dragngun.bin",
+          "sha256": "04e6da7a453bc4d76b74294cb605ecbd13dac76699994810b02e837a01d7be1c",
+          "size": 171930
+        },
+        {
+          "path": "Platforms/dragngun.json",
+          "sha256": "13db7894d66073514f251a14fc94b9084b0947bdaef2cf7a338bff5c3f0cec2d",
+          "size": 134
+        }
+      ],
+      "adapter": "adapters/by-sha256/b29af1b812cdc152381c4f91a72cbadabb75ff0e082916f03ecdf5d3f5aae059/dragon_gun.exe",
+      "adapter_sha256": "b29af1b812cdc152381c4f91a72cbadabb75ff0e082916f03ecdf5d3f5aae059",
+      "extras": [],
+      "mode": "common",
+      "games": [
+        {
+          "title": "Dragon Gun (US)",
+          "output": "Assets/dragngun/bazset.DragonGun/Dragon Gun (US).rom",
+          "canonical_output": "Assets/dragngun/bazset.DragonGun/Dragon Gun (US).rom",
+          "legacy_outputs": [],
+          "archives": [
+            "dragngun.zip"
+          ],
+          "sha256": "1061d476e5825a18afafdff02650a57154e1a467776325cdd86bd1d239e7fc89",
+          "size": 42795016
+        },
+        {
+          "title": "Dragon Gun (Japan)",
+          "output": "Assets/dragngun/bazset.DragonGun/Dragon Gun (Japan).rom",
+          "canonical_output": "Assets/dragngun/bazset.DragonGun/Dragon Gun (Japan).rom",
+          "legacy_outputs": [],
+          "archives": [
+            "dragngun.zip"
+          ],
+          "sha256": "cea25fc7385c2a1cd5ee0c6bcff0793afcb15685f9bb75e96bc053799c18dadd",
+          "size": 42795016
+        }
+      ],
+      "release_date": "2026-12-16",
+      "studio": "Data East | 1992",
+      "description": "Fantasy arcade gun shooter. Owner-tested Q205, internal timing closed. DGR2 input requires the local DVI lookup.",
+      "artwork_sha256": "9f4af8084f0e3b62b3cb07553dcaa04b9e7f877aabc1bb5588835219c5d29d72",
+      "artwork_size": 103997,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/9f4af8084f0e3b62b3cb07553dcaa04b9e7f877aabc1bb5588835219c5d29d72.jpg"
+    },
+    {
       "id": "dyger",
       "title": "Dyger",
       "version": "1.0.0",
@@ -3062,6 +3177,111 @@
       "artwork_sha256": "af772313beec27e8ff73f56639aed6f43e85b9ce98c76df8a1cd77ce04e1ea9d",
       "artwork_size": 30365,
       "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/af772313beec27e8ff73f56639aed6f43e85b9ce98c76df8a1cd77ce04e1ea9d.jpg"
+    },
+    {
+      "id": "locked_n_loaded",
+      "title": "Locked 'n Loaded",
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/91f7377d37ddbc0495f72064da0114bf92d7d284/Locked_n_Loaded/Locked_n_Loaded_Pocket.zip",
+      "package_sha256": "76544b637d3a9d5b10e4e3c6e86293e03c5649c5e229b32b073e32e2d799c982",
+      "package_size": 11953788,
+      "core_ids": [
+        "bazset.LockedNLoaded"
+      ],
+      "platform_ids": [
+        "lockloadu"
+      ],
+      "files": [
+        {
+          "path": "Assets/lockloadu/bazset.LockedNLoaded/README.txt",
+          "sha256": "aa1a8d121238a193ea20a74bcf6fdc4453dfe08de66ab0f08452a65692fccc8d",
+          "size": 176
+        },
+        {
+          "path": "Cores/bazset.LockedNLoaded/audio.json",
+          "sha256": "5d3d74f35364df9be2096196a8e9ebf89c9d7685adffc0f33e48812dc17e2cf1",
+          "size": 51
+        },
+        {
+          "path": "Cores/bazset.LockedNLoaded/bitstream.rbf_r",
+          "sha256": "1c2dc70b34959396c1a28ea428912c165678386fce44f0413884acc270904859",
+          "size": 2138216
+        },
+        {
+          "path": "Cores/bazset.LockedNLoaded/core.json",
+          "sha256": "d1c3631724bb3b8da4cbd628874f3442bf7e7e2eb5bb7f20aaf0a77866542645",
+          "size": 796
+        },
+        {
+          "path": "Cores/bazset.LockedNLoaded/data.json",
+          "sha256": "9f1bf52a4954b26995c5322616c90366b05d52c4f012ea6d1498dc6fca628adc",
+          "size": 374
+        },
+        {
+          "path": "Cores/bazset.LockedNLoaded/icon.bin",
+          "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+          "size": 2592
+        },
+        {
+          "path": "Cores/bazset.LockedNLoaded/info.txt",
+          "sha256": "6cc7677ebbb93defa01ed0a8ea5addedf8f4469bbb470a44054033594a788a41",
+          "size": 183
+        },
+        {
+          "path": "Cores/bazset.LockedNLoaded/input.json",
+          "sha256": "63bf3367d0ea8b53203a87a5fe0798693f0aaca9cf3d1c5e57b51ded8b658307",
+          "size": 1606
+        },
+        {
+          "path": "Cores/bazset.LockedNLoaded/interact.json",
+          "sha256": "b02853723f32e3825a04d2436385d87ebfd4bdc0fe521c89f5a12cce42139740",
+          "size": 1914
+        },
+        {
+          "path": "Cores/bazset.LockedNLoaded/variants.json",
+          "sha256": "2c69bdff29586e2e6e32a9dfc1efb7b77b18ba367187713de5c655b843b716ea",
+          "size": 73
+        },
+        {
+          "path": "Cores/bazset.LockedNLoaded/video.json",
+          "sha256": "f1a2e1273c65cc0db20ccc75de89cfc1dee6b219a9c2b513918f62a6d9f85a7a",
+          "size": 394
+        },
+        {
+          "path": "Platforms/_images/lockloadu.bin",
+          "sha256": "e0e8aa988c9c4814e24286e75aeb435a16511e140d3d356c189f3e4e25efc69b",
+          "size": 171930
+        },
+        {
+          "path": "Platforms/lockloadu.json",
+          "sha256": "aebb0d36baf32f7156abfc8df6dfcb014ad5234ac0d578d832ca58dbfe81e6b1",
+          "size": 131
+        }
+      ],
+      "adapter": "adapters/by-sha256/cbef852635da410642260e16f6f68815007ec7daa98dacdc47f10c48f52fd1c6/locked_n_loaded.exe",
+      "adapter_sha256": "cbef852635da410642260e16f6f68815007ec7daa98dacdc47f10c48f52fd1c6",
+      "extras": [],
+      "mode": "common",
+      "games": [
+        {
+          "title": "Locked 'n Loaded",
+          "output": "Assets/lockloadu/bazset.LockedNLoaded/LNL1_Locked_n_Loaded_US_Conversion.rom",
+          "canonical_output": "Assets/lockloadu/bazset.LockedNLoaded/LNL1_Locked_n_Loaded_US_Conversion.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "lockloadu.zip",
+            "lockload.zip"
+          ],
+          "sha256": "2ca58cf704b1e4f534cdceb37db957bc29c94c7f030124da9b06f807e1bbe1de",
+          "size": 22872080
+        }
+      ],
+      "release_date": "2026-12-16",
+      "studio": "Data East | 1994",
+      "description": "Arcade shooter on Dragon Gun-related hardware. L002 internal timing closed; locally supplied supported archive(s) are verified and packed as LNL1.",
+      "artwork_sha256": "47a4329c1abfeecf323a570c91c5735e4c5af41921bbf4d476d86b781c3fde59",
+      "artwork_size": 58747,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/47a4329c1abfeecf323a570c91c5735e4c5af41921bbf4d476d86b781c3fde59.jpg"
     },
     {
       "id": "meikyu_jima",
@@ -10541,7 +10761,7 @@
       "first_release_at": "2026-12-16T00:37:00.260464Z"
     }
   ],
-  "generated_at": "2026-12-16T04:23:05.135120+00:00",
+  "generated_at": "2026-12-16T15:16:09.923525+00:00",
   "previews": [
     {
       "id": "cps3",

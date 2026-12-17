@@ -1,0 +1,11 @@
+{
+  "status": "PASS_EXACT_REVERSIBLE_ATTRIBUTE_ONLY_CHANGE",
+  "parent_manifest_sha256": "bef0af24e3f70fa3b0faadac943ee7e1914cb9be33f85e2d9c5ba9dca6245437",
+  "candidate_manifest_sha256": "23aa837fcd2851a2285a2d0d72b0d7673818b4c90b3f4e072c7c13208ef576cf",
+  "file": "rtl/pocket/jt51_pg_phinc_m10k_q013.v",
+  "before_sha256": "6de6bfab64c50c6d2a77636e516dda3643b2e100d155ee1af8b2f6cf719bd98c",
+  "after_sha256": "841ad88e88f034a44d707f867faf7eea255104020b429a9621438bb729b67662",
+  "rtl_text_reversibility_verified": true,
+  "logic_change": false,
+  "physical_implementation_still_unverified": true
+}
