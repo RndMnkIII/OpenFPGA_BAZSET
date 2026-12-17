@@ -148,9 +148,24 @@ jobs:
         if: env.BASELINE == 'true'
         run: |
           set -euo pipefail
-          git fetch --depth=1 origin main
-          git checkout FETCH_HEAD -- "${PROJECT_DIR%%/*}"
-          echo "Original sources of ${PROJECT_DIR%%/*} taken from main $(git rev-parse --short FETCH_HEAD)"
+          # Cores with a generated or pending integration keep the author's files untouched in this branch
+          # (the layer is applied at build time), so there is nothing to restore. Only the cores whose
+          # Analogizer support is committed (hand-made integration) take the original folder from main.
+          if python3 - <<'PY'
+          import json, os, sys
+          cores = json.load(open(".github/analogizer/cores.json"))["cores"]
+          c = next(c for c in cores if c["id"] == os.environ["CORE_ID"])
+          sys.exit(0 if (c.get("integration") or c.get("integration_pending")) else 1)
+          PY
+          then
+            echo "The author's files of ${PROJECT_DIR%%/*} are unchanged in this branch: baseline uses them as they are"
+          else
+            git fetch --depth=1 origin main
+            git checkout FETCH_HEAD -- "${PROJECT_DIR%%/*}"
+            echo "Original sources of ${PROJECT_DIR%%/*} taken from main $(git rev-parse --short FETCH_HEAD)"
+          fi
+        env:
+          CORE_ID: ${{ matrix.id }}
 
       - name: Refuse to package a core whose Analogizer integration is still pending
         if: env.BASELINE != 'true' && matrix.integration_pending == true
