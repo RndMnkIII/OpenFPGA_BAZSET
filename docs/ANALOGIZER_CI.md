@@ -174,6 +174,27 @@ Analogizer-enabled automatically: it needs an entry in `.github/analogizer/cores
 `integration` block if it should be generated). GitHub pauses scheduled workflows after 60 days
 without repository activity, which the daily sync commits prevent.
 
+## A new core appears upstream
+
+The sync lists every core the merge adds (a new `<folder>/*_Pocket.zip` that `cores.json` does not
+know) in its job summary and as a warning annotation. Nothing is enabled automatically. Every new
+core goes through the same review as the first twelve:
+
+1. **Read the author's numbers** (`BUILD.md` and `evidence/fit.summary` in the core's folder): ALMs,
+   M10K blocks, DSPs and the timing margin. The layer costs about 1,900 ALMs and 7 M10K blocks. A core
+   in the size class of UPL (15,793 ALMs) needed 2,042 LABs with the layer against 1,848 in the device,
+   and Taito L and Mr. Do! Castle Family needed more than the 308 M10K blocks.
+2. **Look at the top level.** A standard `core_top.v` with the cartridge-port block gets an
+   `integration` entry in `cores.json` (the generator does the rest). A custom top (Dragon Gun and
+   Locked 'n Loaded have their own) needs a hand integration in git, like the first five cores.
+3. **Add the entry with `"enabled": false`**, push with `[skip ci]` in the message, and start
+   *Actions → Analogizer build → Run workflow* naming the core id. That builds it without releasing it.
+4. **Fits and meets timing** (all four corners, hold included): remove `enabled: false`, push (the
+   build publishes it), add it to the tables in `README.md` and `Analogizer.md`.
+5. **Does not fit or misses timing**: keep it disabled with a `note` and record the numbers in
+   `Analogizer.md`. A core that was reviewed only from the author's reports, without a fit, is
+   recorded as such.
+
 ## Results so far
 
 Runs on 2026-12-15, Quartus Prime Lite 17.0.2 Build 602 (the version the cores' `.qsf` name). The

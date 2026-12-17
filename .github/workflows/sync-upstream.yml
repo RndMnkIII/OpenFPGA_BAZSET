@@ -56,6 +56,13 @@ jobs:
           CORES: ${{ steps.sync.outputs.cores }}
         run: gh workflow run analogizer-build.yml --ref analogizer -f cores="$CORES" -f rolling=true
 
+      - name: New cores to review
+        if: steps.sync.outputs.new_cores != ''
+        env:
+          NEW_CORES: ${{ steps.sync.outputs.new_cores }}
+        run: |
+          echo "::warning::New core(s) from the original repository need the Analogizer review: $NEW_CORES (see A new core appears upstream in docs/ANALOGIZER_CI.md)."
+
       - name: Needs attention
         if: steps.sync.outputs.status != 'merged' && steps.sync.outputs.status != 'uptodate'
         env:

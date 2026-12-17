@@ -13,7 +13,8 @@
 #      and that the build-time generator (apply_analogizer.py --dry-run) still matches the new
 #      sources of every generated core ("checks-failed", the merge is dropped);
 #   5. push the merge ("push-rejected" when the remote refuses it);
-#   6. work out which cores the merge touches, with the same rules a push to the branch uses.
+#   6. work out which cores the merge touches, with the same rules a push to the branch uses, and
+#      list the new cores (a base ZIP that cores.json does not know) that still need the Analogizer review.
 #
 # The script never rewrites history and never force-pushes. It always exits 0 once it has
 # reached a verdict; the workflow decides what to do with it.
@@ -24,7 +25,7 @@
 #   TARGET_BRANCH     branch that receives the merge (default analogizer)
 #   PUSH_REMOTE       remote to push to              (default origin)
 #   HAVE_SYNC_TOKEN   "true" when the push may carry workflow-file changes
-#   GITHUB_OUTPUT     file for status=, cores=, behind=, sha=
+#   GITHUB_OUTPUT     file for status=, cores=, new_cores=, behind=, sha=
 #   REPORT            Markdown report                (default sync_report.md)
 set -uo pipefail
 
@@ -139,6 +140,19 @@ PY
 )"
 rm -f "$changed" "$plan_out"
 
+# New cores: a base ZIP the merge added that cores.json does not know yet. They need the Analogizer review.
+new_cores="$(git diff --name-status "$before" HEAD | python3 -I -c '
+import json, re, sys
+known = {c["base_zip"] for c in json.load(open(".github/analogizer/cores.json"))["cores"]}
+out = []
+for line in sys.stdin:
+    status, _, path = line.rstrip("\n").partition("\t")
+    if status == "A" and re.fullmatch(r"[^/]+/[^/]+_Pocket\.zip", path) and path not in known:
+        out.append(path.split("/")[0])
+print(",".join(sorted(set(out))))
+')"
+out new_cores "$new_cores"
+
 # Push (never forced).
 if ! git push "$PUSH_REMOTE" "HEAD:refs/heads/$TARGET_BRANCH" >/tmp/push.log 2>&1; then
   drop push-rejected "The merge passed its checks but the push was refused:"$'\n\n```\n'"$(tail -6 /tmp/push.log)"$'\n```\n\n'"If it mentions workflow files, add the repository secret SYNC_TOKEN (see docs/ANALOGIZER_CI.md)."
@@ -147,4 +161,8 @@ fi
 out sha "$(git rev-parse HEAD)"
 out cores "$cores"
 if [ -n "$cores" ]; then rebuild="Cores to rebuild: $cores."; else rebuild="No Analogizer core is affected, so no build is started."; fi
-finish merged "Merged $UP ($behind new commits) into $TARGET_BRANCH and pushed $(git rev-parse --short HEAD). $rebuild"
+review=""
+if [ -n "$new_cores" ]; then
+  review=$'\n\n'"**New core(s) in this merge that Analogizer has not reviewed: ${new_cores//,/, }.** Follow \"A new core appears upstream\" in docs/ANALOGIZER_CI.md."
+fi
+finish merged "Merged $UP ($behind new commits) into $TARGET_BRANCH and pushed $(git rev-parse --short HEAD). $rebuild$review"

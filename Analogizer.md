@@ -22,7 +22,7 @@
 
 This repository adds [Analogizer](https://github.com/RndMnkIII/Analogizer/wiki) support to twelve BAZSET cores. Five carry the integration in git (Blood Warrior, B.Rap Boys, Chack'n Pop, Toki, Pack 'n Bang Bang); the other seven (Irem M62, Sega System E, Mysterious Stones, Nintendo 8080, Sunsoft Arcade Collection, Gorf, Wizard of Wor) get it generated at build time from the author's current sources (see [docs/ANALOGIZER_CI.md](docs/ANALOGIZER_CI.md)). The game logic of every core is untouched: the changes are top-level wiring, Analogizer-only video taps that only observe existing signals, build-file entries and Pocket metadata. Every modified source file carries a dated modification notice, and every change is listed in [Changes made to each core](#changes-made-to-each-core).
 
-**Built in GitHub Actions, not tested on hardware.** On 2026-12-15 the cores were compiled for the first time with Quartus Prime Lite 17.0.2 in GitHub Actions (see [Quartus results](#quartus-results) and [docs/ANALOGIZER_CI.md](docs/ANALOGIZER_CI.md)): Chack'n Pop, Toki, Pack 'n Bang Bang and Blood Warrior (with a recorded fitter seed) meet timing, and so do seven more cores whose support is generated at build time (Irem M62, Sega System E, Mysterious Stones, Nintendo 8080, Sunsoft with a recorded seed, Gorf, Wizard of Wor); B.Rap Boys, Taito L, UPL and Mr. Do! Castle Family do not fit with the Analogizer layer, and Krull misses timing already without it. No core has been tested on hardware for this change. The release ZIPs and bitstreams in the repository are still the pre-Analogizer builds, and the release versions, qualifications and `RELEASE_VALIDATION.json` records still describe those builds. Do not treat any Analogizer build as a qualified release until it has its own Quartus timing check, hardware test and validated ZIP (see [Adding or changing core code](#adding-or-changing-core-code)).
+**Built in GitHub Actions, not tested on hardware.** On 2026-12-15 the cores were compiled for the first time with Quartus Prime Lite 17.0.2 in GitHub Actions (see [Quartus results](#quartus-results) and [docs/ANALOGIZER_CI.md](docs/ANALOGIZER_CI.md)): Chack'n Pop, Toki, Pack 'n Bang Bang and Blood Warrior (with a recorded fitter seed) meet timing, and so do seven more cores whose support is generated at build time (Irem M62, Sega System E, Mysterious Stones, Nintendo 8080, Sunsoft with a recorded seed, Gorf, Wizard of Wor); B.Rap Boys, Taito L, UPL and Mr. Do! Castle Family do not fit with the Analogizer layer, and Krull misses timing already without it. Dragon Gun and Locked 'n Loaded were reviewed on 2026-12-17 and are not built (see [Quartus results](#quartus-results)). No core has been tested on hardware for this change. The release ZIPs and bitstreams in the repository are still the pre-Analogizer builds, and the release versions, qualifications and `RELEASE_VALIDATION.json` records still describe those builds. Do not treat any Analogizer build as a qualified release until it has its own Quartus timing check, hardware test and validated ZIP (see [Adding or changing core code](#adding-or-changing-core-code)).
 
 ## Where to learn more
 
@@ -130,7 +130,7 @@ The wiki is the authoritative reference for the adapter itself. This page docume
 </tr>
 </table>
 
-**No build:** Taito L System, UPL Arcade Collection and Mr. Do! Castle Family do not fit in the device with the Analogizer layer, and Krull does not meet timing even without it (see [Quartus results](#quartus-results)). **Not included:** [Turtle Ship](Turtle_Ship/) (a jtframe core), [Capcom CPS III](CPS3/) (out of scope) and the cores not listed here.
+**No build:** Taito L System, UPL Arcade Collection and Mr. Do! Castle Family do not fit in the device with the Analogizer layer, and Krull does not meet timing even without it (see [Quartus results](#quartus-results)). **Reviewed, not built:** [Dragon Gun](Dragon_Gun/) and [Locked 'n Loaded](Locked_n_Loaded/), which are too close to the size of the device. **Not included:** [Turtle Ship](Turtle_Ship/) (a jtframe core), [Capcom CPS III](CPS3/) (out of scope) and the cores not listed here.
 
 Every Analogizer core lists `"analogizer"` as its second platform id and uses the integer `0` for `core.framework.hardware.cartridge_adapter`, because the Analogizer needs cartridge-port power. This follows the [BAZSET release rules](AGENTS.md).
 
@@ -337,6 +337,15 @@ A RAM input register as first stage is also not a proper synchroniser, so this w
 | UPL Arcade Collection | **does not fit** (2042 LABs needed, 1848 available) | the original fits with 85 % of the ALMs |
 | Mr. Do! Castle Family | **does not fit** (more than the 308 M10K blocks) | |
 | Krull | misses timing by 4.86 ns | the original misses by 6.29 ns, so it is not caused by the layer |
+
+**Reviewed, not built** (2026-12-17, found by the upstream sync). [Dragon Gun](Dragon_Gun/) and [Locked 'n Loaded](Locked_n_Loaded/) have no community build. The numbers are the author's own, from the `evidence/` folder of each core:
+
+| Core | Author's fit | Author's timing | Analogizer |
+|---|---|---|---|
+| Dragon Gun | 15,840 of 18,480 ALMs, 302 of 308 M10K, 43 of 66 DSP | four corners, setup +0.055 ns, hold +0.109 ns | **not built**: not expected to fit |
+| Locked 'n Loaded | 15,811 of 18,480 ALMs, 302 of 308 M10K, 39 of 66 DSP | four corners, setup +0.209 ns, hold +0.036 ns | **not built**: not expected to fit |
+
+This is an estimate, not a fit of these two cores. Both are in the size class of UPL, which fits with 85 % of the ALMs and needed 2,042 LABs with the layer against 1,848 available, and the layer's own M10K blocks (about 7) would take the total past 308. They have no standard `core_top.v` (the top is `dg_pocket_apf_top_resource_p006`, with its own asset loader and bridge logic), so the generator cannot patch them, and a hand integration would have to change the asset loading of releases the author has tested on hardware. They are not in `.github/analogizer/cores.json`. If a later release of either core is smaller, it can be reviewed again.
 
 The layer costs about 1,900 ALMs and a few M10K blocks (measured on Sunsoft: 4,315 to 6,192 ALMs). A core that is already close to the size of the device will not fit. Disabled cores can still be built by naming their id in *Run workflow*.
 
