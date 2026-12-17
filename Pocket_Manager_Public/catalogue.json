@@ -10761,7 +10761,7 @@
       "first_release_at": "2026-12-16T00:37:00.260464Z"
     }
   ],
-  "generated_at": "2026-12-17T17:56:54.186008+00:00",
+  "generated_at": "2026-12-17T17:57:32.246296+00:00",
   "previews": [
     {
       "id": "cps3",
@@ -11060,6 +11060,28 @@
       "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/700fd61ad5d94c490a8dccd6952638dbac317e0c4c71b7f48959cbc78815630e.jpg",
       "preview_status": "In development / public preview",
       "known_issues": "P029 experimental preview. Known crashes, percentage and background issues. Adult-themed original game. ROM conversion verified; gameplay is not fully qualified."
+    }
+  ],
+  "development": [
+    {
+      "id": "chase_hq",
+      "title": "Chase H.Q.",
+      "studio": "Taito · 1988",
+      "description": "Take the wheel of an undercover police car, race against the clock and stop fleeing criminals. BAZSET's B02-derived Pocket port is in development; not yet hardware-qualified.",
+      "preview_status": "In development",
+      "artwork_sha256": "6383a0cdf1e0112d79463f87bceda75236ebe38ccf6900de1a7667720daed40a",
+      "artwork_size": 49321,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/6383a0cdf1e0112d79463f87bceda75236ebe38ccf6900de1a7667720daed40a.jpg"
+    },
+    {
+      "id": "space_gun",
+      "title": "Space Gun",
+      "studio": "Taito · 1990",
+      "description": "Rescue hostages in an alien-infested spaceship. In development; no public installable release.",
+      "preview_status": "In development",
+      "artwork_sha256": "2c300302244cf426f7a90264246b041b9c5cd647065a72396455608064d34927",
+      "artwork_size": 69988,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/2c300302244cf426f7a90264246b041b9c5cd647065a72396455608064d34927.jpg"
     }
   ]
 }
