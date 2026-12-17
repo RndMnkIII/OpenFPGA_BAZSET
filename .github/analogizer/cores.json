@@ -724,6 +724,236 @@
           "rgb": "(rom_ready&&host_running_sync[1])?{r,g,b}:24'd0"
         }
       }
+    },
+    {
+      "id": "qix",
+      "name": "Qix",
+      "candidate": true,
+      "note": "Candidate: thin core_top over a deep APF shell, so the Analogizer sits in pocket_native_shell (cartridge pins, pads, video, bridge) with the data-slot router inserted in pocket_apf_bus_boundary (bazset_slot_router) and reset_n threaded up from there. Author's timing: +0.151 ns. 20 MHz clk_sys, 5 MHz pixel enable, 256 visible pixels.",
+      "project_dir": "Qix/source/P015/project",
+      "revision": "ap_core",
+      "base_zip": "Qix/Qix_Pocket.zip",
+      "watch": ["Qix/"],
+      "integration": {
+        "top": "Qix/source/P015/platform/pocket_native_shell.sv",
+        "top_module": "pocket_native_shell",
+        "glue_module": "pocket_native_attachment",
+        "glue_instance": "attachment",
+        "master_clk": 20000000,
+        "line_length": 256,
+        "top_tap": {
+          "clk": "platform_sys_clk",
+          "locked": "platform_clock_ok"
+        },
+        "cart_disconnect": {
+          "module": "pocket_clocked_shell",
+          "instance": "shell"
+        },
+        "slot_router": "external",
+        "reset_net": "ana_reset_n",
+        "exports": [
+          {
+            "name": "ana_reset_n",
+            "expr": "apf_reset_n",
+            "levels": [
+              {
+                "file": "Qix/source/P015/platform/pocket_apf_bus_boundary.sv",
+                "module": "pocket_apf_bus_boundary"
+              },
+              {
+                "file": "Qix/source/P015/platform/pocket_core_shell.sv",
+                "module": "pocket_core_shell",
+                "instance": "bus"
+              },
+              {
+                "file": "Qix/source/P015/platform/pocket_clocked_shell.sv",
+                "module": "pocket_clocked_shell",
+                "instance": "shell"
+              },
+              {
+                "module": "pocket_native_shell",
+                "instance": "shell"
+              }
+            ]
+          }
+        ],
+        "rewire": [
+          {
+            "module": "pocket_clocked_shell",
+            "instance": "shell",
+            "nets": {
+              "cont1_key": "cont1_key_ana",
+              "cont2_key": "cont2_key_ana",
+              "video_rgb": "video_rgb_core"
+            }
+          }
+        ],
+        "patches": [
+          {
+            "old": "wire platform_sys_clk_90,platform_mclk;",
+            "new": "wire platform_sys_clk_90,platform_mclk;\nwire [31:0] core_bridge_rd_data;\nassign bridge_rd_data=ana_bridge_hit?ana_bridge_rd_data:core_bridge_rd_data;"
+          },
+          {
+            "old": " .bridge_rd_data(bridge_rd_data),",
+            "new": " .bridge_rd_data(core_bridge_rd_data),"
+          },
+          {
+            "file": "Qix/source/P015/platform/pocket_apf_bus_boundary.sv",
+            "old": ".dataslot_requestwrite_ack(ack),.dataslot_requestwrite_ok(ok),",
+            "new": ".dataslot_requestwrite_ack(cmd_ack),.dataslot_requestwrite_ok(cmd_ok),"
+          },
+          {
+            "file": "Qix/source/P015/platform/pocket_apf_bus_boundary.sv",
+            "old": ".slot_request(req),.slot_id(req_id),.slot_size(req_size),",
+            "new": ".slot_request(core_req),.slot_id(req_id),.slot_size(req_size),"
+          },
+          {
+            "file": "Qix/source/P015/platform/pocket_apf_bus_boundary.sv",
+            "old": " wire apf_reset_n,req,ack,ok,complete;",
+            "new": " wire apf_reset_n,req,ack,ok,complete;\n wire core_req,cmd_ack,cmd_ok;"
+          },
+          {
+            "file": "Qix/source/P015/platform/pocket_apf_bus_boundary.sv",
+            "old": " arcade_slot_session #(.BYTES(BYTES),.FIFO_AW(FIFO_AW),.SLOT_ID(SLOT_ID)) session(",
+            "new": " bazset_slot_router slot_router(.slot_req(req),.slot_id(req_id),.core_slot_req(core_req),.core_slot_ack(ack),.core_slot_ok(ok),.slot_ack(cmd_ack),.slot_ok(cmd_ok));\n arcade_slot_session #(.BYTES(BYTES),.FIFO_AW(FIFO_AW),.SLOT_ID(SLOT_ID)) session("
+          }
+        ],
+        "chain": [
+          {
+            "file": "Qix/source/P015/platform/pocket_native_attachment.sv",
+            "module": "pocket_native_attachment",
+            "child_instance": "native",
+            "tap": {}
+          },
+          {
+            "file": "Qix/source/P015/platform/native_hardware_binding.sv",
+            "module": "native_hardware_binding",
+            "tap": {
+              "ce": "pixel_ce",
+              "hs": "hs",
+              "vs": "vs",
+              "hblank": "hb",
+              "vblank": "vb",
+              "rgb": "rgb"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "seicross",
+      "name": "Seicross",
+      "candidate": true,
+      "note": "Candidate: same APF shell as Qix (see the qix entry). Author's fit: 3,491 / 18,480 ALMs, 111 / 308 M10K. 49.14772 MHz clk_sys, pixel enable every 8th cycle, 256 visible pixels; vertical game (native raster is not rotated on the analog output).",
+      "project_dir": "Seicross/source/P001/project",
+      "revision": "ap_core",
+      "base_zip": "Seicross/Seicross_Pocket.zip",
+      "watch": ["Seicross/"],
+      "integration": {
+        "top": "Seicross/source/P001/platform/pocket_native_shell.sv",
+        "top_module": "pocket_native_shell",
+        "glue_module": "pocket_native_attachment",
+        "glue_instance": "attachment",
+        "master_clk": 49147720,
+        "line_length": 256,
+        "top_tap": {
+          "clk": "platform_sys_clk",
+          "locked": "platform_clock_ok"
+        },
+        "cart_disconnect": {
+          "module": "pocket_clocked_shell",
+          "instance": "shell"
+        },
+        "slot_router": "external",
+        "reset_net": "ana_reset_n",
+        "exports": [
+          {
+            "name": "ana_reset_n",
+            "expr": "apf_reset_n",
+            "levels": [
+              {
+                "file": "Seicross/source/P001/platform/pocket_apf_bus_boundary.sv",
+                "module": "pocket_apf_bus_boundary"
+              },
+              {
+                "file": "Seicross/source/P001/platform/pocket_core_shell.sv",
+                "module": "pocket_core_shell",
+                "instance": "bus"
+              },
+              {
+                "file": "Seicross/source/P001/platform/pocket_clocked_shell.sv",
+                "module": "pocket_clocked_shell",
+                "instance": "shell"
+              },
+              {
+                "module": "pocket_native_shell",
+                "instance": "shell"
+              }
+            ]
+          }
+        ],
+        "rewire": [
+          {
+            "module": "pocket_clocked_shell",
+            "instance": "shell",
+            "nets": {
+              "cont1_key": "cont1_key_ana",
+              "cont2_key": "cont2_key_ana",
+              "video_rgb": "video_rgb_core"
+            }
+          }
+        ],
+        "patches": [
+          {
+            "old": "wire platform_sys_clk_90,platform_mclk;",
+            "new": "wire platform_sys_clk_90,platform_mclk;\nwire [31:0] core_bridge_rd_data;\nassign bridge_rd_data=ana_bridge_hit?ana_bridge_rd_data:core_bridge_rd_data;"
+          },
+          {
+            "old": " .bridge_rd_data(bridge_rd_data),",
+            "new": " .bridge_rd_data(core_bridge_rd_data),"
+          },
+          {
+            "file": "Seicross/source/P001/platform/pocket_apf_bus_boundary.sv",
+            "old": ".dataslot_requestwrite_ack(ack),.dataslot_requestwrite_ok(ok),",
+            "new": ".dataslot_requestwrite_ack(cmd_ack),.dataslot_requestwrite_ok(cmd_ok),"
+          },
+          {
+            "file": "Seicross/source/P001/platform/pocket_apf_bus_boundary.sv",
+            "old": ".slot_request(req),.slot_id(req_id),.slot_size(req_size),",
+            "new": ".slot_request(core_req),.slot_id(req_id),.slot_size(req_size),"
+          },
+          {
+            "file": "Seicross/source/P001/platform/pocket_apf_bus_boundary.sv",
+            "old": " wire apf_reset_n,req,ack,ok,complete;",
+            "new": " wire apf_reset_n,req,ack,ok,complete;\n wire core_req,cmd_ack,cmd_ok;"
+          },
+          {
+            "file": "Seicross/source/P001/platform/pocket_apf_bus_boundary.sv",
+            "old": " arcade_slot_session #(.BYTES(BYTES),.FIFO_AW(FIFO_AW),.SLOT_ID(SLOT_ID)) session(",
+            "new": " bazset_slot_router slot_router(.slot_req(req),.slot_id(req_id),.core_slot_req(core_req),.core_slot_ack(ack),.core_slot_ok(ok),.slot_ack(cmd_ack),.slot_ok(cmd_ok));\n arcade_slot_session #(.BYTES(BYTES),.FIFO_AW(FIFO_AW),.SLOT_ID(SLOT_ID)) session("
+          }
+        ],
+        "chain": [
+          {
+            "file": "Seicross/source/P001/platform/pocket_native_attachment.sv",
+            "module": "pocket_native_attachment",
+            "child_instance": "native",
+            "tap": {}
+          },
+          {
+            "file": "Seicross/source/P001/platform/native_hardware_binding.sv",
+            "module": "native_hardware_binding",
+            "tap": {
+              "ce": "pixel_ce",
+              "hs": "hs",
+              "vs": "vs",
+              "hblank": "!lhbl",
+              "vblank": "!lvbl",
+              "rgb": "de?{r,r,g,g,b,b}:24'd0"
+            }
+          }
+        ]
+      }
     }
   ]
 }
