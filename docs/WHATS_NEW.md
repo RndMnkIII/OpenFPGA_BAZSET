@@ -1,3 +1,10 @@
+## December 17, 2026 - Pocket Manager v0.1.5.1
+
+- Separate in-development and experimental tiles at the bottom; non-installable previews are informational only.
+- Removed generated title cards, added original-source marquee selections, and restored native BAZSET gallery artwork.
+- Corrected Kyugo, Seta 68K, B.Rap Boys and Dooyong release package artwork without changing their bitstreams.
+- [Public release and downloads](https://github.com/bazset/OpenFPGA_BAZSET/releases/tag/pocket-manager-public-v0.1.5.1).
+
 ## December 17, 2026 - Pocket Manager v0.1.5
 
 - Improved external MRA imports with assembled-image asm_md5 verification, separate addressed stream exports, and saved MRA activity logs.
