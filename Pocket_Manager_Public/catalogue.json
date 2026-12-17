@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": "91f7377d37ddbc0495f72064da0114bf92d7d284",
+  "revision": "c0d04942cb6f8a1af54733953e24819b9c81d2cb",
   "cores": [
     {
       "id": "asuka_and_asuka",
@@ -2992,10 +2992,10 @@
     {
       "id": "kyugo_arcade_collection",
       "title": "Kyugo Arcade Collection",
-      "version": "1.0.0",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/ca4329d9791a58d2a9240691e2dd620096ba700e/Kyugo_Arcade_Collection/Kyugo_Arcade_Collection_Pocket.zip",
-      "package_sha256": "74555c85506972faa7618514e413894a8b0b6422f925d1b53cffd52fc26b53f4",
-      "package_size": 634460,
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/c0d04942cb6f8a1af54733953e24819b9c81d2cb/Kyugo_Arcade_Collection/Kyugo_Arcade_Collection_Pocket.zip",
+      "package_sha256": "c52c95ff47c3a2d85574d4a57810d0c3ba64bf47935c97f78bc9fedb17d943e0",
+      "package_size": 633372,
       "core_ids": [
         "bazset.Kyugo"
       ],
@@ -3050,7 +3050,7 @@
         },
         {
           "path": "Cores/bazset.Kyugo/core.json",
-          "sha256": "6511a51c3307f8662e4c02200e471576e315430df4ea26a4a390c2b9d5833b35",
+          "sha256": "bd12a460fc3718829e02bec0f34ac8fa753289fd8a808f2461372905bb792d8f",
           "size": 766
         },
         {
@@ -3090,7 +3090,7 @@
         },
         {
           "path": "Platforms/_images/kyugo.bin",
-          "sha256": "99a5e17c15b0e25cf8ec18f4e09bb3d9b2bca487bd433b65733e18e2027f2f59",
+          "sha256": "3c4fcef90d9c82aeda75202e120b9b3ef5506510d9662070a91b71d768bcdace",
           "size": 171930
         },
         {
@@ -3171,7 +3171,7 @@
           "size": 217928
         }
       ],
-      "release_date": "2026-12-15",
+      "release_date": "2026-12-17",
       "studio": "Kyugo / Orca · 1984–1987",
       "description": "Six original arcade titles in one owner-tested Pocket Arcade Multi core, featuring Airwolf, Flashgal, Gyrodine, Legend, Repulse and S.R.D. Mission.",
       "artwork_sha256": "af772313beec27e8ff73f56639aed6f43e85b9ce98c76df8a1cd77ce04e1ea9d",
@@ -6293,10 +6293,10 @@
     {
       "id": "seta_68k",
       "title": "Seta 68K Arcade Collection",
-      "version": "1.0.0",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/70fa18ac92f50af07ca67bc957bc395d6d38b244/Seta_68K/Seta_68K_Arcade_Collection_Pocket.zip",
-      "package_sha256": "2308f19cc27eb1881aa3b989d4374d8ffe105b084b52158ce7db10a528481539",
-      "package_size": 858992,
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/c0d04942cb6f8a1af54733953e24819b9c81d2cb/Seta_68K/Seta_68K_Arcade_Collection_Pocket.zip",
+      "package_sha256": "ff39fd6c4bd391edc95abd3b7fc94d01c9df552ac7c5164b15dfe414d96be426",
+      "package_size": 862367,
       "core_ids": [
         "bazset.Seta68K"
       ],
@@ -6451,7 +6451,7 @@
         },
         {
           "path": "Cores/bazset.Seta68K/core.json",
-          "sha256": "de42fdde57789bd215b7e0656cabfc3ecec9086e795abf222605c302516f1ec8",
+          "sha256": "eef2f15491cf35d8e0a9431a7cd42c65fe9be8983a13f38908439859561189cc",
           "size": 772
         },
         {
@@ -6486,7 +6486,7 @@
         },
         {
           "path": "Platforms/_images/seta68k.bin",
-          "sha256": "7fa7fe02dfaf537f47d9ea6a389e9ff6271f50078ddbf66a300943e649cfcd2e",
+          "sha256": "1077edd8d715d57f483037c74c4357f6c14f9edf1e560cbac99461d802e5e58d",
           "size": 171930
         },
         {
@@ -6933,7 +6933,7 @@
           "size": 14680076
         }
       ],
-      "release_date": "2026-12-15",
+      "release_date": "2026-12-17",
       "studio": "Seta hardware and partners | 1989-1995",
       "description": "27 primary arcade sets, including Daioh, Gundhara, J. J. Squawkers and Zombie Raid.",
       "artwork_sha256": "21930c0ba20e317438bc649420f2a0596af405490775e1d5978c9966838fa1e7",
@@ -10761,7 +10761,7 @@
       "first_release_at": "2026-12-16T00:37:00.260464Z"
     }
   ],
-  "generated_at": "2026-12-17T17:27:50.162934+00:00",
+  "generated_at": "2026-12-17T17:44:44.201474+00:00",
   "previews": [
     {
       "id": "cps3",
