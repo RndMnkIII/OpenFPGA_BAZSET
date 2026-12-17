@@ -1,8 +1,8 @@
 # BAZSET Pocket Manager
 
-Windows x64 | v0.1.5.1
+Windows x64 | v0.1.5.2
 
-[Download application](https://github.com/bazset/OpenFPGA_BAZSET/releases/download/pocket-manager-public-v0.1.5.1/BAZSET_Pocket_Manager.zip) · [Release and source](https://github.com/bazset/OpenFPGA_BAZSET/releases/tag/pocket-manager-public-v0.1.5.1) · [Setup guide and screenshots](https://bazset.github.io/OpenFPGA_BAZSET/pocket-manager/)
+[Download application](https://github.com/bazset/OpenFPGA_BAZSET/releases/download/pocket-manager-public-v0.1.5.2/BAZSET_Pocket_Manager.zip) · [Release and source](https://github.com/bazset/OpenFPGA_BAZSET/releases/tag/pocket-manager-public-v0.1.5.2) · [Setup guide and screenshots](https://bazset.github.io/OpenFPGA_BAZSET/pocket-manager/)
 
 Install, update and verify official BAZSET cores; convert your own lawfully obtained local ROM ZIPs. No game-file downloading, third-party core installer or game ROMs included. The local authorization agreement is recorded locally.
 
@@ -42,3 +42,8 @@ MRA import v0.1.5: supports assembled-image asm_md5 verification before patches.
 
 
 Pocket Manager v0.1.5.1: released packages are shown first; experimental and non-installable development tiles are separated at the bottom. Experimental installation remains opt-in. Original arcade marquee links for confirmed platforms are downloaded on demand and converted locally to native 521 x 165 grayscale; cached choices work offline. Third-party marquee files are not redistributed. Corrected native BAZSET artwork is bundled. Missing color artwork is retried regardless of catalogue timestamp.
+
+
+Pocket Manager v0.1.5.2: improved header layout and updater button, unified sidebar buttons with icons, Settings last, and Allow experimental BAZSET package downloads instead of a visibility toggle. All 43 catalogue color marquees audited at exact 521:165 proportions and the tiles no longer letterbox; original logo backgrounds are retained. Native Pocket images are unchanged from the verified v0.1.5.1 release.
+
+Exact-name gallery aliases support older and sideloaded platform titles without assuming platform IDs. Missing artwork is previewed from verified indexed sources; nothing is written to the SD until a choice is applied. Game-logo crops are from the original title graphics, not generated title cards. The Gaelco collection offers actual supported game marquees, and the Guts n Glory prototype community marquee is labeled with unverified origin.

@@ -7211,11 +7211,15 @@
     ],
     "jtpktgal": [
       {
-        "label": "Pocket Gal - arcade marquee (LaunchBox)",
-        "url": "https://images.launchbox-app.com/b3633aa5-cdf3-4619-9761-726a2b24a124.jpg",
+        "label": "Pocket Gal - original game logo",
+        "url": "https://images.launchbox-app.com/124c5254-fdca-48ca-ab25-fd3a7f98e4c3.png",
         "source": "https://gamesdb.launchbox-app.com/games/images/23796-pocket-gal",
-        "sha256": "d1ca20856c90fd255b2cdb1e3de5080a377ede6cc774e65d624d48dc23174cc4",
-        "size": 139660
+        "sha256": "0b273cb01f2a82ffaea9d7a794709f25f44bc635f794e37d3cdf2c75d5148f37",
+        "size": 80113,
+        "crop_x": 56,
+        "crop_y": 0,
+        "crop_w": 289,
+        "crop_h": 175
       }
     ],
     "jtroller": [
@@ -7244,6 +7248,223 @@
         "sha256": "198b4a7e0e3d69ebff7c6b9ca4e99143fd099f54f8b13422335d4daff0df1d08",
         "size": 1864534
       }
+    ],
+    "source_american_soccer": [
+      {
+        "label": "American Soccer - original in-game logo",
+        "url": "https://images.launchbox-app.com/f9d32e0b-7f20-483a-a852-152529115640.png",
+        "source": "https://gamesdb.launchbox-app.com/games/images/33994-indoor-soccer",
+        "sha256": "237ea8836c3cc9e690f9aaff30357d53aff1810f8db1a748084f0ae287e79be2",
+        "size": 2410,
+        "crop_x": 9,
+        "crop_y": 6,
+        "crop_w": 223,
+        "crop_h": 84
+      },
+      {
+        "label": "Indoor Soccer - alternate region arcade marquee",
+        "url": "https://images.launchbox-app.com/d3524c8e-e003-4a9b-ad6b-0ec0dd1fce78.jpg",
+        "source": "https://gamesdb.launchbox-app.com/games/images/33994-indoor-soccer",
+        "sha256": "f53389b60e6dd37ff8ac3e1d1378404c892b8fad488718f83679e34c394c6586",
+        "size": 1103343
+      }
+    ],
+    "source_indoor_soccer": [
+      {
+        "label": "Indoor Soccer - arcade marquee",
+        "url": "https://images.launchbox-app.com/d3524c8e-e003-4a9b-ad6b-0ec0dd1fce78.jpg",
+        "source": "https://gamesdb.launchbox-app.com/games/images/33994-indoor-soccer",
+        "sha256": "f53389b60e6dd37ff8ac3e1d1378404c892b8fad488718f83679e34c394c6586",
+        "size": 1103343
+      }
+    ],
+    "source_super_pierrot": [
+      {
+        "label": "Super Pierrot - original Japanese in-game logo",
+        "url": "https://images.launchbox-app.com/63242831-db85-469a-96b6-79ef51739878.png",
+        "source": "https://gamesdb.launchbox-app.com/games/images/35923-do-run-run",
+        "sha256": "0ffca7519bd0968b379b17176140d9b50d736243031e2cb1f73b0ee87cfe247e",
+        "size": 2545,
+        "crop_x": 35,
+        "crop_y": 0,
+        "crop_w": 169,
+        "crop_h": 96
+      },
+      {
+        "label": "Do! Run Run - alternate region arcade marquee",
+        "url": "https://images.launchbox-app.com/01b9239d-139f-4d6e-9689-fe81e7237766.jpg",
+        "source": "https://gamesdb.launchbox-app.com/games/images/35923-do-run-run",
+        "sha256": "610d822fa990dc0c80a0af9c46cd33433fea7eeaff2c20fc593ea48822f27a02",
+        "size": 793148
+      }
+    ],
+    "source_dorunrun": [
+      {
+        "label": "Do! Run Run - arcade marquee",
+        "url": "https://images.launchbox-app.com/01b9239d-139f-4d6e-9689-fe81e7237766.jpg",
+        "source": "https://gamesdb.launchbox-app.com/games/images/35923-do-run-run",
+        "sha256": "610d822fa990dc0c80a0af9c46cd33433fea7eeaff2c20fc593ea48822f27a02",
+        "size": 793148
+      }
+    ],
+    "eprom": [
+      {
+        "label": "Escape from the Planet of the Robot Monsters - arcade marquee",
+        "url": "https://images.launchbox-app.com/db7fbe53-17d8-4ff9-942e-f210e7c22be8.png",
+        "source": "https://gamesdb.launchbox-app.com/games/images/36096-escape-from-the-planet-of-the-robot-monsters",
+        "sha256": "e130c932b2ef5fa605346e81a07fa4197f12b6f52b0312298752a03dd067dc69",
+        "size": 186558
+      }
+    ],
+    "source_jumping_jack": [
+      {
+        "label": "Jumping Jack - arcade marquee",
+        "url": "https://images.launchbox-app.com/afa4a587-24c9-45d4-ba25-fc0d949b8970.png",
+        "source": "https://gamesdb.launchbox-app.com/games/images/11865-jumping-jack",
+        "sha256": "8688769710b18a485b63eff459a0cce8379da1fa355ed09d78be3a9a190fcf1d",
+        "size": 1556073
+      }
+    ],
+    "source_kick_rider": [
+      {
+        "label": "Kick Rider - arcade marquee",
+        "url": "https://images.launchbox-app.com/badb009f-3fe3-4f1d-af36-db7cc680f830.jpg",
+        "source": "https://gamesdb.launchbox-app.com/games/images/23521-kick-rider",
+        "sha256": "3d5b7772100685b2a0edca7ae3be6949eef9cda1036a46b397160bd13a587ccd",
+        "size": 200433
+      }
+    ],
+    "source_docastle": [
+      {
+        "label": "Mr. Do!'s Castle - arcade marquee (high resolution)",
+        "url": "https://images.launchbox-app.com/74d81af5-baad-4e7e-b5ca-152cb7f93622.jpg",
+        "source": "https://gamesdb.launchbox-app.com/games/images/37744-mr-dos-castle",
+        "sha256": "fde42f8ac58c49752044f34698d677e2ffbcc8a38599e2cbbbd7ee2d5fad98fe",
+        "size": 1838823
+      },
+      {
+        "label": "Mr. Do!'s Castle - arcade marquee",
+        "url": "https://images.launchbox-app.com/b1472928-8e59-4c54-a30b-78362190a090.png",
+        "source": "https://gamesdb.launchbox-app.com/games/images/37744-mr-dos-castle",
+        "sha256": "52783c836264d46ff36d5ec66d7a0536fd976d614a7917fa9eec6188ee583e9c",
+        "size": 101512
+      }
+    ],
+    "source_unicorn": [
+      {
+        "label": "Mr. Do! vs. Unicorns - original Japanese in-game logo",
+        "url": "https://images.launchbox-app.com/855ced2f-2d21-4bc5-adb8-a7f4f9c4ab53.png",
+        "source": "https://gamesdb.launchbox-app.com/games/images/37744-mr-dos-castle",
+        "sha256": "ce0ceab04b264839791206647f0d69ad2535f4127787d2ab065449fa362c6d0f",
+        "size": 2996,
+        "crop_x": 13,
+        "crop_y": 14,
+        "crop_w": 166,
+        "crop_h": 108
+      },
+      {
+        "label": "Mr. Do!'s Castle - alternate region arcade marquee",
+        "url": "https://images.launchbox-app.com/b1472928-8e59-4c54-a30b-78362190a090.png",
+        "source": "https://gamesdb.launchbox-app.com/games/images/37744-mr-dos-castle",
+        "sha256": "52783c836264d46ff36d5ec66d7a0536fd976d614a7917fa9eec6188ee583e9c",
+        "size": 101512
+      },
+      {
+        "label": "Mr. Do!'s Castle - arcade marquee (high resolution)",
+        "url": "https://images.launchbox-app.com/74d81af5-baad-4e7e-b5ca-152cb7f93622.jpg",
+        "source": "https://gamesdb.launchbox-app.com/games/images/37744-mr-dos-castle",
+        "sha256": "fde42f8ac58c49752044f34698d677e2ffbcc8a38599e2cbbbd7ee2d5fad98fe",
+        "size": 1838823
+      }
+    ],
+    "source_wildride": [
+      {
+        "label": "Mr. Do!'s Wild Ride - arcade marquee",
+        "url": "https://images.launchbox-app.com/46eaf084-9b32-4790-b98d-e1a64990a387.jpg",
+        "source": "https://gamesdb.launchbox-app.com/games/images/11744-mr-dos-wild-ride",
+        "sha256": "7c22ef98e26c9c4f072af68cc986eaad9f84ed5528feea8b618e65c20763f597",
+        "size": 2025730
+      }
+    ],
+    "jtgae1": [
+      {
+        "label": "Big Karnak - original game marquee",
+        "url": "https://images.launchbox-app.com/49d6eeee-b5dd-4173-9ec0-0ede11fb258d.jpg",
+        "source": "https://gamesdb.launchbox-app.com/games/images/28842-big-karnak",
+        "sha256": "8d672728032906993f8e995f766eb4189094b79f1d63ce000ddc3ad97a5c47b8",
+        "size": 421519
+      },
+      {
+        "label": "Biomechanical Toy - original game marquee",
+        "url": "https://images.launchbox-app.com/2cb6a211-3626-4bcc-b29f-82c946cf069d.jpg",
+        "source": "https://gamesdb.launchbox-app.com/games/images/28843-biomechanical-toy",
+        "sha256": "b23a9acd47c896669374bd53c94c10c4fa911bcc468ec34111c5f3af961f90ec",
+        "size": 114328
+      },
+      {
+        "label": "Squash - original game marquee",
+        "url": "https://images.launchbox-app.com/70a816e5-d282-43b0-8f7f-0f2082517002.jpg",
+        "source": "https://gamesdb.launchbox-app.com/games/images/39104-squash",
+        "sha256": "6b682a51a0042a0bde00d4d64b925528a6417d66fbd35fe20b5e53aec9524448",
+        "size": 403001
+      }
+    ],
+    "guts": [
+      {
+        "label": "Guts n Glory - community marquee (prototype; origin unverified)",
+        "url": "https://images.launchbox-app.com/9141b2ac-c6da-4190-9a9a-a072d251d7a4.jpg",
+        "source": "https://gamesdb.launchbox-app.com/games/images/102707-guts-n-glory",
+        "sha256": "75818d5e01e42f9a4b07c59910dafd3d662c354761fc8c3dfadd90a536a2a8fd",
+        "size": 353959
+      }
     ]
+  },
+  "photo_titles": {
+    "americansoccer": "source_american_soccer",
+    "americansoccerjapan": "source_american_soccer",
+    "americansoccereurope": "source_american_soccer",
+    "indoorsoccer": "source_indoor_soccer",
+    "indoorsoccerset1": "source_indoor_soccer",
+    "indoorsoccerset2": "source_indoor_soccer",
+    "superpierrot": "source_super_pierrot",
+    "superpierrotjapan": "source_super_pierrot",
+    "superpiero": "source_super_pierrot",
+    "dorunrun": "source_dorunrun",
+    "dorunrunset1": "source_dorunrun",
+    "dorunrunset2": "source_dorunrun",
+    "escapefromtherobotmonsters": "eprom",
+    "escapefromtheplanetoftherobotmonsters": "eprom",
+    "escrobotmonst": "eprom",
+    "escaperobotmonsters": "eprom",
+    "escapefromrobotmonsters": "eprom",
+    "jumpingjack": "source_jumping_jack",
+    "kickrider": "source_kick_rider",
+    "mrdocastle": "source_docastle",
+    "mrdoscastle": "source_docastle",
+    "mrdoscastleset1": "source_docastle",
+    "mrdoscastleset2": "source_docastle",
+    "mrdovsunicorns": "source_unicorn",
+    "mrdoversusunicorns": "source_unicorn",
+    "mrdovsunicornsjapan": "source_unicorn",
+    "mrdoswildride": "source_wildride",
+    "gaelcoarcade": "jtgae1",
+    "gaelcoarcade1": "jtgae1",
+    "gaelcoarcadecollection": "jtgae1",
+    "gaelcoarcade1collection": "jtgae1",
+    "gutsnglory": "guts",
+    "gutsandglory": "guts",
+    "gutsngloryprototype": "guts",
+    "pocketgal": "jtpktgal",
+    "pocketgalarcade": "jtpktgal",
+    "pocketgaljapan": "jtpktgal",
+    "berzerk": "berzerk",
+    "desertassault": "thndzone",
+    "thunderzone": "thndzone",
+    "dietgogo": "dietgo",
+    "galspanic": "jtgals",
+    "klaxprototype": "klaxp",
+    "rollergames": "jtroller",
+    "volfied": "jtvlfied",
+    "xenophobe": "xenophobe"
   }
 }
