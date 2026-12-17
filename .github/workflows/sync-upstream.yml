@@ -1,0 +1,65 @@
+name: Sync upstream
+
+# Merges the original repository (bazset/OpenFPGA_BAZSET, main) into the analogizer branch every
+# day, checks that the Analogizer generator still matches the new sources, pushes the merge and
+# starts the Analogizer build for the cores it touches. See docs/ANALOGIZER_CI.md.
+# Scheduled workflows run from the default branch, so this file is kept on main as well.
+# Optional secret SYNC_TOKEN: a fine-grained personal access token (Contents and Workflows write
+# access to this fork). It is only needed when the original changes a file under .github/workflows,
+# which GitHub does not let the built-in token push.
+
+on:
+  schedule:
+    - cron: "37 3 * * *"
+  workflow_dispatch:
+    inputs:
+      build:
+        description: "Start the Analogizer build when the merge touches a core"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: sync-upstream
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: analogizer
+          fetch-depth: 0
+          token: ${{ secrets.SYNC_TOKEN || github.token }}
+
+      - name: Merge the original repository into analogizer
+        id: sync
+        env:
+          HAVE_SYNC_TOKEN: ${{ secrets.SYNC_TOKEN != '' }}
+        run: bash tools/analogizer_ci/sync_upstream.sh
+
+      - name: Job summary
+        if: always()
+        run: if [ -f sync_report.md ]; then cat sync_report.md >> "$GITHUB_STEP_SUMMARY"; fi
+
+      # A push made with the built-in token does not start other workflows, so the build is
+      # started explicitly. 'rolling' makes it update the analogizer-latest pre-release, as a push does.
+      - name: Start the Analogizer build
+        if: steps.sync.outputs.status == 'merged' && steps.sync.outputs.cores != '' && github.event.inputs.build != 'false'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          CORES: ${{ steps.sync.outputs.cores }}
+        run: gh workflow run analogizer-build.yml --ref analogizer -f cores="$CORES" -f rolling=true
+
+      - name: Needs attention
+        if: steps.sync.outputs.status != 'merged' && steps.sync.outputs.status != 'uptodate'
+        env:
+          STATUS: ${{ steps.sync.outputs.status }}
+        run: |
+          echo "::error::Upstream sync stopped: ${STATUS:-script did not finish}. Details are in the job summary."
+          exit 1
