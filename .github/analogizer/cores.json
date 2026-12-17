@@ -490,6 +490,240 @@
           "rgb": "reset_game?24'd0:{{2{timed_rgb[3:0]}},{2{timed_rgb[7:4]}},{2{timed_rgb[11:8]}}}"
         }
       }
+    },
+    {
+      "id": "bonks-adventure",
+      "name": "Bonk's Adventure",
+      "candidate": true,
+      "note": "Candidate: author's fit 8,934 / 18,480 ALMs, 202 / 308 M10K, +0.120 ns. Kaneko family like Blood Warrior (320x240 raster, 48 MHz clk_sys, 6 MHz pixel enable). Blank signals are delayed two clk_sys cycles like the author's own sync/enable signals.",
+      "project_dir": "Bonks_Adventure/source",
+      "revision": "bonk_pocket",
+      "base_zip": "Bonks_Adventure/BonksAdventure_Pocket.zip",
+      "watch": ["Bonks_Adventure/"],
+      "integration": {
+        "top": "Bonks_Adventure/source/core/core_top.sv",
+        "glue_module": "bonk_pocket_native_boot",
+        "glue_instance": "native",
+        "master_clk": 48000000,
+        "line_length": 320,
+        "slot": {
+          "req": "dataslot_requestwrite", "id": "dataslot_requestwrite_id",
+          "ack": "dataslot_requestwrite_ack", "ok": "dataslot_requestwrite_ok"
+        },
+        "rewire": [
+          {
+            "module": "gp2_pocket_apf_loader", "instance": "loader",
+            "nets": {
+              "dataslot_requestwrite": "loader_slot_req",
+              "dataslot_requestwrite_ack": "loader_slot_ack",
+              "dataslot_requestwrite_ok": "loader_slot_ok"
+            }
+          },
+          {
+            "module": "gp2_pocket_av_p012", "instance": "av",
+            "nets": { "cont1_key": "cont1_key_ana", "cont2_key": "cont2_key_ana", "video_rgb": "video_rgb_core" }
+          }
+        ],
+        "chain": [
+          {
+            "file": "Bonks_Adventure/source/core/bonk_pocket_native_boot.sv",
+            "module": "bonk_pocket_native_boot",
+            "child_instance": "game",
+            "tap": { "locked": "pll_locked", "rgb": "video_rgb" }
+          },
+          {
+            "file": "Bonks_Adventure/source/core/bonk_pocket_game.sv",
+            "module": "bonk_pocket_game",
+            "tap": {
+              "clk": "clk_sys",
+              "ce": "ce_d[1]",
+              "hs": "hs_d[1]",
+              "vs": "vs_d[1]",
+              "hblank": { "expr": "hb", "delay": 2 },
+              "vblank": { "expr": "vb", "delay": 2 }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "great-1000-miles-rally-2",
+      "name": "Great 1000 Miles Rally 2",
+      "candidate": true,
+      "note": "Candidate: author's fit 12,056 ALMs / 252 M10K; same Kaneko template as Bonk's Adventure (320x240, 48 MHz clk_sys). With the layer about 14,000 ALMs and 259 M10K: tight.",
+      "project_dir": "Great_1000_Miles_Rally_2/source",
+      "revision": "rally2_pocket",
+      "base_zip": "Great_1000_Miles_Rally_2/Great1000MilesRally2_Pocket.zip",
+      "watch": ["Great_1000_Miles_Rally_2/"],
+      "integration": {
+        "top": "Great_1000_Miles_Rally_2/source/core/core_top.sv",
+        "glue_module": "rally2_pocket_native_boot",
+        "glue_instance": "native",
+        "master_clk": 48000000,
+        "line_length": 320,
+        "slot": {
+          "req": "dataslot_requestwrite", "id": "dataslot_requestwrite_id",
+          "ack": "dataslot_requestwrite_ack", "ok": "dataslot_requestwrite_ok"
+        },
+        "rewire": [
+          {
+            "module": "gp2_pocket_apf_loader", "instance": "loader",
+            "nets": {
+              "dataslot_requestwrite": "loader_slot_req",
+              "dataslot_requestwrite_ack": "loader_slot_ack",
+              "dataslot_requestwrite_ok": "loader_slot_ok"
+            }
+          },
+          {
+            "module": "gp2_pocket_av_p012", "instance": "av",
+            "nets": { "cont1_key": "cont1_key_ana", "cont2_key": "cont2_key_ana", "video_rgb": "video_rgb_core" }
+          }
+        ],
+        "chain": [
+          {
+            "file": "Great_1000_Miles_Rally_2/source/core/rally2_pocket_native_boot.sv",
+            "module": "rally2_pocket_native_boot",
+            "child_instance": "game",
+            "tap": { "locked": "pll_locked", "rgb": "video_rgb" }
+          },
+          {
+            "file": "Great_1000_Miles_Rally_2/source/core/rally2_pocket_game.sv",
+            "module": "rally2_pocket_game",
+            "tap": {
+              "clk": "clk_sys",
+              "ce": "ce_d[1]",
+              "hs": "hs_d[1]",
+              "vs": "vs_d[1]",
+              "hblank": { "expr": "hb", "delay": 2 },
+              "vblank": { "expr": "vb", "delay": 2 }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "asuka-and-asuka",
+      "name": "Asuka & Asuka",
+      "candidate": true,
+      "note": "Candidate: custom integration with exact text patches (the data-slot admission logic and the video stage live in core_top). 320x240 raster, 48 MHz clk_sys. Author's fit not published.",
+      "project_dir": "Asuka_and_Asuka/source/asuka/P011_CACHE_WRITE_PHASE",
+      "revision": "ap_core",
+      "base_zip": "Asuka_and_Asuka/Asuka_Pocket.zip",
+      "watch": ["Asuka_and_Asuka/"],
+      "integration": {
+        "top": "Asuka_and_Asuka/source/asuka/P011_CACHE_WRITE_PHASE/rtl/core_top.sv",
+        "master_clk": 48000000,
+        "line_length": 320,
+        "slot": {
+          "req": "dataslot_requestwrite",
+          "id": "dataslot_requestwrite_id",
+          "ack": "dataslot_requestwrite_ack",
+          "ok": "dataslot_requestwrite_ok"
+        },
+        "rewire": [],
+        "patches": [
+          {
+            "old": "wire dataslot_requestwrite_ack=dataslot_requestwrite;",
+            "new": "wire dataslot_requestwrite_ack,dataslot_requestwrite_ok;\n assign loader_slot_ack=loader_slot_req;"
+          },
+          {
+            "old": "wire dataslot_requestwrite_ok=dataslot_requestwrite&&status_boot_done",
+            "new": "assign loader_slot_ok=loader_slot_req&&status_boot_done"
+          },
+          {
+            "old": "else if(dataslot_requestwrite_ok)admitted<=1;",
+            "new": "else if(loader_slot_ok)admitted<=1;"
+          },
+          {
+            "old": "asuka_pocket_pad p1(clk_74a,clk_sys,!locked,cont1_key,",
+            "new": "asuka_pocket_pad p1(clk_74a,clk_sys,!locked,cont1_key_ana,"
+          },
+          {
+            "old": "asuka_pocket_pad p2(clk_74a,clk_sys,!locked,cont2_key,",
+            "new": "asuka_pocket_pad p2(clk_74a,clk_sys,!locked,cont2_key_ana,"
+          },
+          {
+            "old": "{r,g,b},hb,vb,hs,vs,video_rgb,video_de,",
+            "new": "{r,g,b},hb,vb,hs,vs,video_rgb_core,video_de,"
+          },
+          {
+            "old": "  else bridge_rd_data=0;",
+            "new": "  else if(ana_bridge_hit)bridge_rd_data=ana_bridge_rd_data;\n  else bridge_rd_data=0;"
+          }
+        ],
+        "inline_tap": {
+          "clk": "clk_sys",
+          "locked": "locked",
+          "ce": "pixel_ce",
+          "hs": "hs",
+          "vs": "vs",
+          "hblank": "hb",
+          "vblank": "vb",
+          "rgb": "(rom_ready&&host_running_sync[1])?{r,g,b}:24'd0"
+        }
+      }
+    },
+    {
+      "id": "bonze-adventure",
+      "name": "Bonze Adventure",
+      "candidate": true,
+      "note": "Candidate: author's fit 11,520 / 18,480 ALMs, 211 / 308 RAM blocks. Same core_top template as Asuka & Asuka (data-slot admission and video stage inside core_top), handled with exact text patches; 320x224 raster, 48 MHz clk_sys.",
+      "project_dir": "Bonze_Adventure/source/bonzeadv/P011_SPEED_SYNTHESIS",
+      "revision": "ap_core",
+      "base_zip": "Bonze_Adventure/BonzeAdventure_Pocket.zip",
+      "watch": ["Bonze_Adventure/"],
+      "integration": {
+        "top": "Bonze_Adventure/source/bonzeadv/P011_SPEED_SYNTHESIS/rtl/core_top.sv",
+        "master_clk": 48000000,
+        "line_length": 320,
+        "slot": {
+          "req": "dataslot_requestwrite",
+          "id": "dataslot_requestwrite_id",
+          "ack": "dataslot_requestwrite_ack",
+          "ok": "dataslot_requestwrite_ok"
+        },
+        "rewire": [],
+        "patches": [
+          {
+            "old": "wire dataslot_requestwrite_ack=dataslot_requestwrite;",
+            "new": "wire dataslot_requestwrite_ack,dataslot_requestwrite_ok;\n assign loader_slot_ack=loader_slot_req;"
+          },
+          {
+            "old": "wire dataslot_requestwrite_ok=dataslot_requestwrite&&status_boot_done",
+            "new": "assign loader_slot_ok=loader_slot_req&&status_boot_done"
+          },
+          {
+            "old": "else if(dataslot_requestwrite_ok)admitted<=1;",
+            "new": "else if(loader_slot_ok)admitted<=1;"
+          },
+          {
+            "old": "asuka_pocket_pad p1(clk_74a,clk_sys,!locked,cont1_key,",
+            "new": "asuka_pocket_pad p1(clk_74a,clk_sys,!locked,cont1_key_ana,"
+          },
+          {
+            "old": "asuka_pocket_pad p2(clk_74a,clk_sys,!locked,cont2_key,",
+            "new": "asuka_pocket_pad p2(clk_74a,clk_sys,!locked,cont2_key_ana,"
+          },
+          {
+            "old": "{r,g,b},hb,vb,hs,vs,video_rgb,video_de,",
+            "new": "{r,g,b},hb,vb,hs,vs,video_rgb_core,video_de,"
+          },
+          {
+            "old": "  else bridge_rd_data=0;",
+            "new": "  else if(ana_bridge_hit)bridge_rd_data=ana_bridge_rd_data;\n  else bridge_rd_data=0;"
+          }
+        ],
+        "inline_tap": {
+          "clk": "clk_sys",
+          "locked": "locked",
+          "ce": "pixel_ce",
+          "hs": "hs",
+          "vs": "vs",
+          "hblank": "hb",
+          "vblank": "vb",
+          "rgb": "(rom_ready&&host_running_sync[1])?{r,g,b}:24'd0"
+        }
+      }
     }
   ]
 }

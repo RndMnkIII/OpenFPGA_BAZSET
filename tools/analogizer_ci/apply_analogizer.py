@@ -10,6 +10,15 @@ core-specific part is the "tap": the names of the core's own native raster signa
 (clock, pixel enable, syncs, blanks, RGB).  They live in .github/analogizer/cores.json
 under the core's "integration" key.
 
+Cores whose slot/pad/video nets are consumed by several instances (not by one "glue" instance) list them in
+"rewire" (module, instance, nets to rename) and name their data-slot nets in "slot".  A tap expression may be
+{"expr": "...", "delay": N}: the generator then registers it N cycles on the level's own "clk" tap, which gives the
+same alignment as the author's own delayed sync/enable signals.
+
+Cores whose top level owns the raster and the data-slot logic list "inline_tap" (tap expressions evaluated in the top
+module, no glue instance) and "patches" (exact text replacements, each must match exactly "count" times, default 1:
+the generator stops if the author's text changes).
+
 "links" (optional) lists symlinks the author's own build layout needs (for example a relative
 MIF path that only resolves from another folder); they are created in the working tree only.
 
@@ -200,28 +209,47 @@ def rewrite_top(text, integ):
         fail("core_top already instantiates bazset_analogizer (hand-made support): "
              "remove 'integration' from cores.json for this core")
     top = integ.get("top_module", "core_top")
-    glue_mod, glue_inst = integ["glue_module"], integ["glue_instance"]
+    glue_mod, glue_inst = integ.get("glue_module"), integ.get("glue_instance")
+    inline = integ.get("inline_tap")
+    if not inline and not (glue_mod and glue_inst):
+        fail("integration needs glue_module and glue_instance (or inline_tap)")
     mclk, length = int(integ["master_clk"]), int(integ["line_length"])
     ntsc, pal = phase_incs(mclk)
     cb = colorburst(mclk)
 
-    # 1) rewire the glue instance
-    code = blank_comments(text)
-    op, cl = instance_span(code, glue_mod, glue_inst)
-    body = text[op + 1: cl]
-    for net, new in REWIRE:
-        pat = re.compile(rf"(\.\w+\s*\(\s*){net}(\s*\))")
-        found = pat.findall(blank_comments(body))
-        if len(found) != 1:
-            fail(f"glue instance '{glue_mod} {glue_inst}': net '{net}' connected {len(found)} times (expected 1)")
-        body = pat.sub(rf"\g<1>{new}\g<2>", body)
-    j = len(body) - 1
-    cbody = blank_comments(body)
-    while cbody[j].isspace():
-        j -= 1
-    body = (body[: j + 1] + ",\n .ana_clk(ana_clk),.ana_locked(ana_locked),.ana_ce(ana_ce),.ana_hs(ana_hs),.ana_vs(ana_vs),\n"
-            " .ana_hblank(ana_hblank),.ana_vblank(ana_vblank),.ana_rgb(ana_rgb)" + body[j + 1:])
-    text = text[: op + 1] + body + text[cl:]
+    # 1) rewire the instances that consume the data-slot, pad and video nets
+    slot = integ.get("slot", {"req": "slot_req", "id": "slot_id", "ack": "slot_ack", "ok": "slot_ok"})
+    rewire = integ.get("rewire")
+    if rewire is None:
+        if not glue_mod:
+            fail("an inline integration must list 'rewire' (it may be empty when 'patches' do the renaming)")
+        rewire = [{
+            "module": glue_mod, "instance": glue_inst,
+            "nets": {slot["req"]: "loader_slot_req", slot["ack"]: "loader_slot_ack", slot["ok"]: "loader_slot_ok",
+                     "cont1_key": "cont1_key_ana", "cont2_key": "cont2_key_ana", "video_rgb": "video_rgb_core"}}]
+    for r in rewire:
+        code = blank_comments(text)
+        op, cl = instance_span(code, r["module"], r["instance"])
+        body = text[op + 1: cl]
+        for net, new in r["nets"].items():
+            pat = re.compile(rf"(\.\w+\s*\(\s*){re.escape(net)}(\s*\))")
+            found = pat.findall(blank_comments(body))
+            if len(found) != 1:
+                fail(f"instance '{r['module']} {r['instance']}': net '{net}' connected {len(found)} times (expected 1)")
+            body = pat.sub(rf"\g<1>{new}\g<2>", body)
+        text = text[: op + 1] + body + text[cl:]
+    if not inline:
+        # the glue instance also receives the exported native raster
+        code = blank_comments(text)
+        op, cl = instance_span(code, glue_mod, glue_inst)
+        body = text[op + 1: cl]
+        j = len(body) - 1
+        cbody = blank_comments(body)
+        while cbody[j].isspace():
+            j -= 1
+        body = (body[: j + 1] + ",\n .ana_clk(ana_clk),.ana_locked(ana_locked),.ana_ce(ana_ce),.ana_hs(ana_hs),.ana_vs(ana_vs),\n"
+                " .ana_hblank(ana_hblank),.ana_vblank(ana_vblank),.ana_rgb(ana_rgb)" + body[j + 1:])
+        text = text[: op + 1] + body + text[cl:]
 
     # 2) cartridge-port block
     lines = text.split("\n")
@@ -241,19 +269,20 @@ def rewrite_top(text, integ):
     lines[a: b + 1] = ["// Cartridge port: driven by the Analogizer adapter (bazset_analogizer below)."]
     text = "\n".join(lines)
 
-    # 3) bridge read-back window
+    # 3) bridge read-back window (skipped when a patch already wired ana_bridge_hit into the author's block)
     code = blank_comments(text)
-    ms = [m for m in re.finditer(r"always\s*@\s*\*\s*begin", code)]
-    ms = [m for m in ms if "bridge_rd_data" in code[m.start(): closing_end(code, m.end() - 5) + 3]]
-    if len(ms) != 1:
-        fail(f"bridge_rd_data combinational block found {len(ms)} times (expected 1)")
-    endi = closing_end(code, ms[0].end() - 5)
-    k = endi - 1
-    while code[k].isspace():
-        k -= 1
-    if code[k] != ";":
-        fail("bridge_rd_data block does not end with a statement")
-    text = (text[: k + 1] + "\n else if(ana_bridge_hit) bridge_rd_data=ana_bridge_rd_data;\n" + text[k + 1:])
+    if not re.search(r"\bana_bridge_hit\b", code):
+        ms = [m for m in re.finditer(r"always\s*@\s*\*\s*begin", code)]
+        ms = [m for m in ms if "bridge_rd_data" in code[m.start(): closing_end(code, m.end() - 5) + 3]]
+        if len(ms) != 1:
+            fail(f"bridge_rd_data combinational block found {len(ms)} times (expected 1)")
+        endi = closing_end(code, ms[0].end() - 5)
+        k = endi - 1
+        while code[k].isspace():
+            k -= 1
+        if code[k] != ";":
+            fail("bridge_rd_data block does not end with a statement")
+        text = (text[: k + 1] + "\n else if(ana_bridge_hit) bridge_rd_data=ana_bridge_rd_data;\n" + text[k + 1:])
 
     # 4) declarations after the module header
     code = blank_comments(text)
@@ -270,9 +299,14 @@ def rewrite_top(text, integ):
     # 5) final instantiation, before endmodule of the top
     code = blank_comments(text)
     _, _, endmod = module_span(code, top)
+    src = glue_mod if glue_mod else top
+    if inline and set(inline) != set(TAP_KEYS):
+        fail(f"inline_tap must define {sorted(set(TAP_KEYS) - set(inline))}")
+    tap_text = (" // Analogizer export only (generated from .github/analogizer/cores.json).\n"
+                + tap_assigns(inline, "the top module")) if inline else ""
     inst = f"""
 // ---------------------------------------------------------------------------
-// Analogizer (always on), generated. Native raster exported by {glue_mod}:
+// Analogizer (always on), generated. Native raster exported by {src}:
 // clk_vid {mclk} Hz, {length} visible pixels per line. Provisional sync timing.
 // Pocket video is untouched except for the optional "blank Pocket screen"
 // setting, which only zeroes active-area pixels (APF control words kept).
@@ -288,9 +322,9 @@ bazset_analogizer #(
  .bridge_endian_little(bridge_endian_little),.bridge_addr(bridge_addr),.bridge_rd(bridge_rd),
  .bridge_wr(bridge_wr),.bridge_wr_data(bridge_wr_data),
  .bridge_rd_hit(ana_bridge_hit),.bridge_rd_data(ana_bridge_rd_data),
- .slot_req(slot_req),.slot_id(slot_id),
+ .slot_req({slot['req']}),.slot_id({slot['id']}),
  .core_slot_req(loader_slot_req),.core_slot_ack(loader_slot_ack),.core_slot_ok(loader_slot_ok),
- .slot_ack(slot_ack),.slot_ok(slot_ok),
+ .slot_ack({slot['ack']}),.slot_ok({slot['ok']}),
  .cont1_key_in(cont1_key),.cont2_key_in(cont2_key),.cont1_key_out(cont1_key_ana),.cont2_key_out(cont2_key_ana),
  .clk_vid(ana_clk),.ce_pix(ana_ce),.r(ana_rgb[23:16]),.g(ana_rgb[15:8]),.b(ana_rgb[7:0]),
  .hs(ana_hs),.vs(ana_vs),.hblank(ana_hblank),.vblank(ana_vblank),
@@ -303,7 +337,12 @@ bazset_analogizer #(
  .cart_pin30_pwroff_reset(cart_pin30_pwroff_reset),
  .cart_tran_pin31(cart_tran_pin31),.cart_tran_pin31_dir(cart_tran_pin31_dir));
 """
-    text = text[:endmod] + inst.lstrip("\n") + text[endmod:]
+    text = text[:endmod] + tap_text + inst.lstrip("\n") + text[endmod:]
+    code = blank_comments(text)
+    for net in ("loader_slot_req", "loader_slot_ack", "loader_slot_ok", "cont1_key_ana", "cont2_key_ana", "video_rgb_core"):
+        if len(re.findall(rf"\b{net}\b", code)) < 3:
+            fail(f"net '{net}' is declared and wired to the Analogizer but nothing in the core uses it "
+                 f"(add it to 'rewire' or 'patches')")
     return notice("instantiates bazset_analogizer (cartridge port, SNAC pads, analogizer.bin slot)") + text
 
 
@@ -321,6 +360,29 @@ def chain_of(integ):
     if "chain" in integ:
         return integ["chain"]
     return [{"file": integ["glue"], "module": integ["glue_module"], "tap": integ["tap"]}]
+
+
+def tap_assigns(own, where):
+    """Verilog for a level's own tap expressions (plain assigns, or registered copies for {"expr","delay"})."""
+    bad = set(own) - set(TAP_KEYS)
+    if bad:
+        fail(f"tap keys {sorted(bad)} are not valid (valid: {TAP_KEYS})")
+    body = ""
+    for k in TAP_KEYS:
+        if k not in own:
+            continue
+        v = own[k]
+        if isinstance(v, dict):  # registered copy, aligned like the author's own delayed signals
+            n = int(v.get("delay", 0))
+            clk = own.get("clk")
+            if n < 1 or not isinstance(clk, str) or not v.get("expr"):
+                fail(f"tap '{k}' in {where}: a delayed tap needs expr, delay >= 1 and a 'clk' tap on the same level")
+            body += (f" reg [{n - 1}:0] ana_{k}_dly=0;\n always @(posedge {clk}) ana_{k}_dly<="
+                     + (f"{{ana_{k}_dly[{n - 2}:0],({v['expr']})}}" if n > 1 else f"({v['expr']})") + ";\n"
+                     f" assign ana_{k}=ana_{k}_dly[{n - 1}];\n")
+        else:
+            body += f" assign ana_{k}={v};\n"
+    return body
 
 
 def rewrite_chain(texts, integ):
@@ -349,10 +411,7 @@ def rewrite_chain(texts, integ):
         # 1) the module's own assigns, before its endmodule
         code = blank_comments(text)
         _, close, endmod = module_span(code, lvl["module"])
-        body = ""
-        for k in TAP_KEYS:
-            if k in own:
-                body += f" assign ana_{k}={own[k]};\n"
+        body = tap_assigns(own, f)
         # 2) forward what the child exports into this module's ports
         if i + 1 < len(chain):
             nxt = chain[i + 1]
@@ -418,15 +477,34 @@ def main():
         qsf = Path(core["project_dir"]) / f"{core['revision']}.qsf"
         old = {}
         new = {}
-        old[integ["top"]] = (root / integ["top"]).read_text(encoding="utf-8")
-        new[integ["top"]] = rewrite_top(old[integ["top"]], integ)
+
+        def load(f):
+            if f not in old:
+                old[f] = (root / f).read_text(encoding="utf-8")
+            return old[f]
+
+        # exact text patches on the author's sources, applied before the standard rewrite
+        pre = {}
+        for pch in integ.get("patches", []):
+            f = pch.get("file", integ["top"])
+            t = pre.get(f, load(f))
+            n, want = t.count(pch["old"]), int(pch.get("count", 1))
+            if n != want:
+                fail(f"patch in {f}: text found {n} times (expected {want}): {pch['old'][:70]!r}")
+            pre[f] = t.replace(pch["old"], pch["new"])
+        top = integ["top"]
+        new[top] = rewrite_top(pre.get(top, load(top)), integ)
         texts = {}
-        for lvl in chain_of(integ):
-            texts.setdefault(lvl["file"], (root / lvl["file"]).read_text(encoding="utf-8"))
-        old.update(texts)
-        touched = rewrite_chain(texts, integ)
+        for lvl in chain_of(integ) if (integ.get("glue_module") and not integ.get("inline_tap")) else []:
+            texts.setdefault(lvl["file"], pre.get(lvl["file"], load(lvl["file"])))
+        for f in texts:
+            load(f)
+        touched = rewrite_chain(texts, integ) if texts else set()
         for f in sorted(touched):
             new[f] = notice("exports native video timing for the Analogizer video path") + texts[f]
+        for f, t in pre.items():
+            if f != top and f not in new:
+                new[f] = notice("renames nets for the Analogizer data-slot router") + t
         q = str(qsf).replace(os.sep, "/")
         old[q] = (root / qsf).read_text(encoding="utf-8")
         new[q] = rewrite_qsf(old[q], core["project_dir"])
