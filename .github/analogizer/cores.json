@@ -1036,14 +1036,52 @@
     {
       "id": "taito-f2",
       "name": "Taito F2",
-      "enabled": false,
       "candidate": true,
-      "integration_pending": true,
-      "note": "Integration pending: the author's original sources are compiled with the baseline option to see whether the core fits and closes timing on its own. It is never packaged without the Analogizer layer.",
+      "note": "Candidate: the original fits with 14,534 / 18,480 ALMs (79 %) and meets timing in the baseline run (setup +0.876 ns, hold +0.013 ns). With the full layer (about 1,900 ALMs) it is close to the size where UPL stopped fitting. Flat core_top that exposes the native raster itself: 53.372 MHz clk_sys with a pixel enable, 320 visible pixels.",
       "project_dir": "Taito_F2/source/framework_P101",
       "revision": "ap_core",
       "base_zip": "Taito_F2/Taito_F2_Pocket.zip",
-      "watch": ["Taito_F2/"]
+      "watch": ["Taito_F2/"],
+      "integration": {
+        "top": "Taito_F2/source/framework_P101/core/core_top_P016_rotation.v",
+        "master_clk": 53372000,
+        "line_length": 320,
+        "inline_tap": {
+          "clk": "clk",
+          "locked": "1'b1",
+          "ce": "ce",
+          "hs": "hs",
+          "vs": "vs",
+          "hblank": "hb",
+          "vblank": "vb",
+          "rgb": "{r,g,b}"
+        },
+        "rewire": [
+          {
+            "module": "f2_host_game",
+            "instance": "game",
+            "nets": {
+              "slot_req": "loader_slot_req",
+              "slot_ack": "loader_slot_ack",
+              "slot_ok": "loader_slot_ok"
+            }
+          }
+        ],
+        "patches": [
+          {
+            "old": "src_data({cont2_key[31:28]==4'd3,cont1_key[31:28]==4'd3,",
+            "new": "src_data({cont2_key_ana[31:28]==4'd3,cont1_key_ana[31:28]==4'd3,"
+          },
+          {
+            "old": "cont4_key[15:0],cont3_key[15:0],cont2_key[15:0],cont1_key[15:0]}),",
+            "new": "cont4_key[15:0],cont3_key[15:0],cont2_key_ana[15:0],cont1_key_ana[15:0]}),"
+          },
+          {
+            "old": "{r,g,b},video_rgb,video_de,video_skip,video_hs,video_vs);",
+            "new": "{r,g,b},video_rgb_core,video_de,video_skip,video_hs,video_vs);"
+          }
+        ]
+      }
     },
     {
       "id": "zero-team-usa",
