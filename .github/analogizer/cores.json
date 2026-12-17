@@ -954,6 +954,61 @@
           }
         ]
       }
+    },
+    {
+      "id": "seta-68k",
+      "name": "Seta 68K Arcade Collection",
+      "candidate": true,
+      "note": "Candidate: author's timing +0.120 ns (P069R). Native clk_sys is 96 MHz with a pixel enable; widest raster 384 pixels. The Analogizer is clocked from clk_sys with the author's own ce/hs/vs/hb/vb (after the Zombie Raid reticle). Pad words are replaced inside the pad mailbox, the video output module is renamed by position.",
+      "project_dir": "Seta_68K/source/framework",
+      "revision": "ap_core",
+      "base_zip": "Seta_68K/Seta_68K_Arcade_Collection_Pocket.zip",
+      "watch": ["Seta_68K/"],
+      "integration": {
+        "top": "Seta_68K/source/framework/core/core_top.v",
+        "glue": "Seta_68K/source/platform/seta_pocket_game.sv",
+        "glue_module": "seta_pocket_game",
+        "glue_instance": "game",
+        "master_clk": 96000000,
+        "line_length": 384,
+        "top_tap": {
+          "clk": "clk",
+          "locked": "!cold_reset"
+        },
+        "tap": {
+          "ce": "ce",
+          "hs": "hs",
+          "vs": "vs",
+          "hblank": "hb",
+          "vblank": "vb",
+          "rgb": "de?{red,green,blue}:24'd0"
+        },
+        "rewire": [
+          {
+            "module": "seta_pocket_game",
+            "instance": "game",
+            "nets": {
+              "slot_req": "loader_slot_req",
+              "slot_ack": "loader_slot_ack",
+              "slot_ok": "loader_slot_ok"
+            }
+          }
+        ],
+        "patches": [
+          {
+            "old": "cont2_key[31:28],cont1_key[31:28],",
+            "new": "cont2_key_ana[31:28],cont1_key_ana[31:28],"
+          },
+          {
+            "old": "cont4_key[15:0],cont3_key[15:0],cont2_key[15:0],cont1_key[15:0]}),",
+            "new": "cont4_key[15:0],cont3_key[15:0],cont2_key_ana[15:0],cont1_key_ana[15:0]}),"
+          },
+          {
+            "old": "game_mode,rotation,video_rgb,video_de,",
+            "new": "game_mode,rotation,video_rgb_core,video_de,"
+          }
+        ]
+      }
     }
   ]
 }
