@@ -1,18 +1,18 @@
 # BAZSET Pocket Manager
 
-Windows x64 | v0.1.4
+Windows x64 | v0.1.5
 
-[Download application](https://github.com/bazset/OpenFPGA_BAZSET/releases/download/pocket-manager-public-v0.1.4/BAZSET_Pocket_Manager.zip) · [Release and source](https://github.com/bazset/OpenFPGA_BAZSET/releases/tag/pocket-manager-public-v0.1.4) · [Setup guide and screenshots](https://bazset.github.io/OpenFPGA_BAZSET/pocket-manager/)
+[Download application](https://github.com/bazset/OpenFPGA_BAZSET/releases/download/pocket-manager-public-v0.1.5/BAZSET_Pocket_Manager.zip) · [Release and source](https://github.com/bazset/OpenFPGA_BAZSET/releases/tag/pocket-manager-public-v0.1.5) · [Setup guide and screenshots](https://bazset.github.io/OpenFPGA_BAZSET/pocket-manager/)
 
 Install, update and verify official BAZSET cores; convert your own lawfully obtained local ROM ZIPs. No game-file downloading, third-party core installer or game ROMs included. The local authorization agreement is recorded locally.
 
-## Import external MRA files (new in v0.1.4)
+## Import external MRA files
 
 Select **MRA Import** in the left sidebar. Browse for individual MRA files, select a folder including subfolders, or drag them into the list. The list is remembered locally. Select your own MAME ZIP folder and an export folder, then choose **Build ROMs**.
 
-The importer processes explicitly referenced ZIP alternatives (including split-set parent ZIPs where specified), parts, CRC32, declared MD5, slices, repeats, common interleave maps and replacement/XOR patches. Separate ROM indices are exported separately, not silently combined. Existing exports are never overwritten; missing or mismatched inputs and unsupported instructions are reported. Only exact size and SHA-256 matches are identified as compatible with the BAZSET catalogue. Other exports remain unverified for Pocket. No core is installed, no SD card is modified automatically, and no game-file retrieval is performed. A MiSTer MRA is not automatically a Pocket-compatible layout. Addressed streams, explicit input-width maps, unusual layouts, and images over 128 MiB need a reviewed converter.
+The importer processes explicitly referenced ZIP alternatives (including split-set parent ZIPs where specified), parts, CRC32, declared MD5 and assembled-image asm_md5 (before patches), slices, repeats, common interleave maps and replacement/XOR patches. Separate ROM indices are exported separately, not silently combined. Existing exports are never overwritten; missing or mismatched inputs and unsupported instructions are reported. Only exact size and SHA-256 matches are identified as compatible with the BAZSET catalogue. Other exports remain unverified for Pocket. No core is installed, no SD card is modified automatically, and no game-file retrieval is performed. A MiSTer MRA is not automatically a Pocket-compatible layout. Nonzero MiSTer load addresses are retained in distinct .indexN.addrXXXXXXXX.rom exports, with no padding or automatic merge. Addressed exports remain unverified for Pocket installation; ambiguous repeated destinations, unsupported maps, unusual layouts and images over 128 MiB are rejected. Detailed MRA activity logs are saved locally under **Settings > Open activity logs**.
 
-The 16 synthetic MRA regression checks passed on Windows x64. Real MAME 0.289 collections and physical Pocket playback have not yet been tested. Run tests/run-mra-tests.ps1 to repeat the fixtures.
+All 28 synthetic MRA regression checks and update-payload extraction passed on Windows x64. Real MAME 0.289 collections and physical Pocket playback have not yet been tested. Run tests/run-mra-tests.ps1 to repeat the fixtures.
 ## Verify an existing collection
 
 Verify is read-only. It recognizes matching ROM contents under supported legacy filenames and case variants, and accepts authentic original APF metadata as well as the renamed version. Absent or incompatible ROMs, changed or missing APF files, filename/reference warnings and actual scan errors are reported separately. Source MAME ZIP-name checks are advisory; Verify does not build ROMs or validate the contents of a split set. Use Install/Repair for conversion or naming migration when needed. Detailed logs are available under **Settings > Open activity logs**.

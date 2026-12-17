@@ -1,3 +1,9 @@
+## December 17, 2026 - Pocket Manager v0.1.5
+
+- Improved external MRA imports with assembled-image asm_md5 verification, separate addressed stream exports, and saved MRA activity logs.
+- 28 synthetic regression checks passed and the updater payload was validated; third-party real-archive conversion and Pocket playback remain unverified.
+- [Public release and downloads](https://github.com/bazset/OpenFPGA_BAZSET/releases/tag/pocket-manager-public-v0.1.5).
+
 ## December 16, 2026 - Locked 'n Loaded 1.0.0
 
 - [Locked 'n Loaded](../Locked_n_Loaded/) released using the exact owner-accepted L002 bitstream. All four internal timing corners pass, active-player reticles, optional white shot flash and normal coin controls. ROM-free Pocket ZIP, verified Windows builder, grayscale marquee and builder-input MRA. Detailed external hardware and Dock qualification not independently logged. [Arcade website](https://bazset.github.io/OpenFPGA_BAZSET/#locked_n_loaded).
