@@ -1,3 +1,10 @@
+## December 17, 2026 - Pocket Manager v0.1.5.2
+
+- Fixed header overlap, sidebar navigation and artwork tile resizing; added icon buttons with Settings at the bottom.
+- Audited 43 color marquees and normalized the collection tile proportions; corrected source-backed gallery choices for 13 reported platforms and introduced exact title matching and read-only previews.
+- Experimental tiles always visible, with downloads controlled by Settings.
+- [Public release and downloads](https://github.com/bazset/OpenFPGA_BAZSET/releases/tag/pocket-manager-public-v0.1.5.2).
+
 ## December 17, 2026 - Pocket Manager v0.1.5.1
 
 - Separate in-development and experimental tiles at the bottom; non-installable previews are informational only.
