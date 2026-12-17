@@ -68,8 +68,8 @@ Three owner-tested vertical shooters: Asuka &amp; Asuka, Earth Joker and Galmede
 <em>Beat ’em up · Horizontal</em><br>
 <strong>1 selectable ROM set</strong><br><br>
 Hip-hop, street brawls and three heroes on wheels.<br><br>
-<img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/B_Rap_Boys/BRapBoys_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-0.1.0--m15-238636?style=flat-square" alt="Download B.Rap Boys 0.1.0-m15"></a><br>
-<sub>Build: M15 (0.1.0-m15) · Three-player mapping documented; external controllers not independently verified</sub><br><br>
+<img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/B_Rap_Boys/BRapBoys_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-0.1.0--m15-238636?style=flat-square" alt="Download B.Rap Boys 0.1.1-m15"></a><br>
+<sub>Build: M15 (0.1.1-m15) · Three-player mapping documented; external controllers not independently verified</sub><br><br>
 <a href="B_Rap_Boys/">Game guide</a> · <a href="B_Rap_Boys/#pocket-setup">Setup</a> · <a href="B_Rap_Boys/#play-controls">Controls</a> · <a href="docs/assets/references/b_rap_boys/street-action-72d0845e.webp">Artwork</a><br><a href="https://www.patreon.com/bazset/posts/b-rap-boys-1992-177829797">Gameplay / release post</a>
 </td>
 </tr>
@@ -140,8 +140,8 @@ Dig underground, collect gems and outsmart falling rocks. BAZSET’s MiSTer core
 <em>Arcade Multi · Horizontal and vertical</em><br>
 <strong>25 selectable ROM sets</strong><br><br>
 10 game families and 25 selectable variants. Vertical shooters and puzzle games; owner-tested P004, experimental timing.<br><br>
-<img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Dooyong_Arcade/Dooyong_Arcade_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-238636?style=flat-square" alt="Download Dooyong Arcade 1.0.0"></a><br>
-<sub>Build: 1.0.0 (P004) · Owner-tested; formal timing failed (-10.791 ns); Dock/multiplayer not independently verified</sub><br><br>
+<img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Dooyong_Arcade/Dooyong_Arcade_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.1-238636?style=flat-square" alt="Download Dooyong Arcade 1.0.1"></a><br>
+<sub>Build: 1.0.1 (P004) · Owner-tested; formal timing failed (-10.791 ns); Dock/multiplayer not independently verified</sub><br><br>
 <a href="Dooyong_Arcade/">Game guide</a> · <a href="Dooyong_Arcade/#pocket-setup">Setup</a> · <a href="Dooyong_Arcade/#play-controls">Controls</a> · <a href="docs/assets/arcade/dooyong-bazset.webp">Artwork</a>
 </td>
 </tr>
