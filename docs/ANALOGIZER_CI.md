@@ -140,6 +140,40 @@ ordering and number formatting differ).
 Limits: the sync timing is the board's own, provisional until checked on a monitor; and a core that was already close to the
 size of the device can fail to fit once the layer is added (see the results below).
 
+## Following the original repository
+
+This fork keeps its own Analogizer infrastructure and takes in the original author's work
+automatically. `.github/workflows/sync-upstream.yml` runs every day at 03:37 UTC (and from
+*Actions → Sync upstream → Run workflow*) and calls `tools/analogizer_ci/sync_upstream.sh`:
+
+1. fetch `bazset/OpenFPGA_BAZSET` `main`; nothing new → it stops (`uptodate`);
+2. merge it into `analogizer` with a merge commit, never a rebase or a force push;
+3. check the merged tree **before** pushing: the illustrated catalogue
+   (`tools/sort_arcade_catalogue.py --check`), that every enabled core still has its base ZIP, and a
+   dry run of the build-time generator on every generated core (`apply_analogizer.py --dry-run`),
+   which fails with the pattern that no longer matches;
+4. push, work out which cores the merge touches with the rules `plan_matrix.py` uses for a push, and
+   start `analogizer-build.yml` for those cores with `rolling=true`, so the result updates the
+   rolling `analogizer-latest` pre-release exactly as a push does. A push made with the built-in
+   token does not start other workflows, which is why the build is started explicitly.
+
+When the sync cannot finish it changes nothing, writes the reason to the job summary and fails the
+run, so GitHub notifies you as it does for any failed workflow:
+
+| Status | Meaning | What to do |
+|---|---|---|
+| `conflict` | The merge conflicts (files listed). Usually the README navigation line | Merge `upstream/main` by hand, keep the original text and the Analogizer link |
+| `checks-failed` | The merge is clean but the merged tree fails a check (new upstream layout, a generator pattern, a missing base ZIP) | Adapt `.github/analogizer/cores.json` or `apply_analogizer.py`, then merge |
+| `needs-token` | The original changed a file under `.github/workflows`; GitHub does not let the built-in token push those | Add the secret `SYNC_TOKEN` (fine-grained personal access token with *Contents* and *Workflows* write access to this fork) and run it again, or merge by hand |
+| `push-rejected` | The remote refused the push (the log is in the summary) | Same as above when it mentions workflow files |
+
+Things to know: scheduled workflows only run from the default branch (`main`), so
+`sync-upstream.yml` is kept there too (a copy of the file on `analogizer`; it checks out `analogizer`
+and uses the script from that branch); `main` itself is not synced. A new core added upstream is not
+Analogizer-enabled automatically: it needs an entry in `.github/analogizer/cores.json` (and an
+`integration` block if it should be generated). GitHub pauses scheduled workflows after 60 days
+without repository activity, which the daily sync commits prevent.
+
 ## Results so far
 
 Runs on 2026-12-15, Quartus Prime Lite 17.0.2 Build 602 (the version the cores' `.qsf` name). The
