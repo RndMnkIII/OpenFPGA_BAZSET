@@ -236,8 +236,8 @@ Enter Gottlieb's fantasy arcade adventure with four-direction combat. Hardware t
 <em>Arcade Multi · Mixed</em><br>
 <strong>6 selectable games</strong><br><br>
 Six original arcade titles in one owner-tested Pocket Arcade Multi core, featuring Airwolf, Flashgal, Gyrodine, Legend, Repulse and S.R.D. Mission.<br><br>
-<img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Kyugo_Arcade_Collection/Kyugo_Arcade_Collection_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-238636?style=flat-square" alt="Download Kyugo Arcade Collection 1.0.0"></a><br>
-<sub>1.0.0 (P001) · Owner-tested</sub><br><br>
+<img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Kyugo_Arcade_Collection/Kyugo_Arcade_Collection_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.1-238636?style=flat-square" alt="Download Kyugo Arcade Collection 1.0.1"></a><br>
+<sub>1.0.1 (P001; artwork fix) · Owner-tested</sub><br><br>
 <a href="Kyugo_Arcade_Collection/">Game guide</a> · <a href="Kyugo_Arcade_Collection/#pocket-setup">Setup</a> · <a href="Kyugo_Arcade_Collection/#play-controls">Controls</a> · <a href="Kyugo_Arcade_Collection/mra/README.md">MRAs</a> · <a href="docs/assets/arcade/kyugo/marquee-color.png">Artwork</a>
 </td>
 </tr>
@@ -381,7 +381,7 @@ Three arcade game families: Seicross (including alternate title Sector Zone), Fr
 <strong>27 supported game profiles</strong><br><br>
 27 candidate arcade game profiles for Analogue Pocket, from Dragon Unit to Gundhara. Timing-closed, owner-tested build.<br><br>
 <img src="https://img.shields.io/badge/STATUS-RELEASED-238636?style=flat-square" alt="Released"><br>
-<sub>1.0.0 (P069R) · Owner-tested Pocket; Dock not separately verified</sub><br><br>
+<sub>1.0.1 (P069R; artwork fix) · Owner-tested Pocket; Dock not separately verified</sub><br><br>
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seta_68K/Seta_68K_Arcade_Collection_Pocket.zip">Download ZIP</a> ? <a href="Seta_68K/">Game guide</a> · <a href="Seta_68K/#pocket-setup">Installation</a> · <a href="Seta_68K/#play-controls">Control notes</a> · <a href="https://images.launchbox-app.com/4ba42157-60d0-475d-97c0-94667f77a940.jpg">Artwork</a><br><a href="Seta_68K/#supported-games">Game list</a>
 </td>
 </tr>

@@ -7,7 +7,7 @@
 
 <img src="../docs/assets/arcade/kyugo/marquee-color.png" width="720" alt="Kyugo Arcade Collection marquee">
 
-![Released](https://img.shields.io/badge/STATUS-RELEASED-16a34a?style=for-the-badge) ![Core](https://img.shields.io/badge/CORE-1.0.0-555?style=for-the-badge)
+![Released](https://img.shields.io/badge/STATUS-RELEASED-16a34a?style=for-the-badge) ![Core](https://img.shields.io/badge/CORE-1.0.1-555?style=for-the-badge)
 
 [![Download core](https://img.shields.io/badge/DOWNLOAD-CORE_ZIP-238636?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Kyugo_Arcade_Collection/Kyugo_Arcade_Collection_Pocket.zip) [![ROM Builder EXE](https://img.shields.io/badge/DOWNLOAD-Windows_ROM_Builder-238636?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Kyugo_Arcade_Collection/BAZSET_Kyugo_ROM_Builder.exe)
 
@@ -15,7 +15,7 @@
 
 </div>
 
-**Released · 1.0.0 (P001) · Mixed**
+**Released · 1.0.1 (P001) · Mixed**
 
 Six original arcade titles in one owner-tested Pocket Arcade Multi core, featuring Airwolf, Flashgal, Gyrodine, Legend, Repulse and S.R.D. Mission.
 
@@ -86,3 +86,7 @@ Original MiSTer FPGA board by RodimusFVC (commit b8616b9fb4bb2644db667774afdfc8b
 [Patreon](https://www.patreon.com/c/bazset) · [Slop Goblins Discord](https://discord.gg/epjZXhukK) · [X](https://x.com/bazset_)
 
 **Happy Gaming!**
+
+
+### 1.0.1 (2026-12-17) — marquee correction
+Corrected the native 521 × 165 Pocket grayscale encoding using the existing original artwork. The tested FPGA bitstream, ROM builder, MRA files and game profiles are unchanged.

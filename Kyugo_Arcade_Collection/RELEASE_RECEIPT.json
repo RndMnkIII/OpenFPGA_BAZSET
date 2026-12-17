@@ -1,11 +1,11 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "build": "P001",
   "owner_hardware_result": "Owner confirmed working on Analogue Pocket 2026-12-15; same bitstream originally privately tested",
   "tested_bitstream_sha256": "3abededd42ab6f645f233452af5d21d8100e8f06d82695913aa0441143406816",
   "bitstream_unchanged": true,
-  "zip_sha256": "74555c85506972faa7618514e413894a8b0b6422f925d1b53cffd52fc26b53f4",
-  "zip_bytes": 634460,
+  "zip_sha256": "c52c95ff47c3a2d85574d4a57810d0c3ba64bf47935c97f78bc9fedb17d943e0",
+  "zip_bytes": 633372,
   "builder_sha256": "c12dd5995a5261c7aeb4d8791997a8931a7f2a57b207f3c13da95d42606ee610",
   "mra_sets": 6,
   "roms_in_zip": false,
@@ -28,5 +28,23 @@
   "library_registration_pr": "https://github.com/openfpga-library/analogue-pocket/pull/2367",
   "library_validator_run": "https://github.com/openfpga-library/analogue-pocket/actions/runs/49592871964",
   "library_validator_result": "download_core: validator exit code 0; issue closed; source registration PR merged; final generated inventory refresh pending at last check",
-  "manager_presets_note": "ZIP preserves six original optional game presets; their bytes are identical to core input.json. Manager manifest omits those redundant presets because current app accepts only Assets/Cores/Platforms; installation and all six local ROM hashes passed."
+  "manager_presets_note": "ZIP preserves six original optional game presets; their bytes are identical to core input.json. Manager manifest omits those redundant presets because current app accepts only Assets/Cores/Platforms; installation and all six local ROM hashes passed.",
+  "artwork_fix": {
+    "date": "2026-12-17",
+    "previous_release": {
+      "version": "1.0.0",
+      "sha256": "74555c85506972faa7618514e413894a8b0b6422f925d1b53cffd52fc26b53f4",
+      "bytes": 634460,
+      "native_sha256": "99a5e17c15b0e25cf8ec18f4e09bb3d9b2bca487bd433b65733e18e2027f2f59"
+    },
+    "native_sha256": "3c4fcef90d9c82aeda75202e120b9b3ef5506510d9662070a91b71d768bcdace",
+    "format": "521x165 native grayscale, column-major right-to-left, inverted 8-bit samples in little-endian 16-bit words",
+    "roundtrip_matches_original_png": true,
+    "bitstream_unchanged": true,
+    "changed_zip_members": [
+      "Platforms/_images/kyugo.bin",
+      "Cores/bazset.Kyugo/core.json"
+    ],
+    "hardware_retested": false
+  }
 }
