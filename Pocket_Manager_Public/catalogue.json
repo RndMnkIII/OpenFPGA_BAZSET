@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": "c0d04942cb6f8a1af54733953e24819b9c81d2cb",
+  "revision": "838ba3ce90cb097cdd4d7255fbe41756524716c9",
   "cores": [
     {
       "id": "asuka_and_asuka",
@@ -165,10 +165,10 @@
     {
       "id": "b_rap_boys",
       "title": "B.Rap Boys",
-      "version": "0.1.0-m15",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/122767b8accd423cda80f5d22971ef718e942860/B_Rap_Boys/BRapBoys_Pocket.zip",
-      "package_sha256": "6e7eeabf20647697dc644d94e72dd18e9e1f82ece0fb2f2812ad8ed550d5b1e4",
-      "package_size": 941476,
+      "version": "0.1.1-m15",
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/838ba3ce90cb097cdd4d7255fbe41756524716c9/B_Rap_Boys/BRapBoys_Pocket.zip",
+      "package_sha256": "ba4f7b415b35e82d8d8920a813360159794a9717148897ce552232a88b782db6",
+      "package_size": 940595,
       "core_ids": [
         "bazset.BRapBoys"
       ],
@@ -198,7 +198,7 @@
         },
         {
           "path": "Cores/bazset.BRapBoys/core.json",
-          "sha256": "ac7777b5918b9818a366d50a1f9f1defe00daf5fc7725b27bba14775cd55515d",
+          "sha256": "7e16c0cc5a20c4bf40ec4955c8bc8bfab4a2a82d3ad2f9fd260f93129d3ef7ce",
           "size": 798
         },
         {
@@ -238,7 +238,7 @@
         },
         {
           "path": "Platforms/_images/brapboys.bin",
-          "sha256": "e4433637a58a95a0fd1cde39beec66a9bfcac0c58bee494ae02da4228f04bb2d",
+          "sha256": "de2095714a8bb685f7008841dd44a9c7363a0e67bbd6988022ee5815893de32a",
           "size": 171930
         },
         {
@@ -266,12 +266,12 @@
           ]
         }
       ],
-      "release_date": "2026-12-10",
+      "release_date": "2026-12-17",
       "studio": "Kaneko · 1992",
       "description": "Hip-hop, street brawls and three heroes on wheels.",
-      "artwork_sha256": "91ac62e50ad54b2d7c75b64f31c7292a3d6280ca05843da3e8b2761f4a28a085",
-      "artwork_size": 92471,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/91ac62e50ad54b2d7c75b64f31c7292a3d6280ca05843da3e8b2761f4a28a085.jpg",
+      "artwork_sha256": "c7b769eb2a1d4caea2ea9b09816890f037387030bd39a68870b2b44d9f702573",
+      "artwork_size": 151938,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/c7b769eb2a1d4caea2ea9b09816890f037387030bd39a68870b2b44d9f702573.jpg",
       "first_release_at": "2026-12-10T14:27:35+00:00"
     },
     {
@@ -892,10 +892,10 @@
     {
       "id": "dooyong_arcade",
       "title": "Dooyong Arcade",
-      "version": "1.0.0",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/122767b8accd423cda80f5d22971ef718e942860/Dooyong_Arcade/Dooyong_Arcade_Pocket.zip",
-      "package_sha256": "d29125e89361244dcd886d70c90db37778d8841735e2610ebb106506b6c9af55",
-      "package_size": 1029101,
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/838ba3ce90cb097cdd4d7255fbe41756524716c9/Dooyong_Arcade/Dooyong_Arcade_Pocket.zip",
+      "package_sha256": "dc70f88de4d685b8c92915a67f233990ec2a6a3f33e273a87c65a5d80549fa3b",
+      "package_size": 1035912,
       "core_ids": [
         "bazset.Dooyong"
       ],
@@ -1165,7 +1165,7 @@
         },
         {
           "path": "Cores/bazset.Dooyong/core.json",
-          "sha256": "af1dd31adc634ec92bd7f4aebe33da8a48fe205f8f982d7d7f4c3cd04842d3c2",
+          "sha256": "9a52276beff1e5bc4bbf554ed7d840d5cfaa158a17cbcf0efc160b35a0a6ade7",
           "size": 780
         },
         {
@@ -1205,7 +1205,7 @@
         },
         {
           "path": "Platforms/_images/dooyong.bin",
-          "sha256": "b6ac2c38c2f5056c01ced4557344d72e6bcab03ff574b58e29e46f94a5fd7ba2",
+          "sha256": "2cae1e2f6e0ec96481d5324ac2e89d68497dcd450517a1daa44f1b73ecdb0b4a",
           "size": 171930
         },
         {
@@ -1575,12 +1575,12 @@
           ]
         }
       ],
-      "release_date": "2026-12-12",
+      "release_date": "2026-12-17",
       "studio": "Dooyong - 1990-1996",
       "description": "10 game families and 25 selectable variants. Vertical shooters and puzzle games; owner-tested P004, experimental timing.",
-      "artwork_sha256": "888b9fdc9f35e51ef85a16cc916a98a77cc5ce1e0f73350f2ab108802048f0a1",
-      "artwork_size": 75855,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/888b9fdc9f35e51ef85a16cc916a98a77cc5ce1e0f73350f2ab108802048f0a1.jpg",
+      "artwork_sha256": "33067490e0f4e4cf256e5370c7145e16dc032fcb85423e3dd9f428467c074e1a",
+      "artwork_size": 132140,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/33067490e0f4e4cf256e5370c7145e16dc032fcb85423e3dd9f428467c074e1a.jpg",
       "first_release_at": "2026-12-13T02:00:52+00:00"
     },
     {
@@ -10761,7 +10761,7 @@
       "first_release_at": "2026-12-16T00:37:00.260464Z"
     }
   ],
-  "generated_at": "2026-12-17T17:44:44.201474+00:00",
+  "generated_at": "2026-12-17T17:56:54.186008+00:00",
   "previews": [
     {
       "id": "cps3",
