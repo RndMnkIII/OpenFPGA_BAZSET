@@ -44,7 +44,8 @@ module bazset_analogizer #(
     parameter [26:0]  COLORBURST_RANGE = {7'd40, 10'd200, 10'd240}, // {start, NTSC end, PAL end} in clk_vid cycles
     parameter [15:0]  CONFIG_SLOT_ID   = 16'd10,      // data.json id of analogizer.bin
     parameter [7:0]   CONFIG_ADDR      = 8'hF7,       // data.json address 0xF7000000
-    parameter integer N64_PADS         = 2            // N64 pads (SNAC type 0x15) the core polls: 1..4 (ports above it are left alone)
+    parameter integer N64_PADS         = 2,           // N64 pads (SNAC type 0x15) the core polls: 1..4 (ports above it are left alone)
+    parameter integer LEAN             = 0            // 1: no scandoubler / HQ2x (size-saving build for big cores; 15 kHz outputs and SNAC unchanged)
 )(
     // ---------------------------------------------------------------- APF host
     input  wire        clk_74a,
@@ -171,7 +172,8 @@ openFPGA_Pocket_Analogizer #(
     .MASTER_CLK_FREQ           ( MASTER_CLK_FREQ ),
     .LINE_LENGTH               ( LINE_LENGTH     ),
     .ADDRESS_ANALOGIZER_CONFIG ( CONFIG_ADDR     ),
-    .N64_PADS                  ( N64_PADS        )
+    .N64_PADS                  ( N64_PADS        ),
+    .LEAN                      ( LEAN            )
 ) analogizer (
     .clk_74a                   ( clk_74a               ),
     .i_clk                     ( clk_vid               ),

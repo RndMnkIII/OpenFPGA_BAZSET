@@ -124,6 +124,7 @@
         "glue": "Taito_L_System/source/P005/core/taitol_pocket_glue.sv",
         "glue_module": "taitol_pocket_glue",
         "glue_instance": "io",
+        "lean": true,
         "master_clk": 26661120,
         "line_length": 320,
         "tap": {
@@ -153,6 +154,7 @@
         "glue": "UPL_Arcade_Collection/source/rtl/licensed_upl_pocket_glue.sv",
         "glue_module": "licensed_upl_pocket_glue",
         "glue_instance": "io",
+        "lean": true,
         "master_clk": 24000000,
         "line_length": 256,
         "tap": {
@@ -372,6 +374,7 @@
         "top": "Mr_Do_Castle_Family/source/apf_build_P005/core/core_top.v",
         "glue_module": "family_pocket_glue",
         "glue_instance": "io",
+        "lean": true,
         "master_clk": 49152000,
         "line_length": 256,
         "chain": [

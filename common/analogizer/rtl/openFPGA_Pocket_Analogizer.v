@@ -72,7 +72,7 @@
 `default_nettype none
 `timescale 1ns / 1ps
 
-module openFPGA_Pocket_Analogizer #(parameter MASTER_CLK_FREQ=50_000_000, parameter LINE_LENGTH, parameter ADDRESS_ANALOGIZER_CONFIG=8'hF7, parameter N64_PADS=2) (
+module openFPGA_Pocket_Analogizer #(parameter MASTER_CLK_FREQ=50_000_000, parameter LINE_LENGTH, parameter ADDRESS_ANALOGIZER_CONFIG=8'hF7, parameter N64_PADS=2, parameter LEAN=0) (
 	input  wire clk_74a,
 	input  wire i_clk,
 	input  wire i_rst_apf, //active High (i_clk domain)
@@ -430,29 +430,43 @@ end
 	);
 
 	wire ce_pix_Sd ;
-	scandoubler_2 #(.LENGTH(LINE_LENGTH), .HALF_DEPTH(0)) sd
-	(
-		.clk_vid(i_clk),
-		.hq2x(SC_fx[2]),
+	// LEAN=1 (a size-saving build for cores that do not fit with the full layer): no scandoubler and no HQ2x. The
+	// "scandoubler" and "hq2x" options then pass the 15 kHz video through unchanged. The RGBS, YPbPr, Y/C and SNAC
+	// paths are unaffected.
+	generate if (LEAN) begin : g_lean
+		assign ce_pix_Sd  = CE;
+		assign Hsync_Sd   = HS;
+		assign Vsync_Sd   = VS;
+		assign Hblank_Sd  = HBL;
+		assign Vblank_Sd  = VBL;
+		assign R_Sd       = R_fix[7:0]&{8{ANALOGIZER_DE}};
+		assign G_Sd       = G_fix[7:0]&{8{ANALOGIZER_DE}};
+		assign B_Sd       = B_fix[7:0]&{8{ANALOGIZER_DE}};
+	end else begin : g_full
+		scandoubler_2 #(.LENGTH(LINE_LENGTH), .HALF_DEPTH(0)) sd
+		(
+			.clk_vid(i_clk),
+			.hq2x(SC_fx[2]),
 
-		.ce_pix(CE),
-		.hs_in(HS),
-		.vs_in(VS),
-		.hb_in(HBL),
-		.vb_in(VBL),
-		.r_in({R_fix[7:0]&{8{ANALOGIZER_DE}}}),
-		.g_in({G_fix[7:0]&{8{ANALOGIZER_DE}}}),
-		.b_in({B_fix[7:0]&{8{ANALOGIZER_DE}}}),
+			.ce_pix(CE),
+			.hs_in(HS),
+			.vs_in(VS),
+			.hb_in(HBL),
+			.vb_in(VBL),
+			.r_in({R_fix[7:0]&{8{ANALOGIZER_DE}}}),
+			.g_in({G_fix[7:0]&{8{ANALOGIZER_DE}}}),
+			.b_in({B_fix[7:0]&{8{ANALOGIZER_DE}}}),
 
-		.ce_pix_out(ce_pix_Sd),
-		.hs_out(Hsync_Sd),
-		.vs_out(Vsync_Sd),
-		.hb_out(Hblank_Sd),
-		.vb_out(Vblank_Sd),
-		.r_out(R_Sd),
-		.g_out(G_Sd),
-		.b_out(B_Sd)
-	);
+			.ce_pix_out(ce_pix_Sd),
+			.hs_out(Hsync_Sd),
+			.vs_out(Vsync_Sd),
+			.hb_out(Hblank_Sd),
+			.vb_out(Vblank_Sd),
+			.r_out(R_Sd),
+			.g_out(G_Sd),
+			.b_out(B_Sd)
+		);
+	end endgenerate
 
 	reg Hsync_SL, Vsync_SL, Hblank_SL, Vblank_SL ;
 	reg [7:0] R_SL, G_SL, B_SL ;

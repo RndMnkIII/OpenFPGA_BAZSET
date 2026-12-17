@@ -29,6 +29,10 @@ carries the APF reset_n at the top) and "exports" (extra signals threaded up fro
 every level: name, width, expr evaluated in the origin module, levels = origin first, top last, each upper level
 naming the instance of the previous level's module).
 
+"lean": true builds the layer without the scandoubler and HQ2x (bazset_analogizer parameter LEAN=1): a size-saving
+build for cores that do not fit with the full layer. The 15 kHz RGBS / YPbPr / Y/C outputs and the SNAC pads are
+unchanged; the scandoubler and HQ2x options of analogizer.bin then pass the 15 kHz video through.
+
 "links" (optional) lists symlinks the author's own build layout needs (for example a relative
 MIF path that only resolves from another folder); they are created in the working tree only. With "if_missing": true
 a link is made only when the author's tree does not have the file (the four unmodified APF template files that Seta
@@ -379,6 +383,7 @@ def rewrite_top(text, integ):
         slot_conn = (f".slot_req({slot['req']}),.slot_id({slot['id']}),\n"
                      " .core_slot_req(loader_slot_req),.core_slot_ack(loader_slot_ack),.core_slot_ok(loader_slot_ok),\n"
                      f" .slot_ack({slot['ack']}),.slot_ok({slot['ok']}),")
+    lean_param = "\n .LEAN(1)," if integ.get("lean") else ""
     inst = f"""
 // ---------------------------------------------------------------------------
 // Analogizer (always on), generated. Native raster exported by {src}:
@@ -389,7 +394,7 @@ def rewrite_top(text, integ):
 assign video_rgb=(ana_pocket_blank&&video_de)?24'd0:video_rgb_core;
 
 bazset_analogizer #(
- .MASTER_CLK_FREQ({mclk}),.LINE_LENGTH({length}),
+ .MASTER_CLK_FREQ({mclk}),.LINE_LENGTH({length}),{lean_param}
  .NTSC_PHASE_INC(40'd{ntsc}),.PAL_PHASE_INC(40'd{pal}),
  .COLORBURST_RANGE({{7'd{cb[0]},10'd{cb[1]},10'd{cb[2]}}})
 ) analogizer_if(
