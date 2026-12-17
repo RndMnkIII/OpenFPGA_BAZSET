@@ -152,6 +152,12 @@ jobs:
           git checkout FETCH_HEAD -- "${PROJECT_DIR%%/*}"
           echo "Original sources of ${PROJECT_DIR%%/*} taken from main $(git rev-parse --short FETCH_HEAD)"
 
+      - name: Refuse to package a core whose Analogizer integration is still pending
+        if: env.BASELINE != 'true' && matrix.integration_pending == true
+        run: |
+          echo "::error::${{ matrix.id }} has no Analogizer integration yet (integration_pending in cores.json): only the 'baseline' option may build it."
+          exit 1
+
       - name: Apply the Analogizer integration to the author's sources (generated cores)
         if: env.BASELINE != 'true'
         env:

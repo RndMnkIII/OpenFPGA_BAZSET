@@ -1009,6 +1009,150 @@
           }
         ]
       }
+    },
+    {
+      "id": "sega-system-1-2",
+      "name": "Sega System 1/2",
+      "enabled": false,
+      "candidate": true,
+      "integration_pending": true,
+      "note": "Integration pending: the author's original sources are compiled with the baseline option to see whether the core fits and closes timing on its own. It is never packaged without the Analogizer layer.",
+      "project_dir": "Sega_System_1_2/source",
+      "revision": "ap_core",
+      "base_zip": "Sega_System_1_2/SegaSystem12_Pocket.zip",
+      "watch": ["Sega_System_1_2/"]
+    },
+    {
+      "id": "taito-f2",
+      "name": "Taito F2",
+      "enabled": false,
+      "candidate": true,
+      "integration_pending": true,
+      "note": "Integration pending: the author's original sources are compiled with the baseline option to see whether the core fits and closes timing on its own. It is never packaged without the Analogizer layer.",
+      "project_dir": "Taito_F2/source/framework_P101",
+      "revision": "ap_core",
+      "base_zip": "Taito_F2/Taito_F2_Pocket.zip",
+      "watch": ["Taito_F2/"]
+    },
+    {
+      "id": "zero-team-usa",
+      "name": "Zero Team USA",
+      "enabled": false,
+      "candidate": true,
+      "integration_pending": true,
+      "note": "Integration pending: the author's original sources are compiled with the baseline option to see whether the core fits and closes timing on its own. It is never packaged without the Analogizer layer.",
+      "project_dir": "Zero_Team_USA/source/project_candidate_p011za_cop_fm_INDEPENDENT",
+      "revision": "ap_core",
+      "base_zip": "Zero_Team_USA/ZeroTeamUSA_Pocket.zip",
+      "watch": ["Zero_Team_USA/"]
+    },
+    {
+      "id": "diamond-run",
+      "name": "Diamond Run",
+      "enabled": false,
+      "candidate": true,
+      "integration_pending": true,
+      "note": "Integration pending: the author's original sources are compiled with the baseline option to see whether the core fits and closes timing on its own. It is never packaged without the Analogizer layer.",
+      "project_dir": "Diamond_Run/source/build",
+      "revision": "DiamondRunPocket",
+      "base_zip": "Diamond_Run/Diamond_Run_Pocket.zip",
+      "watch": ["Diamond_Run/"]
+    },
+    {
+      "id": "turtle-ship",
+      "name": "Turtle Ship",
+      "enabled": false,
+      "candidate": true,
+      "integration_pending": true,
+      "note": "Integration pending: the author's original sources are compiled with the baseline option to see whether the core fits and closes timing on its own. It is never packaged without the Analogizer layer.",
+      "project_dir": "Turtle_Ship/build",
+      "revision": "TurtleShipPocket",
+      "base_zip": "Turtle_Ship/TurtleShip_Pocket.zip",
+      "watch": ["Turtle_Ship/"]
+    },
+    {
+      "id": "mr-do",
+      "name": "Mr. Do!",
+      "enabled": false,
+      "candidate": true,
+      "integration_pending": true,
+      "note": "Integration pending: the author's original sources are compiled with the baseline option to see whether the core fits and closes timing on its own. It is never packaged without the Analogizer layer.",
+      "project_dir": "Mr_Do/source/P014/apf_candidate",
+      "revision": "ap_core",
+      "base_zip": "Mr_Do/MrDo_Pocket.zip",
+      "watch": ["Mr_Do/"]
+    },
+    {
+      "id": "galaxian-hardware",
+      "name": "Galaxian Hardware",
+      "enabled": false,
+      "candidate": true,
+      "integration_pending": true,
+      "note": "Integration pending: the author's original sources are compiled with the baseline option to see whether the core fits and closes timing on its own. It is never packaged without the Analogizer layer.",
+      "project_dir": "Galaxian_Hardware/source/p117_gameplay_candidate",
+      "revision": "ap_core",
+      "base_zip": "Galaxian_Hardware/Galaxian_Hardware_Pocket.zip",
+      "watch": ["Galaxian_Hardware/"]
+    },
+    {
+      "id": "mug-smashers",
+      "name": "Mug Smashers",
+      "enabled": false,
+      "candidate": true,
+      "integration_pending": true,
+      "note": "Integration pending: the author's original sources are compiled with the baseline option to see whether the core fits and closes timing on its own. It is never packaged without the Analogizer layer.",
+      "project_dir": "Mug_Smashers/source/pocket/P011_apf_ready/apf_project",
+      "revision": "ap_core",
+      "base_zip": "Mug_Smashers/MugSmashers_Pocket.zip",
+      "watch": ["Mug_Smashers/"]
+    },
+    {
+      "id": "the-berlin-wall",
+      "name": "The Berlin Wall",
+      "enabled": false,
+      "candidate": true,
+      "integration_pending": true,
+      "note": "Integration pending: the author's original sources are compiled with the baseline option to see whether the core fits and closes timing on its own. It is never packaged without the Analogizer layer.",
+      "project_dir": "The_Berlin_Wall/source/fpga",
+      "revision": "berlinwall_pocket",
+      "base_zip": "The_Berlin_Wall/BerlinWall_Pocket.zip",
+      "watch": ["The_Berlin_Wall/"]
+    },
+    {
+      "id": "gals-panic-ii",
+      "name": "Gals Panic II",
+      "enabled": false,
+      "candidate": true,
+      "integration_pending": true,
+      "note": "Integration pending: the author's original sources are compiled with the baseline option to see whether the core fits and closes timing on its own. It is never packaged without the Analogizer layer.",
+      "project_dir": "Gals_Panic_II/source/pocket_p029_crash_diagnostics/fpga",
+      "revision": "gp2_pocket",
+      "base_zip": "Gals_Panic_II/GalsPanicII_Pocket.zip",
+      "watch": ["Gals_Panic_II/"]
+    },
+    {
+      "id": "dragon-gun",
+      "name": "Dragon Gun",
+      "enabled": false,
+      "candidate": true,
+      "integration_pending": true,
+      "note": "Integration pending: the author's original sources are compiled with the baseline option to see whether the core fits and closes timing on its own. It is never packaged without the Analogizer layer.",
+      "project_dir": "Dragon_Gun/source",
+      "revision": "DragonGunPocket_P007_Q025_bankb48",
+      "base_zip": "Dragon_Gun/Dragon_Gun_Pocket.zip",
+      "watch": ["Dragon_Gun/"]
+    },
+    {
+      "id": "locked-n-loaded",
+      "name": "Locked n Loaded",
+      "enabled": false,
+      "candidate": true,
+      "integration_pending": true,
+      "note": "Integration pending: the author's original sources are compiled with the baseline option to see whether the core fits and closes timing on its own. It is never packaged without the Analogizer layer.",
+      "project_dir": "Locked_n_Loaded/source",
+      "revision": "DragonGunPocket_P007_Q025_bankb48",
+      "base_zip": "Locked_n_Loaded/Locked_n_Loaded_Pocket.zip",
+      "watch": ["Locked_n_Loaded/"]
     }
   ]
 }

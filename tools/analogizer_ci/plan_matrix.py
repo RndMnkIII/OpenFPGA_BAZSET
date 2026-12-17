@@ -24,8 +24,12 @@ CORES = CFG["cores"]
 #   passes. With "enabled": false a candidate is left out of 'all' and of shared-layer builds: it is retried only when
 #   its own sources change (the author's updates) or when named.
 # "enabled": false without "candidate": built only when named.
-ON = [c for c in CORES if c.get("enabled", True)]
-RETRY = [c for c in CORES if c.get("enabled", True) or c.get("candidate", False)]
+# "integration_pending": true: the Analogizer integration of this core is not written yet. The entry exists so that the
+#   author's original sources can be compiled (the 'baseline' option) to see whether the core fits and closes timing on
+#   its own. It is never part of 'all', of shared-layer builds or of push builds, and the workflow refuses to package it.
+PENDING = lambda c: bool(c.get("integration_pending", False))
+ON = [c for c in CORES if c.get("enabled", True) and not PENDING(c)]
+RETRY = [c for c in CORES if (c.get("enabled", True) or c.get("candidate", False)) and not PENDING(c)]
 
 
 def read_changed():
