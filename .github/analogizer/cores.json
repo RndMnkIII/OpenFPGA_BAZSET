@@ -959,7 +959,7 @@
       "id": "seta-68k",
       "name": "Seta 68K Arcade Collection",
       "candidate": true,
-      "note": "Candidate: author's timing +0.120 ns (P069R). Native clk_sys is 96 MHz with a pixel enable; widest raster 384 pixels. The Analogizer is clocked from clk_sys with the author's own ce/hs/vs/hb/vb (after the Zombie Raid reticle). The author does not ship the four unmodified APF template files (mf_datatable, mf_ddio_bidir_12: SOURCE_PROVENANCE.md says to take them from the pinned open-fpga/core-template), so the build links them from the identical copies in Qix. Pad words are replaced inside the pad mailbox, the video output module is renamed by position.",
+      "note": "Candidate: author's timing +0.120 ns (P069R). Native clk_sys is 96 MHz with a pixel enable; widest raster 384 pixels. The Analogizer is clocked from clk_sys with the author's own ce/hs/vs/hb/vb (after the Zombie Raid reticle). The author does not ship the four unmodified APF template files (mf_datatable, mf_ddio_bidir_12: SOURCE_PROVENANCE.md says to take them from the pinned open-fpga/core-template), so the build links them from the identical copies in Qix. The author's reset audit (p040_reset_recovery.sdc, P044) lists every register that the PLL qualifier chain feeds, so the layer's lock input is tied high instead of being taken from that chain. Pad words are replaced inside the pad mailbox, the video output module is renamed by position.",
       "project_dir": "Seta_68K/source/framework",
       "revision": "ap_core",
       "base_zip": "Seta_68K/Seta_68K_Arcade_Collection_Pocket.zip",
@@ -979,7 +979,7 @@
         "line_length": 384,
         "top_tap": {
           "clk": "clk",
-          "locked": "!cold_reset"
+          "locked": "1'b1"
         },
         "tap": {
           "ce": "ce",
