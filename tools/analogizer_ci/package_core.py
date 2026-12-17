@@ -12,7 +12,8 @@ With --author / --name-suffix the package becomes a separate core that installs 
 original one: Cores/<author>.<shortname><suffix>/, and any Assets/<platform>/<old id>/ folder
 is renamed to the new id (Assets/<platform>/common/ is shared and stays). core.json gets the
 new author and shortname (and --url), --icon replaces the author icon (icon.bin), info.txt
-gets a notice in front and ANALOGIZER_BUILD.txt is added. Platform ids are not changed.
+gets a notice in front and ANALOGIZER_BUILD.txt is added. Platform ids are not changed. The version stays
+the original core's; --release-date sets date_release to the day the build is generated.
 The ROM Builder EXE, START_HERE, artwork, licences and every other entry are copied
 byte for byte, so the builder keeps the SHA-256 it was validated with (Golden Rule 61:
 the ROM contract does not change, so the passing builder is reused).
@@ -22,6 +23,7 @@ upstream version or date bump is never undone. The repository's own JSON is only
 compared (warnings).
 """
 import argparse
+import datetime
 import hashlib
 import json
 import sys
@@ -111,7 +113,8 @@ def asset_folder_report(names, renamed_assets, data_obj, analogizer_slot):
     return copy_parts, not core_specific
 
 
-def build_notice(old_id, new_id, display, renamed_assets, has_common, copy_parts, roms_in_common):
+def build_notice(old_id, new_id, display, renamed_assets, has_common, copy_parts, roms_in_common,
+                 version=None, release_date=None, date_is_build=False):
     lines = [
         "%s - Analogizer build" % display,
         "Core folder: Cores/%s (the original core is Cores/%s)" % (new_id, old_id),
@@ -120,6 +123,9 @@ def build_notice(old_id, new_id, display, renamed_assets, has_common, copy_parts
         "controllers, including N64 pads), made by RndMnkIII. It was not made, tested or",
         "supported by the original author, and it has not been tested on hardware.",
         "It installs next to the original core; it does not replace it.",
+        "Version %s is the original core's version. %s" % (
+            version, ("Release date %s is the day this build was generated." % release_date)
+            if date_is_build else ("Release date %s is the original core's." % release_date)),
         "",
         "Settings: put analogizer.bin (Analogizer Toolbox) in Assets/analogizer/common/.",
         "Without it the core behaves as a normal Pocket core.",
@@ -208,6 +214,7 @@ def main():
     ap.add_argument("--name-suffix", default="", help="appended to the core's shortname, e.g. _Analogizer")
     ap.add_argument("--url", default="", help="metadata url of the variant (at most 63 characters)")
     ap.add_argument("--icon", default="", help="author icon (icon.bin, %d bytes) for the variant" % ICON_SIZE)
+    ap.add_argument("--release-date", default="", help="date_release of the variant, YYYY-MM-DD (the day the build is generated); the version is never changed")
     args = ap.parse_args()
 
     base_path, rbf_path, out = Path(args.base_zip), Path(args.rbf), Path(args.out)
@@ -275,6 +282,17 @@ def main():
     rename_map = {}
     renamed_assets = []
     md_core = core_obj["core"]["metadata"]
+    orig_version, orig_date = md_core.get("version"), md_core.get("date_release")
+    if args.release_date:
+        try:
+            ok = len(args.release_date) == 10 and datetime.date.fromisoformat(args.release_date)
+        except ValueError:
+            ok = False
+        if not ok:
+            fail("--release-date must be a real date written YYYY-MM-DD, got %r" % args.release_date)
+        md_core["date_release"] = args.release_date
+        c1.append("date_release %r -> %r (the day the build was generated; version %r unchanged)"
+                  % (orig_date, args.release_date, orig_version))
     display = md_core.get("description") or md_core["shortname"]
     if args.author or args.name_suffix:
         author, short = new_identity(md_core, args.author, args.name_suffix)
@@ -336,7 +354,8 @@ def main():
             fail("the base ZIP already has %s" % notice_name)
         copy_parts, roms_in_common = asset_folder_report(names, renamed_assets, data_obj, args.slot_id)
         new[notice_name] = build_notice(old_id, new_id, display, renamed_assets, has_common,
-                                        copy_parts, roms_in_common)
+                                        copy_parts, roms_in_common, md_core.get("version"),
+                                        md_core.get("date_release"), bool(args.release_date))
         extra_names.append(notice_name)
 
     sums = "SHA256SUMS.txt"
@@ -379,6 +398,9 @@ def main():
         "base_core_dir": core_dir,
         "assets_renamed": [list(p) for p in renamed_assets],
         "assets_to_copy": [list(p) for p in copy_parts],
+        "core_version": md_core.get("version"),
+        "date_release": md_core.get("date_release"),
+        "original_date_release": orig_date,
         "roms_in_common": roms_in_common,
         "base_zip": str(base_path),
         "base_zip_sha256": sha(base_path.read_bytes()),

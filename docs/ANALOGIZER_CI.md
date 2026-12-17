@@ -52,8 +52,15 @@ timing or fail the validator, `TIMING-FAIL` ZIPs, baseline runs and sweeps never
    `analogizer`, `cartridge_adapter` integer 0), `data.json` (slot 10 `analogizer.bin` at
    `0xF7000000`) and the matching lines of `SHA256SUMS.txt` when the ZIP has one. The ROM Builder
    EXE and everything else stay byte-identical (Golden Rule 61: the ROM contract is unchanged).
-   Metadata is derived from the ZIP's own JSON, so upstream version/date bumps are kept; the repo
+   Metadata is derived from the ZIP's own JSON, so upstream version bumps are kept; the repo
    copy is only compared (warning).
+
+   **Version and date.** `version` is always the original core's: when the fork takes in a new
+   upstream release, the next build carries its number. `date_release` is the day the build is
+   generated (`--release-date "$(date -u +%Y-%m-%d)"`, UTC), not the author's date, because the
+   same version is rebuilt whenever the Analogizer layer or the toolchain changes. The original
+   version and date stay readable in the base ZIP; `.build.json` and the receipt record
+   `core_version`, `date_release` and (receipt) `original_date_release`.
 
    **The package is a separate core** that installs next to the original one. The workflow passes
    `--author RndMnkIII --name-suffix _Analogizer --url https://github.com/RndMnkIII --icon
