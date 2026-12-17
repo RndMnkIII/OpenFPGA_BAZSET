@@ -64,8 +64,11 @@ permissions:
   contents: read
 
 concurrency:
-  group: analogizer-build-${{ github.ref }}
-  cancel-in-progress: true
+  # Pushes to the same branch cancel each other (only the newest matters), but
+  # manual dispatches are independent builds of different cores and must never
+  # cancel one another.
+  group: analogizer-build-${{ github.event_name == 'workflow_dispatch' && github.run_id || github.ref }}
+  cancel-in-progress: ${{ github.event_name != 'workflow_dispatch' }}
 
 jobs:
   plan:
