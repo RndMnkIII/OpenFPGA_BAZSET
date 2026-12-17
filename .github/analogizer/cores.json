@@ -20,6 +20,7 @@
       "id": "brap-boys",
       "name": "B.Rap Boys",
       "enabled": false,
+      "candidate": true,
       "note": "Does not fit with the Analogizer layer (Quartus 17.0.2: 2164 LABs needed, 1848 in the device); without it the original core fits but misses timing by 0.25 ns. Build it by naming the id.",
       "project_dir": "B_Rap_Boys/source/Brap_Boys_Pocket_P001/fpga_m15_runtime",
       "revision": "brap_pocket",
@@ -112,6 +113,7 @@
       "id": "taito-l-system",
       "name": "Taito L System",
       "enabled": false,
+      "candidate": true,
       "note": "Does not fit with the Analogizer layer (Quartus 17.0.2: the design needs more than the 308 M10K blocks; the original uses 2.37 Mbit of 3.15 Mbit and 60 % of the ALMs). The original core does not meet timing in this flow either (setup -0.652 ns). Build it by naming the id.",
       "project_dir": "Taito_L_System/source/P005",
       "revision": "ap_core",
@@ -140,6 +142,7 @@
       "id": "upl-arcade-collection",
       "name": "UPL Arcade Collection",
       "enabled": false,
+      "candidate": true,
       "note": "Does not fit with the Analogizer layer (Quartus 17.0.2: 2042 LABs needed, 1848 in the device); the original core fits (15,793 ALMs, 85 %, setup +1.84 ns). Build it by naming the id.",
       "project_dir": "UPL_Arcade_Collection/source/project",
       "revision": "ap_core",
@@ -330,6 +333,7 @@
       "id": "krull",
       "name": "Krull",
       "enabled": false,
+      "candidate": true,
       "note": "The original core already fails timing in this flow (Quartus 17.0.2: setup -6.29 ns without the layer, -4.86 ns with it; failing path krull_rom_ingress|lane -> i8088 BIU between two game_pll outputs). Not a layer problem. Build it by naming the id with allow_timing_fail; the result is never published.",
       "project_dir": "Krull/source_snapshot/apf_project",
       "revision": "ap_core",
@@ -358,6 +362,7 @@
       "id": "mr-do-castle-family",
       "name": "Mr. Do! Castle Family",
       "enabled": false,
+      "candidate": true,
       "note": "Does not fit with the Analogizer layer (Quartus 17.0.2: the design needs more than the 308 M10K blocks; map stage 2.50 Mbit of 3.15 Mbit, 51 % of the ALMs). Build it by naming the id.",
       "project_dir": "Mr_Do_Castle_Family/source/apf_build_P005",
       "revision": "ap_core",
@@ -390,6 +395,100 @@
             }
           }
         ]
+      }
+    },
+    {
+      "id": "meikyu-jima",
+      "name": "Meikyu Jima",
+      "candidate": true,
+      "note": "Candidate: author's fit 5,022 / 18,480 ALMs (27 %), +0.083 ns; the layer adds about 1,900 ALMs. Same jtkick/M62 glue family as Irem M62: 384 visible pixels, 48 MHz board clock, native 5-bit RGB.",
+      "project_dir": "Meikyu_Jima/source",
+      "revision": "ap_core",
+      "base_zip": "Meikyu_Jima/MeikyuJima_Pocket.zip",
+      "watch": ["Meikyu_Jima/"],
+      "integration": {
+        "top": "Meikyu_Jima/source/core/core_top.v",
+        "glue": "Meikyu_Jima/source/rtl/m77_pocket_glue.sv",
+        "glue_module": "m77_pocket_glue",
+        "glue_instance": "io",
+        "master_clk": 48000000,
+        "line_length": 384,
+        "tap": {
+          "clk": "board_clk",
+          "locked": "locked",
+          "ce": "ce",
+          "hs": "hs",
+          "vs": "vs",
+          "hblank": "!h_active",
+          "vblank": "!v_active",
+          "rgb": "run?{red,red[4:2],green,green[4:2],blue,blue[4:2]}:24'd0"
+        }
+      }
+    },
+    {
+      "id": "kyugo-arcade-collection",
+      "name": "Kyugo Arcade Collection",
+      "candidate": true,
+      "note": "Candidate: same stones_pocket_glue family as Mysterious Stones; 288x224 native raster, 49.152 MHz game clock, 5-bit palette expanded with the author's resistor-ladder function.",
+      "project_dir": "Kyugo_Arcade_Collection/source/project",
+      "revision": "ap_core",
+      "base_zip": "Kyugo_Arcade_Collection/Kyugo_Arcade_Collection_Pocket.zip",
+      "watch": ["Kyugo_Arcade_Collection/"],
+      "integration": {
+        "top": "Kyugo_Arcade_Collection/source/project/core/core_top.v",
+        "glue_module": "stones_pocket_glue",
+        "glue_instance": "io",
+        "master_clk": 49152000,
+        "line_length": 288,
+        "chain": [
+          {
+            "file": "Kyugo_Arcade_Collection/source/project/core/stones_pocket_glue.sv",
+            "module": "stones_pocket_glue",
+            "child_instance": "board",
+            "tap": { "locked": "locked" }
+          },
+          {
+            "file": "Kyugo_Arcade_Collection/source/rtl/kyugo_adapter.sv",
+            "module": "kyugo_adapter",
+            "tap": {
+              "clk": "clk",
+              "ce": "ce",
+              "hs": "hs",
+              "vs": "vs",
+              "hblank": "hb",
+              "vblank": "vb",
+              "rgb": "running?{gun8(r),gun8(g),gun8(b)}:24'd0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "solomons-key",
+      "name": "Solomon's Key",
+      "candidate": true,
+      "note": "Candidate: 256x224 native raster, 48 MHz system clock; the pixel enable is the falling edge of the native pixel clock sampled in sys_clk, exactly as the Pocket video stage samples it.",
+      "project_dir": "Solomons_Key/source/apf_p002",
+      "revision": "ap_core",
+      "base_zip": "Solomons_Key/SolomonsKey_Pocket.zip",
+      "watch": ["Solomons_Key/"],
+      "integration": {
+        "top": "Solomons_Key/source/apf_p002/core/core_top.v",
+        "glue": "Solomons_Key/source/apf_p002/core/platform_glue.sv",
+        "glue_module": "arcade_pocket_board_adapter",
+        "glue_instance": "io",
+        "master_clk": 48000000,
+        "line_length": 256,
+        "tap": {
+          "clk": "sys_clk",
+          "locked": "locked",
+          "ce": "prevp&&!pclk",
+          "hs": "hs",
+          "vs": "vs",
+          "hblank": "hblank||hp>=9'd256",
+          "vblank": "vblank||vp>=9'd224",
+          "rgb": "reset_game?24'd0:{{2{timed_rgb[3:0]}},{2{timed_rgb[7:4]}},{2{timed_rgb[11:8]}}}"
+        }
       }
     }
   ]

@@ -122,6 +122,9 @@ jobs:
     if: needs.plan.outputs.any == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 300
+    # A core marked "candidate" in cores.json may not fit or may miss timing: that leg ends red but does not fail the
+    # workflow run. It is released only when the fit, the timing gate, the packaging and the validator all pass.
+    continue-on-error: ${{ matrix.candidate == true }}
     strategy:
       fail-fast: false
       matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
@@ -183,6 +186,7 @@ jobs:
         run: bash tools/analogizer_ci/run_quartus.sh version
 
       - name: Synthesis, fit and timing analysis
+        id: synth
         run: bash tools/analogizer_ci/run_quartus.sh synth
 
       - name: Resource summary (also when the fit fails)
@@ -305,9 +309,23 @@ jobs:
           TIMING_OK: ${{ steps.timing.outputs.timing_ok }}
           ZIP: ${{ steps.pkg.outputs.zip }}
           VALIDATOR: ${{ steps.validate.outcome }}
+          SYNTH: ${{ steps.synth.outcome }}
+          CANDIDATE: ${{ matrix.candidate }}
+          RC: ${{ steps.rc.outcome }}
         run: |
           {
             echo "### ${{ matrix.name }}"
+            echo ""
+            if [ "$RC" = success ]; then
+              echo "**Result: released candidate** (fit, timing, packaging and validator passed)."
+            elif [ "$SYNTH" != success ]; then
+              echo "**Result: does not fit** (Quartus stopped in synthesis or fitting; see the resource summary and the artifact)."
+            elif [ "$TIMING_OK" != true ]; then
+              echo "**Result: timing not met** (worst slack ${WORST:-n/a} ns)."
+            else
+              echo "**Result: not released** (packaging or validator step failed)."
+            fi
+            if [ "$CANDIDATE" = true ]; then echo ""; echo "Candidate core: a failure here does not fail the workflow run."; fi
             echo ""
             echo "| Item | Result |"
             echo "|---|---|"

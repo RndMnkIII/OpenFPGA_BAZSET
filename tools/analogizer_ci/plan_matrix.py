@@ -18,8 +18,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 CFG = json.loads((ROOT / ".github/analogizer/cores.json").read_text())
 CORES = CFG["cores"]
-# A core with "enabled": false (and a "note") is left out of 'all' and of push builds; naming its id still builds it.
+# "enabled" (default true): the core is part of 'all', of builds triggered by the shared layer and of push builds.
+# "candidate": true: the core is not known to fit yet (or is known not to). It is built like any other core, but a
+#   failure (no fit, timing not met) never turns the workflow red, and the core is released only when everything
+#   passes. With "enabled": false a candidate is left out of 'all' and of shared-layer builds: it is retried only when
+#   its own sources change (the author's updates) or when named.
+# "enabled": false without "candidate": built only when named.
 ON = [c for c in CORES if c.get("enabled", True)]
+RETRY = [c for c in CORES if c.get("enabled", True) or c.get("candidate", False)]
 
 
 def read_changed():
@@ -49,7 +55,7 @@ def select(event, wanted):
     shared = ("common/analogizer/", "tools/analogizer_ci/", ".github/analogizer/", ".github/workflows/analogizer-build.yml")
     if any(f.startswith(shared) for f in files):
         return ON  # the shared layer or the build itself changed: every enabled Analogizer core is affected
-    return [c for c in ON if any(f.startswith(p) for f in files for p in c.get("watch", []))]
+    return [c for c in RETRY if any(f.startswith(p) for f in files for p in c.get("watch", []))]
 
 
 def main():
@@ -64,6 +70,7 @@ def main():
             e.pop("integration", None)  # the job reads it from cores.json (apply_analogizer.py)
             e.setdefault("diag_tcl", "")
             e.setdefault("metadata_dir", "")
+            e["candidate"] = bool(c.get("candidate", False))
             e["seed"] = seed
             e["artifact"] = c["id"] + ("-seed" + seed if seeds else "")
             if seeds:
