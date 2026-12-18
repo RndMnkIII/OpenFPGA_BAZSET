@@ -10,13 +10,13 @@
 
 **CAPCOM • 1996–1999 • ANALOGUE POCKET**
 
-![CORE](https://img.shields.io/badge/CORE-P066%20historical%20preview-8b5cf6?style=for-the-badge) ![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-Experimental%20WIP-d97706?style=for-the-badge)
+![CORE](https://img.shields.io/badge/CORE-P1240%20in%20development-8b5cf6?style=for-the-badge) ![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-Experimental%20WIP-d97706?style=for-the-badge)
 
-**Historical preview · P066**
+**P1240 · In development · 0.1240.0**
 
-P066 did not close timing. Only New Generation and Red Earth have been played in private hardware testing. [Read the preview notes](#pocket-setup).
+P1240 is in development. Setup timing failed by 6.307 ns. Second Impact runs slowly and can show missing or scrambled fighters. Red Earth can show black lines. Third Strike may briefly show corrupted character graphics at fight load. Full boot regression testing is incomplete. [Installation and limitations](#pocket-setup).
 
-[![Download](https://img.shields.io/badge/DOWNLOAD-Experimental_Preview-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/CPS3/CPS3_Pocket.zip)
+[![Download](https://img.shields.io/badge/DOWNLOAD-P1240_Experimental-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/CPS3/CPS3_Pocket.zip)
 
 [Game post on Patreon](https://www.patreon.com/bazset/posts/cps-3-system-177444858) • [Follow BAZSET](https://www.patreon.com/c/bazset) • [X / Twitter](https://x.com/bazset_) • [All BAZSET Cores](../)
 
@@ -33,9 +33,9 @@ P066 did not close timing. Only New Generation and Red Earth have been played in
 
 [Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#cps3) · [Compatibility](../docs/COMPATIBILITY.md)
 
-**Experimental · P066 historical preview · Horizontal**
+**Experimental · P1240 in development · Horizontal**
 
-Title-specific; unverified.
+Setup timing failed. Second Impact runs slowly with fighter glitches. Red Earth can show black lines. Third Strike may show brief graphical corruption. Boot checks incomplete.
 
 **What to watch for**
 
@@ -45,11 +45,11 @@ Watch the same opening exchange twice. Follow the fighters on the first pass and
 
 Capcom's final in-house arcade platform is renowned for expressive hand-drawn fighting-game animation. BAZSET's ongoing Pocket adaptation aims to preserve the original hardware's look and feel within the handheld FPGA's constraints.
 
-| Pocket guide | Fighting system · P066 historical preview |
+| Pocket guide | Fighting system · P1240 in development |
 | :--- | :--- |
 | Original display | Horizontal |
 | Multiplayer | Title-specific. Unverified |
-| ROM input | [Depends on the preview package](#pocket-setup) |
+| ROM input | [MAME 0.289 ZIPs](#pocket-setup) |
 
 [Compatibility dashboard](../docs/COMPATIBILITY.md) · [What’s new](../docs/WHATS_NEW.md) · [Report a core issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
@@ -61,7 +61,7 @@ View the original BAZSET post for gameplay footage and release information. Patr
 
 <a name="arcade-gallery"></a>
 
-## All six games planned for CPS III
+## All six games in the P1240 preview
 
 <details>
 <summary>View the original arcade artwork</summary>
@@ -72,7 +72,7 @@ View the original BAZSET post for gameplay footage and release information. Patr
 
 </details>
 
-The goal is a single Analogue Pocket core supporting the entire original CPS III arcade library. These six titles are the intended lineup, not a claim that every title is already playable on Pocket. See the current development status and experimental P066 caveats below.
+The public Pocket Manager and bundled Windows builder support all six games. Conversion has been verified for every listed set. Gameplay varies by title.
 
 <table>
 <tr>
@@ -140,7 +140,7 @@ For the original Street Fighter III games, learn the three strengths of punches 
 | Sound hardware | CPS III custom audio |
 | Core platform | Analogue Pocket |
 | Pocket port | BAZSET |
-| Core snapshot | P066 historical preview |
+| Core snapshot | P1240 in development |
 | Status | Experimental WIP |
 
 <a name="play-controls"></a>
@@ -159,48 +159,38 @@ Controls and title-specific mappings remain subject to ongoing Pocket developmen
 
 ## 📥 Installation / getting started
 
-> [BAZSET ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md) — general installation help. Use the matched P066 historical preview builder and its package-specific instructions for CPS III.
+### Using BAZSET Pocket Manager
 
-**Historical experimental preview only.** The P066 download is not the latest development build and is not timing closed. See the development status below before testing.
+1. Back up your card, including older CPS III images, settings, saves and recordings. Move old CPS III ROMs out of `Assets/cps3/common` before converting. Old and new files may have different layouts.
+2. Open the [public Pocket Manager](https://bazset.github.io/OpenFPGA_BAZSET/pocket-manager/). In Settings allow experimental downloads, go online and refresh the catalogue.
+3. In **In development**, choose **Capcom CPS III**. Check that the version is **0.1240.0**. Select the games you own, your MAME 0.289 ZIP folder and the SD card. Run the installation.
+4. On Pocket, open Capcom CPS III and select the matching ROM. The diagnostics file is optional.
+
+### Installing manually
+
+[Download P1240](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/CPS3/CPS3_Pocket.zip). Extract the archive on a Windows PC and copy `Cores`, `Platforms` and `Assets` to the SD root. Run `PC Tools/BAZSET_CPS3_ROM_Builder.exe` on the PC. Select a game, choose **Find in folder**, point to your MAME ZIPs and set the destination to the SD root. Choose **VERIFY & BUILD ROM**. The builder writes to `Assets/cps3/common` and refuses to overwrite different files.
+
+| Game | Accepted archive names |
+| --- | --- |
+| Street Fighter III - New Generation (Asia 970204, NO CD, BIOS set 1) | `sfiiin.zip`, `sfiii.zip` |
+| Red Earth (Asia 961121, NO CD) | `redearthn.zip`, `redearth.zip` |
+| JoJo's Venture (Asia 990128, NO CD) | `jojon.zip`, `jojo.zip` |
+| Street Fighter III - 2nd Impact (Asia 970930, NO CD) | `sfiii2n.zip`, `sfiii2.zip` |
+| JoJo's Bizarre Adventure (Europe 991015, NO CD) | `jojoba.zip` |
+| Street Fighter III - 3rd Strike (Japan 990608, NO CD) | `sfiii3n.zip`, `sfiii3.zip` |
+
+Use merged parent archives or supply both parent and clone when needed. Keep your ZIPs intact. No game ROMs or BIOS files are included. [Two offline recipes](mra/README.md) support standard images. The other four games require graphics preprocessing by the manager or Windows builder.
 
 <a name="guide-source"></a>
 
-## ⚙️ Developer information & release notes
+## Developer information and release notes
 
-**Status: Work in progress — not released**
+P1240 is in development. Setup timing failed by 6.307 ns. Second Impact runs slowly and can show missing or scrambled fighters. Red Earth can show black lines. Third Strike may briefly show corrupted character graphics at fight load. Full boot regression testing is incomplete.
 
-BAZSET is actively developing an Analogue Pocket openFPGA port based on the original open-source CPS-3 core by [javi-ivaj — CPS3-FPGA](https://github.com/javi-ivaj/cps3-fpga).
+The original P1240 bitstream was tested on Pocket across the six games. Hold slack was +0.077 ns. Setup slack was -6.307 ns. Freezes or corruption remain possible. The package passed structural checks and matches the original bitstream. The complete source-bound boot audit lacks the behavioral evidence required for clearance. This experimental preview has an explicit exception. The repackaged download has not been retested on physical hardware.
 
-### Current development focus
+[Source and build notes](P1240/README.md) · [Package and converter hashes](P1240_PACKAGE.json) · [ROM Builder guide](../docs/ROM_BUILDER_GUIDE.md)
 
-| Game | Development status |
-| --- | --- |
-| Street Fighter III: New Generation | Boots and is playable in private hardware testing; performance and graphics refinement ongoing. |
-| Red Earth / Warzard | Boots and is playable in private hardware testing; remaining graphics and performance issues under investigation. |
-
-Additional CPS III titles are not yet qualified for this Pocket port.
-
-| Other original CPS III games | Release year | Pocket status |
-| --- | --- | --- |
-| Street Fighter III: 2nd Impact | 1997 | Not qualified |
-| JoJo's Venture | 1998 | Not qualified |
-| Street Fighter III: 3rd Strike | 1999 | Not qualified |
-| JoJo's Bizarre Adventure: Heritage for the Future | 1999 | Not qualified |
-
-### What is available here?
-
-The current development line remains a **source preview**, not a complete buildable core. The [P066 historical source snapshot](P066) is now available, including its original Quartus project, source dependencies, and build instructions. The included [diagnostic recorder RTL](rtl/p373_recorder.sv) is a passive, standalone SystemVerilog module used to investigate rendering deadlines, CPU stalls and memory waits. It does not contain game code, graphics, sound, or ROM data.
-
-The current development priorities are:
-
-- Improve graphics accuracy and gameplay speed.
-- Compare handheld and docked hardware behavior using diagnostic reports.
-- Validate changes in simulation before hardware testing.
-- Publish the complete core when it is ready for release qualification.
-
-### Download the historical preview
-
-[Download P066 Pocket preview ZIP](CPS3_Pocket.zip) ? includes the original P066 bitstream and matching Windows ROM builder. The preview is experimental, not timing closed. Only New Generation and Red Earth have been played in private hardware testing; other titles are unqualified. No game ROMs or private test packages are included. Supply your own lawful game ROMs. The latest development build remains separate.
 
 ### Credits and license
 
@@ -208,7 +198,7 @@ Original CPS-3 core: [javi-ivaj — CPS3-FPGA](https://github.com/javi-ivaj/cps3
 
 Analogue Pocket adaptation and diagnostics: BAZSET.
 
-JTFRAME and Analogue's openFPGA developer framework are acknowledged separately as upstream framework components, not as the authors of the original CPS-3 core. Upstream notices and licenses will be preserved for their respective components.
+JTFRAME and Analogue's openFPGA developer framework are acknowledged separately as upstream framework components, not as the authors of the original CPS-3 core. Upstream notices and licenses are preserved for their respective components.
 
 The included source preview is covered by the project's [GNU GPL v3 license](LICENSE).
 

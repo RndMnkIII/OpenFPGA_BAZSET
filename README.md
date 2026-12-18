@@ -528,10 +528,10 @@ Follow the projects in development. Historical previews may have known issues; s
 <h3><a href="CPS3/">Capcom CPS III</a></h3>
 <strong>Capcom · 1996–1999</strong><br>
 <em>Fighting system · Horizontal</em><br>
-<strong>5 ROM sets in historical preview</strong><br><br>
-Six legendary arcade fighting games, one ambitious FPGA project.<br><br>
-<img src="https://img.shields.io/badge/STATUS-EXPERIMENTAL-b7791f?style=flat-square" alt="Experimental"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/CPS3/CPS3_Pocket.zip"><img src="https://img.shields.io/badge/PREVIEW-0.66.0-b7791f?style=flat-square" alt="Download experimental preview 0.66.0"></a><br>
-<sub>P066 historical preview · Title-specific; unverified</sub><br><br>
+<strong>6 ROM sets in development</strong><br><br>
+All six CPS III games, including Third Strike. P1240 is in development and has timing and graphics issues.<br><br>
+<img src="https://img.shields.io/badge/STATUS-EXPERIMENTAL-b7791f?style=flat-square" alt="Experimental"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/CPS3/CPS3_Pocket.zip"><img src="https://img.shields.io/badge/PREVIEW-0.1240.0-b7791f?style=flat-square" alt="Download experimental preview 0.1240.0"></a><br>
+<sub>P1240 · In development. Setup timing failed. See the game guide for known issues.</sub><br><br>
 <a href="CPS3/">Game guide</a> · <a href="CPS3/#pocket-setup">Availability</a> · <a href="CPS3/#play-controls">Control notes</a> · <a href="docs/assets/cps3-third-strike-flyer.webp">Artwork</a><br><a href="https://www.patreon.com/bazset/posts/cps-3-system-177444858">Gameplay / release post</a>
 </td>
 <td align="center" valign="top" width="50%">

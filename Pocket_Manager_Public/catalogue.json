@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": "838ba3ce90cb097cdd4d7255fbe41756524716c9",
+  "revision": "d45bc97d7461d1296202b738c34bedd3981952b7",
   "cores": [
     {
       "id": "asuka_and_asuka",
@@ -10761,15 +10761,15 @@
       "first_release_at": "2026-12-16T00:37:00.260464Z"
     }
   ],
-  "generated_at": "2026-12-17T18:08:49.310003+00:00",
+  "generated_at": "2026-12-18T13:13:05.535206+00:00",
   "previews": [
     {
       "id": "cps3",
       "title": "Capcom CPS III",
-      "version": "0.66.0",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/e37d35f0448f2b1c8c3aadf41eef2222708f12b1/CPS3/CPS3_Pocket.zip",
-      "package_sha256": "3cc9bfe79d5cf4c1713e899044c63ffbb4266fc8882199c1ce3372aa425d4362",
-      "package_size": 11896072,
+      "version": "0.1240.0",
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/d45bc97d7461d1296202b738c34bedd3981952b7/CPS3/CPS3_Pocket.zip",
+      "package_sha256": "2cb2e540ad0488c62ffa5ff88b303f59d8152f4cd5529977e97698f7b4e78ebf",
+      "package_size": 11999548,
       "core_ids": [
         "bazset.CPS3"
       ],
@@ -10784,18 +10784,18 @@
         },
         {
           "path": "Cores/bazset.CPS3/bitstream.rbf_r",
-          "sha256": "44af719e9a8ccd1658bd8d6d0d58d936383889e6926abd2e78bc71c4942f6881",
-          "size": 2143260
+          "sha256": "d3b7298c96eed8c57fd86e8a7c94dbc7a63fb7886212c9054978dc09c5845f22",
+          "size": 2198168
         },
         {
           "path": "Cores/bazset.CPS3/core.json",
-          "sha256": "0bd811c45f65dbde8e8a5c87f0175f2134160d5f29eaeb17800d8426c3383a6d",
-          "size": 738
+          "sha256": "6aaf7d41604979131fa828dcfc182684572543258e98e0c547bb39ecb8e1f8d0",
+          "size": 740
         },
         {
           "path": "Cores/bazset.CPS3/data.json",
-          "sha256": "464066d3b18f65f9804dd2a23f3b18aca472c50e8e659a36fa92f5aed376bffb",
-          "size": 345
+          "sha256": "efebbf8ce3420b4d605478388e4e2c8d7dbc8095b3e4c56758e21cabf5f6ff79",
+          "size": 665
         },
         {
           "path": "Cores/bazset.CPS3/icon.bin",
@@ -10814,8 +10814,8 @@
         },
         {
           "path": "Cores/bazset.CPS3/interact.json",
-          "sha256": "9a5498ff033ebf754a57823ca1f8e8acebb13631d13901c627abcbfa6a4a1be1",
-          "size": 97
+          "sha256": "e9612538282e7a3e8a5e669b3b9769c83e4d43cb9634ba0532dfbbb72738f5de",
+          "size": 2114
         },
         {
           "path": "Cores/bazset.CPS3/variants.json",
@@ -10829,7 +10829,7 @@
         },
         {
           "path": "Platforms/_images/cps3.bin",
-          "sha256": "6868c4d2e84cc3e6b6eca7b43ee2b3ef5ce157d3dc79ea3c0e1c7a2c633bdb06",
+          "sha256": "07bd59105ac87646ca68e1613738884b3c8a4a80d6905bcdc6d302af69fa365e",
           "size": 171930
         },
         {
@@ -10839,83 +10839,95 @@
         },
         {
           "path": "Assets/cps3/common/README.txt",
-          "sha256": "51c512e0f1856591e049d87ea9e9d8d9dfd53ed48536081d89007d6b9dd414ec",
-          "size": 87
+          "sha256": "3435e7a5c1ef2de8f72d1f478472f8d1c118df3f15d2c7e0e4af926c82fe1a5c",
+          "size": 2440
         }
       ],
-      "adapter": "adapters/by-sha256/cad2817b50143482464457e9a4230a8fc52603733ddc59d7bcddf300d69e7d3e/cps3_experimental_adapter.exe",
-      "adapter_sha256": "cad2817b50143482464457e9a4230a8fc52603733ddc59d7bcddf300d69e7d3e",
+      "adapter": "adapters/by-sha256/07e50bc7ed84ccef6a995a479dd4573a0abc83665b6e54fcd9b8acae674c66b9/cps3_p1240_adapter.exe",
+      "adapter_sha256": "07e50bc7ed84ccef6a995a479dd4573a0abc83665b6e54fcd9b8acae674c66b9",
       "extras": [],
       "mode": "common",
       "games": [
         {
-          "title": "Street Fighter III: New Generation (Asia 970204, NO CD, BIOS set 1)",
-          "output": "Assets/cps3/common/Street Fighter III - New Generation (Asia NO CD).rom",
-          "canonical_output": "Assets/cps3/common/Street Fighter III - New Generation (Asia NO CD).rom",
+          "title": "Street Fighter III - New Generation (Asia 970204, NO CD, BIOS set 1)",
+          "output": "Assets/cps3/common/Street Fighter III - New Generation (Asia 970204, NO CD, BIOS set 1).rom",
+          "canonical_output": "Assets/cps3/common/Street Fighter III - New Generation (Asia 970204, NO CD, BIOS set 1).rom",
           "archives": [
             "sfiiin.zip",
             "sfiii.zip"
           ],
-          "sha256": "613c14a4d25eb769b9f6d0c5a82231495af0aab47791b6dc0ce602fb795b0e92",
-          "size": 46661664,
+          "sha256": "7c3609ebd4a745ac23bfcd0dabdd8f6c4e2883f7a15e7292b7b20b042e9d03c7",
+          "size": 48758816,
           "legacy_outputs": []
         },
         {
           "title": "Red Earth (Asia 961121, NO CD)",
-          "output": "Assets/cps3/common/Red Earth (Asia NO CD).rom",
-          "canonical_output": "Assets/cps3/common/Red Earth (Asia NO CD).rom",
+          "output": "Assets/cps3/common/Red Earth (Asia 961121, NO CD).rom",
+          "canonical_output": "Assets/cps3/common/Red Earth (Asia 961121, NO CD).rom",
           "archives": [
             "redearthn.zip",
             "redearth.zip"
           ],
-          "sha256": "ab09eff3feb8a2e438d7756dbdee8a73f1876ebdd3f4711c97a836b9c689e796",
-          "size": 46661664,
+          "sha256": "8af5375f5a8bcb6f42955db626aa9b6744ea690d4bd86a3e0db6eea6a72d60de",
+          "size": 50855968,
           "legacy_outputs": []
         },
         {
           "title": "JoJo's Venture (Asia 990128, NO CD)",
-          "output": "Assets/cps3/common/JoJo's Venture (Asia NO CD).rom",
-          "canonical_output": "Assets/cps3/common/JoJo's Venture (Asia NO CD).rom",
+          "output": "Assets/cps3/common/JoJo's Venture (Asia 990128, NO CD).rom",
+          "canonical_output": "Assets/cps3/common/JoJo's Venture (Asia 990128, NO CD).rom",
           "archives": [
             "jojon.zip",
             "jojo.zip"
           ],
-          "sha256": "86bccb1e37881245b6e6b29f3c6bc4c98995736d003425140c29c1fa9d22b1b0",
-          "size": 55050272,
+          "sha256": "edd753dcc9cffe7f0463eff2905e2d726140ba9626e1688b62a736e992fdf724",
+          "size": 57147424,
           "legacy_outputs": []
         },
         {
-          "title": "Street Fighter III 2nd Impact: Giant Attack (Asia 970930, NO CD)",
-          "output": "Assets/cps3/common/Street Fighter III - 2nd Impact (Asia NO CD).rom",
-          "canonical_output": "Assets/cps3/common/Street Fighter III - 2nd Impact (Asia NO CD).rom",
+          "title": "Street Fighter III - 2nd Impact (Asia 970930, NO CD)",
+          "output": "Assets/cps3/common/Street Fighter III - 2nd Impact (Asia 970930, NO CD).rom",
+          "canonical_output": "Assets/cps3/common/Street Fighter III - 2nd Impact (Asia 970930, NO CD).rom",
           "archives": [
             "sfiii2n.zip",
             "sfiii2.zip"
           ],
-          "sha256": "9cdb38e2fb02405630ea2e51296c6aee1f699e96ce8045d3b4028e476c524229",
-          "size": 67633184,
+          "sha256": "dbaa14cbe8fab6f548e2d55806c04495e15345ffbf5e6607a6bee395c16890ea",
+          "size": 73924640,
           "legacy_outputs": []
         },
         {
           "title": "JoJo's Bizarre Adventure (Europe 991015, NO CD)",
-          "output": "Assets/cps3/common/JoJo's Bizarre Adventure (Europe NO CD).rom",
-          "canonical_output": "Assets/cps3/common/JoJo's Bizarre Adventure (Europe NO CD).rom",
+          "output": "Assets/cps3/common/JoJo's Bizarre Adventure (Europe 991015, NO CD).rom",
+          "canonical_output": "Assets/cps3/common/JoJo's Bizarre Adventure (Europe 991015, NO CD).rom",
           "archives": [
             "jojoba.zip"
           ],
           "sha256": "4bde77ca3af1915672dcf1815891c6df298b3874ee147e61f095cf552e00ab21",
           "size": 67633184,
           "legacy_outputs": []
+        },
+        {
+          "title": "Street Fighter III - 3rd Strike (Japan 990608, NO CD)",
+          "output": "Assets/cps3/common/Street Fighter III - 3rd Strike (Japan 990608, NO CD).rom",
+          "canonical_output": "Assets/cps3/common/Street Fighter III - 3rd Strike (Japan 990608, NO CD).rom",
+          "archives": [
+            "sfiii3n.zip",
+            "sfiii3.zip"
+          ],
+          "sha256": "a27b5adb3f7ad93489a4b529495ac2c1a8481dac79fc18da5133b2d6d66958fa",
+          "size": 84410400,
+          "legacy_outputs": []
         }
       ],
-      "release_date": "2026-12-07",
-      "studio": "Capcom Â· Experimental",
-      "description": "Historical P066 preview. ROM conversion verified; gameplay, speed and graphics have known limitations. Third Strike is not supported.",
+      "release_date": "2026-12-18",
+      "studio": "Capcom · In development",
+      "description": "P1240 | All six CPS III games. P1240 is in development. Setup timing failed by 6.307 ns. Second Impact runs slowly and can show missing or scrambled fighters. Red Earth can show black lines. Third Strike may briefly show corrupted character graphics at fight load. Full boot regression testing is incomplete.",
       "artwork_sha256": "90020c868ba17b1a0e12dad6edc79ef8be62825f3e8aa517dc7e5b62b67aa073",
       "artwork_size": 88605,
       "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/cps3-90020c868ba17b1a.jpg",
-      "preview_status": "Experimental",
-      "known_issues": "Historical P066 preview. ROM conversion verified; gameplay, speed and graphics have known limitations. Third Strike is not supported."
+      "preview_status": "In development / public preview",
+      "known_issues": "P1240 is in development. Setup timing failed by 6.307 ns. Second Impact runs slowly and can show missing or scrambled fighters. Red Earth can show black lines. Third Strike may briefly show corrupted character graphics at fight load. Full boot regression testing is incomplete."
     },
     {
       "id": "gals_panic_ii",
