@@ -1,6 +1,6 @@
 {
-    "version":  "0.1.4",
-    "url":  "https://github.com/bazset/OpenFPGA_BAZSET/releases/download/pocket-manager-public-v0.1.4/BAZSET_Pocket_Manager_Update.zip",
-    "sha256":  "c47566c50697bd950dd5ed290c02d6332832bcf29d3d2ee005291c9d8b994aa9",
-    "size":  81611493
+  "version": "0.1.5.2",
+  "url": "https://github.com/bazset/OpenFPGA_BAZSET/releases/download/pocket-manager-public-v0.1.5.2/BAZSET_Pocket_Manager_Update.zip",
+  "sha256": "8b7eadc4055b5430bb7274acb5567915acfab7840de8e3af3ba5d7b2a669ceb5",
+  "size": 86488004
 }

@@ -1,8 +1,8 @@
 {
   "status": "RELEASE_PACKAGE_VERIFIED",
   "zip": "Seta_68K_Arcade_Collection_Pocket.zip",
-  "sha256": "2308f19cc27eb1881aa3b989d4374d8ffe105b084b52158ce7db10a528481539",
-  "bytes": 858992,
+  "sha256": "ff39fd6c4bd391edc95abd3b7fc94d01c9df552ac7c5164b15dfe414d96be426",
+  "bytes": 862367,
   "members": 99,
   "roms": 0,
   "instances": 27,
@@ -10,9 +10,27 @@
   "source_lock_files": 75,
   "artwork": "521x165 grayscale; Pocket .bin exact round-trip",
   "hardware": "owner reported works perfectly",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "bitstream": "unchanged P069R",
   "artwork_bin_bytes": 171930,
   "mra_manifest_structure_matches": 27,
-  "mra_in_zip": 27
+  "mra_in_zip": 27,
+  "artwork_fix": {
+    "date": "2026-12-17",
+    "previous_release": {
+      "version": "1.0.0",
+      "sha256": "2308f19cc27eb1881aa3b989d4374d8ffe105b084b52158ce7db10a528481539",
+      "bytes": 858992,
+      "native_sha256": "7fa7fe02dfaf537f47d9ea6a389e9ff6271f50078ddbf66a300943e649cfcd2e"
+    },
+    "native_sha256": "1077edd8d715d57f483037c74c4357f6c14f9edf1e560cbac99461d802e5e58d",
+    "format": "521x165 native grayscale, column-major right-to-left, inverted 8-bit samples in little-endian 16-bit words",
+    "roundtrip_matches_original_png": true,
+    "bitstream_unchanged": true,
+    "changed_zip_members": [
+      "Platforms/_images/seta68k.bin",
+      "Cores/bazset.Seta68K/core.json"
+    ],
+    "hardware_retested": false
+  }
 }

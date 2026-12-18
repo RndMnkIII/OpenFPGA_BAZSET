@@ -68,8 +68,8 @@ Three owner-tested vertical shooters: Asuka &amp; Asuka, Earth Joker and Galmede
 <em>Beat ’em up · Horizontal</em><br>
 <strong>1 selectable ROM set</strong><br><br>
 Hip-hop, street brawls and three heroes on wheels.<br><br>
-<img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/B_Rap_Boys/BRapBoys_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-0.1.0--m15-238636?style=flat-square" alt="Download B.Rap Boys 0.1.0-m15"></a><br>
-<sub>Build: M15 (0.1.0-m15) · Three-player mapping documented; external controllers not independently verified</sub><br><br>
+<img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/B_Rap_Boys/BRapBoys_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-0.1.0--m15-238636?style=flat-square" alt="Download B.Rap Boys 0.1.1-m15"></a><br>
+<sub>Build: M15 (0.1.1-m15) · Three-player mapping documented; external controllers not independently verified</sub><br><br>
 <a href="B_Rap_Boys/">Game guide</a> · <a href="B_Rap_Boys/#pocket-setup">Setup</a> · <a href="B_Rap_Boys/#play-controls">Controls</a> · <a href="docs/assets/references/b_rap_boys/street-action-72d0845e.webp">Artwork</a><br><a href="https://www.patreon.com/bazset/posts/b-rap-boys-1992-177829797">Gameplay / release post</a>
 </td>
 </tr>
@@ -140,8 +140,8 @@ Dig underground, collect gems and outsmart falling rocks. BAZSET’s MiSTer core
 <em>Arcade Multi · Horizontal and vertical</em><br>
 <strong>25 selectable ROM sets</strong><br><br>
 10 game families and 25 selectable variants. Vertical shooters and puzzle games; owner-tested P004, experimental timing.<br><br>
-<img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Dooyong_Arcade/Dooyong_Arcade_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-238636?style=flat-square" alt="Download Dooyong Arcade 1.0.0"></a><br>
-<sub>Build: 1.0.0 (P004) · Owner-tested; formal timing failed (-10.791 ns); Dock/multiplayer not independently verified</sub><br><br>
+<img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Dooyong_Arcade/Dooyong_Arcade_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.1-238636?style=flat-square" alt="Download Dooyong Arcade 1.0.1"></a><br>
+<sub>Build: 1.0.1 (P004) · Owner-tested; formal timing failed (-10.791 ns); Dock/multiplayer not independently verified</sub><br><br>
 <a href="Dooyong_Arcade/">Game guide</a> · <a href="Dooyong_Arcade/#pocket-setup">Setup</a> · <a href="Dooyong_Arcade/#play-controls">Controls</a> · <a href="docs/assets/arcade/dooyong-bazset.webp">Artwork</a>
 </td>
 </tr>
@@ -236,8 +236,8 @@ Enter Gottlieb's fantasy arcade adventure with four-direction combat. Hardware t
 <em>Arcade Multi · Mixed</em><br>
 <strong>6 selectable games</strong><br><br>
 Six original arcade titles in one owner-tested Pocket Arcade Multi core, featuring Airwolf, Flashgal, Gyrodine, Legend, Repulse and S.R.D. Mission.<br><br>
-<img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Kyugo_Arcade_Collection/Kyugo_Arcade_Collection_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-238636?style=flat-square" alt="Download Kyugo Arcade Collection 1.0.0"></a><br>
-<sub>1.0.0 (P001) · Owner-tested</sub><br><br>
+<img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Kyugo_Arcade_Collection/Kyugo_Arcade_Collection_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.1-238636?style=flat-square" alt="Download Kyugo Arcade Collection 1.0.1"></a><br>
+<sub>1.0.1 (P001; artwork fix) · Owner-tested</sub><br><br>
 <a href="Kyugo_Arcade_Collection/">Game guide</a> · <a href="Kyugo_Arcade_Collection/#pocket-setup">Setup</a> · <a href="Kyugo_Arcade_Collection/#play-controls">Controls</a> · <a href="Kyugo_Arcade_Collection/mra/README.md">MRAs</a> · <a href="docs/assets/arcade/kyugo/marquee-color.png">Artwork</a>
 </td>
 </tr>
@@ -381,7 +381,7 @@ Three arcade game families: Seicross (including alternate title Sector Zone), Fr
 <strong>27 supported game profiles</strong><br><br>
 27 candidate arcade game profiles for Analogue Pocket, from Dragon Unit to Gundhara. Timing-closed, owner-tested build.<br><br>
 <img src="https://img.shields.io/badge/STATUS-RELEASED-238636?style=flat-square" alt="Released"><br>
-<sub>1.0.0 (P069R) · Owner-tested Pocket; Dock not separately verified</sub><br><br>
+<sub>1.0.1 (P069R; artwork fix) · Owner-tested Pocket; Dock not separately verified</sub><br><br>
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seta_68K/Seta_68K_Arcade_Collection_Pocket.zip">Download ZIP</a> ? <a href="Seta_68K/">Game guide</a> · <a href="Seta_68K/#pocket-setup">Installation</a> · <a href="Seta_68K/#play-controls">Control notes</a> · <a href="https://images.launchbox-app.com/4ba42157-60d0-475d-97c0-94667f77a940.jpg">Artwork</a><br><a href="Seta_68K/#supported-games">Game list</a>
 </td>
 </tr>

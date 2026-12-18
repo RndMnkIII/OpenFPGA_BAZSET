@@ -12,7 +12,7 @@
 
 ![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![Status](https://img.shields.io/badge/STATUS-RELEASED-238636?style=for-the-badge) ![Targets](https://img.shields.io/badge/GAMES-27%20arcade%20sets-395f9f?style=for-the-badge)
 
-**Under development · No public installable release.**
+**Released · 1.0.1 (P069R).**
 
 [All BAZSET Cores](../) · [Arcade collection](https://bazset.github.io/OpenFPGA_BAZSET/#seta_68k) · [Compatibility](../docs/COMPATIBILITY.md)
 
@@ -580,3 +580,7 @@ Follow my arcade builds on [Patreon](https://www.patreon.com/c/bazset) for Quips
 **Happy Gaming!**
 
 </div>
+
+
+### 1.0.1 (2026-12-17) — marquee correction
+Corrected the native 521 × 165 Pocket grayscale encoding using the existing original artwork. The tested FPGA bitstream, ROM builder, MRA files and game profiles are unchanged.

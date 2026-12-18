@@ -1,3 +1,23 @@
+## December 17, 2026 - Pocket Manager v0.1.5.2
+
+- Fixed header overlap, sidebar navigation and artwork tile resizing; added icon buttons with Settings at the bottom.
+- Audited 43 color marquees and normalized the collection tile proportions; corrected source-backed gallery choices for 13 reported platforms and introduced exact title matching and read-only previews.
+- Experimental tiles always visible, with downloads controlled by Settings.
+- [Public release and downloads](https://github.com/bazset/OpenFPGA_BAZSET/releases/tag/pocket-manager-public-v0.1.5.2).
+
+## December 17, 2026 - Pocket Manager v0.1.5.1
+
+- Separate in-development and experimental tiles at the bottom; non-installable previews are informational only.
+- Removed generated title cards, added original-source marquee selections, and restored native BAZSET gallery artwork.
+- Corrected Kyugo, Seta 68K, B.Rap Boys and Dooyong release package artwork without changing their bitstreams.
+- [Public release and downloads](https://github.com/bazset/OpenFPGA_BAZSET/releases/tag/pocket-manager-public-v0.1.5.1).
+
+## December 17, 2026 - Pocket Manager v0.1.5
+
+- Improved external MRA imports with assembled-image asm_md5 verification, separate addressed stream exports, and saved MRA activity logs.
+- 28 synthetic regression checks passed and the updater payload was validated; third-party real-archive conversion and Pocket playback remain unverified.
+- [Public release and downloads](https://github.com/bazset/OpenFPGA_BAZSET/releases/tag/pocket-manager-public-v0.1.5).
+
 ## December 16, 2026 - Locked 'n Loaded 1.0.0
 
 - [Locked 'n Loaded](../Locked_n_Loaded/) released using the exact owner-accepted L002 bitstream. All four internal timing corners pass, active-player reticles, optional white shot flash and normal coin controls. ROM-free Pocket ZIP, verified Windows builder, grayscale marquee and builder-input MRA. Detailed external hardware and Dock qualification not independently logged. [Arcade website](https://bazset.github.io/OpenFPGA_BAZSET/#locked_n_loaded).

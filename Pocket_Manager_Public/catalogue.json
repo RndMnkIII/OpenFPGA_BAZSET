@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": "91f7377d37ddbc0495f72064da0114bf92d7d284",
+  "revision": "838ba3ce90cb097cdd4d7255fbe41756524716c9",
   "cores": [
     {
       "id": "asuka_and_asuka",
@@ -157,18 +157,18 @@
       "release_date": "2026-12-13",
       "studio": "Taito / Visco · 1988-1993",
       "description": "Three owner-tested vertical shooters: Asuka & Asuka, Earth Joker and Galmedes, plus bonus game Maze of Flott. Replaces the original Asuka core in place.",
-      "artwork_sha256": "005ed6158294bac347836494e55082c603689903892cac0e95b36b222eb82c89",
-      "artwork_size": 79051,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/005ed6158294bac347836494e55082c603689903892cac0e95b36b222eb82c89.jpg",
+      "artwork_sha256": "1af724524aef84c48e50ed65ebf6dcbbf68e52491e2918eb4accd25f304bced1",
+      "artwork_size": 190255,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/asuka_and_asuka-1af724524aef84c4.jpg",
       "first_release_at": "2026-12-11T12:51:31+00:00"
     },
     {
       "id": "b_rap_boys",
       "title": "B.Rap Boys",
-      "version": "0.1.0-m15",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/122767b8accd423cda80f5d22971ef718e942860/B_Rap_Boys/BRapBoys_Pocket.zip",
-      "package_sha256": "6e7eeabf20647697dc644d94e72dd18e9e1f82ece0fb2f2812ad8ed550d5b1e4",
-      "package_size": 941476,
+      "version": "0.1.1-m15",
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/838ba3ce90cb097cdd4d7255fbe41756524716c9/B_Rap_Boys/BRapBoys_Pocket.zip",
+      "package_sha256": "ba4f7b415b35e82d8d8920a813360159794a9717148897ce552232a88b782db6",
+      "package_size": 940595,
       "core_ids": [
         "bazset.BRapBoys"
       ],
@@ -198,7 +198,7 @@
         },
         {
           "path": "Cores/bazset.BRapBoys/core.json",
-          "sha256": "ac7777b5918b9818a366d50a1f9f1defe00daf5fc7725b27bba14775cd55515d",
+          "sha256": "7e16c0cc5a20c4bf40ec4955c8bc8bfab4a2a82d3ad2f9fd260f93129d3ef7ce",
           "size": 798
         },
         {
@@ -238,7 +238,7 @@
         },
         {
           "path": "Platforms/_images/brapboys.bin",
-          "sha256": "e4433637a58a95a0fd1cde39beec66a9bfcac0c58bee494ae02da4228f04bb2d",
+          "sha256": "de2095714a8bb685f7008841dd44a9c7363a0e67bbd6988022ee5815893de32a",
           "size": 171930
         },
         {
@@ -266,12 +266,12 @@
           ]
         }
       ],
-      "release_date": "2026-12-10",
+      "release_date": "2026-12-17",
       "studio": "Kaneko · 1992",
       "description": "Hip-hop, street brawls and three heroes on wheels.",
-      "artwork_sha256": "91ac62e50ad54b2d7c75b64f31c7292a3d6280ca05843da3e8b2761f4a28a085",
-      "artwork_size": 92471,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/91ac62e50ad54b2d7c75b64f31c7292a3d6280ca05843da3e8b2761f4a28a085.jpg",
+      "artwork_sha256": "e7e29d22d3a63da60441333107ffc01700d8cc33e810b4dd490f7f79cd907b54",
+      "artwork_size": 206976,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/b_rap_boys-e7e29d22d3a63da6.jpg",
       "first_release_at": "2026-12-10T14:27:35+00:00"
     },
     {
@@ -406,9 +406,9 @@
       "release_date": "2026-12-13",
       "studio": "Kaneko · 1994",
       "description": "Digitized fighters battle in a brutal arcade tournament.",
-      "artwork_sha256": "5e2865d985c13f889422d11f853f6f672f7638fde5fbc4c4b338a0120839bb97",
-      "artwork_size": 34326,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/5e2865d985c13f889422d11f853f6f672f7638fde5fbc4c4b338a0120839bb97.jpg",
+      "artwork_sha256": "b2b110653a740a3d3823534154cb0febf09c8fbba23156570c1923adf95db896",
+      "artwork_size": 100201,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/blood_warrior-b2b110653a740a3d.jpg",
       "first_release_at": "2026-12-10T17:26:47+00:00"
     },
     {
@@ -528,9 +528,9 @@
       "release_date": "2026-12-11",
       "studio": "Kaneko • 1994",
       "description": "Guide the prehistoric hero through short, colourful arcade stages, head-butting enemies, jumping over hazards and collecting bonuses.",
-      "artwork_sha256": "37ffdcb402d66f643e71a1572e16e923cfe27ec8a11b4be7c25a9ba36283b482",
-      "artwork_size": 67984,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/37ffdcb402d66f643e71a1572e16e923cfe27ec8a11b4be7c25a9ba36283b482.jpg",
+      "artwork_sha256": "7841e179cd9c68510dc7772b84e29c5162b1b178657d122b1c077d65017792ca",
+      "artwork_size": 174165,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/bonks_adventure-7841e179cd9c6851.jpg",
       "first_release_at": "2026-12-12T04:22:39+00:00"
     },
     {
@@ -654,9 +654,9 @@
       "release_date": "2026-12-13",
       "studio": "Taito · 1988",
       "description": "A monk battles supernatural creatures through a colourful underworld. Owner-tested on Pocket.",
-      "artwork_sha256": "5087542425aa360c7cf3d69926775a67306d8d263a9b8d2571b7035b76b3c027",
-      "artwork_size": 39274,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/5087542425aa360c7cf3d69926775a67306d8d263a9b8d2571b7035b76b3c027.jpg",
+      "artwork_sha256": "43fcf45cd87c838a8ef0b7fe62c3363bff7f592dd5e474718a15972996dd110c",
+      "artwork_size": 95774,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/bonze_adventure-43fcf45cd87c838a.jpg",
       "first_release_at": "2026-12-10T21:25:47+00:00"
     },
     {
@@ -771,9 +771,9 @@
       "release_date": "2026-12-06",
       "studio": "Taito · 1983 (copyright)",
       "description": "Escape the maze, rescue the hearts and watch the hatching eggs.",
-      "artwork_sha256": "6ad89da4c9947f64e1171ee62e60e2b1753d479fb084627e8da0b02ca99a3ce4",
-      "artwork_size": 45889,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/6ad89da4c9947f64e1171ee62e60e2b1753d479fb084627e8da0b02ca99a3ce4.jpg",
+      "artwork_sha256": "ac87a97234ef358e61b0c5b88aa70131fadc7fea103452a6c75e7b20d7ec0f7b",
+      "artwork_size": 123969,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/chack_n_pop-ac87a97234ef358e.jpg",
       "first_release_at": "2026-12-06T06:00:00+00:00"
     },
     {
@@ -884,18 +884,18 @@
       "release_date": "2026-12-13",
       "studio": "KH Video · 1989",
       "description": "Dig underground, collect gems and outsmart falling rocks. BAZSET’s MiSTer core is now on Analogue Pocket; owner-tested P001.",
-      "artwork_sha256": "354816a48d61b00e75ed2098904964ce8ba282caee8c30c96137e533dab032c0",
-      "artwork_size": 30740,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/354816a48d61b00e75ed2098904964ce8ba282caee8c30c96137e533dab032c0.jpg",
+      "artwork_sha256": "a364849a987fc2c3a1eb6a92aa4f5e2ccfa4c44be89263ac43cca93781a0d54e",
+      "artwork_size": 85056,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/diamond_run-a364849a987fc2c3.jpg",
       "first_release_at": "2026-12-13T15:40:10+00:00"
     },
     {
       "id": "dooyong_arcade",
       "title": "Dooyong Arcade",
-      "version": "1.0.0",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/122767b8accd423cda80f5d22971ef718e942860/Dooyong_Arcade/Dooyong_Arcade_Pocket.zip",
-      "package_sha256": "d29125e89361244dcd886d70c90db37778d8841735e2610ebb106506b6c9af55",
-      "package_size": 1029101,
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/838ba3ce90cb097cdd4d7255fbe41756524716c9/Dooyong_Arcade/Dooyong_Arcade_Pocket.zip",
+      "package_sha256": "dc70f88de4d685b8c92915a67f233990ec2a6a3f33e273a87c65a5d80549fa3b",
+      "package_size": 1035912,
       "core_ids": [
         "bazset.Dooyong"
       ],
@@ -1165,7 +1165,7 @@
         },
         {
           "path": "Cores/bazset.Dooyong/core.json",
-          "sha256": "af1dd31adc634ec92bd7f4aebe33da8a48fe205f8f982d7d7f4c3cd04842d3c2",
+          "sha256": "9a52276beff1e5bc4bbf554ed7d840d5cfaa158a17cbcf0efc160b35a0a6ade7",
           "size": 780
         },
         {
@@ -1205,7 +1205,7 @@
         },
         {
           "path": "Platforms/_images/dooyong.bin",
-          "sha256": "b6ac2c38c2f5056c01ced4557344d72e6bcab03ff574b58e29e46f94a5fd7ba2",
+          "sha256": "2cae1e2f6e0ec96481d5324ac2e89d68497dcd450517a1daa44f1b73ecdb0b4a",
           "size": 171930
         },
         {
@@ -1575,12 +1575,12 @@
           ]
         }
       ],
-      "release_date": "2026-12-12",
+      "release_date": "2026-12-17",
       "studio": "Dooyong - 1990-1996",
       "description": "10 game families and 25 selectable variants. Vertical shooters and puzzle games; owner-tested P004, experimental timing.",
-      "artwork_sha256": "888b9fdc9f35e51ef85a16cc916a98a77cc5ce1e0f73350f2ab108802048f0a1",
-      "artwork_size": 75855,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/888b9fdc9f35e51ef85a16cc916a98a77cc5ce1e0f73350f2ab108802048f0a1.jpg",
+      "artwork_sha256": "33067490e0f4e4cf256e5370c7145e16dc032fcb85423e3dd9f428467c074e1a",
+      "artwork_size": 132140,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/33067490e0f4e4cf256e5370c7145e16dc032fcb85423e3dd9f428467c074e1a.jpg",
       "first_release_at": "2026-12-13T02:00:52+00:00"
     },
     {
@@ -1694,9 +1694,9 @@
       "release_date": "2026-12-16",
       "studio": "Data East | 1992",
       "description": "Fantasy arcade gun shooter. Owner-tested Q205, internal timing closed. DGR2 input requires the local DVI lookup.",
-      "artwork_sha256": "9f4af8084f0e3b62b3cb07553dcaa04b9e7f877aabc1bb5588835219c5d29d72",
-      "artwork_size": 103997,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/9f4af8084f0e3b62b3cb07553dcaa04b9e7f877aabc1bb5588835219c5d29d72.jpg"
+      "artwork_sha256": "e3c574b7776320b806b85bc7e481c6fc14324aa9ca56babb592d1413dcb6d85c",
+      "artwork_size": 122510,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/dragon_gun-e3c574b7776320b8.jpg"
     },
     {
       "id": "dyger",
@@ -1821,9 +1821,9 @@
       "release_date": "2026-12-13",
       "studio": "Philko · 1989",
       "description": "Vertical scrolling shooter, tested on Pocket with the correct ROT270 orientation. Standalone core using the shared Turtle Ship FPGA logic.",
-      "artwork_sha256": "fa748cd4c9e47388a5fffa1a9aa061253481dc4ab3d4934ded0a8ff0d3a3d630",
-      "artwork_size": 74572,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/fa748cd4c9e47388a5fffa1a9aa061253481dc4ab3d4934ded0a8ff0d3a3d630.jpg",
+      "artwork_sha256": "108e1f593727b32f454f83762be9080a7b8acf5c0a4533969cb41e3f2c213304",
+      "artwork_size": 179884,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/dyger-108e1f593727b32f.jpg",
       "first_release_at": "2026-12-13T23:40:23+00:00"
     },
     {
@@ -2197,9 +2197,9 @@
       ],
       "studio": "Namco and related hardware • 1979 onward",
       "description": "23 selectable ROM sets covering 21 named arcade games in one owner-tested Galaxian hardware core.",
-      "artwork_sha256": "bcf267e2e3ffc29ed71ec62ad12bb014a277cde3d6b2741563f30c8af0a391c8",
-      "artwork_size": 302836,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/bcf267e2e3ffc29ed71ec62ad12bb014a277cde3d6b2741563f30c8af0a391c8.jpg",
+      "artwork_sha256": "07c79a0fb17424d00cf6188271950543ed322d58183274ec27a886a9da5f35b4",
+      "artwork_size": 236796,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/galaxian_hardware-07c79a0fb17424d0.jpg",
       "first_release_at": "2026-12-14T03:32:09+00:00"
     },
     {
@@ -2310,9 +2310,9 @@
       "release_date": "2026-12-11",
       "studio": "Dave Nutting Associates / Midway · 1981",
       "description": "Defend Earth across five space battles. Owner-tested on Pocket with synthesized speech restored.",
-      "artwork_sha256": "4f240ed0f25903db0741ea9c04377b082198026d23ae3394a451e1faa3c6f2cc",
-      "artwork_size": 70605,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/4f240ed0f25903db0741ea9c04377b082198026d23ae3394a451e1faa3c6f2cc.jpg",
+      "artwork_sha256": "36f3caf068e4544c4e9c484aa1e12b2ec3ff8d9977be56b86a224a37b8e72b6c",
+      "artwork_size": 169087,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/gorf-36f3caf068e4544c.jpg",
       "first_release_at": "2026-12-11T15:37:27+00:00"
     },
     {
@@ -2447,9 +2447,9 @@
       "release_date": "2026-12-13",
       "studio": "Kaneko - 1995",
       "description": "Race classic sports cars along winding, timed courses in Kaneko's 1995 overhead arcade racer. Owner-tested.",
-      "artwork_sha256": "be7df89d30db4efa9e327ec83686b42d699cfccaee8294200512c1fdaa03f5c2",
-      "artwork_size": 47449,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/be7df89d30db4efa9e327ec83686b42d699cfccaee8294200512c1fdaa03f5c2.jpg",
+      "artwork_sha256": "22804422311e2f50eaa8a10ae81adbd2eb7ddf57b8694f0f7e0e201d69ed009d",
+      "artwork_size": 125557,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/great_1000_miles_rally_2-22804422311e2f50.jpg",
       "first_release_at": "2026-12-12T13:56:45+00:00"
     },
     {
@@ -2874,9 +2874,9 @@
       "release_date": "2026-12-13",
       "studio": "Irem - 1984–1986",
       "description": "Eleven arcade classics plus curated Japanese variants, including Kung-Fu Master, Kid Niki, Lode Runner I–IV and Spelunker I–II. Owner-tested on Pocket.",
-      "artwork_sha256": "dfe871d7143ab24b0f29a67579c16a2f5912eb3130a72e2579b98e98c9578a03",
-      "artwork_size": 68584,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/dfe871d7143ab24b0f29a67579c16a2f5912eb3130a72e2579b98e98c9578a03.jpg",
+      "artwork_sha256": "8551a92b2618d6da35f8cb5c063af4f5bd4bf782cfb934afd4e36653eef953ce",
+      "artwork_size": 174539,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/irem_m62-8551a92b2618d6da.jpg",
       "first_release_at": "2026-12-12T16:07:48+00:00"
     },
     {
@@ -2984,18 +2984,18 @@
       "release_date": "2026-12-12",
       "studio": "Gottlieb · 1983",
       "description": "Enter Gottlieb's fantasy arcade adventure with four-direction combat. Hardware tested by BAZSET.",
-      "artwork_sha256": "9ee943a0450d0e918e58879a516c0cc338dd331aadb8aacc677f2ad993aef6c5",
-      "artwork_size": 72017,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/9ee943a0450d0e918e58879a516c0cc338dd331aadb8aacc677f2ad993aef6c5.jpg",
+      "artwork_sha256": "e696c207ebdd920a4d0bf03ed89bab0bdeb77fbc8977ee4c3455f0092ba0402b",
+      "artwork_size": 157977,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/krull-e696c207ebdd920a.jpg",
       "first_release_at": "2026-12-12T14:24:42+00:00"
     },
     {
       "id": "kyugo_arcade_collection",
       "title": "Kyugo Arcade Collection",
-      "version": "1.0.0",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/ca4329d9791a58d2a9240691e2dd620096ba700e/Kyugo_Arcade_Collection/Kyugo_Arcade_Collection_Pocket.zip",
-      "package_sha256": "74555c85506972faa7618514e413894a8b0b6422f925d1b53cffd52fc26b53f4",
-      "package_size": 634460,
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/c0d04942cb6f8a1af54733953e24819b9c81d2cb/Kyugo_Arcade_Collection/Kyugo_Arcade_Collection_Pocket.zip",
+      "package_sha256": "c52c95ff47c3a2d85574d4a57810d0c3ba64bf47935c97f78bc9fedb17d943e0",
+      "package_size": 633372,
       "core_ids": [
         "bazset.Kyugo"
       ],
@@ -3050,7 +3050,7 @@
         },
         {
           "path": "Cores/bazset.Kyugo/core.json",
-          "sha256": "6511a51c3307f8662e4c02200e471576e315430df4ea26a4a390c2b9d5833b35",
+          "sha256": "bd12a460fc3718829e02bec0f34ac8fa753289fd8a808f2461372905bb792d8f",
           "size": 766
         },
         {
@@ -3090,7 +3090,7 @@
         },
         {
           "path": "Platforms/_images/kyugo.bin",
-          "sha256": "99a5e17c15b0e25cf8ec18f4e09bb3d9b2bca487bd433b65733e18e2027f2f59",
+          "sha256": "3c4fcef90d9c82aeda75202e120b9b3ef5506510d9662070a91b71d768bcdace",
           "size": 171930
         },
         {
@@ -3171,12 +3171,12 @@
           "size": 217928
         }
       ],
-      "release_date": "2026-12-15",
+      "release_date": "2026-12-17",
       "studio": "Kyugo / Orca · 1984–1987",
       "description": "Six original arcade titles in one owner-tested Pocket Arcade Multi core, featuring Airwolf, Flashgal, Gyrodine, Legend, Repulse and S.R.D. Mission.",
-      "artwork_sha256": "af772313beec27e8ff73f56639aed6f43e85b9ce98c76df8a1cd77ce04e1ea9d",
-      "artwork_size": 30365,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/af772313beec27e8ff73f56639aed6f43e85b9ce98c76df8a1cd77ce04e1ea9d.jpg"
+      "artwork_sha256": "cd20a281b38e036c4d96d40012608a88823257ded895e26787ecaba2635dd665",
+      "artwork_size": 136764,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/kyugo_arcade_collection-cd20a281b38e036c.jpg"
     },
     {
       "id": "locked_n_loaded",
@@ -3279,9 +3279,9 @@
       "release_date": "2026-12-16",
       "studio": "Data East | 1994",
       "description": "Arcade shooter on Dragon Gun-related hardware. L002 internal timing closed; locally supplied supported archive(s) are verified and packed as LNL1.",
-      "artwork_sha256": "47a4329c1abfeecf323a570c91c5735e4c5af41921bbf4d476d86b781c3fde59",
-      "artwork_size": 58747,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/47a4329c1abfeecf323a570c91c5735e4c5af41921bbf4d476d86b781c3fde59.jpg"
+      "artwork_sha256": "606c100d3910c7aa84b9f5e39d3635a483ac9df4c691a8813c91af9f8d112d31",
+      "artwork_size": 147014,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/locked_n_loaded-606c100d3910c7aa.jpg"
     },
     {
       "id": "meikyu_jima",
@@ -3389,9 +3389,9 @@
       "release_date": "2026-12-14",
       "studio": "Irem · 1988",
       "description": "Original Japanese arcade maze puzzle. BAZSET owner-tested P004, timing gate passed. Supply your own lawful local game archive.",
-      "artwork_sha256": "d088990b8b42dbadd19a5dab5fc3bee522388445c8f39523857151b541721df5",
-      "artwork_size": 68765,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/d088990b8b42dbadd19a5dab5fc3bee522388445c8f39523857151b541721df5.jpg",
+      "artwork_sha256": "17b21a9364d301b015bdafa28a39ebb9265e128f8219313d18e6ff4c7271fa40",
+      "artwork_size": 155850,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/meikyu_jima-17b21a9364d301b0.jpg",
       "first_release_at": "2026-12-14T16:41:16-05:00"
     },
     {
@@ -3506,9 +3506,9 @@
       "release_date": "2026-12-12",
       "studio": "Universal - 1982",
       "description": "Dig tunnels, collect cherries, dodge monsters and use the power ball. Owner-tested P014 working perfectly.",
-      "artwork_sha256": "f54aeb5ca5edb878481cd2b8c295c09441fa570db41dc1554541926fc71c8c8a",
-      "artwork_size": 62254,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/f54aeb5ca5edb878481cd2b8c295c09441fa570db41dc1554541926fc71c8c8a.jpg",
+      "artwork_sha256": "ba5c3f58f2d3c196a5a93578ff946542922cfd513bd723df660947338459d0af",
+      "artwork_size": 153318,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/mr_do-ba5c3f58f2d3c196.jpg",
       "first_release_at": "2026-12-12T19:00:42+00:00"
     },
     {
@@ -3618,9 +3618,9 @@
       "release_date": "2026-12-10",
       "studio": "Electronic Devices · 1990",
       "description": "A colourful Italian street brawler with weapon pickups. Owner-tested Pocket release with corrected sound effects.",
-      "artwork_sha256": "65883b4615031cad740ac0e13d9d7b71b8573c2fe81812ed2675d6c8f1251f49",
-      "artwork_size": 64741,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/65883b4615031cad740ac0e13d9d7b71b8573c2fe81812ed2675d6c8f1251f49.jpg",
+      "artwork_sha256": "ccab8bfd9a0b1add026c69e1f5fe1109b5f44e0211f4150d6e1e261c8b3b6103",
+      "artwork_size": 166803,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/mug_smashers-ccab8bfd9a0b1add.jpg",
       "first_release_at": "2026-12-11T03:37:22+00:00"
     },
     {
@@ -3785,9 +3785,9 @@
       "release_date": "2026-12-12",
       "studio": "Technos Japan · 1984",
       "description": "Explore ancient temples in the original arcade adventure. Owner-tested P001 with three ROM revisions and mappable pause.",
-      "artwork_sha256": "70193d654f9c32fc82aca4489e4c97ded7135ac7938a34746f8a059e09c7ba0e",
-      "artwork_size": 85443,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/70193d654f9c32fc82aca4489e4c97ded7135ac7938a34746f8a059e09c7ba0e.jpg",
+      "artwork_sha256": "8321b0a5d4c639d0235644bfe8311bac02bc4321f033036a60156063ad7e9c0e",
+      "artwork_size": 213120,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/mysterious_stones-8321b0a5d4c639d0.jpg",
       "first_release_at": "2026-12-12T15:19:37+00:00"
     },
     {
@@ -4007,9 +4007,9 @@
       "release_date": "2026-12-13",
       "studio": "Nintendo - 1979-1980",
       "description": "Five early Nintendo arcade classics plus Bandido in one selectable core. Owner-tested on Pocket.",
-      "artwork_sha256": "e5feee24422972716d13329699f34ee42a97b3b0e311481e82260cd5df1d1d78",
-      "artwork_size": 53677,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/e5feee24422972716d13329699f34ee42a97b3b0e311481e82260cd5df1d1d78.jpg",
+      "artwork_sha256": "1af8fa8df992cc2c5ae9bc2a9f4830fae80f5b8bbeee0461441318a8c6f0b76f",
+      "artwork_size": 135123,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/nintendo_8080-1af8fa8df992cc2c.jpg",
       "first_release_at": "2026-12-12T19:04:07+00:00"
     },
     {
@@ -4129,9 +4129,9 @@
       "release_date": "2026-12-09",
       "studio": "Kaneko · 1994",
       "description": "A rare vertical arcade bomb-throwing adventure.",
-      "artwork_sha256": "949ef25e2aa9bb3e3709af62830d667795af90237a43be695644b0a0f644e63b",
-      "artwork_size": 47440,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/949ef25e2aa9bb3e3709af62830d667795af90237a43be695644b0a0f644e63b.jpg",
+      "artwork_sha256": "2b557d697997595deafebffbed6b7aafebb2288538f215e560e375fb6238f25f",
+      "artwork_size": 109425,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/pack_n_bang_bang-2b557d697997595d.jpg",
       "first_release_at": "2026-12-09T21:35:28+00:00"
     },
     {
@@ -4234,9 +4234,9 @@
       "release_date": "2026-12-15",
       "studio": "Taito · 1981",
       "description": "The original Taito territory puzzle, owner-tested on Analogue Pocket. Draw boundaries to claim the screen while evading Qix and Sparx.",
-      "artwork_sha256": "43929f83b15b01018f824f0daf76b0b5b3ceffa7cfb1fb98012a121239c23096",
-      "artwork_size": 75802,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/43929f83b15b01018f824f0daf76b0b5b3ceffa7cfb1fb98012a121239c23096.jpg"
+      "artwork_sha256": "9ee317790def684495383fb0aec9ffa57c28cedb243bf512cda5e42f62aa1829",
+      "artwork_size": 186967,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/qix-9ee317790def6844.jpg"
     },
     {
       "id": "sega_system_1_2",
@@ -5782,9 +5782,9 @@
       "release_date": "2026-12-13",
       "studio": "Sega · 1983–1987",
       "description": "Wonder Boy, Monster Land, Flicky, Choplifter and more in one Arcade Multi core. B01 public beta; owner-tested on Pocket.",
-      "artwork_sha256": "5cf8d669aaaccd10f0cfe5e003f446f66e80f0d23d34669dd0fcaa932cefe119",
-      "artwork_size": 36471,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/5cf8d669aaaccd10f0cfe5e003f446f66e80f0d23d34669dd0fcaa932cefe119.jpg",
+      "artwork_sha256": "f3ccae3cdffef92255c16903afa833363815862bd8198bdb3b485aa95a67d1ae",
+      "artwork_size": 103705,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/sega_system_1_2-f3ccae3cdffef922.jpg",
       "first_release_at": "2026-12-11T21:02:14+00:00"
     },
     {
@@ -6080,9 +6080,9 @@
       "release_date": "2026-12-13",
       "studio": "Sega - 1985-1988",
       "description": "Nine selectable arcade sets, including Fantasy Zone II, Hang-On Jr., Opa Opa and Tetris. Owner-tested on Pocket.",
-      "artwork_sha256": "2c531a297b98539937d359ba6e95573fdf93b5501aae3c5ce9fc8ca26667da15",
-      "artwork_size": 90496,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/2c531a297b98539937d359ba6e95573fdf93b5501aae3c5ce9fc8ca26667da15.jpg",
+      "artwork_sha256": "f8de2869065dd4bc04fd8192f0a4f08dcbc940bd6f9f8f417391cb238af349f6",
+      "artwork_size": 221305,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/sega_system_e-f8de2869065dd4bc.jpg",
       "first_release_at": "2026-12-12T18:44:06+00:00"
     },
     {
@@ -6285,18 +6285,18 @@
       "release_date": "2026-12-13",
       "studio": "Nichibutsu / Alice - 1981-1984",
       "description": "Three arcade classics plus Sector Zone, an alternate title of Seicross: Seicross, Sector Zone, Frisky Tom and Radical Radial. Owner-tested on Pocket.",
-      "artwork_sha256": "f6c9db1279aba82e20c761333033785fced61449a90024e6c5afc36b5a83364c",
-      "artwork_size": 72485,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/f6c9db1279aba82e20c761333033785fced61449a90024e6c5afc36b5a83364c.jpg",
+      "artwork_sha256": "1a8893c4bb955cbb6ecd6e190355de87849942e4387a3353d4d5b72568f700f8",
+      "artwork_size": 181735,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/seicross-1a8893c4bb955cbb.jpg",
       "first_release_at": "2026-12-12T16:35:12+00:00"
     },
     {
       "id": "seta_68k",
       "title": "Seta 68K Arcade Collection",
-      "version": "1.0.0",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/70fa18ac92f50af07ca67bc957bc395d6d38b244/Seta_68K/Seta_68K_Arcade_Collection_Pocket.zip",
-      "package_sha256": "2308f19cc27eb1881aa3b989d4374d8ffe105b084b52158ce7db10a528481539",
-      "package_size": 858992,
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/c0d04942cb6f8a1af54733953e24819b9c81d2cb/Seta_68K/Seta_68K_Arcade_Collection_Pocket.zip",
+      "package_sha256": "ff39fd6c4bd391edc95abd3b7fc94d01c9df552ac7c5164b15dfe414d96be426",
+      "package_size": 862367,
       "core_ids": [
         "bazset.Seta68K"
       ],
@@ -6451,7 +6451,7 @@
         },
         {
           "path": "Cores/bazset.Seta68K/core.json",
-          "sha256": "de42fdde57789bd215b7e0656cabfc3ecec9086e795abf222605c302516f1ec8",
+          "sha256": "eef2f15491cf35d8e0a9431a7cd42c65fe9be8983a13f38908439859561189cc",
           "size": 772
         },
         {
@@ -6486,7 +6486,7 @@
         },
         {
           "path": "Platforms/_images/seta68k.bin",
-          "sha256": "7fa7fe02dfaf537f47d9ea6a389e9ff6271f50078ddbf66a300943e649cfcd2e",
+          "sha256": "1077edd8d715d57f483037c74c4357f6c14f9edf1e560cbac99461d802e5e58d",
           "size": 171930
         },
         {
@@ -6933,12 +6933,12 @@
           "size": 14680076
         }
       ],
-      "release_date": "2026-12-15",
+      "release_date": "2026-12-17",
       "studio": "Seta hardware and partners | 1989-1995",
       "description": "27 primary arcade sets, including Daioh, Gundhara, J. J. Squawkers and Zombie Raid.",
-      "artwork_sha256": "21930c0ba20e317438bc649420f2a0596af405490775e1d5978c9966838fa1e7",
-      "artwork_size": 269555,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/21930c0ba20e317438bc649420f2a0596af405490775e1d5978c9966838fa1e7.jpg"
+      "artwork_sha256": "cbe957df902bfdc6187a8ff595281bcf094c3040db67aa0716dea04686851e71",
+      "artwork_size": 266212,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/seta_68k-cbe957df902bfdc6.jpg"
     },
     {
       "id": "solomons_key",
@@ -7047,9 +7047,9 @@
       "release_date": "2026-12-12",
       "studio": "Tecmo - 1986",
       "description": "Create and destroy blocks, collect the key, and reach the exit. Owner-tested P002; formal timing closure outstanding.",
-      "artwork_sha256": "6dd46ada79bff6bae6ff04af6712d378bc1a2ae3ab17d847dc8c62e74c2759f1",
-      "artwork_size": 37602,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/6dd46ada79bff6bae6ff04af6712d378bc1a2ae3ab17d847dc8c62e74c2759f1.jpg",
+      "artwork_sha256": "87376226b655e8a18f68c91175830a3c1fb93061dc44e11c7139b474dacf2435",
+      "artwork_size": 111862,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/solomons_key-87376226b655e8a1.jpg",
       "first_release_at": "2026-12-12T13:38:41+00:00"
     },
     {
@@ -7295,9 +7295,9 @@
       "release_date": "2026-12-13",
       "studio": "Sun Electronics - 1983-1985",
       "description": "Seven Sun Electronics arcade titles: Ikki, Markham, Strength & Skill, BanBam, Farmers Rebellion, The Guiness and Pettan Pyuu. Owner-tested on Pocket.",
-      "artwork_sha256": "fefb86992fba3573e3d8de5355a166e02e8b98718bd8540d3a3ad169dc5b6946",
-      "artwork_size": 56728,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/fefb86992fba3573e3d8de5355a166e02e8b98718bd8540d3a3ad169dc5b6946.jpg",
+      "artwork_sha256": "ef4eed5ade5d268a85788c691b37a3cdd18d3533c6aeb52175efb3385cc4c7c6",
+      "artwork_size": 142433,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/sunsoft_arcade_collection-ef4eed5ade5d268a.jpg",
       "first_release_at": "2026-12-12T16:55:15+00:00"
     },
     {
@@ -8302,9 +8302,9 @@
       "release_date": "2026-12-13",
       "studio": "Taito · 1988–1993",
       "description": "42 selectable arcade sets in one Pocket core: Don Doko Don, Liquid Kids, Metal Black, Growl, Final Blow, Cameltry and more. Owner-tested P101 is now released.",
-      "artwork_sha256": "66d71e487c57670e283887656806f3c83c7752108dd91765e4466f71f98ca18c",
-      "artwork_size": 93307,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/66d71e487c57670e283887656806f3c83c7752108dd91765e4466f71f98ca18c.jpg",
+      "artwork_sha256": "e8a3cb664e3fad46e59097f8ecea939214fe82bf09d47819b993d7935d020be9",
+      "artwork_size": 222986,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/taito_f2-e8a3cb664e3fad46.jpg",
       "first_release_at": "2026-12-13T20:37:25+00:00"
     },
     {
@@ -9245,9 +9245,9 @@
       "release_date": "2026-12-12",
       "studio": "Taito - 1988-1993",
       "description": "13 arcade game families and 35 selectable variants, including Plotting, Puzznic, Kuri Kinton and Fighting Hawk. Owner-tested on Pocket.",
-      "artwork_sha256": "1bf4fdba1cbaa6ec95b8860e9ff7ce9995b027fac9d7fbe06918ca1089a2deb3",
-      "artwork_size": 60504,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/1bf4fdba1cbaa6ec95b8860e9ff7ce9995b027fac9d7fbe06918ca1089a2deb3.jpg",
+      "artwork_sha256": "af7206d0bf24803882fa4a7e7481bf4e5c8008766a5d2420374d874044f77d46",
+      "artwork_size": 149991,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/taito_l_system-af7206d0bf248038.jpg",
       "first_release_at": "2026-12-12T19:07:02+00:00"
     },
     {
@@ -9372,9 +9372,9 @@
       "release_date": "2026-12-11",
       "studio": "Kaneko · 1991",
       "description": "Trap monsters, break blocks and collect fruit in Kaneko’s platform puzzle. Owner-tested Pocket release; crash and sprite snapshot corrections.",
-      "artwork_sha256": "66a3dcbe9c1eadeb95b722446427bb6014a40416b9a727292bd6e6a3b9a95e9e",
-      "artwork_size": 40294,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/66a3dcbe9c1eadeb95b722446427bb6014a40416b9a727292bd6e6a3b9a95e9e.jpg",
+      "artwork_sha256": "b06d3634dd70e689398ba937e1a3edc8cd06f038317ad329c08500298116091e",
+      "artwork_size": 96468,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/the_berlin_wall-b06d3634dd70e689.jpg",
       "first_release_at": "2026-12-12T02:21:34+00:00"
     },
     {
@@ -9519,9 +9519,9 @@
       "release_date": "2026-12-10",
       "studio": "TAD Corporation · 1989",
       "description": "Owner-play-tested arcade accuracy, authentic slowdown and optional Cutting Room Floor extras.",
-      "artwork_sha256": "9c2dcc1f67f7eddb3bb2fd7af9630e74996dfe46837f1bce524e1fe4503c73a6",
-      "artwork_size": 104592,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/9c2dcc1f67f7eddb3bb2fd7af9630e74996dfe46837f1bce524e1fe4503c73a6.jpg",
+      "artwork_sha256": "7e55270bff18018cd15723c42cf36746545583978718e34ee8d87bfc8d82282c",
+      "artwork_size": 267249,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/toki-7e55270bff18018c.jpg",
       "first_release_at": "2026-12-10T18:49:09+00:00"
     },
     {
@@ -9756,9 +9756,9 @@
       "release_date": "2026-12-06",
       "studio": "Philko · 1988",
       "description": "A mythical warship takes to the skies.",
-      "artwork_sha256": "3c0f664adc2d9ad659274d38a0e6e62b1041ab24b158448f7e829714eefbea50",
-      "artwork_size": 66068,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/3c0f664adc2d9ad659274d38a0e6e62b1041ab24b158448f7e829714eefbea50.jpg",
+      "artwork_sha256": "ed718c2bfe018d5f248d3c1f8efa39c28843299e4d970ec0650a75c2ef8c861a",
+      "artwork_size": 163943,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/turtle_ship-ed718c2bfe018d5f.jpg",
       "first_release_at": "2026-12-06T06:00:00+00:00"
     },
     {
@@ -10063,9 +10063,9 @@
       "release_date": "2026-12-12",
       "studio": "Universal · 1983–1987",
       "description": "Nine arcade classics in one Arcade Multi core. Owner-tested B01/P005; switch games and pause without manually leaving the core.",
-      "artwork_sha256": "2482b1fb3825dd09e02037353151949f730d1cb0cfc809fd64570ef4c01f5c82",
-      "artwork_size": 79452,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/2482b1fb3825dd09e02037353151949f730d1cb0cfc809fd64570ef4c01f5c82.jpg",
+      "artwork_sha256": "26c07a5d90a97658039354851416ec47cf9936014ec4c9fc06eef09b1a932285",
+      "artwork_size": 200261,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/mr_do_castle_family-26c07a5d90a97658.jpg",
       "first_release_at": "2026-12-12T13:58:41+00:00"
     },
     {
@@ -10541,9 +10541,9 @@
       "release_date": "2026-12-13",
       "studio": "UPL · 1987–1989",
       "description": "Five UPL arcade classics, from Ninja-Kid II to Atomic Robo-Kid and Omega Fighter, together in one owner-tested Analogue Pocket Arcade Multi core with 16 selectable sets.",
-      "artwork_sha256": "5940fcd28986902605271d8e053ef9435d322e36bf953f78c65e68ce452e812c",
-      "artwork_size": 77544,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/5940fcd28986902605271d8e053ef9435d322e36bf953f78c65e68ce452e812c.jpg",
+      "artwork_sha256": "69d33aacc4788e0bcd057cec3656bc05ba0c1d06b2626a86c632ca5f6d4fda0f",
+      "artwork_size": 187112,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/upl_arcade_collection-69d33aacc4788e0b.jpg",
       "first_release_at": "2026-12-13T20:11:38+00:00"
     },
     {
@@ -10650,9 +10650,9 @@
       "release_date": "2026-12-13",
       "studio": "Midway · 1980",
       "description": "Battle the dungeon creatures in Midway's maze shooter. Standalone owner-tested Astrocade core with corrected start and fire controls.",
-      "artwork_sha256": "07b2af7f4a93ff52c20063d472ffd5676952aac721e8fa89ec0b241ce326aa7b",
-      "artwork_size": 77777,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/07b2af7f4a93ff52c20063d472ffd5676952aac721e8fa89ec0b241ce326aa7b.jpg",
+      "artwork_sha256": "ac0d3016d74a713d2072bb401933c06213284354b0ca0ba5bd9af56e59d1bae8",
+      "artwork_size": 207020,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/wizard_of_wor-ac0d3016d74a713d.jpg",
       "first_release_at": "2026-12-14T01:21:34+00:00"
     },
     {
@@ -10755,13 +10755,13 @@
       "release_date": "2026-12-15",
       "studio": "Seibu Kaihatsu · 1993",
       "description": "A team-based arcade brawler.",
-      "artwork_sha256": "2df8e67c41fbc070e3de8c6b65e01b4ce4f82ce330fa14bc0b0367c9880d5630",
-      "artwork_size": 100902,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/2df8e67c41fbc070e3de8c6b65e01b4ce4f82ce330fa14bc0b0367c9880d5630.jpg",
+      "artwork_sha256": "7ca9667dfa9cc3ca5997e12d04c580b01d5db96f58a8cc98b580f97d0e56219c",
+      "artwork_size": 151373,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/zero_team_usa-7ca9667dfa9cc3ca.jpg",
       "first_release_at": "2026-12-16T00:37:00.260464Z"
     }
   ],
-  "generated_at": "2026-12-16T15:16:09.923525+00:00",
+  "generated_at": "2026-12-17T18:08:49.310003+00:00",
   "previews": [
     {
       "id": "cps3",
@@ -10911,9 +10911,9 @@
       "release_date": "2026-12-07",
       "studio": "Capcom Â· Experimental",
       "description": "Historical P066 preview. ROM conversion verified; gameplay, speed and graphics have known limitations. Third Strike is not supported.",
-      "artwork_sha256": "b86762a36ac2f3859486eb08c184ed5b3fd620e944164e1171b2cfd7aa90a4e4",
-      "artwork_size": 32465,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/b86762a36ac2f3859486eb08c184ed5b3fd620e944164e1171b2cfd7aa90a4e4.jpg",
+      "artwork_sha256": "90020c868ba17b1a0e12dad6edc79ef8be62825f3e8aa517dc7e5b62b67aa073",
+      "artwork_size": 88605,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/cps3-90020c868ba17b1a.jpg",
       "preview_status": "Experimental",
       "known_issues": "Historical P066 preview. ROM conversion verified; gameplay, speed and graphics have known limitations. Third Strike is not supported."
     },
@@ -11055,11 +11055,33 @@
       "release_date": "2026-12-08",
       "studio": "Kaneko Â· Experimental",
       "description": "P029 experimental preview. Known crashes, percentage and background issues. Adult-themed original game. ROM conversion verified; gameplay is not fully qualified.",
-      "artwork_sha256": "700fd61ad5d94c490a8dccd6952638dbac317e0c4c71b7f48959cbc78815630e",
-      "artwork_size": 40092,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/700fd61ad5d94c490a8dccd6952638dbac317e0c4c71b7f48959cbc78815630e.jpg",
+      "artwork_sha256": "981cc3b659deb504ca164f3f7cc15fd6c8e96fd725d9e31d76a24711c456582f",
+      "artwork_size": 109689,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/gals_panic_ii-981cc3b659deb504.jpg",
       "preview_status": "In development / public preview",
       "known_issues": "P029 experimental preview. Known crashes, percentage and background issues. Adult-themed original game. ROM conversion verified; gameplay is not fully qualified."
+    }
+  ],
+  "development": [
+    {
+      "id": "chase_hq",
+      "title": "Chase H.Q.",
+      "studio": "Taito · 1988",
+      "description": "Take the wheel of an undercover police car, race against the clock and stop fleeing criminals. BAZSET's B02-derived Pocket port is in development; not yet hardware-qualified.",
+      "preview_status": "In development",
+      "artwork_sha256": "33bf458aaee2e65e862bdc96b111263798101677289be0babbe2769c4f5036e7",
+      "artwork_size": 72126,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/chase_hq-33bf458aaee2e65e.jpg"
+    },
+    {
+      "id": "space_gun",
+      "title": "Space Gun",
+      "studio": "Taito · 1990",
+      "description": "Rescue hostages in an alien-infested spaceship. In development; no public installable release.",
+      "preview_status": "In development",
+      "artwork_sha256": "e3fbd48854ed2765a742fc98db1e0f0de49b4cd842cf0fbbcca2f11752d97059",
+      "artwork_size": 119599,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/space_gun-e3fbd48854ed2765.jpg"
     }
   ]
 }
