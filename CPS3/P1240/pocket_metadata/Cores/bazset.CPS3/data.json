@@ -1,0 +1,33 @@
+{
+  "data": {
+    "magic": "APF_VER_1",
+    "data_slots": [
+      {
+        "name": "CPS3 ROM",
+        "id": 0,
+        "required": true,
+        "parameters": 8,
+        "extensions": [
+          "rom"
+        ],
+        "size_exact": 0,
+        "size_maximum": 84414464,
+        "address": "0x00000000"
+      },
+      {
+        "name": "CPS3 Recorder",
+        "id": 103,
+        "required": false,
+        "parameters": 2,
+        "extensions": [
+          "bin"
+        ],
+        "size_exact": 0,
+        "size_maximum": 1028,
+        "address": "0x20000400",
+        "nonvolatile": true,
+        "filename": "BAZSET_CPS3_DIAGNOSTICS.bin"
+      }
+    ]
+  }
+}
