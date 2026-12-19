@@ -23,6 +23,9 @@ on:
         description: "Compile the author's original sources from main (no Analogizer) with the same tools, to compare timing and fit. Nothing is packaged"
         type: boolean
         default: false
+      bisect:
+        description: "Diagnostic only, blank for normal builds. 0-7 builds the Analogizer layer with parts switched off (1 = Pocket pads straight through, 2 = data slot router as a wire, 4 = cartridge pins left to the author's tie-offs; add the numbers). The ZIP goes to the analogizer-diagnostics pre-release (needs 'rolling'), never to a release"
+        default: ""
       seeds:
         description: "Seed sweep: comma separated Quartus fitter seeds (one job per core and seed), for a core that misses timing by a little"
         default: ""
@@ -137,6 +140,7 @@ jobs:
       REVISION: ${{ matrix.revision }}
       ALLOW_TIMING_FAIL: ${{ github.event.inputs.allow_timing_fail || 'false' }}
       FIT_SEED: ${{ matrix.seed }}
+      BISECT: ${{ github.event.inputs.bisect }}
       # A push to the 'baseline' branch behaves like the 'baseline' input: the author's sources, no packaging.
       BASELINE: ${{ (github.event.inputs.baseline == 'true' || github.ref_name == 'baseline') && 'true' || 'false' }}
     steps:
@@ -181,7 +185,7 @@ jobs:
           set -euo pipefail
           # Cores with an "integration" entry in cores.json get the layer applied here, on whatever
           # the author's sources currently contain. Nothing is committed; the diff is kept as an artifact.
-          python3 -I tools/analogizer_ci/apply_analogizer.py --core "$CORE_ID" --diff | tee generated-integration.diff
+          python3 -I tools/analogizer_ci/apply_analogizer.py --core "$CORE_ID" --bisect "${BISECT:-0}" --diff | tee generated-integration.diff
           echo "Generated diff: $(grep -c '^[+-][^+-]' generated-integration.diff || true) changed lines"
 
       - name: Settings from cores.json
@@ -288,6 +292,24 @@ jobs:
           suffix=""
           if [ "$TIMING_OK" != "true" ]; then suffix="-TIMING-FAIL"; fi
           out="dist/${CORE_ID}-analogizer-$(git rev-parse --short=7 HEAD)${suffix}.zip"
+          if [ -n "${BISECT:-}" ]; then
+            # Diagnostic variant (see the 'bisect' input): its own core folder, never published as a release.
+            mkdir -p baseline-release
+            out="baseline-release/${CORE_ID}-bisect${BISECT}-baseline-rebuild.zip"
+            extra=(--diag-label "variant ${BISECT} (1 pads straight through, 2 slot router as a wire, 4 cartridge pins as the author's)" --name-suffix "_Bis${BISECT}")
+            if [ $((BISECT & 2)) -ne 0 ]; then extra+=(--no-slot); fi
+            python3 tools/analogizer_ci/package_core.py \
+              --base-zip "$BASE_ZIP" \
+              --rbf "$PROJECT_DIR/output_files/${REVISION}_compressed.rbf" \
+              --out "$out" \
+              --slot-id "$SLOT_ID" --address "$SLOT_ADDR" \
+              --metadata-dir "$METADATA_DIR" \
+              --author "$PKG_AUTHOR" --url "$PKG_URL" --icon "$PKG_ICON" \
+              --release-date "$(date -u +%Y-%m-%d)" "${extra[@]}"
+            rm -f baseline-release/*.receipt.json
+            echo "zip=$out" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           python3 tools/analogizer_ci/package_core.py \
             --base-zip "$BASE_ZIP" \
             --rbf "$PROJECT_DIR/output_files/${REVISION}_compressed.rbf" \
@@ -299,9 +321,17 @@ jobs:
             --release-date "$(date -u +%Y-%m-%d)"
           echo "zip=$out" >> "$GITHUB_OUTPUT"
 
+      - name: Upload the diagnostic variant ZIP
+        if: steps.pkg.outcome == 'success' && env.BISECT != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: release-bisect-${{ matrix.artifact }}-${{ env.BISECT }}
+          retention-days: 7
+          path: baseline-release/*.zip
+
       - name: Validate the exact ZIP (openfpga-validator 0.7.0)
         id: validate
-        if: steps.pkg.outcome == 'success'
+        if: steps.pkg.outcome == 'success' && env.BISECT == ''
         run: |
           set -o pipefail
           npx --yes openfpga-validator@0.7.0 check "${{ steps.pkg.outputs.zip }}" 2>&1 | tee validator.log
@@ -457,7 +487,7 @@ jobs:
           if [ "${#diag[@]}" -gt 0 ]; then
             # Baseline (no Analogizer) rebuilds for hardware A/B tests: their own pre-release, never mixed with the cores.
             dtag=analogizer-diagnostics
-            dnotes="Diagnostic builds, not releases: the author's unmodified sources compiled with the same Quartus and settings as the Analogizer builds, with no Analogizer layer. Each installs as its own core (RndMnkIII, name ending in _BaselineTest). They exist to tell whether a problem comes from the rebuild or from the Analogizer layer."
+            dnotes="Diagnostic builds, not releases. *_BaselineTest: the author's unmodified sources compiled with the same Quartus and settings as the Analogizer builds, with no Analogizer layer. *_BisN: the Analogizer build with parts of the layer switched off (1 = Pocket pads straight through, 2 = data slot router as a wire, 4 = cartridge pins as the author's). Each installs as its own core (author RndMnkIII). They exist to tell where a problem comes from."
             if gh release view "$dtag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
               gh release upload "$dtag" "${diag[@]}" --repo "$GITHUB_REPOSITORY" --clobber
             else

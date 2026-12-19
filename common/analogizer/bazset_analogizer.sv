@@ -45,7 +45,8 @@ module bazset_analogizer #(
     parameter [15:0]  CONFIG_SLOT_ID   = 16'd10,      // data.json id of analogizer.bin
     parameter [7:0]   CONFIG_ADDR      = 8'hF7,       // data.json address 0xF7000000
     parameter integer N64_PADS         = 2,           // N64 pads (SNAC type 0x15) the core polls: 1..4 (ports above it are left alone)
-    parameter integer LEAN             = 0            // 1: no scandoubler / HQ2x (size-saving build for big cores; 15 kHz outputs and SNAC unchanged)
+    parameter integer LEAN             = 0,           // 1: no scandoubler / HQ2x (size-saving build for big cores; 15 kHz outputs and SNAC unchanged)
+    parameter [1:0]   BISECT           = 2'd0         // diagnostic builds only, never set in a release: bit0 = Pocket pads pass straight through, bit1 = data slot router is a plain wire
 )(
     // ---------------------------------------------------------------- APF host
     input  wire        clk_74a,
@@ -141,9 +142,11 @@ always @(posedge clk_74a) rst_74a <= ~reset_n | ~pll_locked_74;
 // ---------------------------------------------------------------------------
 wire cfg_slot = (slot_id == CONFIG_SLOT_ID);
 
-assign core_slot_req = slot_req & ~cfg_slot;
-assign slot_ack      = cfg_slot ? slot_req : core_slot_ack;
-assign slot_ok       = cfg_slot ? slot_req : core_slot_ok;
+// BISECT[1] (diagnostic builds): the router is a wire, as if the layer did not exist (data.json then has no slot 10).
+wire cfg_hit = cfg_slot & ~BISECT[1];
+assign core_slot_req = slot_req & ~cfg_hit;
+assign slot_ack      = cfg_hit ? slot_req : core_slot_ack;
+assign slot_ok       = cfg_hit ? slot_req : core_slot_ok;
 
 assign bridge_rd_hit = (bridge_addr[31:24] == CONFIG_ADDR);
 
@@ -305,7 +308,7 @@ function automatic [31:0] snac_word(input [31:0] pocket, input [15:0] pad);
 endfunction
 
 always @(posedge clk_74a) begin
-    if (!ana_ena_74 || cont_type_74 == 5'h0) begin
+    if (BISECT[0] || !ana_ena_74 || cont_type_74 == 5'h0) begin
         cont1_key_out <= cont1_key_in;
         cont2_key_out <= cont2_key_in;
     end else begin

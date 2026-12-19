@@ -240,7 +240,7 @@ def notice(kind):
             f"{kind}. Analogizer support only; core logic unchanged. See Analogizer.md.\n")
 
 
-def rewrite_top(text, integ):
+def rewrite_top(text, integ, bisect=0):
     if "bazset_analogizer" in text:
         fail("core_top already instantiates bazset_analogizer (hand-made support): "
              "remove 'integration' from cores.json for this core")
@@ -304,7 +304,10 @@ def rewrite_top(text, integ):
 
     # 2) cartridge-port block
     cd = integ.get("cart_disconnect")
-    if cd:
+    cart_off = bool(bisect & 4)  # diagnostic build: the author's cartridge tie-offs stay, the layer drives dummy wires
+    if cart_off:
+        pass
+    elif cd:
         # the author's tie-offs sit in a submodule: leave its 13 cartridge connections open, so that the only
         # driver of these pins in the top module is the Analogizer
         code = blank_comments(text)
@@ -359,6 +362,10 @@ def rewrite_top(text, integ):
             + "wire [31:0] cont1_key_ana,cont2_key_ana;\n"
             "wire ana_pocket_blank;\nwire [23:0] video_rgb_core;\n"
             "wire ana_clk,ana_locked,ana_ce,ana_hs,ana_vs,ana_hblank,ana_vblank;\nwire [23:0] ana_rgb;\n")
+    if cart_off:
+        decl += ("wire [7:0] ana_cart_b1,ana_cart_b2,ana_cart_b3;wire [7:4] ana_cart_b0;\n"
+                 "wire ana_cart_b0_dir,ana_cart_b1_dir,ana_cart_b2_dir,ana_cart_b3_dir,ana_cart_p30,ana_cart_p30_dir,ana_cart_p30_rst,"
+                 "ana_cart_p31,ana_cart_p31_dir;\n")
     for ex in integ.get("exports", []):
         w = int(ex.get("width", 1))
         decl += f"wire {'[' + str(w - 1) + ':0] ' if w > 1 else ''}{ex['name']};\n"
@@ -384,6 +391,17 @@ def rewrite_top(text, integ):
                      " .core_slot_req(loader_slot_req),.core_slot_ack(loader_slot_ack),.core_slot_ok(loader_slot_ok),\n"
                      f" .slot_ack({slot['ack']}),.slot_ok({slot['ok']}),")
     lean_param = "\n .LEAN(1)," if integ.get("lean") else ""
+    if bisect & 3:
+        lean_param += f"\n .BISECT(2'd{bisect & 3}),"
+    cart = {p: p for p in CART_PORTS}
+    if cart_off:
+        cart.update({"cart_tran_bank2": "ana_cart_b2", "cart_tran_bank2_dir": "ana_cart_b2_dir",
+                     "cart_tran_bank3": "ana_cart_b3", "cart_tran_bank3_dir": "ana_cart_b3_dir",
+                     "cart_tran_bank1": "ana_cart_b1", "cart_tran_bank1_dir": "ana_cart_b1_dir",
+                     "cart_tran_bank0": "ana_cart_b0", "cart_tran_bank0_dir": "ana_cart_b0_dir",
+                     "cart_tran_pin30": "ana_cart_p30", "cart_tran_pin30_dir": "ana_cart_p30_dir",
+                     "cart_pin30_pwroff_reset": "ana_cart_p30_rst",
+                     "cart_tran_pin31": "ana_cart_p31", "cart_tran_pin31_dir": "ana_cart_p31_dir"})
     inst = f"""
 // ---------------------------------------------------------------------------
 // Analogizer (always on), generated. Native raster exported by {src}:
@@ -407,13 +425,13 @@ bazset_analogizer #(
  .clk_vid(ana_clk),.ce_pix(ana_ce),.r(ana_rgb[23:16]),.g(ana_rgb[15:8]),.b(ana_rgb[7:0]),
  .hs(ana_hs),.vs(ana_vs),.hblank(ana_hblank),.vblank(ana_vblank),
  .pocket_blank_screen(ana_pocket_blank),
- .cart_tran_bank2(cart_tran_bank2),.cart_tran_bank2_dir(cart_tran_bank2_dir),
- .cart_tran_bank3(cart_tran_bank3),.cart_tran_bank3_dir(cart_tran_bank3_dir),
- .cart_tran_bank1(cart_tran_bank1),.cart_tran_bank1_dir(cart_tran_bank1_dir),
- .cart_tran_bank0(cart_tran_bank0),.cart_tran_bank0_dir(cart_tran_bank0_dir),
- .cart_tran_pin30(cart_tran_pin30),.cart_tran_pin30_dir(cart_tran_pin30_dir),
- .cart_pin30_pwroff_reset(cart_pin30_pwroff_reset),
- .cart_tran_pin31(cart_tran_pin31),.cart_tran_pin31_dir(cart_tran_pin31_dir));
+ .cart_tran_bank2({cart['cart_tran_bank2']}),.cart_tran_bank2_dir({cart['cart_tran_bank2_dir']}),
+ .cart_tran_bank3({cart['cart_tran_bank3']}),.cart_tran_bank3_dir({cart['cart_tran_bank3_dir']}),
+ .cart_tran_bank1({cart['cart_tran_bank1']}),.cart_tran_bank1_dir({cart['cart_tran_bank1_dir']}),
+ .cart_tran_bank0({cart['cart_tran_bank0']}),.cart_tran_bank0_dir({cart['cart_tran_bank0_dir']}),
+ .cart_tran_pin30({cart['cart_tran_pin30']}),.cart_tran_pin30_dir({cart['cart_tran_pin30_dir']}),
+ .cart_pin30_pwroff_reset({cart['cart_pin30_pwroff_reset']}),
+ .cart_tran_pin31({cart['cart_tran_pin31']}),.cart_tran_pin31_dir({cart['cart_tran_pin31_dir']}));
 """
     text = text[:endmod] + tap_text + inst.lstrip("\n") + text[endmod:]
     code = blank_comments(text)
@@ -572,6 +590,8 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--diff", action="store_true")
     ap.add_argument("--self-test", action="store_true")
+    ap.add_argument("--bisect", type=int, default=0, choices=range(8),
+                    help="diagnostic builds only: bit0 pads straight through, bit1 slot router as a wire, bit2 cartridge pins left to the author's tie-offs")
     a = ap.parse_args()
     try:
         if a.self_test:
@@ -605,7 +625,7 @@ def main():
                 fail(f"patch in {f}: text found {n} times (expected {want}): {pch['old'][:70]!r}")
             pre[f] = t.replace(pch["old"], pch["new"])
         top = integ["top"]
-        new[top] = rewrite_top(pre.get(top, load(top)), integ)
+        new[top] = rewrite_top(pre.get(top, load(top)), integ, a.bisect)
         texts = {}
         for lvl in chain_of(integ) if (integ.get("glue_module") and not integ.get("inline_tap")) else []:
             texts.setdefault(lvl["file"], pre.get(lvl["file"], load(lvl["file"])))

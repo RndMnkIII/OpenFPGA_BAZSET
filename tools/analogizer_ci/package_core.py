@@ -215,6 +215,8 @@ def main():
     ap.add_argument("--url", default="", help="metadata url of the variant (at most 63 characters)")
     ap.add_argument("--icon", default="", help="author icon (icon.bin, %d bytes) for the variant" % ICON_SIZE)
     ap.add_argument("--plain", action="store_true", help="diagnostic ZIP of a baseline rebuild: no Analogizer changes (platform id, cartridge adapter, data slot 10); only the bitstream and the identity")
+    ap.add_argument("--no-slot", action="store_true", help="diagnostic ZIP: the Analogizer core.json changes, but no data slot 10 (for builds whose slot router is disabled)")
+    ap.add_argument("--diag-label", default="", help="diagnostic ZIP: text put in front of ANALOGIZER_BUILD.txt")
     ap.add_argument("--release-date", default="", help="date_release of the variant, YYYY-MM-DD (the day the build is generated); the version is never changed")
     args = ap.parse_args()
 
@@ -257,7 +259,10 @@ def main():
         c1, c2 = [], []
     else:
         core_obj, c1 = to_core_json(core_obj)
-        data_obj, c2 = to_data_json(data_obj, args.slot_id, args.address)
+        if args.no_slot:
+            c2 = []
+        else:
+            data_obj, c2 = to_data_json(data_obj, args.slot_id, args.address)
 
     if args.metadata_dir:
         md = Path(args.metadata_dir)
@@ -368,6 +373,10 @@ def main():
                 "only to tell whether a problem comes from the rebuild or from the Analogizer layer.\n"
                 "Do not use analogizer.bin with it.\n\n" % display
             ).encode() + notice
+        if args.diag_label and not args.plain:
+            notice = ("DIAGNOSTIC BUILD - %s: %s\n"
+                      "This is not a release. It is the Analogizer build with part of the layer switched off, to find\n"
+                      "which part silences the sound. Do not publish or share it.\n\n" % (display, args.diag_label)).encode() + notice
         new[notice_name] = notice
         extra_names.append(notice_name)
 
