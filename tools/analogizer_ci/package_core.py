@@ -214,6 +214,7 @@ def main():
     ap.add_argument("--name-suffix", default="", help="appended to the core's shortname, e.g. _Analogizer")
     ap.add_argument("--url", default="", help="metadata url of the variant (at most 63 characters)")
     ap.add_argument("--icon", default="", help="author icon (icon.bin, %d bytes) for the variant" % ICON_SIZE)
+    ap.add_argument("--plain", action="store_true", help="diagnostic ZIP of a baseline rebuild: no Analogizer changes (platform id, cartridge adapter, data slot 10); only the bitstream and the identity")
     ap.add_argument("--release-date", default="", help="date_release of the variant, YYYY-MM-DD (the day the build is generated); the version is never changed")
     args = ap.parse_args()
 
@@ -252,8 +253,11 @@ def main():
 
     core_obj = json.loads(data[p_core])
     data_obj = json.loads(data[p_data])
-    core_obj, c1 = to_core_json(core_obj)
-    data_obj, c2 = to_data_json(data_obj, args.slot_id, args.address)
+    if args.plain:
+        c1, c2 = [], []
+    else:
+        core_obj, c1 = to_core_json(core_obj)
+        data_obj, c2 = to_data_json(data_obj, args.slot_id, args.address)
 
     if args.metadata_dir:
         md = Path(args.metadata_dir)
@@ -353,9 +357,18 @@ def main():
         if notice_name in data or notice_name in rename_map.values():
             fail("the base ZIP already has %s" % notice_name)
         copy_parts, roms_in_common = asset_folder_report(names, renamed_assets, data_obj, args.slot_id)
-        new[notice_name] = build_notice(old_id, new_id, display, renamed_assets, has_common,
-                                        copy_parts, roms_in_common, md_core.get("version"),
-                                        md_core.get("date_release"), bool(args.release_date))
+        notice = build_notice(old_id, new_id, display, renamed_assets, has_common,
+                              copy_parts, roms_in_common, md_core.get("version"),
+                              md_core.get("date_release"), bool(args.release_date))
+        if args.plain:
+            notice = (
+                "DIAGNOSTIC BUILD - %s without Analogizer\n"
+                "This is the author's unmodified source compiled in GitHub Actions with the same\n"
+                "Quartus and settings as the Analogizer builds. It has no Analogizer support. It exists\n"
+                "only to tell whether a problem comes from the rebuild or from the Analogizer layer.\n"
+                "Do not use analogizer.bin with it.\n\n" % display
+            ).encode() + notice
+        new[notice_name] = notice
         extra_names.append(notice_name)
 
     sums = "SHA256SUMS.txt"

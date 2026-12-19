@@ -236,11 +236,29 @@ jobs:
         continue-on-error: true
         env:
           BASE_ZIP: ${{ matrix.base_zip }}
+          CORE_ID: ${{ matrix.id }}
         run: |
           set -euo pipefail
           bash tools/analogizer_ci/run_quartus.sh assemble
           python3 tools/analogizer_ci/compare_bitstream.py --base-zip "$BASE_ZIP" \
             --rbf "$PROJECT_DIR/output_files/${REVISION}_compressed.rbf"
+          # Diagnostic ZIP for hardware A/B tests: the author's sources rebuilt here, no Analogizer, own core
+          # folder (RndMnkIII.<name>_BaselineTest) so it installs next to the original and the Analogizer build.
+          mkdir -p baseline-release
+          python3 tools/analogizer_ci/package_core.py --base-zip "$BASE_ZIP" \
+            --rbf "$PROJECT_DIR/output_files/${REVISION}_compressed.rbf" \
+            --out "baseline-release/${CORE_ID}-baseline-rebuild.zip" --plain \
+            --author RndMnkIII --name-suffix _BaselineTest --url https://github.com/RndMnkIII \
+            --icon common/analogizer/pocket/icon.bin --release-date "$(date -u +%Y-%m-%d)"
+          rm -f baseline-release/*.receipt.json
+
+      - name: Upload the baseline test ZIP
+        if: steps.repro.outcome == 'success'
+        uses: actions/upload-artifact@v4
+        with:
+          name: release-baseline-${{ matrix.artifact }}
+          retention-days: 7
+          path: baseline-release/*.zip
 
       - name: Assemble and compress the bitstream
         id: asm
@@ -431,6 +449,18 @@ jobs:
         run: |
           set -euo pipefail
           shopt -s nullglob
+          diag=(release/*-baseline-rebuild.zip)
+          if [ "${#diag[@]}" -gt 0 ]; then
+            # Baseline (no Analogizer) rebuilds for hardware A/B tests: their own pre-release, never mixed with the cores.
+            dtag=analogizer-diagnostics
+            dnotes="Diagnostic builds, not releases: the author's unmodified sources compiled with the same Quartus and settings as the Analogizer builds, with no Analogizer layer. Each installs as its own core (RndMnkIII, name ending in _BaselineTest). They exist to tell whether a problem comes from the rebuild or from the Analogizer layer."
+            if gh release view "$dtag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+              gh release upload "$dtag" "${diag[@]}" --repo "$GITHUB_REPOSITORY" --clobber
+            else
+              gh release create "$dtag" "${diag[@]}" --repo "$GITHUB_REPOSITORY" --target "$BUILD_SHA" --prerelease \
+                --title "Analogizer diagnostic builds (no Analogizer layer)" --notes "$dnotes"
+            fi
+          fi
           files=(release/*-analogizer.zip release/*-analogizer.build.json)
           if [ "${#files[@]}" -eq 0 ]; then echo "No core met timing and passed the validator; nothing to publish."; exit 0; fi
           ls -l release
