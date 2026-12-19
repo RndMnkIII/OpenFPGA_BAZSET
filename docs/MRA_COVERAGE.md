@@ -2,7 +2,7 @@
 
 [Arcade collection](../README.md) · [ROM Builder guide](ROM_BUILDER_GUIDE.md) · [Release standard](MRA_STANDARD.md)
 
-Audit of all **41 public catalogue projects** (December 15, 2026). **286 offline MRA recipes** (281 in 30 released cores, plus 5 historical CPS III preview recipes). All 286 were executed on the owner's PC using a real pinned standalone MRA converter with locally held lawful archives, and every output matched its exact required size and expected digest or independent released builder output. The real Windows converter was built from mist-devel/mra-tools-c commit `cbd01ba45bd9fd6b30efe867bc3a7e8c50819a9a`. Earlier synthetic byte-for-byte tests also passed. Per-core instructions and receipts identify the reference used (including Sega System 1/2's released APF instance MD5 and independently reproduced builder SHA-256). No game ROM data was transferred or uploaded.
+The December 15 audit covered 281 offline recipes in 30 released cores and five historical CPS III P066 recipes. P1240 replaces those five recipes with two independently verified standard layouts. Its four remaining games need graphics preprocessing in the Windows builder or public Pocket Manager. See the [P1240 comparison](../CPS3/mra/parity.json).
 
 The existing BAZSET GUI ROM Builder remains available. These are offline Pocket ROM-generation recipes, not MiSTer launchers and not files Pocket firmware loads directly. Build in a fresh directory and verify the final exact size/hash before copying; do not trust the converter exit code alone. ROM-generation parity is not new gameplay qualification or proof of FPGA timing closure. The historical MRA delivery was separate; Qix and Kyugo v1.0.0 include their qualified MRA recipes in the ZIP. All tested bitstreams/builders are unchanged, and future release ZIPs must include the matching `mra/` directory after the exact release-package gates.
 
@@ -51,7 +51,7 @@ The existing BAZSET GUI ROM Builder remains available. These are offline Pocket 
 
 | Core | MRA recipes | Status |
 |---|---:|---|
-| [Capcom CPS III](../CPS3/mra/README.md) | 5 | Historical P066 preview only; all five pass ROM parity, not later private formats |
+| [Capcom CPS III](../CPS3/mra/README.md) | 2 | P1240 Third Strike and Bizarre Adventure. Use the public manager or Windows builder for all six. |
 | [Chase H.Q.](../Chase_HQ/mra/README.md) | 0 | Development only |
 | [Dragon Gun](../Dragon_Gun/mra/README.md) | 0 direct-launch; 1 builder-input | DGR2 requires preprocessing; exact US/Japan builder output parity verified |
 | [Gals Panic II](../Gals_Panic_II/mra/README.md) | 0 | Experimental P029 package/ROM-builder contract reconciliation pending |

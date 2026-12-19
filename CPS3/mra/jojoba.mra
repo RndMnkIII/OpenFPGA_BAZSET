@@ -2,7 +2,7 @@
 <misterromdescription>
   <name>JoJo's Bizarre Adventure (Europe 991015, NO CD)</name>
   <setname>jojoba</setname>
-  <remark>BAZSET Pocket CPS3 P066 historical experimental preview ROM contract only. Not a MiSTer launch entry; not a gameplay qualification.</remark>
+  <remark>CPS III Pocket P1240 offline conversion. Save as JoJo's Bizarre Adventure (Europe 991015, NO CD).rom under Assets/cps3/common/.</remark>
   <rom index="0" zip="jojoba.zip" md5="none">
     <part>00 00 01 00 21 00 41 00 61 00 81 00 81 00 00 00 23 32 3e e3 03 02 19 72 01 97 00 00 00 00 00 00</part>
     <part name="jojoba_euro_nocd.29f400.u2" crc="1ee2d679" length="0x80000" />

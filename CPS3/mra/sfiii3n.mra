@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Street Fighter III - 3rd Strike (Japan 990608, NO CD)</name>
+  <setname>sfiii3n</setname>
+  <remark>CPS III Pocket P1240 offline conversion. Save as Street Fighter III - 3rd Strike (Japan 990608, NO CD).rom under Assets/cps3/common/.</remark>
+  <rom index="0" zip="sfiii3n.zip|sfiii3.zip" md5="none">
+    <part>00 00 01 00 21 00 41 00 61 00 81 00 a1 00 00 00 a5 54 32 b4 0c 12 99 81 01 9f 00 00 00 00 00 00</part>
+    <part name="sfiii3_japan_nocd.29f400.u2" crc="1edc6366" length="0x80000" />
+    <interleave output="32">
+      <part name="sfiii3-simm1.1" crc="c50585e6" length="0x200000" map="0001" />
+      <part name="sfiii3-simm1.0" crc="11dfd3cd" length="0x200000" map="0010" />
+      <part name="sfiii3-simm1.3" crc="dca8d92f" length="0x200000" map="0100" />
+      <part name="sfiii3-simm1.2" crc="8e011d9b" length="0x200000" map="1000" />
+    </interleave>
+    <interleave output="32">
+      <part name="sfiii3-simm2.1" crc="e7039f82" length="0x200000" map="0001" />
+      <part name="sfiii3-simm2.0" crc="06eb969e" length="0x200000" map="0010" />
+      <part name="sfiii3-simm2.3" crc="610efab1" length="0x200000" map="0100" />
+      <part name="sfiii3-simm2.2" crc="645c96f7" length="0x200000" map="1000" />
+    </interleave>
+    <interleave output="16">
+      <part name="sfiii3-simm3.0" crc="7baa1f79" length="0x200000" map="01" />
+      <part name="sfiii3-simm3.1" crc="234bf8fe" length="0x200000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="sfiii3-simm3.2" crc="d9ebc308" length="0x200000" map="01" />
+      <part name="sfiii3-simm3.3" crc="293cba77" length="0x200000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="sfiii3-simm3.4" crc="6055e747" length="0x200000" map="01" />
+      <part name="sfiii3-simm3.5" crc="499aa6fc" length="0x200000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="sfiii3-simm3.6" crc="6c13879e" length="0x200000" map="01" />
+      <part name="sfiii3-simm3.7" crc="cf4f8ede" length="0x200000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="sfiii3-simm4.0" crc="091fd5ba" length="0x200000" map="01" />
+      <part name="sfiii3-simm4.1" crc="0bca8917" length="0x200000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="sfiii3-simm4.2" crc="a0fd578b" length="0x200000" map="01" />
+      <part name="sfiii3-simm4.3" crc="4bf8c699" length="0x200000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="sfiii3-simm4.4" crc="137b8785" length="0x200000" map="01" />
+      <part name="sfiii3-simm4.5" crc="4fb70671" length="0x200000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="sfiii3-simm4.6" crc="832374a4" length="0x200000" map="01" />
+      <part name="sfiii3-simm4.7" crc="1c88576d" length="0x200000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="sfiii3-simm5.0" crc="c67d9190" length="0x200000" map="01" />
+      <part name="sfiii3-simm5.1" crc="6cb79868" length="0x200000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="sfiii3-simm5.2" crc="df69930e" length="0x200000" map="01" />
+      <part name="sfiii3-simm5.3" crc="333754e0" length="0x200000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="sfiii3-simm5.4" crc="78f6d417" length="0x200000" map="01" />
+      <part name="sfiii3-simm5.5" crc="8ccad9b1" length="0x200000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="sfiii3-simm5.6" crc="85de59e5" length="0x200000" map="01" />
+      <part name="sfiii3-simm5.7" crc="ee7e29b3" length="0x200000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="sfiii3-simm6.0" crc="8da69042" length="0x200000" map="01" />
+      <part name="sfiii3-simm6.1" crc="1c8c7ac4" length="0x200000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="sfiii3-simm6.2" crc="a671341d" length="0x200000" map="01" />
+      <part name="sfiii3-simm6.3" crc="1a990249" length="0x200000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="sfiii3-simm6.4" crc="20cb39ac" length="0x200000" map="01" />
+      <part name="sfiii3-simm6.5" crc="5f844b2f" length="0x200000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="sfiii3-simm6.6" crc="450e8d28" length="0x200000" map="01" />
+      <part name="sfiii3-simm6.7" crc="cc5f4187" length="0x200000" map="10" />
+    </interleave>
+  </rom>
+</misterromdescription>

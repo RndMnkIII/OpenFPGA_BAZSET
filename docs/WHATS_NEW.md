@@ -290,9 +290,9 @@ Public Pocket package with BAZSET branding, mapped bomb controls and ROM Builder
 
 Public ROM-free P024 (0.24.4) package, using the owner-tested FPGA image unchanged. Native ROM Builder verified both World and Japan; highlights authentic arcade slowdown, music, and optional early Toki sprites and other Cutting Room Floor extras. Validator v0.7.0 passed.
 
-### [Capcom CPS III](../CPS3/) · P066
+### [Capcom CPS III](../CPS3/) · P1240 in development
 
-Historical experimental package; New Generation and Red Earth privately tested, other titles unqualified. Newer development separate.
+The public manager and the Windows builder now cover all six games, including Third Strike. P1240 is in development. Setup timing failed by 6.307 ns. Second Impact runs slowly and can show missing or scrambled fighters. Red Earth can show black lines. Third Strike may briefly show corrupted character graphics at fight load. Full boot regression testing is incomplete.
 
 See each game's documentation for technical history and full qualification details.
 
