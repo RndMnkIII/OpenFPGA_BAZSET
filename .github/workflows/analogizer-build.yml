@@ -230,6 +230,18 @@ jobs:
           DIAG_TCL: ${{ matrix.diag_tcl }}
         run: bash tools/analogizer_ci/run_quartus.sh diag
 
+      - name: Baseline reproducibility (does this toolchain rebuild the author's released bitstream?)
+        id: repro
+        if: env.BASELINE == 'true' && (steps.timing.outputs.timing_ok == 'true' || env.ALLOW_TIMING_FAIL == 'true')
+        continue-on-error: true
+        env:
+          BASE_ZIP: ${{ matrix.base_zip }}
+        run: |
+          set -euo pipefail
+          bash tools/analogizer_ci/run_quartus.sh assemble
+          python3 tools/analogizer_ci/compare_bitstream.py --base-zip "$BASE_ZIP" \
+            --rbf "$PROJECT_DIR/output_files/${REVISION}_compressed.rbf"
+
       - name: Assemble and compress the bitstream
         id: asm
         if: env.BASELINE != 'true' && (steps.timing.outputs.timing_ok == 'true' || env.ALLOW_TIMING_FAIL == 'true')
