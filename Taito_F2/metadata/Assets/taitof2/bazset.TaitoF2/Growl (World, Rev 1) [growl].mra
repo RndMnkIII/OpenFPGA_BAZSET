@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Growl (World, Rev 1)</name>
+  <setname>growl</setname>
+  <rom index="0" zip="growl.zip" type="merged" md5="f3a60bac0965866d565b8bbb487fed2a">
+    <part>0a 00</part>
+    <part>00 10 00 00</part>
+    <interleave output="16">
+      <part crc="8bf17a85" name="c74-10-1.ic59" map="10" />
+      <part crc="bc70396f" name="c74-08-1.ic61" map="01" />
+    </interleave>
+    <interleave output="16">
+      <part crc="ee3bd6d5" name="c74-11.ic58" map="10" />
+      <part crc="b6c24ec7" name="c74-14.ic60" map="01" />
+    </interleave>
+    <part>01 10 00 00</part>
+    <part crc="3434ce80" name="c74-01.ic34" />
+    <part>02 20 00 00</part>
+    <part crc="1a0d8951" name="c74-03.ic12" />
+    <part crc="15a21506" name="c74-02.ic11" />
+    <part>03 01 00 00</part>
+    <part crc="bb6ed668" name="c74-12.ic62" />
+    <part>04 10 00 00</part>
+    <part crc="2d97edf2" name="c74-04.ic28" />
+    <part>05 08 00 00</part>
+    <part crc="e29c0828" name="c74-05.ic29" />
+  </rom>
+</misterromdescription>

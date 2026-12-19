@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Radical Radial (Japan)</name>
+  <setname>radradj</setname>
+  <rom index="0" zip="radradj.zip|radrad.zip" md5="61cd883a76ad65993856e411f0a30021" type="merged">
+    <part>05 00 00 00</part>
+    <part name="1.3a" crc="b1e958ca" />
+    <part name="2.3b" crc="30ba76b3" />
+    <part name="3.3c" crc="1c9f397b" />
+    <part name="4.3d" crc="453966a3" />
+    <part name="5.3e" crc="c337c4bd" />
+    <part name="6.3f" crc="06e15b59" />
+    <part name="7.3g" crc="02b1f9c9" />
+    <part name="8.3h" crc="911c90e8" />
+    <part name="radradj/11.7k" crc="c75b96da" />
+    <part name="radradj/12.7m" crc="83f35c05" />
+    <part name="radradj/9.7h" crc="f2da3954" />
+    <part name="10.j7" crc="79237913" />
+    <part name="clr.9c" crc="c9d88422" />
+    <part name="clr.9b" crc="ee81af16" />
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

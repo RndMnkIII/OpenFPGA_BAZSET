@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Seishun Scandal (Japan)</name>
+  <setname>sscandal</setname>
+  <rom index="0" zip="myhero.zip|sscandal.zip" type="merged" md5="eaba90cb425ad31216b8a7fcdb468c63">
+    <part>53 31 80 00 00 00 ff 7e</part>
+    <part crc="af467223" name="myherobl/6.e10" />
+    <part crc="af467223" name="myherobl/6.e10" />
+    <part crc="af467223" name="myherobl/6.e10" />
+    <part crc="af467223" name="myherobl/6.e10" />
+    <part crc="ff54dcec" name="sscandal/epr-6925b.116" />
+    <part crc="5c41eea8" name="sscandal/epr-6926a.109" />
+    <part crc="3cbbaf64" name="epr-6927.96" />
+    <part crc="3cbbaf64" name="epr-6927.96" />
+    <part crc="3cbbaf64" name="epr-6927.96" />
+    <part crc="3cbbaf64" name="epr-6927.96" />
+    <part crc="f19e05a1" name="epr-6921.117" />
+    <part crc="7988adc3" name="epr-6923.04" />
+    <part crc="37f77a78" name="epr-6922.110" />
+    <part crc="42bdc8f6" name="epr-6924.05" />
+    <part crc="f19e05a1" name="epr-6921.117" />
+    <part crc="7988adc3" name="epr-6923.04" />
+    <part crc="37f77a78" name="epr-6922.110" />
+    <part crc="42bdc8f6" name="epr-6924.05" />
+    <part crc="e7304036" name="sscandal/epr-6933.62" />
+    <part crc="f5cfbfda" name="sscandal/epr-6932.61" />
+    <part crc="e7304036" name="sscandal/epr-6933.62" />
+    <part crc="f5cfbfda" name="sscandal/epr-6932.61" />
+    <part crc="599d7f87" name="sscandal/epr-6931.64" />
+    <part crc="cb6616c2" name="sscandal/epr-6930.63" />
+    <part crc="599d7f87" name="sscandal/epr-6931.64" />
+    <part crc="cb6616c2" name="sscandal/epr-6930.63" />
+    <part crc="27a16856" name="sscandal/epr-6929.66" />
+    <part crc="c0c9cfa4" name="sscandal/epr-6928.65" />
+    <part crc="27a16856" name="sscandal/epr-6929.66" />
+    <part crc="c0c9cfa4" name="sscandal/epr-6928.65" />
+    <part crc="648350b8" name="pr-5317.76" />
+    <part repeat="0x300">00</part>
+    <part>20 00 a0 80 80 a0 88 a8 20 00 a0 80 80 a0 88 a8 a8 a0 88 80 a8 a0 88 80 08 88 00 80 80 a0 88 a8 20 00 a0 80 28 a8 08 88 20 00 a0 80 08 88 00 80 28 a8 08 88 a8 a0 88 80 08 88 00 80 a8 a0 88 80 28 a8 08 88 20 00 a0 80 80 a0 88 a8 20 00 a0 80 80 a0 88 a8 80 a0 88 a8 a8 a0 88 80 80 a0 88 a8 88 80 08 00 88 80 08 00 88 80 08 00 08 88 00 80 88 80 08 00 a8 a0 88 80 88 80 08 00 a8 a0 88 80 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part repeat="0x27b00">00</part>
+  </rom>
+</misterromdescription>

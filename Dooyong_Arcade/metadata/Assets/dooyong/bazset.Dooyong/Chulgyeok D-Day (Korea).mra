@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Chulgyeok D-Day (Korea)</name>
+  <setname>ddaydoo</setname>
+  <manufacturer>Dooyong, 1990-1996</manufacturer>
+  <mameversion>0289</mameversion>
+  <rom index="0" zip="ddaydoo.zip|lastday.zip">
+    <part>00 FF FF 00</part>
+    <part name="3.s5" crc="7817d4f3" offset="0x0" length="0x10000" />
+    <part name="4.u5" crc="70961ea6" offset="0x0" length="0x10000" />
+    <part repeat="0x20000">00</part>
+    <part name="1.d3" crc="dd4316fd" offset="0x8000" length="0x8000" />
+    <part repeat="0x8000">00</part>
+    <part name="2.j4" crc="83eb572c" offset="0x8000" length="0x8000" />
+    <part repeat="0x68000">00</part>
+    <interleave output="16">
+      <part name="5.r9" crc="4789bae8" offset="0x0" length="0x10000" map="01" />
+      <part name="8.r11" crc="92402b9a" offset="0x0" length="0x10000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="11.r13" crc="04b961de" offset="0x0" length="0x10000" map="01" />
+      <part name="13.r14" crc="6bdbd887" offset="0x0" length="0x10000" map="10" />
+    </interleave>
+    <part repeat="0x40000">00</part>
+    <interleave output="16">
+      <part name="16.d14" crc="df503504" offset="0x0" length="0x20000" map="01" />
+      <part name="15.a14" crc="cd990442" offset="0x0" length="0x20000" map="10" />
+    </interleave>
+    <part repeat="0x1C0000">00</part>
+    <interleave output="16">
+      <part name="6.s9" crc="1054361d" offset="0x0" length="0x20000" map="01" />
+      <part name="9.s11" crc="6952ef4d" offset="0x0" length="0x20000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="7.u9" crc="6e57a888" offset="0x0" length="0x20000" map="01" />
+      <part name="10.u11" crc="a5548dca" offset="0x0" length="0x20000" map="10" />
+    </interleave>
+    <part repeat="0x180000">00</part>
+    <interleave output="16">
+      <part name="12.s13" crc="992bc4af" offset="0x0" length="0x20000" map="01" />
+      <part name="14.s14" crc="a79abc85" offset="0x0" length="0x20000" map="10" />
+    </interleave>
+    <part repeat="0x1c0000">00</part>
+  </rom>
+</misterromdescription>

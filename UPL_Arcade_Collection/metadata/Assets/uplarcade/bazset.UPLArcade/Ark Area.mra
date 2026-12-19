@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Ark Area</name>
+  <setname>arkarea</setname>
+  <manufacturer>UPL</manufacturer>
+  <rom index="0" zip="arkarea.zip">
+    <part name="arkarea.008" crc="1ce1b5b9" offset="0" length="32768" />
+    <part repeat="32768">00</part>
+    <part name="arkarea.009" crc="db1c81d1" offset="0" length="32768" />
+    <part name="arkarea.010" crc="5a460dae" offset="0" length="32768" />
+    <part name="arkarea.011" crc="63f022c9" offset="0" length="32768" />
+    <part name="arkarea.012" crc="3c4c65d5" offset="0" length="32768" />
+    <part repeat="131072">00</part>
+    <part name="arkarea.013" crc="2d409d58" offset="0" length="32768" />
+    <part repeat="32768">00</part>
+    <interleave output="16">
+      <part name="arkarea.003" crc="6f45a308" offset="0" length="16384" map="01" />
+      <part name="arkarea.003" crc="6f45a308" offset="16384" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="arkarea.003" crc="6f45a308" offset="32768" length="16384" map="01" />
+      <part name="arkarea.003" crc="6f45a308" offset="49152" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="arkarea.002" crc="051d3482" offset="0" length="16384" map="01" />
+      <part name="arkarea.002" crc="051d3482" offset="16384" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="arkarea.002" crc="051d3482" offset="32768" length="16384" map="01" />
+      <part name="arkarea.002" crc="051d3482" offset="49152" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="arkarea.001" crc="09d11ab7" offset="0" length="16384" map="01" />
+      <part name="arkarea.001" crc="09d11ab7" offset="16384" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="arkarea.001" crc="09d11ab7" offset="32768" length="16384" map="01" />
+      <part name="arkarea.001" crc="09d11ab7" offset="49152" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="arkarea.003" crc="6f45a308" offset="0" length="16384" map="01" />
+      <part name="arkarea.003" crc="6f45a308" offset="16384" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="arkarea.003" crc="6f45a308" offset="32768" length="16384" map="01" />
+      <part name="arkarea.003" crc="6f45a308" offset="49152" length="16384" map="10" />
+    </interleave>
+    <part repeat="262144">00</part>
+    <part repeat="524288">00</part>
+    <part repeat="524288">00</part>
+    <interleave output="16">
+      <part name="arkarea.004" crc="69e36af2" offset="0" length="8192" map="01" />
+      <part name="arkarea.004" crc="69e36af2" offset="8192" length="8192" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="arkarea.004" crc="69e36af2" offset="16384" length="8192" map="01" />
+      <part name="arkarea.004" crc="69e36af2" offset="24576" length="8192" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="arkarea.007" crc="d5684a27" offset="0" length="16384" map="01" />
+      <part name="arkarea.007" crc="d5684a27" offset="16384" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="arkarea.007" crc="d5684a27" offset="32768" length="16384" map="01" />
+      <part name="arkarea.007" crc="d5684a27" offset="49152" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="arkarea.006" crc="2c0567d6" offset="0" length="16384" map="01" />
+      <part name="arkarea.006" crc="2c0567d6" offset="16384" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="arkarea.006" crc="2c0567d6" offset="32768" length="16384" map="01" />
+      <part name="arkarea.006" crc="2c0567d6" offset="49152" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="arkarea.005" crc="9886004d" offset="0" length="16384" map="01" />
+      <part name="arkarea.005" crc="9886004d" offset="16384" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="arkarea.005" crc="9886004d" offset="32768" length="16384" map="01" />
+      <part name="arkarea.005" crc="9886004d" offset="49152" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="arkarea.007" crc="d5684a27" offset="0" length="16384" map="01" />
+      <part name="arkarea.007" crc="d5684a27" offset="16384" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="arkarea.007" crc="d5684a27" offset="32768" length="16384" map="01" />
+      <part name="arkarea.007" crc="d5684a27" offset="49152" length="16384" map="10" />
+    </interleave>
+    <part>55 50 4c 05</part>
+  </rom>
+</misterromdescription>

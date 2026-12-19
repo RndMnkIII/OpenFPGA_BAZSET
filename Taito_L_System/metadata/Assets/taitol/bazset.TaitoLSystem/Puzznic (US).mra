@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Puzznic (US)</name>
+  <setname>puzznicu</setname>
+  <manufacturer>Taito, 1988-1993</manufacturer>
+  <mameversion>0289</mameversion>
+  <rom index="0" zip="puzznicu.zip|puzznic.zip">
+    <part name="c20-10.ic11" crc="3522d2e5" />
+    <part repeat="0xE0000">00</part>
+    <interleave output="16">
+      <part name="c20-03.ic10" crc="4264056c" map="01" />
+      <part name="c20-02.ic9" crc="3c115f8b" map="10" />
+    </interleave>
+    <part repeat="0x140000">00</part>
+    <part repeat="0x80000">00</part>
+    <part repeat="0x20000">00</part>
+    <part repeat="0x80000">00</part>
+    <part name="c20-01.ic4" crc="085f68b4" />
+    <part>01 00 20 FF 1F 00 FF FF 01 00 00 00 00 00 00 00 13 0F 11 01 02 03 04 05 06 0D 12 08 09 0A 0B 0C 00 00 00 00 00 00 00 00 FF FF FF FE FF 00 00 00</part>
+  </rom>
+</misterromdescription>

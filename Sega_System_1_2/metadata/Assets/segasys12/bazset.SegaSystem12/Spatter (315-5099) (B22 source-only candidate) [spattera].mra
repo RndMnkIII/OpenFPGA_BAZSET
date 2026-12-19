@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Spatter (315-5099) (B22 source-only candidate)</name>
+  <setname>spattera</setname>
+  <rom index="0" zip="spatter.zip|spattera.zip" type="merged" md5="f8b8a69843e25d71033ea8ef1cb3f558">
+    <part>53 31 04 00 00 00 ff fc</part>
+    <part crc="1df95511" name="epr-6316.120" />
+    <part crc="1df95511" name="epr-6316.120" />
+    <part crc="1df95511" name="epr-6316.120" />
+    <part crc="1df95511" name="epr-6316.120" />
+    <part crc="fb928b9d" name="spattera/epr-6597.116" />
+    <part crc="5dff037a" name="spattera/epr-6598.109" />
+    <part crc="7ba9de5b" name="spattera/epr-6599.96" />
+    <part crc="7ba9de5b" name="spattera/epr-6599.96" />
+    <part crc="7ba9de5b" name="spattera/epr-6599.96" />
+    <part crc="7ba9de5b" name="spattera/epr-6599.96" />
+    <part crc="e871e132" name="epr-6306.04" />
+    <part crc="99c2d90e" name="epr-6308.117" />
+    <part crc="0a5ad543" name="epr-6307.05" />
+    <part crc="7423ad98" name="epr-6309.110" />
+    <part crc="e871e132" name="epr-6306.04" />
+    <part crc="99c2d90e" name="epr-6308.117" />
+    <part crc="0a5ad543" name="epr-6307.05" />
+    <part crc="7423ad98" name="epr-6309.110" />
+    <part crc="a2bf2832" name="epr-6328.62" />
+    <part crc="c60d4471" name="epr-6397.61" />
+    <part crc="a2bf2832" name="epr-6328.62" />
+    <part crc="c60d4471" name="epr-6397.61" />
+    <part crc="269fbb4c" name="epr-6326.64" />
+    <part crc="c15ccf3b" name="epr-6396.63" />
+    <part crc="269fbb4c" name="epr-6326.64" />
+    <part crc="c15ccf3b" name="epr-6396.63" />
+    <part crc="8ab3b563" name="epr-6324.66" />
+    <part crc="3f083065" name="epr-6395.65" />
+    <part crc="8ab3b563" name="epr-6324.66" />
+    <part crc="3f083065" name="epr-6395.65" />
+    <part crc="648350b8" name="pr-5317.106" />
+    <part repeat="0x300">00</part>
+    <part>a0 a8 20 28 80 a0 00 20 20 28 00 08 20 28 00 08 a0 a8 20 28 08 28 00 20 88 08 a8 28 88 08 a8 28 a0 a8 20 28 20 28 00 08 28 a8 20 a0 20 28 00 08 a0 a8 20 28 08 28 00 20 88 08 a8 28 88 08 a8 28 28 a8 20 a0 a0 a8 20 28 88 08 a8 28 80 a0 00 20 28 a8 20 a0 08 28 00 20 28 a8 20 a0 80 a0 00 20 20 28 00 08 20 28 00 08 88 08 a8 28 20 28 00 08 08 28 00 20 80 a0 00 20 08 28 00 20 88 08 a8 28 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part repeat="162560">00</part>
+  </rom>
+</misterromdescription>

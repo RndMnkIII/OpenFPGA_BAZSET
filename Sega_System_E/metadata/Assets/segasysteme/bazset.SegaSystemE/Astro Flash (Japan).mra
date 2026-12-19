@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Astro Flash (Japan)</name>
+  <setname>astrofl</setname>
+  <rom index="0" zip="astrofl.zip|transfrm.zip" type="merged" md5="none">
+    <part crc="df0f639f" name="epr-7347.ic5" repeat="1" />
+    <part crc="0f38ea96" name="epr-7348.ic4" repeat="1" />
+    <part crc="f8c352d5" name="astrofl/epr-7349.ic3" repeat="1" />
+    <part crc="0052165d" name="epr-7350.ic2" repeat="1" />
+    <part crc="df0f639f" name="epr-7347.ic5" repeat="1" />
+    <part crc="0f38ea96" name="epr-7348.ic4" repeat="1" />
+    <part crc="f8c352d5" name="astrofl/epr-7349.ic3" repeat="1" />
+    <part crc="0052165d" name="epr-7350.ic2" repeat="1" />
+    <part crc="66061137" name="astrofl/epr-7723.ic7" repeat="1" />
+    <part>04 54 51 15 40 44 01 51 55 10 44 41 05 55 50 14 41 45 00 50 54 11 45 40 04 54 51 15 40 44 01 51 55 10 44 41 05 55 50 14 41 45 00 50 54 11 45 40 04 54 51 15 40 44 01 51 55 10 44 41 05 55 50 14 04 54 51 15 40 44 01 51 55 10 44 41 05 55 50 14 41 45 00 50 54 11 45 40 04 54 51 15 40 44 01 51 55 10 44 41 05 55 50 14 41 45 00 50 54 11 45 40 04 54 51 15 40 44 01 51 55 10 44 41 05 55 50 14 00 00 00 00 01 01 01 01 01 02 02 02 02 02 03 03 03 03 04 04 04 04 04 05 05 05 05 05 06 06 06 06 06 07 07 07 07 07 08 08 08 08 09 09 09 09 09 0a 0a 0a 0a 0a 0b 0b 0b 0b 0b 0c 0c 0c 0c 0c 0d 0d 08 08 08 08 09 09 09 09 09 0a 0a 0a 0a 0a 0b 0b 0b 0b 0c 0c 0c 0c 0c 0d 0d 0d 0d 0d 0e 0e 0e 0e 0e 0f 0f 0f 0f 0f 10 10 10 10 11 11 11 11 11 12 12 12 12 12 13 13 13 13 13 14 14 14 14 14 15 15</part>
+    <part repeat="7936">00</part>
+    <part>42 ff ff ff</part>
+  </rom>
+</misterromdescription>

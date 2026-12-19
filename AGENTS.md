@@ -129,10 +129,28 @@ After the public Pocket Manager catalogue is updated for a release, run `python 
 
 Every released BAZSET Pocket core and supported game/revision must provide a standard offline `.mra` ROM-generation recipe wherever the exact Pocket ROM format is representable. Keep the native GUI ROM Builder EXE. Generate against the exact Pocket ROM contract; verify independent MRA conversion against lawful local builder output byte-for-byte, expected size, SHA-256, and exact Pocket asset path. Include the qualified `mra/` directory inside the ROM-free release ZIP and beside it in GitHub; provide a per-core/set README disclaimer and the existing builder workflow where conventional MRA cannot produce the exact final asset. Do not claim synthetic-only tests as real-ROM parity, or embed any game ROM data. Historical previews and development/permission-pending projects retain their qualifications and restrictions. Follow [the complete Pocket MRA standard](docs/MRA_STANDARD.md) and the existing Library validation, packaging and no-ROM-upload gates. No Quartus build is required for MRA-only changes.
 
-## Mandatory combined release gates: Golden Rules 65 and 67
+<!-- BAZSET_GOLDEN_RULE_68 -->
+## GOLDEN RULE 68 — MRA beside every instance JSON in every release ZIP (owner directive 2026-12-19, from issue #4)
+
+Every Pocket release ZIP must ship one `.mra` for every instance JSON, in the same folder and with the same base name, so users and automated tools can build ROMs from the release alone:
+
+```text
+Assets/<platform>/<author.CoreName>/Game 1.json
+Assets/<platform>/<author.CoreName>/Game 1.mra
+Assets/<platform>/<author.CoreName>/Game 2.json
+Assets/<platform>/<author.CoreName>/Game 2.mra
+```
+
+- **Automatic, no owner action needed.** Whenever the owner asks to upload, release or update a core on GitHub, run `python tools/package_mras_beside_json.py <repo-root> --apply <Core_Folder>` before committing. It pairs each instance JSON to its qualified recipe in `<Core_Folder>/mra/` (by the JSON's ROM data-slot filename, then MRA setname/name), adds the `.mra` beside the JSON inside the ZIP, mirrors it into the source `Assets/` tree, syncs the ZIP's root `mra/` folder (Rule 67) and leaves every other ZIP entry, including the FPGA bitstream, byte-identical (the script asserts this). Single-game cores with no instance JSON only need the Rule 67 `mra/` folder.
+- **Never ship a wrong or fictitious MRA.** If a game cannot be expressed as an MRA (MC8123 decryption, custom address permutation, etc.), ship no `.mra` for it and name the set and the reason in `mra/README.md` with the builder workflow, as Rule 67 already requires.
+- **Gate:** `python tools/verify_mra_beside_json.py <zip>` must report every instance JSON paired or documented as unsupported; also run `tools/verify_mra_release.py package` and the Library validator on the exact ZIP (exit code 0). No game ROMs or generated payloads, ever.
+- **Records:** a ZIP rebuilt only to add MRAs is a metadata-only repair: no Quartus rebuild. Record old and new ZIP SHA-256 in a dated receipt (see `docs/MRA_IN_ZIPS_RECEIPT_20261219.json`) and keep historical hashes in older receipts unchanged. Because the ZIP hash changes, refresh the public and owner catalogue pin, SHA-256, size and file list in the same cycle (Rule 65).
+
+## Mandatory combined release gates: Golden Rules 65, 67 and 68
 
 Owner reaffirmation, 2026-12-15: both gates are required for every applicable public Pocket core release or update, including releases that reuse an already tested FPGA bitstream.
 
 - **Rule 65 — Pocket Manager:** In the same release cycle, synchronize the public BAZSET Pocket Manager ROM-free catalogue and the separate local owner-only catalogue. Verify every supported game/revision, core ID, version, build, release status, exact pinned package URL, SHA-256 and size, safe APF install paths, independently qualified local converter and native grayscale art. Refresh both catalogues; test the released package and every affected game's converter/install path in an isolated SD-card fixture. Verify the live public feed and record results, package/adapter/art hashes and catalogue revision. Do not declare the release workflow complete if catalogue parity or install qualification is missing. Keep the owner-only manager and all game files strictly local, and never publish its private adapters, binaries or settings. Do not rebuild the FPGA or bump/recompile the manager application merely to add a catalogue entry.
 - **Rule 67 — MRAs:** Provide one qualified Pocket-specific offline MRA for each representable game/revision. Compare independent conversion with the released native Windows ROM Builder on lawful local ROM archives: exact output bytes, size, SHA-256 and SD destination. Include identical recipes and receipts in the ROM-free ZIP and repository; for every incompatible set, include a precise disclaimer and supported GUI builder workflow. The native GUI builder remains mandatory; never ship game ROMs or generated game payloads.
-- Record both gates in the final release receipt alongside the frozen tested bitstream, exact ZIP validation, GitHub/source, website and authorized Library submission. Manager metadata or MRA changes alone never justify another FPGA build.
+- **Rule 68 — MRA beside JSON:** every instance JSON in the release ZIP has a same-named `.mra` beside it, or a documented unsupported-set disclaimer.
+- Record all gates in the final release receipt alongside the frozen tested bitstream, exact ZIP validation, GitHub/source, website and authorized Library submission. Manager metadata or MRA changes alone never justify another FPGA build.

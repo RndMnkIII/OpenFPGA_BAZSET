@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Ah Eikou no Koshien (Japan)</name>
+  <setname>koshien</setname>
+  <rom index="0" zip="koshien.zip" type="merged" md5="de38675d0cff5910605c3f4c0f5301fb">
+    <part>0d 00</part>
+    <part>00 10 00 00</part>
+    <interleave output="16">
+      <part crc="b44ea8c9" name="c81-11.bin" map="10" />
+      <part crc="8f98c40a" name="c81-10.bin" map="01" />
+    </interleave>
+    <interleave output="16">
+      <part crc="b44ea8c9" name="c81-11.bin" map="10" />
+      <part crc="8f98c40a" name="c81-10.bin" map="01" />
+    </interleave>
+    <part crc="1592b460" name="c81-04.bin" />
+    <part>01 10 00 00</part>
+    <part crc="29bbf492" name="c81-03.bin" />
+    <part>02 20 00 00</part>
+    <part crc="64b15d2a" name="c81-01.bin" />
+    <part crc="962461e8" name="c81-02.bin" />
+    <part>03 01 00 00</part>
+    <part crc="6e8625b6" name="c81-12.bin" />
+    <part>04 08 00 00</part>
+    <part crc="9c3d71be" name="c81-05.bin" />
+    <part>05 08 00 00</part>
+    <part crc="927833b4" name="c81-06.bin" />
+  </rom>
+</misterromdescription>

@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Quiz Chikyu Bouei Gun (Japan)</name>
+  <setname>qzchikyu</setname>
+  <rom index="0" zip="qzchikyu.zip" type="merged" md5="c22d5db36fed52059763a74fc4fe4a73">
+    <part>14 00</part>
+    <part>00 18 00 00</part>
+    <interleave output="16">
+      <part crc="de8c8e55" name="d19-06.8" map="10" />
+      <part crc="c6d099d0" name="d19-05.7" map="01" />
+    </interleave>
+    <part repeat="0xc0000">00</part>
+    <part crc="5c1b92c0" name="d19-03.6" />
+    <part>01 10 00 00</part>
+    <part crc="f2dce2f2" name="d19-02.10" />
+    <part>02 10 00 00</part>
+    <part crc="6c4342d0" name="d19-01.21" />
+    <part>03 01 00 00</part>
+    <part crc="a8935f84" name="d19-07.5" />
+    <part>04 08 00 00</part>
+    <part crc="d3c44905" name="d19-04.9" />
+  </rom>
+</misterromdescription>

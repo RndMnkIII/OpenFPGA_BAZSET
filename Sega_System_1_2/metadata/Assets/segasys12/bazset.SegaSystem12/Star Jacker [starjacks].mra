@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Star Jacker</name>
+  <setname>starjacks</setname>
+  <rom index="0" zip="starjack.zip|starjacks.zip" type="merged" md5="6214ebd46302b3605d9e9e24e57be20d">
+    <part>53 31 06 00 00 00 ff be</part>
+    <part crc="7a72ab3d" name="epr-5332.3" />
+    <part repeat="0x6000">00</part>
+    <part crc="59a22a1f" name="starjacks/star_jacker_a1_ic29.129" />
+    <part crc="7f4597dc" name="starjacks/star_jacker_a1_ic30.130" />
+    <part crc="6074c046" name="starjacks/star_jacker_a1_ic31.131" />
+    <part crc="1c48a3fa" name="starjacks/star_jacker_a1_ic32.132" />
+    <part crc="7598bd51" name="starjacks/star_jacker_a1_ic33.133" />
+    <part crc="f66fa604" name="starjacks/star_jacker_a1_ic34.134" />
+    <part crc="7598bd51" name="starjacks/star_jacker_a1_ic33.133" />
+    <part crc="f66fa604" name="starjacks/star_jacker_a1_ic34.134" />
+    <part crc="7598bd51" name="starjacks/star_jacker_a1_ic33.133" />
+    <part crc="f66fa604" name="starjacks/star_jacker_a1_ic34.134" />
+    <part crc="7598bd51" name="starjacks/star_jacker_a1_ic33.133" />
+    <part crc="f66fa604" name="starjacks/star_jacker_a1_ic34.134" />
+    <part crc="6f2e1fd3" name="epr-5318.86" />
+    <part crc="07987244" name="starjacks/epr-5446.93" />
+    <part crc="6f2e1fd3" name="epr-5318.86" />
+    <part crc="07987244" name="starjacks/epr-5446.93" />
+    <part crc="6f2e1fd3" name="epr-5318.86" />
+    <part crc="07987244" name="starjacks/epr-5446.93" />
+    <part crc="6f2e1fd3" name="epr-5318.86" />
+    <part crc="07987244" name="starjacks/epr-5446.93" />
+    <part crc="251d898f" name="epr-5331.82" />
+    <part crc="0ab1893c" name="starjacks/star_jacker_a1_ic65.65" />
+    <part crc="251d898f" name="epr-5331.82" />
+    <part crc="0ab1893c" name="starjacks/star_jacker_a1_ic65.65" />
+    <part crc="3e8bcaed" name="epr-5329.81" />
+    <part crc="7f628ae6" name="starjacks/epr-5455.64" />
+    <part crc="3e8bcaed" name="epr-5329.81" />
+    <part crc="7f628ae6" name="starjacks/epr-5455.64" />
+    <part crc="79e92cb1" name="epr-5327.80" />
+    <part crc="5bcb253e" name="starjacks/epr-5453.63" />
+    <part crc="79e92cb1" name="epr-5327.80" />
+    <part crc="5bcb253e" name="starjacks/epr-5453.63" />
+    <part crc="648350b8" name="pr-5317.106" />
+    <part repeat="0x300">00</part>
+    <part repeat="0x100">00</part>
+    <part repeat="162560">00</part>
+  </rom>
+</misterromdescription>

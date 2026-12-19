@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Wonder Boy (set 2 (B22 source-only candidate)</name>
+  <setname>wboy2</setname>
+  <rom index="0" zip="wboy.zip|wboy2.zip" type="merged" md5="083e17a4fc762dee7db61ad7c9d65d4b">
+    <part>53 31 80 00 00 a1 ff fc</part>
+    <part name="epr-7498.120" crc="78ae1e7b" />
+    <part name="epr-7498.120" crc="78ae1e7b" />
+    <part name="epr-7498.120" crc="78ae1e7b" />
+    <part name="epr-7498.120" crc="78ae1e7b" />
+    <part name="epr-7587.129" crc="1bbb7354" />
+    <part name="epr-7588.130" crc="21007413" />
+    <part name="epr-7589.131" crc="44b30433" />
+    <part name="epr-7590.132" crc="bb525a0b" />
+    <part name="epr-7591.133" crc="8379aa23" />
+    <part name="epr-7592.134" crc="c767a5d7" />
+    <part name="epr-7591.133" crc="8379aa23" />
+    <part name="epr-7592.134" crc="c767a5d7" />
+    <part name="epr-7591.133" crc="8379aa23" />
+    <part name="epr-7592.134" crc="c767a5d7" />
+    <part name="epr-7591.133" crc="8379aa23" />
+    <part name="epr-7592.134" crc="c767a5d7" />
+    <part name="epr-7485.117" crc="c2891722" />
+    <part name="epr-7487.04" crc="2d3a421b" />
+    <part name="epr-7486.110" crc="8d622c50" />
+    <part name="epr-7488.05" crc="007c2f1b" />
+    <part name="epr-7485.117" crc="c2891722" />
+    <part name="epr-7487.04" crc="2d3a421b" />
+    <part name="epr-7486.110" crc="8d622c50" />
+    <part name="epr-7488.05" crc="007c2f1b" />
+    <part name="epr-7497.62" crc="08d609ca" />
+    <part name="epr-7496.61" crc="6f61fdf1" />
+    <part name="epr-7497.62" crc="08d609ca" />
+    <part name="epr-7496.61" crc="6f61fdf1" />
+    <part name="epr-7495.64" crc="6a0d2c2d" />
+    <part name="epr-7494.63" crc="a8e281c7" />
+    <part name="epr-7495.64" crc="6a0d2c2d" />
+    <part name="epr-7494.63" crc="a8e281c7" />
+    <part name="epr-7493.66" crc="89305df4" />
+    <part name="epr-7492.65" crc="60f806b1" />
+    <part name="epr-7493.66" crc="89305df4" />
+    <part name="epr-7492.65" crc="60f806b1" />
+    <part name="pr-5317.76" crc="648350b8" />
+    <part repeat="0x300">00</part>
+    <part>00 55 45 05 11 41 01 14 44 50 10 00 55 15 05 51 41 01 14 44 04 10 40 55 15 05 51 11 01 54 44 04 10 40 00 15 45 51 11 01 54 14 04 50 40 00 15 45 05 11 41 54 14 04 50 10 00 55 45 05 11 41 01 14 00 55 45 05 11 41 01 14 44 50 10 00 55 15 05 51 41 01 14 44 04 10 40 55 15 05 51 11 01 54 44 04 10 40 00 15 45 51 11 01 54 14 04 50 40 00 15 45 05 11 41 54 14 04 50 10 00 55 45 05 11 41 01 14 02 03 05 07 01 03 05 07 01 03 05 07 00 02 04 06 00 02 04 06 00 02 04 05 07 01 03 05 07 01 03 05 07 01 03 04 06 00 02 04 06 00 02 04 06 08 01 03 05 07 01 03 05 07 01 03 05 06 00 02 04 06 00 02 0a 0b 0d 0f 09 0b 0d 0f 09 0b 0d 0f 08 0a 0c 0e 08 0a 0c 0e 08 0a 0c 0d 0f 09 0b 0d 0f 09 0b 0d 0f 09 0b 0c 0e 08 0a 0c 0e 08 0a 0c 0e 10 09 0b 0d 0f 09 0b 0d 0f 09 0b 0d 0e 08 0a 0c 0e 08 0a</part>
+    <part repeat="162560">00</part>
+  </rom>
+</misterromdescription>

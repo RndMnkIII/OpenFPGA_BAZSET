@@ -34,3 +34,8 @@ mra -z /path/to/owned/mame/roms -O /path/to/empty/output -o exact-pocket-name.ro
 ```
 
 Check the exact size and SHA-256 before copying to the documented `Assets` path; use the existing native builder if they do not match. No Quartus rebuild is necessary for MRA-only changes.
+
+
+## Beside-JSON placement (Golden Rule 68, 2026-12-19)
+
+In addition to the root `mra/` folder, each ROM-free release ZIP places the matching `.mra` next to every instance JSON using the same base name (`Assets/<platform>/<core>/Game.json` + `Game.mra`). Run `tools/package_mras_beside_json.py` to add them and `tools/verify_mra_beside_json.py` to gate the ZIP. Sets that cannot be expressed as a conventional MRA get no file and a disclaimer in `mra/README.md`.

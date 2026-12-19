@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket recipe generated from the released ROM Builder manifest. No copyrighted ROM data. -->
+  <name>Farmers Rebellion</name>
+  <setname>farmer</setname>
+  <rom index="0" zip="ikki.zip" md5="none">
+    <part>00 00 00 00</part>
+    <part name="crc_2c0bd392" crc="2c0bd392" offset="0x0" length="0x2000" />
+    <part name="crc_b86efe02" crc="b86efe02" offset="0x0" length="0x2000" />
+    <part name="crc_fd686ff4" crc="fd686ff4" offset="0x0" length="0x2000" />
+    <part name="crc_1415355d" crc="1415355d" offset="0x0" length="0x2000" />
+    <part name="crc_2c0bd392" crc="2c0bd392" offset="0x2000" length="0x2000" />
+    <part name="tvg17_5" crc="22bdb40e" offset="0x0" length="0x2000" />
+    <part repeat="0x4000">00</part>
+    <part name="tvg17_8" crc="45c9087a" offset="0x0" length="0x4000" />
+    <part name="tvg17_7" crc="0e9efeba" offset="0x0" length="0x4000" />
+    <part name="tvg17_6" crc="dc8aa269" offset="0x0" length="0x4000" />
+    <part name="tvg17_11" crc="35012775" offset="0x0" length="0x4000" />
+    <part name="tvg17_10" crc="2e510b4e" offset="0x0" length="0x4000" />
+    <part name="tvg17_9" crc="c594f3c5" offset="0x0" length="0x4000" />
+    <part name="prom17_3" crc="dbcd3bec" offset="0x0" length="0x100" />
+    <part name="prom17_4" crc="9eb7b6cf" offset="0x0" length="0x100" />
+    <part name="prom17_5" crc="9b30a7f3" offset="0x0" length="0x100" />
+    <part name="prom17_6" crc="962e619d" offset="0x0" length="0x200" />
+    <part name="prom17_7" crc="b1f5148c" offset="0x0" length="0x200" />
+    <part repeat="0x100">00</part>
+    <part name="prom17_1" crc="ca0af30c" offset="0x0" length="0x100" />
+    <part name="prom17_2" crc="f3c55174" offset="0x0" length="0x100" />
+    <part repeat="0x2800">00</part>
+    <part>96 2D 0B 38</part>
+  </rom>
+</misterromdescription>

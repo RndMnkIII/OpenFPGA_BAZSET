@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Final Blow (World)</name>
+  <setname>finalb</setname>
+  <rom index="0" zip="finalb.zip" type="merged" md5="159a36b7d6f8856bfe9e5df6ec502585">
+    <part>00 00</part>
+    <part>00 04 00 00</part>
+    <interleave output="16">
+      <part crc="632f1ecd" name="b82-09.ic23" map="10" />
+      <part crc="e91b2ec9" name="b82-17.ic11" map="01" />
+    </interleave>
+    <part>01 04 00 00</part>
+    <interleave output="16">
+      <part crc="ec3df577" name="b82-07.ic34" map="10" />
+      <part crc="fc450a25" name="b82-06.ic33" map="01" />
+    </interleave>
+    <part>02 20 00 00</part>
+    <interleave output="32">
+      <part crc="daa11561" name="b82-03.ic9" map="0010" />
+      <part crc="6346f98e" name="b82-04.ic8" map="0001" />
+      <part crc="aa90b93a" name="b82-05.ic7" map="1000" />
+      <part crc="aa90b93a" name="b82-05.ic7" map="0100" />
+    </interleave>
+    <part>03 01 00 00</part>
+    <part crc="a38aaaed" name="b82_10.ic5" />
+    <part>04 08 00 00</part>
+    <part crc="5dd06bdd" name="b82-02.ic1" />
+    <part>05 08 00 00</part>
+    <part crc="f0eb6846" name="b82-01.ic2" />
+  </rom>
+</misterromdescription>

@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Wonder Boy (set 2 (B22 source-only candidate)</name>
+  <setname>wboyo</setname>
+  <rom index="0" zip="wboy.zip|wboyo.zip" type="merged" md5="e5a3d20652a96e26f27a4ccccedebf77">
+    <part>53 31 80 00 00 a1 ff fc</part>
+    <part name="epr-7498.120" crc="78ae1e7b" />
+    <part name="epr-7498.120" crc="78ae1e7b" />
+    <part name="epr-7498.120" crc="78ae1e7b" />
+    <part name="epr-7498.120" crc="78ae1e7b" />
+    <part name="wboyo/epr-7532.116" crc="51d27534" />
+    <part name="wboyo/epr-7533.109" crc="e29d1cd1" />
+    <part name="epr-7491.96" crc="1f7d0efe" />
+    <part name="epr-7491.96" crc="1f7d0efe" />
+    <part name="epr-7491.96" crc="1f7d0efe" />
+    <part name="epr-7491.96" crc="1f7d0efe" />
+    <part name="epr-7485.117" crc="c2891722" />
+    <part name="epr-7487.04" crc="2d3a421b" />
+    <part name="epr-7486.110" crc="8d622c50" />
+    <part name="epr-7488.05" crc="007c2f1b" />
+    <part name="epr-7485.117" crc="c2891722" />
+    <part name="epr-7487.04" crc="2d3a421b" />
+    <part name="epr-7486.110" crc="8d622c50" />
+    <part name="epr-7488.05" crc="007c2f1b" />
+    <part name="epr-7497.62" crc="08d609ca" />
+    <part name="epr-7496.61" crc="6f61fdf1" />
+    <part name="epr-7497.62" crc="08d609ca" />
+    <part name="epr-7496.61" crc="6f61fdf1" />
+    <part name="epr-7495.64" crc="6a0d2c2d" />
+    <part name="epr-7494.63" crc="a8e281c7" />
+    <part name="epr-7495.64" crc="6a0d2c2d" />
+    <part name="epr-7494.63" crc="a8e281c7" />
+    <part name="epr-7493.66" crc="89305df4" />
+    <part name="epr-7492.65" crc="60f806b1" />
+    <part name="epr-7493.66" crc="89305df4" />
+    <part name="epr-7492.65" crc="60f806b1" />
+    <part name="pr-5317.76" crc="648350b8" />
+    <part repeat="0x300">00</part>
+    <part>88 a8 80 a0 a0 80 a8 88 88 a8 80 a0 88 80 08 00 a0 80 a8 88 88 a8 80 a0 88 a8 80 a0 88 80 08 00 a0 80 a8 88 88 80 08 00 88 80 08 00 88 80 08 00 a0 80 a8 88 88 80 08 00 88 80 08 00 28 08 a8 88 a0 20 a8 28 88 a8 80 a0 a0 20 a8 28 88 a8 80 a0 a0 20 a8 28 88 a8 80 a0 88 a8 80 a0 28 08 a8 88 28 a8 08 88 a0 20 a8 28 a0 20 a8 28 28 a8 08 88 28 a8 08 88 a0 20 a8 28 28 08 a8 88 28 a8 08 88 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part repeat="162560">00</part>
+  </rom>
+</misterromdescription>
