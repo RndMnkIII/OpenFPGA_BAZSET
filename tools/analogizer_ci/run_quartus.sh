@@ -6,6 +6,7 @@
 #   run_quartus.sh synth      # quartus_map + quartus_fit + quartus_sta (the author's BUILD.md order)
 #   run_quartus.sh assemble   # quartus_asm + quartus_cpf (compressed RBF)
 #   run_quartus.sh diag       # optional timing path dump (DIAG_TCL), never fails the job
+#   run_quartus.sh io         # raw delays of the SRAM/SDRAM/audio pins (diagnostic, never fails the job)
 #
 # Environment: IMAGE, PROJECT_DIR, REVISION (+ EXPECTED_QUARTUS for 'version', DIAG_TCL for 'diag',
 # FIT_SEED for a fitter seed in 'synth').
@@ -14,7 +15,7 @@
 set -euo pipefail
 
 : "${IMAGE:?IMAGE is required}"
-mode="${1:?usage: run_quartus.sh version|synth|assemble|diag}"
+mode="${1:?usage: run_quartus.sh version|synth|assemble|diag|io}"
 ws="$(pwd)"
 
 q() {
@@ -66,6 +67,20 @@ case "${mode}" in
         echo "::endgroup::"
       fi
     done
+    ;;
+  io)
+    : "${PROJECT_DIR:?}" "${REVISION:?}"
+    q quartus_sta -t /build/tools/analogizer_ci/report_io_paths.tcl "${REVISION}" 2>&1 | grep -E "IO_DIAG|^Done" || echo "::warning::I/O path report failed"
+    d="${ws}/${PROJECT_DIR}/io_dump"
+    if [ -d "${d}" ]; then
+      for f in "${d}"/*.txt; do
+        echo "::group::io $(basename "$f" .txt)"
+        # worst path of the group: endpoints, clocks, arrival time, then the cell-by-cell data path for the slow corner
+        grep -E "^; (From Node|To Node|Launch Clock|Latch Clock|Data Arrival Time|Data Required Time|Slack) " "$f" | head -n 14 || true
+        case "$(basename "$f")" in slow85_*) grep -E "^; +[0-9.]+ +; +[0-9.]+ +; +[RF]{2} " "$f" | head -n 24 || true ;; esac
+        echo "::endgroup::"
+      done
+    fi
     ;;
   *)
     echo "unknown mode: ${mode}" >&2

@@ -220,6 +220,10 @@ jobs:
             if [ -f "$f" ]; then echo "== $f"; cat "$f"; fi
           done
 
+      - name: I/O path delays of the external memories and audio pins (diagnostic)
+        continue-on-error: true
+        run: bash tools/analogizer_ci/run_quartus.sh io
+
       - name: Timing gate
         id: timing
         run: python3 tools/analogizer_ci/check_timing.py "$PROJECT_DIR/output_files/$REVISION.sta.summary" --out timing.json
