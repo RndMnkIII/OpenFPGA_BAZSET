@@ -469,8 +469,9 @@
     {
       "id": "solomons-key",
       "name": "Solomon's Key",
+      "enabled": false,
       "candidate": true,
-      "note": "Candidate: 256x224 native raster, 48 MHz system clock; the pixel enable is the falling edge of the native pixel clock sampled in sys_clk, exactly as the Pocket video stage samples it.",
+      "note": "The original core does not meet timing in this flow either (the author's own sources miss setup by about 130 ns with Quartus 17.0.2), so no Analogizer build can close. Integration notes: 256x224 native raster, 48 MHz system clock; the pixel enable is the falling edge of the native pixel clock sampled in sys_clk, exactly as the Pocket video stage samples it. Build it by naming the id.",
       "project_dir": "Solomons_Key/source/apf_p002",
       "revision": "ap_core",
       "base_zip": "Solomons_Key/SolomonsKey_Pocket.zip",
