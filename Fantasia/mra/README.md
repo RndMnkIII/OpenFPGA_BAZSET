@@ -15,7 +15,7 @@
 - Commit: 5008f2187eca05f49581574a72004965da3c7e9a
 - Windows binary SHA-256: bae6d64ee3d2a37922514647af584732a7037823a0f762a754d99c5d6bb2097d
 - The converter binary is not bundled. Obtain/build this exact revision from https://github.com/sebdel/mra-tools-c. The adapter is the BAZSET-authored exp2_wrap.py in this folder.
-- The tested converter prints an unsupported-attribute warning for some interleave groups; despite the warning, the 33 passing outputs were compared byte-for-byte after the EXP2 wrapper. Always trust the final byte comparison, not the exit code or warning text.
+- The tested converter prints an unsupported-attribute warning for some interleave groups; despite the warning, all 34 passing outputs were compared byte-for-byte after the EXP2 wrapper. Always trust the final byte comparison, not the exit code or warning text.
 
 ## Convert one set
 

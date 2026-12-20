@@ -7,8 +7,8 @@
   "status": "candidate",
   "zip": {
     "file": "EXPRO02_Pocket_1.0.0_P037_CANDIDATE.zip",
-    "bytes": 1011835,
-    "sha256": "22ea45623963ed0cb5c8de2529fcebf4af0764eda354dc510d7a95b82bf2fe7e"
+    "bytes": 1011836,
+    "sha256": "2bbf332fd1c43b6cd7c67d1728fa7eb83c4e36abd20c6e464caf9591fe1fd29a"
   },
   "rom_builder": {
     "file": "BAZSET_EXPRO02_ROM_Builder.exe",
