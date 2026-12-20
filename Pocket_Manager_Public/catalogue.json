@@ -1830,9 +1830,9 @@
    "id": "fantasia",
    "title": "EXPRO-02 Arcade Collection",
    "version": "1.0.0",
-   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/358ea9f1d07cbc89a4a3c3924c5c062ee66dde08/Fantasia/EXPRO02_Pocket.zip",
-   "package_sha256": "e067801013181038120c15280ca7d18fd115de3c9593436b2b82b46047244317",
-   "package_size": 1024070,
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/78093b6b7695d9cf40d21d8e8a9d81cd0995661d/Fantasia/EXPRO02_Pocket.zip",
+   "package_sha256": "8890a4aaf7b404f4fcd9b92173c108e0b0caf92d83b2daa5c65df5baef18458b",
+   "package_size": 1024073,
    "core_ids": [
     "bazset.EXPRO02"
    ],
@@ -2037,8 +2037,8 @@
     },
     {
      "path": "Cores/bazset.EXPRO02/data.json",
-     "sha256": "5b91392a6720a7c9b2a3cd1694dacbde8b1dc79333cd09c0fcb09aa7313c6a8d",
-     "size": 416
+     "sha256": "36d39abc43662a65b8e73506dcb5a40b9750834b921fa9e094b37cc22549c5e2",
+     "size": 412
     },
     {
      "path": "Cores/bazset.EXPRO02/icon.bin",
@@ -2094,7 +2094,9 @@
       "fantasia.zip"
      ],
      "sha256": "ec6254569b332ce0ea777ce20fe05310ea4ab4055885b54f40d82f2ce4a6e1a3",
-     "size": 11534352
+     "size": 11534352,
+     "canonical_output": "Assets/expro02/common/Fantasia (940307 PCB).rom",
+     "legacy_outputs": []
     },
     {
      "title": "Fantasia (940429 PCB, set 1)",
@@ -2103,7 +2105,9 @@
       "fantasia.zip"
      ],
      "sha256": "6e1a21c2a05205d2abd5c20b64ee1aa0128d8f5c33a25b2e70fa447e1b000ef2",
-     "size": 11534352
+     "size": 11534352,
+     "canonical_output": "Assets/expro02/common/Fantasia (940429 PCB, set 1).rom",
+     "legacy_outputs": []
     },
     {
      "title": "Fantasia (940429 PCB, set 2)",
@@ -2113,7 +2117,9 @@
       "fantasia.zip"
      ],
      "sha256": "deabaf83acf799a5795ff7451c485b763eab6d5c8d78b30e8278d7b8c95f1128",
-     "size": 11534352
+     "size": 11534352,
+     "canonical_output": "Assets/expro02/common/Fantasia (940429 PCB, set 2).rom",
+     "legacy_outputs": []
     },
     {
      "title": "Fantasia (940803 PCB)",
@@ -2123,7 +2129,9 @@
       "fantasia.zip"
      ],
      "sha256": "ddce03d1d505d977eaf7f90404553167113bca1c9eeafae9122b27451078f5f5",
-     "size": 11534352
+     "size": 11534352,
+     "canonical_output": "Assets/expro02/common/Fantasia (940803 PCB).rom",
+     "legacy_outputs": []
     },
     {
      "title": "Fantasia II (1998)",
@@ -2133,7 +2141,9 @@
       "fantsia2.zip"
      ],
      "sha256": "a5fc223e5146eee6d00ccc85038a2ee14990dd6a704c87a163ac1324e10e2d7a",
-     "size": 11534352
+     "size": 11534352,
+     "canonical_output": "Assets/expro02/common/Fantasia II (1998).rom",
+     "legacy_outputs": []
     },
     {
      "title": "Fantasia II (Explicit)",
@@ -2142,7 +2152,9 @@
       "fantsia2.zip"
      ],
      "sha256": "2f8a36f51b3018119349ec1d0e0ae7261b5e1fd78739c5fbd54ed53d9b91013d",
-     "size": 11534352
+     "size": 11534352,
+     "canonical_output": "Assets/expro02/common/Fantasia II (Explicit).rom",
+     "legacy_outputs": []
     },
     {
      "title": "Fantasia II (Less Explicit)",
@@ -2152,7 +2164,9 @@
       "fantsia2.zip"
      ],
      "sha256": "e492fa422ba21acdb0ef1827bf40dd981e287286914d756dfed95cc0d41f511f",
-     "size": 11534352
+     "size": 11534352,
+     "canonical_output": "Assets/expro02/common/Fantasia II (Less Explicit).rom",
+     "legacy_outputs": []
     },
     {
      "title": "Fantasy '95",
@@ -2162,7 +2176,9 @@
       "newfant.zip"
      ],
      "sha256": "0a4db13c0109b25be4ecfea61c3030565b815f5471457b223c385fde7b9af679",
-     "size": 11534352
+     "size": 11534352,
+     "canonical_output": "Assets/expro02/common/Fantasy '95.rom",
+     "legacy_outputs": []
     },
     {
      "title": "Gals Hustler (set 1)",
@@ -2172,7 +2188,9 @@
       "pgalvip.zip"
      ],
      "sha256": "9a03dff77a1bc03bb6f0676478490b34d492cc30f841fe8286932242b4a166a3",
-     "size": 11534352
+     "size": 11534352,
+     "canonical_output": "Assets/expro02/common/Gals Hustler (set 1).rom",
+     "legacy_outputs": []
     },
     {
      "title": "Gals Hustler (set 2)",
@@ -2183,7 +2201,9 @@
       "galhustl.zip"
      ],
      "sha256": "41eaa19a1323982cd52d1f5322b562c3cc38a6f3be7b2dc522bede93897e6006",
-     "size": 11534352
+     "size": 11534352,
+     "canonical_output": "Assets/expro02/common/Gals Hustler (set 2).rom",
+     "legacy_outputs": []
     },
     {
      "title": "Gals Panic (Export, EXPRO-02 PCB)",
@@ -2193,7 +2213,9 @@
       "galpanic.zip"
      ],
      "sha256": "456ce559612faf591b52f9a1567cd83690c2b80fde29c42fe736c2481e8c11f6",
-     "size": 11534352
+     "size": 11534352,
+     "canonical_output": "Assets/expro02/common/Gals Panic (Export, EXPRO-02 PCB).rom",
+     "legacy_outputs": []
     },
     {
      "title": "Gals Panic (Japan, EXPRO-02 PCB)",
@@ -2204,7 +2226,9 @@
       "galpanic.zip"
      ],
      "sha256": "0ac994ca938735d25d38299e05da181f33a0c5d6fe5e5eb5e7ecb89894662cd1",
-     "size": 11534352
+     "size": 11534352,
+     "canonical_output": "Assets/expro02/common/Gals Panic (Japan, EXPRO-02 PCB).rom",
+     "legacy_outputs": []
     },
     {
      "title": "Gals Panic (Korea, EXPRO-02 PCB)",
@@ -2215,7 +2239,9 @@
       "galpanic.zip"
      ],
      "sha256": "ad47f0fe5f785b17c5f1e1205066bd5b89014cacc2f234a0e4d1dd310e764e00",
-     "size": 11534352
+     "size": 11534352,
+     "canonical_output": "Assets/expro02/common/Gals Panic (Korea, EXPRO-02 PCB).rom",
+     "legacy_outputs": []
     },
     {
      "title": "Gals Panic (Taiwan, EXPRO-02 PCB)",
@@ -2226,7 +2252,9 @@
       "galpanic.zip"
      ],
      "sha256": "1f28f1c14b92ff84c3e58715f236fba0222d9c4fc792e025d198691637b20ace",
-     "size": 11534352
+     "size": 11534352,
+     "canonical_output": "Assets/expro02/common/Gals Panic (Taiwan, EXPRO-02 PCB).rom",
+     "legacy_outputs": []
     },
     {
      "title": "Gals Panic (US, EXPRO-02 PCB)",
@@ -2237,7 +2265,9 @@
       "galpanic.zip"
      ],
      "sha256": "74e7b939300bc77a05c31f6f9cac5d7ccaa8ac68b0fef32cbae808005cba0554",
-     "size": 11534352
+     "size": 11534352,
+     "canonical_output": "Assets/expro02/common/Gals Panic (US, EXPRO-02 PCB).rom",
+     "legacy_outputs": []
     },
     {
      "title": "Hot Night",
@@ -2248,7 +2278,9 @@
       "fantsy95.zip"
      ],
      "sha256": "aa48c9d353837c635591467d7f566dd8d3df5cfefab91837dc377e3febb1f98c",
-     "size": 11534352
+     "size": 11534352,
+     "canonical_output": "Assets/expro02/common/Hot Night.rom",
+     "legacy_outputs": []
     },
     {
      "title": "Miss Mister World '96 (Nude)",
@@ -2258,7 +2290,9 @@
       "missw96.zip"
      ],
      "sha256": "b87282e708d4984ea03fb284e4a9d8846b4fcf28d6662c218edab1e4911fa84d",
-     "size": 11534352
+     "size": 11534352,
+     "canonical_output": "Assets/expro02/common/Miss Mister World '96 (Nude).rom",
+     "legacy_outputs": []
     },
     {
      "title": "Miss World '96 (Nude) (C-3000A PCB, set 1)",
@@ -2267,7 +2301,9 @@
       "missw96.zip"
      ],
      "sha256": "e43a017a0755e06a38ca98a305530948527b9b476ce6be698ecd4ef41a7ee069",
-     "size": 11534352
+     "size": 11534352,
+     "canonical_output": "Assets/expro02/common/Miss World '96 (Nude) (C-3000A PCB, set 1).rom",
+     "legacy_outputs": []
     },
     {
      "title": "Miss World '96 (Nude) (C-3000A PCB, set 2)",
@@ -2277,7 +2313,9 @@
       "missw96.zip"
      ],
      "sha256": "4ac64a8cee3f4ef12f4f1890ac15946b0dbd816633dac9f5f096fa431a8a20a0",
-     "size": 11534352
+     "size": 11534352,
+     "canonical_output": "Assets/expro02/common/Miss World '96 (Nude) (C-3000A PCB, set 2).rom",
+     "legacy_outputs": []
     },
     {
      "title": "Miss World '96 (Nude) (C-3000A PCB, set 3)",
@@ -2287,7 +2325,9 @@
       "missw96.zip"
      ],
      "sha256": "351958a9fa5eeac948226d57adb3afbb13f26100a0fc98beb566ea35ca067e95",
-     "size": 11534352
+     "size": 11534352,
+     "canonical_output": "Assets/expro02/common/Miss World '96 (Nude) (C-3000A PCB, set 3).rom",
+     "legacy_outputs": []
     },
     {
      "title": "Miss World '96 (Nude) (C-3000B PCB)",
@@ -2297,7 +2337,9 @@
       "missw96.zip"
      ],
      "sha256": "6b88abe471d9edc885aa707c27768ca9f5332c5aacaf10e9856097dc18ac944f",
-     "size": 11534352
+     "size": 11534352,
+     "canonical_output": "Assets/expro02/common/Miss World '96 (Nude) (C-3000B PCB).rom",
+     "legacy_outputs": []
     },
     {
      "title": "Miss World 2002 (Daigom license)",
@@ -2308,7 +2350,9 @@
       "fantsia2.zip"
      ],
      "sha256": "937da21988879867aa1ab97ef8886d93a10fa31e6cbd1c90a5d6c32407c3c71b",
-     "size": 11534352
+     "size": 11534352,
+     "canonical_output": "Assets/expro02/common/Miss World 2002 (Daigom license).rom",
+     "legacy_outputs": []
     },
     {
      "title": "Miss World 2002",
@@ -2318,7 +2362,9 @@
       "fantsia2.zip"
      ],
      "sha256": "22526d767791b5cb9df7e580e413f8f3f2a1b9b432c5a001bda9cb74c222e2e3",
-     "size": 11534352
+     "size": 11534352,
+     "canonical_output": "Assets/expro02/common/Miss World 2002.rom",
+     "legacy_outputs": []
     },
     {
      "title": "New Fantasia (1994 copyright)",
@@ -2329,7 +2375,9 @@
       "fantsy95.zip"
      ],
      "sha256": "cd2593a4e6ff05924e82001f0b106410939d7fe6f4bd31140b416c8fbc5feca4",
-     "size": 11534352
+     "size": 11534352,
+     "canonical_output": "Assets/expro02/common/New Fantasia (1994 copyright).rom",
+     "legacy_outputs": []
     },
     {
      "title": "New Fantasia (1995 copyright)",
@@ -2338,7 +2386,9 @@
       "newfant.zip"
      ],
      "sha256": "6951b9db32e6bf113c7c5bcaf0b94726aaa17824e9c35e0ae02c16adf790c87b",
-     "size": 11534352
+     "size": 11534352,
+     "canonical_output": "Assets/expro02/common/New Fantasia (1995 copyright).rom",
+     "legacy_outputs": []
     },
     {
      "title": "Pocket Gals V.I.P (set 1)",
@@ -2348,7 +2398,9 @@
       "galhustl.zip"
      ],
      "sha256": "9197f466cf082d1f14787da4db2ed260834b81e095195d49207e5a8fd3738afb",
-     "size": 11534352
+     "size": 11534352,
+     "canonical_output": "Assets/expro02/common/Pocket Gals V.I.P (set 1).rom",
+     "legacy_outputs": []
     },
     {
      "title": "Pocket Gals V.I.P (set 2)",
@@ -2359,7 +2411,9 @@
       "galhustl.zip"
      ],
      "sha256": "9a0317928881af8284ffb3984f548fc3525bfa3b7df28dfcaf354fbc0175e28a",
-     "size": 11534352
+     "size": 11534352,
+     "canonical_output": "Assets/expro02/common/Pocket Gals V.I.P (set 2).rom",
+     "legacy_outputs": []
     },
     {
      "title": "Super Miss World",
@@ -2369,7 +2423,9 @@
       "missw96.zip"
      ],
      "sha256": "a06c6f125717e2ad9fe41044d6283cf770712f9a8cc21f0c7478514f9be80abb",
-     "size": 11534352
+     "size": 11534352,
+     "canonical_output": "Assets/expro02/common/Super Miss World.rom",
+     "legacy_outputs": []
     },
     {
      "title": "Super Model II",
@@ -2379,7 +2435,9 @@
       "fantsia2.zip"
      ],
      "sha256": "5fdf2c897f51b91a8d1f7adbc0b249e92725baf133b71c80f864708ddc0c7775",
-     "size": 11534352
+     "size": 11534352,
+     "canonical_output": "Assets/expro02/common/Super Model II.rom",
+     "legacy_outputs": []
     },
     {
      "title": "Super Model",
@@ -2389,7 +2447,9 @@
       "fantsy95.zip"
      ],
      "sha256": "f6b75b87b2960de3a7475fdcccceae910559b153a0925c9056c6fbec42d4cee6",
-     "size": 11534352
+     "size": 11534352,
+     "canonical_output": "Assets/expro02/common/Super Model.rom",
+     "legacy_outputs": []
     },
     {
      "title": "WOW New Fantasia (Explicit)",
@@ -2400,7 +2460,9 @@
       "missw02.zip"
      ],
      "sha256": "24e4d5373c3a49c7fa42310c8cc873615e4ddc9179b5e08742605b247eea48a6",
-     "size": 11534352
+     "size": 11534352,
+     "canonical_output": "Assets/expro02/common/WOW New Fantasia (Explicit).rom",
+     "legacy_outputs": []
     },
     {
      "title": "WOW New Fantasia",
@@ -2412,7 +2474,9 @@
       "missw02.zip"
      ],
      "sha256": "3f2c9efb71587e602e60be115b3f4576f711dd9eaac460ff3af4ce5300ab89f7",
-     "size": 11534352
+     "size": 11534352,
+     "canonical_output": "Assets/expro02/common/WOW New Fantasia.rom",
+     "legacy_outputs": []
     },
     {
      "title": "Zip & Zap (Explicit)",
@@ -2421,7 +2485,9 @@
       "zipzap.zip"
      ],
      "sha256": "4d4baec0dca3ac7f98cf7609af707ca5741002b3c5204422a2c4e5afef2b4349",
-     "size": 11534352
+     "size": 11534352,
+     "canonical_output": "Assets/expro02/common/Zip & Zap (Explicit).rom",
+     "legacy_outputs": []
     },
     {
      "title": "Zip & Zap (Less Explicit)",
@@ -2431,7 +2497,9 @@
       "zipzap.zip"
      ],
      "sha256": "4e43a52c6b82490d2692d512164a7e6a4063935079d6682254fc3e0b737b201b",
-     "size": 11534352
+     "size": 11534352,
+     "canonical_output": "Assets/expro02/common/Zip & Zap (Less Explicit).rom",
+     "legacy_outputs": []
     }
    ],
    "release_date": "2026-12-20",
@@ -11377,7 +11445,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-19T13:20:44.250758+00:00",
+ "generated_at": "2026-12-20T14:25:04.508197+00:00",
  "previews": [
   {
    "id": "cps3",
