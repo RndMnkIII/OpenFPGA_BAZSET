@@ -10,7 +10,7 @@ You need an Analogizer adapter and `analogizer.bin` (Analogizer Toolbox).
 
 {{CORES}}
 
-Each core's `.build.json` gives the exact source commit, Quartus version, fitter seed and worst slack; `SHA256SUMS.txt` has the checksum of every file. {{COMMITS}}
+Each core's `.build.json` gives the exact source commit, Quartus version, fitter seed and worst slack; `SHA256SUMS.txt` has the checksum of every file. {{COMMITS}} The tag of this release points at the tip of the `analogizer` branch when the draft was made, which is only where the packaging files live: the source of every binary is the commit in its `.build.json`.
 
 ## Known issues
 

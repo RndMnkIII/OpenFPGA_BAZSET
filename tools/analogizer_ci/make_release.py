@@ -5,7 +5,7 @@ Takes the ZIPs of the cores that have the full Analogizer layer (enabled in core
 rolling pre-release, checks each one against its .build.json, and creates a DRAFT release with them. Optionally
 removes the diagnostic 'bisect' ZIPs from the diagnostics pre-release.
 
-  make_release.py --repo OWNER/REPO --tag analogizer-2026-12-20 [--dry-run] [--keep-bisect]
+  make_release.py --repo OWNER/REPO --tag analogizer-2026-12-20 [--target SHA_OR_BRANCH] [--dry-run] [--keep-bisect]
 
 Needs the GitHub CLI with a token that can write releases (the workflow's GITHUB_TOKEN). Nothing is published:
 the draft is reviewed and published by hand on GitHub. Any failed check stops the run before anything is created.
@@ -75,6 +75,8 @@ def main():
     ap.add_argument("--tag", required=True)
     ap.add_argument("--source-tag", default="analogizer-latest")
     ap.add_argument("--diag-tag", default="analogizer-diagnostics")
+    ap.add_argument("--target", default="", help="what the release tag will point to; the tip of the branch the "
+                    "workflow runs from (GitHub refuses a token that targets an older commit with a 403)")
     ap.add_argument("--keep-bisect", action="store_true", help="do not remove the diagnostic bisect ZIPs")
     ap.add_argument("--dry-run", action="store_true", help="download and check, but create and delete nothing")
     ap.add_argument("--workdir", default="")
@@ -133,16 +135,43 @@ def main():
         return
 
     title = f"BAZSET cores with Analogizer support, {datetime.datetime.now(datetime.timezone.utc):%Y-%m-%d}"
-    gh("release", "create", a.tag, "--repo", a.repo, "--draft", "--target", main_commit, "--title", title,
-       "--notes-file", str(notes), *map(str, files))
-    print(f"draft release {a.tag} created ({len(files)} files); review and publish it on GitHub")
+    target = a.target or main_commit
+    failed = False
+
+    # The diagnostic bisect ZIPs go first and on their own: removing them was asked for whatever happens to the draft
     if bisect:
-        ids = release_assets(a.repo, a.diag_tag)
-        for n in bisect:
-            gh("api", "-X", "DELETE", f"repos/{a.repo}/releases/assets/{ids[n]}")
-            print("removed", n)
-        rid = json.loads(gh("api", f"repos/{a.repo}/releases/tags/{a.diag_tag}"))["id"]
-        gh("api", "-X", "PATCH", f"repos/{a.repo}/releases/{rid}", "-f", f"body={DIAG_BODY}")
+        try:
+            ids = release_assets(a.repo, a.diag_tag)
+            for n in bisect:
+                gh("api", "-X", "DELETE", f"repos/{a.repo}/releases/assets/{ids[n]}")
+                print("removed", n, flush=True)
+            rid = json.loads(gh("api", f"repos/{a.repo}/releases/tags/{a.diag_tag}"))["id"]
+            gh("api", "-X", "PATCH", f"repos/{a.repo}/releases/{rid}", "-f", f"body={DIAG_BODY}")
+        except SystemExit as e:
+            failed = True
+            print(f"::error::could not remove the diagnostic ZIPs: {e}", flush=True)
+
+    # Draft release: created through the API so a refusal shows the response headers (which name the permission
+    # GitHub wanted), then the files are attached one by one.
+    r = subprocess.run(["gh", "api", "-i", "-X", "POST", f"repos/{a.repo}/releases", "-f", f"tag_name={a.tag}",
+                        "-f", f"target_commitish={target}", "-f", f"name={title}", "-F", f"body=@{notes}",
+                        "-F", "draft=true", "-F", "prerelease=false"], capture_output=True)
+    out = r.stdout.decode(errors="replace") + r.stderr.decode(errors="replace")
+    if r.returncode:
+        print("::error::the draft release was not created. GitHub's answer:\n" + out, flush=True)
+        print("The checked files stay available as the workflow artifact 'release-draft-files'; "
+              "they can be attached by hand to a new release on GitHub.", flush=True)
+        sys.exit(1)
+    rel = json.loads(out[out.index("\r\n\r\n") + 4:] if "\r\n\r\n" in out else out[out.index("\n\n") + 2:])
+    print(f"draft release {a.tag} created (id {rel['id']}, target {target[:12]})", flush=True)
+    for f in files:
+        r = subprocess.run(["gh", "release", "upload", a.tag, str(f), "--repo", a.repo], capture_output=True)
+        if r.returncode:
+            failed = True
+            print(f"::error::could not attach {f.name}: {r.stderr.decode(errors='replace').strip()}", flush=True)
+    if failed:
+        sys.exit(1)
+    print(f"{len(files)} files attached; review the draft on GitHub and publish it", flush=True)
 
 
 if __name__ == "__main__":
