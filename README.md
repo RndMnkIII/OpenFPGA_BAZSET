@@ -555,7 +555,7 @@ Take the wheel of an undercover police car, race against the clock and stop flee
 <strong>34 game/revision profiles ? P037 V1 candidate</strong><br><br>
 Owner-selected P037 build. Native builder parity passes for 33/34 variants; Miss World 2002 awaits its exact source ZIP. No ROMs are included. Direct MRA conversion is not qualified for the custom EXP2 container.<br><br>
 <img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-b7791f?style=flat-square" alt="In development"><br>
-<sub>1.0.0 candidate ? P037 ? not yet a stable Library release</sub><br><br>
+<sub>1.0.0 candidate ? P037 ? Library review issue #2429 open; not yet accepted</sub><br><br>
 <a href="Fantasia/">Project guide</a> ? <a href="Fantasia/mra/README.md">MRA / EXP2 notes</a> ? <a href="Fantasia/source/">Source</a>
 </td>
 <td align="center" valign="top" width="50%">

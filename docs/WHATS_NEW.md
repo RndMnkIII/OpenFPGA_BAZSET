@@ -6,7 +6,7 @@
 - Added a native Windows EXP2 ROM Builder, source, license notices, and per-set MRA/EXP2 documentation.
 - 33/34 native builder variants pass byte-for-byte checks; Miss World 2002 remains pending the exact missw02.zip input.
 - No game ROMs or MAME archives are distributed. Direct MRA conversion is explicitly documented as unsupported for this custom EXP2 container.
-- Candidate only; stable Library submission remains pending the final builder qualification.
+- Candidate only; openFPGA Library review issue #2429 is open; acceptance and final builder qualification are pending.
 
 
 - Fixed header overlap, sidebar navigation and artwork tile resizing; added icon buttons with Settings at the bottom.

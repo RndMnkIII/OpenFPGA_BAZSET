@@ -14,6 +14,7 @@ P037 is the owner-selected final build. The existing FPGA bitstream is reused un
 - [Install instructions](START_HERE.txt)
 - [ROM Builder instructions](ROM_BUILDER_GUIDE.md)
 - [Build provenance](BUILD.md)
+- [openFPGA Library review issue #2429](https://github.com/openfpga-library/analogue-pocket/issues/2429)
 - [License and notices](NOTICE.txt)
 
 ## Current qualification
@@ -35,6 +36,6 @@ Extract the candidate ZIP to the root of the Analogue Pocket SD card and follow 
 
 ## Release status
 
-This is a V1 candidate, not yet a stable Library release. The remaining builder check is the Miss World 2002 source archive. No public ROM payloads are present. The owner has confirmed distribution rights for this build and its release materials.
+This is a V1 candidate submitted for openFPGA Library review in [issue #2429](https://github.com/openfpga-library/analogue-pocket/issues/2429); acceptance is pending. The remaining builder check is the Miss World 2002 source archive. No public ROM payloads are present. The owner has confirmed distribution rights for this build and its release materials.
 
 BAZSET — Happy Gaming!
