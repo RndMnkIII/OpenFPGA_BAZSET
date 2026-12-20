@@ -14,3 +14,8 @@ No network, ROM download or bundled game data is used. The builder contains only
 ## Offline MRA conversion (advanced)
 
 The package includes per-set offline MRA recipes in mra/ and beside the single-slot asset directory. mra-tools-c emits the raw index-0 payload; it does not create the Pocket EXP2 container by itself. Use mra/exp2_wrap.py to read the MRA board selector, add the 16-byte EXP2 header and verify the complete 11,534,352-byte output against the locked SHA-256. Independent conversion is byte-identical for 33 of 34 sets; missw02 remains pending because its required u81 chip is unavailable in the local archive. The native GUI builder remains the recommended workflow. See mra/README.md for exact commands and archive dependencies.
+
+
+## Builder source
+
+The native WinForms application source, embedded 34-variant recipe manifest, BAZSET logo/icon resources and Windows build script are included under ROM_BUILDER_SOURCE/. The shipped executable is standalone; no Python or Quartus is required to run it. Rebuilding the executable requires the Windows .NET Framework C# compiler / Developer Pack. The source manifest contains only recipe XML, CRCs, ZIP names and expected hashes; it contains no ROM bytes.

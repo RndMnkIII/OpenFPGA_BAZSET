@@ -7,8 +7,8 @@
   "status": "candidate",
   "zip": {
     "file": "EXPRO02_Pocket_1.0.0_P037_CANDIDATE.zip",
-    "bytes": 947591,
-    "sha256": "49f5127c049d3f48f24ea34eea733335b0abfcc0e2904fbfc60113cc53d68541"
+    "bytes": 1008726,
+    "sha256": "0dddb28f6158a8ee1f7dd12a36d04b2397793737c96fafdad8bf47c6753a53b0"
   },
   "rom_builder": {
     "file": "BAZSET_EXPRO02_ROM_Builder.exe",
@@ -78,5 +78,16 @@
     "hardware_boot_regression": "PENDING",
     "full_missw02_real_rom_parity": "PENDING",
     "library_acceptance": "PENDING"
+  },
+  "rom_builder_source": {
+    "path": "source/rom_builder/",
+    "Builder.cs_sha256": "7f9adabb36a5d7b038f35182993fcbb5b04dc240a061e22fe1942538d71cff40",
+    "manifest_sha256": "0ff43ada6957eb4b1985318ef71a9df57b6d936888d62871ad3b307d65605df8",
+    "app_ico_sha256": "b968591c60b2e2b5862a2a79b306767fc323a531eaacd58f89728ddcb04c17f6",
+    "logo_jpg_sha256": "e5a3c9f12a779512d155a8fdd82f5afcc3a9dc153393739a5999f756612a7da7",
+    "build_script_sha256": "bd6ecae7480dcae22cc1b8a5c218c4f15d5601d71411c5640f36145268ac9346",
+    "license_sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809",
+    "rebuild_tested": false,
+    "rebuild_test_note": "The workstation did not have the .NET Framework C# Developer Pack/compiler installed. The shipped standalone EXE was smoke-tested and its native output parity was verified for 33/34 variants."
   }
 }

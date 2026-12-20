@@ -15,3 +15,5 @@ Owner confirmation, 2026-12-20: the owner has confirmed authority to distribute 
 No original arcade game ROMs, MAME ZIPs, extracted game chips, or generated game assets are distributed.
 
 Analogue, Intel, Kaneko, Comad and all other trademarks belong to their respective owners. No affiliation is implied.
+
+mra-tools-c is an optional external offline MRA conversion utility and is not bundled in this package. Its pinned source revision, binary hash and usage are documented in mra/README.md. The BAZSET EXP2 wrapper source is included.
