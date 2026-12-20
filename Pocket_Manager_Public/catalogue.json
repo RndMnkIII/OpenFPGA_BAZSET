@@ -1830,9 +1830,9 @@
    "id": "fantasia",
    "title": "EXPRO-02 Arcade Collection",
    "version": "1.0.0",
-   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/78093b6b7695d9cf40d21d8e8a9d81cd0995661d/Fantasia/EXPRO02_Pocket.zip",
-   "package_sha256": "8890a4aaf7b404f4fcd9b92173c108e0b0caf92d83b2daa5c65df5baef18458b",
-   "package_size": 1024073,
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/28281066e45bfdb6f30373bfb22e0cf230442bf9/Fantasia/EXPRO02_Pocket.zip",
+   "package_sha256": "d2bf822fdccbf2f1d7be6e44bda2367ca8b4c413b5330da6d04245533447504e",
+   "package_size": 1088004,
    "core_ids": [
     "bazset.EXPRO02"
    ],
@@ -2077,7 +2077,7 @@
     },
     {
      "path": "Platforms/_images/expro02.bin",
-     "sha256": "c0e1f720e74bc80f675aa0c8b637de75e7b3530aa1d984e98a377f03e2912b1f",
+     "sha256": "29a7f5679614f4cf0075837daa223f079d55196e8b84fad961cb465b4669279c",
      "size": 171930
     }
    ],
@@ -2505,9 +2505,9 @@
    "release_date": "2026-12-20",
    "studio": "Kaneko / Comad · 1990–2002",
    "description": "Gals Panic, Fantasia and 32 more Qix-style territory puzzlers in one core.",
-   "artwork_sha256": "dc739c7e0717db43e42ffa97be01ed82aebf4eff3f3200f8f174b91636e6c3ee",
-   "artwork_size": 19681,
-   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/expro02-dc739c7e0717db43.jpg",
+   "artwork_sha256": "a0f7ddb784d0fdcaaba609b095e51644a063b27ca484f4aed218cecc9f47638d",
+   "artwork_size": 133168,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/expro02-a0f7ddb784d0fdca.jpg",
    "first_release_at": "2026-12-20T00:00:00+00:00"
   },
   {

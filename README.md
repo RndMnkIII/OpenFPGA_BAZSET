@@ -171,7 +171,7 @@ Vertical scrolling shooter, tested on Pocket with the correct ROT270 orientation
 </tr>
 <tr>
 <td align="center" valign="top" width="50%">
-<a href="Fantasia/"><img src="docs/assets/marquees/expro02.png" alt="EXPRO-02 Arcade Collection marquee" width="480"></a><br>
+<a href="Fantasia/"><img src="docs/assets/references/expro02/expro02-title.webp" alt="EXPRO-02 Arcade Collection title screen" width="480"></a><br>
 <h3><a href="Fantasia/">EXPRO-02 Arcade Collection</a></h3>
 <strong>Kaneko / Comad · 1990–2002</strong><br>
 <em>Qix-style territory puzzle collection · Horizontal and vertical</em><br>

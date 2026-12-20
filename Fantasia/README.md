@@ -4,7 +4,7 @@
 
 <a href="https://bazset.github.io/OpenFPGA_BAZSET/"><img src="../docs/assets/bazset-logo-transparent.png" width="68" alt="BAZSET" align="middle"></a> &nbsp; <strong><a href="https://bazset.github.io/OpenFPGA_BAZSET/">OpenFPGA COLLECTION</a></strong>
 
-<a href="https://bazset.github.io/OpenFPGA_BAZSET/fantasia/"><img src="../docs/assets/marquees/expro02.png" alt="EXPRO-02 Arcade Collection marquee" width="800"></a>
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/fantasia/"><img src="../docs/assets/references/expro02/expro02-title.webp" alt="EXPRO-02 Arcade Collection marquee" width="800"></a>
 
 # EXPRO-02 Arcade Collection
 

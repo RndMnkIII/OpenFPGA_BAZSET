@@ -7,8 +7,8 @@
   "status": "released",
   "zip": {
     "file": "EXPRO02_Pocket.zip",
-    "bytes": 1024073,
-    "sha256": "8890a4aaf7b404f4fcd9b92173c108e0b0caf92d83b2daa5c65df5baef18458b"
+    "bytes": 1088004,
+    "sha256": "d2bf822fdccbf2f1d7be6e44bda2367ca8b4c413b5330da6d04245533447504e"
   },
   "rom_builder": {
     "file": "BAZSET_EXPRO02_ROM_Builder.exe",
@@ -119,6 +119,6 @@
   "platform_image": {
     "file": "Platforms/_images/expro02.bin",
     "bytes": 171930,
-    "sha256": "c0e1f720e74bc80f675aa0c8b637de75e7b3530aa1d984e98a377f03e2912b1f"
+    "sha256": "29a7f5679614f4cf0075837daa223f079d55196e8b84fad961cb465b4669279c"
   }
 }
