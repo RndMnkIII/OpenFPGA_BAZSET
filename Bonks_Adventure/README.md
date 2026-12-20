@@ -6,7 +6,7 @@
 
 <a href="https://bazset.github.io/OpenFPGA_BAZSET/#bonks_adventure"><img src="../docs/assets/readme/bonkadv.jpg" alt="Bonk&#x27;s Adventure arcade marquee" width="800"></a>
 
-# Bonk's Adventure
+# Bonk's Adventure with Analogizer Support
 
 **KANEKO • 1994 • ANALOGUE POCKET**
 
