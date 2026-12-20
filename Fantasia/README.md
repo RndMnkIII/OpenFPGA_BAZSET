@@ -1,26 +1,43 @@
-# Fantasia / EXPRO-02 — Analogue Pocket
+# EXPRO-02 Arcade Collection — Analogue Pocket
 
-**Project status: awaiting release-clearance review.**
+**Status: V1 packaging in progress — P037 is the selected release candidate.**
 
-Barry has identified the local P037 PSRAM row-map build as the intended V1 candidate. This page is a status notice only; it is not a downloadable release and does not claim hardware qualification.
+The owner has confirmed authority to distribute this candidate. The package workflow is being prepared around the existing P037 build only; no FPGA rebuild, synthesis, fitting, or Quartus operation is being run for this release preparation.
 
-## Release status
+## P037 candidate identity
 
-- P037 is retained locally as the owner-designated candidate.
-- No game ROMs are included in any public artifact.
-- The current owner-local archive contains game ROM payloads and is not distributable.
-- The public source/bitstream permission audit is not yet complete. The retained-source record identifies the Analogue APF shell/EULA and Intel-generated IP as requiring explicit terms review before redistribution.
-- The Pocket asset builder emits a custom EXP2 container (16-byte header plus a fixed 0xB00000-byte payload). A conventional MRA recipe has not been qualified as a byte-identical replacement; users must not treat the reference B96 MRA files as ready-to-install Pocket recipes.
-- The ROM Builder and install metadata still require final public-package qualification.
+- Core: `bazset.EXPRO02`
+- Platform: `expro02`
+- Selected revision: **P037 — PSRAM row map**
+- Pocket bitstream: `Cores/bazset.EXPRO02/bitstream.rbf_r`
+- Pocket bitstream SHA-256: `9bd40389cae74887ad5172e71c2a8a2ac1f8144204859ebe90a56dcbfe4cfa44`
+- Matching original Quartus RBF SHA-256: `5732268487abade39b1b51d74e5c3094406f144a3208e175b659f5cdebb4ad8b`
 
-## Intended V1 contents
+The bit-reversed Pocket representation was verified against the existing P037 RBF. The original build artifacts are preserved.
 
-Subject to release clearance and validation, the package is intended to include the Pocket core files, ROM-free metadata, a local-only ROM Builder, MRA guidance (including an explicit unsupported-format notice where direct MRA assembly cannot be proven), installation documentation, and checksums.
+## ROM policy
 
-Users must provide their own lawfully obtained ROM archives. No ROM downloads or ROM-bearing packages will be provided.
+No game ROMs, MAME ZIPs, extracted chip data, or generated EXP2 game assets will be uploaded. The public package will contain the core, metadata, presets, a standalone ROM Builder, and documentation only. Users supply their own lawful local MAME archives.
 
-## Important
+## MRA / EXP2 compatibility
 
-**There is no public download yet. Do not install or use this status page as a release announcement.** A release will be published only after retained-source licensing, package integrity, MRA/builder parity, and the applicable Pocket validation gates are completed.
+The Pocket core expects a custom EXP2 asset: a 16-byte header (including the MRA index-1 board selector) followed by an exact 0xB00000-byte payload. A conventional MRA converter does not, by itself, produce this complete Pocket asset.
+
+The release will include an `mra/` directory with an explicit compatibility notice and per-set asset requirements. No direct MRA recipe will be described as Pocket-compatible until independent converter output has been proven byte-identical. The supported workflow is the BAZSET ROM Builder.
+
+See [MRA compatibility and asset requirements](mra/README.md).
+
+## Remaining release checks
+
+- Complete native Windows builder parity testing for all advertised variants.
+- Final ROM-leak audit of the exact ZIP and all embedded builder resources.
+- Exact APF metadata, install-path, and package validation.
+- Pocket boot-regression evidence and honest hardware qualification notes.
+- Pocket Manager catalogue parity.
+- Submit the completed ROM-free package through the openFPGA Library's Add Core process.
+
+## Download
+
+**No public V1 download is published yet.** This page is a project status page, not an installable release. A release ZIP will be linked here only after the package and required release checks are complete.
 
 BAZSET — Happy Gaming!
