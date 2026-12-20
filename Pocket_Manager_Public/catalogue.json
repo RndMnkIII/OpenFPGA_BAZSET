@@ -6,9 +6,9 @@
       "id": "asuka_and_asuka",
       "title": "Asuka Shoot 'em Up Collection",
       "version": "1.0.3",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/122767b8accd423cda80f5d22971ef718e942860/Asuka_and_Asuka/Asuka_Pocket.zip",
-      "package_sha256": "3b0f9084bae111d8398fac5bb7b8f67c750623646adb5c4c453886e0ae62d888",
-      "package_size": 1122102,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Asuka_and_Asuka/Asuka_Pocket.zip",
+      "package_sha256": "b33be1315d5ebc5934c9feb2558c4f169558cb5102e98e9a8497b949be0f9bb7",
+      "package_size": 1127762,
       "core_ids": [
         "bazset.Asuka"
       ],
@@ -166,9 +166,9 @@
       "id": "b_rap_boys",
       "title": "B.Rap Boys",
       "version": "0.1.1-m15",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/838ba3ce90cb097cdd4d7255fbe41756524716c9/B_Rap_Boys/BRapBoys_Pocket.zip",
-      "package_sha256": "ba4f7b415b35e82d8d8920a813360159794a9717148897ce552232a88b782db6",
-      "package_size": 940595,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/B_Rap_Boys/BRapBoys_Pocket.zip",
+      "package_sha256": "3bd534225747f394f8845d0daa0e65829bd3611c3d3f5129afbb939d9becbe81",
+      "package_size": 941318,
       "core_ids": [
         "bazset.BRapBoys"
       ],
@@ -278,9 +278,9 @@
       "id": "blood_warrior",
       "title": "Blood Warrior",
       "version": "0.1.1",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/122767b8accd423cda80f5d22971ef718e942860/Blood_Warrior/BloodWarrior_Pocket.zip",
-      "package_sha256": "7d4887295613e580341df3a92daf0bdda7b4312c16e85bedee679a8342ffef2a",
-      "package_size": 743496,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Blood_Warrior/BloodWarrior_Pocket.zip",
+      "package_sha256": "8ae556748510e143221fd88b90c92315a7af7907e3df952d27674d02c7390e98",
+      "package_size": 747423,
       "core_ids": [
         "bazset.BloodWarrior"
       ],
@@ -415,9 +415,9 @@
       "id": "bonks_adventure",
       "title": "Bonk's Adventure",
       "version": "1.0.0",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/122767b8accd423cda80f5d22971ef718e942860/Bonks_Adventure/BonksAdventure_Pocket.zip",
-      "package_sha256": "60a79e79f6bfc3de05e686deb1993a97b7e369e3621de91b21966c01a71d3671",
-      "package_size": 789354,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Bonks_Adventure/BonksAdventure_Pocket.zip",
+      "package_sha256": "4d9858a1da328f10a6806096917cad3701978e626ad3ae95f370f4bc2ae1f147",
+      "package_size": 791893,
       "core_ids": [
         "bazset.BonksAdventure"
       ],
@@ -537,9 +537,9 @@
       "id": "bonze_adventure",
       "title": "Bonze Adventure",
       "version": "1.0.1",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/122767b8accd423cda80f5d22971ef718e942860/Bonze_Adventure/BonzeAdventure_Pocket.zip",
-      "package_sha256": "b2fdb8035a86c25fcfa7e84fd94a658fac3c4ee767491801ab868f6599f2c4fa",
-      "package_size": 830398,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Bonze_Adventure/BonzeAdventure_Pocket.zip",
+      "package_sha256": "ec050d8b105c8ff1cb72d4bcfb83b5269afbcef8cf79dedf0bf0cdf250a19f96",
+      "package_size": 833835,
       "core_ids": [
         "bazset.BonzeAdventure"
       ],
@@ -663,9 +663,9 @@
       "id": "chack_n_pop",
       "title": "Chack'n Pop",
       "version": "B01",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/122767b8accd423cda80f5d22971ef718e942860/Chack_n_Pop/ChacknPop_Pocket.zip",
-      "package_sha256": "46ac30bbf6d08af6b282186e34837cc68debd38c52983dabf3118ba24d04a9df",
-      "package_size": 506191,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Chack_n_Pop/ChacknPop_Pocket.zip",
+      "package_sha256": "21b88004bb6d02b6008a03f172d4534423ca9d83cfbbef2ce8e8b50f369d70ab",
+      "package_size": 508565,
       "core_ids": [
         "bazset.ChacknPop"
       ],
@@ -780,9 +780,9 @@
       "id": "diamond_run",
       "title": "Diamond Run",
       "version": "1.0.0",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/122767b8accd423cda80f5d22971ef718e942860/Diamond_Run/Diamond_Run_Pocket.zip",
-      "package_sha256": "618f9975d2742420d0561e4998d3b096df1e264a6a7854b612c68fdb66061772",
-      "package_size": 10770888,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Diamond_Run/Diamond_Run_Pocket.zip",
+      "package_sha256": "7d2d8171a179057d2d3bf210ac11665680410490873996b54366877ee70ab049",
+      "package_size": 10773316,
       "core_ids": [
         "bazset.DiamondRun"
       ],
@@ -893,9 +893,9 @@
       "id": "dooyong_arcade",
       "title": "Dooyong Arcade",
       "version": "1.0.1",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/838ba3ce90cb097cdd4d7255fbe41756524716c9/Dooyong_Arcade/Dooyong_Arcade_Pocket.zip",
-      "package_sha256": "dc70f88de4d685b8c92915a67f233990ec2a6a3f33e273a87c65a5d80549fa3b",
-      "package_size": 1035912,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Dooyong_Arcade/Dooyong_Arcade_Pocket.zip",
+      "package_sha256": "f900043c81a1d208577411bedeb74832db0564cf536658d20ac8bbea1723bad8",
+      "package_size": 1075903,
       "core_ids": [
         "bazset.Dooyong"
       ],
@@ -1587,9 +1587,9 @@
       "id": "dragon_gun",
       "title": "Dragon Gun",
       "version": "1.0.0",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/5591232bd9714b35d305bd3f0969c9c7bd966955/Dragon_Gun/Dragon_Gun_Pocket.zip",
-      "package_sha256": "d7e84cf6df5e1a98149e089032b3e9611868b7f73a0b5e778417cc8427e2b21e",
-      "package_size": 11902056,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Dragon_Gun/Dragon_Gun_Pocket.zip",
+      "package_sha256": "c2c260311953fe59568a69739ef37be5a99b5292a128ced63fe970f6f3e69b2e",
+      "package_size": 11903617,
       "core_ids": [
         "bazset.DragonGun"
       ],
@@ -1702,9 +1702,9 @@
       "id": "dyger",
       "title": "Dyger",
       "version": "1.0.0",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/122767b8accd423cda80f5d22971ef718e942860/Dyger/Dyger_Pocket.zip",
-      "package_sha256": "94cbb3e225ed6033ea95024c36dad1ce19de8df1f0395808e94fc1f36771a69d",
-      "package_size": 957195,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Dyger/Dyger_Pocket.zip",
+      "package_sha256": "cc8c245494c04d84595554a0d4fbb4256dd11d8bf8f2c4000189cfb1f3f9ffa5",
+      "package_size": 960603,
       "core_ids": [
         "bazset.Dyger"
       ],
@@ -1830,9 +1830,9 @@
       "id": "galaxian_hardware",
       "title": "Galaxian Hardware",
       "version": "1.0.1",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/fef932e81150fc3d2235a77d51f1642be8a3633f/Galaxian_Hardware/Galaxian_Hardware_Pocket.zip",
-      "package_sha256": "cec83322e55d87d0b11dfd3f38cdc5e022d506a29c8f3e6839477700429e4a17",
-      "package_size": 10546803,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Galaxian_Hardware/Galaxian_Hardware_Pocket.zip",
+      "package_sha256": "6452a3da155f8315da4686ff45085af8d0784b8723ef892a352cdbe6ad2a56fc",
+      "package_size": 10570537,
       "core_ids": [
         "bazset.GalaxianHardware"
       ],
@@ -2206,9 +2206,9 @@
       "id": "gorf",
       "title": "Gorf",
       "version": "1.1.0",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/122767b8accd423cda80f5d22971ef718e942860/Gorf/Gorf_Pocket.zip",
-      "package_sha256": "fbb265983827185adc73886a526da84c00faee7871fa97c890b66c1071a4116a",
-      "package_size": 605830,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Gorf/Gorf_Pocket.zip",
+      "package_sha256": "f91d70c1e5f9d2d1f724225b226c3871106fe2462e1afc19169580982a5371ba",
+      "package_size": 606538,
       "core_ids": [
         "bazset.Gorf"
       ],
@@ -2319,9 +2319,9 @@
       "id": "great_1000_miles_rally_2",
       "title": "Great 1000 Miles Rally 2",
       "version": "1.0.1",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/122767b8accd423cda80f5d22971ef718e942860/Great_1000_Miles_Rally_2/Great1000MilesRally2_Pocket.zip",
-      "package_sha256": "72e8a1acc9453b12324643db37c842d7dd913e5376f3e0e03b286eaf9c278f47",
-      "package_size": 874423,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Great_1000_Miles_Rally_2/Great1000MilesRally2_Pocket.zip",
+      "package_sha256": "c4db8ebae9b56bdeb0374a32c854791ba5febd65e49bdefa479917ec9cf1d46d",
+      "package_size": 877909,
       "core_ids": [
         "bazset.Rally2"
       ],
@@ -2456,9 +2456,9 @@
       "id": "irem_m62",
       "title": "Irem M62",
       "version": "1.0.2",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/122767b8accd423cda80f5d22971ef718e942860/Irem_M62/IremM62_Pocket.zip",
-      "package_sha256": "e4a8357ca461948f6cd02341d66f877e350a63b602bcbd09a3bcf0558e228a10",
-      "package_size": 844275,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Irem_M62/IremM62_Pocket.zip",
+      "package_sha256": "66aecc9b8a7a5e678c840254f56673fb57f53842c342f90fc06588dce8c504ea",
+      "package_size": 872777,
       "core_ids": [
         "bazset.IremM62"
       ],
@@ -2883,9 +2883,9 @@
       "id": "krull",
       "title": "Krull",
       "version": "1.0.0",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/122767b8accd423cda80f5d22971ef718e942860/Krull/Krull_Pocket.zip",
-      "package_sha256": "cc8548611d04e13ba2c90952b3707efa7333bccf0339af083fe3dfa99427da3a",
-      "package_size": 609576,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Krull/Krull_Pocket.zip",
+      "package_sha256": "df9e3eee5d289c9c3af3cc0f17c711f5663dac1e8ff7a8222d9320b053fc7743",
+      "package_size": 611525,
       "core_ids": [
         "bazset.Krull"
       ],
@@ -2993,9 +2993,9 @@
       "id": "kyugo_arcade_collection",
       "title": "Kyugo Arcade Collection",
       "version": "1.0.1",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/c0d04942cb6f8a1af54733953e24819b9c81d2cb/Kyugo_Arcade_Collection/Kyugo_Arcade_Collection_Pocket.zip",
-      "package_sha256": "c52c95ff47c3a2d85574d4a57810d0c3ba64bf47935c97f78bc9fedb17d943e0",
-      "package_size": 633372,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Kyugo_Arcade_Collection/Kyugo_Arcade_Collection_Pocket.zip",
+      "package_sha256": "cf0bf6d48f09ae4b030b5bf58ebbfcbcb6d05790aac8a76ff0002c0bab878f97",
+      "package_size": 638273,
       "core_ids": [
         "bazset.Kyugo"
       ],
@@ -3287,9 +3287,9 @@
       "id": "meikyu_jima",
       "title": "Meikyū Jima",
       "version": "1.0.0",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/ddf4a5aa19a436bf559c08af114cbfff6c7f2f2e/Meikyu_Jima/MeikyuJima_Pocket.zip",
-      "package_sha256": "f50e730de33b8201c71cb566b909690b6c0e732069ca68351389731ba210187c",
-      "package_size": 10665535,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Meikyu_Jima/MeikyuJima_Pocket.zip",
+      "package_sha256": "ed503da5f26b2fb9de98918f5f9d7aad9acee95dbfbeda474d968b54cc5c6caf",
+      "package_size": 10666296,
       "core_ids": [
         "bazset.MeikyuJima"
       ],
@@ -3398,9 +3398,9 @@
       "id": "mr_do",
       "title": "Mr. Do!",
       "version": "1.0.0",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/122767b8accd423cda80f5d22971ef718e942860/Mr_Do/MrDo_Pocket.zip",
-      "package_sha256": "818d2e8874006db0ab3707492f105237a0a69828dfd22642b186d9246ca4945e",
-      "package_size": 494523,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Mr_Do/MrDo_Pocket.zip",
+      "package_sha256": "d5b9251e6622e964ddaf2fed3af45e7e6b9763bee84742119a981950ca884377",
+      "package_size": 501133,
       "core_ids": [
         "bazset.MrDo"
       ],
@@ -3515,9 +3515,9 @@
       "id": "mug_smashers",
       "title": "Mug Smashers",
       "version": "1.0.0",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/122767b8accd423cda80f5d22971ef718e942860/Mug_Smashers/MugSmashers_Pocket.zip",
-      "package_sha256": "422c1874ccd0f682ec6bb8c31b75ff9b0eb60fbf83e08806dbf9e400bf2c9421",
-      "package_size": 740351,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Mug_Smashers/MugSmashers_Pocket.zip",
+      "package_sha256": "165b30aa5aa1188ac7db00d06fa7193acc2e9db3be30ad1f0ba846c0d5a7df9a",
+      "package_size": 742850,
       "core_ids": [
         "bazset.MugSmashers"
       ],
@@ -3627,9 +3627,9 @@
       "id": "mysterious_stones",
       "title": "Mysterious Stones",
       "version": "1.0.0",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/122767b8accd423cda80f5d22971ef718e942860/Mysterious_Stones/MysteriousStones_Pocket.zip",
-      "package_sha256": "9cbaa690b8a1c71ee843d4189bb0d27955f99c535bae3111de4159541afe7175",
-      "package_size": 511675,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Mysterious_Stones/MysteriousStones_Pocket.zip",
+      "package_sha256": "f139379e24da3ecd3781f2261b0da1f1b0d3fdc14d2e86eb0c2c65f74b45afdd",
+      "package_size": 517448,
       "core_ids": [
         "bazset.MysteriousStones"
       ],
@@ -3794,9 +3794,9 @@
       "id": "nintendo_8080",
       "title": "Nintendo 8080 Arcade Collection",
       "version": "1.0.1",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/122767b8accd423cda80f5d22971ef718e942860/Nintendo_8080/Nintendo8080_Pocket.zip",
-      "package_sha256": "5b3780146b04aac91b19f5c1242752f8bfbe905a28646c06d09421186917c7ab",
-      "package_size": 510277,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Nintendo_8080/Nintendo8080_Pocket.zip",
+      "package_sha256": "0518c4a21c06610c89f81b560de32b52353f651823a517903d4a9aa7e6f23913",
+      "package_size": 518682,
       "core_ids": [
         "bazset.Nintendo8080"
       ],
@@ -4016,9 +4016,9 @@
       "id": "pack_n_bang_bang",
       "title": "Pack'n Bang Bang",
       "version": "1.0.1",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/122767b8accd423cda80f5d22971ef718e942860/Pack_n_Bang_Bang/PackNBangBang_Pocket.zip",
-      "package_sha256": "55b093845c7d8b7ed756e06d5476f77ae37a182d91c4501a10fa76347c127a38",
-      "package_size": 695550,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Pack_n_Bang_Bang/PackNBangBang_Pocket.zip",
+      "package_sha256": "3d1dee5406ecf6e43481475122df03f7f3198c717d0e250fc0b9c134a4398ec9",
+      "package_size": 698084,
       "core_ids": [
         "bazset.PackNBangBang"
       ],
@@ -4242,9 +4242,9 @@
       "id": "sega_system_1_2",
       "title": "Sega System 1 / System 2",
       "version": "1.0.1",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/122767b8accd423cda80f5d22971ef718e942860/Sega_System_1_2/SegaSystem12_Pocket.zip",
-      "package_sha256": "4698f29b43eb567d04a8b07e050a609c9d29edfb6e6016e9683ae8b4b8359678",
-      "package_size": 712870,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Sega_System_1_2/SegaSystem12_Pocket.zip",
+      "package_sha256": "86ca20a8085077c677be2aff0365cfde268547f6b65cce869ca42b8e935d11e1",
+      "package_size": 808994,
       "core_ids": [
         "bazset.SegaSystem12"
       ],
@@ -5791,9 +5791,9 @@
       "id": "sega_system_e",
       "title": "Sega System E Arcade Multi",
       "version": "1.0.1",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/122767b8accd423cda80f5d22971ef718e942860/Sega_System_E/Sega_System_E_Pocket.zip",
-      "package_sha256": "1338143f0f04bc43ffaef034c85695d6bd4cdd9996ec24905ba67587b16bc89a",
-      "package_size": 582749,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Sega_System_E/Sega_System_E_Pocket.zip",
+      "package_sha256": "2060dab54f1e42921908c9f7a77282c6ba08e284181cf7941f1268f5554769fa",
+      "package_size": 595551,
       "core_ids": [
         "bazset.SegaSystemE"
       ],
@@ -6089,9 +6089,9 @@
       "id": "seicross",
       "title": "Seicross Arcade Multi",
       "version": "1.0.2",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/122767b8accd423cda80f5d22971ef718e942860/Seicross/Seicross_Pocket.zip",
-      "package_sha256": "394552bac73c50f4f719b78d31898f2e6c5f35ab0449392e4679d8981c798dc6",
-      "package_size": 474761,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Seicross/Seicross_Pocket.zip",
+      "package_sha256": "20c84bc5d0820fb4f78d2f97f2d2da7994a0d7c9e25b618e7ed06bbe56f62588",
+      "package_size": 483734,
       "core_ids": [
         "bazset.Seicross"
       ],
@@ -6294,9 +6294,9 @@
       "id": "seta_68k",
       "title": "Seta 68K Arcade Collection",
       "version": "1.0.1",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/c0d04942cb6f8a1af54733953e24819b9c81d2cb/Seta_68K/Seta_68K_Arcade_Collection_Pocket.zip",
-      "package_sha256": "ff39fd6c4bd391edc95abd3b7fc94d01c9df552ac7c5164b15dfe414d96be426",
-      "package_size": 862367,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Seta_68K/Seta_68K_Arcade_Collection_Pocket.zip",
+      "package_sha256": "65fac5eaaedc163a845fc754fed7d5a1f7bb15a4b0ba585645bf90c7f3ff9d78",
+      "package_size": 890061,
       "core_ids": [
         "bazset.Seta68K"
       ],
@@ -6944,9 +6944,9 @@
       "id": "solomons_key",
       "title": "Solomon's Key",
       "version": "1.0.0",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/122767b8accd423cda80f5d22971ef718e942860/Solomons_Key/SolomonsKey_Pocket.zip",
-      "package_sha256": "671ce7b4eedec1f228fff0986d723e5d04b8ea0ae0ff9c14aa63335c9d512043",
-      "package_size": 475706,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Solomons_Key/SolomonsKey_Pocket.zip",
+      "package_sha256": "dd21e641992b27476c518224aeaadb7bd71d6222fcc69a3173d7c2bf2fad9763",
+      "package_size": 478130,
       "core_ids": [
         "bazset.SolomonsKey"
       ],
@@ -7056,9 +7056,9 @@
       "id": "sunsoft_arcade_collection",
       "title": "Sunsoft Arcade Collection",
       "version": "1.0.1",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/122767b8accd423cda80f5d22971ef718e942860/Sunsoft_Arcade_Collection/SunsoftArcadeCollection_Pocket.zip",
-      "package_sha256": "6ba55b65300ff91260a5d5a10cf266d54d057071527ef849befc5abe62520916",
-      "package_size": 622871,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Sunsoft_Arcade_Collection/SunsoftArcadeCollection_Pocket.zip",
+      "package_sha256": "0175f6a5004e64804430e017a8e279cebcd9924cb38315b6c3c60e873b8f341d",
+      "package_size": 634307,
       "core_ids": [
         "bazset.IkkiSunsoft"
       ],
@@ -7304,9 +7304,9 @@
       "id": "taito_f2",
       "title": "Taito F2",
       "version": "1.0.1",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/122767b8accd423cda80f5d22971ef718e942860/Taito_F2/Taito_F2_Pocket.zip",
-      "package_sha256": "e21f12728f6cdfa6229e18ef8ff34492867b3384db0b081183949a046f2c7269",
-      "package_size": 1127695,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Taito_F2/Taito_F2_Pocket.zip",
+      "package_sha256": "ff4f0eca4ea7935849e166f28d688eb2944debd9dd1541f89a059289433f4178",
+      "package_size": 1182089,
       "core_ids": [
         "bazset.TaitoF2"
       ],
@@ -8311,9 +8311,9 @@
       "id": "taito_l_system",
       "title": "Taito L System",
       "version": "1.0.0",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/122767b8accd423cda80f5d22971ef718e942860/Taito_L_System/Taito_L_System_Pocket.zip",
-      "package_sha256": "a0ba6dd321a20bbc7b98c03adfe8861b1d83b5db66adff09eee52ea46e8bb116",
-      "package_size": 875502,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Taito_L_System/Taito_L_System_Pocket.zip",
+      "package_sha256": "49fe009458208cc7a50adba0ca48c2e072563de7509526a904a986a778a8ddb0",
+      "package_size": 923106,
       "core_ids": [
         "bazset.TaitoLSystem"
       ],
@@ -9254,9 +9254,9 @@
       "id": "the_berlin_wall",
       "title": "The Berlin Wall",
       "version": "1.0.0",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/122767b8accd423cda80f5d22971ef718e942860/The_Berlin_Wall/BerlinWall_Pocket.zip",
-      "package_sha256": "b04d3b61bb3f89d760bb3e73fd25164f9ef125f88448300a0a5caa8d099df31a",
-      "package_size": 707259,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/The_Berlin_Wall/BerlinWall_Pocket.zip",
+      "package_sha256": "d3afed38279708cd9edd50486dde9f4fa13b97de3c342810be25e39ded2e0424",
+      "package_size": 709799,
       "core_ids": [
         "bazset.BerlinWall"
       ],
@@ -9381,9 +9381,9 @@
       "id": "toki",
       "title": "Toki / JuJu Densetsu",
       "version": "0.24.4",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/122767b8accd423cda80f5d22971ef718e942860/Toki/Toki_Pocket.zip",
-      "package_sha256": "af727121fa44a528e48215a1e2f73789bad57ba72312988db4c03401cb4499a7",
-      "package_size": 896032,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Toki/Toki_Pocket.zip",
+      "package_sha256": "d0766a3736a750edd8605ec95600354dcb7e07f828da4be49c951ed8ed4e3ffd",
+      "package_size": 896631,
       "core_ids": [
         "bazset.toki_bazset"
       ],
@@ -9528,9 +9528,9 @@
       "id": "turtle_ship",
       "title": "Turtle Ship",
       "version": "B01",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/122767b8accd423cda80f5d22971ef718e942860/Turtle_Ship/TurtleShip_Pocket.zip",
-      "package_sha256": "783a3e4257dfd347c1558b878b70f666dee17470164c3415fe767b3b22690e98",
-      "package_size": 575210,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Turtle_Ship/TurtleShip_Pocket.zip",
+      "package_sha256": "29bcb71c97c4546d5e1f3dc7f5b9122a21c4750e9a3aeccdc58e76d402543d59",
+      "package_size": 582341,
       "core_ids": [
         "bazset.TurtleShip"
       ],
@@ -9765,9 +9765,9 @@
       "id": "mr_do_castle_family",
       "title": "Universal Do! Castle Family",
       "version": "1.0.0",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/122767b8accd423cda80f5d22971ef718e942860/Mr_Do_Castle_Family/DoCastleFamily_Pocket.zip",
-      "package_sha256": "57dbba158144399584bf72e051a7906b431e3fe798b6ce47902c7d14a597ba7a",
-      "package_size": 691015,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Mr_Do_Castle_Family/DoCastleFamily_Pocket.zip",
+      "package_sha256": "d2cb22bb1a95965e027832049c5b6a66416f830945414497fe8254157cefefda",
+      "package_size": 703593,
       "core_ids": [
         "bazset.DoCastleFamily"
       ],
@@ -10072,9 +10072,9 @@
       "id": "upl_arcade_collection",
       "title": "UPL Arcade Collection",
       "version": "1.0.0",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/122767b8accd423cda80f5d22971ef718e942860/UPL_Arcade_Collection/UPL_Arcade_Collection_Pocket.zip",
-      "package_sha256": "49253d288fbdbbe8a5e94f343340abdee91c86c39cddc497337498c533b7f712",
-      "package_size": 11163927,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/UPL_Arcade_Collection/UPL_Arcade_Collection_Pocket.zip",
+      "package_sha256": "e1b6d20fd6fc4f5a3d962bbefaca8126d1aecf91a9e2fe1599b169bd8135973d",
+      "package_size": 11190244,
       "core_ids": [
         "bazset.UPLArcade"
       ],
@@ -10550,9 +10550,9 @@
       "id": "wizard_of_wor",
       "title": "Wizard of Wor",
       "version": "1.0.0",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/122767b8accd423cda80f5d22971ef718e942860/Wizard_of_Wor/WizardOfWor_Pocket.zip",
-      "package_sha256": "d4c252256bbc97f03f6d0a717268febc6756dda83d7f7f8946da142301b7a5f5",
-      "package_size": 604964,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Wizard_of_Wor/WizardOfWor_Pocket.zip",
+      "package_sha256": "f8df7f3b05d8643de4f3d01e4721935ba8571afa4bd952bbdd06a190550ed4df",
+      "package_size": 605568,
       "core_ids": [
         "bazset.Wizard of Wor"
       ],
@@ -10659,9 +10659,9 @@
       "id": "zero_team_usa",
       "title": "Zero Team USA",
       "version": "0.1.0",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/7207b3bdbcfb229c45ea7985888cbe88b9aa63ea/Zero_Team_USA/ZeroTeamUSA_Pocket.zip",
-      "package_sha256": "0ac1beee15accc6e9a5c0729c1ab2ecdb5216be4af10da61e83eacdb82a2ed31",
-      "package_size": 888254,
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Zero_Team_USA/ZeroTeamUSA_Pocket.zip",
+      "package_sha256": "3ef12303c8a93c56be17ebe30bab39178425bb6a3bfeb282ed8851b02139ce37",
+      "package_size": 892553,
       "core_ids": [
         "bazset.ZeroTeamUSA"
       ],
@@ -10761,7 +10761,7 @@
       "first_release_at": "2026-12-16T00:37:00.260464Z"
     }
   ],
-  "generated_at": "2026-12-18T13:13:05.535206+00:00",
+  "generated_at": "2026-12-19T13:20:44.250758+00:00",
   "previews": [
     {
       "id": "cps3",

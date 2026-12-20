@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Mega Blast (Japan)</name>
+  <setname>megablstj</setname>
+  <rom index="0" zip="megablstj.zip|megablst.zip" type="merged" md5="176f75d585b0d14f35297a20ef70ea43">
+    <part>02 00</part>
+    <part>00 08 00 00</part>
+    <interleave output="16">
+      <part crc="11d228b6" name="c11-07.55" map="10" />
+      <part crc="a79d4dca" name="c11-08.39" map="01" />
+    </interleave>
+    <interleave output="16">
+      <part crc="7c249894" name="c11-06.54" map="10" />
+      <part crc="c830aad5" name="megablstj/c11-09.38" map="01" />
+    </interleave>
+    <part>01 08 00 00</part>
+    <part crc="733e6d8e" name="c11-05.58" />
+    <part>02 10 00 00</part>
+    <interleave output="16">
+      <part crc="46718c7a" name="c11-03.32" map="01" />
+      <part crc="663f33cc" name="c11-04.31" map="10" />
+    </interleave>
+    <part>03 01 00 00</part>
+    <part crc="b11094f1" name="c11-12.3" />
+    <part>04 08 00 00</part>
+    <part crc="fd1ea532" name="c11-01.29" />
+    <part>05 08 00 00</part>
+    <part crc="451cc187" name="c11-02.30" />
+  </rom>
+</misterromdescription>

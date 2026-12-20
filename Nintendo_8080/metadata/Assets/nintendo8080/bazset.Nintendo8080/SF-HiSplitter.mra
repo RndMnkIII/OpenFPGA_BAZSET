@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket recipe generated from the released ROM Builder manifest. No copyrighted ROM data. -->
+  <name>SF-HiSplitter</name>
+  <setname>highsplt</setname>
+  <rom index="0" zip="highsplt.zip" md5="none">
+    <part>04 F0 00 00</part>
+    <part name="f1-ha-.bin" crc="b8887351" length="1024" />
+    <part name="f2-ha-.bin" crc="cda933a7" length="1024" />
+    <part name="g1-ha-.bin" crc="de17578a" length="1024" />
+    <part name="g2-ha-.bin" crc="f1a90948" length="1024" />
+    <part name="hs.h1" crc="eefb4273" length="1024" />
+    <part name="h2-ha-.bin" crc="e91703e8" length="1024" />
+    <part name="hs.i1" crc="41e18df9" length="1024" />
+    <part name="i2-ha-.bin" crc="eff9f82d" length="1024" />
+    <part repeat="8192">00</part>
+    <part name="ss4.bin" crc="939e01d4" length="1024" />
+    <part repeat="1024">00</part>
+    <part name="f5-i-.bin" crc="c5914ec1" length="32" />
+    <part repeat="992">00</part>
+    <part>55 2F 50 35</part>
+  </rom>
+</misterromdescription>

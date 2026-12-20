@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Kaiketsu Yanchamaru (Japan)</name>
+  <setname>yanchamr</setname>
+  <manufacturer>Irem, 1984-1986</manufacturer>
+  <mameversion>0289</mameversion>
+  <rom index="0" zip="yanchamr.zip|kidniki.zip">
+    <part>07fffd62</part>
+    <part crc="461e1625" name="kidnikib/3.bin" />
+    <part crc="e967de88" name="yanchamr/ky_t-8k-.bin" />
+    <part crc="a929110b" name="kidnikib/11.bin" />
+    <part repeat="0xc000">ff</part>
+    <part crc="cb365f3b" name="kidnikib/2.bin" />
+    <part crc="606a0fc3" name="kidnikib/1.bin" />
+    <interleave output="32">
+      <part crc="cb9761fc" name="kidnikib/6.bin" map="0001" />
+      <part crc="59732741" name="kidnikib/5.bin" map="0010" />
+      <part crc="0370fd82" name="kidnikib/4.bin" map="0100" />
+      <part crc="0370fd82" name="kidnikib/4.bin" map="1000" />
+    </interleave>
+    <interleave output="32">
+      <part crc="263a9d10" name="yanchamr/ky_b-4k-.bin" map="0001" />
+      <part crc="0287c525" name="yanchamr/ky_b-3n-.bin" map="0010" />
+      <part crc="84d6b65d" name="yanchamr/ky_b-4c-.bin" map="0100" />
+      <part crc="84d6b65d" name="yanchamr/ky_b-4c-.bin" map="1000" />
+    </interleave>
+    <interleave output="32">
+      <part crc="86e3d4a8" name="yanchamr/ky_b-4f-.bin" map="0001" />
+      <part crc="764946e0" name="yanchamr/ky_b-4n-.bin" map="0010" />
+      <part crc="f91f9273" name="yanchamr/ky_b-4e-.bin" map="0100" />
+      <part crc="f91f9273" name="yanchamr/ky_b-4e-.bin" map="1000" />
+    </interleave>
+    <interleave output="32">
+      <part crc="19fa7558" name="yanchamr/ky_b-4l-.bin" map="0001" />
+      <part crc="eced5db9" name="yanchamr/ky_b-4m-.bin" map="0010" />
+      <part crc="a2fc15f0" name="yanchamr/ky_b-4d-.bin" map="0100" />
+      <part crc="a2fc15f0" name="yanchamr/ky_b-4d-.bin" map="1000" />
+    </interleave>
+    <interleave output="32">
+      <part crc="93e6665c" name="yanchamr/ky_b-4h-.bin" map="0001" />
+      <part crc="be6cee44" name="yanchamr/ky_b-3m-.bin" map="0010" />
+      <part crc="ff2b9c8a" name="yanchamr/ky_b-4a-.bin" map="0100" />
+      <part crc="ff2b9c8a" name="yanchamr/ky_b-4a-.bin" map="1000" />
+    </interleave>
+    <interleave output="32">
+      <part crc="7564f2ff" name="yanchamr/ky_t-4n-.bin" map="0001" />
+      <part crc="4075c396" name="yanchamr/ky_t-4m-.bin" map="0010" />
+      <part crc="1d0a9253" name="yanchamr/ky_t-4l-.bin" map="0100" />
+      <part crc="1d0a9253" name="yanchamr/ky_t-4l-.bin" map="1000" />
+    </interleave>
+    <part crc="28c73263" name="dr30.1m" />
+    <part crc="3529210e" name="dr31.1n" />
+    <part crc="1173a754" name="dr29.1l" />
+    <part crc="8e91430b" name="dr25.3f" />
+    <part crc="b563b93f" name="dr26.3h" />
+    <part crc="70d668ef" name="dr27.3j" />
+    <part crc="8e91430b" name="dr25.3f" />
+    <part crc="b563b93f" name="dr26.3h" />
+    <part crc="70d668ef" name="dr27.3j" />
+    <part crc="11cd1f2e" name="dr32.5p" />
+  </rom>
+</misterromdescription>

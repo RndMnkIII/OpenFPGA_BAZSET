@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket ROM recipe from the verified original RodimusFVC recipe and BAZSET builder; no game ROM data. Not a MiSTer launcher. -->
+  <name>Gyrodine</name>
+  <setname>gyrodine</setname>
+  <mameversion>0289</mameversion>
+  <manufacturer>Kyugo / Orca</manufacturer>
+  <year>1984</year>
+  <!-- Exact Pocket output: gyrodine.rom; 217928 bytes; SHA-256 b34bf85980e2a6fbde3df93880ac00ff91c7d080ffb3f07e4a5a5dd079cc3538 -->
+  <rom index="0" zip="gyrodine.zip" md5="none">
+    <part>00bfff00</part>
+    <part crc="85ddea38" name="rom2" />
+    <part crc="4e9323bd" name="a21.03" />
+    <part crc="57e659d4" name="a21.04" />
+    <part crc="1e7293f3" name="a21.05" />
+    <part crc="b2ce0aa2" name="a21.01" />
+    <part repeat="24576"> 00 </part>
+    <part crc="adba18d0" name="a21.15" />
+    <part crc="a57df1c9" name="a21.08" />
+    <part repeat="8192"> 00 </part>
+    <part crc="63623ba3" name="a21.07" />
+    <part repeat="8192"> 00 </part>
+    <part crc="4cc969a9" name="a21.06" />
+    <part repeat="8192"> 00 </part>
+    <part crc="9c5c4d5b" name="a21.14" />
+    <part repeat="8192"> 00 </part>
+    <part crc="d36b5aad" name="a21.13" />
+    <part repeat="8192"> 00 </part>
+    <part crc="f387aea2" name="a21.12" />
+    <part repeat="8192"> 00 </part>
+    <part crc="87967d7d" name="a21.11" />
+    <part repeat="8192"> 00 </part>
+    <part crc="59640ab4" name="a21.10" />
+    <part repeat="8192"> 00 </part>
+    <part crc="22ad88d8" name="a21.09" />
+    <part repeat="8192"> 00 </part>
+    <part crc="cc25fb56" name="a21.16" />
+    <part crc="ca054448" name="a21.17" />
+    <part crc="23c0c449" name="a21.18" />
+    <part crc="efc4985e" name="a21.20" />
+    <part crc="83a39201" name="m1.2c" />
+    <part>11382542</part>
+  </rom>
+</misterromdescription>

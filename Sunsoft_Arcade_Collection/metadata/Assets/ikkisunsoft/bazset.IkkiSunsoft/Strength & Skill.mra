@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket recipe generated from the released ROM Builder manifest. No copyrighted ROM data. -->
+  <name>Strength &amp; Skill</name>
+  <setname>strnskil</setname>
+  <rom index="0" zip="strnskil.zip" md5="none">
+    <part>02 00 00 00</part>
+    <part name="tvg3.7" crc="31fd793a" offset="0x0" length="0x2000" />
+    <part name="tvg4.8" crc="c58315b5" offset="0x0" length="0x2000" />
+    <part name="tvg5.9" crc="29e7ded5" offset="0x0" length="0x2000" />
+    <part name="tvg6.10" crc="8b126a4b" offset="0x0" length="0x2000" />
+    <part name="tvg3.7" crc="31fd793a" offset="0x2000" length="0x2000" />
+    <part name="tvg1.2" crc="b586b753" offset="0x0" length="0x2000" />
+    <part name="tvg2.3" crc="8bd71bb6" offset="0x0" length="0x2000" />
+    <part repeat="0x2000">00</part>
+    <part name="tvg7.90" crc="ee3bd593" offset="0x0" length="0x2000" />
+    <part name="tvg8.92" crc="1b265360" offset="0x0" length="0x2000" />
+    <part name="tvg9.94" crc="776c7ca6" offset="0x0" length="0x2000" />
+    <part repeat="0x6000">00</part>
+    <part name="tvg12.102" crc="68b9d888" offset="0x0" length="0x2000" />
+    <part name="tvg11.101" crc="7f2179ff" offset="0x0" length="0x2000" />
+    <part name="tvg10.100" crc="321ad963" offset="0x0" length="0x2000" />
+    <part repeat="0x6000">00</part>
+    <part name="15-3.prm" crc="dbcd3bec" offset="0x0" length="0x100" />
+    <part name="15-4.prm" crc="9eb7b6cf" offset="0x0" length="0x100" />
+    <part name="15-5.prm" crc="9b30a7f3" offset="0x0" length="0x100" />
+    <part name="15-1.prm" crc="d4f5b3d7" offset="0x0" length="0x200" />
+    <part name="15-2.prm" crc="cdffede9" offset="0x0" length="0x200" />
+    <part repeat="0x100">00</part>
+    <part name="15-6.prm" crc="ec4faf5b" offset="0x0" length="0x100" />
+    <part repeat="0x2900">00</part>
+    <part>47 37 6F 45</part>
+  </rom>
+</misterromdescription>

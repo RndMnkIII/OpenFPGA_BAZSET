@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-19",
+  "reason": "GitHub issue #4 (Golden Rule 68): ship one MRA beside every instance JSON in release zips; sync root mra/ folder (Rule 67)",
+  "note": "Only Assets/*/*.mra and mra/ entries were added or synced; every other zip entry (incl. FPGA bitstream) byte-identical. Historical receipts keep the pre-change hashes.",
+  "no_expressible_mra": [
+    {
+      "core": "UPL_Arcade_Collection",
+      "games": [
+        "ninjakd2",
+        "ninjakd2c",
+        "rdaction",
+        "jt104"
+      ],
+      "reason": "MC8123 key-dependent decryption not expressible in MRA; use ROM Builder"
+    },
+    {
+      "core": "Meikyu_Jima",
+      "games": [
+        "kikcubic"
+      ],
+      "reason": "JTFRAME graphics address permutations not expressible in MRA; use ROM Builder"
+    }
+  ],
+  "library_validator": "openfpga-validator@0.7.0 exit 0 on all changed zips",
+  "zips": {
+    "Asuka_and_Asuka/Asuka_Pocket.zip": {
+      "sha256_before": "3b0f9084bae111d8398fac5bb7b8f67c750623646adb5c4c453886e0ae62d888",
+      "sha256_after": "b33be1315d5ebc5934c9feb2558c4f169558cb5102e98e9a8497b949be0f9bb7"
+    },
+    "B_Rap_Boys/BRapBoys_Pocket.zip": {
+      "sha256_before": "ba4f7b415b35e82d8d8920a813360159794a9717148897ce552232a88b782db6",
+      "sha256_after": "3bd534225747f394f8845d0daa0e65829bd3611c3d3f5129afbb939d9becbe81"
+    },
+    "Blood_Warrior/BloodWarrior_Pocket.zip": {
+      "sha256_before": "7d4887295613e580341df3a92daf0bdda7b4312c16e85bedee679a8342ffef2a",
+      "sha256_after": "8ae556748510e143221fd88b90c92315a7af7907e3df952d27674d02c7390e98"
+    },
+    "Bonks_Adventure/BonksAdventure_Pocket.zip": {
+      "sha256_before": "60a79e79f6bfc3de05e686deb1993a97b7e369e3621de91b21966c01a71d3671",
+      "sha256_after": "4d9858a1da328f10a6806096917cad3701978e626ad3ae95f370f4bc2ae1f147"
+    },
+    "Bonze_Adventure/BonzeAdventure_Pocket.zip": {
+      "sha256_before": "b2fdb8035a86c25fcfa7e84fd94a658fac3c4ee767491801ab868f6599f2c4fa",
+      "sha256_after": "ec050d8b105c8ff1cb72d4bcfb83b5269afbcef8cf79dedf0bf0cdf250a19f96"
+    },
+    "Chack_n_Pop/ChacknPop_Pocket.zip": {
+      "sha256_before": "46ac30bbf6d08af6b282186e34837cc68debd38c52983dabf3118ba24d04a9df",
+      "sha256_after": "21b88004bb6d02b6008a03f172d4534423ca9d83cfbbef2ce8e8b50f369d70ab"
+    },
+    "Diamond_Run/Diamond_Run_Pocket.zip": {
+      "sha256_before": "618f9975d2742420d0561e4998d3b096df1e264a6a7854b612c68fdb66061772",
+      "sha256_after": "7d2d8171a179057d2d3bf210ac11665680410490873996b54366877ee70ab049"
+    },
+    "Dooyong_Arcade/Dooyong_Arcade_Pocket.zip": {
+      "sha256_before": "dc70f88de4d685b8c92915a67f233990ec2a6a3f33e273a87c65a5d80549fa3b",
+      "sha256_after": "f900043c81a1d208577411bedeb74832db0564cf536658d20ac8bbea1723bad8"
+    },
+    "Dragon_Gun/Dragon_Gun_Pocket.zip": {
+      "sha256_before": "d7e84cf6df5e1a98149e089032b3e9611868b7f73a0b5e778417cc8427e2b21e",
+      "sha256_after": "c2c260311953fe59568a69739ef37be5a99b5292a128ced63fe970f6f3e69b2e"
+    },
+    "Dyger/Dyger_Pocket.zip": {
+      "sha256_before": "94cbb3e225ed6033ea95024c36dad1ce19de8df1f0395808e94fc1f36771a69d",
+      "sha256_after": "cc8c245494c04d84595554a0d4fbb4256dd11d8bf8f2c4000189cfb1f3f9ffa5"
+    },
+    "Galaxian_Hardware/Galaxian_Hardware_Pocket.zip": {
+      "sha256_before": "cec83322e55d87d0b11dfd3f38cdc5e022d506a29c8f3e6839477700429e4a17",
+      "sha256_after": "6452a3da155f8315da4686ff45085af8d0784b8723ef892a352cdbe6ad2a56fc"
+    },
+    "Gals_Panic_II/GalsPanicII_Pocket.zip": {
+      "sha256_before": "77fbeae5b06584d18ab6cca617ad6b2ea57f1cae5d73349a6839a4ddb8019112",
+      "sha256_after": "04e8e528763cac6b5b83b7ee6569b03554e027684b0fd0eac04e8cbceab93577"
+    },
+    "Gorf/Gorf_Pocket.zip": {
+      "sha256_before": "fbb265983827185adc73886a526da84c00faee7871fa97c890b66c1071a4116a",
+      "sha256_after": "f91d70c1e5f9d2d1f724225b226c3871106fe2462e1afc19169580982a5371ba"
+    },
+    "Great_1000_Miles_Rally_2/Great1000MilesRally2_Pocket.zip": {
+      "sha256_before": "72e8a1acc9453b12324643db37c842d7dd913e5376f3e0e03b286eaf9c278f47",
+      "sha256_after": "c4db8ebae9b56bdeb0374a32c854791ba5febd65e49bdefa479917ec9cf1d46d"
+    },
+    "Irem_M62/IremM62_Pocket.zip": {
+      "sha256_before": "e4a8357ca461948f6cd02341d66f877e350a63b602bcbd09a3bcf0558e228a10",
+      "sha256_after": "66aecc9b8a7a5e678c840254f56673fb57f53842c342f90fc06588dce8c504ea"
+    },
+    "Krull/Krull_Pocket.zip": {
+      "sha256_before": "cc8548611d04e13ba2c90952b3707efa7333bccf0339af083fe3dfa99427da3a",
+      "sha256_after": "df9e3eee5d289c9c3af3cc0f17c711f5663dac1e8ff7a8222d9320b053fc7743"
+    },
+    "Kyugo_Arcade_Collection/Kyugo_Arcade_Collection_Pocket.zip": {
+      "sha256_before": "c52c95ff47c3a2d85574d4a57810d0c3ba64bf47935c97f78bc9fedb17d943e0",
+      "sha256_after": "cf0bf6d48f09ae4b030b5bf58ebbfcbcb6d05790aac8a76ff0002c0bab878f97"
+    },
+    "Meikyu_Jima/MeikyuJima_Pocket.zip": {
+      "sha256_before": "f50e730de33b8201c71cb566b909690b6c0e732069ca68351389731ba210187c",
+      "sha256_after": "ed503da5f26b2fb9de98918f5f9d7aad9acee95dbfbeda474d968b54cc5c6caf"
+    },
+    "Mr_Do/MrDo_Pocket.zip": {
+      "sha256_before": "818d2e8874006db0ab3707492f105237a0a69828dfd22642b186d9246ca4945e",
+      "sha256_after": "d5b9251e6622e964ddaf2fed3af45e7e6b9763bee84742119a981950ca884377"
+    },
+    "Mr_Do_Castle_Family/DoCastleFamily_Pocket.zip": {
+      "sha256_before": "57dbba158144399584bf72e051a7906b431e3fe798b6ce47902c7d14a597ba7a",
+      "sha256_after": "d2cb22bb1a95965e027832049c5b6a66416f830945414497fe8254157cefefda"
+    },
+    "Mug_Smashers/MugSmashers_Pocket.zip": {
+      "sha256_before": "422c1874ccd0f682ec6bb8c31b75ff9b0eb60fbf83e08806dbf9e400bf2c9421",
+      "sha256_after": "165b30aa5aa1188ac7db00d06fa7193acc2e9db3be30ad1f0ba846c0d5a7df9a"
+    },
+    "Mysterious_Stones/MysteriousStones_Pocket.zip": {
+      "sha256_before": "9cbaa690b8a1c71ee843d4189bb0d27955f99c535bae3111de4159541afe7175",
+      "sha256_after": "f139379e24da3ecd3781f2261b0da1f1b0d3fdc14d2e86eb0c2c65f74b45afdd"
+    },
+    "Nintendo_8080/Nintendo8080_Pocket.zip": {
+      "sha256_before": "5b3780146b04aac91b19f5c1242752f8bfbe905a28646c06d09421186917c7ab",
+      "sha256_after": "0518c4a21c06610c89f81b560de32b52353f651823a517903d4a9aa7e6f23913"
+    },
+    "Pack_n_Bang_Bang/PackNBangBang_Pocket.zip": {
+      "sha256_before": "55b093845c7d8b7ed756e06d5476f77ae37a182d91c4501a10fa76347c127a38",
+      "sha256_after": "3d1dee5406ecf6e43481475122df03f7f3198c717d0e250fc0b9c134a4398ec9"
+    },
+    "Sega_System_1_2/SegaSystem12_Pocket.zip": {
+      "sha256_before": "4698f29b43eb567d04a8b07e050a609c9d29edfb6e6016e9683ae8b4b8359678",
+      "sha256_after": "86ca20a8085077c677be2aff0365cfde268547f6b65cce869ca42b8e935d11e1"
+    },
+    "Sega_System_E/Sega_System_E_Pocket.zip": {
+      "sha256_before": "1338143f0f04bc43ffaef034c85695d6bd4cdd9996ec24905ba67587b16bc89a",
+      "sha256_after": "2060dab54f1e42921908c9f7a77282c6ba08e284181cf7941f1268f5554769fa"
+    },
+    "Seicross/Seicross_Pocket.zip": {
+      "sha256_before": "394552bac73c50f4f719b78d31898f2e6c5f35ab0449392e4679d8981c798dc6",
+      "sha256_after": "20c84bc5d0820fb4f78d2f97f2d2da7994a0d7c9e25b618e7ed06bbe56f62588"
+    },
+    "Seta_68K/Seta_68K_Arcade_Collection_Pocket.zip": {
+      "sha256_before": "ff39fd6c4bd391edc95abd3b7fc94d01c9df552ac7c5164b15dfe414d96be426",
+      "sha256_after": "65fac5eaaedc163a845fc754fed7d5a1f7bb15a4b0ba585645bf90c7f3ff9d78"
+    },
+    "Solomons_Key/SolomonsKey_Pocket.zip": {
+      "sha256_before": "671ce7b4eedec1f228fff0986d723e5d04b8ea0ae0ff9c14aa63335c9d512043",
+      "sha256_after": "dd21e641992b27476c518224aeaadb7bd71d6222fcc69a3173d7c2bf2fad9763"
+    },
+    "Sunsoft_Arcade_Collection/SunsoftArcadeCollection_Pocket.zip": {
+      "sha256_before": "6ba55b65300ff91260a5d5a10cf266d54d057071527ef849befc5abe62520916",
+      "sha256_after": "0175f6a5004e64804430e017a8e279cebcd9924cb38315b6c3c60e873b8f341d"
+    },
+    "Taito_F2/Taito_F2_Pocket.zip": {
+      "sha256_before": "e21f12728f6cdfa6229e18ef8ff34492867b3384db0b081183949a046f2c7269",
+      "sha256_after": "ff4f0eca4ea7935849e166f28d688eb2944debd9dd1541f89a059289433f4178"
+    },
+    "Taito_L_System/Taito_L_System_Pocket.zip": {
+      "sha256_before": "a0ba6dd321a20bbc7b98c03adfe8861b1d83b5db66adff09eee52ea46e8bb116",
+      "sha256_after": "49fe009458208cc7a50adba0ca48c2e072563de7509526a904a986a778a8ddb0"
+    },
+    "The_Berlin_Wall/BerlinWall_Pocket.zip": {
+      "sha256_before": "b04d3b61bb3f89d760bb3e73fd25164f9ef125f88448300a0a5caa8d099df31a",
+      "sha256_after": "d3afed38279708cd9edd50486dde9f4fa13b97de3c342810be25e39ded2e0424"
+    },
+    "Toki/Toki_Pocket.zip": {
+      "sha256_before": "af727121fa44a528e48215a1e2f73789bad57ba72312988db4c03401cb4499a7",
+      "sha256_after": "d0766a3736a750edd8605ec95600354dcb7e07f828da4be49c951ed8ed4e3ffd"
+    },
+    "Turtle_Ship/TurtleShip_Pocket.zip": {
+      "sha256_before": "783a3e4257dfd347c1558b878b70f666dee17470164c3415fe767b3b22690e98",
+      "sha256_after": "29bcb71c97c4546d5e1f3dc7f5b9122a21c4750e9a3aeccdc58e76d402543d59"
+    },
+    "UPL_Arcade_Collection/UPL_Arcade_Collection_Pocket.zip": {
+      "sha256_before": "49253d288fbdbbe8a5e94f343340abdee91c86c39cddc497337498c533b7f712",
+      "sha256_after": "e1b6d20fd6fc4f5a3d962bbefaca8126d1aecf91a9e2fe1599b169bd8135973d"
+    },
+    "Wizard_of_Wor/WizardOfWor_Pocket.zip": {
+      "sha256_before": "d4c252256bbc97f03f6d0a717268febc6756dda83d7f7f8946da142301b7a5f5",
+      "sha256_after": "f8df7f3b05d8643de4f3d01e4721935ba8571afa4bd952bbdd06a190550ed4df"
+    },
+    "Zero_Team_USA/ZeroTeamUSA_Pocket.zip": {
+      "sha256_before": "0ac1beee15accc6e9a5c0729c1ab2ecdb5216be4af10da61e83eacdb82a2ed31",
+      "sha256_after": "3ef12303c8a93c56be17ebe30bab39178425bb6a3bfeb282ed8851b02139ce37"
+    }
+  }
+}

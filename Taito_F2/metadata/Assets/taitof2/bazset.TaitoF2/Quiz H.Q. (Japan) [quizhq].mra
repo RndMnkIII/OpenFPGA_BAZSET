@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Quiz H.Q. (Japan)</name>
+  <setname>quizhq</setname>
+  <rom index="0" zip="quizhq.zip" type="merged" md5="dbf66a43166119e37c57912e18355f87">
+    <part>07 00</part>
+    <part>00 0c 00 00</part>
+    <interleave output="16">
+      <part crc="c798fc20" name="c53-05.bin" map="10" />
+      <part crc="bf44c93e" name="c53-01.bin" map="01" />
+    </interleave>
+    <part repeat="0x40000">00</part>
+    <interleave output="16">
+      <part crc="12e14aca" name="c53-52.bin" map="10" />
+      <part crc="b3ef66f3" name="c53-51.bin" map="01" />
+    </interleave>
+    <part>02 08 00 00</part>
+    <interleave output="16">
+      <part crc="47596e70" name="c53-03.bin" map="01" />
+      <part crc="4f9fa82f" name="c53-07.bin" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part crc="d704c6f4" name="c53-02.bin" map="01" />
+      <part crc="f77f63fc" name="c53-06.bin" map="10" />
+    </interleave>
+    <part>03 01 00 00</part>
+    <part crc="25187e81" name="c53-08.bin" />
+    <part>04 02 00 00</part>
+    <part crc="99890ad4" name="c53-04.bin" />
+  </rom>
+</misterromdescription>

@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Quiz Torimonochou (Japan)</name>
+  <setname>qtorimon</setname>
+  <rom index="0" zip="qtorimon.zip" type="merged" md5="8916cd50744ee24cd7701bf2da35d96f">
+    <part>05 00</part>
+    <part>00 08 00 00</part>
+    <interleave output="16">
+      <part crc="0fbf5223" name="c41-04.bin" map="10" />
+      <part crc="174bd5db" name="c41-05.bin" map="01" />
+    </interleave>
+    <interleave output="16">
+      <part crc="12e14aca" name="mask-51.bin" map="10" />
+      <part crc="b3ef66f3" name="mask-52.bin" map="01" />
+    </interleave>
+    <part>02 04 00 00</part>
+    <interleave output="16">
+      <part crc="05dcd36d" name="c41-02.bin" map="01" />
+      <part crc="39ff043c" name="c41-01.bin" map="10" />
+    </interleave>
+    <part>03 01 00 00</part>
+    <part crc="753a98d8" name="c41-06.bin" />
+    <part>04 02 00 00</part>
+    <part crc="b2c18e89" name="c41-03.bin" />
+  </rom>
+</misterromdescription>

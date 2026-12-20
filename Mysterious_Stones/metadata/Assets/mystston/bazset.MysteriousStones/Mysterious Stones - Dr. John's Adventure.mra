@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket recipe generated from the released ROM Builder manifest. No copyrighted ROM data. -->
+  <name>Mysterious Stones - Dr. John's Adventure</name>
+  <setname>mystston</setname>
+  <rom index="0" zip="mystston.zip" md5="none">
+    <part>00 FB 1F 00</part>
+    <part repeat="16384">00</part>
+    <part name="rom6.bin" crc="7bd9c6cd" />
+    <part name="rom5.bin" crc="a83f04a6" />
+    <part name="rom4.bin" crc="46c73714" />
+    <part name="rom3.bin" crc="34f8b8a3" />
+    <part name="rom2.bin" crc="bfd22cfc" />
+    <part name="rom1.bin" crc="fb163e38" />
+    <part name="ms6" crc="85c83806" />
+    <part name="ms9" crc="b146c6ab" />
+    <part name="ms7" crc="d025f84d" />
+    <part name="ms10" crc="d85015b5" />
+    <part name="ms8" crc="53765d89" />
+    <part name="ms11" crc="919ee527" />
+    <part repeat="16384">00</part>
+    <part name="ms12" crc="72d8331d" />
+    <part name="ms13" crc="845a1f9b" />
+    <part name="ms14" crc="822874b0" />
+    <part name="ms15" crc="4594e53c" />
+    <part name="ms16" crc="2f470b0f" />
+    <part name="ms17" crc="38966d1b" />
+    <part repeat="16384">00</part>
+    <part name="ic61" crc="e802d6cf" />
+    <part>E7 1F E9 75</part>
+  </rom>
+</misterromdescription>

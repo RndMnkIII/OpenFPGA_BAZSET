@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Sadari (Japan, NTC license)</name>
+  <setname>sadari</setname>
+  <manufacturer>Dooyong, 1990-1996</manufacturer>
+  <mameversion>0289</mameversion>
+  <rom index="0" zip="sadari.zip">
+    <part>05 FF FD 00</part>
+    <part name="1.3d" crc="bd953217" offset="0x0" length="0x20000" />
+    <part repeat="0x20000">00</part>
+    <part name="3.6r" crc="4786fca6" offset="0x0" length="0x10000" />
+    <part name="2.4c" crc="b2a3f1c6" offset="0x0" length="0x20000" />
+    <part repeat="0x10000">00</part>
+    <part name="8.10r" crc="9c29a093" offset="0x0" length="0x20000" />
+    <part repeat="0x2A0000">00</part>
+    <interleave output="16">
+      <part name="10.10l" crc="70269ab1" offset="0x0" length="0x20000" map="01" />
+      <part name="5.8l" crc="ceceb4c3" offset="0x0" length="0x20000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="9.10n" crc="21bd1bda" offset="0x0" length="0x20000" map="01" />
+      <part name="4.8n" crc="cd318ae5" offset="0x0" length="0x20000" map="10" />
+    </interleave>
+    <part repeat="0x180000">00</part>
+    <interleave output="16">
+      <part name="11.10j" crc="62a1d580" offset="0x0" length="0x20000" map="01" />
+      <part name="6.8j" crc="c4b13ed7" offset="0x0" length="0x20000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="12.10g" crc="547b7645" offset="0x0" length="0x20000" map="01" />
+      <part name="7.8g" crc="14f20fa3" offset="0x0" length="0x20000" map="10" />
+    </interleave>
+    <part repeat="0x180000">00</part>
+  </rom>
+</misterromdescription>

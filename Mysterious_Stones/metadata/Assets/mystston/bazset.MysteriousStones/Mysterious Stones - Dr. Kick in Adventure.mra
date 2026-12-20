@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket recipe generated from the released ROM Builder manifest. No copyrighted ROM data. -->
+  <name>Mysterious Stones - Dr. Kick in Adventure</name>
+  <setname>myststono</setname>
+  <rom index="0" zip="myststono.zip|mystston.zip" md5="none">
+    <part>01 FB 1F 00</part>
+    <part repeat="16384">00</part>
+    <part name="bb00.ic102" crc="6dacc05f" />
+    <part name="bw01.ic90" crc="a3546df7" />
+    <part name="bw02.ic76" crc="43bc6182" />
+    <part name="bw03.ic75" crc="9322222b" />
+    <part name="bw04.ic62" crc="47cefe9b" />
+    <part name="bw05.ic61" crc="b37ae12b" />
+    <part name="bw06.ic105" crc="85c83806" />
+    <part name="bw09.ic93" crc="b146c6ab" />
+    <part name="bw07.ic107" crc="d025f84d" />
+    <part name="bw10.ic95" crc="d85015b5" />
+    <part name="bw08.ic109" crc="53765d89" />
+    <part name="bw11.ic97" crc="919ee527" />
+    <part repeat="16384">00</part>
+    <part name="bw12.ic15" crc="72d8331d" />
+    <part name="bw13.ic20" crc="845a1f9b" />
+    <part name="bw14.ic24" crc="822874b0" />
+    <part name="bw15.ic29" crc="4594e53c" />
+    <part name="bw16.ic34" crc="2f470b0f" />
+    <part name="bw17.ic38" crc="38966d1b" />
+    <part repeat="16384">00</part>
+    <part name="hlo.ic61" crc="e802d6cf" />
+    <part>98 C3 3C 08</part>
+  </rom>
+</misterromdescription>

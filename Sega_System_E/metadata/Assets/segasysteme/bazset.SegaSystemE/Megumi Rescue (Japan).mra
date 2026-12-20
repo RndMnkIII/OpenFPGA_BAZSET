@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Megumi Rescue (Japan)</name>
+  <setname>megrescu</setname>
+  <rom index="0" zip="megrescu.zip" type="merged" md5="31084284291fe1328d7963a3eda660fa">
+    <part crc="278CABA8" name="v10_30ic.5" />
+    <part crc="BDA242D1" name="v10_30ic.4" />
+    <part crc="56E36F85" name="v10_30ic.3" />
+    <part crc="5B74C767" name="v10_30ic.2" />
+    <part crc="278CABA8" name="v10_30ic.5" />
+    <part crc="BDA242D1" name="v10_30ic.4" />
+    <part crc="56E36F85" name="v10_30ic.3" />
+    <part crc="5B74C767" name="v10_30ic.2" />
+    <part crc="490d0059" name="v10_30ic.7" />
+    <part repeat="8192">00</part>
+    <part>04 ff ff ff</part>
+  </rom>
+</misterromdescription>
