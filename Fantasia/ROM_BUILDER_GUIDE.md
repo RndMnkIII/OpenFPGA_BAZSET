@@ -13,7 +13,7 @@ No network, ROM download or bundled game data is used. The builder contains only
 
 ## Offline MRA conversion (advanced)
 
-The package includes per-set offline MRA recipes in mra/ and beside the single-slot asset directory. mra-tools-c emits the raw index-0 payload; it does not create the Pocket EXP2 container by itself. Use mra/exp2_wrap.py to read the MRA board selector, add the 16-byte EXP2 header and verify the complete 11,534,352-byte output against the locked SHA-256. Native GUI builder and independent MRA+EXP2 real-MAME-archive parity are 33/34. A temporary reference-derived fixture verifies the missw02 recipe/adapter output hash, but it is not real-ROM parity under Golden Rule 67. The exact MAME source ZIP is unavailable locally; real-ROM parity remains pending. The fixture is not distributed. See mra/README.md for exact commands and archive dependencies.
+The package includes per-set offline MRA recipes in mra/ and beside the single-slot asset directory. mra-tools-c emits the raw index-0 payload; it does not create the Pocket EXP2 container by itself. Use mra/exp2_wrap.py to read the MRA board selector, add the 16-byte EXP2 header and verify the complete 11,534,352-byte output against the locked SHA-256. Native GUI builder and independent MRA+EXP2 real-MAME-archive parity are 34/34. The exact local missw02.zip contains the required u81/u80 CRCs and both conversion paths match the P037 reference byte-for-byte. The archive and generated payload remain local and are not distributed. See mra/REAL_ARCHIVE_PARITY_RECEIPT.json. See mra/README.md for exact commands and archive dependencies.
 
 
 ## Builder source

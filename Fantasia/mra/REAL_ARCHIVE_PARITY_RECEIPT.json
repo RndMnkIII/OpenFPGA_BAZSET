@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "date_utc": "2026-12-20T13:34:59.362861+00:00",
+  "core": "bazset.EXPRO02",
+  "pocket_build": "P037",
+  "setname": "missw02",
+  "source_archive": {
+    "filename": "missw02.zip",
+    "bytes": 4073519,
+    "sha256": "00cd31f86ab454c4fb1c58416c9cf9057f4ab8eb1ef56edd93558d27eb750557",
+    "included_in_release": false,
+    "required_chips": {
+      "u81": {
+        "crc32": "86ca4d5f",
+        "bytes": 524288
+      },
+      "u80": {
+        "crc32": "96d40592",
+        "bytes": 524288
+      }
+    }
+  },
+  "converter": {
+    "name": "mra-tools-c",
+    "commit": "5008f2187eca05f49581574a72004965da3c7e9a",
+    "binary_sha256": "bae6d64ee3d2a37922514647af584732a7037823a0f762a754d99c5d6bb2097d",
+    "command": "mra.exe -z <local MAME ROM folder> -O <local output folder> -o missw02.rom mra/missw02.mra",
+    "exit_code": 0,
+    "raw_bytes": 11534336,
+    "raw_sha256": "d03f028e7e5b696ad1e076e1727e0ad162b945bf68f18c647e7fd67b20b19234",
+    "notes": "Non-fatal warnings named two absent fallback archive names; exact u81/u80 chips and all remaining required parts resolved from available local archives. Complete expected payload emitted."
+  },
+  "exp2_adapter": {
+    "file": "exp2_wrap.py",
+    "sha256": "cc9d7780b868d53b953205ffaf108b6d063de4c581d74950d021ffa444a47fd7",
+    "exit_code": 0,
+    "output_bytes": 11534352,
+    "output_sha256": "22526d767791b5cb9df7e580e413f8f3f2a1b9b432c5a001bda9cb74c222e2e3"
+  },
+  "native_builder": {
+    "file": "BAZSET_EXPRO02_ROM_Builder.exe",
+    "sha256": "853aa50217ac860b9a21030407fa7bceee457a8853f50f3e7ee25a28fcc2cf80",
+    "manifest_variant_index": 22,
+    "command": "BAZSET_EXPRO02_ROM_Builder.exe --verify-folder <local MAME ROM folder> <local report path> 22",
+    "exit_code": 0,
+    "report": [
+      "22526d767791b5cb9df7e580e413f8f3f2a1b9b432c5a001bda9cb74c222e2e3",
+      "11534352",
+      "/Assets/expro02/common/Miss World 2002.bin"
+    ],
+    "package_executable_byte_identical": true
+  },
+  "p037_reference": {
+    "bytes": 11534352,
+    "sha256": "22526d767791b5cb9df7e580e413f8f3f2a1b9b432c5a001bda9cb74c222e2e3"
+  },
+  "result": {
+    "native_builder_parity": "PASS",
+    "independent_mra_exp2_real_archive_parity": "PASS",
+    "mra_exp2_matches_p037_reference_byte_for_byte": true,
+    "golden_rule_67_real_rom_parity": "PASS"
+  }
+}

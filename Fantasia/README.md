@@ -6,7 +6,7 @@ This package is prepared around the owner-selected P037 Pocket bitstream. It inc
 
 ## Supported collection
 
-The builder manifest contains 34 EXPRO-02 game/revision definitions. Native Windows builder parity passes for 33 of 34 variants against the owner-local P037 assets. The MRA recipe plus EXP2 wrapper now reproduces all 34 expected output hashes: 33 from local MAME archives and missw02 from a temporary reference-derived u81/u80 fixture. The actual missw02 MAME source ZIP remains unavailable locally, so native GUI source-archive parity for that one set is still pending.
+The builder manifest contains 34 EXPRO-02 game/revision definitions. Native Windows builder parity passes for all 34 variants against owner-local P037 assets and local MAME archives. The independent MRA recipe plus EXP2 wrapper also passes 34/34 real-MAME-archive parity; missw02 uses the exact u81/u80 chips from the owner's local missw02.zip. The source archive and generated payloads remain local and are not distributed.
 
 ## ROM policy
 
@@ -14,7 +14,7 @@ No game ROMs, MAME ZIPs, extracted chip files or generated EXP2 .bin assets are 
 
 ## MRA compatibility
 
-The package includes 34 offline MRA recipes plus the audited EXP2 wrapper. Independent mra-tools-c + wrapper real-MAME-archive parity is 33/34. A temporary reference-derived fixture proves the missw02 recipe/adapter output hash, but it does not replace real-ROM parity; the original MAME source ZIP is unavailable locally and real-ROM parity remains pending. The fixture is not distributed. The MRA alone is not a Pocket install file; run the wrapper to create the exact EXP2 asset. See mra/README.md.
+The package includes 34 offline MRA recipes plus the audited EXP2 wrapper. Independent mra-tools-c + wrapper real-MAME-archive parity is 34/34, including missw02 from the exact local MAME archive. All outputs match the P037 reference hashes. No ROM archive or generated payload is distributed. The MRA alone is not a Pocket install file; run the wrapper to create the exact EXP2 asset. See mra/README.md and mra/REAL_ARCHIVE_PARITY_RECEIPT.json.
 
 ## Installation
 

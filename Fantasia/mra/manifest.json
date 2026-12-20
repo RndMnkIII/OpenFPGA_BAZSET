@@ -364,8 +364,10 @@
       "output": "Miss World 2002.bin",
       "size": 11534352,
       "sha256": "22526d767791b5cb9df7e580e413f8f3f2a1b9b432c5a001bda9cb74c222e2e3",
-      "converter_status": "PASS_REFERENCE_FIXTURE_REAL_ROM_PENDING",
-      "reason": "Reference-derived fixture proves exact MRA recipe/EXP2 output hash, but does not satisfy real-ROM parity. The original MAME source ZIP containing exact u81/u80 CRCs is unavailable locally; real-ROM parity remains pending."
+      "converter_status": "PASS",
+      "reason": "",
+      "source_archive": "missw02.zip",
+      "source_archive_sha256": "00cd31f86ab454c4fb1c58416c9cf9057f4ab8eb1ef56edd93558d27eb750557"
     },
     {
       "setname": "newfanta",

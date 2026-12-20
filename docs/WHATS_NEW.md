@@ -4,9 +4,9 @@
 
 - Added the owner-selected P037 PSRAM row-map candidate, a ROM-free Pocket ZIP, and a dedicated website page.
 - Added a native Windows EXP2 ROM Builder, source, license notices, and per-set MRA/EXP2 documentation.
-- 33/34 native builder variants pass byte-for-byte checks; Miss World 2002 remains pending the exact missw02.zip input.
+- Follow-up qualification: found the exact local missw02.zip; native Windows builder and independent MRA+EXP2 now pass 34/34 real-archive parity, including u81/u80 CRCs 86ca4d5f and 96d40592. Outputs match P037 byte-for-byte.
 - No game ROMs or MAME archives are distributed. Direct MRA conversion is explicitly documented as unsupported for this custom EXP2 container.
-- Candidate only; openFPGA Library review issue #2429 is open; acceptance and final builder qualification are pending.
+- Candidate only; builder/MRA parity is complete, but P037 physical Pocket boot regression and Rule 65 Manager catalogue/install parity remain pending. Library issue #2429 remains a review request, not acceptance.
 
 
 - Fixed header overlap, sidebar navigation and artwork tile resizing; added icon buttons with Settings at the bottom.

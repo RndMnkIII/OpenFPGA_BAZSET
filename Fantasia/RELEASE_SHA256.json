@@ -7,18 +7,16 @@
   "status": "candidate",
   "zip": {
     "file": "EXPRO02_Pocket_1.0.0_P037_CANDIDATE.zip",
-    "bytes": 1010868,
-    "sha256": "9e6c9630e2950dbee6c2ab80a7624d78efe2cc39937da276520ff3dd2ef72b19"
+    "bytes": 1011835,
+    "sha256": "22ea45623963ed0cb5c8de2529fcebf4af0764eda354dc510d7a95b82bf2fe7e"
   },
   "rom_builder": {
     "file": "BAZSET_EXPRO02_ROM_Builder.exe",
     "bytes": 144896,
     "sha256": "853aa50217ac860b9a21030407fa7bceee457a8853f50f3e7ee25a28fcc2cf80",
     "native_gui": true,
-    "verified_variants": 33,
-    "total_variants": 34,
-    "pending_set": "missw02",
-    "pending_reason": "Native Windows builder parity is 33/34 real local archive sets; missw02 real-ROM parity remains pending because the original MAME source ZIP is unavailable locally."
+    "verified_variants": 34,
+    "total_variants": 34
   },
   "bitstream": {
     "file": "Cores/bazset.EXPRO02/bitstream.rbf_r",
@@ -54,10 +52,8 @@
     "converter_sha256": "bae6d64ee3d2a37922514647af584732a7037823a0f762a754d99c5d6bb2097d",
     "exp2_wrapper": "mra/exp2_wrap.py",
     "exp2_wrapper_sha256": "cc9d7780b868d53b953205ffaf108b6d063de4c581d74950d021ffa444a47fd7",
-    "independent_mra_plus_exp2_parity": 33,
+    "independent_mra_plus_exp2_parity": 34,
     "total_variants": 34,
-    "pending_set": "missw02",
-    "pending_reason": "Real-ROM parity remains pending for missw02 because the original MAME source ZIP is unavailable locally. A temporary reference-derived fixture proves recipe/adapter output construction only and does not satisfy Golden Rule 67; the fixture was removed and is not distributed.",
     "synthetic_wrapper_tests": "5/5 PASS",
     "upstream_binary_rom_fixtures": "12/12 byte-identical; ARC metadata and filename-list fixtures differ on Windows",
     "missw02_fallback_archives": [
@@ -67,17 +63,18 @@
       "wownfant.zip",
       "wownfanta.zip"
     ],
-    "missw02_partial_raw_bytes": 10485760,
-    "missw02_partial_raw_sha256": "cb21a2073683361e85828dc24d482112fbbf2848dfa702d0dd8349f1950c7b8a",
-    "direct_mame_archive_parity": 33,
-    "reference_fixture_parity": 1,
-    "missw02_source_archive_available": false,
+    "direct_mame_archive_parity": 34,
+    "missw02_source_archive_available": true,
     "mra_direct_converter": "MRA recipe requires the EXP2 wrapper; MRA alone is not a Pocket install asset.",
     "direct_mra_installable_files": 0,
     "output_hash_verified_total": 34,
-    "real_rom_parity_pending_sets": [
-      "missw02"
-    ]
+    "real_rom_parity_pending_sets": [],
+    "missw02_source_archive_sha256": "00cd31f86ab454c4fb1c58416c9cf9057f4ab8eb1ef56edd93558d27eb750557",
+    "missw02_required_chip_crc32": {
+      "u81": "86ca4d5f",
+      "u80": "96d40592"
+    },
+    "historical_reference_fixture_check_retained": true
   },
   "source": {
     "path": "source/",
@@ -86,15 +83,15 @@
   },
   "owner_statement": "Owner confirmed on 2026-12-20 that P037 is perfect and that they have the rights to upload and distribute this build.",
   "quartus_rebuild_performed": false,
-  "library_submission": "Issue #2429 open; corrected repository/path fields; review and auto-index pending",
+  "library_submission": "Issue #2429 open as review candidate; no intake retriggered; acceptance pending mandatory hardware and Manager gates",
   "website_url": "https://bazset.github.io/OpenFPGA_BAZSET/fantasia/",
   "github_page": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Fantasia/README.md",
   "library_issue_url": "https://github.com/openfpga-library/analogue-pocket/issues/2429",
-  "package_status": "V1 candidate; structure-only gate passed; not delivery-approved",
+  "package_status": "V1 review candidate; Rule 67 real-ROM parity passed; Rule 63 physical Pocket boot and Rule 65 Manager catalogue/install gates remain pending",
   "delivery_gate": {
     "package_structure": "PASS",
     "hardware_boot_regression": "PENDING",
-    "full_missw02_real_rom_parity": "PENDING",
+    "full_missw02_real_rom_parity": "PASS",
     "library_acceptance": "PENDING"
   },
   "rom_builder_source": {
@@ -106,9 +103,9 @@
     "build_script_sha256": "bd6ecae7480dcae22cc1b8a5c218c4f15d5601d71411c5640f36145268ac9346",
     "license_sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809",
     "rebuild_tested": false,
-    "rebuild_test_note": "The workstation did not have the .NET Framework C# Developer Pack/compiler installed. The shipped standalone EXE was smoke-tested and its native output parity was verified for 33/34 variants."
+    "rebuild_test_note": "The workstation did not have the .NET Framework C# Developer Pack/compiler installed. The shipped standalone EXE was smoke-tested and native output parity was verified for 34/34 variants."
   },
-  "full_missw02_real_rom_parity": "PENDING ? reference-fixture output match does not substitute for real-MAME archive parity",
-  "rule63_hardware_boot_gate": "PENDING ? no P037-specific physical Pocket boot regression receipt",
-  "rule65_manager_catalogue_and_install_gate": "PENDING ? candidate not yet release-qualified; public and owner-only catalogue/install parity not performed"
+  "full_missw02_real_rom_parity": "PASS \u00e2\u20ac\u201d exact local missw02.zip chip CRCs verified; native builder and MRA+EXP2 outputs match P037 reference byte-for-byte",
+  "rule63_hardware_boot_gate": "PENDING \u00e2\u20ac\u201d no P037-specific physical Pocket boot regression receipt",
+  "rule65_manager_catalogue_and_install_gate": "PENDING \u00e2\u20ac\u201d no Pocket SD mounted and no local Manager catalogue/install qualification performed"
 }

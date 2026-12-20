@@ -3,7 +3,7 @@
   "core": "bazset.EXPRO02",
   "core_version": "1.0.0",
   "pocket_build": "P037",
-  "tested_against": "Owner-local P037 reference archive; no payload copied to release",
+  "tested_against": "Owner-local P037 reference archive and exact local MAME archive inputs; no payload copied to release",
   "converter": {
     "name": "mra-tools-c",
     "commit": "5008f2187eca05f49581574a72004965da3c7e9a",
@@ -17,19 +17,15 @@
     "contract": "16-byte EXP2 header + 0xB00000 raw index-0 payload"
   },
   "summary": {
-    "native_builder_pass": 33,
-    "independent_mra_adapter_pass": 33,
+    "native_builder_pass": 34,
+    "independent_mra_adapter_pass": 34,
     "total": 34,
-    "pending_sets": [
-      "missw02"
-    ],
+    "pending_sets": [],
     "synthetic_exp2_wrapper_cases_passed": 5,
     "mra_tools_c_binary_fixture_outputs_passed": 12,
-    "independent_mra_adapter_local_archive_pass": 33,
+    "independent_mra_adapter_local_archive_pass": 34,
     "independent_mra_adapter_reference_fixture_pass": 1,
-    "source_archive_pending_sets": [
-      "missw02"
-    ],
+    "source_archive_pending_sets": [],
     "mra_plus_exp2_output_hash_verified_total": 34
   },
   "variants": [
@@ -516,12 +512,12 @@
       "output": "Assets/expro02/common/Miss World 2002.bin",
       "output_bytes": 11534352,
       "expected_sha256": "22526d767791b5cb9df7e580e413f8f3f2a1b9b432c5a001bda9cb74c222e2e3",
-      "independent_converter_raw_bytes": 10485760,
-      "independent_converter_raw_sha256": "cb21a2073683361e85828dc24d482112fbbf2848dfa702d0dd8349f1950c7b8a",
-      "native_windows_builder": "PENDING_SOURCE_ARCHIVE",
-      "mra_plus_exp2_adapter": "PASS_REFERENCE_FIXTURE_REAL_ROM_PENDING",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "d03f028e7e5b696ad1e076e1727e0ad162b945bf68f18c647e7fd67b20b19234",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
       "byte_identical_to_owner_local_p037_asset": true,
-      "pending_reason": "Reference-derived fixture proves the MRA recipe/EXP2 adapter output is byte-identical to P037, but this is not real-ROM parity under Golden Rule 67. The original missw02 MAME source ZIP is unavailable locally; real-ROM parity and native GUI source-archive parity remain pending.",
+      "pending_reason": null,
       "source_archive_availability": "PENDING ? exact MAME ZIP not present in local archive set",
       "reference_fixture_raw_bytes": 11534336,
       "reference_fixture_raw_sha256": "d03f028e7e5b696ad1e076e1727e0ad162b945bf68f18c647e7fd67b20b19234",
@@ -544,7 +540,15 @@
       ],
       "reference_fixture_method": "A temporary ZIP containing only u81/u80 extracted from the owner-local P037 reference asset was used with the MRA recipe and the other local fallback archives. mra-tools-c produced the complete 0xB00000 payload; exp2_wrap.py produced a 0xB00010 asset byte-identical to the P037 reference.",
       "reference_fixture_archive_included": false,
-      "reference_fixture_removed_after_test": true
+      "reference_fixture_removed_after_test": true,
+      "source_archive": "missw02.zip",
+      "source_archive_sha256": "00cd31f86ab454c4fb1c58416c9cf9057f4ab8eb1ef56edd93558d27eb750557",
+      "source_archive_bytes": 4073519,
+      "source_archive_chip_crc32": {
+        "u81": "86ca4d5f",
+        "u80": "96d40592"
+      },
+      "native_builder_output_sha256": "22526d767791b5cb9df7e580e413f8f3f2a1b9b432c5a001bda9cb74c222e2e3"
     },
     {
       "setname": "newfanta",
@@ -874,5 +878,6 @@
     "temporary_fixture_zip_included": false,
     "temporary_fixture_zip_removed": true,
     "qualification_note": "This fixture is evidence of recipe ordering and EXP2 adapter correctness only. It does not satisfy the real-ROM archive comparison in Golden Rule 67."
-  }
+  },
+  "real_archive_parity_receipt": "mra/REAL_ARCHIVE_PARITY_RECEIPT.json"
 }

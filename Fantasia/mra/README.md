@@ -4,10 +4,10 @@
 
 ## Qualification
 
-- Native Windows ROM Builder parity: **33/34** variants.
-- Independent mra-tools-c + EXP2 adapter real-MAME-archive parity: **33/34** variants. Total output hashes verified: **34/34**, including one reference-derived fixture for missw02 (not real-ROM parity).
+- Native Windows ROM Builder parity: **34/34** variants.
+- Independent mra-tools-c + EXP2 adapter real-MAME-archive parity: **34/34** variants. All output hashes match the P037 reference assets.
 - All passing results compare byte-for-byte with the owner-local P037 asset and the manifest SHA-256. No game payloads are included in this package.
-- The local MAME archive set still lacks the exact missw02 u81/u80 chips, so an ordinary MAME-archive build remains pending. However, the MRA recipe and EXP2 adapter are now verified byte-identically using a temporary reference-derived chip fixture; see the qualification section below. The fixture was removed and is not distributed.
+- The local missw02.zip archive contains the exact u81/u80 chips (CRCs 86ca4d5f and 96d40592). The native builder and independent MRA+EXP2 conversion both reproduce the P037 reference asset byte-for-byte. See REAL_ARCHIVE_PARITY_RECEIPT.json; archive and generated payload remain local and are not distributed.
 
 ## Pinned independent converter
 
@@ -68,7 +68,7 @@ Use the exact output filename below, not the illustrative line above. The defaul
 | [missw96b.mra](missw96b.mra) | missw96b.zip, missw96.zip | Assets/expro02/common/Miss World '96 (Nude) (C-3000A PCB, set 3).bin | 11,534,352 | 351958a9fa5eeac948226d57adb3afbb13f26100a0fc98beb566ea35ca067e95 | PASS ? byte-identical |
 | [missw96c.mra](missw96c.mra) | missw96c.zip, missw96.zip | Assets/expro02/common/Miss World '96 (Nude) (C-3000B PCB).bin | 11,534,352 | 6b88abe471d9edc885aa707c27768ca9f5332c5aacaf10e9856097dc18ac944f | PASS ? byte-identical |
 | [missw02d.mra](missw02d.mra) | missw02d.zip, missw02.zip, fantsia2.zip | Assets/expro02/common/Miss World 2002 (Daigom license).bin | 11,534,352 | 937da21988879867aa1ab97ef8886d93a10fa31e6cbd1c90a5d6c32407c3c71b | PASS ? byte-identical |
-| [missw02.mra](missw02.mra) | missw02.zip, fantsia2.zip, missw02d.zip, wownfant.zip, wownfanta.zip | Assets/expro02/common/Miss World 2002.bin | 11,534,352 | 22526d767791b5cb9df7e580e413f8f3f2a1b9b432c5a001bda9cb74c222e2e3 | Reference fixture PASS; real-ROM parity pending |
+| [missw02.mra](missw02.mra) | missw02.zip, fantsia2.zip, missw02d.zip, wownfant.zip, wownfanta.zip | Assets/expro02/common/Miss World 2002.bin | 11,534,352 | 22526d767791b5cb9df7e580e413f8f3f2a1b9b432c5a001bda9cb74c222e2e3 | PASS â€” real-MAME archive parity |
 | [newfanta.mra](newfanta.mra) | newfanta.zip, newfant.zip, fantsy95.zip | Assets/expro02/common/New Fantasia (1994 copyright).bin | 11,534,352 | cd2593a4e6ff05924e82001f0b106410939d7fe6f4bd31140b416c8fbc5feca4 | PASS ? byte-identical |
 | [newfant.mra](newfant.mra) | newfant.zip | Assets/expro02/common/New Fantasia (1995 copyright).bin | 11,534,352 | 6951b9db32e6bf113c7c5bcaf0b94726aaa17824e9c35e0ae02c16adf790c87b | PASS ? byte-identical |
 | [pgalvip.mra](pgalvip.mra) | pgalvip.zip, galhustl.zip | Assets/expro02/common/Pocket Gals V.I.P (set 1).bin | 11,534,352 | 9197f466cf082d1f14787da4db2ed260834b81e095195d49207e5a8fd3738afb | PASS ? byte-identical |
@@ -88,15 +88,15 @@ Use the exact output filename below, not the illustrative line above. The defaul
 
 ## Evidence
 
-QUALIFICATION.json records each source-MRA hash, packaged MRA hash, exact archive dependencies, output hash/size, native-builder result, independent converter result, and pinned converter/adapter hashes. The MRA recipes and adapter are ROM-free. Independent converter tests were run only on the owner's local machine against locally held archives; no game data was uploaded.
+QUALIFICATION.json records each source-MRA hash, packaged MRA hash, exact archive dependencies, output hash/size, native-builder result, independent converter result, and pinned converter/adapter hashes. REAL_ARCHIVE_PARITY_RECEIPT.json records the final missw02 archive CRCs, builder run and byte-identical MRA+EXP2 output. The MRA recipes and adapter are ROM-free. Independent converter tests were run only on the owner's local machine against locally held archives; no game data was uploaded.
 
 See the top-level README, ROM_BUILDER_GUIDE.md, and RELEASE_PROVENANCE.md.
 
 
-## Miss World 2002 reference-fixture qualification
+## Miss World 2002 real-archive qualification
 
-The available local MAME archives do not contain the exact u81/u80 chips required by missw02. The recipe's five archive alternatives contain other required parts, but their u81/u80 revisions have different CRCs. The actual local MAME conversion therefore remains 1 MiB short and the wrapper rejects that partial input.
+The owner-local missw02.zip archive contains the exact required 512 KiB chips: u81 CRC32 86ca4d5f and u80 CRC32 96d40592. The pinned mra-tools-c converter generated the complete 0xB00000-byte raw payload. The EXP2 wrapper generated the 0xB00010-byte Pocket asset with SHA-256 22526d767791b5cb9df7e580e413f8f3f2a1b9b432c5a001bda9cb74c222e2e3, byte-identical to the owner-local P037 reference.
 
-To separate recipe/adapter correctness from local archive availability, a temporary test ZIP was created from the u81 and u80 chip lanes extracted from the existing owner-local P037 reference asset. The extracted chips matched the recipe CRCs (u81 86ca4d5f; u80 96d40592). The pinned mra-tools-c converter then produced the full 0xB00000 raw payload, and exp2_wrap.py produced a 0xB00010 EXP2 asset byte-identical to the P037 reference SHA-256 22526d767791b5cb9df7e580e413f8f3f2a1b9b432c5a001bda9cb74c222e2e3.
+The shipped standalone Windows builder was also run against the same local archive folder (variant index 22); it passed and reported the same output hash, exact size and SD path. The executable in the candidate ZIP is byte-identical to the tested payload executable. The MRA converter logged non-fatal warnings for two absent fallback archive names, but exited successfully, emitted the complete expected payload, and passed the final byte-for-byte comparison.
 
-The temporary fixture ZIP and generated payloads were removed after verification and are not included in the package. This proves recipe ordering and EXP2 adapter output only; it is NOT a substitute for Golden Rule 67 real-ROM parity. The original missw02 MAME ZIP is unavailable locally, so real-ROM parity remains pending and this candidate must not enter a Library archive yet.
+The archive, extracted chips and generated payloads remain on the owner's workstation and are not included in the ZIP, GitHub repository or Library submission. See REAL_ARCHIVE_PARITY_RECEIPT.json.
