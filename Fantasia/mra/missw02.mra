@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<misterromdescription><name>Miss World 2002</name><setname>missw02</setname><mameversion>0289</mameversion><rom index="1"><part>05</part></rom><rom index="0" zip="missw02.zip|fantsia2.zip">
+<misterromdescription><name>Miss World 2002</name><setname>missw02</setname><mameversion>0289</mameversion><rom index="1"><part>05</part></rom><rom index="0" zip="missw02.zip|fantsia2.zip|missw02d.zip|wownfant.zip|wownfanta.zip">
     
     <interleave input="8" output="16">
       <part name="u81" crc="86ca4d5f" map="0001" />

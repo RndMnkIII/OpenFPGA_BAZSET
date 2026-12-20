@@ -1,51 +1,23 @@
-# EXPRO-02 Arcade Collection ? Analogue Pocket
+# EXPRO-02 Arcade Collection Ã¢â‚¬â€ Analogue Pocket
 
-**BAZSET V1 candidate ? P037 PSRAM row-map ? 1.0.0**
+**BAZSET V1 package candidate Ã¢â‚¬â€ P037 PSRAM row-map build.**
 
-[Open the dedicated BAZSET website page](https://bazset.github.io/OpenFPGA_BAZSET/fantasia/).
+This package is prepared around the owner-selected P037 Pocket bitstream. It includes the Pocket core metadata, platform and presets, a standalone native ROM Builder, the complete ROM-free C# builder source/resources under ROM_BUILDER_SOURCE/, installation instructions and the MRA compatibility guide.
 
-P037 is the owner-selected build. The existing FPGA bitstream is reused unchanged; no Quartus build, synthesis or fitting was started for this release preparation.
+## Supported collection
 
-## Candidate files
+The builder manifest contains 34 EXPRO-02 game/revision definitions. Native builder parity currently passes for 33 of 34 against the owner-local reference assets. Miss World 2002 (missw02) remains pending because its two 512 KiB main-program chips u81 (CRC 86ca4d5f) and u80 (CRC 96d40592) are not present in exact CRC form in the available local archives. The shipped GUI manifest lists missw02.zip and fantsia2.zip; see mra/README.md for the advanced MRA fallbacks.
 
-- [ROM-free Pocket package](EXPRO02_Pocket_1.0.0_P037_CANDIDATE.zip)
-- [Standalone Windows ROM Builder](BAZSET_EXPRO02_ROM_Builder.exe)
-- [ROM Builder C# source, embedded manifest, branding assets and build script](source/rom_builder/)
-- [P037 core source](source/)
-- [Release hashes and package audit](RELEASE_SHA256.json)
-- [MRA / EXP2 compatibility guide](mra/README.md)
-- [MRA per-set qualification receipts](mra/QUALIFICATION.json)
-- [Install instructions](START_HERE.txt)
-- [ROM Builder instructions](ROM_BUILDER_GUIDE.md)
-- [Build provenance](BUILD.md)
-- [openFPGA Library review issue #2429](https://github.com/openfpga-library/analogue-pocket/issues/2429)
-- [License and notices](NOTICE.txt)
+## ROM policy
 
-## Current qualification
+No game ROMs, MAME ZIPs, extracted chip files or generated EXP2 .bin assets are included. Users must provide their own lawful local MAME archives. The builder writes the required .bin locally to Assets/expro02/common/.
 
-- The P037 Pocket bitstream is unchanged; its bit-reversed Pocket representation matches the original P037 RBF.
-- The standalone Windows ROM Builder GUI smoke test passed.
-- Native Windows builder parity is byte-identical for 33 of 34 variants against the owner-local P037 reference assets.
-- Independent mra-tools-c plus the EXP2 wrapper is also byte-identical for 33 of 34 variants.
-- The EXP2 wrapper passes 5/5 ROM-free synthetic tests. The pinned Windows converter's 12 binary ROM fixture outputs match the upstream expected fixtures; the full upstream shell suite has Windows-specific ARC metadata and filename-list differences, which are disclosed in the qualification receipt.
-- Miss World 2002 (missw02) remains pending because the required u81 chip (CRC 86ca4d5f) is absent from the local missw02.zip and parent fantsia2.zip archives. The native builder and MRA wrapper correctly reject the incomplete input.
-- The package contains 34 Input presets and 34 Interact presets.
-- No game ROMs, MAME ZIPs, extracted game chips or generated EXP2 game assets are included.
+## MRA compatibility
 
-## MRA / EXP2 compatibility
-
-The package includes 34 offline MRA recipes in mra/ and mirrors the same recipes into Assets/expro02/common, as required for this single-slot core. The pinned mra-tools-c converter emits the raw index-0 payload; mra/exp2_wrap.py reads the board selector from MRA index 1, adds the required 16-byte EXP2 header and validates the exact 11,534,352-byte output against the locked SHA-256. The MRA file alone is not a Pocket install asset. Independent MRA-plus-wrapper parity passes for 33/34 variants; missw02 remains pending its missing u81 chip.
+The package includes 34 offline MRA recipes plus the audited EXP2 wrapper. Independent mra-tools-c + wrapper parity is byte-identical for 33/34 variants. The missw02 MRA recipe checks missw02.zip, fantsia2.zip, missw02d.zip, wownfant.zip and wownfanta.zip; these provide the other parts, but their u81/u80 chips have different CRCs. The two required 512 KiB chips (u81 CRC 86ca4d5f and u80 CRC 96d40592) remain unavailable, leaving a 0xA00000-byte partial output that the wrapper rejects. The MRA alone is not a Pocket install file; run the wrapper to create the exact EXP2 asset. See mra/README.md.
 
 ## Installation
 
-Extract the candidate ZIP to the root of the Analogue Pocket SD card and follow START_HERE.txt. Run the included standalone Windows ROM Builder and supply your own local MAME ZIPs. The builder creates the required EXP2 asset locally; no ROMs are bundled or downloaded.
+Follow START_HERE.txt. The ZIP root is the Pocket SD root; do not extract into an extra wrapper folder. See RELEASE_PROVENANCE.md for the P037 owner authorization and build provenance.
 
-## Library review
-
-The New Core review request is open in [issue #2429](https://github.com/openfpga-library/analogue-pocket/issues/2429). Its repository and ZIP-path fields have been corrected. The first automated attempt failed before download because review notes were appended to the path field; the issue has not been reopened to retrigger automated intake while the final qualification gates remain open. Library acceptance is not confirmed.
-
-## Release status
-
-This is a V1 review candidate, not delivery approval. The package-structure gate, MRA inventory gate, sidecar parity and ROM-leak audit pass. Miss World 2002 real-ROM parity and the full Rule 63 Pocket hardware boot regression remain pending. The owner confirmed distribution rights for this build and its release materials.
-
-BAZSET ? Happy Gaming!
+BAZSET Ã¢â‚¬â€ Happy Gaming!

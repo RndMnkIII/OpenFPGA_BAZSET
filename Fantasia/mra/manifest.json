@@ -355,14 +355,17 @@
       "mra": "missw02.mra",
       "archives": [
         "missw02.zip",
-        "fantsia2.zip"
+        "fantsia2.zip",
+        "missw02d.zip",
+        "wownfant.zip",
+        "wownfanta.zip"
       ],
       "metadata_byte": 5,
       "output": "Miss World 2002.bin",
       "size": 11534352,
       "sha256": "22526d767791b5cb9df7e580e413f8f3f2a1b9b432c5a001bda9cb74c222e2e3",
       "converter_status": "PENDING",
-      "reason": "converter payload length 0x480000, expected 0xB00000"
+      "reason": "The MRA converter now finds all other chips from the listed local fallback archives, but the required 512 KiB u81 (CRC 86ca4d5f) and u80 (CRC 96d40592) are unavailable in exact CRC form. The partial raw payload is 0xA00000 bytes, 1 MiB short; the EXP2 wrapper refuses it."
     },
     {
       "setname": "newfanta",

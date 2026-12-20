@@ -498,21 +498,24 @@
       "title": "Miss World 2002",
       "mra": "mra/missw02.mra",
       "source_mra_sha256": "88e24427bc2964c066c371c4e87da62e2d03f0ec95fc6d85728bd2840c0d946f",
-      "pocket_mra_sha256": "b2d08df8c1c2cb48fc1175cc11bc8da581bdb4764b3b7ec7b6c0f9eaecef7ecf",
+      "pocket_mra_sha256": "3afd9284673b5b732d115ae4f22b4236f3df48751978dc8fb6c2672118b21605",
       "required_archives": [
         "missw02.zip",
-        "fantsia2.zip"
+        "fantsia2.zip",
+        "missw02d.zip",
+        "wownfant.zip",
+        "wownfanta.zip"
       ],
       "metadata_byte": 5,
       "output": "Assets/expro02/common/Miss World 2002.bin",
       "output_bytes": 11534352,
       "expected_sha256": "22526d767791b5cb9df7e580e413f8f3f2a1b9b432c5a001bda9cb74c222e2e3",
-      "independent_converter_raw_bytes": 4718592,
-      "independent_converter_raw_sha256": "ec6dd81bb175f5d9287ed3dd06361c3249fb00ea94f8882e64d032a14654df06",
+      "independent_converter_raw_bytes": 10485760,
+      "independent_converter_raw_sha256": "cb21a2073683361e85828dc24d482112fbbf2848dfa702d0dd8349f1950c7b8a",
       "native_windows_builder": "PENDING",
       "mra_plus_exp2_adapter": "PENDING",
       "byte_identical_to_owner_local_p037_asset": false,
-      "pending_reason": "converter payload length 0x480000, expected 0xB00000"
+      "pending_reason": "The expanded MRA ZIP search finds the other required parts in missw02d.zip, wownfant.zip and wownfanta.zip, but exact u81 CRC 86ca4d5f and u80 CRC 96d40592 are absent. Alternate-revision chips have different CRCs. Raw output is 0xA00000 bytes (1 MiB short of 0xB00000), so exp2_wrap.py correctly rejects it."
     },
     {
       "setname": "newfanta",
@@ -771,5 +774,51 @@
       "full_upstream_shell_suite": "not clean on Windows: generated ARC metadata and sorted filename fixture files differ from upstream baselines; the 12 binary .rom outputs were unchanged and matched expected fixtures",
       "converter_binary_sha256": "bae6d64ee3d2a37922514647af584732a7037823a0f762a754d99c5d6bb2097d"
     }
+  },
+  "missw02_fallback_archives": [
+    "missw02.zip",
+    "fantsia2.zip",
+    "missw02d.zip",
+    "wownfant.zip",
+    "wownfanta.zip"
+  ],
+  "missw02_missing_chips": [
+    {
+      "name": "u81",
+      "expected_crc": "86ca4d5f",
+      "available_alternate_crcs": {
+        "missw02d.zip": "316666d0",
+        "wownfant.zip": "9942d200",
+        "wownfanta.zip": "159178f8"
+      }
+    },
+    {
+      "name": "u80",
+      "expected_crc": "96d40592",
+      "available_alternate_crcs": {
+        "missw02d.zip": "d61f4d18",
+        "wownfant.zip": "17359eeb",
+        "wownfanta.zip": "509bc2d2"
+      }
+    }
+  ],
+  "missw02_partial_wrapper_rejection": {
+    "status": "PASS ? incomplete input refused",
+    "raw_payload_bytes": 10485760,
+    "required_payload_bytes": 11534336,
+    "raw_payload_sha256": "cb21a2073683361e85828dc24d482112fbbf2848dfa702d0dd8349f1950c7b8a",
+    "wrapper_exit_code": 1,
+    "output_created": false,
+    "message": "Raw MRA output must be exactly 0xB00000 bytes",
+    "missing_chips": [
+      {
+        "name": "u81",
+        "crc": "86ca4d5f"
+      },
+      {
+        "name": "u80",
+        "crc": "96d40592"
+      }
+    ]
   }
 }

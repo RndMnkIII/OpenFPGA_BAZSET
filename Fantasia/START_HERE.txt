@@ -12,7 +12,7 @@ INSTALL
 
 IMPORTANT
 - No game ROMs, MAME ZIPs or generated game assets are included.
-- 34 offline MRA recipes are included under mra/ and Assets/expro02/common. The MRA alone is not a Pocket asset: use the pinned mra-tools-c converter plus mra/exp2_wrap.py to create the EXP2 container. Independent MRA+EXP2 parity is verified for 33/34 sets; missw02 remains pending its missing u81 chip. The native Windows GUI builder is the recommended workflow.
+- 34 offline MRA recipes are included under mra/ and Assets/expro02/common. The MRA alone is not a Pocket asset: use the pinned mra-tools-c converter plus mra/exp2_wrap.py to create the EXP2 container. Independent MRA+EXP2 parity is verified for 33/34 sets; missw02 remains pending because its required u81/u80 chips (CRCs 86ca4d5f and 96d40592) are missing in exact CRC form; the advanced MRA recipe checks additional alternate archives but their chips have different CRCs. The native Windows GUI builder is the recommended workflow.
 - Never place MAME ZIPs in Assets.
 - If the builder reports a missing chip, use the exact required archive(s) shown in the MRA guide. Parent/merged archives may be listed as alternatives.
 - Keep a backup of your Pocket SD card before installing.

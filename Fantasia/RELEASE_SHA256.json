@@ -7,8 +7,8 @@
   "status": "candidate",
   "zip": {
     "file": "EXPRO02_Pocket_1.0.0_P037_CANDIDATE.zip",
-    "bytes": 1008726,
-    "sha256": "0dddb28f6158a8ee1f7dd12a36d04b2397793737c96fafdad8bf47c6753a53b0"
+    "bytes": 1009823,
+    "sha256": "a86e9dc28d6f35b9f6abe28c3d640d713bd65d3a95df5d82f52ca2e946992987"
   },
   "rom_builder": {
     "file": "BAZSET_EXPRO02_ROM_Builder.exe",
@@ -18,7 +18,7 @@
     "verified_variants": 33,
     "total_variants": 34,
     "pending_set": "missw02",
-    "pending_reason": "Required u81 chip CRC 86ca4d5f is unavailable in the local missw02.zip and parent fantsia2.zip archives."
+    "pending_reason": "The shipped GUI's embedded missw02 recipe names missw02.zip and fantsia2.zip; exact u81/u80 chips are unavailable in the local sources."
   },
   "bitstream": {
     "file": "Cores/bazset.EXPRO02/bitstream.rbf_r",
@@ -57,9 +57,18 @@
     "independent_mra_plus_exp2_parity": 33,
     "total_variants": 34,
     "pending_set": "missw02",
-    "pending_reason": "The independent converter emitted only 0x480000 bytes because u81 (CRC 86ca4d5f) is missing; the wrapper correctly rejects partial output.",
+    "pending_reason": "missw02 remains 1 MiB short: u81 CRC 86ca4d5f and u80 CRC 96d40592 are absent in exact CRC form. The five MRA fallback archives find all other parts but only contain alternate-revision u81/u80 chips.",
     "synthetic_wrapper_tests": "5/5 PASS",
-    "upstream_binary_rom_fixtures": "12/12 byte-identical; ARC metadata and filename-list fixtures differ on Windows"
+    "upstream_binary_rom_fixtures": "12/12 byte-identical; ARC metadata and filename-list fixtures differ on Windows",
+    "missw02_fallback_archives": [
+      "missw02.zip",
+      "fantsia2.zip",
+      "missw02d.zip",
+      "wownfant.zip",
+      "wownfanta.zip"
+    ],
+    "missw02_partial_raw_bytes": 10485760,
+    "missw02_partial_raw_sha256": "cb21a2073683361e85828dc24d482112fbbf2848dfa702d0dd8349f1950c7b8a"
   },
   "source": {
     "path": "source/",

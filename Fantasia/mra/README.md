@@ -7,7 +7,7 @@
 - Native Windows ROM Builder parity: **33/34** variants.
 - Independent mra-tools-c + EXP2 adapter parity: **33/34** variants.
 - All passing results compare byte-for-byte with the owner-local P037 asset and the manifest SHA-256. No game payloads are included in this package.
-- Miss World 2002 (missw02) remains pending: the required u81 chip (CRC 86ca4d5f) was not found in the local missw02.zip or parent fantsia2.zip archives. The converter produced only a partial 0x480000-byte payload; the adapter correctly refuses it. Do not use the MRA route for this set until a complete lawful archive is available.
+- Miss World 2002 (missw02) remains pending: the expanded recipe checks missw02.zip, fantsia2.zip, missw02d.zip, wownfant.zip and wownfanta.zip. These archives provide all other parts, but the two required 512 KiB main-program chips u81 (CRC 86ca4d5f) and u80 (CRC 96d40592) are absent in exact CRC form. Alternate-revision u81/u80 chips have different CRCs. The converter now produces 0xA00000 bytes, 1 MiB short of the required 0xB00000; the EXP2 wrapper correctly refuses it. Do not use the MRA route for this set until a complete lawful archive is available.
 
 ## Pinned independent converter
 
@@ -68,7 +68,7 @@ Use the exact output filename below, not the illustrative line above. The defaul
 | [missw96b.mra](missw96b.mra) | missw96b.zip, missw96.zip | Assets/expro02/common/Miss World '96 (Nude) (C-3000A PCB, set 3).bin | 11,534,352 | 351958a9fa5eeac948226d57adb3afbb13f26100a0fc98beb566ea35ca067e95 | PASS ? byte-identical |
 | [missw96c.mra](missw96c.mra) | missw96c.zip, missw96.zip | Assets/expro02/common/Miss World '96 (Nude) (C-3000B PCB).bin | 11,534,352 | 6b88abe471d9edc885aa707c27768ca9f5332c5aacaf10e9856097dc18ac944f | PASS ? byte-identical |
 | [missw02d.mra](missw02d.mra) | missw02d.zip, missw02.zip, fantsia2.zip | Assets/expro02/common/Miss World 2002 (Daigom license).bin | 11,534,352 | 937da21988879867aa1ab97ef8886d93a10fa31e6cbd1c90a5d6c32407c3c71b | PASS ? byte-identical |
-| [missw02.mra](missw02.mra) | missw02.zip, fantsia2.zip | Assets/expro02/common/Miss World 2002.bin | 11,534,352 | 22526d767791b5cb9df7e580e413f8f3f2a1b9b432c5a001bda9cb74c222e2e3 | PENDING ? missing u81 chip |
+| [missw02.mra](missw02.mra) | missw02.zip, fantsia2.zip, missw02d.zip, wownfant.zip, wownfanta.zip | Assets/expro02/common/Miss World 2002.bin | 11,534,352 | 22526d767791b5cb9df7e580e413f8f3f2a1b9b432c5a001bda9cb74c222e2e3 | PENDING ? u81/u80 exact CRCs unavailable |
 | [newfanta.mra](newfanta.mra) | newfanta.zip, newfant.zip, fantsy95.zip | Assets/expro02/common/New Fantasia (1994 copyright).bin | 11,534,352 | cd2593a4e6ff05924e82001f0b106410939d7fe6f4bd31140b416c8fbc5feca4 | PASS ? byte-identical |
 | [newfant.mra](newfant.mra) | newfant.zip | Assets/expro02/common/New Fantasia (1995 copyright).bin | 11,534,352 | 6951b9db32e6bf113c7c5bcaf0b94726aaa17824e9c35e0ae02c16adf790c87b | PASS ? byte-identical |
 | [pgalvip.mra](pgalvip.mra) | pgalvip.zip, galhustl.zip | Assets/expro02/common/Pocket Gals V.I.P (set 1).bin | 11,534,352 | 9197f466cf082d1f14787da4db2ed260834b81e095195d49207e5a8fd3738afb | PASS ? byte-identical |
