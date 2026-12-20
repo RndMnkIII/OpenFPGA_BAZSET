@@ -1,4 +1,4 @@
-# EXPRO-02 Arcade Collection — Analogue Pocket
+# EXPRO-02 Arcade Collection ? Analogue Pocket
 
 **BAZSET V1 candidate · P037 PSRAM row-map · 1.0.0**
 [Open the dedicated BAZSET website page](https://bazset.github.io/OpenFPGA_BAZSET/fantasia/).
@@ -22,14 +22,14 @@ P037 is the owner-selected final build. The existing FPGA bitstream is reused un
 
 - Existing P037 bitstream is unchanged and its Pocket bit-reversed representation matches the original P037 RBF.
 - Native Windows builder GUI smoke test passed.
-- Native builder byte-for-byte parity passed for 33 of 34 variants against the owner-local reference assets.
-- Miss World 2002 (missw02) remains pending because the required missw02.zip source archive is not available on the build workstation. Its expected output hash is recorded, but it is not marked as builder-qualified.
+- Native Windows builder parity passed for 33 of 34 variants against the owner-local reference assets. Independent mra-tools-c plus EXP2-wrapper parity also passed byte-for-byte for 33 of 34 variants.
+- Miss World 2002 (missw02) remains pending because the required u81 chip (CRC 86ca4d5f) is not present in the local missw02.zip or parent fantsia2.zip archives. Its expected output hash is recorded, but the native builder and independent MRA wrapper correctly refuse the incomplete input.
 - The package contains 34 Input presets and 34 Interact presets.
 - No game ROMs, MAME ZIPs, extracted game chips or generated EXP2 game assets are included.
 
 ## MRA compatibility
 
-The Pocket core expects a custom EXP2 container with a 16-byte header and fixed 0xB00000-byte payload. The original B96 MRA recipes are source assembly definitions, not directly installable Pocket MRA files. Direct independent MRA conversion has not been proven byte-identical, so the package includes an explicit unsupported-format notice for all 34 sets. Use the included BAZSET GUI builder.
+- Miss World 2002 (missw02) remains pending because the required u81 chip (CRC 86ca4d5f) is not present in the local missw02.zip or parent fantsia2.zip archives. Its expected output hash is recorded, but the native builder and independent MRA wrapper correctly refuse the incomplete input.
 
 ## Installation
 
@@ -37,6 +37,6 @@ Extract the candidate ZIP to the root of the Analogue Pocket SD card and follow 
 
 ## Release status
 
-This is a V1 candidate submitted for openFPGA Library review in [issue #2429](https://github.com/openfpga-library/analogue-pocket/issues/2429); acceptance is pending. The remaining builder check is the Miss World 2002 source archive. No public ROM payloads are present. The owner has confirmed distribution rights for this build and its release materials.
+This remains a V1 candidate under openFPGA Library review in [issue #2429](https://github.com/openfpga-library/analogue-pocket/issues/2429); acceptance is pending. The ZIP structure gate passed, but this is not delivery approval: Miss World 2002 real-ROM parity and the full Rule 63 Pocket hardware boot regression are still pending. No ROM payloads are present. The owner confirmed distribution rights for this build and its release materials.
 
-BAZSET — Happy Gaming!
+BAZSET ? Happy Gaming!

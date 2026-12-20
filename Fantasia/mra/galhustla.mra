@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription><name>Gals Hustler (set 2)</name><setname>galhustla</setname><mameversion>0289</mameversion><rom index="1"><part>07</part></rom><rom index="0" zip="galhustla.zip|pgalvip.zip|galhustl.zip">
+    
+    <interleave input="8" output="16">
+      <part name="afega_3.uc17" crc="b811c791" map="0001" />
+      <part name="afega_4.ud17" crc="b9aeb643" map="0010" />
+    </interleave>
+    <part repeat="0x400000"> FF </part>
+    
+      <part name="afega_5.u5" crc="8bbffcd3" />
+    <part repeat="0x180000"> FF </part>
+    
+      <part name="afega_1.ub6" crc="1aac243c" />
+      <part name="afega_2.uc6" crc="2168e54a" />
+    <part repeat="0x100000"> FF </part>
+    
+    <part repeat="0x200000"> FF </part>
+  </rom></misterromdescription>

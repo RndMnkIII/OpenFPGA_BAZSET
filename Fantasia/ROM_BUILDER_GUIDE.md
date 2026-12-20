@@ -9,3 +9,8 @@ Run BAZSET_EXPRO02_ROM_Builder.exe on Windows 10/11. It is a standalone native W
 5. Existing output with different bytes is never overwritten. Choose another output folder or remove the old file yourself after backing it up.
 
 No network, ROM download or bundled game data is used. The builder contains only the MRA source recipes, metadata, CRCs and expected output hashes.
+
+
+## Offline MRA conversion (advanced)
+
+The package includes per-set offline MRA recipes in mra/ and beside the single-slot asset directory. mra-tools-c emits the raw index-0 payload; it does not create the Pocket EXP2 container by itself. Use mra/exp2_wrap.py to read the MRA board selector, add the 16-byte EXP2 header and verify the complete 11,534,352-byte output against the locked SHA-256. Independent conversion is byte-identical for 33 of 34 sets; missw02 remains pending because its required u81 chip is unavailable in the local archive. The native GUI builder remains the recommended workflow. See mra/README.md for exact commands and archive dependencies.

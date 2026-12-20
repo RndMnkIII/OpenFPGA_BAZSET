@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription><name>WOW New Fantasia</name><setname>wownfanta</setname><mameversion>0289</mameversion><rom index="1"><part>05</part></rom><rom index="0" zip="wownfanta.zip|wownfant.zip|fantsia2.zip|missw02.zip">
+    
+    <interleave input="8" output="16">
+      <part name="2.u81" crc="159178f8" map="0001" />
+      <part name="1.u80" crc="509bc2d2" map="0010" />
+    </interleave>
+    <interleave output="16">
+      <part name="3.bin" crc="4d082ec1" map="12" />
+    </interleave>
+    <interleave output="16">
+      <part name="4.bin" crc="aee91094" map="12" />
+    </interleave>
+    
+      <part name="5.u113" crc="3e77ca1f" />
+      <part name="6.u112" crc="0013473e" />
+    <part repeat="0x100000"> FF </part>
+    
+      <part name="8.u4" crc="06dc889e" />
+      <part name="7.u1" crc="864167c2" />
+    <part repeat="0x100000"> FF </part>
+    
+    <part repeat="0x200000"> FF </part>
+  </rom></misterromdescription>

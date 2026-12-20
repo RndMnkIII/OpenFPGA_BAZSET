@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription><name>Fantasy '95</name><setname>fantsy95</setname><mameversion>0289</mameversion><rom index="1"><part>82</part></rom><rom index="0" zip="fantsy95.zip|newfant.zip">
+    
+    <interleave input="8" output="16">
+      <part name="prog2.12" crc="1e684da7" map="0001" />
+      <part name="prog1.7" crc="dc4e4f6b" map="0010" />
+    </interleave>
+    <interleave input="8" output="16">
+      <part name="i-scr2.10" crc="ab8756ff" map="0001" />
+      <part name="i-scr1.5" crc="d8e2ef77" map="0010" />
+    </interleave>
+    <interleave input="8" output="16">
+      <part name="i-scr4.9" crc="4e52eb23" map="0001" />
+      <part name="i-scr3.4" crc="797731f8" map="0010" />
+    </interleave>
+    <interleave input="8" output="16">
+      <part name="i-scr6.8" crc="6f8e5239" map="0001" />
+      <part name="i-scr5.3" crc="85420e3f" map="0010" />
+    </interleave>
+    <interleave input="8" output="16">
+      <part name="i-scr8.11" crc="33db8177" map="0001" />
+      <part name="i-scr7.6" crc="8662dd01" map="0010" />
+    </interleave>
+    
+      <part name="obj1.13" crc="832cd451" />
+    <part repeat="0x180000"> FF </part>
+    
+      <part name="music1.1" crc="3117e2ef" />
+      <part name="music2.2" crc="0c1109f9" />
+    <part repeat="0x100000"> FF </part>
+    
+    <part repeat="0x200000"> FF </part>
+  </rom></misterromdescription>

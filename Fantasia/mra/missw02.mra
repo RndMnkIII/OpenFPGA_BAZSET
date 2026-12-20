@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription><name>Miss World 2002</name><setname>missw02</setname><mameversion>0289</mameversion><rom index="1"><part>05</part></rom><rom index="0" zip="missw02.zip|fantsia2.zip">
+    
+    <interleave input="8" output="16">
+      <part name="u81" crc="86ca4d5f" map="0001" />
+      <part name="u80" crc="96d40592" map="0010" />
+    </interleave>
+    <interleave output="16">
+      <part name="gfx1" crc="fdfe36ba" map="12" />
+    </interleave>
+    <interleave output="16">
+      <part name="gfx2" crc="aa769a81" map="12" />
+    </interleave>
+    
+      <part name="u113" crc="3e77ca1f" />
+      <part name="u112" crc="51f4b604" />
+    <part repeat="0x100000"> FF </part>
+    
+      <part name="u4" crc="06dc889e" />
+      <part name="u1" crc="864167c2" />
+    <part repeat="0x100000"> FF </part>
+    
+    <part repeat="0x200000"> FF </part>
+  </rom></misterromdescription>

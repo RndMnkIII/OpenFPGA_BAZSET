@@ -7,8 +7,8 @@
   "status": "candidate",
   "zip": {
     "file": "EXPRO02_Pocket_1.0.0_P037_CANDIDATE.zip",
-    "bytes": 893243,
-    "sha256": "805424b615db30544f10defaeb827fb0fa6c8042906871119cf2da45e79dbeca"
+    "bytes": 947591,
+    "sha256": "49f5127c049d3f48f24ea34eea733335b0abfcc0e2904fbfc60113cc53d68541"
   },
   "rom_builder": {
     "file": "BAZSET_EXPRO02_ROM_Builder.exe",
@@ -18,7 +18,7 @@
     "verified_variants": 33,
     "total_variants": 34,
     "pending_set": "missw02",
-    "pending_reason": "missw02.zip is not present in the local MAME archive folders"
+    "pending_reason": "Required u81 chip CRC 86ca4d5f is unavailable in the local missw02.zip and parent fantsia2.zip archives."
   },
   "bitstream": {
     "file": "Cores/bazset.EXPRO02/bitstream.rbf_r",
@@ -46,10 +46,20 @@
     "generated_exp2_assets": 0
   },
   "mra": {
-    "direct_converter": "unsupported custom EXP2 wrapper",
-    "documented_sets": 34,
-    "installable_mra_files": 0,
-    "notice": "mra/README.md"
+    "offline_recipe_files": 34,
+    "assets_common_sidecar_files": 34,
+    "direct_pocket_mra": false,
+    "converter": "mra-tools-c",
+    "converter_commit": "5008f2187eca05f49581574a72004965da3c7e9a",
+    "converter_sha256": "bae6d64ee3d2a37922514647af584732a7037823a0f762a754d99c5d6bb2097d",
+    "exp2_wrapper": "mra/exp2_wrap.py",
+    "exp2_wrapper_sha256": "cc9d7780b868d53b953205ffaf108b6d063de4c581d74950d021ffa444a47fd7",
+    "independent_mra_plus_exp2_parity": 33,
+    "total_variants": 34,
+    "pending_set": "missw02",
+    "pending_reason": "The independent converter emitted only 0x480000 bytes because u81 (CRC 86ca4d5f) is missing; the wrapper correctly rejects partial output.",
+    "synthetic_wrapper_tests": "5/5 PASS",
+    "upstream_binary_rom_fixtures": "12/12 byte-identical; ARC metadata and filename-list fixtures differ on Windows"
   },
   "source": {
     "path": "source/",
@@ -58,8 +68,15 @@
   },
   "owner_statement": "Owner confirmed on 2026-12-20 that P037 is perfect and that they have the rights to upload and distribute this build.",
   "quartus_rebuild_performed": false,
-  "library_submission": "issue #2429 opened; review pending",
+  "library_submission": "Issue #2429 open; corrected repository/path fields; review and auto-index pending",
   "website_url": "https://bazset.github.io/OpenFPGA_BAZSET/fantasia/",
   "github_page": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Fantasia/README.md",
-  "library_issue_url": "https://github.com/openfpga-library/analogue-pocket/issues/2429"
+  "library_issue_url": "https://github.com/openfpga-library/analogue-pocket/issues/2429",
+  "package_status": "V1 candidate; structure-only gate passed; not delivery-approved",
+  "delivery_gate": {
+    "package_structure": "PASS",
+    "hardware_boot_regression": "PENDING",
+    "full_missw02_real_rom_parity": "PENDING",
+    "library_acceptance": "PENDING"
+  }
 }
