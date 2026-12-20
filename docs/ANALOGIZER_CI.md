@@ -35,6 +35,21 @@ cores they built, so the other cores keep theirs, each with its own `.build.json
 timing or fail the validator, `TIMING-FAIL` ZIPs, baseline runs and sweeps never publish. Ticking
 `publish` in *Run workflow* additionally creates a dated pre-release.
 
+### A release with the full cores (draft, by hand)
+
+`analogizer-latest` is a rolling pre-release that also holds the cores with the lean layer. To publish a
+release with only the cores that have the full layer (enabled in `cores.json` and not `lean`): *Actions →
+Analogizer build → Run workflow*, branch `analogizer`, fill **`release_tag`** (for example
+`analogizer-2026-12-20`) and leave the rest alone. Nothing is compiled. `tools/analogizer_ci/make_release.py`
+downloads those ZIPs from `analogizer-latest`, checks each one against its `.build.json` (SHA-256, author
+`RndMnkIII`, name ending in `_Analogizer`, data slot 10, no game data, timing slack above 0, not marked
+hardware-tested) and creates a **draft** release with the ZIPs, the `.build.json` files, `SHA256SUMS.txt` and the
+text of `.github/analogizer/release-notes.md` (edit that file for the known issues and the list of cores that are
+not included). If any check fails, nothing is created. The same run removes the diagnostic `*-bisect*` ZIPs from the
+`analogizer-diagnostics` pre-release unless `keep_bisect` is ticked. Review the draft on the Releases page and
+press *Publish release*. Locally: `make_release.py --repo OWNER/REPO --tag TAG --dry-run` downloads and checks, and
+creates and deletes nothing.
+
 ## What each job does
 
 1. Frees disk, pulls the Quartus image, prints `quartus_sh --version` and fails if it does not match

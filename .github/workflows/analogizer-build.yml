@@ -37,6 +37,13 @@ on:
         description: "Update the rolling analogizer-latest pre-release with the result, as a push to analogizer does (the upstream sync uses it)"
         type: boolean
         default: false
+      release_tag:
+        description: "Only drafts a release, builds nothing: copies the ZIPs of the cores with the full Analogizer layer from the rolling pre-release into a new DRAFT release with this tag (for example analogizer-2026-12-20) and removes the diagnostic bisect ZIPs. Blank = normal build"
+        default: ""
+      keep_bisect:
+        description: "With release_tag: do not remove the diagnostic bisect ZIPs from the analogizer-diagnostics pre-release"
+        type: boolean
+        default: false
   push:
     branches: [analogizer, baseline, sweep]
     paths:
@@ -75,6 +82,7 @@ concurrency:
 
 jobs:
   plan:
+    if: github.event.inputs.release_tag == ''
     runs-on: ubuntu-latest
     outputs:
       matrix: ${{ steps.plan.outputs.matrix }}
@@ -513,3 +521,38 @@ jobs:
             gh release create "$tag" "${files[@]}" --repo "$GITHUB_REPOSITORY" --target "$BUILD_SHA" --prerelease \
               --title "Analogizer community builds ${tag}" --notes "$notes"
           fi
+
+  release:
+    # Drafts a release from the builds already in analogizer-latest. It compiles nothing; the draft is reviewed and
+    # published by hand on GitHub. Run it from the Actions tab (Run workflow, branch analogizer, fill release_tag).
+    if: github.event_name == 'workflow_dispatch' && github.event.inputs.release_tag != ''
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: analogizer-release
+      cancel-in-progress: false
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RELEASE_TAG: ${{ github.event.inputs.release_tag }}
+      KEEP_BISECT: ${{ github.event.inputs.keep_bisect }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.inputs.ref || github.sha }}
+          sparse-checkout: |
+            .github/analogizer
+            tools/analogizer_ci
+      - name: Draft the release
+        run: |
+          args=(--repo "$GITHUB_REPOSITORY" --tag "$RELEASE_TAG")
+          if [ "$KEEP_BISECT" = "true" ]; then args+=(--keep-bisect); fi
+          python3 -I tools/analogizer_ci/make_release.py "${args[@]}" --workdir "$RUNNER_TEMP/release"
+      - name: Summary
+        if: success()
+        run: |
+          {
+            echo "### Draft release \`$RELEASE_TAG\` created"
+            echo
+            echo "Open Releases on GitHub, review the draft and press **Publish release**."
+          } >> "$GITHUB_STEP_SUMMARY"
