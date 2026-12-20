@@ -548,15 +548,15 @@ Take the wheel of an undercover police car, race against the clock and stop flee
 </tr>
 <tr>
 <td align="center" valign="top" width="50%">
-<a href="Fantasia/"><img src="docs/assets/bazset-logo-transparent.png" alt="BAZSET EXPRO-02 Arcade Collection" width="480"></a><br>
+<a href="Fantasia/"><img src="docs/assets/marquees/expro02.png" alt="EXPRO-02 Arcade Collection marquee" width="480"></a><br>
 <h3><a href="Fantasia/">EXPRO-02 Arcade Collection</a></h3>
-<strong>Kaneko / Comad family ? 1990?2002</strong><br>
-<em>Multi-title arcade collection ? Horizontal and vertical</em><br>
-<strong>34 game/revision profiles ? P037 V1 candidate</strong><br><br>
-Owner-selected P037 candidate. Native builder and real-MAME MRA+EXP2 parity 33/34; one reference fixture verifies the remaining recipe/adapter output only. Missw02 real-ROM parity pending. 34 offline MRA recipes; no ROMs included.<br><br>
-<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-b7791f?style=flat-square" alt="In development"><br>
-<sub>1.0.0 candidate ? P037 ? Library review issue #2429 open; not yet accepted</sub><br><br>
-<a href="Fantasia/">Project guide</a> ? <a href="Fantasia/mra/README.md">MRA / EXP2 notes</a> ? <a href="Fantasia/source/">Source</a>
+<strong>Kaneko / Comad · 1990–2002</strong><br>
+<em>Qix-style territory puzzle collection · Horizontal and vertical</em><br>
+<strong>34 game/revision profiles · 1.0.0</strong><br><br>
+Gals Panic, Fantasia, Fantasy '95, Miss World, Super Model, Zip &amp; Zap and more in one Arcade Multi core. Tested on a real Analogue Pocket; build your ROMs with the included Windows ROM Builder. No ROMs included.<br><br>
+<img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Fantasia/EXPRO02_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-238636?style=flat-square" alt="Download EXPRO-02 Arcade Collection 1.0.0"></a><br>
+<sub>Known issue: Fantasia CONTINUE text is upside down</sub><br><br>
+<a href="Fantasia/">Game guide</a> · <a href="Fantasia/#installation">Install</a> · <a href="Fantasia/mra/README.md">MRA / EXP2 notes</a> · <a href="Fantasia/source/">Source</a>
 </td>
 <td align="center" valign="top" width="50%">
 <a href="Gals_Panic_II/"><img src="docs/assets/readme/galpani2.jpg" alt="Gals Panic II arcade marquee" width="480"></a><br>

@@ -653,5 +653,25 @@
     "packaging_source": "Locked_n_Loaded/metadata/Platforms/_images/lockloadu.bin",
     "owner_approved": true,
     "artwork_round_trip_exact": true
+  },
+  {
+    "id": "expro02",
+    "name": "EXPRO-02 Arcade Collection",
+    "kind": "Arcade Multi platform wording (no invented logo); grayscale typographic marquee",
+    "source_url": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/docs/assets/marquees/expro02.png",
+    "sha256": "c9938c389b24233bace966430fa0d17e521ec8a58e89b769c2a36b4b6f5acc19",
+    "core_directory": "Fantasia",
+    "published_package": "Fantasia/EXPRO02_Pocket.zip",
+    "platform_image": "Platforms/_images/expro02.bin",
+    "artwork_bin_sha256": "c0e1f720e74bc80f675aa0c8b637de75e7b3530aa1d984e98a377f03e2912b1f",
+    "previous_zip_sha256": "92e63adf1f2745647daa957ad1c308ae358905150e3e34de00efab7df631b95d",
+    "new_zip_sha256": "e067801013181038120c15280ca7d18fd115de3c9593436b2b82b46047244317",
+    "new_zip_bytes": 1024070,
+    "artwork_existed_before": false,
+    "bitstream_sha256": {
+      "Cores/bazset.EXPRO02/bitstream.rbf_r": "9bd40389cae74887ad5172e71c2a8a2ac1f8144204859ebe90a56dcbfe4cfa44"
+    },
+    "packaging_source": "docs/assets/marquees/expro02.bin",
+    "artwork_round_trip_exact": true
   }
 ]
