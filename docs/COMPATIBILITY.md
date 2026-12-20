@@ -7,7 +7,7 @@
 
 [🎮 Arcade Collection](https://bazset.github.io/OpenFPGA_BAZSET/) · [GitHub catalogue](../README.md) · [ROM Builder guide](ROM_BUILDER_GUIDE.md) · [MRA coverage](MRA_COVERAGE.md) · [What's new](WHATS_NEW.md)
 
-**39 released · 4 development / experimental · 43 total**
+**39 released · 5 development / experimental · 44 total**
 
 </div>
 
@@ -76,6 +76,7 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 | --- | --- | --- | --- | --- | --- |
 | [Capcom CPS III](../CPS3/) | 🟠 Experimental | P1240 in development | Horizontal | P1240 is in development. Setup timing failed by 6.307 ns. Second Impact runs slowly and can show missing or scrambled fighters. Red Earth can show black lines. Third Strike may briefly show corrupted character graphics at fight load. Full boot regression testing is incomplete. | [P1240 ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/CPS3/CPS3_Pocket.zip) |
 | [Chase H.Q.](../Chase_HQ/) | In development | No release | Horizontal | Boot and hardware not qualified | None |
+| [EXPRO-02 Arcade Collection](../Fantasia/) | ?? In development | 1.0.0 candidate (P037) | Horizontal and vertical | 34 game/revision profiles; 33/34 native builder parity; Miss World 2002 pending exact source ZIP; no ROMs distributed; custom EXP2 MRA notice | Candidate ZIP only; not stable |
 | [Gals Panic II](../Gals_Panic_II/) | 🟠 In development — P029 experimental preview; known percentage/background issues; timing not closed | P029 (0.29.0-experimental) | Vertical | Not fully qualified | [Experimental ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip) |
 | [Space Gun](../Space_Gun/) | 🟠 In development | No release | Not verified | Not verified on Pocket | None |
 
@@ -139,6 +140,7 @@ All public packages omit game ROMs. Use the included builder where provided and 
 | --- | --- | --- | --- |
 | [Capcom CPS III](../CPS3/) | `MAME 0.289` | [Guide](../CPS3/README.md) | Windows GUI and public Pocket Manager |
 | [Chase H.Q.](../Chase_HQ/) | `chasehq.zip` (World; planned) | [Development page](../Chase_HQ/README.md) | Not released |
+| [EXPRO-02 Arcade Collection](../Fantasia/) | 34 B96 source recipes; user-owned MAME ZIPs; missw02.zip pending local verification | [Guide](../Fantasia/README.md) ? [MRA / EXP2 notes](../Fantasia/mra/README.md) | Native Windows GUI; custom EXP2 wrapper; 33/34 parity |
 | [Gals Panic II](../Gals_Panic_II/) | Parent / regional MAME archives | [Guide](../Gals_Panic_II/) | Included; manual copy to Assets/gp2_bazset/common/ |
 | [Space Gun](../Space_Gun/) | Not finalized | [Development page](../Space_Gun/README.md) | Not released |
 

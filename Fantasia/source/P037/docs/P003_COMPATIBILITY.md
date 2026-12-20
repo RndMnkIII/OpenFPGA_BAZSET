@@ -1,0 +1,1 @@
+P003 is a settings-only sibling of P002. P002 original MAP failed before synthesis, exit 3: unsupported 18.1 TIMING_ANALYZER_MULTICORNER_ANALYSIS. Change to TIMEQUEST_MULTICORNER_ANALYSIS ON and other known Quartus 17 settings from owner-tested Seta P058; preserve original 224 pins and all RTL/SDC/microcode. Do not claim area before actual MAP.

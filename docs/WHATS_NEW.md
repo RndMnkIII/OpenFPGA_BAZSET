@@ -1,5 +1,14 @@
 ## December 17, 2026 - Pocket Manager v0.1.5.2
 
+## December 20, 2026 ? EXPRO-02 P037 V1 candidate
+
+- Added the owner-selected P037 PSRAM row-map candidate and a ROM-free Pocket ZIP.
+- Added a native Windows EXP2 ROM Builder, source, license notices, and per-set MRA/EXP2 documentation.
+- 33/34 native builder variants pass byte-for-byte checks; Miss World 2002 remains pending the exact missw02.zip input.
+- No game ROMs or MAME archives are distributed. Direct MRA conversion is explicitly documented as unsupported for this custom EXP2 container.
+- Candidate only; stable Library submission remains pending the final builder qualification.
+
+
 - Fixed header overlap, sidebar navigation and artwork tile resizing; added icon buttons with Settings at the bottom.
 - Audited 43 color marquees and normalized the collection tile proportions; corrected source-backed gallery choices for 13 reported platforms and introduced exact title matching and read-only previews.
 - Experimental tiles always visible, with downloads controlled by Settings.

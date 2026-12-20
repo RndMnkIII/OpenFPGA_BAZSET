@@ -1,43 +1,40 @@
 # EXPRO-02 Arcade Collection — Analogue Pocket
 
-**Status: V1 packaging in progress — P037 is the selected release candidate.**
+**BAZSET V1 candidate · P037 PSRAM row-map · 1.0.0**
 
-The owner has confirmed authority to distribute this candidate. The package workflow is being prepared around the existing P037 build only; no FPGA rebuild, synthesis, fitting, or Quartus operation is being run for this release preparation.
+P037 is the owner-selected final build. The existing FPGA bitstream is reused unchanged; no Quartus build, synthesis or fitting was started for this release preparation.
 
-## P037 candidate identity
+## Candidate files
 
-- Core: `bazset.EXPRO02`
-- Platform: `expro02`
-- Selected revision: **P037 — PSRAM row map**
-- Pocket bitstream: `Cores/bazset.EXPRO02/bitstream.rbf_r`
-- Pocket bitstream SHA-256: `9bd40389cae74887ad5172e71c2a8a2ac1f8144204859ebe90a56dcbfe4cfa44`
-- Matching original Quartus RBF SHA-256: `5732268487abade39b1b51d74e5c3094406f144a3208e175b659f5cdebb4ad8b`
+- [ROM-free Pocket package](EXPRO02_Pocket_1.0.0_P037_CANDIDATE.zip)
+- [Standalone Windows ROM Builder](BAZSET_EXPRO02_ROM_Builder.exe)
+- [Release hashes and package audit](RELEASE_SHA256.json)
+- [P037 source and native builder source](source/)
+- [MRA / EXP2 compatibility guide](mra/README.md)
+- [Install instructions](START_HERE.txt)
+- [ROM Builder instructions](ROM_BUILDER_GUIDE.md)
+- [Build provenance](BUILD.md)
+- [License and notices](NOTICE.txt)
 
-The bit-reversed Pocket representation was verified against the existing P037 RBF. The original build artifacts are preserved.
+## Current qualification
 
-## ROM policy
+- Existing P037 bitstream is unchanged and its Pocket bit-reversed representation matches the original P037 RBF.
+- Native Windows builder GUI smoke test passed.
+- Native builder byte-for-byte parity passed for 33 of 34 variants against the owner-local reference assets.
+- Miss World 2002 (missw02) remains pending because the required missw02.zip source archive is not available on the build workstation. Its expected output hash is recorded, but it is not marked as builder-qualified.
+- The package contains 34 Input presets and 34 Interact presets.
+- No game ROMs, MAME ZIPs, extracted game chips or generated EXP2 game assets are included.
 
-No game ROMs, MAME ZIPs, extracted chip data, or generated EXP2 game assets will be uploaded. The public package will contain the core, metadata, presets, a standalone ROM Builder, and documentation only. Users supply their own lawful local MAME archives.
+## MRA compatibility
 
-## MRA / EXP2 compatibility
+The Pocket core expects a custom EXP2 container with a 16-byte header and fixed 0xB00000-byte payload. The original B96 MRA recipes are source assembly definitions, not directly installable Pocket MRA files. Direct independent MRA conversion has not been proven byte-identical, so the package includes an explicit unsupported-format notice for all 34 sets. Use the included BAZSET GUI builder.
 
-The Pocket core expects a custom EXP2 asset: a 16-byte header (including the MRA index-1 board selector) followed by an exact 0xB00000-byte payload. A conventional MRA converter does not, by itself, produce this complete Pocket asset.
+## Installation
 
-The release will include an `mra/` directory with an explicit compatibility notice and per-set asset requirements. No direct MRA recipe will be described as Pocket-compatible until independent converter output has been proven byte-identical. The supported workflow is the BAZSET ROM Builder.
+Extract the candidate ZIP to the root of the Analogue Pocket SD card and follow START_HERE.txt. Supply your own lawful MAME ZIP archives to the builder. The builder creates the required asset locally.
 
-See [MRA compatibility and asset requirements](mra/README.md).
+## Release status
 
-## Remaining release checks
-
-- Complete native Windows builder parity testing for all advertised variants.
-- Final ROM-leak audit of the exact ZIP and all embedded builder resources.
-- Exact APF metadata, install-path, and package validation.
-- Pocket boot-regression evidence and honest hardware qualification notes.
-- Pocket Manager catalogue parity.
-- Submit the completed ROM-free package through the openFPGA Library's Add Core process.
-
-## Download
-
-**No public V1 download is published yet.** This page is a project status page, not an installable release. A release ZIP will be linked here only after the package and required release checks are complete.
+This is a V1 candidate, not yet a stable Library release. The remaining builder check is the Miss World 2002 source archive. No public ROM payloads are present. The owner has confirmed distribution rights for this build and its release materials.
 
 BAZSET — Happy Gaming!

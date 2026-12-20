@@ -1,0 +1,614 @@
+[
+  {
+    "name": "Fantasia (940307 PCB)",
+    "setname": "fantasiaa",
+    "mra": "Fantasia (940307 PCB).mra",
+    "mra_sha256": "bfa2bc8f962ffc6e9162c6096736542e7b797e8c68946bcd61400a5afb660283",
+    "metadata_byte": 129,
+    "board_mode": 1,
+    "high_score_profile": 1,
+    "rotation": "vertical (cw)",
+    "buttons": {
+      "names": "Shot,Shot 2,Start,Coin,Service,Tilt,Pause",
+      "default": "A,B,Start,Select,R,L,X",
+      "count": "2"
+    },
+    "rom_zip": "fantasiaa.zip|fantasia.zip",
+    "rom_image_bytes": 11534336,
+    "indexed_chip_parts": 17
+  },
+  {
+    "name": "Fantasia (940429 PCB, set 1)",
+    "setname": "fantasia",
+    "mra": "Fantasia (940429 PCB, set 1).mra",
+    "mra_sha256": "4f7d2777c467d6f8f98cd2f57b25ad92f67097f9de41c295e6b574735fa9b117",
+    "metadata_byte": 129,
+    "board_mode": 1,
+    "high_score_profile": 1,
+    "rotation": "vertical (cw)",
+    "buttons": {
+      "names": "Shot,Shot 2,Start,Coin,Service,Tilt,Pause",
+      "default": "A,B,Start,Select,R,L,X",
+      "count": "2"
+    },
+    "rom_zip": "fantasia.zip",
+    "rom_image_bytes": 11534336,
+    "indexed_chip_parts": 17
+  },
+  {
+    "name": "Fantasia (940429 PCB, set 2)",
+    "setname": "fantasiab",
+    "mra": "Fantasia (940429 PCB, set 2).mra",
+    "mra_sha256": "c9aea560341c7c45bbcfe3d8e48c4df33156ba2e61ce2fb9f32e4240a5b02a26",
+    "metadata_byte": 129,
+    "board_mode": 1,
+    "high_score_profile": 1,
+    "rotation": "vertical (cw)",
+    "buttons": {
+      "names": "Shot,Shot 2,Start,Coin,Service,Tilt,Pause",
+      "default": "A,B,Start,Select,R,L,X",
+      "count": "2"
+    },
+    "rom_zip": "fantasiab.zip|fantasia.zip",
+    "rom_image_bytes": 11534336,
+    "indexed_chip_parts": 17
+  },
+  {
+    "name": "Fantasia (940803 PCB)",
+    "setname": "fantasian",
+    "mra": "Fantasia (940803 PCB).mra",
+    "mra_sha256": "4bf477c942fa8b336eb6dabd23efafea54c42b8a30de03b0352a9236640741f6",
+    "metadata_byte": 130,
+    "board_mode": 2,
+    "high_score_profile": 1,
+    "rotation": "vertical (cw)",
+    "buttons": {
+      "names": "Shot,Shot 2,Start,Coin,Service,Tilt,Pause",
+      "default": "A,B,Start,Select,R,L,X",
+      "count": "2"
+    },
+    "rom_zip": "fantasian.zip|fantasia.zip",
+    "rom_image_bytes": 11534336,
+    "indexed_chip_parts": 13
+  },
+  {
+    "name": "Fantasia II (1998)",
+    "setname": "fantsia2n",
+    "mra": "Fantasia II (1998).mra",
+    "mra_sha256": "7791f94192177f2e32913ca13c61d0bc9c7fb4383484bbad97fc294075b15c9d",
+    "metadata_byte": 5,
+    "board_mode": 5,
+    "high_score_profile": 2,
+    "rotation": "horizontal",
+    "buttons": {
+      "names": "Shot,Shot 2,Start,Coin,Service,Tilt,Pause",
+      "default": "A,B,Start,Select,R,L,X",
+      "count": "2"
+    },
+    "rom_zip": "fantsia2n.zip|fantsia2.zip",
+    "rom_image_bytes": 11534336,
+    "indexed_chip_parts": 14
+  },
+  {
+    "name": "Fantasia II (Explicit)",
+    "setname": "fantsia2",
+    "mra": "Fantasia II (Explicit).mra",
+    "mra_sha256": "02a70fc625a93cbb682929be8226db130ea1c0e3987bce7f9a1338aa63f462b5",
+    "metadata_byte": 5,
+    "board_mode": 5,
+    "high_score_profile": 2,
+    "rotation": "horizontal",
+    "buttons": {
+      "names": "Shot,Shot 2,Start,Coin,Service,Tilt,Pause",
+      "default": "A,B,Start,Select,R,L,X",
+      "count": "2"
+    },
+    "rom_zip": "fantsia2.zip",
+    "rom_image_bytes": 11534336,
+    "indexed_chip_parts": 14
+  },
+  {
+    "name": "Fantasia II (Less Explicit)",
+    "setname": "fantsia2a",
+    "mra": "Fantasia II (Less Explicit).mra",
+    "mra_sha256": "fd73706d2be8167eff6d5b0524ea6c4866e4cbd474db4ec4aac26a2a0a828c33",
+    "metadata_byte": 5,
+    "board_mode": 5,
+    "high_score_profile": 2,
+    "rotation": "horizontal",
+    "buttons": {
+      "names": "Shot,Shot 2,Start,Coin,Service,Tilt,Pause",
+      "default": "A,B,Start,Select,R,L,X",
+      "count": "2"
+    },
+    "rom_zip": "fantsia2a.zip|fantsia2.zip",
+    "rom_image_bytes": 11534336,
+    "indexed_chip_parts": 14
+  },
+  {
+    "name": "Fantasy '95",
+    "setname": "fantsy95",
+    "mra": "Fantasy '95.mra",
+    "mra_sha256": "84c0cc1cc97374b6098778350b6ada4a7969ec09fa34659ea33c406287b4e1f4",
+    "metadata_byte": 130,
+    "board_mode": 2,
+    "high_score_profile": 1,
+    "rotation": "vertical (cw)",
+    "buttons": {
+      "names": "Shot,Shot 2,Start,Coin,Service,Tilt,Pause",
+      "default": "A,B,Start,Select,R,L,X",
+      "count": "2"
+    },
+    "rom_zip": "fantsy95.zip|newfant.zip",
+    "rom_image_bytes": 11534336,
+    "indexed_chip_parts": 13
+  },
+  {
+    "name": "Gals Hustler (set 1)",
+    "setname": "galhustl",
+    "mra": "Gals Hustler (set 1).mra",
+    "mra_sha256": "cedce0f7d72d9403b4b7634372bab16470dff933a5489bc51096f87ada3b6772",
+    "metadata_byte": 7,
+    "board_mode": 7,
+    "high_score_profile": 0,
+    "rotation": "horizontal",
+    "buttons": {
+      "names": "Shot,Shot 2,Button 3,Start,Coin,Pause",
+      "default": "A,B,X,Start,Select,Y",
+      "count": "3"
+    },
+    "rom_zip": "galhustl.zip|pgalvip.zip",
+    "rom_image_bytes": 11534336,
+    "indexed_chip_parts": 5
+  },
+  {
+    "name": "Gals Hustler (set 2)",
+    "setname": "galhustla",
+    "mra": "Gals Hustler (set 2).mra",
+    "mra_sha256": "d6276ff552f6160ac8f7acc61f769fa848214d5255d9ba37ae32470626b84b08",
+    "metadata_byte": 7,
+    "board_mode": 7,
+    "high_score_profile": 0,
+    "rotation": "horizontal",
+    "buttons": {
+      "names": "Shot,Shot 2,Button 3,Start,Coin,Pause",
+      "default": "A,B,X,Start,Select,Y",
+      "count": "3"
+    },
+    "rom_zip": "galhustla.zip|pgalvip.zip|galhustl.zip",
+    "rom_image_bytes": 11534336,
+    "indexed_chip_parts": 5
+  },
+  {
+    "name": "Gals Panic (Export, EXPRO-02 PCB)",
+    "setname": "galsnew",
+    "mra": "Gals Panic (Export, EXPRO-02 PCB).mra",
+    "mra_sha256": "6c5e826ce55bb19767e82414a5b225cfb18ad28e9d03ff7d148522fb6c11b0ec",
+    "metadata_byte": 128,
+    "board_mode": 0,
+    "high_score_profile": 3,
+    "rotation": "vertical (cw)",
+    "buttons": {
+      "names": "Shot,Shot 2,Start,Coin,Service,Tilt,Pause",
+      "default": "A,B,Start,Select,R,L,X",
+      "count": "2"
+    },
+    "rom_zip": "galsnew.zip|galpanic.zip",
+    "rom_image_bytes": 11534336,
+    "indexed_chip_parts": 18
+  },
+  {
+    "name": "Gals Panic (Japan, EXPRO-02 PCB)",
+    "setname": "galsnewj",
+    "mra": "Gals Panic (Japan, EXPRO-02 PCB).mra",
+    "mra_sha256": "b88f72ce97336cfaf24b012b7e5002ab9a616bbcf9dedcc1253edaa94effc481",
+    "metadata_byte": 128,
+    "board_mode": 0,
+    "high_score_profile": 3,
+    "rotation": "vertical (cw)",
+    "buttons": {
+      "names": "Shot,Shot 2,Start,Coin,Service,Tilt,Pause",
+      "default": "A,B,Start,Select,R,L,X",
+      "count": "2"
+    },
+    "rom_zip": "galsnewj.zip|galsnew.zip|galpanic.zip",
+    "rom_image_bytes": 11534336,
+    "indexed_chip_parts": 17
+  },
+  {
+    "name": "Gals Panic (Korea, EXPRO-02 PCB)",
+    "setname": "galsnewk",
+    "mra": "Gals Panic (Korea, EXPRO-02 PCB).mra",
+    "mra_sha256": "fa21be4ff249dd63f2b464f1633adf04ba71d0b07176ef73bd75fb74f12e3831",
+    "metadata_byte": 128,
+    "board_mode": 0,
+    "high_score_profile": 3,
+    "rotation": "vertical (cw)",
+    "buttons": {
+      "names": "Shot,Shot 2,Start,Coin,Service,Tilt,Pause",
+      "default": "A,B,Start,Select,R,L,X",
+      "count": "2"
+    },
+    "rom_zip": "galsnewk.zip|galsnew.zip|galpanic.zip",
+    "rom_image_bytes": 11534336,
+    "indexed_chip_parts": 19
+  },
+  {
+    "name": "Gals Panic (Taiwan, EXPRO-02 PCB)",
+    "setname": "galsnewt",
+    "mra": "Gals Panic (Taiwan, EXPRO-02 PCB).mra",
+    "mra_sha256": "61e4067681d045029cd30f9c32154b7070b79b5cb5c2ce979454d47213187420",
+    "metadata_byte": 128,
+    "board_mode": 0,
+    "high_score_profile": 3,
+    "rotation": "vertical (cw)",
+    "buttons": {
+      "names": "Shot,Shot 2,Start,Coin,Service,Tilt,Pause",
+      "default": "A,B,Start,Select,R,L,X",
+      "count": "2"
+    },
+    "rom_zip": "galsnewt.zip|galsnew.zip|galpanic.zip",
+    "rom_image_bytes": 11534336,
+    "indexed_chip_parts": 18
+  },
+  {
+    "name": "Gals Panic (US, EXPRO-02 PCB)",
+    "setname": "galsnewu",
+    "mra": "Gals Panic (US, EXPRO-02 PCB).mra",
+    "mra_sha256": "15b2ea285b69f46d6bfaee881dc20d21e1ce919c90810ac300b08ca822664167",
+    "metadata_byte": 128,
+    "board_mode": 0,
+    "high_score_profile": 3,
+    "rotation": "vertical (cw)",
+    "buttons": {
+      "names": "Shot,Shot 2,Start,Coin,Service,Tilt,Pause",
+      "default": "A,B,Start,Select,R,L,X",
+      "count": "2"
+    },
+    "rom_zip": "galsnewu.zip|galsnew.zip|galpanic.zip",
+    "rom_image_bytes": 11534336,
+    "indexed_chip_parts": 19
+  },
+  {
+    "name": "Hot Night",
+    "setname": "hotnight",
+    "mra": "Hot Night.mra",
+    "mra_sha256": "a08369ec1c8a808c70fe069bd794773ba60097bb7021144f187fbf01b39d1d03",
+    "metadata_byte": 130,
+    "board_mode": 2,
+    "high_score_profile": 5,
+    "rotation": "vertical (cw)",
+    "buttons": {
+      "names": "Shot,Shot 2,Start,Coin,Service,Tilt,Pause",
+      "default": "A,B,Start,Select,R,L,X",
+      "count": "2"
+    },
+    "rom_zip": "hotnight.zip|newfant.zip|fantsy95.zip",
+    "rom_image_bytes": 11534336,
+    "indexed_chip_parts": 13
+  },
+  {
+    "name": "Miss Mister World '96 (Nude)",
+    "setname": "missmw96",
+    "mra": "Miss Mister World '96 (Nude).mra",
+    "mra_sha256": "5c623720fa7fbbcb387673f9f25a6ff97ddb829bbcc1e9f5edd3008a772ee1d1",
+    "metadata_byte": 2,
+    "board_mode": 2,
+    "high_score_profile": 4,
+    "rotation": "horizontal",
+    "buttons": {
+      "names": "Shot,Shot 2,Start,Coin,Service,Tilt,Pause",
+      "default": "A,B,Start,Select,R,L,X",
+      "count": "2"
+    },
+    "rom_zip": "missmw96.zip|missw96.zip",
+    "rom_image_bytes": 11534336,
+    "indexed_chip_parts": 11
+  },
+  {
+    "name": "Miss World '96 (Nude) (C-3000A PCB, set 1)",
+    "setname": "missw96",
+    "mra": "Miss World '96 (Nude) (C-3000A PCB, set 1).mra",
+    "mra_sha256": "54abfc4680201adf3d911e27e88d791963ac31f6e852fe4a7d2b6fc173e4bc9a",
+    "metadata_byte": 2,
+    "board_mode": 2,
+    "high_score_profile": 4,
+    "rotation": "horizontal",
+    "buttons": {
+      "names": "Shot,Shot 2,Start,Coin,Service,Tilt,Pause",
+      "default": "A,B,Start,Select,R,L,X",
+      "count": "2"
+    },
+    "rom_zip": "missw96.zip",
+    "rom_image_bytes": 11534336,
+    "indexed_chip_parts": 11
+  },
+  {
+    "name": "Miss World '96 (Nude) (C-3000A PCB, set 2)",
+    "setname": "missw96a",
+    "mra": "Miss World '96 (Nude) (C-3000A PCB, set 2).mra",
+    "mra_sha256": "87df1eb82b11879c9bf381c68b062e43363ca74fde7e48587656cf359726a1e7",
+    "metadata_byte": 2,
+    "board_mode": 2,
+    "high_score_profile": 4,
+    "rotation": "horizontal",
+    "buttons": {
+      "names": "Shot,Shot 2,Start,Coin,Service,Tilt,Pause",
+      "default": "A,B,Start,Select,R,L,X",
+      "count": "2"
+    },
+    "rom_zip": "missw96a.zip|missw96.zip",
+    "rom_image_bytes": 11534336,
+    "indexed_chip_parts": 11
+  },
+  {
+    "name": "Miss World '96 (Nude) (C-3000A PCB, set 3)",
+    "setname": "missw96b",
+    "mra": "Miss World '96 (Nude) (C-3000A PCB, set 3).mra",
+    "mra_sha256": "8bb854ef432bdefd8464827ef8aacdc83af2818683c8b83aeb3af0c4d9596e64",
+    "metadata_byte": 2,
+    "board_mode": 2,
+    "high_score_profile": 4,
+    "rotation": "horizontal",
+    "buttons": {
+      "names": "Shot,Shot 2,Start,Coin,Service,Tilt,Pause",
+      "default": "A,B,Start,Select,R,L,X",
+      "count": "2"
+    },
+    "rom_zip": "missw96b.zip|missw96.zip",
+    "rom_image_bytes": 11534336,
+    "indexed_chip_parts": 11
+  },
+  {
+    "name": "Miss World '96 (Nude) (C-3000B PCB)",
+    "setname": "missw96c",
+    "mra": "Miss World '96 (Nude) (C-3000B PCB).mra",
+    "mra_sha256": "ca6a566d7e547f5930e2fc2ec4e7c577b1c1efa7ce2551199463f3f5a10f370f",
+    "metadata_byte": 2,
+    "board_mode": 2,
+    "high_score_profile": 4,
+    "rotation": "horizontal",
+    "buttons": {
+      "names": "Shot,Shot 2,Start,Coin,Service,Tilt,Pause",
+      "default": "A,B,Start,Select,R,L,X",
+      "count": "2"
+    },
+    "rom_zip": "missw96c.zip|missw96.zip",
+    "rom_image_bytes": 11534336,
+    "indexed_chip_parts": 11
+  },
+  {
+    "name": "Miss World 2002 (Daigom license)",
+    "setname": "missw02d",
+    "mra": "Miss World 2002 (Daigom license).mra",
+    "mra_sha256": "7d36078d10e55f8217c483fd61edbc753f61dd44f0b9954e0de5a5eb0096e710",
+    "metadata_byte": 5,
+    "board_mode": 5,
+    "high_score_profile": 7,
+    "rotation": "horizontal",
+    "buttons": {
+      "names": "Shot,Shot 2,Start,Coin,Service,Tilt,Pause",
+      "default": "A,B,Start,Select,R,L,X",
+      "count": "2"
+    },
+    "rom_zip": "missw02d.zip|missw02.zip|fantsia2.zip",
+    "rom_image_bytes": 11534336,
+    "indexed_chip_parts": 8
+  },
+  {
+    "name": "Miss World 2002",
+    "setname": "missw02",
+    "mra": "Miss World 2002.mra",
+    "mra_sha256": "88e24427bc2964c066c371c4e87da62e2d03f0ec95fc6d85728bd2840c0d946f",
+    "metadata_byte": 5,
+    "board_mode": 5,
+    "high_score_profile": 7,
+    "rotation": "horizontal",
+    "buttons": {
+      "names": "Shot,Shot 2,Start,Coin,Service,Tilt,Pause",
+      "default": "A,B,Start,Select,R,L,X",
+      "count": "2"
+    },
+    "rom_zip": "missw02.zip|fantsia2.zip",
+    "rom_image_bytes": 11534336,
+    "indexed_chip_parts": 8
+  },
+  {
+    "name": "New Fantasia (1994 copyright)",
+    "setname": "newfanta",
+    "mra": "New Fantasia (1994 copyright).mra",
+    "mra_sha256": "773937bc5a5f7fc75a9abfaa4c72161c19d8332d18cc9f932100b06fc29c72e2",
+    "metadata_byte": 130,
+    "board_mode": 2,
+    "high_score_profile": 5,
+    "rotation": "vertical (cw)",
+    "buttons": {
+      "names": "Shot,Shot 2,Start,Coin,Service,Tilt,Pause",
+      "default": "A,B,Start,Select,R,L,X",
+      "count": "2"
+    },
+    "rom_zip": "newfanta.zip|newfant.zip|fantsy95.zip",
+    "rom_image_bytes": 11534336,
+    "indexed_chip_parts": 13
+  },
+  {
+    "name": "New Fantasia (1995 copyright)",
+    "setname": "newfant",
+    "mra": "New Fantasia (1995 copyright).mra",
+    "mra_sha256": "6825961f592d159e75d4c86a3a4c8f6df728c32fc38861b866ea80a88b2dca77",
+    "metadata_byte": 130,
+    "board_mode": 2,
+    "high_score_profile": 5,
+    "rotation": "vertical (cw)",
+    "buttons": {
+      "names": "Shot,Shot 2,Start,Coin,Service,Tilt,Pause",
+      "default": "A,B,Start,Select,R,L,X",
+      "count": "2"
+    },
+    "rom_zip": "newfant.zip",
+    "rom_image_bytes": 11534336,
+    "indexed_chip_parts": 13
+  },
+  {
+    "name": "Pocket Gals V.I.P (set 1)",
+    "setname": "pgalvip",
+    "mra": "Pocket Gals V.I.P (set 1).mra",
+    "mra_sha256": "3e80fc3e8d0b60984878eb0386efedce1b5a32f5c7c57fa1b9be9f410ab58af9",
+    "metadata_byte": 7,
+    "board_mode": 7,
+    "high_score_profile": 0,
+    "rotation": "horizontal",
+    "buttons": {
+      "names": "Shot,Shot 2,Button 3,Start,Coin,Pause",
+      "default": "A,B,X,Start,Select,Y",
+      "count": "3"
+    },
+    "rom_zip": "pgalvip.zip|galhustl.zip",
+    "rom_image_bytes": 11534336,
+    "indexed_chip_parts": 7
+  },
+  {
+    "name": "Pocket Gals V.I.P (set 2)",
+    "setname": "pgalvipa",
+    "mra": "Pocket Gals V.I.P (set 2).mra",
+    "mra_sha256": "edcfc4e911cc28a0229eeaa6105d962d1e5d8a44b2a3841e8c8e621020ac6e1f",
+    "metadata_byte": 7,
+    "board_mode": 7,
+    "high_score_profile": 0,
+    "rotation": "horizontal",
+    "buttons": {
+      "names": "Shot,Shot 2,Button 3,Start,Coin,Pause",
+      "default": "A,B,X,Start,Select,Y",
+      "count": "3"
+    },
+    "rom_zip": "pgalvipa.zip|pgalvip.zip|galhustl.zip",
+    "rom_image_bytes": 11534336,
+    "indexed_chip_parts": 5
+  },
+  {
+    "name": "Super Miss World",
+    "setname": "smissw",
+    "mra": "Super Miss World.mra",
+    "mra_sha256": "a8366d02712c6dd6f468632f4727529fadaea1a58fab1e44b9129bce2cb5ccb7",
+    "metadata_byte": 4,
+    "board_mode": 4,
+    "high_score_profile": 6,
+    "rotation": "horizontal",
+    "buttons": {
+      "names": "Shot,Shot 2,Start,Coin,Service,Tilt,Pause",
+      "default": "A,B,Start,Select,R,L,X",
+      "count": "2"
+    },
+    "rom_zip": "smissw.zip|missw96.zip",
+    "rom_image_bytes": 11534336,
+    "indexed_chip_parts": 11
+  },
+  {
+    "name": "Super Model II",
+    "setname": "supmodl2",
+    "mra": "Super Model II.mra",
+    "mra_sha256": "c8e8faf889ae529537482db49646f72c7cf5ab91f9febaea4c7a1af9775fbbb2",
+    "metadata_byte": 6,
+    "board_mode": 6,
+    "high_score_profile": 7,
+    "rotation": "horizontal",
+    "buttons": {
+      "names": "Shot,Shot 2,Start,Coin,Service,Tilt,Pause",
+      "default": "A,B,Start,Select,R,L,X",
+      "count": "2"
+    },
+    "rom_zip": "supmodl2.zip|fantsia2.zip",
+    "rom_image_bytes": 11534336,
+    "indexed_chip_parts": 14
+  },
+  {
+    "name": "Super Model",
+    "setname": "supmodel",
+    "mra": "Super Model.mra",
+    "mra_sha256": "2c281e40a9969f8cd2ed3c5d2ab3e79a9bb23a0c39db25bfadfb7ea051fec8f3",
+    "metadata_byte": 131,
+    "board_mode": 3,
+    "high_score_profile": 1,
+    "rotation": "vertical (cw)",
+    "buttons": {
+      "names": "Shot,Shot 2,Start,Coin,Service,Tilt,Pause",
+      "default": "A,B,Start,Select,R,L,X",
+      "count": "2"
+    },
+    "rom_zip": "supmodel.zip|fantsy95.zip",
+    "rom_image_bytes": 11534336,
+    "indexed_chip_parts": 13
+  },
+  {
+    "name": "WOW New Fantasia (Explicit)",
+    "setname": "wownfant",
+    "mra": "WOW New Fantasia (Explicit).mra",
+    "mra_sha256": "35ab2c084b4bf67f95ce5eeee30a01d0d19749447563c304ae0ef4ca6be02454",
+    "metadata_byte": 5,
+    "board_mode": 5,
+    "high_score_profile": 7,
+    "rotation": "horizontal",
+    "buttons": {
+      "names": "Shot,Shot 2,Start,Coin,Service,Tilt,Pause",
+      "default": "A,B,Start,Select,R,L,X",
+      "count": "2"
+    },
+    "rom_zip": "wownfant.zip|fantsia2.zip|missw02.zip",
+    "rom_image_bytes": 11534336,
+    "indexed_chip_parts": 8
+  },
+  {
+    "name": "WOW New Fantasia",
+    "setname": "wownfanta",
+    "mra": "WOW New Fantasia.mra",
+    "mra_sha256": "6cb2887bfda3f5c28db7b89ba825426c4bc1120b0a09da7eee9c44d9c0945422",
+    "metadata_byte": 5,
+    "board_mode": 5,
+    "high_score_profile": 7,
+    "rotation": "horizontal",
+    "buttons": {
+      "names": "Shot,Shot 2,Start,Coin,Service,Tilt,Pause",
+      "default": "A,B,Start,Select,R,L,X",
+      "count": "2"
+    },
+    "rom_zip": "wownfanta.zip|wownfant.zip|fantsia2.zip|missw02.zip",
+    "rom_image_bytes": 11534336,
+    "indexed_chip_parts": 8
+  },
+  {
+    "name": "Zip & Zap (Explicit)",
+    "setname": "zipzap",
+    "mra": "Zip & Zap (Explicit).mra",
+    "mra_sha256": "44fb2b4888c8d6c1b709299f7bf6039ca7f8e3a5dceb49fe03f78582f93d9a5d",
+    "metadata_byte": 136,
+    "board_mode": 8,
+    "high_score_profile": 8,
+    "rotation": "vertical (cw)",
+    "buttons": {
+      "names": "Shot,Shot 2,Button 3,Start,Coin,Pause",
+      "default": "A,B,X,Start,Select,Y",
+      "count": "3"
+    },
+    "rom_zip": "zipzap.zip",
+    "rom_image_bytes": 11534336,
+    "indexed_chip_parts": 13
+  },
+  {
+    "name": "Zip & Zap (Less Explicit)",
+    "setname": "zipzapa",
+    "mra": "Zip & Zap (Less Explicit).mra",
+    "mra_sha256": "42619ce2b15668908fb8055af422572ea096ccce8d5288232080aa2311cd76db",
+    "metadata_byte": 136,
+    "board_mode": 8,
+    "high_score_profile": 8,
+    "rotation": "vertical (cw)",
+    "buttons": {
+      "names": "Shot,Shot 2,Button 3,Start,Coin,Pause",
+      "default": "A,B,X,Start,Select,Y",
+      "count": "3"
+    },
+    "rom_zip": "zipzapa.zip|zipzap.zip",
+    "rom_image_bytes": 11534336,
+    "indexed_chip_parts": 16
+  }
+]

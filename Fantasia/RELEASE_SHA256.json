@@ -1,0 +1,64 @@
+{
+    "schema_version":  1,
+    "core":  "bazset.EXPRO02",
+    "platform":  "expro02",
+    "version":  "1.0.0",
+    "build":  "P037",
+    "status":  "candidate",
+    "zip":  {
+                "file":  "EXPRO02_Pocket_1.0.0_P037_CANDIDATE.zip",
+                "bytes":  893243,
+                "sha256":  "805424b615db30544f10defaeb827fb0fa6c8042906871119cf2da45e79dbeca"
+            },
+    "rom_builder":  {
+                        "file":  "BAZSET_EXPRO02_ROM_Builder.exe",
+                        "bytes":  144896,
+                        "sha256":  "853aa50217ac860b9a21030407fa7bceee457a8853f50f3e7ee25a28fcc2cf80",
+                        "native_gui":  true,
+                        "verified_variants":  33,
+                        "total_variants":  34,
+                        "pending_set":  "missw02",
+                        "pending_reason":  "missw02.zip is not present in the local MAME archive folders"
+                    },
+    "bitstream":  {
+                      "file":  "Cores/bazset.EXPRO02/bitstream.rbf_r",
+                      "bytes":  1857676,
+                      "sha256":  "9bd40389cae74887ad5172e71c2a8a2ac1f8144204859ebe90a56dcbfe4cfa44",
+                      "original_rbf_sha256":  "5732268487abade39b1b51d74e5c3094406f144a3208e175b659f5cdebb4ad8b",
+                      "original_rbf_bytes":  1857676
+                  },
+    "icon":  {
+                 "file":  "Cores/bazset.EXPRO02/icon.bin",
+                 "bytes":  2592,
+                 "sha256":  "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+                 "required_sha256":  "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873"
+             },
+    "presets":  {
+                    "input":  34,
+                    "interact":  34,
+                    "display_portrait":  16,
+                    "display_landscape":  18
+                },
+    "roms":  {
+                 "included":  0,
+                 "game_rom_files":  0,
+                 "mame_archives":  0,
+                 "generated_exp2_assets":  0
+             },
+    "mra":  {
+                "direct_converter":  "unsupported custom EXP2 wrapper",
+                "documented_sets":  34,
+                "installable_mra_files":  0,
+                "notice":  "mra/README.md"
+            },
+    "source":  {
+                   "path":  "source/",
+                   "files":  262,
+                   "lock_sha256":  "44af6b4a49016e4629fa1d163a8170acb54b1171a333b0a8f4c857ef442724b5"
+               },
+    "owner_statement":  "Owner confirmed on 2026-12-20 that P037 is perfect and that they have the rights to upload and distribute this build.",
+    "quartus_rebuild_performed":  false,
+    "library_submission":  "pending review request",
+    "website_url":  "https://bazset.github.io/OpenFPGA_BAZSET/#fantasia",
+    "github_page":  "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Fantasia/README.md"
+}

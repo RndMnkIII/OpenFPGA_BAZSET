@@ -1,0 +1,492 @@
+{
+    "game":  "EXPRO02 Arcade Collection",
+    "publisher":  "Kaneko / Comad",
+    "core_version":  "1.0.0",
+    "mame_version":  "0.289",
+    "asset_directory":  "Assets/expro02/common",
+    "variants":  [
+                     {
+                         "title":  "Fantasia (940307 PCB)",
+                         "output":  "Fantasia (940307 PCB).bin",
+                         "archives":  [
+                                          "fantasiaa.zip",
+                                          "fantasia.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"fantasiaa.zip|fantasia.zip\"\u003e\u003c!-- main/program+bitmap data: fixed slot 0x500000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"prog2_16.ue17\" crc=\"0b41ad10\" map=\"0001\" /\u003e\u003cpart name=\"prog1_13.ud17\" crc=\"a3748726\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"i-scr6_9.ue16b\" crc=\"2a588393\" map=\"0001\" /\u003e\u003cpart name=\"i-scr5_5.ue16a\" crc=\"6160e0f0\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"i-scr4_8.ue15b\" crc=\"f776b743\" map=\"0001\" /\u003e\u003cpart name=\"i-scr3_4.ue15a\" crc=\"5df0dff2\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"i-scr2_7.ue14b\" crc=\"5707d861\" map=\"0001\" /\u003e\u003cpart name=\"i-scr1_3.ue14a\" crc=\"36cb811a\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"imag2_10.ue20b\" crc=\"1f14a395\" map=\"0001\" /\u003e\u003cpart name=\"imag1_6.ue20a\" crc=\"faf870e4\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003c!-- Kaneko sprite ROM: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"obj1_17.u5\" crc=\"aadb6eb7\" /\u003e\u003cpart repeat=\"0x180000\"\u003e FF \u003c/part\u003e\u003c!-- MSM6295 samples: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"music1_1.ub6\" crc=\"af0be817\" /\u003e\u003cpart name=\"music2_2.uc6\" crc=\"4cd4d6c3\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- VIEW2 raw/encrypted tiles: fixed slot 0x200000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"g-scr1_12.ul16a\" crc=\"4bd25be6\" map=\"0001\" /\u003e\u003cpart name=\"g-scr2_15.ul16b\" crc=\"46666768\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"g-scr3_11.ul19a\" crc=\"6d00a4c5\" map=\"0001\" /\u003e\u003cpart name=\"g-scr4_14.ul19b\" crc=\"4e7e6ed4\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003c/rom\u003e",
+                         "size":  11534352,
+                         "sha256":  "ec6254569b332ce0ea777ce20fe05310ea4ab4055885b54f40d82f2ce4a6e1a3",
+                         "metadata_byte":  129,
+                         "setname":  "fantasiaa",
+                         "mra_sha256":  "bfa2bc8f962ffc6e9162c6096736542e7b797e8c68946bcd61400a5afb660283"
+                     },
+                     {
+                         "title":  "Fantasia (940429 PCB, set 1)",
+                         "output":  "Fantasia (940429 PCB, set 1).bin",
+                         "archives":  [
+                                          "fantasia.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"fantasia.zip\"\u003e\u003c!-- main/program+bitmap data: fixed slot 0x500000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"16.pro2\" crc=\"e27c6c57\" map=\"0001\" /\u003e\u003cpart name=\"13.pro1\" crc=\"68d27413\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"9.fg_ind87\" crc=\"2a588393\" map=\"0001\" /\u003e\u003cpart name=\"5.fg_ind83\" crc=\"6160e0f0\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"8.fg_ind86\" crc=\"f776b743\" map=\"0001\" /\u003e\u003cpart name=\"4.fg_ind82\" crc=\"5df0dff2\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"7.fg_ind85\" crc=\"5707d861\" map=\"0001\" /\u003e\u003cpart name=\"3.fg_ind81\" crc=\"36cb811a\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"10.imag2\" crc=\"1f14a395\" map=\"0001\" /\u003e\u003cpart name=\"6.imag1\" crc=\"faf870e4\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003c!-- Kaneko sprite ROM: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"17.scr3\" crc=\"aadb6eb7\" /\u003e\u003cpart repeat=\"0x180000\"\u003e FF \u003c/part\u003e\u003c!-- MSM6295 samples: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"2.music1\" crc=\"22955efb\" /\u003e\u003cpart name=\"1.music2\" crc=\"4cd4d6c3\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- VIEW2 raw/encrypted tiles: fixed slot 0x200000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"12.obj1\" crc=\"4bd25be6\" map=\"0001\" /\u003e\u003cpart name=\"15.obj3\" crc=\"46666768\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"11.obj2\" crc=\"6d00a4c5\" map=\"0001\" /\u003e\u003cpart name=\"14.obj4\" crc=\"4e7e6ed4\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003c/rom\u003e",
+                         "size":  11534352,
+                         "sha256":  "6e1a21c2a05205d2abd5c20b64ee1aa0128d8f5c33a25b2e70fa447e1b000ef2",
+                         "metadata_byte":  129,
+                         "setname":  "fantasia",
+                         "mra_sha256":  "4f7d2777c467d6f8f98cd2f57b25ad92f67097f9de41c295e6b574735fa9b117"
+                     },
+                     {
+                         "title":  "Fantasia (940429 PCB, set 2)",
+                         "output":  "Fantasia (940429 PCB, set 2).bin",
+                         "archives":  [
+                                          "fantasiab.zip",
+                                          "fantasia.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"fantasiab.zip|fantasia.zip\"\u003e\u003c!-- main/program+bitmap data: fixed slot 0x500000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"fantasia_16\" crc=\"c5d93077\" map=\"0001\" /\u003e\u003cpart name=\"fantasia_13\" crc=\"d88529bd\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"9.fg_ind87\" crc=\"2a588393\" map=\"0001\" /\u003e\u003cpart name=\"5.fg_ind83\" crc=\"6160e0f0\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"8.fg_ind86\" crc=\"f776b743\" map=\"0001\" /\u003e\u003cpart name=\"4.fg_ind82\" crc=\"5df0dff2\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"7.fg_ind85\" crc=\"5707d861\" map=\"0001\" /\u003e\u003cpart name=\"3.fg_ind81\" crc=\"36cb811a\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"10.imag2\" crc=\"1f14a395\" map=\"0001\" /\u003e\u003cpart name=\"6.imag1\" crc=\"faf870e4\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003c!-- Kaneko sprite ROM: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"17.scr3\" crc=\"aadb6eb7\" /\u003e\u003cpart repeat=\"0x180000\"\u003e FF \u003c/part\u003e\u003c!-- MSM6295 samples: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"2.music1\" crc=\"22955efb\" /\u003e\u003cpart name=\"1.music2\" crc=\"4cd4d6c3\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- VIEW2 raw/encrypted tiles: fixed slot 0x200000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"12.obj1\" crc=\"4bd25be6\" map=\"0001\" /\u003e\u003cpart name=\"15.obj3\" crc=\"46666768\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"11.obj2\" crc=\"6d00a4c5\" map=\"0001\" /\u003e\u003cpart name=\"14.obj4\" crc=\"4e7e6ed4\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003c/rom\u003e",
+                         "size":  11534352,
+                         "sha256":  "deabaf83acf799a5795ff7451c485b763eab6d5c8d78b30e8278d7b8c95f1128",
+                         "metadata_byte":  129,
+                         "setname":  "fantasiab",
+                         "mra_sha256":  "c9aea560341c7c45bbcfe3d8e48c4df33156ba2e61ce2fb9f32e4240a5b02a26"
+                     },
+                     {
+                         "title":  "Fantasia (940803 PCB)",
+                         "output":  "Fantasia (940803 PCB).bin",
+                         "archives":  [
+                                          "fantasian.zip",
+                                          "fantasia.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"fantasian.zip|fantasia.zip\"\u003e\u003c!-- main/program+bitmap data: fixed slot 0x500000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"prog2_12.ue17\" crc=\"8bb70be1\" map=\"0001\" /\u003e\u003cpart name=\"prog1_7.ud17\" crc=\"d1616a3e\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"i-scr2_10.ue16b\" crc=\"2a588393\" map=\"0001\" /\u003e\u003cpart name=\"i-scr1_5.ue16a\" crc=\"6160e0f0\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"i-scr4_9.ue15b\" crc=\"f776b743\" map=\"0001\" /\u003e\u003cpart name=\"i-scr3_4.ue15a\" crc=\"5df0dff2\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"i-scr6_8.ue14b\" crc=\"5707d861\" map=\"0001\" /\u003e\u003cpart name=\"i-scr5_3.ue14a\" crc=\"36cb811a\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"i-scr8_11.ue20b\" crc=\"1f14a395\" map=\"0001\" /\u003e\u003cpart name=\"i-scr7_6.ue20a\" crc=\"faf870e4\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003c!-- Kaneko sprite ROM: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"obj1_13.u5\" crc=\"f99751f5\" /\u003e\u003cpart repeat=\"0x180000\"\u003e FF \u003c/part\u003e\u003c!-- MSM6295 samples: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"music1_1.ub6\" crc=\"22955efb\" /\u003e\u003cpart name=\"music2_2.uc6\" crc=\"4cd4d6c3\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- VIEW2 raw/encrypted tiles: fixed slot 0x200000 bytes --\u003e\u003cpart repeat=\"0x200000\"\u003e FF \u003c/part\u003e\u003c/rom\u003e",
+                         "size":  11534352,
+                         "sha256":  "ddce03d1d505d977eaf7f90404553167113bca1c9eeafae9122b27451078f5f5",
+                         "metadata_byte":  130,
+                         "setname":  "fantasian",
+                         "mra_sha256":  "4bf477c942fa8b336eb6dabd23efafea54c42b8a30de03b0352a9236640741f6"
+                     },
+                     {
+                         "title":  "Fantasia II (1998)",
+                         "output":  "Fantasia II (1998).bin",
+                         "archives":  [
+                                          "fantsia2n.zip",
+                                          "fantsia2.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"fantsia2n.zip|fantsia2.zip\"\u003e\u003c!-- main/program+bitmap data: fixed slot 0x500000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"prog2.g17\" crc=\"57c59972\" map=\"0001\" /\u003e\u003cpart name=\"prog1.f17\" crc=\"bf2d9a26\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"scr2.g16\" crc=\"887b1bc5\" map=\"0001\" /\u003e\u003cpart name=\"scr1.f16\" crc=\"cbba3182\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"scr4.g15\" crc=\"ce97e411\" map=\"0001\" /\u003e\u003cpart name=\"scr3.f15\" crc=\"480cc2e8\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"scr6.g14\" crc=\"b29d49de\" map=\"0001\" /\u003e\u003cpart name=\"scr5.f14\" crc=\"d5f88b83\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"scr8.g20\" crc=\"694ae2b3\" map=\"0001\" /\u003e\u003cpart name=\"scr7.f20\" crc=\"6068712c\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003c!-- Kaneko sprite ROM: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"23_obj1.u5\" crc=\"b45c9234\" /\u003e\u003cpart name=\"obj2.2i\" crc=\"ea6e3861\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- MSM6295 samples: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"music2.1b\" crc=\"23cc4f9c\" /\u003e\u003cpart name=\"music1.1a\" crc=\"864167c2\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- VIEW2 raw/encrypted tiles: fixed slot 0x200000 bytes --\u003e\u003cpart repeat=\"0x200000\"\u003e FF \u003c/part\u003e\u003c/rom\u003e",
+                         "size":  11534352,
+                         "sha256":  "a5fc223e5146eee6d00ccc85038a2ee14990dd6a704c87a163ac1324e10e2d7a",
+                         "metadata_byte":  5,
+                         "setname":  "fantsia2n",
+                         "mra_sha256":  "7791f94192177f2e32913ca13c61d0bc9c7fb4383484bbad97fc294075b15c9d"
+                     },
+                     {
+                         "title":  "Fantasia II (Explicit)",
+                         "output":  "Fantasia II (Explicit).bin",
+                         "archives":  [
+                                          "fantsia2.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"fantsia2.zip\"\u003e\u003c!-- main/program+bitmap data: fixed slot 0x500000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"prog2.g17\" crc=\"57c59972\" map=\"0001\" /\u003e\u003cpart name=\"prog1.f17\" crc=\"bf2d9a26\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"scr2.g16\" crc=\"887b1bc5\" map=\"0001\" /\u003e\u003cpart name=\"scr1.f16\" crc=\"cbba3182\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"scr4.g15\" crc=\"ce97e411\" map=\"0001\" /\u003e\u003cpart name=\"scr3.f15\" crc=\"480cc2e8\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"scr6.g14\" crc=\"b29d49de\" map=\"0001\" /\u003e\u003cpart name=\"scr5.f14\" crc=\"d5f88b83\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"scr8.g20\" crc=\"694ae2b3\" map=\"0001\" /\u003e\u003cpart name=\"scr7.f20\" crc=\"6068712c\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003c!-- Kaneko sprite ROM: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"obj1.1i\" crc=\"52e6872a\" /\u003e\u003cpart name=\"obj2.2i\" crc=\"ea6e3861\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- MSM6295 samples: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"music2.1b\" crc=\"23cc4f9c\" /\u003e\u003cpart name=\"music1.1a\" crc=\"864167c2\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- VIEW2 raw/encrypted tiles: fixed slot 0x200000 bytes --\u003e\u003cpart repeat=\"0x200000\"\u003e FF \u003c/part\u003e\u003c/rom\u003e",
+                         "size":  11534352,
+                         "sha256":  "2f8a36f51b3018119349ec1d0e0ae7261b5e1fd78739c5fbd54ed53d9b91013d",
+                         "metadata_byte":  5,
+                         "setname":  "fantsia2",
+                         "mra_sha256":  "02a70fc625a93cbb682929be8226db130ea1c0e3987bce7f9a1338aa63f462b5"
+                     },
+                     {
+                         "title":  "Fantasia II (Less Explicit)",
+                         "output":  "Fantasia II (Less Explicit).bin",
+                         "archives":  [
+                                          "fantsia2a.zip",
+                                          "fantsia2.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"fantsia2a.zip|fantsia2.zip\"\u003e\u003c!-- main/program+bitmap data: fixed slot 0x500000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"fnt2-22.bin\" crc=\"a3a92c4b\" map=\"0001\" /\u003e\u003cpart name=\"fnt2-17.bin\" crc=\"d0ce4493\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"fnt2-21.bin\" crc=\"e989c2e7\" map=\"0001\" /\u003e\u003cpart name=\"fnt2-16.bin\" crc=\"8c06d372\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"fnt2-20.bin\" crc=\"6e9f1e65\" map=\"0001\" /\u003e\u003cpart name=\"fnt2-15.bin\" crc=\"85cbeb2b\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"fnt2-19.bin\" crc=\"7953226a\" map=\"0001\" /\u003e\u003cpart name=\"fnt2-14.bin\" crc=\"10d8ccff\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"fnt2-18.bin\" crc=\"4cdaeda3\" map=\"0001\" /\u003e\u003cpart name=\"fnt2-13.bin\" crc=\"68c7f042\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003c!-- Kaneko sprite ROM: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"obj1.1i\" crc=\"52e6872a\" /\u003e\u003cpart name=\"obj2.2i\" crc=\"ea6e3861\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- MSM6295 samples: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"music2.1b\" crc=\"23cc4f9c\" /\u003e\u003cpart name=\"music1.1a\" crc=\"864167c2\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- VIEW2 raw/encrypted tiles: fixed slot 0x200000 bytes --\u003e\u003cpart repeat=\"0x200000\"\u003e FF \u003c/part\u003e\u003c/rom\u003e",
+                         "size":  11534352,
+                         "sha256":  "e492fa422ba21acdb0ef1827bf40dd981e287286914d756dfed95cc0d41f511f",
+                         "metadata_byte":  5,
+                         "setname":  "fantsia2a",
+                         "mra_sha256":  "fd73706d2be8167eff6d5b0524ea6c4866e4cbd474db4ec4aac26a2a0a828c33"
+                     },
+                     {
+                         "title":  "Fantasy \u002795",
+                         "output":  "Fantasy \u002795.bin",
+                         "archives":  [
+                                          "fantsy95.zip",
+                                          "newfant.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"fantsy95.zip|newfant.zip\"\u003e\u003c!-- main/program+bitmap data: fixed slot 0x500000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"prog2.12\" crc=\"1e684da7\" map=\"0001\" /\u003e\u003cpart name=\"prog1.7\" crc=\"dc4e4f6b\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"i-scr2.10\" crc=\"ab8756ff\" map=\"0001\" /\u003e\u003cpart name=\"i-scr1.5\" crc=\"d8e2ef77\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"i-scr4.9\" crc=\"4e52eb23\" map=\"0001\" /\u003e\u003cpart name=\"i-scr3.4\" crc=\"797731f8\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"i-scr6.8\" crc=\"6f8e5239\" map=\"0001\" /\u003e\u003cpart name=\"i-scr5.3\" crc=\"85420e3f\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"i-scr8.11\" crc=\"33db8177\" map=\"0001\" /\u003e\u003cpart name=\"i-scr7.6\" crc=\"8662dd01\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003c!-- Kaneko sprite ROM: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"obj1.13\" crc=\"832cd451\" /\u003e\u003cpart repeat=\"0x180000\"\u003e FF \u003c/part\u003e\u003c!-- MSM6295 samples: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"music1.1\" crc=\"3117e2ef\" /\u003e\u003cpart name=\"music2.2\" crc=\"0c1109f9\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- VIEW2 raw/encrypted tiles: fixed slot 0x200000 bytes --\u003e\u003cpart repeat=\"0x200000\"\u003e FF \u003c/part\u003e\u003c/rom\u003e",
+                         "size":  11534352,
+                         "sha256":  "0a4db13c0109b25be4ecfea61c3030565b815f5471457b223c385fde7b9af679",
+                         "metadata_byte":  130,
+                         "setname":  "fantsy95",
+                         "mra_sha256":  "84c0cc1cc97374b6098778350b6ada4a7969ec09fa34659ea33c406287b4e1f4"
+                     },
+                     {
+                         "title":  "Gals Hustler (set 1)",
+                         "output":  "Gals Hustler (set 1).bin",
+                         "archives":  [
+                                          "galhustl.zip",
+                                          "pgalvip.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"galhustl.zip|pgalvip.zip\"\u003e\u003c!-- main/program+bitmap data: fixed slot 0x500000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"ue17.3\" crc=\"b2583dbb\" map=\"0001\" /\u003e\u003cpart name=\"ud17.4\" crc=\"470a3668\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cpart repeat=\"0x400000\"\u003e FF \u003c/part\u003e\u003c!-- Kaneko sprite ROM: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"galhstl5.u5\" crc=\"44a18f15\" /\u003e\u003cpart repeat=\"0x180000\"\u003e FF \u003c/part\u003e\u003c!-- MSM6295 samples: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"galhstl1.ub6\" crc=\"23848790\" /\u003e\u003cpart name=\"galhstl2.uc6\" crc=\"2168e54a\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- VIEW2 raw/encrypted tiles: fixed slot 0x200000 bytes --\u003e\u003cpart repeat=\"0x200000\"\u003e FF \u003c/part\u003e\u003c/rom\u003e",
+                         "size":  11534352,
+                         "sha256":  "9a03dff77a1bc03bb6f0676478490b34d492cc30f841fe8286932242b4a166a3",
+                         "metadata_byte":  7,
+                         "setname":  "galhustl",
+                         "mra_sha256":  "cedce0f7d72d9403b4b7634372bab16470dff933a5489bc51096f87ada3b6772"
+                     },
+                     {
+                         "title":  "Gals Hustler (set 2)",
+                         "output":  "Gals Hustler (set 2).bin",
+                         "archives":  [
+                                          "galhustla.zip",
+                                          "pgalvip.zip",
+                                          "galhustl.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"galhustla.zip|pgalvip.zip|galhustl.zip\"\u003e\u003c!-- main/program+bitmap data: fixed slot 0x500000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"afega_3.uc17\" crc=\"b811c791\" map=\"0001\" /\u003e\u003cpart name=\"afega_4.ud17\" crc=\"b9aeb643\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cpart repeat=\"0x400000\"\u003e FF \u003c/part\u003e\u003c!-- Kaneko sprite ROM: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"afega_5.u5\" crc=\"8bbffcd3\" /\u003e\u003cpart repeat=\"0x180000\"\u003e FF \u003c/part\u003e\u003c!-- MSM6295 samples: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"afega_1.ub6\" crc=\"1aac243c\" /\u003e\u003cpart name=\"afega_2.uc6\" crc=\"2168e54a\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- VIEW2 raw/encrypted tiles: fixed slot 0x200000 bytes --\u003e\u003cpart repeat=\"0x200000\"\u003e FF \u003c/part\u003e\u003c/rom\u003e",
+                         "size":  11534352,
+                         "sha256":  "41eaa19a1323982cd52d1f5322b562c3cc38a6f3be7b2dc522bede93897e6006",
+                         "metadata_byte":  7,
+                         "setname":  "galhustla",
+                         "mra_sha256":  "d6276ff552f6160ac8f7acc61f769fa848214d5255d9ba37ae32470626b84b08"
+                     },
+                     {
+                         "title":  "Gals Panic (Export, EXPRO-02 PCB)",
+                         "output":  "Gals Panic (Export, EXPRO-02 PCB).bin",
+                         "archives":  [
+                                          "galsnew.zip",
+                                          "galpanic.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"galsnew.zip|galpanic.zip\"\u003e\u003c!-- main/program+bitmap data: fixed slot 0x500000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"pm110e_u87-01.u87\" crc=\"34e1ee0d\" map=\"0001\" /\u003e\u003cpart name=\"pm109e_u88-01.u88\" crc=\"c694255a\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cpart repeat=\"0x40000\"\u003e FF \u003c/part\u003e\u003cinterleave output=\"16\"\u003e\u003cpart name=\"pm017e.u84\" crc=\"bc41b6ca\" map=\"12\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"pm005e.u85\" crc=\"d7ec650c\" map=\"0001\" /\u003e\u003cpart name=\"pm004e.u86\" crc=\"d3af52bc\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"pm001e.u73\" crc=\"90433eb1\" map=\"0001\" /\u003e\u003cpart name=\"pm000e.u74\" crc=\"5d220f3f\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"pm003e.u75\" crc=\"6bb060fd\" map=\"0001\" /\u003e\u003cpart name=\"pm002e.u76\" crc=\"713ee898\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- Kaneko sprite ROM: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"pm006e.u83\" crc=\"a7555d9a\" /\u003e\u003cpart name=\"pm206e.u82\" crc=\"cc978baa\" /\u003e\u003cpart name=\"pm018e.u94\" crc=\"f542d708\" /\u003e\u003cpart repeat=\"0x80000\"\u003e FF \u003c/part\u003e\u003c!-- MSM6295 samples: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"pm008e.u46\" crc=\"d9379ba8\" /\u003e\u003cpart name=\"pm007e.u47\" crc=\"c7ed7950\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- VIEW2 raw/encrypted tiles: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"pm013e.u89\" crc=\"10f27b05\" /\u003e\u003cpart name=\"pm014e.u90\" crc=\"2f367106\" /\u003e\u003cpart name=\"pm015e.u91\" crc=\"a563f8ef\" /\u003e\u003cpart name=\"pm016e.u92\" crc=\"c0b9494c\" /\u003e\u003c/rom\u003e",
+                         "size":  11534352,
+                         "sha256":  "456ce559612faf591b52f9a1567cd83690c2b80fde29c42fe736c2481e8c11f6",
+                         "metadata_byte":  128,
+                         "setname":  "galsnew",
+                         "mra_sha256":  "6c5e826ce55bb19767e82414a5b225cfb18ad28e9d03ff7d148522fb6c11b0ec"
+                     },
+                     {
+                         "title":  "Gals Panic (Japan, EXPRO-02 PCB)",
+                         "output":  "Gals Panic (Japan, EXPRO-02 PCB).bin",
+                         "archives":  [
+                                          "galsnewj.zip",
+                                          "galsnew.zip",
+                                          "galpanic.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"galsnewj.zip|galsnew.zip|galpanic.zip\"\u003e\u003c!-- main/program+bitmap data: fixed slot 0x500000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"pm110j.u87\" crc=\"220b6df5\" map=\"0001\" /\u003e\u003cpart name=\"pm109j.u88\" crc=\"17721444\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cpart repeat=\"0xc0000\"\u003e FF \u003c/part\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"pm005e.u85\" crc=\"d7ec650c\" map=\"0001\" /\u003e\u003cpart name=\"pm004e.u86\" crc=\"d3af52bc\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"pm001e.u73\" crc=\"90433eb1\" map=\"0001\" /\u003e\u003cpart name=\"pm000e.u74\" crc=\"5d220f3f\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"pm003e.u75\" crc=\"6bb060fd\" map=\"0001\" /\u003e\u003cpart name=\"pm002e.u76\" crc=\"713ee898\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- Kaneko sprite ROM: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"pm006e.u83\" crc=\"a7555d9a\" /\u003e\u003cpart name=\"pm206e.u82\" crc=\"cc978baa\" /\u003e\u003cpart name=\"pm018e.u94\" crc=\"f542d708\" /\u003e\u003cpart repeat=\"0x80000\"\u003e FF \u003c/part\u003e\u003c!-- MSM6295 samples: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"pm008j.u46\" crc=\"f394670e\" /\u003e\u003cpart name=\"pm007j.u47\" crc=\"06780287\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- VIEW2 raw/encrypted tiles: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"pm013e.u89\" crc=\"10f27b05\" /\u003e\u003cpart name=\"pm014e.u90\" crc=\"2f367106\" /\u003e\u003cpart name=\"pm015e.u91\" crc=\"a563f8ef\" /\u003e\u003cpart name=\"pm016e.u92\" crc=\"c0b9494c\" /\u003e\u003c/rom\u003e",
+                         "size":  11534352,
+                         "sha256":  "0ac994ca938735d25d38299e05da181f33a0c5d6fe5e5eb5e7ecb89894662cd1",
+                         "metadata_byte":  128,
+                         "setname":  "galsnewj",
+                         "mra_sha256":  "b88f72ce97336cfaf24b012b7e5002ab9a616bbcf9dedcc1253edaa94effc481"
+                     },
+                     {
+                         "title":  "Gals Panic (Korea, EXPRO-02 PCB)",
+                         "output":  "Gals Panic (Korea, EXPRO-02 PCB).bin",
+                         "archives":  [
+                                          "galsnewk.zip",
+                                          "galsnew.zip",
+                                          "galpanic.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"galsnewk.zip|galsnew.zip|galpanic.zip\"\u003e\u003c!-- main/program+bitmap data: fixed slot 0x500000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"pm110k.u87\" crc=\"babe6a71\" map=\"0001\" /\u003e\u003cpart name=\"pm109k.u88\" crc=\"e486d98f\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cpart repeat=\"0x40000\"\u003e FF \u003c/part\u003e\u003cinterleave output=\"16\"\u003e\u003cpart name=\"pm017k.u84\" crc=\"0c656fb5\" map=\"12\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"pm005k.u85\" crc=\"33b5d0e3\" map=\"0001\" /\u003e\u003cpart name=\"pm004k.u86\" crc=\"9a14c8a3\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"pm001e.u73\" crc=\"90433eb1\" map=\"0001\" /\u003e\u003cpart name=\"pm000e.u74\" crc=\"5d220f3f\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"pm003e.u75\" crc=\"6bb060fd\" map=\"0001\" /\u003e\u003cpart name=\"pm002e.u76\" crc=\"713ee898\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- Kaneko sprite ROM: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"pm006e.u83\" crc=\"a7555d9a\" /\u003e\u003cpart name=\"pm206e.u82\" crc=\"cc978baa\" /\u003e\u003cpart name=\"pm018e.u94\" crc=\"f542d708\" /\u003e\u003cpart name=\"pm19k.u93\" crc=\"c17d2989\" /\u003e\u003cpart repeat=\"0x70000\"\u003e FF \u003c/part\u003e\u003c!-- MSM6295 samples: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"pm008k.u46\" crc=\"7498483f\" /\u003e\u003cpart name=\"pm007k.u47\" crc=\"a8dc1fd5\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- VIEW2 raw/encrypted tiles: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"pm013e.u89\" crc=\"10f27b05\" /\u003e\u003cpart name=\"pm014e.u90\" crc=\"2f367106\" /\u003e\u003cpart name=\"pm015e.u91\" crc=\"a563f8ef\" /\u003e\u003cpart name=\"pm016e.u92\" crc=\"c0b9494c\" /\u003e\u003c/rom\u003e",
+                         "size":  11534352,
+                         "sha256":  "ad47f0fe5f785b17c5f1e1205066bd5b89014cacc2f234a0e4d1dd310e764e00",
+                         "metadata_byte":  128,
+                         "setname":  "galsnewk",
+                         "mra_sha256":  "fa21be4ff249dd63f2b464f1633adf04ba71d0b07176ef73bd75fb74f12e3831"
+                     },
+                     {
+                         "title":  "Gals Panic (Taiwan, EXPRO-02 PCB)",
+                         "output":  "Gals Panic (Taiwan, EXPRO-02 PCB).bin",
+                         "archives":  [
+                                          "galsnewt.zip",
+                                          "galsnew.zip",
+                                          "galpanic.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"galsnewt.zip|galsnew.zip|galpanic.zip\"\u003e\u003c!-- main/program+bitmap data: fixed slot 0x500000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"pm110t_u87-01.u87\" crc=\"356c65de\" map=\"0001\" /\u003e\u003cpart name=\"pm109t_u88-01.u88\" crc=\"6d7b4131\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cpart repeat=\"0x40000\"\u003e FF \u003c/part\u003e\u003cinterleave output=\"16\"\u003e\u003cpart name=\"pm017e.u84\" crc=\"bc41b6ca\" map=\"12\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"pm005e.u85\" crc=\"d7ec650c\" map=\"0001\" /\u003e\u003cpart name=\"pm004e.u86\" crc=\"d3af52bc\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"pm001e.u73\" crc=\"90433eb1\" map=\"0001\" /\u003e\u003cpart name=\"pm000e.u74\" crc=\"5d220f3f\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"pm003e.u75\" crc=\"6bb060fd\" map=\"0001\" /\u003e\u003cpart name=\"pm002e.u76\" crc=\"713ee898\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- Kaneko sprite ROM: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"pm006e.u83\" crc=\"a7555d9a\" /\u003e\u003cpart name=\"pm206e.u82\" crc=\"cc978baa\" /\u003e\u003cpart name=\"pm018e.u94\" crc=\"f542d708\" /\u003e\u003cpart repeat=\"0x80000\"\u003e FF \u003c/part\u003e\u003c!-- MSM6295 samples: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"pm008j.u46\" crc=\"f394670e\" /\u003e\u003cpart name=\"pm007j.u47\" crc=\"06780287\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- VIEW2 raw/encrypted tiles: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"pm013e.u89\" crc=\"10f27b05\" /\u003e\u003cpart name=\"pm014e.u90\" crc=\"2f367106\" /\u003e\u003cpart name=\"pm015e.u91\" crc=\"a563f8ef\" /\u003e\u003cpart name=\"pm016e.u92\" crc=\"c0b9494c\" /\u003e\u003c/rom\u003e",
+                         "size":  11534352,
+                         "sha256":  "1f28f1c14b92ff84c3e58715f236fba0222d9c4fc792e025d198691637b20ace",
+                         "metadata_byte":  128,
+                         "setname":  "galsnewt",
+                         "mra_sha256":  "61e4067681d045029cd30f9c32154b7070b79b5cb5c2ce979454d47213187420"
+                     },
+                     {
+                         "title":  "Gals Panic (US, EXPRO-02 PCB)",
+                         "output":  "Gals Panic (US, EXPRO-02 PCB).bin",
+                         "archives":  [
+                                          "galsnewu.zip",
+                                          "galsnew.zip",
+                                          "galpanic.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"galsnewu.zip|galsnew.zip|galpanic.zip\"\u003e\u003c!-- main/program+bitmap data: fixed slot 0x500000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"pm110u_u87-01.u87\" crc=\"b793a57d\" map=\"0001\" /\u003e\u003cpart name=\"pm109u_u88-01.u88\" crc=\"35b936f8\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cpart repeat=\"0x40000\"\u003e FF \u003c/part\u003e\u003cinterleave output=\"16\"\u003e\u003cpart name=\"pm017e.u84\" crc=\"bc41b6ca\" map=\"12\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"pm005e.u85\" crc=\"d7ec650c\" map=\"0001\" /\u003e\u003cpart name=\"pm004e.u86\" crc=\"d3af52bc\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"pm001e.u73\" crc=\"90433eb1\" map=\"0001\" /\u003e\u003cpart name=\"pm000e.u74\" crc=\"5d220f3f\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"pm003e.u75\" crc=\"6bb060fd\" map=\"0001\" /\u003e\u003cpart name=\"pm002e.u76\" crc=\"713ee898\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- Kaneko sprite ROM: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"pm006e.u83\" crc=\"a7555d9a\" /\u003e\u003cpart name=\"pm206e.u82\" crc=\"cc978baa\" /\u003e\u003cpart name=\"pm018e.u94\" crc=\"f542d708\" /\u003e\u003cpart name=\"pm019u_u93-01.u93\" crc=\"3cb79005\" /\u003e\u003cpart repeat=\"0x70000\"\u003e FF \u003c/part\u003e\u003c!-- MSM6295 samples: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"pm008e.u46\" crc=\"d9379ba8\" /\u003e\u003cpart name=\"pm007e.u47\" crc=\"c7ed7950\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- VIEW2 raw/encrypted tiles: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"pm013e.u89\" crc=\"10f27b05\" /\u003e\u003cpart name=\"pm014e.u90\" crc=\"2f367106\" /\u003e\u003cpart name=\"pm015e.u91\" crc=\"a563f8ef\" /\u003e\u003cpart name=\"pm016e.u92\" crc=\"c0b9494c\" /\u003e\u003c/rom\u003e",
+                         "size":  11534352,
+                         "sha256":  "74e7b939300bc77a05c31f6f9cac5d7ccaa8ac68b0fef32cbae808005cba0554",
+                         "metadata_byte":  128,
+                         "setname":  "galsnewu",
+                         "mra_sha256":  "15b2ea285b69f46d6bfaee881dc20d21e1ce919c90810ac300b08ca822664167"
+                     },
+                     {
+                         "title":  "Hot Night",
+                         "output":  "Hot Night.bin",
+                         "archives":  [
+                                          "hotnight.zip",
+                                          "newfant.zip",
+                                          "fantsy95.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"hotnight.zip|newfant.zip|fantsy95.zip\"\u003e\u003c!-- main/program+bitmap data: fixed slot 0x500000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"12_prog2_4m_12.ue17\" crc=\"30094b5c\" map=\"0001\" /\u003e\u003cpart name=\"7_prog1_4m_7.ud17\" crc=\"64503285\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"10_i-scr2_4m_10.ue16b\" crc=\"ab8756ff\" map=\"0001\" /\u003e\u003cpart name=\"5_i-scr1_4m_5.ue16a\" crc=\"d8e2ef77\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"9_i-scr4_4m_9.ue15b\" crc=\"4e52eb23\" map=\"0001\" /\u003e\u003cpart name=\"4_i-scr3_4m_4.ue15a\" crc=\"797731f8\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"8_i-scr6_4m_8.ue14b\" crc=\"6f8e5239\" map=\"0001\" /\u003e\u003cpart name=\"3_i-scr5_4m_3.ue14a\" crc=\"85420e3f\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"11_i-scr8_4m_11.ue20b\" crc=\"67006b4e\" map=\"0001\" /\u003e\u003cpart name=\"6_i-scr7_4m_6.ue20a\" crc=\"8979ffaf\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003c!-- Kaneko sprite ROM: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"13_obj1_4m_13.u5\" crc=\"832cd451\" /\u003e\u003cpart repeat=\"0x180000\"\u003e FF \u003c/part\u003e\u003c!-- MSM6295 samples: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"1_music1_4m_1.ub6\" crc=\"3117e2ef\" /\u003e\u003cpart name=\"2_music2_4m_2.uc6\" crc=\"0c1109f9\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- VIEW2 raw/encrypted tiles: fixed slot 0x200000 bytes --\u003e\u003cpart repeat=\"0x200000\"\u003e FF \u003c/part\u003e\u003c/rom\u003e",
+                         "size":  11534352,
+                         "sha256":  "aa48c9d353837c635591467d7f566dd8d3df5cfefab91837dc377e3febb1f98c",
+                         "metadata_byte":  130,
+                         "setname":  "hotnight",
+                         "mra_sha256":  "a08369ec1c8a808c70fe069bd794773ba60097bb7021144f187fbf01b39d1d03"
+                     },
+                     {
+                         "title":  "Miss Mister World \u002796 (Nude)",
+                         "output":  "Miss Mister World \u002796 (Nude).bin",
+                         "archives":  [
+                                          "missmw96.zip",
+                                          "missw96.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"missmw96.zip|missw96.zip\"\u003e\u003c!-- main/program+bitmap data: fixed slot 0x500000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"mmw96_10.bin\" crc=\"45ed1cd9\" map=\"0001\" /\u003e\u003cpart name=\"mmw96_06.bin\" crc=\"52ec9e5d\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"mmw96_09.bin\" crc=\"6c458b05\" map=\"0001\" /\u003e\u003cpart name=\"mmw96_05.bin\" crc=\"48159555\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"mmw96_08.bin\" crc=\"1dc72b07\" map=\"0001\" /\u003e\u003cpart name=\"mmw96_04.bin\" crc=\"fc3e18fa\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"mmw96_07.bin\" crc=\"001572bf\" map=\"0001\" /\u003e\u003cpart name=\"mmw96_03.bin\" crc=\"22204025\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- Kaneko sprite ROM: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"mmw96_11.bin\" crc=\"7d491f8c\" /\u003e\u003cpart repeat=\"0x180000\"\u003e FF \u003c/part\u003e\u003c!-- MSM6295 samples: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"mw96_01.bin\" crc=\"e78a659e\" /\u003e\u003cpart name=\"mw96_02.bin\" crc=\"60fa0c00\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- VIEW2 raw/encrypted tiles: fixed slot 0x200000 bytes --\u003e\u003cpart repeat=\"0x200000\"\u003e FF \u003c/part\u003e\u003c/rom\u003e",
+                         "size":  11534352,
+                         "sha256":  "b87282e708d4984ea03fb284e4a9d8846b4fcf28d6662c218edab1e4911fa84d",
+                         "metadata_byte":  2,
+                         "setname":  "missmw96",
+                         "mra_sha256":  "5c623720fa7fbbcb387673f9f25a6ff97ddb829bbcc1e9f5edd3008a772ee1d1"
+                     },
+                     {
+                         "title":  "Miss World \u002796 (Nude) (C-3000A PCB, set 1)",
+                         "output":  "Miss World \u002796 (Nude) (C-3000A PCB, set 1).bin",
+                         "archives":  [
+                                          "missw96.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"missw96.zip\"\u003e\u003c!-- main/program+bitmap data: fixed slot 0x500000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"mw96_10.bin\" crc=\"b1309bb1\" map=\"0001\" /\u003e\u003cpart name=\"mw96_06.bin\" crc=\"a5892bb3\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"mw96_09.bin\" crc=\"7032dfdf\" map=\"0001\" /\u003e\u003cpart name=\"mw96_05.bin\" crc=\"91de5ab5\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"mw96_08.bin\" crc=\"b8e66fb5\" map=\"0001\" /\u003e\u003cpart name=\"mw96_04.bin\" crc=\"e77a04f8\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"mw96_07.bin\" crc=\"26112ed3\" map=\"0001\" /\u003e\u003cpart name=\"mw96_03.bin\" crc=\"e9374a46\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- Kaneko sprite ROM: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"mw96_11.bin\" crc=\"3983152f\" /\u003e\u003cpart repeat=\"0x180000\"\u003e FF \u003c/part\u003e\u003c!-- MSM6295 samples: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"mw96_01.bin\" crc=\"e78a659e\" /\u003e\u003cpart name=\"mw96_02.bin\" crc=\"60fa0c00\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- VIEW2 raw/encrypted tiles: fixed slot 0x200000 bytes --\u003e\u003cpart repeat=\"0x200000\"\u003e FF \u003c/part\u003e\u003c/rom\u003e",
+                         "size":  11534352,
+                         "sha256":  "e43a017a0755e06a38ca98a305530948527b9b476ce6be698ecd4ef41a7ee069",
+                         "metadata_byte":  2,
+                         "setname":  "missw96",
+                         "mra_sha256":  "54abfc4680201adf3d911e27e88d791963ac31f6e852fe4a7d2b6fc173e4bc9a"
+                     },
+                     {
+                         "title":  "Miss World \u002796 (Nude) (C-3000A PCB, set 2)",
+                         "output":  "Miss World \u002796 (Nude) (C-3000A PCB, set 2).bin",
+                         "archives":  [
+                                          "missw96a.zip",
+                                          "missw96.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"missw96a.zip|missw96.zip\"\u003e\u003c!-- main/program+bitmap data: fixed slot 0x500000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"mw96n2_10.prog2\" crc=\"563ce811\" map=\"0001\" /\u003e\u003cpart name=\"mw96n2_6.prog1\" crc=\"98e91a3b\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"mw96_09.bin\" crc=\"7032dfdf\" map=\"0001\" /\u003e\u003cpart name=\"mw96_05.bin\" crc=\"91de5ab5\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"mw96_08.bin\" crc=\"b8e66fb5\" map=\"0001\" /\u003e\u003cpart name=\"mw96_04.bin\" crc=\"e77a04f8\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"mw96_07.bin\" crc=\"26112ed3\" map=\"0001\" /\u003e\u003cpart name=\"mw96_03.bin\" crc=\"e9374a46\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- Kaneko sprite ROM: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"mw96_11.bin\" crc=\"3983152f\" /\u003e\u003cpart repeat=\"0x180000\"\u003e FF \u003c/part\u003e\u003c!-- MSM6295 samples: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"mw96_01.bin\" crc=\"e78a659e\" /\u003e\u003cpart name=\"mw96_02.bin\" crc=\"60fa0c00\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- VIEW2 raw/encrypted tiles: fixed slot 0x200000 bytes --\u003e\u003cpart repeat=\"0x200000\"\u003e FF \u003c/part\u003e\u003c/rom\u003e",
+                         "size":  11534352,
+                         "sha256":  "4ac64a8cee3f4ef12f4f1890ac15946b0dbd816633dac9f5f096fa431a8a20a0",
+                         "metadata_byte":  2,
+                         "setname":  "missw96a",
+                         "mra_sha256":  "87df1eb82b11879c9bf381c68b062e43363ca74fde7e48587656cf359726a1e7"
+                     },
+                     {
+                         "title":  "Miss World \u002796 (Nude) (C-3000A PCB, set 3)",
+                         "output":  "Miss World \u002796 (Nude) (C-3000A PCB, set 3).bin",
+                         "archives":  [
+                                          "missw96b.zip",
+                                          "missw96.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"missw96b.zip|missw96.zip\"\u003e\u003c!-- main/program+bitmap data: fixed slot 0x500000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"mw96n3_10.prog2\" crc=\"67bde86b\" map=\"0001\" /\u003e\u003cpart name=\"mw96n3_6.prog1\" crc=\"de99cc48\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"mw96_09.bin\" crc=\"7032dfdf\" map=\"0001\" /\u003e\u003cpart name=\"mw96_05.bin\" crc=\"91de5ab5\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"mw96_08.bin\" crc=\"b8e66fb5\" map=\"0001\" /\u003e\u003cpart name=\"mw96_04.bin\" crc=\"e77a04f8\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"mw96_07.bin\" crc=\"26112ed3\" map=\"0001\" /\u003e\u003cpart name=\"mw96_03.bin\" crc=\"e9374a46\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- Kaneko sprite ROM: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"mw96_11.bin\" crc=\"3983152f\" /\u003e\u003cpart repeat=\"0x180000\"\u003e FF \u003c/part\u003e\u003c!-- MSM6295 samples: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"mw96_01.bin\" crc=\"e78a659e\" /\u003e\u003cpart name=\"mw96_02.bin\" crc=\"60fa0c00\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- VIEW2 raw/encrypted tiles: fixed slot 0x200000 bytes --\u003e\u003cpart repeat=\"0x200000\"\u003e FF \u003c/part\u003e\u003c/rom\u003e",
+                         "size":  11534352,
+                         "sha256":  "351958a9fa5eeac948226d57adb3afbb13f26100a0fc98beb566ea35ca067e95",
+                         "metadata_byte":  2,
+                         "setname":  "missw96b",
+                         "mra_sha256":  "8bb854ef432bdefd8464827ef8aacdc83af2818683c8b83aeb3af0c4d9596e64"
+                     },
+                     {
+                         "title":  "Miss World \u002796 (Nude) (C-3000B PCB)",
+                         "output":  "Miss World \u002796 (Nude) (C-3000B PCB).bin",
+                         "archives":  [
+                                          "missw96c.zip",
+                                          "missw96.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"missw96c.zip|missw96.zip\"\u003e\u003c!-- main/program+bitmap data: fixed slot 0x500000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"10_prog2.ue17\" crc=\"36a7beb6\" map=\"0001\" /\u003e\u003cpart name=\"6_prog1.ud17\" crc=\"e70b562f\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"9_im1-b.ue16b\" crc=\"eedc24f8\" map=\"0001\" /\u003e\u003cpart name=\"5_im1-a.ue16a\" crc=\"bb0eb7d7\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"8_im2-b.ue15b\" crc=\"68dd67b2\" map=\"0001\" /\u003e\u003cpart name=\"4_im2-a.ue15a\" crc=\"2b39ec56\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"7_im3_b.ue14b\" crc=\"7fd5ca2c\" map=\"0001\" /\u003e\u003cpart name=\"3_im3-a.ue14a\" crc=\"4ba5dab7\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- Kaneko sprite ROM: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"20_obj1.u5\" crc=\"3983152f\" /\u003e\u003cpart repeat=\"0x180000\"\u003e FF \u003c/part\u003e\u003c!-- MSM6295 samples: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"1_music1.ub6\" crc=\"e78a659e\" /\u003e\u003cpart name=\"2_music2.uc6\" crc=\"60fa0c00\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- VIEW2 raw/encrypted tiles: fixed slot 0x200000 bytes --\u003e\u003cpart repeat=\"0x200000\"\u003e FF \u003c/part\u003e\u003c/rom\u003e",
+                         "size":  11534352,
+                         "sha256":  "6b88abe471d9edc885aa707c27768ca9f5332c5aacaf10e9856097dc18ac944f",
+                         "metadata_byte":  2,
+                         "setname":  "missw96c",
+                         "mra_sha256":  "ca6a566d7e547f5930e2fc2ec4e7c577b1c1efa7ce2551199463f3f5a10f370f"
+                     },
+                     {
+                         "title":  "Miss World 2002 (Daigom license)",
+                         "output":  "Miss World 2002 (Daigom license).bin",
+                         "archives":  [
+                                          "missw02d.zip",
+                                          "missw02.zip",
+                                          "fantsia2.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"missw02d.zip|missw02.zip|fantsia2.zip\"\u003e\u003c!-- main/program+bitmap data: fixed slot 0x500000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"8.u81\" crc=\"316666d0\" map=\"0001\" /\u003e\u003cpart name=\"7.u80\" crc=\"d61f4d18\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave output=\"16\"\u003e\u003cpart name=\"3.bin\" crc=\"fdfe36ba\" map=\"12\" /\u003e\u003c/interleave\u003e\u003cinterleave output=\"16\"\u003e\u003cpart name=\"4.bin\" crc=\"aa769a81\" map=\"12\" /\u003e\u003c/interleave\u003e\u003c!-- Kaneko sprite ROM: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"6.u113\" crc=\"3e77ca1f\" /\u003e\u003cpart name=\"5.u112\" crc=\"ead3411d\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- MSM6295 samples: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"2.u4\" crc=\"06dc889e\" /\u003e\u003cpart name=\"1.u1\" crc=\"864167c2\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- VIEW2 raw/encrypted tiles: fixed slot 0x200000 bytes --\u003e\u003cpart repeat=\"0x200000\"\u003e FF \u003c/part\u003e\u003c/rom\u003e",
+                         "size":  11534352,
+                         "sha256":  "937da21988879867aa1ab97ef8886d93a10fa31e6cbd1c90a5d6c32407c3c71b",
+                         "metadata_byte":  5,
+                         "setname":  "missw02d",
+                         "mra_sha256":  "7d36078d10e55f8217c483fd61edbc753f61dd44f0b9954e0de5a5eb0096e710"
+                     },
+                     {
+                         "title":  "Miss World 2002",
+                         "output":  "Miss World 2002.bin",
+                         "archives":  [
+                                          "missw02.zip",
+                                          "fantsia2.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"missw02.zip|fantsia2.zip\"\u003e\u003c!-- main/program+bitmap data: fixed slot 0x500000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"u81\" crc=\"86ca4d5f\" map=\"0001\" /\u003e\u003cpart name=\"u80\" crc=\"96d40592\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave output=\"16\"\u003e\u003cpart name=\"gfx1\" crc=\"fdfe36ba\" map=\"12\" /\u003e\u003c/interleave\u003e\u003cinterleave output=\"16\"\u003e\u003cpart name=\"gfx2\" crc=\"aa769a81\" map=\"12\" /\u003e\u003c/interleave\u003e\u003c!-- Kaneko sprite ROM: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"u113\" crc=\"3e77ca1f\" /\u003e\u003cpart name=\"u112\" crc=\"51f4b604\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- MSM6295 samples: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"u4\" crc=\"06dc889e\" /\u003e\u003cpart name=\"u1\" crc=\"864167c2\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- VIEW2 raw/encrypted tiles: fixed slot 0x200000 bytes --\u003e\u003cpart repeat=\"0x200000\"\u003e FF \u003c/part\u003e\u003c/rom\u003e",
+                         "size":  11534352,
+                         "sha256":  "22526d767791b5cb9df7e580e413f8f3f2a1b9b432c5a001bda9cb74c222e2e3",
+                         "metadata_byte":  5,
+                         "setname":  "missw02",
+                         "mra_sha256":  "88e24427bc2964c066c371c4e87da62e2d03f0ec95fc6d85728bd2840c0d946f"
+                     },
+                     {
+                         "title":  "New Fantasia (1994 copyright)",
+                         "output":  "New Fantasia (1994 copyright).bin",
+                         "archives":  [
+                                          "newfanta.zip",
+                                          "newfant.zip",
+                                          "fantsy95.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"newfanta.zip|newfant.zip|fantsy95.zip\"\u003e\u003c!-- main/program+bitmap data: fixed slot 0x500000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"12.ue17\" crc=\"de43a457\" map=\"0001\" /\u003e\u003cpart name=\"7.ud17\" crc=\"370b45be\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"10.ue16b\" crc=\"4f2da2eb\" map=\"0001\" /\u003e\u003cpart name=\"5.ue16a\" crc=\"63c6894f\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"9.ue15b\" crc=\"725741ec\" map=\"0001\" /\u003e\u003cpart name=\"4.ue15a\" crc=\"51d6b362\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"8.ue14b\" crc=\"178b2ef3\" map=\"0001\" /\u003e\u003cpart name=\"3.ue14a\" crc=\"d2b5c5fa\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"11.ue20b\" crc=\"f4148528\" map=\"0001\" /\u003e\u003cpart name=\"6.ue20a\" crc=\"2dee0c31\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003c!-- Kaneko sprite ROM: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"13.u5\" crc=\"832cd451\" /\u003e\u003cpart repeat=\"0x180000\"\u003e FF \u003c/part\u003e\u003c!-- MSM6295 samples: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"1.ub6\" crc=\"10347fce\" /\u003e\u003cpart name=\"2.uc6\" crc=\"b9646a8c\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- VIEW2 raw/encrypted tiles: fixed slot 0x200000 bytes --\u003e\u003cpart repeat=\"0x200000\"\u003e FF \u003c/part\u003e\u003c/rom\u003e",
+                         "size":  11534352,
+                         "sha256":  "cd2593a4e6ff05924e82001f0b106410939d7fe6f4bd31140b416c8fbc5feca4",
+                         "metadata_byte":  130,
+                         "setname":  "newfanta",
+                         "mra_sha256":  "773937bc5a5f7fc75a9abfaa4c72161c19d8332d18cc9f932100b06fc29c72e2"
+                     },
+                     {
+                         "title":  "New Fantasia (1995 copyright)",
+                         "output":  "New Fantasia (1995 copyright).bin",
+                         "archives":  [
+                                          "newfant.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"newfant.zip\"\u003e\u003c!-- main/program+bitmap data: fixed slot 0x500000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"prog2.12\" crc=\"de43a457\" map=\"0001\" /\u003e\u003cpart name=\"prog1.07\" crc=\"370b45be\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"iscr2.10\" crc=\"4f2da2eb\" map=\"0001\" /\u003e\u003cpart name=\"iscr1.05\" crc=\"63c6894f\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"iscr4.09\" crc=\"725741ec\" map=\"0001\" /\u003e\u003cpart name=\"iscr3.04\" crc=\"51d6b362\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"iscr6.08\" crc=\"178b2ef3\" map=\"0001\" /\u003e\u003cpart name=\"iscr5.03\" crc=\"d2b5c5fa\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"iscr8.11\" crc=\"f4148528\" map=\"0001\" /\u003e\u003cpart name=\"iscr7.06\" crc=\"2dee0c31\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003c!-- Kaneko sprite ROM: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"nf95obj1.13\" crc=\"e6d1bc71\" /\u003e\u003cpart repeat=\"0x180000\"\u003e FF \u003c/part\u003e\u003c!-- MSM6295 samples: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"musc1.01\" crc=\"10347fce\" /\u003e\u003cpart name=\"musc2.02\" crc=\"b9646a8c\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- VIEW2 raw/encrypted tiles: fixed slot 0x200000 bytes --\u003e\u003cpart repeat=\"0x200000\"\u003e FF \u003c/part\u003e\u003c/rom\u003e",
+                         "size":  11534352,
+                         "sha256":  "6951b9db32e6bf113c7c5bcaf0b94726aaa17824e9c35e0ae02c16adf790c87b",
+                         "metadata_byte":  130,
+                         "setname":  "newfant",
+                         "mra_sha256":  "6825961f592d159e75d4c86a3a4c8f6df728c32fc38861b866ea80a88b2dca77"
+                     },
+                     {
+                         "title":  "Pocket Gals V.I.P (set 1)",
+                         "output":  "Pocket Gals V.I.P (set 1).bin",
+                         "archives":  [
+                                          "pgalvip.zip",
+                                          "galhustl.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"pgalvip.zip|galhustl.zip\"\u003e\u003c!-- main/program+bitmap data: fixed slot 0x500000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"afega_15.ue17\" crc=\"050060ca\" map=\"0001\" /\u003e\u003cpart name=\"afega_16.ud17\" crc=\"d32e4052\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cpart repeat=\"0x1c0000\"\u003e FF \u003c/part\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"afega_13.rob1\" crc=\"ac51ef72\" map=\"0001\" /\u003e\u003cpart name=\"afega_14.roa1\" crc=\"0877c00f\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cpart repeat=\"0x200000\"\u003e FF \u003c/part\u003e\u003c!-- Kaneko sprite ROM: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"afega_17.u5\" crc=\"a8a50745\" /\u003e\u003cpart repeat=\"0x180000\"\u003e FF \u003c/part\u003e\u003c!-- MSM6295 samples: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"afega_12.ub6\" crc=\"d32a6c0c\" /\u003e\u003cpart repeat=\"0x60000\"\u003e FF \u003c/part\u003e\u003cpart name=\"afega_11.uc6\" crc=\"2168e54a\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- VIEW2 raw/encrypted tiles: fixed slot 0x200000 bytes --\u003e\u003cpart repeat=\"0x200000\"\u003e FF \u003c/part\u003e\u003c/rom\u003e",
+                         "size":  11534352,
+                         "sha256":  "9197f466cf082d1f14787da4db2ed260834b81e095195d49207e5a8fd3738afb",
+                         "metadata_byte":  7,
+                         "setname":  "pgalvip",
+                         "mra_sha256":  "3e80fc3e8d0b60984878eb0386efedce1b5a32f5c7c57fa1b9be9f410ab58af9"
+                     },
+                     {
+                         "title":  "Pocket Gals V.I.P (set 2)",
+                         "output":  "Pocket Gals V.I.P (set 2).bin",
+                         "archives":  [
+                                          "pgalvipa.zip",
+                                          "pgalvip.zip",
+                                          "galhustl.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"pgalvipa.zip|pgalvip.zip|galhustl.zip\"\u003e\u003c!-- main/program+bitmap data: fixed slot 0x500000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"pgalvip_3.ue17\" crc=\"a48e8255\" map=\"0001\" /\u003e\u003cpart name=\"pgalvip_4.ud17\" crc=\"829a2085\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cpart repeat=\"0x400000\"\u003e FF \u003c/part\u003e\u003c!-- Kaneko sprite ROM: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"pgalvip_5.u5\" crc=\"2d6e5a90\" /\u003e\u003cpart repeat=\"0x180000\"\u003e FF \u003c/part\u003e\u003c!-- MSM6295 samples: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"pgalvip_1.ub6\" crc=\"d32a6c0c\" /\u003e\u003cpart repeat=\"0x60000\"\u003e FF \u003c/part\u003e\u003cpart name=\"pgalvip_2.uc6\" crc=\"2168e54a\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- VIEW2 raw/encrypted tiles: fixed slot 0x200000 bytes --\u003e\u003cpart repeat=\"0x200000\"\u003e FF \u003c/part\u003e\u003c/rom\u003e",
+                         "size":  11534352,
+                         "sha256":  "9a0317928881af8284ffb3984f548fc3525bfa3b7df28dfcaf354fbc0175e28a",
+                         "metadata_byte":  7,
+                         "setname":  "pgalvipa",
+                         "mra_sha256":  "edcfc4e911cc28a0229eeaa6105d962d1e5d8a44b2a3841e8c8e621020ac6e1f"
+                     },
+                     {
+                         "title":  "Super Miss World",
+                         "output":  "Super Miss World.bin",
+                         "archives":  [
+                                          "smissw.zip",
+                                          "missw96.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"smissw.zip|missw96.zip\"\u003e\u003c!-- main/program+bitmap data: fixed slot 0x500000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"10_prog2.ue17\" crc=\"e99e520f\" map=\"0001\" /\u003e\u003cpart name=\"6_prog1.ud17\" crc=\"22831657\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"9_im1-b.ue16b\" crc=\"fff1eee4\" map=\"0001\" /\u003e\u003cpart name=\"5_im1-a.ue16a\" crc=\"2134a72d\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"8_im2-b.ue15b\" crc=\"cf44b638\" map=\"0001\" /\u003e\u003cpart name=\"4_im2-a.ue15a\" crc=\"d22b270f\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"7_im3-b.ue14b\" crc=\"12a9441d\" map=\"0001\" /\u003e\u003cpart name=\"3_im3-a.ue14a\" crc=\"8c656fc9\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- Kaneko sprite ROM: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"15_obj11.u5\" crc=\"3983152f\" /\u003e\u003cpart repeat=\"0x180000\"\u003e FF \u003c/part\u003e\u003c!-- MSM6295 samples: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"1_music1.ub6\" crc=\"e78a659e\" /\u003e\u003cpart name=\"2_music2.uc6\" crc=\"60fa0c00\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- VIEW2 raw/encrypted tiles: fixed slot 0x200000 bytes --\u003e\u003cpart repeat=\"0x200000\"\u003e FF \u003c/part\u003e\u003c/rom\u003e",
+                         "size":  11534352,
+                         "sha256":  "a06c6f125717e2ad9fe41044d6283cf770712f9a8cc21f0c7478514f9be80abb",
+                         "metadata_byte":  4,
+                         "setname":  "smissw",
+                         "mra_sha256":  "a8366d02712c6dd6f468632f4727529fadaea1a58fab1e44b9129bce2cb5ccb7"
+                     },
+                     {
+                         "title":  "Super Model II",
+                         "output":  "Super Model II.bin",
+                         "archives":  [
+                                          "supmodl2.zip",
+                                          "fantsia2.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"supmodl2.zip|fantsia2.zip\"\u003e\u003c!-- main/program+bitmap data: fixed slot 0x500000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"12_prog2.ue17\" crc=\"9107f65d\" map=\"0001\" /\u003e\u003cpart name=\"7_prog1.ud17\" crc=\"0d9253a7\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"11_i-scr2.ue16b\" crc=\"b836c1f3\" map=\"0001\" /\u003e\u003cpart name=\"6_i-scr1.ue16a\" crc=\"d56cac96\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"10_i-scr4.ue15b\" crc=\"aa85a247\" map=\"0001\" /\u003e\u003cpart name=\"5_i-scr3.ue15a\" crc=\"3e9bd17a\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"9_i-scr6.ue14b\" crc=\"d21355dc\" map=\"0001\" /\u003e\u003cpart name=\"4_i-scr5.ue14a\" crc=\"d1c9155c\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"8_i-scr8.ue20b\" crc=\"7ffe761e\" map=\"0001\" /\u003e\u003cpart name=\"3_i-scr7.ue20a\" crc=\"d2bb19ef\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003c!-- Kaneko sprite ROM: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"13_obj1.u5\" crc=\"52e6872a\" /\u003e\u003cpart name=\"14_obj2.u4\" crc=\"ea6e3861\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- MSM6295 samples: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"1_music1.ub6\" crc=\"23cc4f9c\" /\u003e\u003cpart name=\"2_music2.uc6\" crc=\"864167c2\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- VIEW2 raw/encrypted tiles: fixed slot 0x200000 bytes --\u003e\u003cpart repeat=\"0x200000\"\u003e FF \u003c/part\u003e\u003c/rom\u003e",
+                         "size":  11534352,
+                         "sha256":  "5fdf2c897f51b91a8d1f7adbc0b249e92725baf133b71c80f864708ddc0c7775",
+                         "metadata_byte":  6,
+                         "setname":  "supmodl2",
+                         "mra_sha256":  "c8e8faf889ae529537482db49646f72c7cf5ab91f9febaea4c7a1af9775fbbb2"
+                     },
+                     {
+                         "title":  "Super Model",
+                         "output":  "Super Model.bin",
+                         "archives":  [
+                                          "supmodel.zip",
+                                          "fantsy95.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"supmodel.zip|fantsy95.zip\"\u003e\u003c!-- main/program+bitmap data: fixed slot 0x500000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"prog2.12\" crc=\"714b7e74\" map=\"0001\" /\u003e\u003cpart name=\"prog1.7\" crc=\"0bb858de\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"i-scr2.10\" crc=\"d07ec0ce\" map=\"0001\" /\u003e\u003cpart name=\"i-scr1.5\" crc=\"a96a8bde\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"i-scr4.9\" crc=\"e959cab5\" map=\"0001\" /\u003e\u003cpart name=\"i-scr3.4\" crc=\"4bf5e082\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"i-scr6.8\" crc=\"e71337c2\" map=\"0001\" /\u003e\u003cpart name=\"i-scr5.3\" crc=\"641ccdfb\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"i-scr8.11\" crc=\"7c1813c8\" map=\"0001\" /\u003e\u003cpart name=\"i-scr7.6\" crc=\"19c73268\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003c!-- Kaneko sprite ROM: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"obj1.13\" crc=\"832cd451\" /\u003e\u003cpart repeat=\"0x180000\"\u003e FF \u003c/part\u003e\u003c!-- MSM6295 samples: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"music1.1\" crc=\"2b1f6655\" /\u003e\u003cpart name=\"music2.2\" crc=\"cccae65a\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- VIEW2 raw/encrypted tiles: fixed slot 0x200000 bytes --\u003e\u003cpart repeat=\"0x200000\"\u003e FF \u003c/part\u003e\u003c/rom\u003e",
+                         "size":  11534352,
+                         "sha256":  "f6b75b87b2960de3a7475fdcccceae910559b153a0925c9056c6fbec42d4cee6",
+                         "metadata_byte":  131,
+                         "setname":  "supmodel",
+                         "mra_sha256":  "2c281e40a9969f8cd2ed3c5d2ab3e79a9bb23a0c39db25bfadfb7ea051fec8f3"
+                     },
+                     {
+                         "title":  "WOW New Fantasia (Explicit)",
+                         "output":  "WOW New Fantasia (Explicit).bin",
+                         "archives":  [
+                                          "wownfant.zip",
+                                          "fantsia2.zip",
+                                          "missw02.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"wownfant.zip|fantsia2.zip|missw02.zip\"\u003e\u003c!-- main/program+bitmap data: fixed slot 0x500000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"ep-4001 42750001 u81.u81\" crc=\"9942d200\" map=\"0001\" /\u003e\u003cpart name=\"ep-4001 42750001 u80.u80\" crc=\"17359eeb\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave output=\"16\"\u003e\u003cpart name=\"ep-061 43750002 - 1.bin\" crc=\"c318e841\" map=\"12\" /\u003e\u003c/interleave\u003e\u003cinterleave output=\"16\"\u003e\u003cpart name=\"ep-061 43750002 - 2.bin\" crc=\"8871dc3a\" map=\"12\" /\u003e\u003c/interleave\u003e\u003c!-- Kaneko sprite ROM: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"ep-4001 42750001 u113.u113\" crc=\"3e77ca1f\" /\u003e\u003cpart name=\"ep-4001 42750001 u112.u112\" crc=\"51f4b604\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- MSM6295 samples: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"ep-4001 42750001 u4.u4\" crc=\"06dc889e\" /\u003e\u003cpart name=\"ep-4001 42750001 u1.u1\" crc=\"864167c2\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- VIEW2 raw/encrypted tiles: fixed slot 0x200000 bytes --\u003e\u003cpart repeat=\"0x200000\"\u003e FF \u003c/part\u003e\u003c/rom\u003e",
+                         "size":  11534352,
+                         "sha256":  "24e4d5373c3a49c7fa42310c8cc873615e4ddc9179b5e08742605b247eea48a6",
+                         "metadata_byte":  5,
+                         "setname":  "wownfant",
+                         "mra_sha256":  "35ab2c084b4bf67f95ce5eeee30a01d0d19749447563c304ae0ef4ca6be02454"
+                     },
+                     {
+                         "title":  "WOW New Fantasia",
+                         "output":  "WOW New Fantasia.bin",
+                         "archives":  [
+                                          "wownfanta.zip",
+                                          "wownfant.zip",
+                                          "fantsia2.zip",
+                                          "missw02.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"wownfanta.zip|wownfant.zip|fantsia2.zip|missw02.zip\"\u003e\u003c!-- main/program+bitmap data: fixed slot 0x500000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"2.u81\" crc=\"159178f8\" map=\"0001\" /\u003e\u003cpart name=\"1.u80\" crc=\"509bc2d2\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave output=\"16\"\u003e\u003cpart name=\"3.bin\" crc=\"4d082ec1\" map=\"12\" /\u003e\u003c/interleave\u003e\u003cinterleave output=\"16\"\u003e\u003cpart name=\"4.bin\" crc=\"aee91094\" map=\"12\" /\u003e\u003c/interleave\u003e\u003c!-- Kaneko sprite ROM: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"5.u113\" crc=\"3e77ca1f\" /\u003e\u003cpart name=\"6.u112\" crc=\"0013473e\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- MSM6295 samples: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"8.u4\" crc=\"06dc889e\" /\u003e\u003cpart name=\"7.u1\" crc=\"864167c2\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- VIEW2 raw/encrypted tiles: fixed slot 0x200000 bytes --\u003e\u003cpart repeat=\"0x200000\"\u003e FF \u003c/part\u003e\u003c/rom\u003e",
+                         "size":  11534352,
+                         "sha256":  "3f2c9efb71587e602e60be115b3f4576f711dd9eaac460ff3af4ce5300ab89f7",
+                         "metadata_byte":  5,
+                         "setname":  "wownfanta",
+                         "mra_sha256":  "6cb2887bfda3f5c28db7b89ba825426c4bc1120b0a09da7eee9c44d9c0945422"
+                     },
+                     {
+                         "title":  "Zip \u0026 Zap (Explicit)",
+                         "output":  "Zip \u0026 Zap (Explicit).bin",
+                         "archives":  [
+                                          "zipzap.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"zipzap.zip\"\u003e\u003c!-- main/program+bitmap data: fixed slot 0x500000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"ue17.bin\" crc=\"da6c3fc8\" map=\"0001\" /\u003e\u003cpart name=\"ud17.bin\" crc=\"2901fae1\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cpart repeat=\"0x80000\"\u003e FF \u003c/part\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"937.bin\" crc=\"61dd653f\" map=\"0001\" /\u003e\u003cpart name=\"941.bin\" crc=\"320321ed\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"936.bin\" crc=\"596543cc\" map=\"0001\" /\u003e\u003cpart name=\"940.bin\" crc=\"0c9dfb53\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"934.bin\" crc=\"1e65988a\" map=\"0001\" /\u003e\u003cpart name=\"939.bin\" crc=\"8790a6a3\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"938.bin\" crc=\"61c06b60\" map=\"0001\" /\u003e\u003cpart name=\"942.bin\" crc=\"282413b8\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003c!-- Kaneko sprite ROM: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"u5.bin\" crc=\"c274d8b5\" /\u003e\u003cpart repeat=\"0x180000\"\u003e FF \u003c/part\u003e\u003c!-- MSM6295 samples: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"snd.bin\" crc=\"bc20423e\" /\u003e\u003cpart name=\"snd.bin\" crc=\"bc20423e\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- VIEW2 raw/encrypted tiles: fixed slot 0x200000 bytes --\u003e\u003cpart repeat=\"0x200000\"\u003e FF \u003c/part\u003e\u003c/rom\u003e",
+                         "size":  11534352,
+                         "sha256":  "4d4baec0dca3ac7f98cf7609af707ca5741002b3c5204422a2c4e5afef2b4349",
+                         "metadata_byte":  136,
+                         "setname":  "zipzap",
+                         "mra_sha256":  "44fb2b4888c8d6c1b709299f7bf6039ca7f8e3a5dceb49fe03f78582f93d9a5d"
+                     },
+                     {
+                         "title":  "Zip \u0026 Zap (Less Explicit)",
+                         "output":  "Zip \u0026 Zap (Less Explicit).bin",
+                         "archives":  [
+                                          "zipzapa.zip",
+                                          "zipzap.zip"
+                                      ],
+                         "recipe":  "\u003crom index=\"0\" zip=\"zipzapa.zip|zipzap.zip\"\u003e\u003c!-- main/program+bitmap data: fixed slot 0x500000 bytes --\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"31.ue17\" crc=\"e098ef98\" map=\"0001\" /\u003e\u003cpart name=\"30.ud17\" crc=\"769ec252\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cpart repeat=\"0xc0000\"\u003e FF \u003c/part\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"37.rd2b\" crc=\"0b59d718\" map=\"0001\" /\u003e\u003cpart name=\"33.rd2a\" crc=\"df35c8f5\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"38.rd3b\" crc=\"575dfc8c\" map=\"0001\" /\u003e\u003cpart name=\"34.rd3a\" crc=\"f8bd156b\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"39\" crc=\"302375c0\" map=\"0001\" /\u003e\u003cpart name=\"35\" crc=\"9b6409a6\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003cinterleave input=\"8\" output=\"16\"\u003e\u003cpart name=\"36.rd1b\" crc=\"f3256bbb\" map=\"0001\" /\u003e\u003cpart name=\"32.rd1a\" crc=\"1dd511a9\" map=\"0010\" /\u003e\u003c/interleave\u003e\u003c!-- Kaneko sprite ROM: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"40.u5\" crc=\"c274d8b5\" /\u003e\u003cpart repeat=\"0x180000\"\u003e FF \u003c/part\u003e\u003c!-- MSM6295 samples: fixed slot 0x200000 bytes --\u003e\u003cpart name=\"29.ub6\" crc=\"2cf3b8ea\" /\u003e\u003cpart name=\"29.ub6\" crc=\"2cf3b8ea\" /\u003e\u003cpart name=\"29.ub6\" crc=\"2cf3b8ea\" /\u003e\u003cpart name=\"29.ub6\" crc=\"2cf3b8ea\" /\u003e\u003cpart name=\"28.uc6\" crc=\"e5d026c7\" /\u003e\u003cpart repeat=\"0x100000\"\u003e FF \u003c/part\u003e\u003c!-- VIEW2 raw/encrypted tiles: fixed slot 0x200000 bytes --\u003e\u003cpart repeat=\"0x200000\"\u003e FF \u003c/part\u003e\u003c/rom\u003e",
+                         "size":  11534352,
+                         "sha256":  "4e43a52c6b82490d2692d512164a7e6a4063935079d6682254fc3e0b737b201b",
+                         "metadata_byte":  136,
+                         "setname":  "zipzapa",
+                         "mra_sha256":  "42619ce2b15668908fb8055af422572ea096ccce8d5288232080aa2311cd76db"
+                     }
+                 ]
+}

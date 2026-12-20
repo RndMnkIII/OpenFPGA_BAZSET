@@ -4,13 +4,13 @@
 
 # OpenFPGA COLLECTION
 
-**[Explore the BAZSET arcade](https://bazset.github.io/OpenFPGA_BAZSET/)** &nbsp;·&nbsp; [Browse 37 releases](#-browse-the-arcade) &nbsp;·&nbsp; [Development lab](#-development-lab) &nbsp;·&nbsp; [First install](#-getting-started)
+**[Explore the BAZSET arcade](https://bazset.github.io/OpenFPGA_BAZSET/)** &nbsp;·&nbsp; [Browse the arcade catalogue](#-browse-the-arcade) &nbsp;·&nbsp; [Development lab](#-development-lab) &nbsp;·&nbsp; [First install](#-getting-started)
 
 **[Download BAZSET Pocket Manager for Windows](https://bazset.github.io/OpenFPGA_BAZSET/pocket-manager/)** — manage BAZSET cores and convert your own local game archives.
 
 Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee for the game's story, controls and setup guide, or [search the full collection](https://bazset.github.io/OpenFPGA_BAZSET/).
 
-![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge) ![Projects](https://img.shields.io/badge/PROJECTS-43-eab308?style=for-the-badge) ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
+![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge) ![Projects](https://img.shields.io/badge/PROJECTS-44-eab308?style=for-the-badge) ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
 
 [![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK) [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
 
@@ -34,7 +34,7 @@ Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee f
 
 [Compatibility dashboard](docs/COMPATIBILITY.md) · [What's new](docs/WHATS_NEW.md) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
-**39 public releases · 4 development / experimental projects · 43 total**
+**39 public releases · 5 development / experimental projects · 44 total**
 
 **286 selectable ROM sets across released packages** (including regional variants; individual hardware qualification is listed on each game page).
 
@@ -548,6 +548,17 @@ Take the wheel of an undercover police car, race against the clock and stop flee
 </tr>
 <tr>
 <td align="center" valign="top" width="50%">
+<a href="Fantasia/"><img src="docs/assets/bazset-logo-transparent.png" alt="BAZSET EXPRO-02 Arcade Collection" width="480"></a><br>
+<h3><a href="Fantasia/">EXPRO-02 Arcade Collection</a></h3>
+<strong>Kaneko / Comad family ? 1990?2002</strong><br>
+<em>Multi-title arcade collection ? Horizontal and vertical</em><br>
+<strong>34 game/revision profiles ? P037 V1 candidate</strong><br><br>
+Owner-selected P037 build. Native builder parity passes for 33/34 variants; Miss World 2002 awaits its exact source ZIP. No ROMs are included. Direct MRA conversion is not qualified for the custom EXP2 container.<br><br>
+<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-b7791f?style=flat-square" alt="In development"><br>
+<sub>1.0.0 candidate ? P037 ? not yet a stable Library release</sub><br><br>
+<a href="Fantasia/">Project guide</a> ? <a href="Fantasia/mra/README.md">MRA / EXP2 notes</a> ? <a href="Fantasia/source/">Source</a>
+</td>
+<td align="center" valign="top" width="50%">
 <a href="Gals_Panic_II/"><img src="docs/assets/readme/galpani2.jpg" alt="Gals Panic II arcade marquee" width="480"></a><br>
 <h3><a href="Gals_Panic_II/">Gals Panic II</a></h3>
 <strong>Kaneko · 1993</strong><br>
@@ -558,6 +569,8 @@ In development; P029 experimental preview available. Completion percentage can b
 <sub>P029 (0.29.0-experimental) · Not fully qualified</sub><br><br>
 <a href="Gals_Panic_II/">Game guide</a> · <a href="Gals_Panic_II/#pocket-setup">Availability</a> · <a href="Gals_Panic_II/#play-controls">Control notes</a> · <a href="docs/assets/gals-panic-ii-flyer.webp">Artwork</a><br><a href="Gals_Panic_II/#preview-issues">Known issues</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="Space_Gun/"><img src="docs/assets/readme/spacegun.jpg" alt="Space Gun arcade marquee" width="480"></a><br>
 <h3><a href="Space_Gun/">Space Gun</a></h3>
@@ -569,6 +582,7 @@ Rescue hostages in an alien-infested spaceship. In development; no public instal
 <sub>No release · Not verified on Pocket</sub><br><br>
 <a href="Space_Gun/">Game guide</a> · <a href="Space_Gun/#pocket-setup">Availability</a> · <a href="Space_Gun/#play-controls">Control notes</a> · <a href="docs/assets/references/space_gun/space-gun-original-north-american-flyer-fecc27e0.webp">Artwork</a>
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 
