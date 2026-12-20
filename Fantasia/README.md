@@ -2,7 +2,7 @@
 
 **BAZSET V1 package candidate Ã¢â‚¬â€ P037 PSRAM row-map build.**
 
-This package is prepared around the owner-selected P037 Pocket bitstream. It includes the Pocket core metadata, platform and presets, a standalone native ROM Builder, the complete ROM-free C# builder source/resources under ROM_BUILDER_SOURCE/, installation instructions and the MRA compatibility guide.
+This package is prepared around the owner-selected P037 Pocket bitstream. It includes the Pocket core metadata, platform and presets, a standalone native ROM Builder, the complete ROM-free C# builder source/resources under ROM_BUILDER_SOURCE/, installation instructions and the MRA compatibility guide. The included builder source was independently rebuilt; its GUI smoke and all 34 output checks pass (the rebuilt binary is not byte-identical to the shipped EXE under the workstation compiler).
 
 ## Supported collection
 

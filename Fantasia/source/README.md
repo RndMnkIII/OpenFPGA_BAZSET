@@ -12,7 +12,7 @@ The source snapshot includes the exact P037 build log. The installable Pocket bi
 
 rom_builder/ contains Builder.cs, manifest.json, app.ico and logo.jpg used to produce BAZSET_EXPRO02_ROM_Builder.exe. The manifest contains only MRA recipe XML, source ZIP names, CRCs, selectors and expected output hashes; it contains no game ROM data.
 
-Build the GUI with the .NET Framework C# compiler, targeting winexe and embedding manifest.json and logo.jpg as resources. The shipped builder passed GUI smoke plus 34/34 local byte-for-byte parity checks, including Miss World 2002 (missw02) using the exact local MAME archive. The independent MRA+EXP2 path also passes 34/34 real-archive parity; see the receipt under mra/.
+Build the GUI with the .NET Framework C# compiler, targeting winexe and embedding manifest.json and logo.jpg as resources. The shipped builder passed GUI smoke plus 34/34 local output parity checks, including Miss World 2002 (missw02) using the exact local MAME archive. The included source was also rebuilt with the workstation .NET Framework C# compiler; the rebuilt executable passed GUI smoke and 34/34 output hash/size checks. Its binary is not byte-identical to the shipped EXE under this compiler environment; see rom_builder/SOURCE_REBUILD_PARITY.json. The independent MRA+EXP2 path also passes 34/34 real-archive parity; see the receipt under mra/.
 
 ## License and notices
 

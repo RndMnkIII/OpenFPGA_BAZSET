@@ -7,8 +7,8 @@
   "status": "candidate",
   "zip": {
     "file": "EXPRO02_Pocket_1.0.0_P037_CANDIDATE.zip",
-    "bytes": 1011836,
-    "sha256": "2bbf332fd1c43b6cd7c67d1728fa7eb83c4e36abd20c6e464caf9591fe1fd29a"
+    "bytes": 1012720,
+    "sha256": "92e63adf1f2745647daa957ad1c308ae358905150e3e34de00efab7df631b95d"
   },
   "rom_builder": {
     "file": "BAZSET_EXPRO02_ROM_Builder.exe",
@@ -79,7 +79,9 @@
   "source": {
     "path": "source/",
     "files": 262,
-    "lock_sha256": "44af6b4a49016e4629fa1d163a8170acb54b1171a333b0a8f4c857ef442724b5"
+    "lock_sha256": "f596cd170b2862b2c55cb4e2d58a32b8a271b32df73977065bb28fd1dfed7fb5",
+    "locked_file_count": 261,
+    "lock_refresh_reason": "Refreshed the README.md hash after documenting the independent ROM Builder source rebuild; all other 260 locked source entries remain unchanged."
   },
   "owner_statement": "Owner confirmed on 2026-12-20 that P037 is perfect and that they have the rights to upload and distribute this build.",
   "quartus_rebuild_performed": false,
@@ -102,8 +104,14 @@
     "logo_jpg_sha256": "e5a3c9f12a779512d155a8fdd82f5afcc3a9dc153393739a5999f756612a7da7",
     "build_script_sha256": "bd6ecae7480dcae22cc1b8a5c218c4f15d5601d71411c5640f36145268ac9346",
     "license_sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809",
-    "rebuild_tested": false,
-    "rebuild_test_note": "The workstation did not have the .NET Framework C# Developer Pack/compiler installed. The shipped standalone EXE was smoke-tested and native output parity was verified for 34/34 variants."
+    "rebuild_tested": true,
+    "rebuild_test_note": "Rebuilt from included source with the workstation .NET Framework C# compiler; GUI smoke and 34/34 output hash/size checks pass. Rebuilt binary differs bytewise from shipped EXE under this compiler environment; both independently pass 34/34.",
+    "rebuild_compiler": "Microsoft .NET Framework csc 14.8.10001.0",
+    "rebuild_sha256": "e587d4c1839bbfa9b7e35de06f416652953430bd24f4f121ed52aaedcb9fc9a9",
+    "rebuild_gui_smoke_pass": true,
+    "rebuild_variants_pass": 34,
+    "rebuild_variants_total": 34,
+    "rebuild_binary_identical_to_shipped": false
   },
   "full_missw02_real_rom_parity": "PASS \u00e2\u20ac\u201d exact local missw02.zip chip CRCs verified; native builder and MRA+EXP2 outputs match P037 reference byte-for-byte",
   "rule63_hardware_boot_gate": "PENDING \u00e2\u20ac\u201d no P037-specific physical Pocket boot regression receipt",
