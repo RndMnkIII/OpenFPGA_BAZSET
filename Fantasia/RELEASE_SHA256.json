@@ -59,7 +59,7 @@
   "owner_statement": "Owner confirmed on 2026-12-20 that P037 is perfect and that they have the rights to upload and distribute this build.",
   "quartus_rebuild_performed": false,
   "library_submission": "issue #2429 opened; review pending",
-  "website_url": "https://bazset.github.io/OpenFPGA_BAZSET/#fantasia",
+  "website_url": "https://bazset.github.io/OpenFPGA_BAZSET/fantasia/",
   "github_page": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Fantasia/README.md",
   "library_issue_url": "https://github.com/openfpga-library/analogue-pocket/issues/2429"
 }

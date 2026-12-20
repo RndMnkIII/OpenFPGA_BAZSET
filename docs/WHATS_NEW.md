@@ -2,7 +2,7 @@
 
 ## December 20, 2026 ? EXPRO-02 P037 V1 candidate
 
-- Added the owner-selected P037 PSRAM row-map candidate and a ROM-free Pocket ZIP.
+- Added the owner-selected P037 PSRAM row-map candidate, a ROM-free Pocket ZIP, and a dedicated website page.
 - Added a native Windows EXP2 ROM Builder, source, license notices, and per-set MRA/EXP2 documentation.
 - 33/34 native builder variants pass byte-for-byte checks; Miss World 2002 remains pending the exact missw02.zip input.
 - No game ROMs or MAME archives are distributed. Direct MRA conversion is explicitly documented as unsupported for this custom EXP2 container.

@@ -1,6 +1,7 @@
 # EXPRO-02 Arcade Collection — Analogue Pocket
 
 **BAZSET V1 candidate · P037 PSRAM row-map · 1.0.0**
+[Open the dedicated BAZSET website page](https://bazset.github.io/OpenFPGA_BAZSET/fantasia/).
 
 P037 is the owner-selected final build. The existing FPGA bitstream is reused unchanged; no Quartus build, synthesis or fitting was started for this release preparation.
 
