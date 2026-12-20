@@ -364,8 +364,8 @@
       "output": "Miss World 2002.bin",
       "size": 11534352,
       "sha256": "22526d767791b5cb9df7e580e413f8f3f2a1b9b432c5a001bda9cb74c222e2e3",
-      "converter_status": "PENDING",
-      "reason": "The MRA converter now finds all other chips from the listed local fallback archives, but the required 512 KiB u81 (CRC 86ca4d5f) and u80 (CRC 96d40592) are unavailable in exact CRC form. The partial raw payload is 0xA00000 bytes, 1 MiB short; the EXP2 wrapper refuses it."
+      "converter_status": "PASS_REFERENCE_FIXTURE_REAL_ROM_PENDING",
+      "reason": "Reference-derived fixture proves exact MRA recipe/EXP2 output hash, but does not satisfy real-ROM parity. The original MAME source ZIP containing exact u81/u80 CRCs is unavailable locally; real-ROM parity remains pending."
     },
     {
       "setname": "newfanta",

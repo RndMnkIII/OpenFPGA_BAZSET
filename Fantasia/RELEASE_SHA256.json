@@ -7,8 +7,8 @@
   "status": "candidate",
   "zip": {
     "file": "EXPRO02_Pocket_1.0.0_P037_CANDIDATE.zip",
-    "bytes": 1009823,
-    "sha256": "a86e9dc28d6f35b9f6abe28c3d640d713bd65d3a95df5d82f52ca2e946992987"
+    "bytes": 1010868,
+    "sha256": "9e6c9630e2950dbee6c2ab80a7624d78efe2cc39937da276520ff3dd2ef72b19"
   },
   "rom_builder": {
     "file": "BAZSET_EXPRO02_ROM_Builder.exe",
@@ -18,7 +18,7 @@
     "verified_variants": 33,
     "total_variants": 34,
     "pending_set": "missw02",
-    "pending_reason": "The shipped GUI's embedded missw02 recipe names missw02.zip and fantsia2.zip; exact u81/u80 chips are unavailable in the local sources."
+    "pending_reason": "Native Windows builder parity is 33/34 real local archive sets; missw02 real-ROM parity remains pending because the original MAME source ZIP is unavailable locally."
   },
   "bitstream": {
     "file": "Cores/bazset.EXPRO02/bitstream.rbf_r",
@@ -57,7 +57,7 @@
     "independent_mra_plus_exp2_parity": 33,
     "total_variants": 34,
     "pending_set": "missw02",
-    "pending_reason": "missw02 remains 1 MiB short: u81 CRC 86ca4d5f and u80 CRC 96d40592 are absent in exact CRC form. The five MRA fallback archives find all other parts but only contain alternate-revision u81/u80 chips.",
+    "pending_reason": "Real-ROM parity remains pending for missw02 because the original MAME source ZIP is unavailable locally. A temporary reference-derived fixture proves recipe/adapter output construction only and does not satisfy Golden Rule 67; the fixture was removed and is not distributed.",
     "synthetic_wrapper_tests": "5/5 PASS",
     "upstream_binary_rom_fixtures": "12/12 byte-identical; ARC metadata and filename-list fixtures differ on Windows",
     "missw02_fallback_archives": [
@@ -68,7 +68,16 @@
       "wownfanta.zip"
     ],
     "missw02_partial_raw_bytes": 10485760,
-    "missw02_partial_raw_sha256": "cb21a2073683361e85828dc24d482112fbbf2848dfa702d0dd8349f1950c7b8a"
+    "missw02_partial_raw_sha256": "cb21a2073683361e85828dc24d482112fbbf2848dfa702d0dd8349f1950c7b8a",
+    "direct_mame_archive_parity": 33,
+    "reference_fixture_parity": 1,
+    "missw02_source_archive_available": false,
+    "mra_direct_converter": "MRA recipe requires the EXP2 wrapper; MRA alone is not a Pocket install asset.",
+    "direct_mra_installable_files": 0,
+    "output_hash_verified_total": 34,
+    "real_rom_parity_pending_sets": [
+      "missw02"
+    ]
   },
   "source": {
     "path": "source/",
@@ -98,5 +107,8 @@
     "license_sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809",
     "rebuild_tested": false,
     "rebuild_test_note": "The workstation did not have the .NET Framework C# Developer Pack/compiler installed. The shipped standalone EXE was smoke-tested and its native output parity was verified for 33/34 variants."
-  }
+  },
+  "full_missw02_real_rom_parity": "PENDING ? reference-fixture output match does not substitute for real-MAME archive parity",
+  "rule63_hardware_boot_gate": "PENDING ? no P037-specific physical Pocket boot regression receipt",
+  "rule65_manager_catalogue_and_install_gate": "PENDING ? candidate not yet release-qualified; public and owner-only catalogue/install parity not performed"
 }

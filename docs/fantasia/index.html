@@ -62,12 +62,12 @@
 </article>
 <article class="fantasia-panel fantasia-warning">
 <h2>Builder qualification</h2>
-<p>Native Windows builder and independent mra-tools-c plus EXP2-wrapper parity each pass byte-for-byte for 33 of 34 variants. Miss World 2002 (missw02) remains pending because its required u81/u80 chips (CRCs 86ca4d5f and 96d40592) are missing in exact CRC form from the available archive revisions; the converter emits a 0xA00000-byte partial payload and the wrapper rejects it.</p>
+<p>Native Windows builder parity passes for 33 of 34 local archive variants. Independent mra-tools-c plus EXP2-wrapper real-MAME-archive parity is 33/34. A temporary reference-derived u81/u80 fixture confirms the missw02 recipe/adapter output hash, but it is not real-ROM parity under Golden Rule 67. The original MAME source ZIP is unavailable locally; the fixture is not distributed.</p>
 <p><a href="https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Fantasia/mra/README.md">Per-set MRA recipes and archive requirements</a> ? <a href="https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Fantasia/mra/QUALIFICATION.json">Qualification receipts</a>.</p>
 </article>
 <article class="fantasia-panel">
 <h2>MRA / EXP2 compatibility</h2>
-<p>The Pocket core expects a custom EXP2 container: a 16-byte header followed by a fixed 0xB00000-byte payload. The package includes 34 offline MRA recipes and a ROM-free EXP2 wrapper. The pinned mra-tools-c converter emits raw index-0 data; the wrapper reads the board selector from MRA index 1, adds the header, and validates the complete output. Independent converter-plus-wrapper parity passes for 33/34 sets. The missw02 recipe checks five local archive names, but the exact u81/u80 CRCs (86ca4d5f and 96d40592) are absent; the partial 0xA00000-byte payload is rejected. The MRA itself is not a Pocket firmware asset.</p>
+<p>The Pocket core expects a custom EXP2 container: a 16-byte header followed by a fixed 0xB00000-byte payload. The package includes 34 offline MRA recipes and a ROM-free EXP2 wrapper. The pinned mra-tools-c converter emits raw index-0 data; the wrapper reads the board selector from MRA index 1, adds the header, and validates the complete output. Independent converter-plus-wrapper real-MAME-archive parity is 33/34 sets. The missw02 reference fixture verifies recipe output only; real-ROM parity remains pending because the original MAME source ZIP is unavailable locally. The MRA itself is not a Pocket firmware asset.</p>
 <p>The 34 MRA files are included in the package root mra/ folder and mirrored into Assets/expro02/common, as required for this single-slot core. The package also includes the per-set qualification receipt, pinned converter hash, wrapper source and 5/5 synthetic wrapper tests.</p>
 </article>
 <article class="fantasia-panel">
@@ -82,7 +82,7 @@
 </article>
 <article class="fantasia-panel">
 <h2>openFPGA Library review</h2>
-<p>A New Core review request is open. Acceptance is not yet confirmed. The package structure gate passes; missw02 real-ROM parity and the full Rule 63 Pocket hardware boot regression remain pending.</p>
+<p>A New Core review request is open. Acceptance is not yet confirmed. The package structure gate and all 34 MRA+EXP2 output hashes pass; missw02 real-ROM parity, full Rule 63 Pocket hardware boot regression and Rule 65 Manager catalogue/install parity remain pending.</p>
 <p><a href="https://github.com/openfpga-library/analogue-pocket/issues/2429">Library review issue #2429 ?</a></p>
 </article>
 </section>

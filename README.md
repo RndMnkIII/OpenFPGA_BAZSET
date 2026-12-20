@@ -553,7 +553,7 @@ Take the wheel of an undercover police car, race against the clock and stop flee
 <strong>Kaneko / Comad family ? 1990?2002</strong><br>
 <em>Multi-title arcade collection ? Horizontal and vertical</em><br>
 <strong>34 game/revision profiles ? P037 V1 candidate</strong><br><br>
-Owner-selected P037 build. Native builder and independent MRA+EXP2 parity pass for 33/34 variants; Miss World 2002 awaits its exact u81 chip. 34 offline MRA recipes and wrapper included. No ROMs are included.<br><br>
+Owner-selected P037 candidate. Native builder and real-MAME MRA+EXP2 parity 33/34; one reference fixture verifies the remaining recipe/adapter output only. Missw02 real-ROM parity pending. 34 offline MRA recipes; no ROMs included.<br><br>
 <img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-b7791f?style=flat-square" alt="In development"><br>
 <sub>1.0.0 candidate ? P037 ? Library review issue #2429 open; not yet accepted</sub><br><br>
 <a href="Fantasia/">Project guide</a> ? <a href="Fantasia/mra/README.md">MRA / EXP2 notes</a> ? <a href="Fantasia/source/">Source</a>

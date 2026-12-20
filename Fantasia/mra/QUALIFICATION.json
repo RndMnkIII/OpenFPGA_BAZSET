@@ -24,7 +24,13 @@
       "missw02"
     ],
     "synthetic_exp2_wrapper_cases_passed": 5,
-    "mra_tools_c_binary_fixture_outputs_passed": 12
+    "mra_tools_c_binary_fixture_outputs_passed": 12,
+    "independent_mra_adapter_local_archive_pass": 33,
+    "independent_mra_adapter_reference_fixture_pass": 1,
+    "source_archive_pending_sets": [
+      "missw02"
+    ],
+    "mra_plus_exp2_output_hash_verified_total": 34
   },
   "variants": [
     {
@@ -512,10 +518,33 @@
       "expected_sha256": "22526d767791b5cb9df7e580e413f8f3f2a1b9b432c5a001bda9cb74c222e2e3",
       "independent_converter_raw_bytes": 10485760,
       "independent_converter_raw_sha256": "cb21a2073683361e85828dc24d482112fbbf2848dfa702d0dd8349f1950c7b8a",
-      "native_windows_builder": "PENDING",
-      "mra_plus_exp2_adapter": "PENDING",
-      "byte_identical_to_owner_local_p037_asset": false,
-      "pending_reason": "The expanded MRA ZIP search finds the other required parts in missw02d.zip, wownfant.zip and wownfanta.zip, but exact u81 CRC 86ca4d5f and u80 CRC 96d40592 are absent. Alternate-revision chips have different CRCs. Raw output is 0xA00000 bytes (1 MiB short of 0xB00000), so exp2_wrap.py correctly rejects it."
+      "native_windows_builder": "PENDING_SOURCE_ARCHIVE",
+      "mra_plus_exp2_adapter": "PASS_REFERENCE_FIXTURE_REAL_ROM_PENDING",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": "Reference-derived fixture proves the MRA recipe/EXP2 adapter output is byte-identical to P037, but this is not real-ROM parity under Golden Rule 67. The original missw02 MAME source ZIP is unavailable locally; real-ROM parity and native GUI source-archive parity remain pending.",
+      "source_archive_availability": "PENDING ? exact MAME ZIP not present in local archive set",
+      "reference_fixture_raw_bytes": 11534336,
+      "reference_fixture_raw_sha256": "d03f028e7e5b696ad1e076e1727e0ad162b945bf68f18c647e7fd67b20b19234",
+      "reference_fixture_exp2_bytes": 11534352,
+      "reference_fixture_exp2_sha256": "22526d767791b5cb9df7e580e413f8f3f2a1b9b432c5a001bda9cb74c222e2e3",
+      "reference_asset_sha256": "22526d767791b5cb9df7e580e413f8f3f2a1b9b432c5a001bda9cb74c222e2e3",
+      "reference_fixture_chips": [
+        {
+          "name": "u81",
+          "bytes": 524288,
+          "crc": "86ca4d5f",
+          "sha256": "7fdc27a2478a136d5263528a39e67a0162eb898e2d0d87a68c81930e0fdc0048"
+        },
+        {
+          "name": "u80",
+          "bytes": 524288,
+          "crc": "96d40592",
+          "sha256": "921f2fce2b45145ac21a54c3451d38f369c7b30ad704fd552014345a29a20aa3"
+        }
+      ],
+      "reference_fixture_method": "A temporary ZIP containing only u81/u80 extracted from the owner-local P037 reference asset was used with the MRA recipe and the other local fallback archives. mra-tools-c produced the complete 0xB00000 payload; exp2_wrap.py produced a 0xB00010 asset byte-identical to the P037 reference.",
+      "reference_fixture_archive_included": false,
+      "reference_fixture_removed_after_test": true
     },
     {
       "setname": "newfanta",
@@ -820,5 +849,30 @@
         "crc": "96d40592"
       }
     ]
+  },
+  "missw02_reference_fixture": {
+    "status": "PASS_REFERENCE_FIXTURE ? byte-identical output; not real-ROM parity",
+    "source": "owner-local P037 Pocket-stage asset; not distributed",
+    "reference_asset_bytes": 11534352,
+    "reference_asset_sha256": "22526d767791b5cb9df7e580e413f8f3f2a1b9b432c5a001bda9cb74c222e2e3",
+    "raw_payload_bytes": 11534336,
+    "raw_payload_sha256": "d03f028e7e5b696ad1e076e1727e0ad162b945bf68f18c647e7fd67b20b19234",
+    "exp2_output_bytes": 11534352,
+    "exp2_output_sha256": "22526d767791b5cb9df7e580e413f8f3f2a1b9b432c5a001bda9cb74c222e2e3",
+    "chips": [
+      {
+        "name": "u81",
+        "bytes": 524288,
+        "crc": "86ca4d5f"
+      },
+      {
+        "name": "u80",
+        "bytes": 524288,
+        "crc": "96d40592"
+      }
+    ],
+    "temporary_fixture_zip_included": false,
+    "temporary_fixture_zip_removed": true,
+    "qualification_note": "This fixture is evidence of recipe ordering and EXP2 adapter correctness only. It does not satisfy the real-ROM archive comparison in Golden Rule 67."
   }
 }
