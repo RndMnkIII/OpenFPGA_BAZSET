@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription><name>Miss Mister World '96 (Nude)</name><setname>missmw96</setname><mameversion>0289</mameversion><rom index="1"><part>02</part></rom><rom index="0" zip="missmw96.zip|missw96.zip">
+    
+    <interleave input="8" output="16">
+      <part name="mmw96_10.bin" crc="45ed1cd9" map="0001" />
+      <part name="mmw96_06.bin" crc="52ec9e5d" map="0010" />
+    </interleave>
+    <interleave input="8" output="16">
+      <part name="mmw96_09.bin" crc="6c458b05" map="0001" />
+      <part name="mmw96_05.bin" crc="48159555" map="0010" />
+    </interleave>
+    <interleave input="8" output="16">
+      <part name="mmw96_08.bin" crc="1dc72b07" map="0001" />
+      <part name="mmw96_04.bin" crc="fc3e18fa" map="0010" />
+    </interleave>
+    <interleave input="8" output="16">
+      <part name="mmw96_07.bin" crc="001572bf" map="0001" />
+      <part name="mmw96_03.bin" crc="22204025" map="0010" />
+    </interleave>
+    <part repeat="0x100000"> FF </part>
+    
+      <part name="mmw96_11.bin" crc="7d491f8c" />
+    <part repeat="0x180000"> FF </part>
+    
+      <part name="mw96_01.bin" crc="e78a659e" />
+      <part name="mw96_02.bin" crc="60fa0c00" />
+    <part repeat="0x100000"> FF </part>
+    
+    <part repeat="0x200000"> FF </part>
+  </rom></misterromdescription>

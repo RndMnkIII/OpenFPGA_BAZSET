@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription><name>Fantasia (940803 PCB)</name><setname>fantasian</setname><mameversion>0289</mameversion><rom index="1"><part>82</part></rom><rom index="0" zip="fantasian.zip|fantasia.zip">
+    
+    <interleave input="8" output="16">
+      <part name="prog2_12.ue17" crc="8bb70be1" map="0001" />
+      <part name="prog1_7.ud17" crc="d1616a3e" map="0010" />
+    </interleave>
+    <interleave input="8" output="16">
+      <part name="i-scr2_10.ue16b" crc="2a588393" map="0001" />
+      <part name="i-scr1_5.ue16a" crc="6160e0f0" map="0010" />
+    </interleave>
+    <interleave input="8" output="16">
+      <part name="i-scr4_9.ue15b" crc="f776b743" map="0001" />
+      <part name="i-scr3_4.ue15a" crc="5df0dff2" map="0010" />
+    </interleave>
+    <interleave input="8" output="16">
+      <part name="i-scr6_8.ue14b" crc="5707d861" map="0001" />
+      <part name="i-scr5_3.ue14a" crc="36cb811a" map="0010" />
+    </interleave>
+    <interleave input="8" output="16">
+      <part name="i-scr8_11.ue20b" crc="1f14a395" map="0001" />
+      <part name="i-scr7_6.ue20a" crc="faf870e4" map="0010" />
+    </interleave>
+    
+      <part name="obj1_13.u5" crc="f99751f5" />
+    <part repeat="0x180000"> FF </part>
+    
+      <part name="music1_1.ub6" crc="22955efb" />
+      <part name="music2_2.uc6" crc="4cd4d6c3" />
+    <part repeat="0x100000"> FF </part>
+    
+    <part repeat="0x200000"> FF </part>
+  </rom></misterromdescription>

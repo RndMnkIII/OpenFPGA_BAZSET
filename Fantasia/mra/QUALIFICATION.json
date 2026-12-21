@@ -1,0 +1,883 @@
+{
+  "schema_version": 1,
+  "core": "bazset.EXPRO02",
+  "core_version": "1.0.0",
+  "pocket_build": "P037",
+  "tested_against": "Owner-local P037 reference archive and exact local MAME archive inputs; no payload copied to release",
+  "converter": {
+    "name": "mra-tools-c",
+    "commit": "5008f2187eca05f49581574a72004965da3c7e9a",
+    "version": "MRA Tool (5008f2187eca05f49581574a72004965da3c7e9a) (Feb 5 2021)",
+    "sha256": "bae6d64ee3d2a37922514647af584732a7037823a0f762a754d99c5d6bb2097d",
+    "binary_bundled": false
+  },
+  "adapter": {
+    "file": "exp2_wrap.py",
+    "sha256": "cc9d7780b868d53b953205ffaf108b6d063de4c581d74950d021ffa444a47fd7",
+    "contract": "16-byte EXP2 header + 0xB00000 raw index-0 payload"
+  },
+  "summary": {
+    "native_builder_pass": 34,
+    "independent_mra_adapter_pass": 34,
+    "total": 34,
+    "pending_sets": [],
+    "synthetic_exp2_wrapper_cases_passed": 5,
+    "mra_tools_c_binary_fixture_outputs_passed": 12,
+    "independent_mra_adapter_local_archive_pass": 34,
+    "independent_mra_adapter_reference_fixture_pass": 1,
+    "source_archive_pending_sets": [],
+    "mra_plus_exp2_output_hash_verified_total": 34
+  },
+  "variants": [
+    {
+      "setname": "fantasiaa",
+      "title": "Fantasia (940307 PCB)",
+      "mra": "mra/fantasiaa.mra",
+      "source_mra_sha256": "bfa2bc8f962ffc6e9162c6096736542e7b797e8c68946bcd61400a5afb660283",
+      "pocket_mra_sha256": "b08094621c73a5c0b10a7b201298dc5314116bbf012707ea7da2b663781a1b37",
+      "required_archives": [
+        "fantasiaa.zip",
+        "fantasia.zip"
+      ],
+      "metadata_byte": 129,
+      "output": "Assets/expro02/common/Fantasia (940307 PCB).bin",
+      "output_bytes": 11534352,
+      "expected_sha256": "ec6254569b332ce0ea777ce20fe05310ea4ab4055885b54f40d82f2ce4a6e1a3",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "5900c5fbc22ccbfc8e4286fe28c8f69102d833e9944443104075eb08d59337f1",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": null
+    },
+    {
+      "setname": "fantasia",
+      "title": "Fantasia (940429 PCB, set 1)",
+      "mra": "mra/fantasia.mra",
+      "source_mra_sha256": "4f7d2777c467d6f8f98cd2f57b25ad92f67097f9de41c295e6b574735fa9b117",
+      "pocket_mra_sha256": "5049ab89a56cdd6a5dbeef4efc485b3e56497ea3463b16bd4011fe3147149c5f",
+      "required_archives": [
+        "fantasia.zip"
+      ],
+      "metadata_byte": 129,
+      "output": "Assets/expro02/common/Fantasia (940429 PCB, set 1).bin",
+      "output_bytes": 11534352,
+      "expected_sha256": "6e1a21c2a05205d2abd5c20b64ee1aa0128d8f5c33a25b2e70fa447e1b000ef2",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "f4d530fe0b874c5b5885ee8b26c4d7d08475d53fd6f635e711f02e3ca0d9318f",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": null
+    },
+    {
+      "setname": "fantasiab",
+      "title": "Fantasia (940429 PCB, set 2)",
+      "mra": "mra/fantasiab.mra",
+      "source_mra_sha256": "c9aea560341c7c45bbcfe3d8e48c4df33156ba2e61ce2fb9f32e4240a5b02a26",
+      "pocket_mra_sha256": "cf299e9f297d07281c1ebebcb6a37474c20399810d7ecc58b11e5762a8c1e6f3",
+      "required_archives": [
+        "fantasiab.zip",
+        "fantasia.zip"
+      ],
+      "metadata_byte": 129,
+      "output": "Assets/expro02/common/Fantasia (940429 PCB, set 2).bin",
+      "output_bytes": 11534352,
+      "expected_sha256": "deabaf83acf799a5795ff7451c485b763eab6d5c8d78b30e8278d7b8c95f1128",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "bd8641c649a44d3e410168faface0ea5a7c59a455a93756135f011bbc8133187",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": null
+    },
+    {
+      "setname": "fantasian",
+      "title": "Fantasia (940803 PCB)",
+      "mra": "mra/fantasian.mra",
+      "source_mra_sha256": "4bf477c942fa8b336eb6dabd23efafea54c42b8a30de03b0352a9236640741f6",
+      "pocket_mra_sha256": "12d31159fec4d04a946a9ec7ba3fb1a356fbf653893a02e8b5703a614a171a1b",
+      "required_archives": [
+        "fantasian.zip",
+        "fantasia.zip"
+      ],
+      "metadata_byte": 130,
+      "output": "Assets/expro02/common/Fantasia (940803 PCB).bin",
+      "output_bytes": 11534352,
+      "expected_sha256": "ddce03d1d505d977eaf7f90404553167113bca1c9eeafae9122b27451078f5f5",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "ac73bfbd9fcb838303c241e69a27d19da299c94d1c8d6c80c2123d76fa8b647f",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": null
+    },
+    {
+      "setname": "fantsia2n",
+      "title": "Fantasia II (1998)",
+      "mra": "mra/fantsia2n.mra",
+      "source_mra_sha256": "7791f94192177f2e32913ca13c61d0bc9c7fb4383484bbad97fc294075b15c9d",
+      "pocket_mra_sha256": "6b5b8277c912a8a2278059d46228706d4cf4d9ec64e643a9280763f15cc2a422",
+      "required_archives": [
+        "fantsia2n.zip",
+        "fantsia2.zip"
+      ],
+      "metadata_byte": 5,
+      "output": "Assets/expro02/common/Fantasia II (1998).bin",
+      "output_bytes": 11534352,
+      "expected_sha256": "a5fc223e5146eee6d00ccc85038a2ee14990dd6a704c87a163ac1324e10e2d7a",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "d8b520aef74f7bbe07da8d07f8c74d902e5dde33251321de3cca538ac05b5097",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": null
+    },
+    {
+      "setname": "fantsia2",
+      "title": "Fantasia II (Explicit)",
+      "mra": "mra/fantsia2.mra",
+      "source_mra_sha256": "02a70fc625a93cbb682929be8226db130ea1c0e3987bce7f9a1338aa63f462b5",
+      "pocket_mra_sha256": "cb28bf72f21663e9a2891121de51fb62159a4984803b2f254c5640005a6feab3",
+      "required_archives": [
+        "fantsia2.zip"
+      ],
+      "metadata_byte": 5,
+      "output": "Assets/expro02/common/Fantasia II (Explicit).bin",
+      "output_bytes": 11534352,
+      "expected_sha256": "2f8a36f51b3018119349ec1d0e0ae7261b5e1fd78739c5fbd54ed53d9b91013d",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "99090938e05ab4308f31ad6605487b13094f54f2681fc1404b27b99aa15ea248",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": null
+    },
+    {
+      "setname": "fantsia2a",
+      "title": "Fantasia II (Less Explicit)",
+      "mra": "mra/fantsia2a.mra",
+      "source_mra_sha256": "fd73706d2be8167eff6d5b0524ea6c4866e4cbd474db4ec4aac26a2a0a828c33",
+      "pocket_mra_sha256": "fe1451d184e88166196f1a8bacc4ddc05a1a93dc0328a3abeb7cb7d467ce8e51",
+      "required_archives": [
+        "fantsia2a.zip",
+        "fantsia2.zip"
+      ],
+      "metadata_byte": 5,
+      "output": "Assets/expro02/common/Fantasia II (Less Explicit).bin",
+      "output_bytes": 11534352,
+      "expected_sha256": "e492fa422ba21acdb0ef1827bf40dd981e287286914d756dfed95cc0d41f511f",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "a7c2162cd39dab8784b6fc499bd9bca843cfacd59c3cba2e4e983e6563b24a4e",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": null
+    },
+    {
+      "setname": "fantsy95",
+      "title": "Fantasy '95",
+      "mra": "mra/fantsy95.mra",
+      "source_mra_sha256": "84c0cc1cc97374b6098778350b6ada4a7969ec09fa34659ea33c406287b4e1f4",
+      "pocket_mra_sha256": "86bdb1f913b6211e65b04e2e914bd2d27e7accd171844344867175573e716782",
+      "required_archives": [
+        "fantsy95.zip",
+        "newfant.zip"
+      ],
+      "metadata_byte": 130,
+      "output": "Assets/expro02/common/Fantasy '95.bin",
+      "output_bytes": 11534352,
+      "expected_sha256": "0a4db13c0109b25be4ecfea61c3030565b815f5471457b223c385fde7b9af679",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "c3bf2b4628fe7250bde529c5c660392068136011c7ce603da7bc975ccd9d6526",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": null
+    },
+    {
+      "setname": "galhustl",
+      "title": "Gals Hustler (set 1)",
+      "mra": "mra/galhustl.mra",
+      "source_mra_sha256": "cedce0f7d72d9403b4b7634372bab16470dff933a5489bc51096f87ada3b6772",
+      "pocket_mra_sha256": "9ee57ac5aa7a8ab4865bc3a6841cfd8e28fa7ca746a10dd4562feeba628e61c0",
+      "required_archives": [
+        "galhustl.zip",
+        "pgalvip.zip"
+      ],
+      "metadata_byte": 7,
+      "output": "Assets/expro02/common/Gals Hustler (set 1).bin",
+      "output_bytes": 11534352,
+      "expected_sha256": "9a03dff77a1bc03bb6f0676478490b34d492cc30f841fe8286932242b4a166a3",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "5706117a24f0f4eeeeef6cbcb0958f34c9fb242c7c44ad3fec3a5960e1811b40",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": null
+    },
+    {
+      "setname": "galhustla",
+      "title": "Gals Hustler (set 2)",
+      "mra": "mra/galhustla.mra",
+      "source_mra_sha256": "d6276ff552f6160ac8f7acc61f769fa848214d5255d9ba37ae32470626b84b08",
+      "pocket_mra_sha256": "001f108416b99a98b50ad746a0a62538c61463718d7b283989ecb6be28a59bf6",
+      "required_archives": [
+        "galhustla.zip",
+        "pgalvip.zip",
+        "galhustl.zip"
+      ],
+      "metadata_byte": 7,
+      "output": "Assets/expro02/common/Gals Hustler (set 2).bin",
+      "output_bytes": 11534352,
+      "expected_sha256": "41eaa19a1323982cd52d1f5322b562c3cc38a6f3be7b2dc522bede93897e6006",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "c8cc38a8a6937e26ac03b82b124273590628a1f5e1f33e1219fd8d977cf15761",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": null
+    },
+    {
+      "setname": "galsnew",
+      "title": "Gals Panic (Export, EXPRO-02 PCB)",
+      "mra": "mra/galsnew.mra",
+      "source_mra_sha256": "6c5e826ce55bb19767e82414a5b225cfb18ad28e9d03ff7d148522fb6c11b0ec",
+      "pocket_mra_sha256": "89fcd7cfc0b9237e2f9320f0b35659b5f5caa585a565ca305a53854830e109cc",
+      "required_archives": [
+        "galsnew.zip",
+        "galpanic.zip"
+      ],
+      "metadata_byte": 128,
+      "output": "Assets/expro02/common/Gals Panic (Export, EXPRO-02 PCB).bin",
+      "output_bytes": 11534352,
+      "expected_sha256": "456ce559612faf591b52f9a1567cd83690c2b80fde29c42fe736c2481e8c11f6",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "72bec1d43a26158bf59b6281444e46ae339be948a3cb669dd4de51c5c22ac1e1",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": null
+    },
+    {
+      "setname": "galsnewj",
+      "title": "Gals Panic (Japan, EXPRO-02 PCB)",
+      "mra": "mra/galsnewj.mra",
+      "source_mra_sha256": "b88f72ce97336cfaf24b012b7e5002ab9a616bbcf9dedcc1253edaa94effc481",
+      "pocket_mra_sha256": "179997517b2ec21e400ee06a86d53580845d6e547edcd350c6466277cdeedbde",
+      "required_archives": [
+        "galsnewj.zip",
+        "galsnew.zip",
+        "galpanic.zip"
+      ],
+      "metadata_byte": 128,
+      "output": "Assets/expro02/common/Gals Panic (Japan, EXPRO-02 PCB).bin",
+      "output_bytes": 11534352,
+      "expected_sha256": "0ac994ca938735d25d38299e05da181f33a0c5d6fe5e5eb5e7ecb89894662cd1",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "e56c6d0e1b86d336bec05f717e8d2cc0ed2573716303c58dcd3697f0df32b179",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": null
+    },
+    {
+      "setname": "galsnewk",
+      "title": "Gals Panic (Korea, EXPRO-02 PCB)",
+      "mra": "mra/galsnewk.mra",
+      "source_mra_sha256": "fa21be4ff249dd63f2b464f1633adf04ba71d0b07176ef73bd75fb74f12e3831",
+      "pocket_mra_sha256": "e967e486f0fd3cfacfad372eb50c7f83e8b2928b99138be7e4ce6ed474e1e21e",
+      "required_archives": [
+        "galsnewk.zip",
+        "galsnew.zip",
+        "galpanic.zip"
+      ],
+      "metadata_byte": 128,
+      "output": "Assets/expro02/common/Gals Panic (Korea, EXPRO-02 PCB).bin",
+      "output_bytes": 11534352,
+      "expected_sha256": "ad47f0fe5f785b17c5f1e1205066bd5b89014cacc2f234a0e4d1dd310e764e00",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "7049f44b2b93d7726c7511629b3b4420f3f38228178c4d85417261f95a89f63a",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": null
+    },
+    {
+      "setname": "galsnewt",
+      "title": "Gals Panic (Taiwan, EXPRO-02 PCB)",
+      "mra": "mra/galsnewt.mra",
+      "source_mra_sha256": "61e4067681d045029cd30f9c32154b7070b79b5cb5c2ce979454d47213187420",
+      "pocket_mra_sha256": "9e5b7d0edb07c58d6cf2a5ea17e10e03cbbaf9c5cce45198f4498e06d2d413f9",
+      "required_archives": [
+        "galsnewt.zip",
+        "galsnew.zip",
+        "galpanic.zip"
+      ],
+      "metadata_byte": 128,
+      "output": "Assets/expro02/common/Gals Panic (Taiwan, EXPRO-02 PCB).bin",
+      "output_bytes": 11534352,
+      "expected_sha256": "1f28f1c14b92ff84c3e58715f236fba0222d9c4fc792e025d198691637b20ace",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "9c731d7294d71bab118dcdbf6bb0350cece2edbab331bf09037539083183cf76",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": null
+    },
+    {
+      "setname": "galsnewu",
+      "title": "Gals Panic (US, EXPRO-02 PCB)",
+      "mra": "mra/galsnewu.mra",
+      "source_mra_sha256": "15b2ea285b69f46d6bfaee881dc20d21e1ce919c90810ac300b08ca822664167",
+      "pocket_mra_sha256": "0d44a985d8fe04581ed10a27bb9c9e3974cf5ec0a07bb28b451146a269b680ed",
+      "required_archives": [
+        "galsnewu.zip",
+        "galsnew.zip",
+        "galpanic.zip"
+      ],
+      "metadata_byte": 128,
+      "output": "Assets/expro02/common/Gals Panic (US, EXPRO-02 PCB).bin",
+      "output_bytes": 11534352,
+      "expected_sha256": "74e7b939300bc77a05c31f6f9cac5d7ccaa8ac68b0fef32cbae808005cba0554",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "5342f0b568b2c3bda6ff8aa060dd7aa0875e7169238952ee46cf6f0cafaecb13",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": null
+    },
+    {
+      "setname": "hotnight",
+      "title": "Hot Night",
+      "mra": "mra/hotnight.mra",
+      "source_mra_sha256": "a08369ec1c8a808c70fe069bd794773ba60097bb7021144f187fbf01b39d1d03",
+      "pocket_mra_sha256": "a2788e237ac91d6e40927b96a0ed901ecad8afb45c2f1908206afa67a2ebad7f",
+      "required_archives": [
+        "hotnight.zip",
+        "newfant.zip",
+        "fantsy95.zip"
+      ],
+      "metadata_byte": 130,
+      "output": "Assets/expro02/common/Hot Night.bin",
+      "output_bytes": 11534352,
+      "expected_sha256": "aa48c9d353837c635591467d7f566dd8d3df5cfefab91837dc377e3febb1f98c",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "58c0733ec4c58abfc69a8db328957d5c9ada441e5b4016fd7884028c05132adc",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": null
+    },
+    {
+      "setname": "missmw96",
+      "title": "Miss Mister World '96 (Nude)",
+      "mra": "mra/missmw96.mra",
+      "source_mra_sha256": "5c623720fa7fbbcb387673f9f25a6ff97ddb829bbcc1e9f5edd3008a772ee1d1",
+      "pocket_mra_sha256": "d8946790b1fd4568799c6964b16d1acbdf9459a377cb308d569e6f9adc2790f9",
+      "required_archives": [
+        "missmw96.zip",
+        "missw96.zip"
+      ],
+      "metadata_byte": 2,
+      "output": "Assets/expro02/common/Miss Mister World '96 (Nude).bin",
+      "output_bytes": 11534352,
+      "expected_sha256": "b87282e708d4984ea03fb284e4a9d8846b4fcf28d6662c218edab1e4911fa84d",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "a6bec99b185c06cf467162cd0c599c288367df7372887b5bfceee5e70378d330",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": null
+    },
+    {
+      "setname": "missw96",
+      "title": "Miss World '96 (Nude) (C-3000A PCB, set 1)",
+      "mra": "mra/missw96.mra",
+      "source_mra_sha256": "54abfc4680201adf3d911e27e88d791963ac31f6e852fe4a7d2b6fc173e4bc9a",
+      "pocket_mra_sha256": "34edf750b1c9236520ce95b4779de3ae69c279fcfc91a2cd3223977a55b1d73d",
+      "required_archives": [
+        "missw96.zip"
+      ],
+      "metadata_byte": 2,
+      "output": "Assets/expro02/common/Miss World '96 (Nude) (C-3000A PCB, set 1).bin",
+      "output_bytes": 11534352,
+      "expected_sha256": "e43a017a0755e06a38ca98a305530948527b9b476ce6be698ecd4ef41a7ee069",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "03d478fa91b5b79d28d433fdd7d0d19da9f5aaa083aae0fe37d4d9101e95d43c",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": null
+    },
+    {
+      "setname": "missw96a",
+      "title": "Miss World '96 (Nude) (C-3000A PCB, set 2)",
+      "mra": "mra/missw96a.mra",
+      "source_mra_sha256": "87df1eb82b11879c9bf381c68b062e43363ca74fde7e48587656cf359726a1e7",
+      "pocket_mra_sha256": "2dbb4334b1f7ed476108eeb69a8c4ffde8d709525f50794bf1c52484faf0244f",
+      "required_archives": [
+        "missw96a.zip",
+        "missw96.zip"
+      ],
+      "metadata_byte": 2,
+      "output": "Assets/expro02/common/Miss World '96 (Nude) (C-3000A PCB, set 2).bin",
+      "output_bytes": 11534352,
+      "expected_sha256": "4ac64a8cee3f4ef12f4f1890ac15946b0dbd816633dac9f5f096fa431a8a20a0",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "6cf2acca9097ac14f648aec98a0b096ae7daf59dcbe2be857bb0d420fe8cc4dd",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": null
+    },
+    {
+      "setname": "missw96b",
+      "title": "Miss World '96 (Nude) (C-3000A PCB, set 3)",
+      "mra": "mra/missw96b.mra",
+      "source_mra_sha256": "8bb854ef432bdefd8464827ef8aacdc83af2818683c8b83aeb3af0c4d9596e64",
+      "pocket_mra_sha256": "d6e0d74732a0bb009f942c379e9ad898679bd0faed6ca3bfe9dc98b3879f6e8f",
+      "required_archives": [
+        "missw96b.zip",
+        "missw96.zip"
+      ],
+      "metadata_byte": 2,
+      "output": "Assets/expro02/common/Miss World '96 (Nude) (C-3000A PCB, set 3).bin",
+      "output_bytes": 11534352,
+      "expected_sha256": "351958a9fa5eeac948226d57adb3afbb13f26100a0fc98beb566ea35ca067e95",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "5d5d3de9b4d6019fbdb06f715b81c8a4eb6beabf0f42cb81547fae8eeacd1b0e",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": null
+    },
+    {
+      "setname": "missw96c",
+      "title": "Miss World '96 (Nude) (C-3000B PCB)",
+      "mra": "mra/missw96c.mra",
+      "source_mra_sha256": "ca6a566d7e547f5930e2fc2ec4e7c577b1c1efa7ce2551199463f3f5a10f370f",
+      "pocket_mra_sha256": "bbccf47ce6b140423e6204b020ef9f541a09da75902b906c37ee011fe3b6a793",
+      "required_archives": [
+        "missw96c.zip",
+        "missw96.zip"
+      ],
+      "metadata_byte": 2,
+      "output": "Assets/expro02/common/Miss World '96 (Nude) (C-3000B PCB).bin",
+      "output_bytes": 11534352,
+      "expected_sha256": "6b88abe471d9edc885aa707c27768ca9f5332c5aacaf10e9856097dc18ac944f",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "bc294b7d43cecb10aa30e9973d8de2faf254a06a49d4cfa63754eecff016fa1e",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": null
+    },
+    {
+      "setname": "missw02d",
+      "title": "Miss World 2002 (Daigom license)",
+      "mra": "mra/missw02d.mra",
+      "source_mra_sha256": "7d36078d10e55f8217c483fd61edbc753f61dd44f0b9954e0de5a5eb0096e710",
+      "pocket_mra_sha256": "f181669ed1d55924659dc1cbf45d64c8766151d66205653c0ed3fa7677e8b27e",
+      "required_archives": [
+        "missw02d.zip",
+        "missw02.zip",
+        "fantsia2.zip"
+      ],
+      "metadata_byte": 5,
+      "output": "Assets/expro02/common/Miss World 2002 (Daigom license).bin",
+      "output_bytes": 11534352,
+      "expected_sha256": "937da21988879867aa1ab97ef8886d93a10fa31e6cbd1c90a5d6c32407c3c71b",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "c908cfd73f7ff08c57387eaf6a0ca23b12dfc53aff7141962f90f223baae12a8",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": null
+    },
+    {
+      "setname": "missw02",
+      "title": "Miss World 2002",
+      "mra": "mra/missw02.mra",
+      "source_mra_sha256": "88e24427bc2964c066c371c4e87da62e2d03f0ec95fc6d85728bd2840c0d946f",
+      "pocket_mra_sha256": "3afd9284673b5b732d115ae4f22b4236f3df48751978dc8fb6c2672118b21605",
+      "required_archives": [
+        "missw02.zip",
+        "fantsia2.zip",
+        "missw02d.zip",
+        "wownfant.zip",
+        "wownfanta.zip"
+      ],
+      "metadata_byte": 5,
+      "output": "Assets/expro02/common/Miss World 2002.bin",
+      "output_bytes": 11534352,
+      "expected_sha256": "22526d767791b5cb9df7e580e413f8f3f2a1b9b432c5a001bda9cb74c222e2e3",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "d03f028e7e5b696ad1e076e1727e0ad162b945bf68f18c647e7fd67b20b19234",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": null,
+      "source_archive_availability": "PENDING ? exact MAME ZIP not present in local archive set",
+      "reference_fixture_raw_bytes": 11534336,
+      "reference_fixture_raw_sha256": "d03f028e7e5b696ad1e076e1727e0ad162b945bf68f18c647e7fd67b20b19234",
+      "reference_fixture_exp2_bytes": 11534352,
+      "reference_fixture_exp2_sha256": "22526d767791b5cb9df7e580e413f8f3f2a1b9b432c5a001bda9cb74c222e2e3",
+      "reference_asset_sha256": "22526d767791b5cb9df7e580e413f8f3f2a1b9b432c5a001bda9cb74c222e2e3",
+      "reference_fixture_chips": [
+        {
+          "name": "u81",
+          "bytes": 524288,
+          "crc": "86ca4d5f",
+          "sha256": "7fdc27a2478a136d5263528a39e67a0162eb898e2d0d87a68c81930e0fdc0048"
+        },
+        {
+          "name": "u80",
+          "bytes": 524288,
+          "crc": "96d40592",
+          "sha256": "921f2fce2b45145ac21a54c3451d38f369c7b30ad704fd552014345a29a20aa3"
+        }
+      ],
+      "reference_fixture_method": "A temporary ZIP containing only u81/u80 extracted from the owner-local P037 reference asset was used with the MRA recipe and the other local fallback archives. mra-tools-c produced the complete 0xB00000 payload; exp2_wrap.py produced a 0xB00010 asset byte-identical to the P037 reference.",
+      "reference_fixture_archive_included": false,
+      "reference_fixture_removed_after_test": true,
+      "source_archive": "missw02.zip",
+      "source_archive_sha256": "00cd31f86ab454c4fb1c58416c9cf9057f4ab8eb1ef56edd93558d27eb750557",
+      "source_archive_bytes": 4073519,
+      "source_archive_chip_crc32": {
+        "u81": "86ca4d5f",
+        "u80": "96d40592"
+      },
+      "native_builder_output_sha256": "22526d767791b5cb9df7e580e413f8f3f2a1b9b432c5a001bda9cb74c222e2e3"
+    },
+    {
+      "setname": "newfanta",
+      "title": "New Fantasia (1994 copyright)",
+      "mra": "mra/newfanta.mra",
+      "source_mra_sha256": "773937bc5a5f7fc75a9abfaa4c72161c19d8332d18cc9f932100b06fc29c72e2",
+      "pocket_mra_sha256": "d29fe2b66676541b64f8819fb7df079138a6d76e4942f77ca10d0370bd4e0d43",
+      "required_archives": [
+        "newfanta.zip",
+        "newfant.zip",
+        "fantsy95.zip"
+      ],
+      "metadata_byte": 130,
+      "output": "Assets/expro02/common/New Fantasia (1994 copyright).bin",
+      "output_bytes": 11534352,
+      "expected_sha256": "cd2593a4e6ff05924e82001f0b106410939d7fe6f4bd31140b416c8fbc5feca4",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "838ff8ff66447992e58eb0dca89cfd925fefa3eba76b61c9089f03c5c18673b3",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": null
+    },
+    {
+      "setname": "newfant",
+      "title": "New Fantasia (1995 copyright)",
+      "mra": "mra/newfant.mra",
+      "source_mra_sha256": "6825961f592d159e75d4c86a3a4c8f6df728c32fc38861b866ea80a88b2dca77",
+      "pocket_mra_sha256": "de13fab1c057bf35fb9e4ccea89b6ccd5ff648f068738e40df792192e05c021f",
+      "required_archives": [
+        "newfant.zip"
+      ],
+      "metadata_byte": 130,
+      "output": "Assets/expro02/common/New Fantasia (1995 copyright).bin",
+      "output_bytes": 11534352,
+      "expected_sha256": "6951b9db32e6bf113c7c5bcaf0b94726aaa17824e9c35e0ae02c16adf790c87b",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "572c8e02bcdea83a39259aca79e9576e65f1625ae1f21435db8ad03a15529ce6",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": null
+    },
+    {
+      "setname": "pgalvip",
+      "title": "Pocket Gals V.I.P (set 1)",
+      "mra": "mra/pgalvip.mra",
+      "source_mra_sha256": "3e80fc3e8d0b60984878eb0386efedce1b5a32f5c7c57fa1b9be9f410ab58af9",
+      "pocket_mra_sha256": "c9e1d246248d0e028999c8a70b617da8473d2960c29a375addd81a6698bd4039",
+      "required_archives": [
+        "pgalvip.zip",
+        "galhustl.zip"
+      ],
+      "metadata_byte": 7,
+      "output": "Assets/expro02/common/Pocket Gals V.I.P (set 1).bin",
+      "output_bytes": 11534352,
+      "expected_sha256": "9197f466cf082d1f14787da4db2ed260834b81e095195d49207e5a8fd3738afb",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "d1fc571fbf4c729dfcd2214eb658e7908bca3e04dba30d0e67b18be5118926aa",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": null
+    },
+    {
+      "setname": "pgalvipa",
+      "title": "Pocket Gals V.I.P (set 2)",
+      "mra": "mra/pgalvipa.mra",
+      "source_mra_sha256": "edcfc4e911cc28a0229eeaa6105d962d1e5d8a44b2a3841e8c8e621020ac6e1f",
+      "pocket_mra_sha256": "aca8cf4b9d07f594cec37179411e059ce41d6e8f1b184412b0dc62acfd88f210",
+      "required_archives": [
+        "pgalvipa.zip",
+        "pgalvip.zip",
+        "galhustl.zip"
+      ],
+      "metadata_byte": 7,
+      "output": "Assets/expro02/common/Pocket Gals V.I.P (set 2).bin",
+      "output_bytes": 11534352,
+      "expected_sha256": "9a0317928881af8284ffb3984f548fc3525bfa3b7df28dfcaf354fbc0175e28a",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "babc613798b26b9e48866548397d81faa54221b128f05a7c278058bfa944da64",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": null
+    },
+    {
+      "setname": "smissw",
+      "title": "Super Miss World",
+      "mra": "mra/smissw.mra",
+      "source_mra_sha256": "a8366d02712c6dd6f468632f4727529fadaea1a58fab1e44b9129bce2cb5ccb7",
+      "pocket_mra_sha256": "799cf886cc20e6b2b96710c949ec2750f9a47a6e91f9686a8d128839b5a2f5a1",
+      "required_archives": [
+        "smissw.zip",
+        "missw96.zip"
+      ],
+      "metadata_byte": 4,
+      "output": "Assets/expro02/common/Super Miss World.bin",
+      "output_bytes": 11534352,
+      "expected_sha256": "a06c6f125717e2ad9fe41044d6283cf770712f9a8cc21f0c7478514f9be80abb",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "752882b1b516c9bea880ed257ca40aeaaa0d27118c15660c9c737c80bb2f1889",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": null
+    },
+    {
+      "setname": "supmodl2",
+      "title": "Super Model II",
+      "mra": "mra/supmodl2.mra",
+      "source_mra_sha256": "c8e8faf889ae529537482db49646f72c7cf5ab91f9febaea4c7a1af9775fbbb2",
+      "pocket_mra_sha256": "f0197ec80a9ced19e97e95734979676f905a3e080bc65c6c4de49e71b052f72b",
+      "required_archives": [
+        "supmodl2.zip",
+        "fantsia2.zip"
+      ],
+      "metadata_byte": 6,
+      "output": "Assets/expro02/common/Super Model II.bin",
+      "output_bytes": 11534352,
+      "expected_sha256": "5fdf2c897f51b91a8d1f7adbc0b249e92725baf133b71c80f864708ddc0c7775",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "8f72c9e24025a315f07101cd1a6b34fcec69027db53314cf8a069db87b5f3eba",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": null
+    },
+    {
+      "setname": "supmodel",
+      "title": "Super Model",
+      "mra": "mra/supmodel.mra",
+      "source_mra_sha256": "2c281e40a9969f8cd2ed3c5d2ab3e79a9bb23a0c39db25bfadfb7ea051fec8f3",
+      "pocket_mra_sha256": "d2343d97e578ea7888cd054d9cc1ea6a6782a33e3f90512357186c9b185e9487",
+      "required_archives": [
+        "supmodel.zip",
+        "fantsy95.zip"
+      ],
+      "metadata_byte": 131,
+      "output": "Assets/expro02/common/Super Model.bin",
+      "output_bytes": 11534352,
+      "expected_sha256": "f6b75b87b2960de3a7475fdcccceae910559b153a0925c9056c6fbec42d4cee6",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "fe06a5918ddf64081f835aa2333df9850a4d7474e12355c9fd97a914262669fa",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": null
+    },
+    {
+      "setname": "wownfant",
+      "title": "WOW New Fantasia (Explicit)",
+      "mra": "mra/wownfant.mra",
+      "source_mra_sha256": "35ab2c084b4bf67f95ce5eeee30a01d0d19749447563c304ae0ef4ca6be02454",
+      "pocket_mra_sha256": "95909c2531d362847cc2da063e86430196d1d24d6e30899cd0fc33951298a8c1",
+      "required_archives": [
+        "wownfant.zip",
+        "fantsia2.zip",
+        "missw02.zip"
+      ],
+      "metadata_byte": 5,
+      "output": "Assets/expro02/common/WOW New Fantasia (Explicit).bin",
+      "output_bytes": 11534352,
+      "expected_sha256": "24e4d5373c3a49c7fa42310c8cc873615e4ddc9179b5e08742605b247eea48a6",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "5e72d8baf5e7aa6a8f74736632663cfc3a9e60899dab8cab61b57aa3e537d058",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": null
+    },
+    {
+      "setname": "wownfanta",
+      "title": "WOW New Fantasia",
+      "mra": "mra/wownfanta.mra",
+      "source_mra_sha256": "6cb2887bfda3f5c28db7b89ba825426c4bc1120b0a09da7eee9c44d9c0945422",
+      "pocket_mra_sha256": "df6256c6f7342d6fec40f1c9826d35e6649ef7f153b335f4a3e7510e3edb4a80",
+      "required_archives": [
+        "wownfanta.zip",
+        "wownfant.zip",
+        "fantsia2.zip",
+        "missw02.zip"
+      ],
+      "metadata_byte": 5,
+      "output": "Assets/expro02/common/WOW New Fantasia.bin",
+      "output_bytes": 11534352,
+      "expected_sha256": "3f2c9efb71587e602e60be115b3f4576f711dd9eaac460ff3af4ce5300ab89f7",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "d5e29a29c17726e8a64980bb3c39dd99fc988bf3a15521804660c982abfb1943",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": null
+    },
+    {
+      "setname": "zipzap",
+      "title": "Zip & Zap (Explicit)",
+      "mra": "mra/zipzap.mra",
+      "source_mra_sha256": "44fb2b4888c8d6c1b709299f7bf6039ca7f8e3a5dceb49fe03f78582f93d9a5d",
+      "pocket_mra_sha256": "33c5c433a09ea2210aa3ebc31563509da60b696ce42ca13fbf27f971bbc3a563",
+      "required_archives": [
+        "zipzap.zip"
+      ],
+      "metadata_byte": 136,
+      "output": "Assets/expro02/common/Zip & Zap (Explicit).bin",
+      "output_bytes": 11534352,
+      "expected_sha256": "4d4baec0dca3ac7f98cf7609af707ca5741002b3c5204422a2c4e5afef2b4349",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "604ec77cd041cee57fb7607c7cabf7bae42a9ecedbf212d58bafd970a060fbac",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": null
+    },
+    {
+      "setname": "zipzapa",
+      "title": "Zip & Zap (Less Explicit)",
+      "mra": "mra/zipzapa.mra",
+      "source_mra_sha256": "42619ce2b15668908fb8055af422572ea096ccce8d5288232080aa2311cd76db",
+      "pocket_mra_sha256": "395a03ee97ccc68d8eb88ba5fab18edb784475d5b9697e28077135510798834e",
+      "required_archives": [
+        "zipzapa.zip",
+        "zipzap.zip"
+      ],
+      "metadata_byte": 136,
+      "output": "Assets/expro02/common/Zip & Zap (Less Explicit).bin",
+      "output_bytes": 11534352,
+      "expected_sha256": "4e43a52c6b82490d2692d512164a7e6a4063935079d6682254fc3e0b737b201b",
+      "independent_converter_raw_bytes": 11534336,
+      "independent_converter_raw_sha256": "22ea2af3bc8e2cff7522ed229c3f4af2a6f29f40427bb4fe7d37a4b3e1a5d341",
+      "native_windows_builder": "PASS",
+      "mra_plus_exp2_adapter": "PASS",
+      "byte_identical_to_owner_local_p037_asset": true,
+      "pending_reason": null
+    }
+  ],
+  "synthetic_tests": {
+    "exp2_wrapper": {
+      "status": "PASS",
+      "cases_passed": 5,
+      "cases_total": 5,
+      "file": "test_exp2_wrap.py",
+      "sha256": "4e665b3c1d2a117e5d38782fd2487efe3b88ce04002b787f91a402eabe8aa75d",
+      "cases": [
+        "exact header/payload length/SHA/readback",
+        "wrong selector rejected",
+        "truncated payload rejected",
+        "wrong expected SHA rejected",
+        "conflicting existing output preserved"
+      ]
+    },
+    "mra_tools_c_upstream_windows_fixture_run": {
+      "status": "PARTIAL_PASS",
+      "binary_rom_outputs_byte_identical": 12,
+      "binary_rom_outputs_total": 12,
+      "full_upstream_shell_suite": "not clean on Windows: generated ARC metadata and sorted filename fixture files differ from upstream baselines; the 12 binary .rom outputs were unchanged and matched expected fixtures",
+      "converter_binary_sha256": "bae6d64ee3d2a37922514647af584732a7037823a0f762a754d99c5d6bb2097d"
+    }
+  },
+  "missw02_fallback_archives": [
+    "missw02.zip",
+    "fantsia2.zip",
+    "missw02d.zip",
+    "wownfant.zip",
+    "wownfanta.zip"
+  ],
+  "missw02_missing_chips": [
+    {
+      "name": "u81",
+      "expected_crc": "86ca4d5f",
+      "available_alternate_crcs": {
+        "missw02d.zip": "316666d0",
+        "wownfant.zip": "9942d200",
+        "wownfanta.zip": "159178f8"
+      }
+    },
+    {
+      "name": "u80",
+      "expected_crc": "96d40592",
+      "available_alternate_crcs": {
+        "missw02d.zip": "d61f4d18",
+        "wownfant.zip": "17359eeb",
+        "wownfanta.zip": "509bc2d2"
+      }
+    }
+  ],
+  "missw02_partial_wrapper_rejection": {
+    "status": "PASS ? incomplete input refused",
+    "raw_payload_bytes": 10485760,
+    "required_payload_bytes": 11534336,
+    "raw_payload_sha256": "cb21a2073683361e85828dc24d482112fbbf2848dfa702d0dd8349f1950c7b8a",
+    "wrapper_exit_code": 1,
+    "output_created": false,
+    "message": "Raw MRA output must be exactly 0xB00000 bytes",
+    "missing_chips": [
+      {
+        "name": "u81",
+        "crc": "86ca4d5f"
+      },
+      {
+        "name": "u80",
+        "crc": "96d40592"
+      }
+    ]
+  },
+  "missw02_reference_fixture": {
+    "status": "PASS_REFERENCE_FIXTURE ? byte-identical output; not real-ROM parity",
+    "source": "owner-local P037 Pocket-stage asset; not distributed",
+    "reference_asset_bytes": 11534352,
+    "reference_asset_sha256": "22526d767791b5cb9df7e580e413f8f3f2a1b9b432c5a001bda9cb74c222e2e3",
+    "raw_payload_bytes": 11534336,
+    "raw_payload_sha256": "d03f028e7e5b696ad1e076e1727e0ad162b945bf68f18c647e7fd67b20b19234",
+    "exp2_output_bytes": 11534352,
+    "exp2_output_sha256": "22526d767791b5cb9df7e580e413f8f3f2a1b9b432c5a001bda9cb74c222e2e3",
+    "chips": [
+      {
+        "name": "u81",
+        "bytes": 524288,
+        "crc": "86ca4d5f"
+      },
+      {
+        "name": "u80",
+        "bytes": 524288,
+        "crc": "96d40592"
+      }
+    ],
+    "temporary_fixture_zip_included": false,
+    "temporary_fixture_zip_removed": true,
+    "qualification_note": "This fixture is evidence of recipe ordering and EXP2 adapter correctness only. It does not satisfy the real-ROM archive comparison in Golden Rule 67."
+  },
+  "real_archive_parity_receipt": "mra/REAL_ARCHIVE_PARITY_RECEIPT.json"
+}

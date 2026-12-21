@@ -1,0 +1,15 @@
+{
+  "variant_total": 34,
+  "variant_pass": 34,
+  "variant_fail": 0,
+  "failures": [],
+  "gui_smoke_exists": true,
+  "gui_smoke_text": "BAZSET ROM BUILDER | EXPRO02 Arcade Collection\nRequired: fantasiaa.zip (standalone), fantasiaa.zip + fantasia.zip (split), or fantasia.zip (merged)  |  MAME 0.289 reference\nPocket SD location: /Assets/expro02/common/Fantasia (940307 PCB).bin",
+  "source_builder_sha256": "e587d4c1839bbfa9b7e35de06f416652953430bd24f4f121ed52aaedcb9fc9a9",
+  "compiler": "C:\\Windows\\Microsoft.NET\\Framework64\\v4.0.30319\\csc.exe",
+  "compiler_file_version": "14.8.10001.0",
+  "shipped_builder_sha256": "853aa50217ac860b9a21030407fa7bceee457a8853f50f3e7ee25a28fcc2cf80",
+  "binary_byte_identical": false,
+  "gui_smoke_pass": true,
+  "qualification_note": "The source-rebuilt executable is not byte-identical to the shipped EXE under this workstation compiler, but its GUI smoke output and all 34 manifest output hashes/sizes pass."
+}

@@ -653,5 +653,26 @@
     "packaging_source": "Locked_n_Loaded/metadata/Platforms/_images/lockloadu.bin",
     "owner_approved": true,
     "artwork_round_trip_exact": true
+  },
+  {
+    "id": "expro02",
+    "name": "EXPRO-02 Arcade Collection",
+    "kind": "Owner-supplied EXPRO02 marquee artwork (Comad), grayscale conversion",
+    "source_url": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/docs/assets/marquees/expro02-colour.webp",
+    "sha256": "a03b1a92db79274d250e2f514e7cb12e540eb4d5b1fcb93f3e8a22baf2caf722",
+    "core_directory": "Fantasia",
+    "published_package": "Fantasia/EXPRO02_Pocket.zip",
+    "platform_image": "Platforms/_images/expro02.bin",
+    "artwork_bin_sha256": "29a7f5679614f4cf0075837daa223f079d55196e8b84fad961cb465b4669279c",
+    "previous_zip_sha256": "92e63adf1f2745647daa957ad1c308ae358905150e3e34de00efab7df631b95d",
+    "new_zip_sha256": "d2bf822fdccbf2f1d7be6e44bda2367ca8b4c413b5330da6d04245533447504e",
+    "new_zip_bytes": 1088004,
+    "artwork_existed_before": false,
+    "bitstream_sha256": {
+      "Cores/bazset.EXPRO02/bitstream.rbf_r": "9bd40389cae74887ad5172e71c2a8a2ac1f8144204859ebe90a56dcbfe4cfa44"
+    },
+    "packaging_source": "docs/assets/marquees/expro02.bin",
+    "artwork_round_trip_exact": true,
+    "owner_approved": true
   }
 ]

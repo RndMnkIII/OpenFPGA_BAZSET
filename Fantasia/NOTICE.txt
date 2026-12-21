@@ -1,0 +1,19 @@
+EXPRO-02 Arcade Collection — Analogue Pocket
+
+BAZSET core integration and original EXPRO-02 family source: BAZSET. BAZSET-authored source is distributed under GNU GPL version 3; see LICENSE.
+
+FX68K 68000 core: Copyright (c) 2018 Jorge Cwik, GPL-3.0-or-later. The vendored source, license and attribution are retained in the corresponding source tree. Upstream: https://github.com/ijor/fx68k.
+
+Analogue Pocket Framework (APF): original APF Software License Agreement and EULA notice is retained verbatim in the corresponding source files. EULA: https://www.analogue.link/pocket-eula. Where the original APF header states that MIT or GPL terms prevail, those terms remain applicable.
+
+Intel/Altera generated IP: original copyright and license notices are retained verbatim in the corresponding source files. Applicable Intel FPGA software/IP license: https://fpgasoftware.intel.com/eula.
+
+MiSTer framework and other upstream components retain their original notices in the source snapshot. The source lock records exact file hashes. No blanket relicensing of third-party components is implied.
+
+Owner confirmation, 2026-12-20: the owner has confirmed authority to distribute this P037 build and its release materials.
+
+No original arcade game ROMs, MAME ZIPs, extracted game chips, or generated game assets are distributed.
+
+Analogue, Intel, Kaneko, Comad and all other trademarks belong to their respective owners. No affiliation is implied.
+
+mra-tools-c is an optional external offline MRA conversion utility and is not bundled in this package. Its pinned source revision, binary hash and usage are documented in mra/README.md. The BAZSET EXP2 wrapper source is included.

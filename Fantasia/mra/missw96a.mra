@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription><name>Miss World '96 (Nude) (C-3000A PCB, set 2)</name><setname>missw96a</setname><mameversion>0289</mameversion><rom index="1"><part>02</part></rom><rom index="0" zip="missw96a.zip|missw96.zip">
+    
+    <interleave input="8" output="16">
+      <part name="mw96n2_10.prog2" crc="563ce811" map="0001" />
+      <part name="mw96n2_6.prog1" crc="98e91a3b" map="0010" />
+    </interleave>
+    <interleave input="8" output="16">
+      <part name="mw96_09.bin" crc="7032dfdf" map="0001" />
+      <part name="mw96_05.bin" crc="91de5ab5" map="0010" />
+    </interleave>
+    <interleave input="8" output="16">
+      <part name="mw96_08.bin" crc="b8e66fb5" map="0001" />
+      <part name="mw96_04.bin" crc="e77a04f8" map="0010" />
+    </interleave>
+    <interleave input="8" output="16">
+      <part name="mw96_07.bin" crc="26112ed3" map="0001" />
+      <part name="mw96_03.bin" crc="e9374a46" map="0010" />
+    </interleave>
+    <part repeat="0x100000"> FF </part>
+    
+      <part name="mw96_11.bin" crc="3983152f" />
+    <part repeat="0x180000"> FF </part>
+    
+      <part name="mw96_01.bin" crc="e78a659e" />
+      <part name="mw96_02.bin" crc="60fa0c00" />
+    <part repeat="0x100000"> FF </part>
+    
+    <part repeat="0x200000"> FF </part>
+  </rom></misterromdescription>

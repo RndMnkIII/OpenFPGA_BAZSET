@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription><name>Gals Hustler (set 1)</name><setname>galhustl</setname><mameversion>0289</mameversion><rom index="1"><part>07</part></rom><rom index="0" zip="galhustl.zip|pgalvip.zip">
+    
+    <interleave input="8" output="16">
+      <part name="ue17.3" crc="b2583dbb" map="0001" />
+      <part name="ud17.4" crc="470a3668" map="0010" />
+    </interleave>
+    <part repeat="0x400000"> FF </part>
+    
+      <part name="galhstl5.u5" crc="44a18f15" />
+    <part repeat="0x180000"> FF </part>
+    
+      <part name="galhstl1.ub6" crc="23848790" />
+      <part name="galhstl2.uc6" crc="2168e54a" />
+    <part repeat="0x100000"> FF </part>
+    
+    <part repeat="0x200000"> FF </part>
+  </rom></misterromdescription>

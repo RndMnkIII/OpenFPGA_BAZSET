@@ -1,0 +1,18 @@
+BAZSET EXPRO-02 ARCADE COLLECTION ? V1
+Analogue Pocket / openFPGA
+
+INSTALL
+1. Extract this ZIP to the root of your Analogue Pocket SD card.
+2. Keep the Cores, Platforms, Presets and Assets folders at the SD-card root.
+3. On Windows 10/11, run BAZSET_EXPRO02_ROM_Builder.exe.
+4. Select the MAME ZIPs you lawfully own, or a folder containing them.
+5. Select the game/revision and choose the Pocket SD-card root as the output location.
+6. The builder creates the exact .bin file under Assets/expro02/common and verifies its checksum.
+7. Eject the card safely, start openFPGA, choose EXPRO02, then choose the game preset.
+
+IMPORTANT
+- No game ROMs, MAME ZIPs or generated game assets are included.
+- 34 offline MRA recipes are included under mra/ and Assets/expro02/common. The MRA alone is not a Pocket asset: use the pinned mra-tools-c converter plus mra/exp2_wrap.py to create the EXP2 container. Native builder and real-MAME MRA+EXP2 parity are 33/34. A temporary reference-derived fixture verifies the missw02 recipe/adapter output hash, but this is not real-ROM parity; the original MAME source ZIP is unavailable locally. The fixture is not included; users must supply their own original MAME archives. The native Windows GUI builder is the recommended workflow.
+- Never place MAME ZIPs in Assets.
+- If the builder reports a missing chip, use the exact required archive(s) shown in the MRA guide. Parent/merged archives may be listed as alternatives.
+- Keep a backup of your Pocket SD card before installing.

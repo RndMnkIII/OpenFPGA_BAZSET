@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "core": "bazset.EXPRO02",
+  "platform": "expro02",
+  "version": "1.0.0",
+  "build": "P037",
+  "status": "released",
+  "zip": {
+    "file": "EXPRO02_Pocket.zip",
+    "bytes": 1088004,
+    "sha256": "d2bf822fdccbf2f1d7be6e44bda2367ca8b4c413b5330da6d04245533447504e"
+  },
+  "rom_builder": {
+    "file": "BAZSET_EXPRO02_ROM_Builder.exe",
+    "bytes": 144896,
+    "sha256": "853aa50217ac860b9a21030407fa7bceee457a8853f50f3e7ee25a28fcc2cf80",
+    "native_gui": true,
+    "verified_variants": 34,
+    "total_variants": 34
+  },
+  "bitstream": {
+    "file": "Cores/bazset.EXPRO02/bitstream.rbf_r",
+    "bytes": 1857676,
+    "sha256": "9bd40389cae74887ad5172e71c2a8a2ac1f8144204859ebe90a56dcbfe4cfa44",
+    "original_rbf_sha256": "5732268487abade39b1b51d74e5c3094406f144a3208e175b659f5cdebb4ad8b",
+    "original_rbf_bytes": 1857676
+  },
+  "icon": {
+    "file": "Cores/bazset.EXPRO02/icon.bin",
+    "bytes": 2592,
+    "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+    "required_sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873"
+  },
+  "presets": {
+    "input": 34,
+    "interact": 34,
+    "display_portrait": 16,
+    "display_landscape": 18
+  },
+  "roms": {
+    "included": 0,
+    "game_rom_files": 0,
+    "mame_archives": 0,
+    "generated_exp2_assets": 0
+  },
+  "mra": {
+    "offline_recipe_files": 34,
+    "assets_common_sidecar_files": 34,
+    "direct_pocket_mra": false,
+    "converter": "mra-tools-c",
+    "converter_commit": "5008f2187eca05f49581574a72004965da3c7e9a",
+    "converter_sha256": "bae6d64ee3d2a37922514647af584732a7037823a0f762a754d99c5d6bb2097d",
+    "exp2_wrapper": "mra/exp2_wrap.py",
+    "exp2_wrapper_sha256": "cc9d7780b868d53b953205ffaf108b6d063de4c581d74950d021ffa444a47fd7",
+    "independent_mra_plus_exp2_parity": 34,
+    "total_variants": 34,
+    "synthetic_wrapper_tests": "5/5 PASS",
+    "upstream_binary_rom_fixtures": "12/12 byte-identical; ARC metadata and filename-list fixtures differ on Windows",
+    "missw02_fallback_archives": [
+      "missw02.zip",
+      "fantsia2.zip",
+      "missw02d.zip",
+      "wownfant.zip",
+      "wownfanta.zip"
+    ],
+    "direct_mame_archive_parity": 34,
+    "missw02_source_archive_available": true,
+    "mra_direct_converter": "MRA recipe requires the EXP2 wrapper; MRA alone is not a Pocket install asset.",
+    "direct_mra_installable_files": 0,
+    "output_hash_verified_total": 34,
+    "real_rom_parity_pending_sets": [],
+    "missw02_source_archive_sha256": "00cd31f86ab454c4fb1c58416c9cf9057f4ab8eb1ef56edd93558d27eb750557",
+    "missw02_required_chip_crc32": {
+      "u81": "86ca4d5f",
+      "u80": "96d40592"
+    },
+    "historical_reference_fixture_check_retained": true
+  },
+  "source": {
+    "path": "source/",
+    "files": 262,
+    "lock_sha256": "f596cd170b2862b2c55cb4e2d58a32b8a271b32df73977065bb28fd1dfed7fb5",
+    "locked_file_count": 261,
+    "lock_refresh_reason": "Refreshed the README.md hash after documenting the independent ROM Builder source rebuild; all other 260 locked source entries remain unchanged."
+  },
+  "owner_statement": "Owner confirmed on 2026-12-20 that P037 is perfect and that they have the rights to upload and distribute this build.",
+  "quartus_rebuild_performed": false,
+  "library_submission": "Issue #2429 open as review candidate; no intake retriggered; acceptance pending mandatory hardware and Manager gates",
+  "website_url": "https://bazset.github.io/OpenFPGA_BAZSET/fantasia/",
+  "github_page": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/Fantasia/README.md",
+  "library_issue_url": "https://github.com/openfpga-library/analogue-pocket/issues/2429",
+  "package_status": "V1 review candidate; Rule 67 real-ROM parity passed; Rule 63 physical Pocket boot and Rule 65 Manager catalogue/install gates remain pending",
+  "delivery_gate": {
+    "package_structure": "PASS",
+    "hardware_boot_regression": "PENDING",
+    "full_missw02_real_rom_parity": "PASS",
+    "library_acceptance": "PENDING"
+  },
+  "rom_builder_source": {
+    "path": "source/rom_builder/",
+    "Builder.cs_sha256": "7f9adabb36a5d7b038f35182993fcbb5b04dc240a061e22fe1942538d71cff40",
+    "manifest_sha256": "0ff43ada6957eb4b1985318ef71a9df57b6d936888d62871ad3b307d65605df8",
+    "app_ico_sha256": "b968591c60b2e2b5862a2a79b306767fc323a531eaacd58f89728ddcb04c17f6",
+    "logo_jpg_sha256": "e5a3c9f12a779512d155a8fdd82f5afcc3a9dc153393739a5999f756612a7da7",
+    "build_script_sha256": "bd6ecae7480dcae22cc1b8a5c218c4f15d5601d71411c5640f36145268ac9346",
+    "license_sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809",
+    "rebuild_tested": true,
+    "rebuild_test_note": "Rebuilt from included source with the workstation .NET Framework C# compiler; GUI smoke and 34/34 output hash/size checks pass. Rebuilt binary differs bytewise from shipped EXE under this compiler environment; both independently pass 34/34.",
+    "rebuild_compiler": "Microsoft .NET Framework csc 14.8.10001.0",
+    "rebuild_sha256": "e587d4c1839bbfa9b7e35de06f416652953430bd24f4f121ed52aaedcb9fc9a9",
+    "rebuild_gui_smoke_pass": true,
+    "rebuild_variants_pass": 34,
+    "rebuild_variants_total": 34,
+    "rebuild_binary_identical_to_shipped": false
+  },
+  "full_missw02_real_rom_parity": "PASS \u00e2\u20ac\u201d exact local missw02.zip chip CRCs verified; native builder and MRA+EXP2 outputs match P037 reference byte-for-byte",
+  "rule63_hardware_boot_gate": "PENDING \u00e2\u20ac\u201d no P037-specific physical Pocket boot regression receipt",
+  "rule65_manager_catalogue_and_install_gate": "PENDING \u00e2\u20ac\u201d no Pocket SD mounted and no local Manager catalogue/install qualification performed",
+  "platform_image": {
+    "file": "Platforms/_images/expro02.bin",
+    "bytes": 171930,
+    "sha256": "29a7f5679614f4cf0075837daa223f079d55196e8b84fad961cb465b4669279c"
+  }
+}

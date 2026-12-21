@@ -1,5 +1,22 @@
 ## December 17, 2026 - Pocket Manager v0.1.5.2
 
+## December 20, 2026 - EXPRO-02 Arcade Collection 1.0.0
+
+- Released the EXPRO-02 Arcade Collection 1.0.0: 34 Kaneko/Comad game and revision profiles (Gals Panic, Fantasia, Fantasy '95, Miss World, Super Model, Zip & Zap and more) as one Arcade Multi core.
+- Owner-tested P037 bitstream, unchanged; new grayscale Pocket platform marquee; openfpga-validator 0.7.0 passes.
+- New GitHub and website pages, Pocket Manager catalogue entry and openFPGA Library submission.
+- Known issue: Fantasia's CONTINUE text is upside down.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Fantasia/EXPRO02_Pocket.zip) · [Game guide](../Fantasia/README.md)
+
+## December 20, 2026 - EXPRO-02 P037 V1 candidate
+
+- Added the owner-selected P037 PSRAM row-map candidate, a ROM-free Pocket ZIP, and a dedicated website page.
+- Added a native Windows EXP2 ROM Builder, source, license notices, and per-set MRA/EXP2 documentation.
+- Follow-up qualification: found the exact local missw02.zip; native Windows builder and independent MRA+EXP2 now pass 34/34 real-archive parity, including u81/u80 CRCs 86ca4d5f and 96d40592. Outputs match P037 byte-for-byte.
+- No game ROMs or MAME archives are distributed. Direct MRA conversion is explicitly documented as unsupported for this custom EXP2 container.
+- Candidate only; builder/MRA parity is complete, but P037 physical Pocket boot regression and Rule 65 Manager catalogue/install parity remain pending. Library issue #2429 remains a review request, not acceptance.
+
+
 - Fixed header overlap, sidebar navigation and artwork tile resizing; added icon buttons with Settings at the bottom.
 - Audited 43 color marquees and normalized the collection tile proportions; corrected source-backed gallery choices for 13 reported platforms and introduced exact title matching and read-only previews.
 - Experimental tiles always visible, with downloads controlled by Settings.
