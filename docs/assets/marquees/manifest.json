@@ -295,8 +295,8 @@
     "platform_image": "Platforms/_images/cps3.bin",
     "artwork_bin_sha256": "07bd59105ac87646ca68e1613738884b3c8a4a80d6905bcdc6d302af69fa365e",
     "previous_zip_sha256": "2cb2e540ad0488c62ffa5ff88b303f59d8152f4cd5529977e97698f7b4e78ebf",
-    "new_zip_sha256": "8ed8f5346cf05665db99e1d6cd75feeaf67afc444b2c47d822fffaabf53eca6f",
-    "new_zip_bytes": 12072863,
+    "new_zip_sha256": "c9636480fe168c06f8a338942ca9bcc3d644044d500324e04ac84bb6eda4ee2c",
+    "new_zip_bytes": 12072359,
     "artwork_existed_before": true,
     "bitstream_sha256": {
       "Cores/bazset.CPS3/bitstream.rbf_r": "ca31067b412c1bee3200924e9dead57dd5073a90cd57af75978f5f5083bc2335"

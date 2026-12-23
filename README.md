@@ -115,9 +115,9 @@ A monk battles supernatural creatures through a colourful underworld. Includes B
 <strong>Capcom · 1996–1999</strong><br>
 <em>Fighting system · Horizontal</em><br>
 <strong>6 selectable ROM sets</strong><br><br>
-All six CPS III games in one core, including Third Strike and a corrected 2nd Impact.<br><br>
+All six CPS III games in one core, including Third Strike.<br><br>
 <img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/CPS3/CPS3_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-238636?style=flat-square" alt="Download Capcom CPS III"></a><br>
-<sub>Build: 1.0.0 (P1285) · Owner-tested on Pocket with all six games</sub><br><br>
+<sub>Build: 1.0.0 (P1285)</sub><br><br>
 <a href="CPS3/">Game guide</a> · <a href="CPS3/#pocket-setup">Setup</a> · <a href="CPS3/#play-controls">Controls</a> · <a href="docs/assets/cps3-third-strike-flyer.webp">Artwork</a><br><a href="https://www.patreon.com/bazset/posts/cps-3-system-177444858">Gameplay / release post</a>
 </td>
 </tr>

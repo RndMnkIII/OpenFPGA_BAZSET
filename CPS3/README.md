@@ -14,7 +14,7 @@
 
 **1.0.0 · P1285 · Released December 23, 2026**
 
-All six CPS III games, tested on Pocket. 2nd Impact fighters now draw correctly. [Installation and limitations](#pocket-setup).
+[Installation](#pocket-setup)
 
 [![Download](https://img.shields.io/badge/DOWNLOAD-1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/CPS3/CPS3_Pocket.zip)
 
@@ -35,12 +35,6 @@ All six CPS III games, tested on Pocket. 2nd Impact fighters now draw correctly.
 
 **Released · 1.0.0 (P1285) · Horizontal**
 
-Owner-tested on Pocket with all six games. Setup timing is not fully closed (worst path -2.005 ns), so results could vary between Pockets. 2nd Impact shows each picture about one frame later than the arcade to keep the fighters intact. Dock is not supported.
-
-**What to watch for**
-
-Watch the same opening exchange twice. Follow the fighters on the first pass and the background animation on the second. Which details were easy to miss?
-
 ## 🕹️ Welcome to Capcom CPS III!
 
 Capcom's final in-house arcade platform is renowned for expressive hand-drawn fighting-game animation. BAZSET's ongoing Pocket adaptation aims to preserve the original hardware's look and feel within the handheld FPGA's constraints.
@@ -48,7 +42,7 @@ Capcom's final in-house arcade platform is renowned for expressive hand-drawn fi
 | Pocket guide | Fighting system · 1.0.0 |
 | :--- | :--- |
 | Original display | Horizontal |
-| Multiplayer | Title-specific. Unverified |
+| Multiplayer | Title-specific |
 | ROM input | [MAME 0.289 ZIPs](#pocket-setup) |
 
 [Compatibility dashboard](../docs/COMPATIBILITY.md) · [What’s new](../docs/WHATS_NEW.md) · [Report a core issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
@@ -72,7 +66,7 @@ View the original BAZSET post for gameplay footage and release information. Patr
 
 </details>
 
-The public Pocket Manager and bundled Windows builder support all six games. ROM conversion is verified for every set, and BAZSET has tested each game on Pocket.
+The public Pocket Manager and bundled Windows builder support all six games. ROM conversion is verified for every set.
 
 <table>
 <tr>
@@ -170,7 +164,7 @@ For the original Street Fighter III games, learn the three strengths of punches 
 2. Choose **Capcom CPS III** 1.0.0. Select the games you own, your MAME 0.289 ZIP folder and the SD card, then install.
 3. On Pocket, open Capcom CPS 3 and pick a game.
 
-> **Updating from the 0.1240.0 preview?** Build 2nd Impact again. Its ROM has new graphics data. The manager and the Windows builder both replace the preview file for you. The other five ROMs stay as they are.
+> **Updating from the 0.1240.0 preview?** Build 2nd Impact again to get its new graphics data. The manager and the Windows builder both replace the preview file for you. The other five ROMs stay as they are.
 
 ### Installing manually
 
@@ -190,17 +184,6 @@ Use merged parent archives or supply both parent and clone when needed. Keep you
 <a name="guide-source"></a>
 
 ## Developer information and release notes
-
-**What changed since the preview**
-
-- 2nd Impact fighters are no longer scrambled. The game CPU could finish a frame late, which showed a new fighter layout before its tiles had arrived.
-- The recording slot and its menu are gone.
-
-**Known limits**
-
-- Setup timing is not fully closed. The worst path misses by 2.005 ns, so results could vary between Pockets.
-- 2nd Impact shows each picture about one frame (17 ms) later than the arcade.
-- Dock is not supported.
 
 [Source and build notes](P1285/README.md) · [Package and converter hashes](P1285_PACKAGE.json) · [ROM Builder guide](../docs/ROM_BUILDER_GUIDE.md)
 

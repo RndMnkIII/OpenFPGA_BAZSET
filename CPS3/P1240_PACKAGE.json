@@ -1,15 +1,7 @@
 {
   "build": "P1240",
   "version": "0.1240.0",
-  "status": "In development / public preview",
-  "qualification": "P1240 is in development. Setup timing failed by 6.307 ns. Second Impact runs slowly and can show missing or scrambled fighters. Red Earth can show black lines. Third Strike may briefly show corrupted character graphics at fight load. Full boot regression testing is incomplete.",
-  "setup_ns": -6.307,
-  "hold_ns": 0.077,
-  "boot_gate": {
-    "structure": "STRUCTURE_PASS_NOT_DELIVERY_APPROVAL",
-    "behavior": "BLOCKED",
-    "exception": "Approved for experimental publication with incomplete behavioral boot evidence. No timing or full boot clearance."
-  },
+  "status": "Replaced by 1.0.0",
   "zip_sha256": "2cb2e540ad0488c62ffa5ff88b303f59d8152f4cd5529977e97698f7b4e78ebf",
   "bytes": 11999548,
   "rbf_r_sha256": "d3b7298c96eed8c57fd86e8a7c94dbc7a63fb7886212c9054978dc09c5845f22",

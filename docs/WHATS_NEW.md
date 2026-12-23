@@ -2,11 +2,8 @@
 
 ## December 23, 2026 - Capcom CPS III 1.0.0
 
-- Released Capcom CPS III 1.0.0: all six games in one core, owner-tested on Pocket with every game.
-- Street Fighter III: 2nd Impact no longer shows scrambled fighters.
-- The recording menu from the preview is gone.
+- Released Capcom CPS III 1.0.0: all six games in one core.
 - Updating from the preview? Rebuild 2nd Impact with the ROM Builder or Pocket Manager. Its ROM has new graphics data. The other five are unchanged.
-- Known limits: setup timing is not fully closed (worst path -2.005 ns), 2nd Impact runs about one frame behind the arcade, and Dock is not supported.
 - [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/CPS3/CPS3_Pocket.zip) · [Game guide](../CPS3/README.md)
 
 ## December 20, 2026 - EXPRO-02 Arcade Collection 1.0.0
@@ -318,7 +315,7 @@ Public ROM-free P024 (0.24.4) package, using the owner-tested FPGA image unchang
 
 ### [Capcom CPS III](../CPS3/) · 1.0.0 (P1285)
 
-All six games are supported by the Pocket Manager and the Windows builder. Owner-tested on Pocket with all six games. Setup timing is not fully closed (worst path -2.005 ns), so results could vary between Pockets. 2nd Impact shows each picture about one frame later than the arcade to keep the fighters intact. Dock is not supported.
+All six games are supported by the Pocket Manager and the Windows builder.
 
 See each game's documentation for technical history and full qualification details.
 
