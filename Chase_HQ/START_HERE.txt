@@ -1,0 +1,9 @@
+BAZSET Chase H.Q. - 1.0.0
+1. Extract Cores, Assets and Platforms to the root of your Pocket SD card.
+2. Run BAZSET_ChaseHQ_ROM_Builder.exe on Windows. Choose your own chasehq.zip
+   (World version), then choose the SD card root.
+3. Open openFPGA > Arcade > Chase H.Q.
+D-pad steers. B accelerates. Y brakes. A is turbo. R changes gear.
+Select is coin. Start is start. L is the service switch.
+Opening the Pocket menu pauses the game.
+No ROMs included. Happy Gaming!

@@ -1,0 +1,18 @@
+ok idle
+ok Y brake
+ok B accel
+ok A turbo
+ok X none
+ok R gear hi
+ok gear held
+ok R gear lo
+ok gear lo
+ok L service
+ok Sel coin
+ok Start
+ok B+Y+A
+ok left
+ok right
+ok menu blocks input and pauses
+PASS_CONTROLS_1_0_0
+verification\B02_RELEASE_V5_REGRESSION\tb_controls.sv:27: $finish called at 720000 (1ps)

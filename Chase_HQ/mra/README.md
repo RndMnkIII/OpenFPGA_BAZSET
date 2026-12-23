@@ -1,7 +1,13 @@
-# Chase H.Q. — MRA status
+# Chase H.Q. - Pocket MRA recipe
 
-**In development.** The public [core page](../README.md) is a project announcement, not an installable public Pocket release. A finalized public Pocket loader format and matching qualified ROM builder are not available.
+An offline alternative to the BAZSET Windows ROM Builder. It is not a MiSTer launcher and the Pocket does not read it. It contains no ROM data.
 
-No MRA is published at this stage. Once the Pocket ROM contract is finalized, the BAZSET release standard requires MRA generation where the format is representable, exact output parity verification, install instructions, and inclusion alongside the ROM builder in the ROM-free release ZIP. If additional preprocessing is required, its limitations will be documented.
+```sh
+mra -z /path/to/roms -O /path/to/empty/output -o chasehq.rom chasehq.mra
+```
 
-This status note does not change the core's release or hardware qualification status. No game ROMs are included.
+| Game | Recipe | Local archives | Output | Bytes | SHA-256 |
+|---|---|---|---|---:|---|
+| Chase H.Q. (World) | [chasehq.mra](chasehq.mra) | chasehq.zip | chasehq.rom | 8,650,752 | 7a288b26d1ff3c6f4bcac2bf9cd696880aa6de59f542764dbded561b4716ed41 |
+
+Check the size and SHA-256 before copying the file to `Assets/chasehq/common/`. Do not rely on the converter's exit code. The recipe output matched the ROM Builder byte for byte, using mra-tools-c commit cbd01ba and a real local archive.

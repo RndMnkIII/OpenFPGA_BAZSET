@@ -1,0 +1,14 @@
+Chase H.Q. (Taito, 1988) - BAZSET Analogue Pocket port, 1.0.0.
+MiSTer baseline: Meathax (Andrea Bogazzi) B02-derived work, used with permission.
+Meathax gave BAZSET full permission to port his MiSTer cores to Pocket, confirmed 2026-12-12.
+Pocket adaptation, SDRAM controller, verification and ROM Builder: BAZSET.
+GPL-3.0-or-later as a combined work.
+fx68k 68000 core: Copyright (c) 2018,2021 Jorge Cwik, GPL-3.0.
+JT12 / JT10 / JT49 sound cores (YM2610): Jose Tejada (jotego), GPL-3.0-or-later.
+T80 Z80 core: Copyright (c) 2001-2002 Daniel Wallner and (c) 2018 Sorgelig. The T80 licence
+conditions and disclaimer are kept in every source/rtl/t80 file.
+Hardware behaviour follows MAME research, BSD-3-Clause, including the Taito Z driver and the
+TC0100SCN and TC0110PCR devices (Nicola Salmoria, David Graves and the MAME team).
+Analogue APF files: Analogue's terms apply. Intel megafunction wrappers: Intel's terms apply.
+Chase H.Q. and its artwork belong to Taito and their respective owners.
+Not affiliated with or endorsed by them. No game ROMs included.

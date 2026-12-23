@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<misterromdescription>
+  <name>Chase H.Q. (World)</name>
+  <setname>chasehq</setname>
+  <year>1988</year>
+  <manufacturer>Taito</manufacturer>
+  <!-- BAZSET Pocket ROM recipe; contains no game ROM data. Not a MiSTer launcher. -->
+  <!-- Exact Pocket output: chasehq.rom; 8650752 bytes; SHA-256 7a288b26d1ff3c6f4bcac2bf9cd696880aa6de59f542764dbded561b4716ed41 -->
+  <rom index="0" zip="chasehq.zip" type="merged" md5="none">
+    <interleave output="16">
+      <part name="b52-130.36" crc="4e7beb46" map="01" />
+      <part name="b52-136.29" crc="2f414df0" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="b52-131.37" crc="aa945d83" map="01" />
+      <part name="b52-129.30" crc="0eaebc08" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="b52-132.39" crc="a2f54789" map="01" />
+      <part name="b52-133.55" crc="12232f95" map="10" />
+    </interleave>
+    <part name="b52-137.51" crc="37abb74a" />
+    <interleave output="16">
+      <part name="b52-29.27" crc="8366d27c" map="12" />
+    </interleave>
+    <interleave output="64">
+      <part name="b52-34.5" crc="7d8dce36" map="00000012" />
+      <part name="b52-35.7" crc="78eeec0d" map="00001200" />
+      <part name="b52-36.9" crc="61e89e91" map="00120000" />
+      <part name="b52-37.11" crc="f02e47b9" map="12000000" />
+    </interleave>
+    <part name="b52-28.4" crc="963bc82b" />
+    <interleave output="64">
+      <part name="b52-30.4" crc="1b8cc647" map="00000012" />
+      <part name="b52-31.6" crc="f1998e20" map="00001200" />
+      <part name="b52-32.8" crc="8620780c" map="00120000" />
+      <part name="b52-33.10" crc="e6f4b8c4" map="12000000" />
+    </interleave>
+    <part name="b52-38.34" crc="5b5bf7f6" />
+    <part name="b52-115.71" crc="4e117e93" />
+    <part name="b52-114.72" crc="3a73d6b1" />
+    <part name="b52-113.73" crc="2c6a3a05" />
+    <part name="b52-116.70" crc="ad46983c" />
+    <part name="b52-50.66" crc="c189781c" />
+  </rom>
+</misterromdescription>

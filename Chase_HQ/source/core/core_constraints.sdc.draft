@@ -1,0 +1,167 @@
+# B02 physical constraints candidate. Do NOT source into production before
+# exact mapped endpoint manifest, board-flight and receiver bounds are reviewed.
+# APF first declares clk_74a, clk_74b, bridge_spiclk and derive_pll_clocks.
+# This library intentionally applies no constraint until b02_apply is called.
+# No blanket clock groups/false paths; retain all related PLL transfers timed.
+proc b02_one {c label} {
+ if {[get_collection_size $c] != 1} {error "B02 expected singleton $label"}
+ return $c
+}
+proc b02_exact_pin {n} {
+ set c [b02_one [get_pins -no_duplicates -nowarn [list $n]] "pin $n"]
+ foreach_in_collection x $c {
+  if {[get_node_info -name $x] ne $n} {error "B02 pin name mismatch $n"}
+ }
+ return $c
+}
+proc b02_exact_reg {n} {
+ set c [b02_one [get_registers -no_duplicates -nowarn [list $n]] "register $n"]
+ foreach_in_collection x $c {
+  if {[get_node_info -name $x] ne $n} {error "B02 register name mismatch $n"}
+ }
+ return $c
+}
+proc b02_exact_clock {n target_period tolerance_ns} {
+ set c [b02_one [get_clocks -nowarn [list $n]] "clock $n"]
+ foreach_in_collection x $c {
+  if {[get_clock_info -name $x] ne $n} {error "B02 clock name mismatch $n"}
+  set p [get_clock_info -period $x]
+  if {abs($p-$target_period) > $tolerance_ns} {
+   error "B02 clock $n period $p not within requested $target_period +/- $tolerance_ns ns"
+  }
+ }
+ return $c
+}
+# Exact numeric port names, including buses; no accidental wildcard expansion.
+proc b02_ports {patterns expected} {
+ set c [get_ports $patterns]
+ if {[get_collection_size $c] != $expected} {error "B02 wrong port count $patterns"}
+ set seen {}
+ foreach_in_collection x $c {
+  set n [get_node_info -name $x]
+  if {[lsearch -exact $seen $n] >= 0} {error "B02 duplicate port $n"}
+  lappend seen $n
+  set found 0
+  foreach p $patterns {
+   if {$n eq $p} {set found 1;break}
+   if {[string range $p end-2 end] eq {[*]}} {
+    set prefix [string range $p 0 end-3]
+    if {[string first [format {%s[} $prefix] $n]==0 && [regexp {\[[0-9]+\]$} $n]} {set found 1;break}
+   }
+  }
+  if {!$found} {error "B02 unexpected port $n"}
+ }
+ return $c
+}
+# Alliance AS4C32M16MSA-6BIN, Rev1.0 Dec2017 p16-17 CL3:
+# tDS=2.0ns, tDH=1.0ns, tOH=2.5ns, tAC=5.5ns, tHZ=6ns.
+# These are chip-only. delta=external data flight-clock flight.
+# rt=clock-out flight+DQ-in flight. Values are mandatory, no defaults.
+proc b02_sdram_io {fwd_pin delta_min delta_max rt_min rt_max} {
+ if {$delta_max < $delta_min || $rt_min < 0 || $rt_max < $rt_min} {
+  error "B02 invalid SDRAM trace bounds"
+ }
+ set src [b02_exact_pin $fwd_pin]
+ set pad [b02_ports {dram_clk} 1]
+ set dq [b02_ports {dram_dq[*]} 16]
+ set driven [b02_ports {dram_a[*] dram_ba[*] dram_cke dram_dqm[*] dram_dq[*] dram_ras_n dram_cas_n dram_we_n} 37]
+ create_generated_clock -name b02_sdram_pad -source $src -divide_by 1 $pad
+ set ext [b02_one [get_clocks {b02_sdram_pad}] "SDRAM pad clock"]
+ set_output_delay -clock $ext -max [expr {2.0+$delta_max}] $driven
+ set_output_delay -clock $ext -min [expr {-1.0+$delta_min}] -add_delay $driven
+ set_input_delay -clock $ext -min [expr {2.5+$rt_min}] $dq
+ set_input_delay -clock $ext -max [expr {5.5+$rt_max}] -add_delay $dq
+ # No false path/multicycle across DQ or related launch/capture clocks.
+ # Actual tHZ bus direction release checked in physical fitted pin waveforms.
+}
+proc b02_scaler_io {vid90_pin setup hold delta_min delta_max} {
+ if {$setup < 0 || $hold < 0 || $delta_max < $delta_min} {error "B02 invalid scaler budget"}
+ set src [b02_exact_pin $vid90_pin]
+ set pad [b02_ports {scal_clk} 1]
+ set driven [b02_ports {scal_vid[*] scal_vs scal_hs scal_de scal_skip} 16]
+ create_generated_clock -name b02_scaler_pad -source $src -divide_by 1 $pad
+ set ext [b02_one [get_clocks {b02_scaler_pad}] "scaler pad clock"]
+ set hi [expr {$setup+$delta_max}]
+ set lo [expr {-$hold+$delta_min}]
+ set_output_delay -clock $ext -max $hi $driven
+ set_output_delay -clock $ext -min $lo -add_delay $driven
+ set_output_delay -clock $ext -clock_fall -max $hi -add_delay $driven
+ set_output_delay -clock $ext -clock_fall -min $lo -add_delay $driven
+}
+# Audio BCLK is not physical APF pin. Receiver MCLK edge assumption must be
+# explicitly justified in manifest; do not infer that I2S serial launch is
+# directly timed to external MCLK falling edge just because RTL uses negedge.
+proc b02_audio_clock {audio_pin} {
+ create_generated_clock -name b02_audio_pad -source [b02_exact_pin $audio_pin] -divide_by 1 [b02_ports {scal_audmclk} 1]
+}
+proc b02_audio_io {sample_edge min_ns max_ns} {
+ if {$sample_edge ni {rise fall} || $max_ns<$min_ns} {error "B02 invalid audio budget"}
+ set clk [b02_one [get_clocks {b02_audio_pad}] "audio pad clock"]
+ set out [b02_ports {scal_audlrck scal_auddac} 2]
+ if {$sample_edge eq "fall"} {
+  set_output_delay -clock $clk -clock_fall -max $max_ns $out
+  set_output_delay -clock $clk -clock_fall -min $min_ns -add_delay $out
+ } else {
+  set_output_delay -clock $clk -max $max_ns $out
+  set_output_delay -clock $clk -min $min_ns -add_delay $out
+ }
+}
+# Async protocol-specific bounded exact pair. No source or destination
+# wildcard, no downstream synchronizer stages, no generic false path.
+proc b02_bound_reg_pair {from to min_ns max_ns} {
+ if {$min_ns < 0 || $max_ns < $min_ns || $max_ns<=0} {error "B02 invalid CDC bound"}
+ set a [b02_exact_reg $from];set b [b02_exact_reg $to]
+ set_max_delay -from $a -to $b $max_ns
+ set_min_delay -from $a -to $b $min_ns
+}
+proc b02_apply_pairs {pairs} {
+ if {[llength $pairs]==0} {error "B02 empty reviewed CDC inventory"}
+ set seen {}
+ foreach pair $pairs {
+  if {[llength $pair]!=4} {error "B02 malformed CDC pair"}
+  lassign $pair from to min_ns max_ns
+  if {[lsearch -exact $seen [list $from $to]]>=0} {error "B02 duplicate CDC pair"}
+  lappend seen [list $from $to]
+  b02_bound_reg_pair $from $to $min_ns $max_ns
+ }
+}
+# Bridge SPI input/output budget is separate from host/game clocks. Only
+# apply actual measured/documented host launch edge, no assumed 74MHz relation.
+proc b02_spi_input {launch_edge min_ns max_ns} {
+ if {$launch_edge ni {rise fall} || $max_ns<$min_ns} {error "B02 invalid SPI timing"}
+ set clk [b02_one [get_clocks {bridge_spiclk}] "SPI root clock"]
+ set rx [b02_ports {bridge_spimosi bridge_spimiso} 2]
+ if {$launch_edge eq "fall"} {
+  set_input_delay -clock $clk -clock_fall -min $min_ns $rx
+  set_input_delay -clock $clk -clock_fall -max $max_ns -add_delay $rx
+ } else {
+  set_input_delay -clock $clk -min $min_ns $rx
+  set_input_delay -clock $clk -max $max_ns -add_delay $rx
+ }
+}
+# Call with reviewed exact mapped names, measured/spec budgets and explicit
+# review receipts. Missing key stops, never silently skips physical constraints.
+proc b02_apply {m} {
+ foreach key {review_receipt clock_period_tolerance_ns game_clock fwd_clock video_clock video90_clock audio_clock fwd_pin video90_pin audio_pin sdram_delta_min sdram_delta_max sdram_rt_min sdram_rt_max scaler_setup scaler_hold scaler_delta_min scaler_delta_max audio_edge audio_min audio_max spi_edge spi_min spi_max cdc_pairs} {
+  if {![dict exists $m $key]} {error "B02 missing reviewed manifest key $key"}
+ }
+ if {[string length [dict get $m review_receipt]]==0} {error "B02 missing review receipt"}
+ set t [dict get $m clock_period_tolerance_ns]
+ if {$t<0} {error "B02 invalid clock tolerance"}
+ b02_exact_clock clk_74a [expr {1000.0/74.25}] $t
+ b02_exact_clock clk_74b [expr {1000.0/74.25}] $t
+ b02_exact_clock bridge_spiclk [expr {1000.0/74.25}] $t
+ foreach {key mhz} {game_clock 96.0 fwd_clock 96.0 video_clock 14.318 video90_clock 14.318 audio_clock 12.288} {
+  b02_exact_clock [dict get $m $key] [expr {1000.0/$mhz}] $t
+ }
+ b02_sdram_io [dict get $m fwd_pin] [dict get $m sdram_delta_min] [dict get $m sdram_delta_max] [dict get $m sdram_rt_min] [dict get $m sdram_rt_max]
+ b02_scaler_io [dict get $m video90_pin] [dict get $m scaler_setup] [dict get $m scaler_hold] [dict get $m scaler_delta_min] [dict get $m scaler_delta_max]
+ b02_audio_clock [dict get $m audio_pin]
+ b02_audio_io [dict get $m audio_edge] [dict get $m audio_min] [dict get $m audio_max]
+ b02_spi_input [dict get $m spi_edge] [dict get $m spi_min] [dict get $m spi_max]
+ b02_apply_pairs [dict get $m cdc_pairs]
+ derive_clock_uncertainty
+ # Waveform and pin-source exact correspondence must independently be audited.
+ # No assumption about PLL phase merely from names.
+}
+# Intentionally NO CALL; final core_constraints.sdc remains missing.

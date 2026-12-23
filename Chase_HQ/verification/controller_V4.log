@@ -1,0 +1,6 @@
+CHQ7_BFM_CONTROLLER_INIT_PASS checks=19224 commands=5
+CHQ7_BFM_CONTROLLER_ADAPTER_PASS cycles=42841 pin_cycles=42837 requests=2180 words_checked=4963 reads=4972 writes=64 mask_cases=64 activates=1080 precharges=972 refresh_count=38 max_refresh_clocks=660 bankmask=f high_row=477 high_addr=16 all4_batches=512 max_batch_cycles=66 runtime_quiesce=1
+PORT0 latency_count=642 sum=23554 max=66
+PORT1 latency_count=512 sum=4996 max=21
+PORT2 latency_count=513 sum=11164 max=39
+PORT3 latency_count=513 sum=17751 max=54
