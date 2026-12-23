@@ -11,5 +11,15 @@
   "rom_output_sha256": "43b72d2d1451cd336645a043f96b5aa7a49fc767dd3d6bac08cd8c23ddb30cc9",
   "mra_sets": 1,
   "roms_in_zip": false,
-  "worst_setup_slack_ns": 0.511
+  "worst_setup_slack_ns": 0.511,
+  "public_core_commit": "bce739d0708bd23c2979f1d7653e1fd4fdaa85ff",
+  "verified_public_zip": true,
+  "verified_public_builder": true,
+  "manager_catalogue_commit": "b8e6c328fe4ef45cd05ed295df8cd58d2634a45b",
+  "site_url": "https://bazset.github.io/OpenFPGA_BAZSET/#pac_man",
+  "site_deployed": true,
+  "library_issue": "https://github.com/openfpga-library/analogue-pocket/issues/2472",
+  "library_registration_pr": "https://github.com/openfpga-library/analogue-pocket/pull/2473",
+  "library_validator_run": "https://github.com/openfpga-library/analogue-pocket/actions/runs/51400443287",
+  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)"
 }
