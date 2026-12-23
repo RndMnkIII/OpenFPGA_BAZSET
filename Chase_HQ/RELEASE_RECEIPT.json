@@ -21,5 +21,16 @@
   "worst_sdram_read_margin_ns": 1.256,
   "timing_note": "Game-clock setup misses slow corners only; fast corners, hold, recovery and all SDRAM pins pass; PCB trace delay not modelled",
   "permissions": "Meathax MiSTer baseline with permission (owner confirmed 2026-12-12); fx68k GPL-3.0; JT12/JT10/JT49 GPL-3.0-or-later; T80 BSD-style; MAME research BSD-3-Clause",
-  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)"
+  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)",
+  "public_core_commit": "1ad950426fac9608169682e63d8cba12559e38f5",
+  "verified_public_zip": true,
+  "verified_public_builder": true,
+  "manager_catalogue_commit": "752575a40cbfa8f710dd52f6f8fba6e12ca91392",
+  "manager_adapter_test": "PASS: published adapter hash matches; exact ROM produced from real local archive in an isolated folder; missing archive refused. Full Manager GUI install not run.",
+  "site_url": "https://bazset.github.io/OpenFPGA_BAZSET/#chase_hq",
+  "site_deployed": true,
+  "library_issue": "https://github.com/openfpga-library/analogue-pocket/issues/2481",
+  "library_registration_pr": "https://github.com/openfpga-library/analogue-pocket/pull/2482",
+  "library_validator_run": "https://github.com/openfpga-library/analogue-pocket/actions/runs/51418320782",
+  "library_inventory": "Tracked in sources.yml 2026-12-23; core listing pending the Library scheduled update"
 }
