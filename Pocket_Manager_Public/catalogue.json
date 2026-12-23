@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "7496cad95487ea8ddff0feaa899bfb99881a02f1",
+ "revision": "bce739d0708bd23c2979f1d7653e1fd4fdaa85ff",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -155,7 +155,7 @@
     }
    ],
    "release_date": "2026-12-13",
-   "studio": "Taito / Visco · 1988-1993",
+   "studio": "Taito / Visco \u00b7 1988-1993",
    "description": "Three owner-tested vertical shooters: Asuka & Asuka, Earth Joker and Galmedes, plus bonus game Maze of Flott. Replaces the original Asuka core in place.",
    "artwork_sha256": "1af724524aef84c48e50ed65ebf6dcbbf68e52491e2918eb4accd25f304bced1",
    "artwork_size": 190255,
@@ -267,7 +267,7 @@
     }
    ],
    "release_date": "2026-12-17",
-   "studio": "Kaneko · 1992",
+   "studio": "Kaneko \u00b7 1992",
    "description": "Hip-hop, street brawls and three heroes on wheels.",
    "artwork_sha256": "e7e29d22d3a63da60441333107ffc01700d8cc33e810b4dd490f7f79cd907b54",
    "artwork_size": 206976,
@@ -404,7 +404,7 @@
     }
    ],
    "release_date": "2026-12-13",
-   "studio": "Kaneko · 1994",
+   "studio": "Kaneko \u00b7 1994",
    "description": "Digitized fighters battle in a brutal arcade tournament.",
    "artwork_sha256": "b2b110653a740a3d3823534154cb0febf09c8fbba23156570c1923adf95db896",
    "artwork_size": 100201,
@@ -526,7 +526,7 @@
     }
    ],
    "release_date": "2026-12-11",
-   "studio": "Kaneko • 1994",
+   "studio": "Kaneko \u2022 1994",
    "description": "Guide the prehistoric hero through short, colourful arcade stages, head-butting enemies, jumping over hazards and collecting bonuses.",
    "artwork_sha256": "7841e179cd9c68510dc7772b84e29c5162b1b178657d122b1c077d65017792ca",
    "artwork_size": 174165,
@@ -652,7 +652,7 @@
     }
    ],
    "release_date": "2026-12-13",
-   "studio": "Taito · 1988",
+   "studio": "Taito \u00b7 1988",
    "description": "A monk battles supernatural creatures through a colourful underworld. Owner-tested on Pocket.",
    "artwork_sha256": "43fcf45cd87c838a8ef0b7fe62c3363bff7f592dd5e474718a15972996dd110c",
    "artwork_size": 95774,
@@ -817,7 +817,7 @@
     }
    ],
    "release_date": "2026-12-23",
-   "studio": "Capcom · 1996–1999",
+   "studio": "Capcom \u00b7 1996\u20131999",
    "description": "All six CPS III games: Street Fighter III, 2nd Impact, 3rd Strike, Red Earth and both JoJo fighters. Rebuild 2nd Impact when updating from the preview.",
    "artwork_sha256": "90020c868ba17b1a0e12dad6edc79ef8be62825f3e8aa517dc7e5b62b67aa073",
    "artwork_size": 88605,
@@ -934,7 +934,7 @@
     }
    ],
    "release_date": "2026-12-06",
-   "studio": "Taito · 1983 (copyright)",
+   "studio": "Taito \u00b7 1983 (copyright)",
    "description": "Escape the maze, rescue the hearts and watch the hatching eggs.",
    "artwork_sha256": "ac87a97234ef358e61b0c5b88aa70131fadc7fea103452a6c75e7b20d7ec0f7b",
    "artwork_size": 123969,
@@ -1047,8 +1047,8 @@
     }
    ],
    "release_date": "2026-12-13",
-   "studio": "KH Video · 1989",
-   "description": "Dig underground, collect gems and outsmart falling rocks. BAZSET’s MiSTer core is now on Analogue Pocket; owner-tested P001.",
+   "studio": "KH Video \u00b7 1989",
+   "description": "Dig underground, collect gems and outsmart falling rocks. BAZSET\u2019s MiSTer core is now on Analogue Pocket; owner-tested P001.",
    "artwork_sha256": "a364849a987fc2c3a1eb6a92aa4f5e2ccfa4c44be89263ac43cca93781a0d54e",
    "artwork_size": 85056,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/diamond_run-a364849a987fc2c3.jpg",
@@ -1984,7 +1984,7 @@
     }
    ],
    "release_date": "2026-12-13",
-   "studio": "Philko · 1989",
+   "studio": "Philko \u00b7 1989",
    "description": "Vertical scrolling shooter, tested on Pocket with the correct ROT270 orientation. Standalone core using the shared Turtle Ship FPGA logic.",
    "artwork_sha256": "108e1f593727b32f454f83762be9080a7b8acf5c0a4533969cb41e3f2c213304",
    "artwork_size": 179884,
@@ -2668,7 +2668,7 @@
     }
    ],
    "release_date": "2026-12-20",
-   "studio": "Kaneko / Comad · 1990–2002",
+   "studio": "Kaneko / Comad \u00b7 1990\u20132002",
    "description": "Gals Panic, Fantasia and 32 more Qix-style territory puzzlers in one core.",
    "artwork_sha256": "a0f7ddb784d0fdcaaba609b095e51644a063b27ca484f4aed218cecc9f47638d",
    "artwork_size": 133168,
@@ -3044,7 +3044,7 @@
      "legacy_outputs": []
     }
    ],
-   "studio": "Namco and related hardware • 1979 onward",
+   "studio": "Namco and related hardware \u2022 1979 onward",
    "description": "23 selectable ROM sets covering 21 named arcade games in one owner-tested Galaxian hardware core.",
    "artwork_sha256": "07c79a0fb17424d00cf6188271950543ed322d58183274ec27a886a9da5f35b4",
    "artwork_size": 236796,
@@ -3157,7 +3157,7 @@
     }
    ],
    "release_date": "2026-12-11",
-   "studio": "Dave Nutting Associates / Midway · 1981",
+   "studio": "Dave Nutting Associates / Midway \u00b7 1981",
    "description": "Defend Earth across five space battles. Owner-tested on Pocket with synthesized speech restored.",
    "artwork_sha256": "36f3caf068e4544c4e9c484aa1e12b2ec3ff8d9977be56b86a224a37b8e72b6c",
    "artwork_size": 169087,
@@ -3721,8 +3721,8 @@
     }
    ],
    "release_date": "2026-12-13",
-   "studio": "Irem - 1984–1986",
-   "description": "Eleven arcade classics plus curated Japanese variants, including Kung-Fu Master, Kid Niki, Lode Runner I–IV and Spelunker I–II. Owner-tested on Pocket.",
+   "studio": "Irem - 1984\u20131986",
+   "description": "Eleven arcade classics plus curated Japanese variants, including Kung-Fu Master, Kid Niki, Lode Runner I\u2013IV and Spelunker I\u2013II. Owner-tested on Pocket.",
    "artwork_sha256": "8551a92b2618d6da35f8cb5c063af4f5bd4bf782cfb934afd4e36653eef953ce",
    "artwork_size": 174539,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/irem_m62-8551a92b2618d6da.jpg",
@@ -3831,7 +3831,7 @@
     }
    ],
    "release_date": "2026-12-12",
-   "studio": "Gottlieb · 1983",
+   "studio": "Gottlieb \u00b7 1983",
    "description": "Enter Gottlieb's fantasy arcade adventure with four-direction combat. Hardware tested by BAZSET.",
    "artwork_sha256": "e696c207ebdd920a4d0bf03ed89bab0bdeb77fbc8977ee4c3455f0092ba0402b",
    "artwork_size": 157977,
@@ -4021,7 +4021,7 @@
     }
    ],
    "release_date": "2026-12-17",
-   "studio": "Kyugo / Orca · 1984–1987",
+   "studio": "Kyugo / Orca \u00b7 1984\u20131987",
    "description": "Six original arcade titles in one owner-tested Pocket Arcade Multi core, featuring Airwolf, Flashgal, Gyrodine, Legend, Repulse and S.R.D. Mission.",
    "artwork_sha256": "cd20a281b38e036c4d96d40012608a88823257ded895e26787ecaba2635dd665",
    "artwork_size": 136764,
@@ -4134,7 +4134,7 @@
   },
   {
    "id": "meikyu_jima",
-   "title": "Meikyū Jima",
+   "title": "Meiky\u016b Jima",
    "version": "1.0.0",
    "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Meikyu_Jima/MeikyuJima_Pocket.zip",
    "package_sha256": "ed503da5f26b2fb9de98918f5f9d7aad9acee95dbfbeda474d968b54cc5c6caf",
@@ -4223,7 +4223,7 @@
    "mode": "diamond",
    "games": [
     {
-     "title": "Meikyū Jima (Japan)",
+     "title": "Meiky\u016b Jima (Japan)",
      "output": "Assets/meikyujima/bazset.MeikyuJima/roms/kikcubic.rom",
      "archives": [
       "kikcubic.zip"
@@ -4236,7 +4236,7 @@
     }
    ],
    "release_date": "2026-12-14",
-   "studio": "Irem · 1988",
+   "studio": "Irem \u00b7 1988",
    "description": "Original Japanese arcade maze puzzle. BAZSET owner-tested P004, timing gate passed. Supply your own lawful local game archive.",
    "artwork_sha256": "17b21a9364d301b015bdafa28a39ebb9265e128f8219313d18e6ff4c7271fa40",
    "artwork_size": 155850,
@@ -4465,7 +4465,7 @@
     }
    ],
    "release_date": "2026-12-10",
-   "studio": "Electronic Devices · 1990",
+   "studio": "Electronic Devices \u00b7 1990",
    "description": "A colourful Italian street brawler with weapon pickups. Owner-tested Pocket release with corrected sound effects.",
    "artwork_sha256": "ccab8bfd9a0b1add026c69e1f5fe1109b5f44e0211f4150d6e1e261c8b3b6103",
    "artwork_size": 166803,
@@ -4632,7 +4632,7 @@
     }
    ],
    "release_date": "2026-12-12",
-   "studio": "Technos Japan · 1984",
+   "studio": "Technos Japan \u00b7 1984",
    "description": "Explore ancient temples in the original arcade adventure. Owner-tested P001 with three ROM revisions and mappable pause.",
    "artwork_sha256": "8321b0a5d4c639d0235644bfe8311bac02bc4321f033036a60156063ad7e9c0e",
    "artwork_size": 213120,
@@ -4862,6 +4862,111 @@
    "first_release_at": "2026-12-12T19:04:07+00:00"
   },
   {
+   "id": "pac_man",
+   "title": "Pac-Man",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/bce739d0708bd23c2979f1d7653e1fd4fdaa85ff/Pac_Man/PacMan_Pocket.zip",
+   "package_sha256": "cec6b4e02deb8aeee70f0c5a5953366dd29587301b0ff3295fdb16af3b636251",
+   "package_size": 416008,
+   "core_ids": [
+    "bazset.PacMan"
+   ],
+   "platform_ids": [
+    "pacman_bf"
+   ],
+   "files": [
+    {
+     "path": "Assets/pacman_bf/common/README.txt",
+     "sha256": "a58632936df0031633be344a09954ca127bf64045747dc3cdab0fe8bb8b1a28a",
+     "size": 56
+    },
+    {
+     "path": "Cores/bazset.PacMan/audio.json",
+     "sha256": "32ecc527ee672b4f478b86e35bd0ee5eff474c73183b1b46d5169f09f224e182",
+     "size": 46
+    },
+    {
+     "path": "Cores/bazset.PacMan/bitstream.rbf_r",
+     "sha256": "6fae3156bb3c8c96d92edaedac59a4aa6c27b398af6ddb3e81b886e6c3147d61",
+     "size": 1001448
+    },
+    {
+     "path": "Cores/bazset.PacMan/core.json",
+     "sha256": "008e06ef6d60f71374b68f2659ded32543758727f3b37b8001e84fc5f76a0b53",
+     "size": 769
+    },
+    {
+     "path": "Cores/bazset.PacMan/data.json",
+     "sha256": "001c5d118e437865edef9f0064e89b3ab28d4f428258db974690dd76d5b54543",
+     "size": 367
+    },
+    {
+     "path": "Cores/bazset.PacMan/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.PacMan/info.txt",
+     "sha256": "6d3e73252be78334d4d3c9bd059dee4947b2b426a999644a437de7e7dc544414",
+     "size": 114
+    },
+    {
+     "path": "Cores/bazset.PacMan/input.json",
+     "sha256": "2efe1e1f1ed28932c7e850c60dd90fed5314e59269819b916c7e0227a19af25e",
+     "size": 669
+    },
+    {
+     "path": "Cores/bazset.PacMan/interact.json",
+     "sha256": "ec6df9dd48158b2ffbe22958dde4378c24b99e1f856e90e2297aa1280ca37f51",
+     "size": 90
+    },
+    {
+     "path": "Cores/bazset.PacMan/variants.json",
+     "sha256": "2c69bdff29586e2e6e32a9dfc1efb7b77b18ba367187713de5c655b843b716ea",
+     "size": 73
+    },
+    {
+     "path": "Cores/bazset.PacMan/video.json",
+     "sha256": "b12c5dda6c7b360e78a8b1af03035d4ebd30585911e5a6c3906a224bf338c7cc",
+     "size": 226
+    },
+    {
+     "path": "Platforms/_images/pacman_bf.bin",
+     "sha256": "23d53eac371a7e826eb84138f03357e4ea4906c7ea99b5155fcd106fdf7cf3ee",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/pacman_bf.json",
+     "sha256": "c6c3f64125884ce4c15ef5b77cd1783fe3e2b7279c41560c7f6980442ae3f5e3",
+     "size": 120
+    }
+   ],
+   "adapter": "adapters/by-sha256/404910c6791fd96898f2fe8b5023db1ed7bbb427c7e0eab06354b61c2387946f/pac_man.exe",
+   "adapter_sha256": "404910c6791fd96898f2fe8b5023db1ed7bbb427c7e0eab06354b61c2387946f",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Pac-Man (Midway)",
+     "output": "Assets/pacman_bf/common/Pac-Man.rom",
+     "canonical_output": "Assets/pacman_bf/common/Pac-Man.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pacman.zip",
+      "puckman.zip"
+     ],
+     "sha256": "43b72d2d1451cd336645a043f96b5aa7a49fc767dd3d6bac08cd8c23ddb30cc9",
+     "size": 133376
+    }
+   ],
+   "release_date": "2026-12-23",
+   "studio": "Namco / Midway \u00b7 1980",
+   "description": "The maze classic, owner-tested on Analogue Pocket. Clear the dots, dodge four ghosts and use the power pellets to turn the chase around.",
+   "artwork_sha256": "bf444d2a91160d5f16beb674dc132900769f4c9435e6c8c0219fef0959a7590f",
+   "artwork_size": 117241,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/pac_man-bf444d2a91160d5f.jpg"
+  },
+  {
    "id": "pack_n_bang_bang",
    "title": "Pack'n Bang Bang",
    "version": "1.0.1",
@@ -4976,7 +5081,7 @@
     }
    ],
    "release_date": "2026-12-09",
-   "studio": "Kaneko · 1994",
+   "studio": "Kaneko \u00b7 1994",
    "description": "A rare vertical arcade bomb-throwing adventure.",
    "artwork_sha256": "2b557d697997595deafebffbed6b7aafebb2288538f215e560e375fb6238f25f",
    "artwork_size": 109425,
@@ -5081,7 +5186,7 @@
     }
    ],
    "release_date": "2026-12-15",
-   "studio": "Taito · 1981",
+   "studio": "Taito \u00b7 1981",
    "description": "The original Taito territory puzzle, owner-tested on Analogue Pocket. Draw boundaries to claim the screen while evading Qix and Sparx.",
    "artwork_sha256": "9ee317790def684495383fb0aec9ffa57c28cedb243bf512cda5e42f62aa1829",
    "artwork_size": 186967,
@@ -6629,7 +6734,7 @@
     }
    ],
    "release_date": "2026-12-13",
-   "studio": "Sega · 1983–1987",
+   "studio": "Sega \u00b7 1983\u20131987",
    "description": "Wonder Boy, Monster Land, Flicky, Choplifter and more in one Arcade Multi core. B01 public beta; owner-tested on Pocket.",
    "artwork_sha256": "f3ccae3cdffef92255c16903afa833363815862bd8198bdb3b485aa95a67d1ae",
    "artwork_size": 103705,
@@ -9149,7 +9254,7 @@
     }
    ],
    "release_date": "2026-12-13",
-   "studio": "Taito · 1988–1993",
+   "studio": "Taito \u00b7 1988\u20131993",
    "description": "42 selectable arcade sets in one Pocket core: Don Doko Don, Liquid Kids, Metal Black, Growl, Final Blow, Cameltry and more. Owner-tested P101 is now released.",
    "artwork_sha256": "e8a3cb664e3fad46e59097f8ecea939214fe82bf09d47819b993d7935d020be9",
    "artwork_size": 222986,
@@ -10219,8 +10324,8 @@
     }
    ],
    "release_date": "2026-12-11",
-   "studio": "Kaneko · 1991",
-   "description": "Trap monsters, break blocks and collect fruit in Kaneko’s platform puzzle. Owner-tested Pocket release; crash and sprite snapshot corrections.",
+   "studio": "Kaneko \u00b7 1991",
+   "description": "Trap monsters, break blocks and collect fruit in Kaneko\u2019s platform puzzle. Owner-tested Pocket release; crash and sprite snapshot corrections.",
    "artwork_sha256": "b06d3634dd70e689398ba937e1a3edc8cd06f038317ad329c08500298116091e",
    "artwork_size": 96468,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/the_berlin_wall-b06d3634dd70e689.jpg",
@@ -10366,7 +10471,7 @@
     }
    ],
    "release_date": "2026-12-10",
-   "studio": "TAD Corporation · 1989",
+   "studio": "TAD Corporation \u00b7 1989",
    "description": "Owner-play-tested arcade accuracy, authentic slowdown and optional Cutting Room Floor extras.",
    "artwork_sha256": "7e55270bff18018cd15723c42cf36746545583978718e34ee8d87bfc8d82282c",
    "artwork_size": 267249,
@@ -10603,7 +10708,7 @@
     }
    ],
    "release_date": "2026-12-06",
-   "studio": "Philko · 1988",
+   "studio": "Philko \u00b7 1988",
    "description": "A mythical warship takes to the skies.",
    "artwork_sha256": "ed718c2bfe018d5f248d3c1f8efa39c28843299e4d970ec0650a75c2ef8c861a",
    "artwork_size": 163943,
@@ -10910,7 +11015,7 @@
     }
    ],
    "release_date": "2026-12-12",
-   "studio": "Universal · 1983–1987",
+   "studio": "Universal \u00b7 1983\u20131987",
    "description": "Nine arcade classics in one Arcade Multi core. Owner-tested B01/P005; switch games and pause without manually leaving the core.",
    "artwork_sha256": "26c07a5d90a97658039354851416ec47cf9936014ec4c9fc06eef09b1a932285",
    "artwork_size": 200261,
@@ -11388,7 +11493,7 @@
     }
    ],
    "release_date": "2026-12-13",
-   "studio": "UPL · 1987–1989",
+   "studio": "UPL \u00b7 1987\u20131989",
    "description": "Five UPL arcade classics, from Ninja-Kid II to Atomic Robo-Kid and Omega Fighter, together in one owner-tested Analogue Pocket Arcade Multi core with 16 selectable sets.",
    "artwork_sha256": "69d33aacc4788e0bcd057cec3656bc05ba0c1d06b2626a86c632ca5f6d4fda0f",
    "artwork_size": 187112,
@@ -11497,7 +11602,7 @@
     }
    ],
    "release_date": "2026-12-13",
-   "studio": "Midway · 1980",
+   "studio": "Midway \u00b7 1980",
    "description": "Battle the dungeon creatures in Midway's maze shooter. Standalone owner-tested Astrocade core with corrected start and fire controls.",
    "artwork_sha256": "ac0d3016d74a713d2072bb401933c06213284354b0ca0ba5bd9af56e59d1bae8",
    "artwork_size": 207020,
@@ -11602,7 +11707,7 @@
     }
    ],
    "release_date": "2026-12-15",
-   "studio": "Seibu Kaihatsu · 1993",
+   "studio": "Seibu Kaihatsu \u00b7 1993",
    "description": "A team-based arcade brawler.",
    "artwork_sha256": "7ca9667dfa9cc3ca5997e12d04c580b01d5db96f58a8cc98b580f97d0e56219c",
    "artwork_size": 151373,
@@ -11610,7 +11715,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-23T16:01:42.476833+00:00",
+ "generated_at": "2026-12-23T17:56:23.909644+00:00",
  "previews": [
   {
    "id": "gals_panic_ii",
@@ -11748,7 +11853,7 @@
     }
    ],
    "release_date": "2026-12-08",
-   "studio": "Kaneko Â· Experimental",
+   "studio": "Kaneko \u00c2\u00b7 Experimental",
    "description": "P029 experimental preview. Known crashes, percentage and background issues. Adult-themed original game. ROM conversion verified; gameplay is not fully qualified.",
    "artwork_sha256": "981cc3b659deb504ca164f3f7cc15fd6c8e96fd725d9e31d76a24711c456582f",
    "artwork_size": 109689,
@@ -11761,7 +11866,7 @@
   {
    "id": "chase_hq",
    "title": "Chase H.Q.",
-   "studio": "Taito · 1988",
+   "studio": "Taito \u00b7 1988",
    "description": "Take the wheel of an undercover police car, race against the clock and stop fleeing criminals. BAZSET's B02-derived Pocket port is in development; not yet hardware-qualified.",
    "preview_status": "In development",
    "artwork_sha256": "33bf458aaee2e65e862bdc96b111263798101677289be0babbe2769c4f5036e7",
@@ -11771,7 +11876,7 @@
   {
    "id": "space_gun",
    "title": "Space Gun",
-   "studio": "Taito · 1990",
+   "studio": "Taito \u00b7 1990",
    "description": "Rescue hostages in an alien-infested spaceship. In development; no public installable release.",
    "preview_status": "In development",
    "artwork_sha256": "e3fbd48854ed2765a742fc98db1e0f0de49b4cd842cf0fbbcca2f11752d97059",

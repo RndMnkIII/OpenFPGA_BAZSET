@@ -43,6 +43,7 @@ A fresh install includes the menu picture when you copy the full `Platforms` fol
 | [Zero Team USA](../Zero_Team_USA/) | `Platforms/_images/zeroteamusa.bin` | [View](assets/marquees/zeroteamusa.png) |
 | [Taito F2 Arcade Collection](../Taito_F2/) | `Platforms/_images/taitof2.bin` | [View](assets/marquees/taitof2.png) |
 | [Galaxian Hardware](../Galaxian_Hardware/) | `Platforms/_images/galaxianhw.bin` | [View](assets/marquees/galaxianhw.png) |
+| [Pac-Man](../Pac_Man/) | `Platforms/_images/pacman_bf.bin` | [View](assets/marquees/pacman_bf.png) |
 | [Qix](../Qix/) | `Platforms/_images/qix.bin` | [View](assets/marquees/qix.png) |
 | [Kyugo Arcade Collection](../Kyugo_Arcade_Collection/) | `Platforms/_images/kyugo.bin` | [View](assets/marquees/kyugo.png) |
 | [UPL Arcade Collection](../UPL_Arcade_Collection/) | `Platforms/_images/uplarcade.bin` | [View](assets/marquees/uplarcade.png) |
@@ -149,6 +150,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 | [Mug Smashers](../Mug_Smashers/) — 1.0.0 | `mugsmash.zip` | `Assets/mugsmash/common/mugsmash.rom` |
 | [Mysterious Stones](../Mysterious_Stones/) — 1.0.0 | `mystston.zip`<br>`myststono.zip` + `mystston.zip`<br>`myststonoi.zip` + `mystston.zip` | `Assets/mystston/common/mystston.rom`<br>`Assets/mystston/common/myststono.rom`<br>`Assets/mystston/common/myststonoi.rom` |
 | [Nintendo 8080 Arcade Collection](../Nintendo_8080/) — 1.0.1 | `sheriff.zip`<br>`spacefev.zip`<br>`highsplt.zip`<br>`spacelnc.zip`<br>`helifire.zip`<br>`bandido.zip` + `sheriff.zip` | `Assets/nintendo8080/common/sheriff.rom`<br>`Assets/nintendo8080/common/spacefev.rom`<br>`Assets/nintendo8080/common/highsplt.rom`<br>`Assets/nintendo8080/common/spacelnc.rom`<br>`Assets/nintendo8080/common/helifire.rom`<br>`Assets/nintendo8080/common/Bandido.rom` |
+| [Pac-Man](../Pac_Man/) — 1.0.0 | `pacman.zip` and/or `puckman.zip` | `Assets/pacman_bf/common/Pac-Man.rom` |
 | [Pack 'n Bang Bang](../Pack_n_Bang_Bang/) — 1.0.1 | `packbang.zip` | `Assets/packbang/common/packbang.rom` |
 | [Sega System 1 / System 2](../Sega_System_1_2/) — 1.0.1 | [59 selectable sets — matching archives](../Sega_System_1_2/README.md) | `Assets/segasys12/common/` — use the builder’s exact generated filenames |
 | [Sega System E Arcade Multi](../Sega_System_E/) — 1.0.1 | [9 selectable sets — matching archives](../Sega_System_E/README.md) | `Assets/segasysteme/bazset.SegaSystemE/roms/` — use the builder’s exact generated filenames |
