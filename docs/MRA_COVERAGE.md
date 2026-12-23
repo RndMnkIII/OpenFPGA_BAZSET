@@ -44,6 +44,7 @@ The existing BAZSET GUI ROM Builder remains available. These are offline Pocket 
 | [Universal Do! Castle Family](../Mr_Do_Castle_Family/mra/README.md) | 9 | All emitted recipes passed real ROM output checks |
 | [UPL Arcade Collection](../UPL_Arcade_Collection/mra/README.md) | 12 | Partial — 12 of 16 — four MC8123 key-based decryption variants require builder |
 | [Pac-Man](../Pac_Man/mra/README.md) | 1 | Passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
+| [Puckman Multi](../Puckman_Multi/mra/README.md) | 159 | All recipes byte-identical to the ROM Builder on real archives |
 | [Qix](../Qix/mra/README.md) | 1 | All recipes passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
 | [Kyugo Arcade Collection](../Kyugo_Arcade_Collection/mra/README.md) | 6 | All recipes passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
 | [Wizard of Wor](../Wizard_of_Wor/mra/README.md) | 0 | Builder required — SC-01 speech decoding |

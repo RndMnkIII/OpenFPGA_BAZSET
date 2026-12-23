@@ -3,6 +3,8 @@
 
 # Pac-Man
 
+> **Superseded.** Use [Puckman Multi](../Puckman_Multi/), which includes Pac-Man and many more games. This 1.0.0 package stays here for existing links.
+
 **Namco / Midway · 1980 · Analogue Pocket**
 
 <img src="../docs/assets/arcade/pac_man/marquee-color.jpg" width="720" alt="Pac-Man marquee">

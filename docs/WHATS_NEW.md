@@ -1,5 +1,12 @@
 ## December 17, 2026 - Pocket Manager v0.1.5.2
 
+## December 23, 2026 - Puckman Multi 1.1.0
+
+- The Pac-Man core is now **Puckman Multi**: 159 games, hacks and bootlegs in one multicore.
+- Updating? Run the new ROM Builder, then open Puckman Multi. You can delete `Cores/bazset.PacMan`.
+- Includes a Windows ROM Builder and one MRA recipe per set. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Puckman_Multi/Puckman_Multi_Pocket.zip) · [Game guide](../Puckman_Multi/README.md)
+
 ## December 23, 2026 - Chase H.Q. 1.0.0
 
 - Released Chase H.Q. 1.0.0 (World version) for Analogue Pocket.

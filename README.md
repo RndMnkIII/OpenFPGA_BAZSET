@@ -36,7 +36,7 @@ Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee f
 
 **44 public releases · 1 development / experimental projects · 45 total**
 
-**367 selectable ROM sets across released packages** (including regional variants; individual hardware qualification is listed on each game page).
+**525 selectable ROM sets across released packages** (including regional variants; individual hardware qualification is listed on each game page).
 
 [![Visit the arcade website](https://img.shields.io/badge/VISIT-BAZSET_ARCADE-f5bc2b?style=for-the-badge)](https://bazset.github.io/OpenFPGA_BAZSET/)
 
@@ -350,19 +350,6 @@ Five early Nintendo arcade classics plus Bandido in one selectable core. Owner-t
 <a href="Nintendo_8080/">Game guide</a> · <a href="Nintendo_8080/#pocket-setup">Setup</a> · <a href="Nintendo_8080/#play-controls">Controls</a> · <a href="docs/assets/arcade/nintendo8080-sheriff.png">Artwork</a>
 </td>
 <td align="center" valign="top" width="50%">
-<a href="Pac_Man/"><img src="docs/assets/arcade/pac_man/marquee-color.jpg" alt="Pac-Man marquee" width="480"></a><br>
-<h3><a href="Pac_Man/">Pac-Man</a></h3>
-<strong>Namco / Midway · 1980</strong><br>
-<em>Maze chase · Vertical</em><br>
-<strong>1 game</strong><br><br>
-The maze classic, owner-tested on Analogue Pocket. Clear the dots, dodge four ghosts and use the power pellets to turn the chase around.<br><br>
-<img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Pac_Man/PacMan_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-238636?style=flat-square" alt="Download Pac-Man 1.0.0"></a><br>
-<sub>1.0.0 (P004) · Owner-tested</sub><br><br>
-<a href="Pac_Man/">Game guide</a> · <a href="Pac_Man/#pocket-setup">Setup</a> · <a href="Pac_Man/#play-controls">Controls</a> · <a href="Pac_Man/mra/README.md">MRAs</a> · <a href="docs/assets/arcade/pac_man/marquee-color.jpg">Artwork</a>
-</td>
-</tr>
-<tr>
-<td align="center" valign="top" width="50%">
 <a href="Pack_n_Bang_Bang/"><img src="docs/assets/readme/packbang.jpg" alt="Pack 'n Bang Bang arcade marquee" width="480"></a><br>
 <h3><a href="Pack_n_Bang_Bang/">Pack 'n Bang Bang</a></h3>
 <strong>Kaneko · 1994</strong><br>
@@ -372,6 +359,19 @@ A rare vertical arcade bomb-throwing adventure.<br><br>
 <img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Pack_n_Bang_Bang/PackNBangBang_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.1-238636?style=flat-square" alt="Download Pack 'n Bang Bang 1.0.1"></a><br>
 <sub>Build: B02 (1.0.1) · Original arcade supports 2; Pocket not verified</sub><br><br>
 <a href="Pack_n_Bang_Bang/">Game guide</a> · <a href="Pack_n_Bang_Bang/#pocket-setup">Setup</a> · <a href="Pack_n_Bang_Bang/#play-controls">Controls</a> · <a href="docs/assets/references/pack_n_bang_bang/original-pack-n-bang-bang-arcade-flyer-9f426238.webp">Artwork</a><br><a href="https://www.patreon.com/bazset/posts/packn-bang-bang-177688956">Gameplay / release post</a>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%">
+<a href="Puckman_Multi/"><img src="docs/assets/arcade/pac_man/marquee-color.jpg" alt="Puckman Multi marquee" width="480"></a><br>
+<h3><a href="Puckman_Multi/">Puckman Multi</a></h3>
+<strong>Namco / Midway and others · 1980</strong><br>
+<em>Maze chase · Per game</em><br>
+<strong>159 selectable ROM sets</strong><br><br>
+Pac-Man, Ms. Pac-Man and many more: 159 games, hacks and bootlegs on Pac-Man hardware in one multicore.<br><br>
+<img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Puckman_Multi/Puckman_Multi_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.1.0-238636?style=flat-square" alt="Download Puckman Multi 1.1.0"></a><br>
+<sub>1.1.0 · Owner-tested</sub><br><br>
+<a href="Puckman_Multi/">Game guide</a> · <a href="Puckman_Multi/#pocket-setup">Setup</a> · <a href="Puckman_Multi/#play-controls">Controls</a> · <a href="Puckman_Multi/mra/README.md">MRAs</a> · <a href="docs/assets/arcade/pac_man/marquee-color.jpg">Artwork</a>
 </td>
 <td align="center" valign="top" width="50%">
 <a href="Qix/"><img src="docs/assets/arcade/qix/marquee-color.jpg" alt="Qix marquee" width="480"></a><br>

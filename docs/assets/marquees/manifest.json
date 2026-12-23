@@ -702,16 +702,16 @@
  },
  {
   "id": "pacman_bf",
-  "name": "Pac-Man",
+  "name": "Puckman Multi",
   "kind": "Owner-supplied Midway marquee artwork, trimmed; grayscale conversion",
   "source_url": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/docs/assets/arcade/pac_man/marquee-color.jpg",
   "sha256": "c9f54ffa016902ebffe9f752ea6bda974ade0f2f7f53642e14382dd4a6ad4725",
-  "core_directory": "Pac_Man",
-  "published_package": "Pac_Man/PacMan_Pocket.zip",
+  "core_directory": "Puckman_Multi",
+  "published_package": "Puckman_Multi/Puckman_Multi_Pocket.zip",
   "platform_image": "Platforms/_images/pacman_bf.bin",
   "artwork_bin_sha256": "23d53eac371a7e826eb84138f03357e4ea4906c7ea99b5155fcd106fdf7cf3ee",
-  "new_zip_sha256": "cec6b4e02deb8aeee70f0c5a5953366dd29587301b0ff3295fdb16af3b636251",
-  "new_zip_bytes": 416008,
+  "new_zip_sha256": "71958cf0afad4ec69f60a1a125ff8ce7b2fb2b7e43103184ed7db365a471ddd8",
+  "new_zip_bytes": 956894,
   "bitstream_sha256": {
    "Cores/bazset.PacMan/bitstream.rbf_r": "6fae3156bb3c8c96d92edaedac59a4aa6c27b398af6ddb3e81b886e6c3147d61"
   },
