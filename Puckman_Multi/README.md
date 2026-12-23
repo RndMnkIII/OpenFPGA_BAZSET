@@ -5,9 +5,9 @@
 
 **Pac-Man hardware multicore Â· 159 games Â· Analogue Pocket**
 
-<img src="../docs/assets/arcade/pac_man/marquee-color.jpg" width="720" alt="Pac-Man marquee">
+<img src="../docs/assets/arcade/puckman_multi/marquee-color.jpg" width="720" alt="Puckman Multi marquee">
 
-![Released](https://img.shields.io/badge/STATUS-RELEASED-16a34a?style=for-the-badge) ![Core](https://img.shields.io/badge/CORE-1.1.0-555?style=for-the-badge)
+![Released](https://img.shields.io/badge/STATUS-RELEASED-16a34a?style=for-the-badge) ![Core](https://img.shields.io/badge/CORE-1.1.1-555?style=for-the-badge)
 
 [![Download core](https://img.shields.io/badge/DOWNLOAD-CORE_ZIP-238636?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Puckman_Multi/Puckman_Multi_Pocket.zip) [![ROM Builder EXE](https://img.shields.io/badge/DOWNLOAD-Windows_ROM_Builder-238636?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Puckman_Multi/BAZSET_PuckmanMulti_ROM_Builder.exe)
 
@@ -15,7 +15,7 @@
 
 </div>
 
-**Released Â· 1.1.0.** Replaces the single-game [Pac-Man core](../Pac_Man/). Pick a game from the list when the core opens: Pac-Man, Puck Man, Ms. Pac-Man and many other games, hacks and bootlegs that run on the same board family.
+**Released Â· 1.1.1.** Replaces the single-game [Pac-Man core](../Pac_Man/). Pick a game from the list when the core opens: Pac-Man, Puck Man, Ms. Pac-Man and many other games, hacks and bootlegs that run on the same board family.
 
 ## Did you know?
 

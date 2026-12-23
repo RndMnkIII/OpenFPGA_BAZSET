@@ -1,4 +1,4 @@
-BAZSET Puckman Multi - 1.1.0 (159 games)
+BAZSET Puckman Multi - 1.1.1 (159 games)
 1. Extract Cores, Assets and Platforms to the root of your Pocket SD card.
 2. Run BAZSET_PuckmanMulti_ROM_Builder.exe on Windows. Use "Find in folder" to choose your own MAME ROM
    folder, choose the SD card root, then "BUILD ALL GAMES".

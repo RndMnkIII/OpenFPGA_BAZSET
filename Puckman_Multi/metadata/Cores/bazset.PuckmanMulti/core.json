@@ -9,7 +9,7 @@
       "description": "Puckman Multi - Pac-Man hardware multicore",
       "author": "bazset",
       "url": "https://github.com/bazset/OpenFPGA_BAZSET",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "date_release": "2026-12-23"
     },
     "framework": {
