@@ -1,5 +1,9 @@
 ## December 17, 2026 - Pocket Manager v0.1.5.2
 
+## December 23, 2026 - Puckman Multi 1.1.1
+
+- New Puckman Multi marquee, including in the Pocket menu. The core and ROMs are unchanged, so no rebuild is needed.
+
 ## December 23, 2026 - Puckman Multi 1.1.0
 
 - The Pac-Man core is now **Puckman Multi**: 159 games, hacks and bootlegs in one multicore.

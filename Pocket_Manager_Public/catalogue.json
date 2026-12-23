@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": "50d223ee2f9c962091a927ecc60d0d334b250caf",
+  "revision": "309da3bf0118d336d09aaad6d7090fa308bdc651",
   "cores": [
     {
       "id": "asuka_and_asuka",
@@ -4973,10 +4973,10 @@
     {
       "id": "puckman_multi",
       "title": "Puckman Multi",
-      "version": "1.1.0",
-      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/50d223ee2f9c962091a927ecc60d0d334b250caf/Puckman_Multi/Puckman_Multi_Pocket.zip",
-      "package_sha256": "71958cf0afad4ec69f60a1a125ff8ce7b2fb2b7e43103184ed7db365a471ddd8",
-      "package_size": 956894,
+      "version": "1.1.1",
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/309da3bf0118d336d09aaad6d7090fa308bdc651/Puckman_Multi/Puckman_Multi_Pocket.zip",
+      "package_sha256": "ed9cf5839c93291b20d1b3b528a53e2319e7402bbdb5a958ed05790488332225",
+      "package_size": 956400,
       "core_ids": [
         "bazset.PuckmanMulti"
       ],
@@ -6591,7 +6591,7 @@
         },
         {
           "path": "Cores/bazset.PuckmanMulti/core.json",
-          "sha256": "88e0db19dfb5c5d68328194040dec7e645059dbec9f8f874d3fa4601fcd846c9",
+          "sha256": "e363b3acd835aa5a5089ab893bc5146376c701c8b33111856b45b9785c03189a",
           "size": 795
         },
         {
@@ -6631,7 +6631,7 @@
         },
         {
           "path": "Platforms/_images/pacman_bf.bin",
-          "sha256": "23d53eac371a7e826eb84138f03357e4ea4906c7ea99b5155fcd106fdf7cf3ee",
+          "sha256": "40769fc17162aee3018c861ea6960deaa3ea8fac38bf5bb7efc898bf28e0c4d9",
           "size": 171930
         },
         {
@@ -8530,9 +8530,9 @@
       "release_date": "2026-12-23",
       "studio": "Namco / Midway and others \u00b7 1980",
       "description": "Pac-Man, Ms. Pac-Man and many more: 159 games, hacks and bootlegs on Pac-Man hardware in one multicore.",
-      "artwork_sha256": "bf444d2a91160d5f16beb674dc132900769f4c9435e6c8c0219fef0959a7590f",
-      "artwork_size": 117241,
-      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/puckman_multi-bf444d2a91160d5f.jpg"
+      "artwork_sha256": "6b96d627028ca4e37b18237bb10f9e2d48327243b56579b976e90c75c049dd66",
+      "artwork_size": 221506,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/puckman_multi-6b96d627028ca4e3.jpg"
     },
     {
       "id": "pack_n_bang_bang",
@@ -15387,7 +15387,7 @@
       "first_release_at": "2026-12-16T00:37:00.260464Z"
     }
   ],
-  "generated_at": "2026-12-23T22:54:43.454060+00:00",
+  "generated_at": "2026-12-23T23:49:37.156374+00:00",
   "previews": [
     {
       "id": "gals_panic_ii",

@@ -363,15 +363,15 @@ A rare vertical arcade bomb-throwing adventure.<br><br>
 </tr>
 <tr>
 <td align="center" valign="top" width="50%">
-<a href="Puckman_Multi/"><img src="docs/assets/arcade/pac_man/marquee-color.jpg" alt="Puckman Multi marquee" width="480"></a><br>
+<a href="Puckman_Multi/"><img src="docs/assets/arcade/puckman_multi/marquee-color.jpg" alt="Puckman Multi marquee" width="480"></a><br>
 <h3><a href="Puckman_Multi/">Puckman Multi</a></h3>
 <strong>Namco / Midway and others · 1980</strong><br>
 <em>Maze chase · Per game</em><br>
 <strong>159 selectable ROM sets</strong><br><br>
 Pac-Man, Ms. Pac-Man and many more: 159 games, hacks and bootlegs on Pac-Man hardware in one multicore.<br><br>
-<img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Puckman_Multi/Puckman_Multi_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.1.0-238636?style=flat-square" alt="Download Puckman Multi 1.1.0"></a><br>
-<sub>1.1.0 · Owner-tested</sub><br><br>
-<a href="Puckman_Multi/">Game guide</a> · <a href="Puckman_Multi/#pocket-setup">Setup</a> · <a href="Puckman_Multi/#play-controls">Controls</a> · <a href="Puckman_Multi/mra/README.md">MRAs</a> · <a href="docs/assets/arcade/pac_man/marquee-color.jpg">Artwork</a>
+<img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Puckman_Multi/Puckman_Multi_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.1.1-238636?style=flat-square" alt="Download Puckman Multi 1.1.1"></a><br>
+<sub>1.1.1 · Owner-tested</sub><br><br>
+<a href="Puckman_Multi/">Game guide</a> · <a href="Puckman_Multi/#pocket-setup">Setup</a> · <a href="Puckman_Multi/#play-controls">Controls</a> · <a href="Puckman_Multi/mra/README.md">MRAs</a> · <a href="docs/assets/arcade/puckman_multi/marquee-color.jpg">Artwork</a>
 </td>
 <td align="center" valign="top" width="50%">
 <a href="Qix/"><img src="docs/assets/arcade/qix/marquee-color.jpg" alt="Qix marquee" width="480"></a><br>
