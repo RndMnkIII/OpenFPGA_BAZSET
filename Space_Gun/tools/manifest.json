@@ -1,0 +1,19 @@
+{
+  "game": "Space Gun",
+  "publisher": "Taito, 1990",
+  "core_version": "1.0.0 (P077)",
+  "mame_version": "0289",
+  "asset_directory": "Assets/spacegun/common",
+  "variants": [
+    {
+      "output": "spacegun.rom",
+      "archives": [
+        "spacegun.zip"
+      ],
+      "sha256": "afdddceba7cebb52a8b795544c8ab4735d0aaef5ee466df61bfb8ab296a31db4",
+      "recipe": "<rom index=\"0\" zip=\"spacegun.zip\" type=\"merged\" md5=\"none\"><interleave output=\"16\"><part name=\"c57-18.62\" crc=\"19d7d52e\" map=\"01\" /><part name=\"c57-20.74\" crc=\"2e58253f\" map=\"10\" /></interleave><interleave output=\"16\"><part name=\"c57-17.59\" crc=\"e197edb8\" map=\"01\" /><part name=\"c57-22.73\" crc=\"5855fde3\" map=\"10\" /></interleave><interleave output=\"16\"><part name=\"c57-15+.27\" crc=\"b36eb8f1\" map=\"01\" /><part name=\"c57-16+.29\" crc=\"bfb5d1e7\" map=\"10\" /></interleave><interleave output=\"16\"><part name=\"c57-06.52\" crc=\"4ebadd5b\" map=\"12\" /></interleave><interleave output=\"64\"><part name=\"c57-01.25\" crc=\"f901b04e\" map=\"00000012\" /><part name=\"c57-02.24\" crc=\"21ee4633\" map=\"00001200\" /><part name=\"c57-03.12\" crc=\"fafca86f\" map=\"00120000\" /><part name=\"c57-04.11\" crc=\"a9787090\" map=\"12000000\" /></interleave><part name=\"c57-05.36\" crc=\"6a70eb2e\" /><part name=\"c57-07.76\" crc=\"ad653dc1\" /><part name=\"c57-08.75\" crc=\"22593550\" /></rom>",
+      "title": "Space Gun (World)",
+      "size": 7077888
+    }
+  ]
+}

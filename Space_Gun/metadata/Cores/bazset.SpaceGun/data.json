@@ -1,0 +1,33 @@
+{
+  "data": {
+    "magic": "APF_VER_1",
+    "data_slots": [
+      {
+        "name": "Space Gun ROM",
+        "id": 0,
+        "required": true,
+        "parameters": 8,
+        "extensions": [
+          "rom",
+          "bin"
+        ],
+        "size_exact": 7077888,
+        "size_maximum": 7077888,
+        "address": "0x00000000"
+      },
+      {
+        "name": "Calibration NV",
+        "id": 1,
+        "required": false,
+        "parameters": 38,
+        "nonvolatile": true,
+        "extensions": [
+          "nv"
+        ],
+        "size_exact": 128,
+        "size_maximum": 128,
+        "address": "0x12000000"
+      }
+    ]
+  }
+}

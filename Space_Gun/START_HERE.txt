@@ -1,0 +1,8 @@
+BAZSET Space Gun - 1.0.0 / P077
+1. Extract Cores, Assets and Platforms to the root of your Pocket SD card.
+2. Run BAZSET_SpaceGun_ROM_Builder.exe on Windows. Choose your own spacegun.zip
+   (World version), then choose the SD card root.
+3. Open openFPGA > Arcade > Space Gun.
+D-pad aims. A fires. B is Alt Fire. X is the pedal. Select is coin. Start is start.
+Aim speed and reticles are in the Pocket core settings menu.
+No ROMs included. Happy Gaming!
