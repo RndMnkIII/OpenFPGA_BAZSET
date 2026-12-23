@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "9f793915c7978b737f88e0fed16c1deb447e6a3d",
+ "revision": "7496cad95487ea8ddff0feaa899bfb99881a02f1",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -663,9 +663,9 @@
    "id": "cps3",
    "title": "Capcom CPS III",
    "version": "1.0.0",
-   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/9f793915c7978b737f88e0fed16c1deb447e6a3d/CPS3/CPS3_Pocket.zip",
-   "package_sha256": "8ed8f5346cf05665db99e1d6cd75feeaf67afc444b2c47d822fffaabf53eca6f",
-   "package_size": 12072863,
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/7496cad95487ea8ddff0feaa899bfb99881a02f1/CPS3/CPS3_Pocket.zip",
+   "package_sha256": "c9636480fe168c06f8a338942ca9bcc3d644044d500324e04ac84bb6eda4ee2c",
+   "package_size": 12072359,
    "core_ids": [
     "bazset.CPS3"
    ],
@@ -675,8 +675,8 @@
    "files": [
     {
      "path": "Assets/cps3/common/README.txt",
-     "sha256": "2981bd2e60a13bd9bf68a809bd94e133d25fd10a0772c73f62900100753518cd",
-     "size": 1750
+     "sha256": "b9d00613ae48922d0b10f50eb83ddb5c3b91820cf577c767319bbdb118d64b1b",
+     "size": 1446
     },
     {
      "path": "Cores/bazset.CPS3/audio.json",
@@ -11610,7 +11610,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-23T15:27:39.386718+00:00",
+ "generated_at": "2026-12-23T16:01:42.476833+00:00",
  "previews": [
   {
    "id": "gals_panic_ii",
