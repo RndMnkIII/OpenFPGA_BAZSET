@@ -411,13 +411,18 @@
   "sha256": "1f800ec1556b7651bd2a0f9a2ce2ce3a0d06475c28500e01460f1ad3ccc64764",
   "colour_sha256": "977c51b6b7faa69664872442393ba2e45577c119be7893c1cee862c296fa3f32",
   "core_directory": "Space_Gun",
-  "published_package": null,
+  "published_package": "Space_Gun/SpaceGun_Pocket.zip",
   "platform_image": "Platforms/_images/spacegun.bin",
   "artwork_bin_sha256": "b826e44a74de97f48a26561588cee93bbc37bc6b8aca8cf9630cb01ac89220d6",
   "packaging_source": "Space_Gun/metadata/Platforms/_images/spacegun.bin",
   "revision": "2026-12-12 quality refresh",
   "format": "521 x 165 grayscale, inverted 16-bit little-endian, rotated CCW; exact round-trip verified",
-  "status": "In development; no public installable ZIP. Artwork staged for future packaging."
+  "status": "Released 1.0.0",
+  "new_zip_sha256": "25cf0779c733650519375561c5e319348db7f00ff3b9ac0dcd81c739e1758b8c",
+  "new_zip_bytes": 714899,
+  "bitstream_sha256": {
+   "Cores/bazset.SpaceGun/bitstream.rbf_r": "8c5c323173637b47f59f878b7418b8a2b4c075dd364e9cedebf2f97ed45a9d7b"
+  }
  },
  {
   "id": "galpani2",

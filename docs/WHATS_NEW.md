@@ -1,5 +1,11 @@
 ## December 17, 2026 - Pocket Manager v0.1.5.2
 
+## December 23, 2026 - Space Gun 1.0.0
+
+- Released Space Gun 1.0.0 (World version), owner-tested on Analogue Pocket.
+- Includes a Windows ROM Builder and one MRA recipe. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Space_Gun/SpaceGun_Pocket.zip) · [Game guide](../Space_Gun/README.md)
+
 ## December 23, 2026 - Pac-Man 1.0.0
 
 - Released Pac-Man 1.0.0 (Midway version), owner-tested on Analogue Pocket.
@@ -253,7 +259,7 @@ Already playing? [Copy just the menu image](ROM_BUILDER_GUIDE.md#pocket-menu-art
 
 ## New Development Lab entries
 
-- [Space Gun](../Space_Gun/) — in development; no public installable package.
+- [Space Gun](../Space_Gun/) — released as 1.0.0 on December 23, 2026.
 - [Dragon Gun](../Dragon_Gun/) — in development; no public installable package.
 
 ## Published core snapshots

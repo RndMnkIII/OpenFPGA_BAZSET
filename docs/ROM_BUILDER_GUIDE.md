@@ -44,6 +44,7 @@ A fresh install includes the menu picture when you copy the full `Platforms` fol
 | [Taito F2 Arcade Collection](../Taito_F2/) | `Platforms/_images/taitof2.bin` | [View](assets/marquees/taitof2.png) |
 | [Galaxian Hardware](../Galaxian_Hardware/) | `Platforms/_images/galaxianhw.bin` | [View](assets/marquees/galaxianhw.png) |
 | [Pac-Man](../Pac_Man/) | `Platforms/_images/pacman_bf.bin` | [View](assets/marquees/pacman_bf.png) |
+| [Space Gun](../Space_Gun/) | `Platforms/_images/spacegun.bin` | [View](assets/marquees/spacegun.png) |
 | [Qix](../Qix/) | `Platforms/_images/qix.bin` | [View](assets/marquees/qix.png) |
 | [Kyugo Arcade Collection](../Kyugo_Arcade_Collection/) | `Platforms/_images/kyugo.bin` | [View](assets/marquees/kyugo.png) |
 | [UPL Arcade Collection](../UPL_Arcade_Collection/) | `Platforms/_images/uplarcade.bin` | [View](assets/marquees/uplarcade.png) |
@@ -156,6 +157,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 | [Sega System E Arcade Multi](../Sega_System_E/) — 1.0.1 | [9 selectable sets — matching archives](../Sega_System_E/README.md) | `Assets/segasysteme/bazset.SegaSystemE/roms/` — use the builder’s exact generated filenames |
 | [Seicross Arcade Multi](../Seicross/) — 1.0.2 | `seicross.zip`<br>`friskyt.zip`<br>`radrad.zip`<br>`sectrzon.zip` + `seicross.zip`<br>`radradj.zip` + `radrad.zip` | `Assets/seicross/bazset.Seicross/roms/seicross.rom`<br>`Assets/seicross/bazset.Seicross/roms/friskyt.rom`<br>`Assets/seicross/bazset.Seicross/roms/radrad.rom`<br>`Assets/seicross/bazset.Seicross/roms/sectrzon.rom`<br>`Assets/seicross/bazset.Seicross/roms/Radical Radial (Japan).rom` |
 | [Solomon's Key](../Solomons_Key/) — 1.0.0 | `solomon.zip` | `Assets/solomon/common/solomon.rom` |
+| [Space Gun](../Space_Gun/) — 1.0.0 | `spacegun.zip` | `Assets/spacegun/common/spacegun.rom` |
 | [Sunsoft Arcade Collection](../Sunsoft_Arcade_Collection/) — 1.0.1 | `ikki.zip`<br>`markham.zip`<br>`strnskil.zip`<br>`banbam.zip`<br>`farmer.zip` + `ikki.zip`<br>`guiness.zip` + `strnskil.zip`<br>`pettanp.zip` + `banbam.zip` | `Assets/ikkisunsoft/common/ikki.rom`<br>`Assets/ikkisunsoft/common/markham.rom`<br>`Assets/ikkisunsoft/common/strnskil.rom`<br>`Assets/ikkisunsoft/common/banbam.rom`<br>`Assets/ikkisunsoft/common/farmer.rom`<br>`Assets/ikkisunsoft/common/guiness.rom`<br>`Assets/ikkisunsoft/common/pettanp.rom` |
 | [Taito F2 Arcade Collection](../Taito_F2/) — 1.0.1 | [42 selectable sets — matching archives](../Taito_F2/README.md) | `Assets/taitof2/common/roms/` — use the builder’s exact generated filenames |
 | [Taito L System](../Taito_L_System/) — 1.0.0 | [35 selectable sets — matching archives](../Taito_L_System/README.md) | `Assets/taitol/bazset.TaitoLSystem/roms/` — use the builder’s exact generated filenames |

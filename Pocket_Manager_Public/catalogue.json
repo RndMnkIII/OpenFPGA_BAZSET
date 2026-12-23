@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "bce739d0708bd23c2979f1d7653e1fd4fdaa85ff",
+ "revision": "7002fdae30f6a11fe481d48c11b091e872c4dee0",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -8007,6 +8007,110 @@
    "first_release_at": "2026-12-12T13:38:41+00:00"
   },
   {
+   "id": "space_gun",
+   "title": "Space Gun",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/7002fdae30f6a11fe481d48c11b091e872c4dee0/Space_Gun/SpaceGun_Pocket.zip",
+   "package_sha256": "25cf0779c733650519375561c5e319348db7f00ff3b9ac0dcd81c739e1758b8c",
+   "package_size": 714899,
+   "core_ids": [
+    "bazset.SpaceGun"
+   ],
+   "platform_ids": [
+    "spacegun"
+   ],
+   "files": [
+    {
+     "path": "Assets/spacegun/common/README.txt",
+     "sha256": "85b42a17f8c0819d6e765859a537597fa0c775b58ad7727207b5640849912940",
+     "size": 57
+    },
+    {
+     "path": "Cores/bazset.SpaceGun/audio.json",
+     "sha256": "32ecc527ee672b4f478b86e35bd0ee5eff474c73183b1b46d5169f09f224e182",
+     "size": 46
+    },
+    {
+     "path": "Cores/bazset.SpaceGun/bitstream.rbf_r",
+     "sha256": "8c5c323173637b47f59f878b7418b8a2b4c075dd364e9cedebf2f97ed45a9d7b",
+     "size": 1764020
+    },
+    {
+     "path": "Cores/bazset.SpaceGun/core.json",
+     "sha256": "3ec2fa67788dd08869f53dbe607592effeaf373e54af5f06a1931e41decc21fd",
+     "size": 771
+    },
+    {
+     "path": "Cores/bazset.SpaceGun/data.json",
+     "sha256": "f260221c29d76ce7e0c561364e3ba51ac9f1cc70008ff2d38fd0b96887a38611",
+     "size": 674
+    },
+    {
+     "path": "Cores/bazset.SpaceGun/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.SpaceGun/info.txt",
+     "sha256": "34d9c1873c739584714d573fc29742b167bb612b7cb688b7ea40326baedd4439",
+     "size": 115
+    },
+    {
+     "path": "Cores/bazset.SpaceGun/input.json",
+     "sha256": "4c99e2008ff57060bee812589059202d63ab658689c7bd66843274e5cb8c3271",
+     "size": 1370
+    },
+    {
+     "path": "Cores/bazset.SpaceGun/interact.json",
+     "sha256": "ce7cd3da01fe0cca60ccd53fc10c1b7f103e712ad7620f9741cd536276ff060f",
+     "size": 1386
+    },
+    {
+     "path": "Cores/bazset.SpaceGun/variants.json",
+     "sha256": "2c69bdff29586e2e6e32a9dfc1efb7b77b18ba367187713de5c655b843b716ea",
+     "size": 73
+    },
+    {
+     "path": "Cores/bazset.SpaceGun/video.json",
+     "sha256": "b9f6854aa3cb7aba5dd9909d15efd16a1e7fe591713acaa78f8308144d54efc0",
+     "size": 240
+    },
+    {
+     "path": "Platforms/_images/spacegun.bin",
+     "sha256": "b826e44a74de97f48a26561588cee93bbc37bc6b8aca8cf9630cb01ac89220d6",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/spacegun.json",
+     "sha256": "175f30bfede629b0cfe6b676eddeefcea2b826720ec62b74dab136340d7b9589",
+     "size": 129
+    }
+   ],
+   "adapter": "adapters/by-sha256/4fcb4c03a353c5cfdf85b32e4735019a3293d99ea378e9ae4e0803b0e428d6e2/space_gun.exe",
+   "adapter_sha256": "4fcb4c03a353c5cfdf85b32e4735019a3293d99ea378e9ae4e0803b0e428d6e2",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Space Gun (World)",
+     "output": "Assets/spacegun/common/spacegun.rom",
+     "canonical_output": "Assets/spacegun/common/spacegun.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "spacegun.zip"
+     ],
+     "sha256": "afdddceba7cebb52a8b795544c8ab4735d0aaef5ee466df61bfb8ab296a31db4",
+     "size": 7077888
+    }
+   ],
+   "release_date": "2026-12-23",
+   "studio": "Taito \u00b7 1990",
+   "description": "Rescue hostages in an alien-infested spaceship. Taito\u2019s first-person horror shooter, owner-tested on Analogue Pocket.",
+   "artwork_sha256": "e3fbd48854ed2765a742fc98db1e0f0de49b4cd842cf0fbbcca2f11752d97059",
+   "artwork_size": 119599,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/space_gun-e3fbd48854ed2765.jpg"
+  },
+  {
    "id": "sunsoft_arcade_collection",
    "title": "Sunsoft Arcade Collection",
    "version": "1.0.1",
@@ -11715,7 +11819,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-23T17:56:23.909644+00:00",
+ "generated_at": "2026-12-23T18:51:14.396658+00:00",
  "previews": [
   {
    "id": "gals_panic_ii",
@@ -11872,16 +11976,6 @@
    "artwork_sha256": "33bf458aaee2e65e862bdc96b111263798101677289be0babbe2769c4f5036e7",
    "artwork_size": 72126,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/chase_hq-33bf458aaee2e65e.jpg"
-  },
-  {
-   "id": "space_gun",
-   "title": "Space Gun",
-   "studio": "Taito \u00b7 1990",
-   "description": "Rescue hostages in an alien-infested spaceship. In development; no public installable release.",
-   "preview_status": "In development",
-   "artwork_sha256": "e3fbd48854ed2765a742fc98db1e0f0de49b4cd842cf0fbbcca2f11752d97059",
-   "artwork_size": 119599,
-   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/space_gun-e3fbd48854ed2765.jpg"
   }
  ]
 }
