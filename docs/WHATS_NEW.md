@@ -1,5 +1,12 @@
 ## December 17, 2026 - Pocket Manager v0.1.5.2
 
+## December 23, 2026 - Chase H.Q. 1.0.0
+
+- Released Chase H.Q. 1.0.0 (World version) for Analogue Pocket.
+- B accelerates, Y brakes, A is turbo and R changes gear.
+- Includes a Windows ROM Builder and one MRA recipe. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Chase_HQ/ChaseHQ_Pocket.zip) · [Game guide](../Chase_HQ/README.md)
+
 ## December 23, 2026 - Space Gun 1.0.0
 
 - Released Space Gun 1.0.0 (World version), owner-tested on Analogue Pocket.

@@ -132,6 +132,28 @@
   "all_non_art_entries_byte_identical": true
  },
  {
+  "id": "chasehq",
+  "name": "Chase H.Q.",
+  "kind": "Authentic archived arcade marquee logo",
+  "source_url": "https://images.launchbox-app.com/0da11eb9-b627-484e-8070-f9c097b795af.jpg",
+  "source_gallery": "https://gamesdb.launchbox-app.com/games/images/23042-chase-hq",
+  "source_sha256": "f9240ee543e12af42212dfd581208405e64066163e3ea9ee0eaaf6c1bc693ae4",
+  "sha256": "c9112610b9d9e319e7b958c62fb69d9b7619ff50651cb186fae4c568460a0ce4",
+  "core_directory": "Chase_HQ",
+  "published_package": "Chase_HQ/ChaseHQ_Pocket.zip",
+  "platform_image": "Platforms/_images/chasehq.bin",
+  "artwork_bin_sha256": "507d083be4b5b43bca8066214041e5260c75091c943b70d8135011c9a0cf99a0",
+  "packaging_source": "Chase_HQ/metadata/Platforms/_images/chasehq.bin",
+  "revision": "2026-12-23",
+  "format": "521 x 165 grayscale, inverted 16-bit little-endian, rotated CCW; exact round-trip verified",
+  "status": "Released 1.0.0",
+  "new_zip_sha256": "8c449b71f026ab5d9560f60b4367bf8eae180f2e01f8031b863fc7f4311346e1",
+  "new_zip_bytes": 879956,
+  "bitstream_sha256": {
+   "Cores/bazset.ChaseHQ/bitstream.rbf_r": "1532bde29a35393f61a9ebbbc61d6d153343bd726a4847d39fcb2f72c764abb9"
+  }
+ },
+ {
   "id": "gorf",
   "name": "Gorf",
   "kind": "Original cabinet marquee",

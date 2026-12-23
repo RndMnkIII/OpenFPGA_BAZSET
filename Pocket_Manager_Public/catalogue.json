@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "7002fdae30f6a11fe481d48c11b091e872c4dee0",
+ "revision": "1ad950426fac9608169682e63d8cba12559e38f5",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -940,6 +940,115 @@
    "artwork_size": 123969,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/chack_n_pop-ac87a97234ef358e.jpg",
    "first_release_at": "2026-12-06T06:00:00+00:00"
+  },
+  {
+   "id": "chase_hq",
+   "title": "Chase H.Q.",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/1ad950426fac9608169682e63d8cba12559e38f5/Chase_HQ/ChaseHQ_Pocket.zip",
+   "package_sha256": "8c449b71f026ab5d9560f60b4367bf8eae180f2e01f8031b863fc7f4311346e1",
+   "package_size": 879956,
+   "core_ids": [
+    "bazset.ChaseHQ"
+   ],
+   "platform_ids": [
+    "chasehq"
+   ],
+   "files": [
+    {
+     "path": "Assets/chasehq/bazset.ChaseHQ/Chase H.Q. (World).json",
+     "sha256": "574c05a311cb69cbadc0d320610a49809fb8f18d130a60d10ee2fad537f7f6c9",
+     "size": 256
+    },
+    {
+     "path": "Assets/chasehq/common/README.txt",
+     "sha256": "042fb537606392997e02b38ae6fb53660d8d40771b9c4598e88ae5f4056f2ce9",
+     "size": 78
+    },
+    {
+     "path": "Cores/bazset.ChaseHQ/audio.json",
+     "sha256": "22d9536084f85980842ae4a1b09501c1d139354695dfc2a330cd512bf87f674f",
+     "size": 45
+    },
+    {
+     "path": "Cores/bazset.ChaseHQ/bitstream.rbf_r",
+     "sha256": "1532bde29a35393f61a9ebbbc61d6d153343bd726a4847d39fcb2f72c764abb9",
+     "size": 1991284
+    },
+    {
+     "path": "Cores/bazset.ChaseHQ/core.json",
+     "sha256": "1bd4d1842ef52ec96c7d4abebe74c4d1ed4a0b80e5065bc710ab7d6e0844251d",
+     "size": 773
+    },
+    {
+     "path": "Cores/bazset.ChaseHQ/data.json",
+     "sha256": "13604279e7ac3cfa0c023bd2e240fb3a60fb9fb65b998a8e14a6b2d450b0a9ab",
+     "size": 810
+    },
+    {
+     "path": "Cores/bazset.ChaseHQ/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.ChaseHQ/info.txt",
+     "sha256": "01d1ad98bc99d66975a2f45cbb1bc46cf46bf0fe7637b7e5fea0fd8de50c4f85",
+     "size": 116
+    },
+    {
+     "path": "Cores/bazset.ChaseHQ/input.json",
+     "sha256": "0bd5e63b500ece92b62b82cc3cc6122bb3e3603f53170906400d2b775cd2ab21",
+     "size": 905
+    },
+    {
+     "path": "Cores/bazset.ChaseHQ/interact.json",
+     "sha256": "69f0b05889779383134f364cfa5040b33b08795e86838a00917a207048bbaccb",
+     "size": 69
+    },
+    {
+     "path": "Cores/bazset.ChaseHQ/variants.json",
+     "sha256": "872668fd31f159c9c35957b75b0f9bffffc052e04aa796506de5f2afa90745bd",
+     "size": 72
+    },
+    {
+     "path": "Cores/bazset.ChaseHQ/video.json",
+     "sha256": "159893abb6409ca5b1e69a429b38093ecb1c64851f16fb98b2780e303c13fd9a",
+     "size": 224
+    },
+    {
+     "path": "Platforms/_images/chasehq.bin",
+     "sha256": "507d083be4b5b43bca8066214041e5260c75091c943b70d8135011c9a0cf99a0",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/chasehq.json",
+     "sha256": "e6cd3e3e57e558f7a539001f52640a825999207c875fc824ac020d24b6f1a864",
+     "size": 122
+    }
+   ],
+   "adapter": "adapters/by-sha256/f8956393c7f9b58236b461ba31cc7878a4bb1b3a2ea98101640170c7a1ed7f62/chase_hq.exe",
+   "adapter_sha256": "f8956393c7f9b58236b461ba31cc7878a4bb1b3a2ea98101640170c7a1ed7f62",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Chase H.Q. (World)",
+     "output": "Assets/chasehq/common/chasehq.rom",
+     "canonical_output": "Assets/chasehq/common/chasehq.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "chasehq.zip"
+     ],
+     "sha256": "7a288b26d1ff3c6f4bcac2bf9cd696880aa6de59f542764dbded561b4716ed41",
+     "size": 8650752
+    }
+   ],
+   "release_date": "2026-12-23",
+   "studio": "Taito \u00b7 1988",
+   "description": "Chase down fleeing criminals in an undercover police car. Taito\u2019s 1988 pursuit racer, owner-tested on Analogue Pocket.",
+   "artwork_sha256": "33bf458aaee2e65e862bdc96b111263798101677289be0babbe2769c4f5036e7",
+   "artwork_size": 72126,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/chase_hq-33bf458aaee2e65e.jpg"
   },
   {
    "id": "diamond_run",
@@ -11819,7 +11928,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-23T18:51:14.396658+00:00",
+ "generated_at": "2026-12-23T19:23:33.799338+00:00",
  "previews": [
   {
    "id": "gals_panic_ii",
@@ -11966,16 +12075,5 @@
    "known_issues": "P029 experimental preview. Known crashes, percentage and background issues. Adult-themed original game. ROM conversion verified; gameplay is not fully qualified."
   }
  ],
- "development": [
-  {
-   "id": "chase_hq",
-   "title": "Chase H.Q.",
-   "studio": "Taito \u00b7 1988",
-   "description": "Take the wheel of an undercover police car, race against the clock and stop fleeing criminals. BAZSET's B02-derived Pocket port is in development; not yet hardware-qualified.",
-   "preview_status": "In development",
-   "artwork_sha256": "33bf458aaee2e65e862bdc96b111263798101677289be0babbe2769c4f5036e7",
-   "artwork_size": 72126,
-   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/chase_hq-33bf458aaee2e65e.jpg"
-  }
- ]
+ "development": []
 }

@@ -7,7 +7,7 @@
 
 [🎮 Arcade Collection](https://bazset.github.io/OpenFPGA_BAZSET/) · [GitHub catalogue](../README.md) · [ROM Builder guide](ROM_BUILDER_GUIDE.md) · [MRA coverage](MRA_COVERAGE.md) · [What's new](WHATS_NEW.md)
 
-**43 released · 2 development / experimental · 45 total**
+**44 released · 1 development / experimental · 45 total**
 
 </div>
 
@@ -36,6 +36,7 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 | [Bonze Adventure](../Bonze_Adventure/) | 🟢 Released | 1.0.1 (P011) | Horizontal | Owner-tested; multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Bonze_Adventure/BonzeAdventure_Pocket.zip) |
 | [Capcom CPS III](../CPS3/) | 🟢 Released | 1.0.0 (P1285) | Horizontal | All six CPS III games in one core, including Street Fighter III: 3rd Strike, with the full six-button layout. | [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/CPS3/CPS3_Pocket.zip) |
 | [Chack'n Pop](../Chack_n_Pop/) | 🟢 Released | B01 | Horizontal | Multiplayer not independently verified on Pocket | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Chack_n_Pop/ChacknPop_Pocket.zip) |
+| [Chase H.Q.](../Chase_HQ/) | Released | 1.0.0 | Horizontal | Owner-tested build; 1.0.0 adds only a new button layout; 651 game-clock paths miss the slow corner (worst -3.68 ns); SDRAM pins pass; Dock not supported; high scores not saved | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Chase_HQ/ChaseHQ_Pocket.zip) |
 | [Diamond Run](../Diamond_Run/) | Released | 1.0.0 (P001) | Horizontal | Owner-tested; timing passed; Dock and alternate-player operation not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Diamond_Run/Diamond_Run_Pocket.zip) |
 | [Dooyong Arcade](../Dooyong_Arcade/) | Released | 1.0.1 (P004) | Horizontal and vertical | Owner-tested; formal timing failed (-10.791 ns); Dock/multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Dooyong_Arcade/Dooyong_Arcade_Pocket.zip) |
 | [Dragon Gun](../Dragon_Gun/) | Released | 1.0.0 (Q205) | Horizontal | Owner-tested; four internal timing corners pass. Detailed board/region checklist not independently recorded. | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Dragon_Gun/Dragon_Gun_Pocket.zip) |
@@ -78,7 +79,6 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 <!-- catalogue:status:development -->
 | Core | Status | Published version | Original display | Multiplayer notes | Download |
 | --- | --- | --- | --- | --- | --- |
-| [Chase H.Q.](../Chase_HQ/) | In development | No release | Horizontal | Boot and hardware not qualified | None |
 | [Gals Panic II](../Gals_Panic_II/) | 🟠 In development — P029 experimental preview; known percentage/background issues; timing not closed | P029 (0.29.0-experimental) | Vertical | Not fully qualified | [Experimental ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip) |
 
 > **Released** means a public installable package, not a promise that every feature or configuration is fully qualified. B.Rap Boys M15 retains the documented timing qualification caveat. Original arcade orientation and multiplayer do not automatically imply equivalent Pocket options.
@@ -101,6 +101,7 @@ All public packages omit game ROMs. Use the included builder where provided and 
 | [Bonze Adventure](../Bonze_Adventure/) |`bonzeadv.zip` and `cchip.zip`, jigkmgri.zip | [Guide](../Bonze_Adventure/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
 | [Capcom CPS III](../CPS3/) | `MAME 0.289` | [Guide](../CPS3/README.md) | Windows GUI and public Pocket Manager |
 | [Chack'n Pop](../Chack_n_Pop/) | `chaknpop.zip` | [Guide](../Chack_n_Pop/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
+| [Chase H.Q.](../Chase_HQ/) | chasehq.zip | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Chase_HQ/BAZSET_ChaseHQ_ROM_Builder.exe) · [MRAs](../Chase_HQ/mra/README.md) | Assets/chasehq/common/ |
 | [Diamond Run](../Diamond_Run/) | `diamrun.zip` | [Guide](../Diamond_Run/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Dooyong Arcade](../Dooyong_Arcade/) | 25 MAME 0.289 variants, see game guide | [Guide](../Dooyong_Arcade/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Dragon Gun](../Dragon_Gun/) | US/Japan authenticated DGR2 | [Guide](../Dragon_Gun/ROM_BUILDER_GUIDE.md) | Windows GUI; builder-only MRA (custom preprocessing required) |
@@ -143,7 +144,6 @@ All public packages omit game ROMs. Use the included builder where provided and 
 <!-- catalogue:rom:development -->
 | Core | Input archive | Control reference | ROM Builder |
 | --- | --- | --- | --- |
-| [Chase H.Q.](../Chase_HQ/) | `chasehq.zip` (World; planned) | [Development page](../Chase_HQ/README.md) | Not released |
 | [Gals Panic II](../Gals_Panic_II/) | Parent / regional MAME archives | [Guide](../Gals_Panic_II/) | Included; manual copy to Assets/gp2_bazset/common/ |
 
 High-score saving, link play, save states, filters and controller compatibility are **not assumed**. Check the individual game notes for confirmed features.

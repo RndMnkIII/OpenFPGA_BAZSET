@@ -44,6 +44,7 @@ A fresh install includes the menu picture when you copy the full `Platforms` fol
 | [Taito F2 Arcade Collection](../Taito_F2/) | `Platforms/_images/taitof2.bin` | [View](assets/marquees/taitof2.png) |
 | [Galaxian Hardware](../Galaxian_Hardware/) | `Platforms/_images/galaxianhw.bin` | [View](assets/marquees/galaxianhw.png) |
 | [Pac-Man](../Pac_Man/) | `Platforms/_images/pacman_bf.bin` | [View](assets/marquees/pacman_bf.png) |
+| [Chase H.Q.](../Chase_HQ/) | `Platforms/_images/chasehq.bin` | [View](assets/marquees/chasehq.png) |
 | [Space Gun](../Space_Gun/) | `Platforms/_images/spacegun.bin` | [View](assets/marquees/spacegun.png) |
 | [Qix](../Qix/) | `Platforms/_images/qix.bin` | [View](assets/marquees/qix.png) |
 | [Kyugo Arcade Collection](../Kyugo_Arcade_Collection/) | `Platforms/_images/kyugo.bin` | [View](assets/marquees/kyugo.png) |
@@ -136,6 +137,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 | [Bonk's Adventure](../Bonks_Adventure/) — 1.0.0 | `bonkadv.zip` | `Assets/bonkadv/common/bonkadv.rom` |
 | [Bonze Adventure](../Bonze_Adventure/) — 1.0.1 | `bonzeadv.zip` + `cchip.zip`<br>`jigkmgri.zip` + `bonzeadv.zip` + `cchip.zip` | `Assets/bonzeadv/common/Bonze Adventure (World).rom`<br>`Assets/bonzeadv/common/Jigoku Meguri (Japan).rom` |
 | [Chack'n Pop](../Chack_n_Pop/) — B01 | `chaknpop.zip` | `Assets/chaknpop/common/chaknpop.rom` |
+| [Chase H.Q.](../Chase_HQ/) — 1.0.0 | `chasehq.zip` | `Assets/chasehq/common/chasehq.rom` |
 | [Diamond Run](../Diamond_Run/) — 1.0.0 | `diamrun.zip` | `Assets/diamrun/common/diamrun.rom` |
 | [Dooyong Arcade](../Dooyong_Arcade/) — 1.0.0 | [25 selectable sets — matching archives](../Dooyong_Arcade/README.md) | `Assets/dooyong/bazset.Dooyong/roms/` — use the builder’s exact generated filenames |
 | [Dragon Gun](../Dragon_Gun/) - 1.0.0 | [US and Japan DGR2 builder](../Dragon_Gun/ROM_BUILDER_GUIDE.md) | Assets/dragngun/bazset.DragonGun/ - exact .rom files |

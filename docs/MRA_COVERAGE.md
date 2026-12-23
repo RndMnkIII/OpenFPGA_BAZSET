@@ -53,7 +53,7 @@ The existing BAZSET GUI ROM Builder remains available. These are offline Pocket 
 | Core | MRA recipes | Status |
 |---|---:|---|
 | [Capcom CPS III](../CPS3/mra/README.md) | 2 | Third Strike and Bizarre Adventure. Use the public manager or Windows builder for all six. |
-| [Chase H.Q.](../Chase_HQ/mra/README.md) | 0 | Development only |
+| [Chase H.Q.](../Chase_HQ/mra/README.md) | 1 | Passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
 | [Dragon Gun](../Dragon_Gun/mra/README.md) | 0 direct-launch; 1 builder-input | DGR2 requires preprocessing; exact US/Japan builder output parity verified |
 | [EXPRO-02 Arcade Collection](../Fantasia/mra/README.md) | 34 offline MRA recipes + EXP2 wrapper; 34/34 real-MAME parity | P037 candidate; native builder and real-MAME MRA+EXP2 parity 34/34; no ROMs distributed; hardware and Manager gates remain pending |
 | [Gals Panic II](../Gals_Panic_II/mra/README.md) | 0 | Experimental P029 package/ROM-builder contract reconciliation pending |
