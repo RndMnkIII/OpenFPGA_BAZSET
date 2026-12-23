@@ -1,6 +1,6 @@
 {
   "method": "Independent XML lane reconstruction matched native Windows builder output by SHA-256 and length.",
-  "builder_sha256": "eacb332c6d389e9046928f940dc9c35a9388b26423284060c14c3704aaf8326e",
+  "builder_sha256": "ea7d09b3100860353f3fd89987d020a108f2267331f2fae458fc06bd76762b6c",
   "games": {
     "jojoba": {
       "output": "Assets/cps3/common/JoJo's Bizarre Adventure (Europe 991015, NO CD).rom",

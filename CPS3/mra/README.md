@@ -1,4 +1,4 @@
-# CPS III P1240 offline conversion
+# CPS III offline conversion
 
 The two XML recipes cover Third Strike and JoJo's Bizarre Adventure. Use a compatible offline converter with your own MAME 0.289 archives. Save the files under the exact names listed in parity.json. The recipes describe Pocket images only.
 
