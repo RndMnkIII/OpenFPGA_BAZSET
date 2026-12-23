@@ -10,17 +10,17 @@
 
 **CAPCOM • 1996–1999 • ANALOGUE POCKET**
 
-![CORE](https://img.shields.io/badge/CORE-P1240%20in%20development-8b5cf6?style=for-the-badge) ![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-Experimental%20WIP-d97706?style=for-the-badge)
+![CORE](https://img.shields.io/badge/CORE-1.0.0-8b5cf6?style=for-the-badge) ![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-Released-22863a?style=for-the-badge)
 
-**P1240 · In development · 0.1240.0**
+**1.0.0 · P1285 · Released December 23, 2026**
 
-P1240 is in development. Setup timing failed by 6.307 ns. Second Impact runs slowly and can show missing or scrambled fighters. Red Earth can show black lines. Third Strike may briefly show corrupted character graphics at fight load. Full boot regression testing is incomplete. [Installation and limitations](#pocket-setup).
+All six CPS III games, tested on Pocket. 2nd Impact fighters now draw correctly. [Installation and limitations](#pocket-setup).
 
-[![Download](https://img.shields.io/badge/DOWNLOAD-P1240_Experimental-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/CPS3/CPS3_Pocket.zip)
+[![Download](https://img.shields.io/badge/DOWNLOAD-1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/CPS3/CPS3_Pocket.zip)
 
 [Game post on Patreon](https://www.patreon.com/bazset/posts/cps-3-system-177444858) • [Follow BAZSET](https://www.patreon.com/c/bazset) • [X / Twitter](https://x.com/bazset_) • [All BAZSET Cores](../)
 
-[Controls](#play-controls) &nbsp; · &nbsp; [Availability](#pocket-setup) &nbsp; · &nbsp; [Playing tips](#play-tips) &nbsp; · &nbsp; [Hardware](#arcade-board) &nbsp; · &nbsp; [Six games](#arcade-gallery)
+[Controls](#play-controls) &nbsp; · &nbsp; [Setup](#pocket-setup) &nbsp; · &nbsp; [Playing tips](#play-tips) &nbsp; · &nbsp; [Hardware](#arcade-board) &nbsp; · &nbsp; [Six games](#arcade-gallery)
 
 </div>
 
@@ -33,9 +33,9 @@ P1240 is in development. Setup timing failed by 6.307 ns. Second Impact runs slo
 
 [Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#cps3) · [Compatibility](../docs/COMPATIBILITY.md)
 
-**Experimental · P1240 in development · Horizontal**
+**Released · 1.0.0 (P1285) · Horizontal**
 
-Setup timing failed. Second Impact runs slowly with fighter glitches. Red Earth can show black lines. Third Strike may show brief graphical corruption. Boot checks incomplete.
+Owner-tested on Pocket with all six games. Setup timing is not fully closed (worst path -2.005 ns), so results could vary between Pockets. 2nd Impact shows each picture about one frame later than the arcade to keep the fighters intact. Dock is not supported.
 
 **What to watch for**
 
@@ -45,7 +45,7 @@ Watch the same opening exchange twice. Follow the fighters on the first pass and
 
 Capcom's final in-house arcade platform is renowned for expressive hand-drawn fighting-game animation. BAZSET's ongoing Pocket adaptation aims to preserve the original hardware's look and feel within the handheld FPGA's constraints.
 
-| Pocket guide | Fighting system · P1240 in development |
+| Pocket guide | Fighting system · 1.0.0 |
 | :--- | :--- |
 | Original display | Horizontal |
 | Multiplayer | Title-specific. Unverified |
@@ -61,7 +61,7 @@ View the original BAZSET post for gameplay footage and release information. Patr
 
 <a name="arcade-gallery"></a>
 
-## All six games in the P1240 preview
+## All six games
 
 <details>
 <summary>View the original arcade artwork</summary>
@@ -72,7 +72,7 @@ View the original BAZSET post for gameplay footage and release information. Patr
 
 </details>
 
-The public Pocket Manager and bundled Windows builder support all six games. Conversion has been verified for every listed set. Gameplay varies by title.
+The public Pocket Manager and bundled Windows builder support all six games. ROM conversion is verified for every set, and BAZSET has tested each game on Pocket.
 
 <table>
 <tr>
@@ -108,7 +108,7 @@ The public Pocket Manager and bundled Windows builder support all six games. Con
 
 ## 🏆 Playing tips
 
-For the original Street Fighter III games, learn the three strengths of punches and kicks. Pocket mappings are experimental.
+For the original Street Fighter III games, learn the three strengths of punches and kicks. The six attack buttons are all mapped on Pocket.
 
 [Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
@@ -140,8 +140,8 @@ For the original Street Fighter III games, learn the three strengths of punches 
 | Sound hardware | CPS III custom audio |
 | Core platform | Analogue Pocket |
 | Pocket port | BAZSET |
-| Core snapshot | P1240 in development |
-| Status | Experimental WIP |
+| Core version | 1.0.0 (P1285) |
+| Status | Released |
 
 <a name="play-controls"></a>
 
@@ -151,7 +151,12 @@ For the original Street Fighter III games, learn the three strengths of punches 
 
 <img src="../docs/assets/controls-cps3.svg" alt="Illustrated Capcom CPS III control guide" width="850">
 
-Controls and title-specific mappings remain subject to ongoing Pocket development and qualification; the original Street Fighter III arcade games use six attack buttons.
+| Pocket | Arcade |
+| --- | --- |
+| Y / X / R | Light, medium, heavy punch |
+| B / A / L | Light, medium, heavy kick |
+| Start | Start |
+| Select | Coin |
 
 <a name="pocket-setup"></a>
 
@@ -161,14 +166,15 @@ Controls and title-specific mappings remain subject to ongoing Pocket developmen
 
 ### Using BAZSET Pocket Manager
 
-1. Back up your card, including older CPS III images, settings, saves and recordings. Move old CPS III ROMs out of `Assets/cps3/common` before converting. Old and new files may have different layouts.
-2. Open the [public Pocket Manager](https://bazset.github.io/OpenFPGA_BAZSET/pocket-manager/). In Settings allow experimental downloads, go online and refresh the catalogue.
-3. In **In development**, choose **Capcom CPS III**. Check that the version is **0.1240.0**. Select the games you own, your MAME 0.289 ZIP folder and the SD card. Run the installation.
-4. On Pocket, open Capcom CPS III and select the matching ROM. The diagnostics file is optional.
+1. Open the [public Pocket Manager](https://bazset.github.io/OpenFPGA_BAZSET/pocket-manager/) and refresh the catalogue.
+2. Choose **Capcom CPS III** 1.0.0. Select the games you own, your MAME 0.289 ZIP folder and the SD card, then install.
+3. On Pocket, open Capcom CPS 3 and pick a game.
+
+> **Updating from the 0.1240.0 preview?** Build 2nd Impact again. Its ROM has new graphics data. The manager and the Windows builder both replace the preview file for you. The other five ROMs stay as they are.
 
 ### Installing manually
 
-[Download P1240](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/CPS3/CPS3_Pocket.zip). Extract the archive on a Windows PC and copy `Cores`, `Platforms` and `Assets` to the SD root. Run `PC Tools/BAZSET_CPS3_ROM_Builder.exe` on the PC. Select a game, choose **Find in folder**, point to your MAME ZIPs and set the destination to the SD root. Choose **VERIFY & BUILD ROM**. The builder writes to `Assets/cps3/common` and refuses to overwrite different files.
+[Download 1.0.0](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/CPS3/CPS3_Pocket.zip). Extract the archive on a Windows PC and copy `Cores`, `Platforms` and `Assets` to the SD root. Run `PC Tools/BAZSET_CPS3_ROM_Builder.exe` on the PC. Select a game, choose **Find in folder**, point to your MAME ZIPs and set the destination to the SD root. Choose **VERIFY & BUILD ROM**. The builder writes to `Assets/cps3/common` and refuses to overwrite different files.
 
 | Game | Accepted archive names |
 | --- | --- |
@@ -185,11 +191,18 @@ Use merged parent archives or supply both parent and clone when needed. Keep you
 
 ## Developer information and release notes
 
-P1240 is in development. Setup timing failed by 6.307 ns. Second Impact runs slowly and can show missing or scrambled fighters. Red Earth can show black lines. Third Strike may briefly show corrupted character graphics at fight load. Full boot regression testing is incomplete.
+**What changed since the preview**
 
-The original P1240 bitstream was tested on Pocket across the six games. Hold slack was +0.077 ns. Setup slack was -6.307 ns. Freezes or corruption remain possible. The package passed structural checks and matches the original bitstream. The complete source-bound boot audit lacks the behavioral evidence required for clearance. This experimental preview has an explicit exception. The repackaged download has not been retested on physical hardware.
+- 2nd Impact fighters are no longer scrambled. The game CPU could finish a frame late, which showed a new fighter layout before its tiles had arrived.
+- The recording slot and its menu are gone.
 
-[Source and build notes](P1240/README.md) · [Package and converter hashes](P1240_PACKAGE.json) · [ROM Builder guide](../docs/ROM_BUILDER_GUIDE.md)
+**Known limits**
+
+- Setup timing is not fully closed. The worst path misses by 2.005 ns, so results could vary between Pockets.
+- 2nd Impact shows each picture about one frame (17 ms) later than the arcade.
+- Dock is not supported.
+
+[Source and build notes](P1285/README.md) · [Package and converter hashes](P1285_PACKAGE.json) · [ROM Builder guide](../docs/ROM_BUILDER_GUIDE.md)
 
 
 ### Credits and license
@@ -200,7 +213,7 @@ Analogue Pocket adaptation and diagnostics: BAZSET.
 
 JTFRAME and Analogue's openFPGA developer framework are acknowledged separately as upstream framework components, not as the authors of the original CPS-3 core. Upstream notices and licenses are preserved for their respective components.
 
-The included source preview is covered by the project's [GNU GPL v3 license](LICENSE).
+The included source is covered by the project's [GNU GPL v3 license](LICENSE).
 
 ---
 

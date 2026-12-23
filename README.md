@@ -34,9 +34,9 @@ Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee f
 
 [Compatibility dashboard](docs/COMPATIBILITY.md) · [What's new](docs/WHATS_NEW.md) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
-**40 public releases · 4 development / experimental projects · 44 total**
+**41 public releases · 3 development / experimental projects · 44 total**
 
-**286 selectable ROM sets across released packages** (including regional variants; individual hardware qualification is listed on each game page).
+**364 selectable ROM sets across released packages** (including regional variants; individual hardware qualification is listed on each game page).
 
 [![Visit the arcade website](https://img.shields.io/badge/VISIT-BAZSET_ARCADE-f5bc2b?style=for-the-badge)](https://bazset.github.io/OpenFPGA_BAZSET/)
 
@@ -110,6 +110,19 @@ A monk battles supernatural creatures through a colourful underworld. Includes B
 <a href="Bonze_Adventure/">Game guide</a> · <a href="Bonze_Adventure/#pocket-setup">Setup</a> · <a href="Bonze_Adventure/#play-controls">Controls</a> · <a href="docs/assets/references/bonze_adventure/bonze-adventure-original-japanese-promotional-fl-cd144f62.webp">Artwork</a>
 </td>
 <td align="center" valign="top" width="50%">
+<a href="CPS3/"><img src="docs/assets/readme/cps3.jpg" alt="Capcom CPS III arcade marquee" width="480"></a><br>
+<h3><a href="CPS3/">Capcom CPS III</a></h3>
+<strong>Capcom · 1996–1999</strong><br>
+<em>Fighting system · Horizontal</em><br>
+<strong>6 selectable ROM sets</strong><br><br>
+All six CPS III games in one core, including Third Strike and a corrected 2nd Impact.<br><br>
+<img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/CPS3/CPS3_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-238636?style=flat-square" alt="Download Capcom CPS III"></a><br>
+<sub>Build: 1.0.0 (P1285) · Owner-tested on Pocket with all six games</sub><br><br>
+<a href="CPS3/">Game guide</a> · <a href="CPS3/#pocket-setup">Setup</a> · <a href="CPS3/#play-controls">Controls</a> · <a href="docs/assets/cps3-third-strike-flyer.webp">Artwork</a><br><a href="https://www.patreon.com/bazset/posts/cps-3-system-177444858">Gameplay / release post</a>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%">
 <a href="Chack_n_Pop/"><img src="docs/assets/readme/chaknpop.jpg" alt="Chack'n Pop arcade marquee" width="480"></a><br>
 <h3><a href="Chack_n_Pop/">Chack'n Pop</a></h3>
 <strong>Taito · 1983 (copyright)</strong><br>
@@ -120,8 +133,6 @@ Escape the maze, rescue the hearts and watch the hatching eggs.<br><br>
 <sub>Build: B01 · Multiplayer not independently verified on Pocket</sub><br><br>
 <a href="Chack_n_Pop/">Game guide</a> · <a href="Chack_n_Pop/#pocket-setup">Setup</a> · <a href="Chack_n_Pop/#play-controls">Controls</a> · <a href="docs/assets/references/chack_n_pop/chack-n-pop-arcade-artwork-a327ffe4.webp">Artwork</a><br><a href="https://www.patreon.com/bazset/posts/chackn-pop-taito-177447582">Gameplay / release post</a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
 <a href="Diamond_Run/"><img src="docs/assets/references/diamond_run/diamond-run-original-arcade-marquee-374f9de4.webp" alt="Diamond Run arcade marquee" width="480"></a><br>
 <h3><a href="Diamond_Run/">Diamond Run</a></h3>
@@ -133,6 +144,8 @@ Dig underground, collect gems and outsmart falling rocks. BAZSET’s MiSTer core
 <sub>Build: 1.0.0 (P001) · Owner-tested; timing passed; Dock and alternate-player operation not independently verified</sub><br><br>
 <a href="Diamond_Run/">Game guide</a> · <a href="Diamond_Run/#pocket-setup">Setup</a> · <a href="Diamond_Run/#play-controls">Controls</a> · <a href="docs/assets/references/diamond_run/diamond-run-original-arcade-marquee-374f9de4.webp">Artwork</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="Dooyong_Arcade/"><img src="docs/assets/arcade/dooyong-bazset.webp" alt="Dooyong Arcade original fighter jet marquee" width="480"></a><br>
 <h3><a href="Dooyong_Arcade/">Dooyong Arcade</a></h3>
@@ -144,8 +157,6 @@ Dig underground, collect gems and outsmart falling rocks. BAZSET’s MiSTer core
 <sub>Build: 1.0.1 (P004) · Owner-tested; formal timing failed (-10.791 ns); Dock/multiplayer not independently verified</sub><br><br>
 <a href="Dooyong_Arcade/">Game guide</a> · <a href="Dooyong_Arcade/#pocket-setup">Setup</a> · <a href="Dooyong_Arcade/#play-controls">Controls</a> · <a href="docs/assets/arcade/dooyong-bazset.webp">Artwork</a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
 <a href="Dragon_Gun/"><img src="docs/assets/readme/dragngun.jpg" alt="Dragon Gun arcade marquee" width="480"></a><br>
 <h3><a href="Dragon_Gun/">Dragon Gun</a></h3>
@@ -157,6 +168,8 @@ Enter a magical world in Data East’s fantasy gun game. Owner-tested Pocket rel
 <sub>1.0.0 | Owner-tested | Timing closed</sub><br><br>
 <a href="Dragon_Gun/Dragon_Gun_Pocket.zip">Download ZIP</a> | <a href="Dragon_Gun/">Game guide</a> · <a href="Dragon_Gun/#pocket-setup">Availability</a> · <a href="Dragon_Gun/#play-controls">Control notes</a> · <a href="docs/assets/references/dragon_gun/dragon-gun-original-north-american-promotional-f-d6d88b78.webp">Artwork</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="Dyger/"><img src="docs/assets/readme/dyger.jpg" alt="Dyger arcade marquee" width="480"></a><br>
 <h3><a href="Dyger/">Dyger</a></h3>
@@ -168,8 +181,6 @@ Vertical scrolling shooter, tested on Pocket with the correct ROT270 orientation
 <sub>Build: 1.0.0 · Owner-tested; substituted PROMs</sub><br><br>
 <a href="Dyger/">Game guide</a> · <a href="Dyger/#pocket-setup">Setup</a> · <a href="Dyger/#hardware-and-controls">Controls</a> · <a href="docs/assets/readme/dyger.jpg">Artwork</a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
 <a href="Fantasia/"><img src="docs/assets/references/expro02/expro02-title.webp" alt="EXPRO-02 Arcade Collection title screen" width="480"></a><br>
 <h3><a href="Fantasia/">EXPRO-02 Arcade Collection</a></h3>
@@ -181,6 +192,8 @@ Gals Panic, Fantasia, Fantasy '95, Miss World, Super Model, Zip &amp; Zap and mo
 <sub>Known issue: Fantasia CONTINUE text is upside down</sub><br><br>
 <a href="Fantasia/">Game guide</a> · <a href="Fantasia/#installation">Install</a> · <a href="Fantasia/mra/README.md">MRA / EXP2 notes</a> · <a href="Fantasia/source/">Source</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="Galaxian_Hardware/"><img src="docs/assets/readme/galaxian-hardware-marquee.webp" alt="Galaxian Hardware marquee" width="480"></a><br>
 <h3><a href="Galaxian_Hardware/">Galaxian Hardware</a></h3>
@@ -192,8 +205,6 @@ Gals Panic, Fantasia, Fantasy '95, Miss World, Super Model, Zip &amp; Zap and mo
 <sub>Build: 1.0.1 (P117, branding only) · Owner-tested; 23/23 exact-ROM simulated startup; Dock not separately verified</sub><br><br>
 <a href="Galaxian_Hardware/">Game guide</a> · <a href="Galaxian_Hardware/#pocket-setup">Setup</a> · <a href="Galaxian_Hardware/#play-controls">Controls</a> · <a href="docs/assets/readme/galaxian-hardware-marquee.webp">Artwork</a><br><a href="Galaxian_Hardware/#games">All 23 game sets</a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
 <a href="Gorf/"><img src="docs/assets/readme/gorf.jpg" alt="Gorf arcade marquee" width="480"></a><br>
 <h3><a href="Gorf/">Gorf</a></h3>
@@ -205,6 +216,8 @@ Defend Earth across five space battles. Owner-tested on Pocket with synthesized 
 <sub>Build: 1.1.0 (B02) · Owner-tested with speech; multiplayer not independently verified</sub><br><br>
 <a href="Gorf/">Game guide</a> · <a href="Gorf/#pocket-setup">Setup</a> · <a href="Gorf/#play-controls">Controls</a> · <a href="docs/assets/references/gorf/gorf-original-north-american-promotional-flyer-de6196c9.webp">Artwork</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="Great_1000_Miles_Rally_2/"><img src="docs/assets/readme/gtmr2.jpg" alt="Great 1000 Miles Rally 2 arcade marquee" width="480"></a><br>
 <h3><a href="Great_1000_Miles_Rally_2/">Great 1000 Miles Rally 2</a></h3>
@@ -216,8 +229,6 @@ Race classic sports cars along winding, timed courses in Kaneko's 1995 overhead 
 <sub>Build: 1.0.1 (B01/P001) · Owner-tested; Dock/multiplayer not independently verified</sub><br><br>
 <a href="Great_1000_Miles_Rally_2/">Game guide</a> · <a href="Great_1000_Miles_Rally_2/#pocket-setup">Setup</a> · <a href="Great_1000_Miles_Rally_2/#play-controls">Controls</a> · <a href="docs/assets/references/great_1000_miles_rally_2/great-1000-miles-rally-2-original-arcade-flyer-8feaf691.webp">Artwork</a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
 <a href="Irem_M62/"><img src="docs/assets/arcade/iremm62-kungfu.png" alt="Irem M62 — Kung-Fu Master fighting scene" width="480"></a><br>
 <h3><a href="Irem_M62/">Irem M62</a></h3>
@@ -229,6 +240,8 @@ Eleven arcade classics plus four curated regional variants, including Kung-Fu Ma
 <sub>Build: 1.0.2 (P014) · Owner-tested; multiplayer and Dock not independently verified</sub><br><br>
 <a href="Irem_M62/">Game guide</a> · <a href="Irem_M62/#pocket-setup">Setup</a> · <a href="Irem_M62/#play-controls">Controls</a> · <a href="docs/assets/arcade/iremm62-kungfu.png">Artwork</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="Krull/"><img src="docs/assets/readme/krull.jpg" alt="Krull original arcade marquee" width="480"></a><br>
 <h3><a href="Krull/">Krull</a></h3>
@@ -240,8 +253,6 @@ Enter Gottlieb's fantasy arcade adventure with four-direction combat. Hardware t
 <sub>Build: 1.0.0 (P020) · Owner-tested; Dock and multiplayer not independently verified</sub><br><br>
 <a href="Krull/">Game guide</a> · <a href="Krull/#pocket-setup">Setup</a> · <a href="Krull/#play-controls">Controls</a> · <a href="https://flyers.arcade-museum.com/videogames/show/4452">Artwork</a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
 <a href="Kyugo_Arcade_Collection/"><img src="docs/assets/arcade/kyugo/marquee-color.png" alt="Kyugo Arcade Collection marquee" width="480"></a><br>
 <h3><a href="Kyugo_Arcade_Collection/">Kyugo Arcade Collection</a></h3>
@@ -253,6 +264,8 @@ Six original arcade titles in one owner-tested Pocket Arcade Multi core, featuri
 <sub>1.0.1 (P001; artwork fix) · Owner-tested</sub><br><br>
 <a href="Kyugo_Arcade_Collection/">Game guide</a> · <a href="Kyugo_Arcade_Collection/#pocket-setup">Setup</a> · <a href="Kyugo_Arcade_Collection/#play-controls">Controls</a> · <a href="Kyugo_Arcade_Collection/mra/README.md">MRAs</a> · <a href="docs/assets/arcade/kyugo/marquee-color.png">Artwork</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="Locked_n_Loaded/"><img src="docs/assets/readme/lockednloaded.png" alt="Locked 'n Loaded approved cropped marquee" width="480"></a><br>
 <h3><a href="Locked_n_Loaded/">Locked 'n Loaded</a></h3>
@@ -264,8 +277,6 @@ Two-player arcade shooting challenges on Dragon Gun-related hardware. Owner acce
 <sub>1.0.0 · L002 · Internal timing closed</sub><br><br>
 <a href="Locked_n_Loaded/Locked_n_Loaded_Pocket.zip">Download ZIP</a> | <a href="Locked_n_Loaded/BAZSET_Locked_n_Loaded_ROM_Builder.exe">ROM Builder</a> | <a href="Locked_n_Loaded/">Game guide</a> • <a href="Locked_n_Loaded/#pocket-setup">Installation</a> • <a href="Locked_n_Loaded/#play-controls">Control notes</a> • <a href="Locked_n_Loaded/#arcade-gallery">Artwork references</a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
 <a href="Meikyu_Jima/"><img src="docs/assets/arcade/meikyu_jima/marquee-color.webp" alt="Meikyū Jima adapted Japanese-title marquee" width="480"></a><br>
 <h3><a href="Meikyu_Jima/">Meikyū Jima</a></h3>
@@ -277,6 +288,8 @@ Arrange icy blocks, dodge enemies and collect special bags. The original Japanes
 <sub>Build: 1.0.0 (B01/P004) · Owner-tested P004; timing passed; Dock/alternate-player operation not independently verified</sub><br><br>
 <a href="Meikyu_Jima/">Game guide</a> · <a href="Meikyu_Jima/#pocket-setup">Setup</a> · <a href="Meikyu_Jima/#play-controls">Controls</a> · <a href="Meikyu_Jima/#arcade-gallery">Artwork</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="Mr_Do/"><img src="docs/assets/arcade/mrdo-flyer.webp" alt="Mr. Do! — original striped Mr. Do! title" width="480"></a><br>
 <h3><a href="Mr_Do/">Mr. Do!</a></h3>
@@ -288,8 +301,6 @@ Dig tunnels, collect cherries, dodge monsters and use the power ball. Owner-test
 <sub>Build: 1.0.0 (P014) · Owner-tested; formal timing closure outstanding; Dock/multiplayer not independently verified</sub><br><br>
 <a href="Mr_Do/">Game guide</a> · <a href="Mr_Do/#pocket-setup">Setup</a> · <a href="Mr_Do/#play-controls">Controls</a> · <a href="docs/assets/arcade/mrdo-flyer.webp">Artwork</a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
 <a href="Mug_Smashers/"><img src="docs/assets/readme/mugsmash.jpg" alt="Mug Smashers arcade marquee" width="480"></a><br>
 <h3><a href="Mug_Smashers/">Mug Smashers</a></h3>
@@ -301,6 +312,8 @@ A colourful Italian street brawler with weapon pickups. Owner-tested Pocket rele
 <sub>Build: 1.0.0 (P012) · Owner-tested; multiplayer not independently verified</sub><br><br>
 <a href="Mug_Smashers/">Game guide</a> · <a href="Mug_Smashers/#pocket-setup">Setup</a> · <a href="Mug_Smashers/#play-controls">Controls</a> · <a href="docs/assets/mug-smashers-title.webp">Artwork</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="Mysterious_Stones/"><img src="docs/assets/readme/mystston.jpg" alt="Mysterious Stones arcade marquee" width="480"></a><br>
 <h3><a href="Mysterious_Stones/">Mysterious Stones</a></h3>
@@ -312,8 +325,6 @@ Explore ancient temples in the original arcade adventure. Owner-tested P001 with
 <sub>Build: 1.0.0 (P001) · Owner-tested; multiplayer and Dock not independently verified</sub><br><br>
 <a href="Mysterious_Stones/">Game guide</a> · <a href="Mysterious_Stones/#pocket-setup">Setup</a> · <a href="Mysterious_Stones/#play-controls">Controls</a> · <a href="docs/assets/marquees/mystston.png">Artwork</a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
 <a href="Nintendo_8080/"><img src="docs/assets/arcade/nintendo8080-sheriff.png" alt="Nintendo 8080 Arcade Collection — Sheriff western artwork" width="480"></a><br>
 <h3><a href="Nintendo_8080/">Nintendo 8080 Arcade Collection</a></h3>
@@ -325,6 +336,8 @@ Five early Nintendo arcade classics plus Bandido in one selectable core. Owner-t
 <sub>Build: 1.0.1 (P008) · Owner-tested; Dock and multiplayer not independently verified</sub><br><br>
 <a href="Nintendo_8080/">Game guide</a> · <a href="Nintendo_8080/#pocket-setup">Setup</a> · <a href="Nintendo_8080/#play-controls">Controls</a> · <a href="docs/assets/arcade/nintendo8080-sheriff.png">Artwork</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="Pack_n_Bang_Bang/"><img src="docs/assets/readme/packbang.jpg" alt="Pack 'n Bang Bang arcade marquee" width="480"></a><br>
 <h3><a href="Pack_n_Bang_Bang/">Pack 'n Bang Bang</a></h3>
@@ -336,8 +349,6 @@ A rare vertical arcade bomb-throwing adventure.<br><br>
 <sub>Build: B02 (1.0.1) · Original arcade supports 2; Pocket not verified</sub><br><br>
 <a href="Pack_n_Bang_Bang/">Game guide</a> · <a href="Pack_n_Bang_Bang/#pocket-setup">Setup</a> · <a href="Pack_n_Bang_Bang/#play-controls">Controls</a> · <a href="docs/assets/references/pack_n_bang_bang/original-pack-n-bang-bang-arcade-flyer-9f426238.webp">Artwork</a><br><a href="https://www.patreon.com/bazset/posts/packn-bang-bang-177688956">Gameplay / release post</a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
 <a href="Qix/"><img src="docs/assets/arcade/qix/marquee-color.jpg" alt="Qix marquee" width="480"></a><br>
 <h3><a href="Qix/">Qix</a></h3>
@@ -349,6 +360,8 @@ The original Taito territory puzzle, owner-tested on Analogue Pocket. Draw bound
 <sub>1.0.0 (P015) · Owner-tested</sub><br><br>
 <a href="Qix/">Game guide</a> · <a href="Qix/#pocket-setup">Setup</a> · <a href="Qix/#play-controls">Controls</a> · <a href="Qix/mra/README.md">MRAs</a> · <a href="docs/assets/arcade/qix/marquee-color.jpg">Artwork</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="Sega_System_1_2/"><img src="docs/assets/readme/segasys12.jpg" alt="Sega System 1 / System 2 arcade marquee" width="480"></a><br>
 <h3><a href="Sega_System_1_2/">Sega System 1 / System 2</a></h3>
@@ -360,8 +373,6 @@ Wonder Boy, Monster Land, Flicky, Choplifter and more in a shared Arcade Multi c
 <sub>Build: 1.0.1 (P001) · Owner smoke test passed; full catalogue and multiplayer unverified</sub><br><br>
 <a href="Sega_System_1_2/">Game guide</a> · <a href="Sega_System_1_2/#pocket-setup">Setup</a> · <a href="Sega_System_1_2/#play-controls">Controls</a> · <a href="docs/assets/sega-system12/wbml-flyer.jpg">Artwork</a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
 <a href="Sega_System_E/"><img src="docs/assets/arcade/segasysteme-opa.png" alt="Sega System E Arcade Multi — Opa-Opa over the hills" width="480"></a><br>
 <h3><a href="Sega_System_E/">Sega System E Arcade Multi</a></h3>
@@ -373,6 +384,8 @@ Includes Fantasy Zone II, Hang-On Jr., Opa Opa, Tetris, Transformer and its Japa
 <sub>Build: 1.0.1 (P003) · Owner-tested; multiplayer and Dock not independently verified</sub><br><br>
 <a href="Sega_System_E/">Game guide</a> · <a href="Sega_System_E/#pocket-setup">Setup</a> · <a href="Sega_System_E/#play-controls">Controls</a> · <a href="docs/assets/arcade/segasysteme-opa.png">Artwork</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="Seicross/"><img src="docs/assets/marquees/seicross-color.webp" alt="Seicross arcade artwork" width="480"></a><br>
 <h3><a href="Seicross/">Seicross Arcade Multi</a></h3>
@@ -384,8 +397,6 @@ Three arcade game families: Seicross (including alternate title Sector Zone), Fr
 <sub>Build: 1.0.2 (P001) · Five selectable sets including Sector Zone and Radical Radial (Japan); owner-tested; multiplayer and Dock not independently verified</sub><br><br>
 <a href="Seicross/">Game guide</a> · <a href="Seicross/#pocket-setup">Setup</a> · <a href="Seicross/#play-controls">Controls</a> · <a href="docs/assets/marquees/seicross-color.webp">Artwork</a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
 <a href="Seta_68K/"><img src="docs/assets/readme/seta-68k-collection-marquee.jpg" alt="Seta 68K collection marquee adapted from original Dragon Unit/Castle of Dragon artwork" width="480"></a><br>
 <h3><a href="Seta_68K/">Seta 68K Arcade Collection</a></h3>
@@ -397,6 +408,8 @@ Three arcade game families: Seicross (including alternate title Sector Zone), Fr
 <sub>1.0.1 (P069R; artwork fix) · Owner-tested Pocket; Dock not separately verified</sub><br><br>
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seta_68K/Seta_68K_Arcade_Collection_Pocket.zip">Download ZIP</a> ? <a href="Seta_68K/">Game guide</a> · <a href="Seta_68K/#pocket-setup">Installation</a> · <a href="Seta_68K/#play-controls">Control notes</a> · <a href="https://images.launchbox-app.com/4ba42157-60d0-475d-97c0-94667f77a940.jpg">Artwork</a><br><a href="Seta_68K/#supported-games">Game list</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="Solomons_Key/"><img src="docs/assets/readme/solomon.jpg" alt="Solomon's Key arcade marquee" width="480"></a><br>
 <h3><a href="Solomons_Key/">Solomon's Key</a></h3>
@@ -408,8 +421,6 @@ Create and destroy blocks, collect the key, and reach the exit. Owner-tested P00
 <sub>Build: 1.0.0 (P002) · Owner-tested; timing unqualified; multiplayer not independently verified</sub><br><br>
 <a href="Solomons_Key/">Game guide</a> · <a href="Solomons_Key/#pocket-setup">Setup</a> · <a href="Solomons_Key/#play-controls">Controls</a> · <a href="docs/assets/references/solomons_key/solomon-s-key-original-arcade-flyer-6808b2fc.webp">Artwork</a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
 <a href="Sunsoft_Arcade_Collection/"><img src="docs/assets/arcade/sunsoft-markham.png" alt="Sunsoft Arcade Collection — Markham aircraft" width="480"></a><br>
 <h3><a href="Sunsoft_Arcade_Collection/">Sunsoft Arcade Collection</a></h3>
@@ -421,6 +432,8 @@ Seven Sun Electronics arcade titles: Ikki, Markham, Strength &amp; Skill, BanBam
 <sub>Build: 1.0.1 (P004) · Owner-tested; seven titles; Pettan Pyuu HLE provisional; Dock/multiplayer not independently verified</sub><br><br>
 <a href="Sunsoft_Arcade_Collection/">Game guide</a> · <a href="Sunsoft_Arcade_Collection/#pocket-setup">Setup</a> · <a href="Sunsoft_Arcade_Collection/#play-controls">Controls</a> · <a href="docs/assets/arcade/sunsoft-markham.png">Artwork</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="Taito_F2/"><img src="docs/assets/arcade/taito-f2/marquee-20261212.webp" alt="Taito F2 Arcade Collection marquee" width="480"></a><br>
 <h3><a href="Taito_F2/">Taito F2 Arcade Collection</a></h3>
@@ -432,8 +445,6 @@ Seven Sun Electronics arcade titles: Ikki, Markham, Strength &amp; Skill, BanBam
 <sub>Build: 1.0.1 (P101) · Owner-tested P101; timing and fitted sprite audit passed; Dock/multiplayer not separately verified</sub><br><br>
 <a href="Taito_F2/">Game guide</a> · <a href="Taito_F2/#pocket-setup">Setup</a> · <a href="Taito_F2/#play-controls">Controls</a> · <a href="docs/assets/arcade/taito-f2/marquee-20261212.webp">Artwork</a><br><a href="Taito_F2/#game-and-mame-rom-catalogue">All games &amp; ROM names</a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
 <a href="Taito_L_System/"><img src="docs/assets/arcade/taitol-bazset.webp" alt="Taito L System — Raimais racing craft and mechanical insect" width="480"></a><br>
 <h3><a href="Taito_L_System/">Taito L System</a></h3>
@@ -445,6 +456,8 @@ Seven Sun Electronics arcade titles: Ikki, Markham, Strength &amp; Skill, BanBam
 <sub>Build: 1.0.0 (P005) · Owner-tested; formal timing closure outstanding; Dock/multiplayer not independently verified</sub><br><br>
 <a href="Taito_L_System/">Game guide</a> · <a href="Taito_L_System/#pocket-setup">Setup</a> · <a href="Taito_L_System/#play-controls">Controls</a> · <a href="docs/assets/arcade/taitol-bazset.webp">Artwork</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="The_Berlin_Wall/"><img src="docs/assets/readme/berlwall.jpg" alt="The Berlin Wall arcade marquee" width="480"></a><br>
 <h3><a href="The_Berlin_Wall/">The Berlin Wall</a></h3>
@@ -456,8 +469,6 @@ Trap monsters, break blocks and collect fruit in Kaneko’s platform puzzle. Own
 <sub>Build: 1.0.0 (B01/P013) · Owner-tested; multiplayer not independently verified</sub><br><br>
 <a href="The_Berlin_Wall/">Game guide</a> · <a href="The_Berlin_Wall/#pocket-setup">Setup</a> · <a href="The_Berlin_Wall/#play-controls">Controls</a> · <a href="docs/assets/references/the_berlin_wall/the-berlin-wall-original-promotional-flyer-a1019062.webp">Artwork</a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
 <a href="Toki/"><img src="docs/assets/readme/toki.jpg" alt="Toki arcade marquee" width="480"></a><br>
 <h3><a href="Toki/">Toki</a></h3>
@@ -469,6 +480,8 @@ Toki (World) and JuJu Densetsu (Japan), with owner-play-tested arcade accuracy, 
 <sub>Build: P024 (0.24.4) · Owner-tested baseline; multiplayer not qualified</sub><br><br>
 <a href="Toki/">Game guide</a> · <a href="Toki/#pocket-setup">Setup</a> · <a href="Toki/#play-controls">Controls</a> · <a href="docs/assets/toki-japanese-flyer.webp">Artwork</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="Turtle_Ship/"><img src="docs/assets/readme/turtship.jpg" alt="Turtle Ship arcade marquee" width="480"></a><br>
 <h3><a href="Turtle_Ship/">Turtle Ship</a></h3>
@@ -480,8 +493,6 @@ A mythical warship takes to the skies in Philko's horizontal shooter. Five selec
 <sub>Build: B01 · Multiplayer not independently verified on Pocket</sub><br><br>
 <a href="Turtle_Ship/">Game guide</a> · <a href="Turtle_Ship/#pocket-setup">Setup</a> · <a href="Turtle_Ship/#play-controls">Controls</a> · <a href="docs/assets/references/turtle_ship/arcade-gameplay-reference-f64c9919.webp">Artwork</a><br><a href="https://www.patreon.com/bazset/posts/turtle-ship-1988-177458428">Gameplay / release post</a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
 <a href="Mr_Do_Castle_Family/"><img src="docs/assets/readme/docastlefamily.jpg" alt="Universal Do! Castle Family arcade marquee" width="480"></a><br>
 <h3><a href="Mr_Do_Castle_Family/">Universal Do! Castle Family</a></h3>
@@ -493,6 +504,8 @@ Nine selectable arcade sets in one Arcade Multi core. Owner-tested B01/P005; swi
 <sub>Build: 1.0.0 (B01/P005) · Owner-tested; multiplayer and Dock not independently verified</sub><br><br>
 <a href="Mr_Do_Castle_Family/">Game guide</a> · <a href="Mr_Do_Castle_Family/#pocket-setup">Setup</a> · <a href="Mr_Do_Castle_Family/#play-controls">Controls</a> · <a href="docs/assets/marquees/docastlefamily.png">Artwork</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="UPL_Arcade_Collection/"><img src="docs/assets/arcade/upl-arcade-collection-final.webp" alt="UPL Arcade Collection marquee" width="480"></a><br>
 <h3><a href="UPL_Arcade_Collection/">UPL Arcade Collection</a></h3>
@@ -504,8 +517,6 @@ Five UPL arcade classics, from Ninja-Kid II to Atomic Robo-Kid and Omega Fighter
 <sub>Build: 1.0.0 (P010) · Owner-tested; 16-set ROM loading and simulation passed; timing passed; Dock not separately verified</sub><br><br>
 <a href="UPL_Arcade_Collection/">Game guide</a> · <a href="UPL_Arcade_Collection/#pocket-setup">Setup</a> · <a href="UPL_Arcade_Collection/#play-controls">Controls</a> · <a href="docs/assets/arcade/upl-arcade-collection-final.webp">Artwork</a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
 <a href="Wizard_of_Wor/"><img src="docs/assets/readme/wizardofwor.webp" alt="Wizard of Wor original marquee" width="480"></a><br>
 <h3><a href="Wizard_of_Wor/">Wizard of Wor</a></h3>
@@ -517,6 +528,8 @@ Battle the dungeon creatures in Midway's maze shooter. Standalone owner-tested A
 <sub>Build: 1.0.0 (P017) · Owner-tested; timing passed; Dock and multiplayer not independently verified</sub><br><br>
 <a href="Wizard_of_Wor/">Game guide</a> · <a href="Wizard_of_Wor/#pocket-setup">Setup</a> · <a href="Wizard_of_Wor/#play-controls">Controls</a> · <a href="docs/assets/readme/wizardofwor.webp">Artwork</a><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Wizard_of_Wor/BAZSET_Wizard_of_Wor_ROM_Builder.exe">ROM Builder</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%"><a href="Zero_Team_USA/"><img src="docs/assets/readme/zeroteamusa.webp" alt="Zero Team USA title artwork" width="480"></a><br>
 <h3><a href="Zero_Team_USA/">Zero Team USA</a></h3>
 <strong>Seibu Kaihatsu · 1993</strong><br><em>Beat 'em up · Horizontal</em><br><strong>1 selectable ROM set</strong><br><br>
@@ -524,6 +537,7 @@ A team-based arcade brawler.<br><br>
 <img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Zero_Team_USA/ZeroTeamUSA_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-0.1.0-238636?style=flat-square" alt="Download Zero Team USA"></a><br>
 <sub>Build: 0.1.0 (P011ZA) · Owner-tested on Pocket</sub><br><br>
 <a href="Zero_Team_USA/">Game guide</a> · <a href="Zero_Team_USA/#pocket-setup">Setup</a> · <a href="Zero_Team_USA/#play-controls">Controls</a> · <a href="docs/assets/readme/zeroteamusa.webp">Artwork</a></td>
+<td width="50%"></td>
 </tr>
 </table>
 
@@ -533,17 +547,6 @@ Follow the projects in development. Historical previews may have known issues; s
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%">
-<a href="CPS3/"><img src="docs/assets/readme/cps3.jpg" alt="Capcom CPS III arcade marquee" width="480"></a><br>
-<h3><a href="CPS3/">Capcom CPS III</a></h3>
-<strong>Capcom · 1996–1999</strong><br>
-<em>Fighting system · Horizontal</em><br>
-<strong>6 ROM sets in development</strong><br><br>
-All six CPS III games, including Third Strike. P1240 is in development and has timing and graphics issues.<br><br>
-<img src="https://img.shields.io/badge/STATUS-EXPERIMENTAL-b7791f?style=flat-square" alt="Experimental"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/CPS3/CPS3_Pocket.zip"><img src="https://img.shields.io/badge/PREVIEW-0.1240.0-b7791f?style=flat-square" alt="Download experimental preview 0.1240.0"></a><br>
-<sub>P1240 · In development. Setup timing failed. See the game guide for known issues.</sub><br><br>
-<a href="CPS3/">Game guide</a> · <a href="CPS3/#pocket-setup">Availability</a> · <a href="CPS3/#play-controls">Control notes</a> · <a href="docs/assets/cps3-third-strike-flyer.webp">Artwork</a><br><a href="https://www.patreon.com/bazset/posts/cps-3-system-177444858">Gameplay / release post</a>
-</td>
 <td align="center" valign="top" width="50%">
 <a href="Chase_HQ/"><img src="docs/assets/references/chase_hq/chase-h-q-original-arcade-marquee-48ba07dd.webp" alt="Chase H.Q. arcade marquee" width="480"></a><br>
 <h3><a href="Chase_HQ/">Chase H.Q.</a></h3>
@@ -555,8 +558,6 @@ Take the wheel of an undercover police car, race against the clock and stop flee
 <sub>No release · Boot and hardware not qualified</sub><br><br>
 <a href="Chase_HQ/">Game guide</a> · <a href="Chase_HQ/#pocket-setup">Availability</a> · <a href="Chase_HQ/#play-controls">Control notes</a> · <a href="docs/assets/references/chase_hq/original-north-american-flyer-026e05ac.webp">Artwork</a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
 <a href="Gals_Panic_II/"><img src="docs/assets/readme/galpani2.jpg" alt="Gals Panic II arcade marquee" width="480"></a><br>
 <h3><a href="Gals_Panic_II/">Gals Panic II</a></h3>
@@ -568,6 +569,8 @@ In development; P029 experimental preview available. Completion percentage can b
 <sub>P029 (0.29.0-experimental) · Not fully qualified</sub><br><br>
 <a href="Gals_Panic_II/">Game guide</a> · <a href="Gals_Panic_II/#pocket-setup">Availability</a> · <a href="Gals_Panic_II/#play-controls">Control notes</a> · <a href="docs/assets/gals-panic-ii-flyer.webp">Artwork</a><br><a href="Gals_Panic_II/#preview-issues">Known issues</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="Space_Gun/"><img src="docs/assets/readme/spacegun.jpg" alt="Space Gun arcade marquee" width="480"></a><br>
 <h3><a href="Space_Gun/">Space Gun</a></h3>
@@ -579,6 +582,7 @@ Rescue hostages in an alien-infested spaceship. In development; no public instal
 <sub>No release · Not verified on Pocket</sub><br><br>
 <a href="Space_Gun/">Game guide</a> · <a href="Space_Gun/#pocket-setup">Availability</a> · <a href="Space_Gun/#play-controls">Control notes</a> · <a href="docs/assets/references/space_gun/space-gun-original-north-american-flyer-fecc27e0.webp">Artwork</a>
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 

@@ -293,17 +293,15 @@
     "core_directory": "CPS3",
     "published_package": "CPS3/CPS3_Pocket.zip",
     "platform_image": "Platforms/_images/cps3.bin",
-    "artwork_bin_sha256": "6868c4d2e84cc3e6b6eca7b43ee2b3ef5ce157d3dc79ea3c0e1c7a2c633bdb06",
-    "previous_zip_sha256": "3c5936978c41d55a3948628bfe1199686fe4e386e28767b6bdd5247b57f89d20",
-    "new_zip_sha256": "3cc9bfe79d5cf4c1713e899044c63ffbb4266fc8882199c1ce3372aa425d4362",
-    "new_zip_bytes": 11896072,
+    "artwork_bin_sha256": "07bd59105ac87646ca68e1613738884b3c8a4a80d6905bcdc6d302af69fa365e",
+    "previous_zip_sha256": "2cb2e540ad0488c62ffa5ff88b303f59d8152f4cd5529977e97698f7b4e78ebf",
+    "new_zip_sha256": "8ed8f5346cf05665db99e1d6cd75feeaf67afc444b2c47d822fffaabf53eca6f",
+    "new_zip_bytes": 12072863,
     "artwork_existed_before": true,
-    "non_art_entries_verified": 16,
     "bitstream_sha256": {
-      "Cores/bazset.CPS3/bitstream.rbf_r": "44af719e9a8ccd1658bd8d6d0d58d936383889e6926abd2e78bc71c4942f6881"
+      "Cores/bazset.CPS3/bitstream.rbf_r": "ca31067b412c1bee3200924e9dead57dd5073a90cd57af75978f5f5083bc2335"
     },
-    "packaging_source": "CPS3/artwork/cps3.bin",
-    "all_non_art_entries_byte_identical": true
+    "packaging_source": "CPS3/artwork/cps3.bin"
   },
   {
     "id": "solomon",

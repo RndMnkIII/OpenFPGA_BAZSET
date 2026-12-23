@@ -175,7 +175,7 @@ Regional sets may also need their parent ZIP (shown with `+`); merged sets may c
 
 **Gals Panic II experimental (P029):** Use the matching included ROM Builder with your own regional MAME archives. Build to a normal folder, leave direct installation unchecked, and copy the generated .rom to Assets/gp2_bazset/common/. See [known issues and installation](../Gals_Panic_II/).
 
-**[Capcom CPS III P1240](../CPS3/) is in development.** In the public Pocket Manager, enable experimental downloads in Settings and refresh the catalogue. Select Capcom CPS III under In development and supply your own MAME 0.289 ZIPs. For a manual install, use `PC Tools/BAZSET_CPS3_ROM_Builder.exe` inside the P1240 download. Back up older images and rebuild them in a clean folder. P1240 is in development. Setup timing failed by 6.307 ns. Second Impact runs slowly and can show missing or scrambled fighters. Red Earth can show black lines. Third Strike may briefly show corrupted character graphics at fight load. Full boot regression testing is incomplete.
+**[Capcom CPS III 1.0.0](../CPS3/)** covers all six games. Use the public Pocket Manager, or `PC Tools/BAZSET_CPS3_ROM_Builder.exe` inside the download, with your own MAME 0.289 ZIPs. If you built 2nd Impact for the 0.1240.0 preview, build it again. The builder replaces that older file for you and leaves any other different file alone.
 
 **Galaxian Hardware (released 1.0.1):** [23 selectable sets](../Galaxian_Hardware/#games). Run the supplied Windows GUI, select your own MAME ZIP directory and write output into `Assets/galaxianhw/common/`. See the [complete setup and list](../Galaxian_Hardware/).
 

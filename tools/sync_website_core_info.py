@@ -116,7 +116,7 @@ def sync(site, root, compat, manifests):
             count_label={"kyugo_arcade_collection":"6 planned games","qix":"1 planned game","seta_68k":"27 candidate profiles"}.get(ident,"No public package")
         meta=f'<div class="meta"><span>{ESC(count_label+" · "+d["orientation"])}</span><span>{ESC(d["build"])}</span></div>'
         s=re.sub(r'<div class="meta">.*?</div>',lambda _:meta,s,count=1,flags=re.S)
-        action_label="Download core" if released else "Download P1240" if ident=="cps3" else "Experimental preview" if pkg else "Project guide"
+        action_label="Download core" if released else "Experimental preview" if pkg else "Project guide"
         action_url=d["download"] or external_project or guide
         action_class="button primary" if released else "button secondary"
         s=re.sub(r'(<div class="card-actions">).*?(<details>)',lambda x:x[1]+link(action_url,action_label,action_class)+report_link(game_title,"card")+x[2],s,count=1,flags=re.S)
@@ -129,7 +129,6 @@ def sync(site, root, compat, manifests):
                 ("ROM catalogue",count_label),("Arcade publisher / year",g["studio"]),
                 ("Genre",g["genre"])]
         builder_text=("Windows GUI included in the core ZIP" if released else
-                      "Windows GUI and public Pocket Manager" if ident=="cps3" else
                       "Preview builder included" if pkg else "No public ROM Builder")
         if ident=="gorf" and released:
             builder_text="Windows GUI included; Python fallback"

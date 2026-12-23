@@ -193,8 +193,8 @@
   },
   "cps3": {
     "title": "Capcom CPS III",
-    "studio": "Capcom Â· Experimental",
-    "description": "Historical P066 preview. ROM conversion verified; gameplay, speed and graphics have known limitations. Third Strike is not supported.",
+    "studio": "Capcom • 1996-1999",
+    "description": "All six Capcom CPS III arcade fighters in one owner-tested core.",
     "marquee": "marquees/cps3.jpg"
   },
   "gals_panic_ii": {
