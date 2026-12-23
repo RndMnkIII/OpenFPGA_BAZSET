@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Pac-Gal (Set 1)</name>
+  <setname>pacgal</setname>
+  <rom index="0" md5="none" zip="pacgal.zip|mspacman.zip">
+    <part crc="d16b31b7" name="boot1" />
+    <part crc="0d32de5e" name="boot2" />
+    <part crc="513f4d5c" name="pacman.7fh" />
+    <part crc="70694c8e" name="pacman.7hj" />
+    <part repeat="0x4000">00</part>
+    <part crc="8c3e6de6" name="boot5" />
+    <part crc="368cb165" name="boot6" />
+    <part repeat="0x6000">00</part>
+    <part crc="5c281d01" name="5e" />
+    <part crc="65a3ee71" name="pacman.5ef" />
+    <part crc="50c7477d" name="pacman.5hj" />
+    <part repeat="0xE000">00</part>
+    <part crc="2fc650bd" name="82s123.7f" />
+    <part crc="63efb927" name="82s129.4a" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="82s126.1m" />
+    <part repeat="14080">00</part>
+    <part>04 91 00 00 ff ff c9 00 ff ff 00 01 02 80 80 80 01 03 04 02 25 11 12 16 09 0b 0c 0a 00 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff c9 ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

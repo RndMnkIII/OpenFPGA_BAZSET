@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Pac-Man Plus</name>
+  <setname>pacplus</setname>
+  <rom index="0" md5="none" zip="pacplus.zip">
+    <part crc="d611ef68" name="pacplus.6e" />
+    <part crc="c7207556" name="pacplus.6f" />
+    <part crc="ae379430" name="pacplus.6h" />
+    <part crc="5a6dff7b" name="pacplus.6j" />
+    <part repeat="0xC000">00</part>
+    <part crc="022c35da" name="pacplus.5e" />
+    <part crc="4de65cdd" name="pacplus.5f" />
+    <part repeat="0xE000">00</part>
+    <part crc="063dd53a" name="pacplus.7f" />
+    <part crc="e271a166" name="pacplus.4a" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="82s126.1m" />
+    <part repeat="14080">00</part>
+    <part>00 91 02 00 ff ff c9 00 ff ff 00 01 02 80 80 80 01 03 04 02 25 11 12 16 09 0b 0c 0a 00 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff c9 ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

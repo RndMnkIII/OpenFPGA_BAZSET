@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Eggor</name>
+  <setname>eggor</setname>
+  <rom index="0" md5="none" zip="eggor.zip">
+    <part crc="818ed154" name="1.bin" />
+    <part crc="a4b21d93" name="5.bin" />
+    <part crc="5d7a23ed" name="2.bin" />
+    <part crc="e9dbca8d" name="6.bin" />
+    <part crc="4318ab85" name="3.bin" />
+    <part crc="03214d7f" name="7.bin" />
+    <part crc="dc805be4" name="4.bin" />
+    <part crc="f9ae204b" name="8.bin" />
+    <part repeat="0xC000">00</part>
+    <part crc="96ad8626" name="9.bin" />
+    <part crc="cc324017" name="11.bin" />
+    <part crc="7c97f513" name="10.bin" />
+    <part crc="2e930602" name="12.bin" />
+    <part repeat="0xE000">00</part>
+    <part crc="2fc650bd" name="82s123.7f" />
+    <part crc="3eb3a8e4" name="82s126.4a" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="82s126.1m" />
+    <part repeat="14080">00</part>
+    <part>00 91 01 01 ff ff fb 00 ff ff 00 80 02 80 80 80 01 03 04 02 00 11 15 12 09 0b 0c 0a 05 13 14 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff fb ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

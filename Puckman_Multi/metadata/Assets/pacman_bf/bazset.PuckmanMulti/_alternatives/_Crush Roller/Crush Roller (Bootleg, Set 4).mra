@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Crush Roller (Bootleg, Set 4)</name>
+  <setname>crushs</setname>
+  <rom index="0" md5="none" zip="crushs.zip|crush.zip">
+    <part crc="dd425429" name="11105-0.0j" />
+    <part crc="f9d89eef" name="11105-1.1j" />
+    <part crc="40c23a27" name="11105-2.2j" />
+    <part crc="5802644f" name="11105-3.3j" />
+    <part repeat="0xC000">00</part>
+    <part crc="91bad2da" name="11105-4.4j" />
+    <part crc="b5c14376" name="11105-5.5j" />
+    <part repeat="0xE000">00</part>
+    <part crc="ff344446" name="74s288.8a" />
+    <part crc="63efb927" name="24s10.6b" />
+    <part repeat="16096">00</part>
+    <part>0a 91 00 00 ff ff f0 00 ff ff 80 01 02 03 80 80 01 03 04 02 16 11 12 16 09 0b 0c 0a 00 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff f0 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

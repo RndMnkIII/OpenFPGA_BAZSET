@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Paint Roller (Bootleg Of Crush Roller)</name>
+  <setname>paintrlr</setname>
+  <rom index="0" md5="none" zip="paintrlr.zip|crush.zip">
+    <part crc="556d20b5" name="paintrlr.1" />
+    <part crc="4598a965" name="paintrlr.5" />
+    <part crc="2da29c81" name="paintrlr.2" />
+    <part crc="1f561c54" name="paintrlr.6" />
+    <part crc="e695b785" name="paintrlr.3" />
+    <part crc="00e6eec0" name="paintrlr.7" />
+    <part crc="0fd5884b" name="paintrlr.4" />
+    <part crc="4900114a" name="paintrlr.8" />
+    <part repeat="0xC000">00</part>
+    <part crc="c7617198" name="tpa" />
+    <part crc="c15b6967" name="mbrush.5h" />
+    <part crc="d5bc5cb8" name="mbrush.5f" />
+    <part crc="d35d1caf" name="tpd" />
+    <part repeat="0xE000">00</part>
+    <part crc="2fc650bd" name="82s123.7f" />
+    <part crc="63efb927" name="2s140.4a" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="82s126.1m" />
+    <part repeat="14080">00</part>
+    <part>00 91 00 00 ef 6f 31 00 ff ff 00 80 02 80 80 80 01 03 04 02 00 11 12 16 09 0b 0c 0a 00 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ef 6f 31 ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

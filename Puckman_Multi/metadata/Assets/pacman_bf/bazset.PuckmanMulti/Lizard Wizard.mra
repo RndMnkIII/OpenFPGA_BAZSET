@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Lizard Wizard</name>
+  <setname>lizwiz</setname>
+  <rom index="0" md5="none" zip="lizwiz.zip">
+    <part crc="32bc1990" name="6e.cpu" />
+    <part crc="ef24b414" name="6f.cpu" />
+    <part crc="30bed83d" name="6h.cpu" />
+    <part crc="dd09baeb" name="6j.cpu" />
+    <part repeat="0x4000">00</part>
+    <part crc="f6dea3a6" name="wiza" />
+    <part crc="f27fb5a8" name="wizb" />
+    <part repeat="0x6000">00</part>
+    <part crc="45059e73" name="5e.cpu" />
+    <part crc="d2469717" name="5f.cpu" />
+    <part repeat="0xE000">00</part>
+    <part crc="7549a947" name="7f.cpu" />
+    <part crc="5fdca536" name="4a.cpu" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="82s126.1m" />
+    <part repeat="14080">00</part>
+    <part>04 90 00 00 ff ff fb 00 ff ff 00 80 02 80 80 80 01 03 04 02 00 11 15 12 09 0b 0c 0a 05 13 14 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff fb ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

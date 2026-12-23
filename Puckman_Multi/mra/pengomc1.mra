@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Pengo (Marti Colls Bootleg On Pac-Man Hardware, Set 1)</name>
+  <setname>pengomc1</setname>
+  <rom index="0" md5="none" zip="pengomc1.zip|pengo.zip">
+    <part crc="dfe9640e" name="pengomc_02.a4" offset="0x0" length="0x200" />
+    <part crc="ea415ede" name="pengomc_01.a5" offset="0x200" length="0xE00" />
+    <part repeat="0x3000">00</part>
+    <part crc="ea415ede" name="pengomc_01.a5" offset="0x0" length="0x200" />
+    <part crc="dfe9640e" name="pengomc_02.a4" offset="0x200" length="0xE00" />
+    <part crc="0ac08ae4" name="pengomc_03.a3" />
+    <part crc="1717a7d9" name="pengomc_04.a2" />
+    <part crc="cb6eb19c" name="pengomc_05.a1" />
+    <part repeat="0x8000">00</part>
+    <part crc="ad88978a" name="pengomc_09.e6" />
+    <part crc="cb208b9f" name="pengomc_11.h6" />
+    <part crc="bae319a3" name="pengomc_10.f6" />
+    <part crc="5a5190e8" name="pengomc_12.k6" />
+    <part repeat="0xE000">00</part>
+    <part crc="3a5844ec" name="82s123.8h" />
+    <part crc="ef283be2" name="82s129.4a" />
+    <part repeat="0x6E0">00</part>
+    <part crc="3cb61034" name="82s129.1m" />
+    <part repeat="14080">00</part>
+    <part>10 91 07 00 ff ff bc ff ff ff 80 80 02 03 80 80 01 03 04 02 00 11 12 05 09 0b 0c 0a 00 13 14 0d 00 00 00 00 00 00 00 25 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff bc ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

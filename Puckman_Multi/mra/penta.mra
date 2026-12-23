@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Penta (Bootleg)</name>
+  <setname>penta</setname>
+  <rom index="0" md5="none" zip="penta.zip|pengo.zip">
+    <part crc="22f328df" name="008_pn01.bin" />
+    <part crc="15bbc7d3" name="007_pn05.bin" />
+    <part crc="de82b74a" name="015_pn02.bin" />
+    <part crc="160f3836" name="014_pn06.bin" />
+    <part crc="7824e3ef" name="021_pn03.bin" />
+    <part crc="377b9663" name="020_pn07.bin" />
+    <part crc="bfde44c1" name="032_pn04.bin" />
+    <part crc="64e8c30d" name="031_pn08.bin" />
+    <part repeat="0x8000">00</part>
+    <part crc="6afeba9d" name="092_pn09.bin" offset="0x0" length="0x1000" />
+    <part crc="5bfd26e9" name="105_pn10.bin" offset="0x0" length="0x1000" />
+    <part crc="6afeba9d" name="092_pn09.bin" offset="0x1000" length="0x1000" />
+    <part crc="5bfd26e9" name="105_pn10.bin" offset="0x1000" length="0x1000" />
+    <part repeat="0xC000">00</part>
+    <part crc="3a5844ec" name="pr1633.ic78" />
+    <part crc="766b139b" name="pr1634.ic88" />
+    <part repeat="0x3E0">00</part>
+    <part crc="c29dea27" name="pr1635.ic51" />
+    <part repeat="14080">00</part>
+    <part>17 95 00 00 ff ff b0 cc ff ff 80 80 02 03 80 80 01 02 03 04 11 12 17 05 09 0a 0b 0c 16 13 14 0d 00 00 00 00 00 24 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff b0 cc ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

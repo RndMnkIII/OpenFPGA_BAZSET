@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Van-Van Car (Karateco, Set 2)</name>
+  <setname>vanvanb</setname>
+  <rom index="0" md5="none" zip="vanvanb.zip|vanvan.zip">
+    <part crc="cf1b2df0" name="vv1.bin" />
+    <part crc="80eca6a5" name="vv2.bin" />
+    <part crc="15571e24" name="vv3.bin" />
+    <part crc="b1f04006" name="vv4.bin" />
+    <part repeat="0x4000">00</part>
+    <part crc="db67414c" name="vv5.bin" />
+    <part repeat="0x7000">00</part>
+    <part crc="eb56cb51" name="vv20.bin" />
+    <part crc="5dd53723" name="vv21.bin" />
+    <part repeat="0xE000">00</part>
+    <part crc="ce1d9503" name="6331-1.6" />
+    <part crc="4b803d9f" name="6301-1.37" />
+    <part repeat="16096">00</part>
+    <part>13 13 00 00 ff ff fe 00 ff ff 80 80 02 03 80 80 01 03 04 02 05 11 00 12 09 0b 0c 0a 0d 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff fe 00 ff ff ff ff 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

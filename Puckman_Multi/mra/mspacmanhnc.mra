@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Super Ms. Pac-Man (Turbo Hack, NVC284 - NVC285 Hardware)</name>
+  <setname>mspacmanhnc</setname>
+  <rom index="0" md5="none" zip="mspacmanhnc.zip|mspacman.zip">
+    <part crc="db164116" name="6f.bin" offset="0x0" length="0x1000" />
+    <part crc="db164116" name="6f.bin" offset="0x2000" length="0x1000" />
+    <part crc="db164116" name="6f.bin" offset="0x6000" length="0x1000" />
+    <part crc="db164116" name="6f.bin" offset="0x7000" length="0x1000" />
+    <part repeat="0x4000">00</part>
+    <part crc="db164116" name="6f.bin" offset="0x1000" length="0x1000" />
+    <part crc="db164116" name="6f.bin" offset="0x3000" length="0x800" />
+    <part repeat="0x6800">00</part>
+    <part crc="93933d1d" name="5e.bin" />
+    <part crc="7409fbec" name="5h.bin" />
+    <part crc="22b0188a" name="5f.bin" />
+    <part crc="50c7477d" name="5j.bin" />
+    <part repeat="0xE000">00</part>
+    <part crc="2fc650bd" name="82s123-cpu.7f" />
+    <part crc="3eb3a8e4" name="82s129-vid.4a" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="82s129-vid.1m" />
+    <part repeat="14080">00</part>
+    <part>04 91 00 00 ff ff c9 00 ff ff 00 01 02 80 80 80 01 03 04 02 25 11 12 16 09 0b 0c 0a 00 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff c9 ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

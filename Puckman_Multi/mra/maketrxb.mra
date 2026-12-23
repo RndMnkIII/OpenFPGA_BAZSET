@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Make Trax (US Set 2)</name>
+  <setname>maketrxb</setname>
+  <rom index="0" md5="none" zip="maketrxb.zip|crush.zip">
+    <part crc="0150fb4a" name="maketrax.6e" />
+    <part crc="77531691" name="maketrax.6f" />
+    <part crc="6ad342c9" name="maketrxb.6h" />
+    <part crc="be27f729" name="maketrxb.6j" />
+    <part repeat="0xC000">00</part>
+    <part crc="91bad2da" name="maketrax.5e" />
+    <part crc="aea79f55" name="maketrax.5f" />
+    <part repeat="0xE000">00</part>
+    <part crc="2fc650bd" name="82s123.7f" />
+    <part crc="63efb927" name="2s140.4a" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="82s126.1m" />
+    <part repeat="14080">00</part>
+    <part>08 11 00 00 ef 6f 31 00 ff ff 00 80 02 80 80 80 01 03 04 02 00 11 12 16 09 0b 0c 0a 00 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ef 6f 31 ff ff ff ff ff 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

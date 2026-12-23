@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Eyes (Bootleg, Set 2, Decrypted)</name>
+  <setname>eyeszacb</setname>
+  <rom index="0" md5="none" zip="eyeszacb.zip|eyes.zip">
+    <part crc="a4a9d7a0" name="zacb_1.bin" />
+    <part crc="c32b3f73" name="zacb_5.bin" />
+    <part crc="195b9473" name="zacb_2.bin" />
+    <part crc="292886cb" name="zacb_6.bin" />
+    <part crc="ff94b015" name="zacb_3.bin" />
+    <part crc="9271c58c" name="zacb_7.bin" />
+    <part crc="965cf32b" name="zacb_4.bin" />
+    <part crc="c254e92e" name="zacb_8.bin" />
+    <part repeat="0xC000">00</part>
+    <part crc="59dce22e" name="x.bin" />
+    <part crc="aaa7a537" name="c.bin" />
+    <part crc="1969792b" name="b.bin" />
+    <part crc="99af4b30" name="p.bin" />
+    <part repeat="0xE000">00</part>
+    <part crc="2fc650bd" name="82s123.7f" />
+    <part crc="d8d78829" name="82s129.4a" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="82s126.1m" />
+    <part repeat="14080">00</part>
+    <part>00 91 00 00 ff ff fb 00 ff ff 00 80 02 80 80 80 01 03 04 02 00 11 15 12 09 0b 0c 0a 05 13 14 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff fb ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

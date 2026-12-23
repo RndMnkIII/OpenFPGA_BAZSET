@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Super Glob (Pac-Man Hardware, German Bootleg)</name>
+  <setname>sprglbpg</setname>
+  <rom index="0" md5="none" zip="sprglbpg.zip|suprglob.zip">
+    <part crc="a2df2073" name="ic8.1" />
+    <part crc="3d2c22d9" name="ic7.2" />
+    <part crc="a252047f" name="ic15.3" />
+    <part crc="7efa81f1" name="ic14.4" />
+    <part repeat="0xC000">00</part>
+    <part crc="e54f484d" name="ic92.5" />
+    <part repeat="0xE000">00</part>
+    <part crc="1f617527" name="ic78.prm" />
+    <part crc="28faa769" name="ic88.prm" />
+    <part repeat="0x6E0">00</part>
+    <part crc="c29dea27" name="ic51.prm" />
+    <part repeat="14080">00</part>
+    <part>00 91 00 00 ff ff df 00 ff ff 80 01 02 80 80 80 01 03 04 02 00 11 00 0e 09 0b 0c 0a 0d 05 06 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff df ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

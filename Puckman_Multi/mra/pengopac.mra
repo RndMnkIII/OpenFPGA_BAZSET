@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Pengo (Bootleg On Pac-Man Hardware, Set 2)</name>
+  <setname>pengopac</setname>
+  <rom index="0" md5="none" zip="pengopac.zip|pengo.zip">
+    <part crc="56f1718b" name="pengopac.0" />
+    <part crc="013d450e" name="pengopac.1" />
+    <part repeat="0x3000">00</part>
+    <part crc="1519d59b" name="pengopac.4" />
+    <part crc="1b90c32c" name="pengopac.5" />
+    <part crc="8d2994ee" name="pengopac.6" />
+    <part repeat="0x8000">00</part>
+    <part crc="ad88978a" name="pengopac.5e" />
+    <part crc="cb208b9f" name="pengopac.5f" />
+    <part crc="bae319a3" name="pengopac.5h" />
+    <part crc="5a5190e8" name="pengopac.5j" />
+    <part repeat="0xE000">00</part>
+    <part crc="3a5844ec" name="pr1633.78" />
+    <part crc="ef283be2" name="pengopac.4a" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="82s126.1m" />
+    <part repeat="14080">00</part>
+    <part>10 91 00 00 ff ff bc ff ff ff 80 80 02 03 80 80 01 03 04 02 00 11 12 05 09 0b 0c 0a 00 13 14 0d 00 00 00 00 00 00 00 25 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff bc ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Birdiy</name>
+  <setname>birdiy</setname>
+  <rom index="0" md5="none" zip="birdiy.zip">
+    <part crc="3a58f8ad" name="a6.6a" />
+    <part crc="fec61ea2" name="c6.6c" />
+    <part crc="3392783b" name="a4.4a" />
+    <part crc="2391d83d" name="c4.4c" />
+    <part repeat="0xC000">00</part>
+    <part crc="8f6bf54f" name="c1.1c" />
+    <part crc="10b55440" name="c3.3c" />
+    <part repeat="0xE000">00</part>
+    <part crc="ff344446" name="n82s123n.10n" />
+    <part crc="63efb927" name="n82s129n.9m" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="n82s129n.4k" />
+    <part repeat="14080">00</part>
+    <part>19 11 00 00 ff ff e9 00 ff ff 00 80 02 80 80 80 01 03 04 02 00 11 12 16 09 0b 0c 0a 05 13 14 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff e9 ff ff ff ff ff 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

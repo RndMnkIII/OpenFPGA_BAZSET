@@ -1,0 +1,17 @@
+{
+  "version": "1.1.0",
+  "owner_hardware_result": "Owner confirmed the test3 build (same bitstream) works on Analogue Pocket, including Ms. Pac-Man, 2026-12-23. Other sets not individually verified.",
+  "tested_bitstream_sha256": "f50b74e0e89922d91773b4ce52ab734f77bffdf5a38fa2b954be36c290487c8d",
+  "bitstream_unchanged": true,
+  "zip_sha256": "71958cf0afad4ec69f60a1a125ff8ce7b2fb2b7e43103184ed7db365a471ddd8",
+  "zip_bytes": 956894,
+  "builder_sha256": "6c4512c3404119dbba9dbbe918a83a08c9e30efb83d579d8ec096ea6d6f236ef",
+  "manager_adapter_sha256": "aae0b446dde4314d3403cf977c6aac979b87436ebde989c96f2a956b5f23f4a5",
+  "rom_sets": 159,
+  "mra_sets": 159,
+  "mra_converter_sha256": "b6d46fa285daad4b8354748d83c4371022319d6df1c3dbf4744a8ad32d8cbe8b",
+  "mra_parity": "all sets byte-identical to builder output",
+  "roms_in_zip": false,
+  "worst_slack_ns": 0.121,
+  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)"
+}

@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Crush Roller (Set 4)</name>
+  <setname>crush4</setname>
+  <rom index="0" md5="none" zip="crush4.zip|crush.zip">
+    <part crc="49150ddf" name="unkmol.4e" />
+    <part crc="21f47e17" name="unkmol.6e" />
+    <part crc="9b6dd592" name="unkmol.4f" />
+    <part crc="755c1452" name="unkmol.6f" />
+    <part crc="ed30a312" name="unkmol.4h" />
+    <part crc="fe4bb0eb" name="unkmol.6h" />
+    <part crc="072b91c9" name="unkmol.4j" />
+    <part crc="66fba07d" name="unkmol.6j" />
+    <part repeat="0xC000">00</part>
+    <part crc="338880a0" name="unkmol.5e" />
+    <part crc="4ce9c81f" name="unkmol.5h" />
+    <part crc="752e3780" name="unkmol.5f" />
+    <part crc="6e00d2ac" name="unkmol.5j" />
+    <part repeat="0xE000">00</part>
+    <part crc="2fc650bd" name="82s123.7f" />
+    <part crc="63efb927" name="2s140.4a" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="82s126.1m" />
+    <part repeat="14080">00</part>
+    <part>00 91 01 01 ef 6f 31 00 ff ff 00 80 02 80 80 80 01 03 04 02 00 11 12 16 09 0b 0c 0a 00 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ef 6f 31 ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

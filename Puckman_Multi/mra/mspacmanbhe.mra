@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Come-Cocos (Ms. Pac-Man) ('Made In Greece' Herle SA Bootleg)</name>
+  <setname>mspacmanbhe</setname>
+  <rom index="0" md5="none" zip="mspacmanbhe.zip|mspacman.zip">
+    <part crc="b256540f" name="11.g5" offset="0x0" length="0x4000" />
+    <part repeat="0x4000">00</part>
+    <part crc="b256540f" name="11.g5" offset="0x4000" length="0x4000" />
+    <part repeat="0x4000">00</part>
+    <part crc="8ee4a3b0" name="13.e5" offset="0x0" length="0x800" />
+    <part crc="8ee4a3b0" name="13.e5" offset="0x1000" length="0x800" />
+    <part crc="8ee4a3b0" name="13.e5" offset="0x800" length="0x800" />
+    <part crc="8ee4a3b0" name="13.e5" offset="0x1800" length="0x800" />
+    <part repeat="0xE000">00</part>
+    <part crc="3545e7e9" name="82s123.h7" />
+    <part crc="3eb3a8e4" name="82s129-3.d1" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="82s129-1.a9" />
+    <part repeat="14080">00</part>
+    <part>04 91 00 00 ff ff c9 00 ff ff 00 01 02 80 80 80 01 03 04 02 25 11 12 16 09 0b 0c 0a 00 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff c9 ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

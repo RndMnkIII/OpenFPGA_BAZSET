@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Painter (Hack Of Crush Roller)</name>
+  <setname>painter</setname>
+  <rom index="0" md5="none" zip="painter.zip|crush.zip">
+    <part crc="fb2eb6dc" name="pain1.6e" />
+    <part crc="39f92fb0" name="pain2.6f" />
+    <part crc="f80435b1" name="pain3.6h" />
+    <part crc="0cb678dc" name="pain4-pennello2.6j" />
+    <part repeat="0xC000">00</part>
+    <part crc="bd819afc" name="pain5.5e" />
+    <part crc="014e5ed3" name="pain6.5f" />
+    <part repeat="0xE000">00</part>
+    <part crc="ff344446" name="mb7051.7f" />
+    <part crc="63efb927" name="n82s129n.4a" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="mb7052.1m" />
+    <part repeat="14080">00</part>
+    <part>00 91 00 00 ef 6f 31 00 ff ff 00 80 02 80 80 80 01 03 04 02 00 11 12 16 09 0b 0c 0a 00 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ef 6f 31 ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

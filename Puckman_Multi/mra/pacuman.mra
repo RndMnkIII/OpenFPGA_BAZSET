@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Pacu-Man (Spanish Bootleg Of Puck Man)</name>
+  <setname>pacuman</setname>
+  <rom index="0" md5="none" zip="pacuman.zip|puckman.zip">
+    <part crc="ec8c1ed8" name="pacuman01.bin" />
+    <part crc="40edaf56" name="pacuman02.bin" />
+    <part crc="db4f702b" name="pacuman03.bin" />
+    <part crc="28f7257d" name="pacuman04.bin" />
+    <part crc="212acb41" name="pacuman05.bin" />
+    <part crc="e73dd1b9" name="pacuman06.bin" />
+    <part crc="908a2cb2" name="pacuman07.bin" />
+    <part crc="cf4ba26c" name="pacuman08.bin" />
+    <part repeat="0xC000">00</part>
+    <part crc="2066a0b7" name="pm1chg1.bin" />
+    <part crc="3591b89d" name="pm1chg2.bin" />
+    <part crc="9e39323a" name="pm1chg3.bin" />
+    <part crc="1b1d9096" name="pm1chg4.bin" />
+    <part repeat="0xE000">00</part>
+    <part crc="2fc650bd" name="82s123.7f" />
+    <part crc="3eb3a8e4" name="82s126.4a" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="82s126.1m" />
+    <part repeat="14080">00</part>
+    <part>00 91 00 00 ff ff c8 00 ff ff 00 01 02 80 80 80 01 03 04 02 25 11 12 16 09 0b 0c 0a 00 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff c8 ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

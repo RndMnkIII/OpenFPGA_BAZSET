@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Pengo</name>
+  <setname>pengo</setname>
+  <rom index="0" md5="none" zip="pengo.zip">
+    <part crc="3dfeb20e" name="epr-5128.ic8" />
+    <part crc="1db341bd" name="epr-5129.ic7" />
+    <part crc="7c2842d5" name="epr-5130.ic15" />
+    <part crc="6e3c1f2f" name="epr-5131a.ic14" />
+    <part crc="95f354ff" name="epr-5132.ic21" />
+    <part crc="0fdb04b8" name="epr-5133.ic20" />
+    <part crc="e5920728" name="epr-5134.ic32" />
+    <part crc="13de47ed" name="epr-5135a.ic31" />
+    <part repeat="0x8000">00</part>
+    <part crc="d7eec6cd" name="epr-1640.ic92" offset="0x0" length="0x1000" />
+    <part crc="5bfd26e9" name="epr-1695.ic105" offset="0x0" length="0x1000" />
+    <part crc="d7eec6cd" name="epr-1640.ic92" offset="0x1000" length="0x1000" />
+    <part crc="5bfd26e9" name="epr-1695.ic105" offset="0x1000" length="0x1000" />
+    <part repeat="0xC000">00</part>
+    <part crc="3a5844ec" name="pr1633.ic78" />
+    <part crc="766b139b" name="pr1634.ic88" />
+    <part repeat="0x3E0">00</part>
+    <part crc="c29dea27" name="pr1635.ic51" />
+    <part repeat="14080">00</part>
+    <part>15 95 00 00 ff ff b0 cc ff ff 80 80 02 03 80 80 01 02 03 04 11 12 17 05 09 0a 0b 0c 16 13 14 0d 00 00 00 00 00 24 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff b0 cc ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>
