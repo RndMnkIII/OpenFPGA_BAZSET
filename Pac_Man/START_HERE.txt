@@ -1,0 +1,7 @@
+BAZSET Pac-Man - 1.0.0 / P004
+1. Extract Cores, Assets and Platforms to the root of your Pocket SD card.
+2. Run BAZSET_PacMan_ROM_Builder.exe on Windows. Choose your own pacman.zip or
+   puckman.zip, then choose the SD card root.
+3. Open openFPGA > Arcade > Pac-Man.
+D-pad moves. Select is coin. Start is player 1 start.
+No ROMs included. Happy Gaming!

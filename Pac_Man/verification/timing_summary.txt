@@ -1,0 +1,18 @@
+('hold', 'clk_74a|clk_74a') 0.124
+('hold', 'video_pll|video_pll') 0.139
+('hold', 'bridge_spiclk|bridge_spiclk') 0.153
+('hold', 'audio_pll|audio_pll') 0.17
+('removal', 'video_pll|video_pll') (0.28, 'Fast 1100mV 0C Mo', 'bf_pacman_apf_core_p002:ic|bf_pacman_pocket_guest_p002:game|bf_pcm_cdc:audio_cross|bf_reset_sync:src_release|g_stage[1].q|bf_pacman_apf_core_p002:ic|bf_pacman_pocket_guest_p002:game|bf_pcm_cdc:audio_cross|g_session.source_live')
+('removal', 'clk_74a|clk_74a') (0.377, 'Fast 1100mV 0C Mo', 'bf_pacman_apf_core_p002:ic|bf_pacman_clocks_p002:clocks|bf_reset_sync:release_a|g_stage[1].q|bf_pacman_apf_core_p002:ic|bf_pacman_pocket_guest_p002:game|bf_pacman_word_loader_p002:loader|bf_cdc_mailbox:writes|src_hold[12]')
+('removal', 'audio_pll|audio_pll') (0.418, 'Fast 1100mV 0C Mo', 'bf_pacman_apf_core_p002:ic|bf_pacman_pocket_guest_p002:game|bf_pcm_cdc:audio_cross|bf_cdc_mailbox:sample_mailbox|bf_reset_sync:dst_release|g_stage[1].q|bf_pacman_apf_core_p002:ic|bf_pacman_pocket_guest_p002:game|bf_pcm_cdc:audio_cross|bf_cdc_mailbox:sample_mailbox|dst_data[4]')
+('setup', 'clk_74a|clk_74a') (0.511, 'Slow 1100mV 85C M', 'io_bridge_peripheral:ibs|pmp_addr[19]|bf_pacman_apf_core_p002:ic|bf_pacman_pocket_guest_p002:game|bf_pocket_pilot:boot|bf_pocket_word_endpoint:boot|bf_pocket_boot_diag_endpoint:boot|bf_boot_diag_regs:trace|bf_boot_observer:observer|first_fault_levels[1]')
+('hold', 'bridge_spiclk|clk_74a') 1.446
+('recovery', 'clk_74a|clk_74a') 2.715
+('setup', 'video_pll|video_pll') 3.915
+('setup', 'bridge_spiclk|clk_74a') 4.511
+('setup', 'bridge_spiclk|bridge_spiclk') 9.097
+('setup', 'clk_74a|video_pll') 12.467
+('recovery', 'video_pll|video_pll') 14.431
+('setup', 'video_pll|audio_pll') 56.489
+('setup', 'audio_pll|audio_pll') 76.177
+('recovery', 'audio_pll|audio_pll') 79.483

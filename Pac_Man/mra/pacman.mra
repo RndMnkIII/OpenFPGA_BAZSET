@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket ROM recipe; contains no game ROM data. Not a MiSTer launcher. -->
+  <name>Pac-Man (Midway)</name>
+  <setname>pacman</setname>
+  <mameversion>0289</mameversion>
+  <manufacturer>Namco (Midway license)</manufacturer>
+  <year>1980</year>
+  <!-- Exact Pocket output: Pac-Man.rom; 133376 bytes; SHA-256 43b72d2d1451cd336645a043f96b5aa7a49fc767dd3d6bac08cd8c23ddb30cc9 -->
+  <rom index="0" zip="pacman.zip|puckman.zip" md5="none">
+    <part name="pacman.6e" crc="c1e6ab10" length="4096" />
+    <part name="pacman.6f" crc="1a6fb2d4" length="4096" />
+    <part name="pacman.6h" crc="bcdd1beb" length="4096" />
+    <part name="pacman.6j" crc="817d94e3" length="4096" />
+    <part repeat="0xC000">00</part>
+    <part name="pacman.5e" crc="0c944964" length="4096" />
+    <part name="pacman.5f" crc="958fedf9" length="4096" />
+    <part repeat="0xE000">00</part>
+    <part name="82s123.7f" crc="2fc650bd" length="32" />
+    <part name="82s126.4a" crc="3eb3a8e4" length="256" />
+    <part repeat="0x6E0">00</part>
+    <part name="82s126.1m" crc="a9cc86bf" length="256" />
+  </rom>
+</misterromdescription>

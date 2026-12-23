@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "build": "P004",
+  "owner_hardware_result": "Owner confirmed working on Analogue Pocket 2026-12-23",
+  "tested_bitstream_sha256": "6fae3156bb3c8c96d92edaedac59a4aa6c27b398af6ddb3e81b886e6c3147d61",
+  "bitstream_unchanged": true,
+  "zip_sha256": "cec6b4e02deb8aeee70f0c5a5953366dd29587301b0ff3295fdb16af3b636251",
+  "zip_bytes": 416008,
+  "builder_sha256": "cc265d74c8cafafe55c52e5073000da3cd19daa69383551d040ca82fc430e006",
+  "manager_adapter_sha256": "404910c6791fd96898f2fe8b5023db1ed7bbb427c7e0eab06354b61c2387946f",
+  "rom_output_sha256": "43b72d2d1451cd336645a043f96b5aa7a49fc767dd3d6bac08cd8c23ddb30cc9",
+  "mra_sets": 1,
+  "roms_in_zip": false,
+  "worst_setup_slack_ns": 0.511
+}
