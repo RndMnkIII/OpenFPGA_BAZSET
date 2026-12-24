@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket ROM recipe; contains no game ROM data. Not a MiSTer launcher. -->
+  <name>Mach Breakers (World)</name>
+  <setname>machbrkr</setname>
+  <mameversion>0289</mameversion>
+  <manufacturer>Namco</manufacturer>
+  <year>1995</year>
+  <!-- Exact Pocket output: machbreakers.rom; 39337984 bytes; SHA-256 ceba8219d5024620ca804c03407c4e28ee0a3474fa9d70f5dd398de12a618a97 -->
+  <rom index="0" zip="machbrkr.zip|namcoc75.zip" md5="none">
+    <part name="mb1obj0l.4c" crc="056e6b1c" length="2097152" />
+    <part name="mb1obj0u.8c" crc="e19b1714" length="2097152" />
+    <part name="mb1obj1l.4b" crc="af69f7f1" length="2097152" />
+    <part name="mb1obj1u.8b" crc="e8ff9082" length="2097152" />
+    <part name="mb1obj2l.4a" crc="3a5c7379" length="2097152" />
+    <part name="mb1obj2u.8a" crc="b59cf5e0" length="2097152" />
+    <part name="mb1obj3l.6c" crc="9a765d58" length="2097152" />
+    <part name="mb1obj3u.9c" crc="5329c693" length="2097152" />
+    <part name="mb1obj4l.6b" crc="a650b05e" length="2097152" />
+    <part name="mb1obj4u.9b" crc="6d0c37e9" length="2097152" />
+    <part name="mb1_rot0.3d" crc="bc353630" length="2097152" />
+    <part name="mb1_rot1.3c" crc="cf7688cb" length="2097152" />
+    <part name="mb1_scr0.1d" crc="c678d5f3" length="2097152" />
+    <part name="mb1_scr1.1c" crc="fb2b1939" length="2097152" />
+    <part name="mb1_scr2.1b" crc="0e6097a5" length="2097152" />
+    <part name="mb1_voi0.6n" crc="d363ca3b" length="2097152" />
+    <part name="mb1_voi1.6p" crc="7e1c2603" length="2097152" />
+    <part name="mb1_shas.12s" crc="c51c614b" length="1048576" />
+    <part name="mb1_shar.18s" crc="d9329b10" length="524288" />
+    <part name="mb1_spr0.5b" crc="d10f6272" length="524288" />
+    <part name="mb2_mpru.11d" crc="e8ccec89" length="524288" />
+    <part name="mb2_mprl.11c" crc="81e2c566" length="524288" />
+    <part name="mb1_dat0.20a" crc="fb2e3cd1" length="524288" />
+    <part name="c75.bin" crc="42f539a5" length="16384" />
+  </rom>
+</misterromdescription>

@@ -1,0 +1,28 @@
+{
+  "interact": {
+    "magic": "APF_VER_1",
+    "variables": [
+      {
+        "name": "Service Mode",
+        "id": 1,
+        "type": "check",
+        "enabled": true,
+        "persist": false,
+        "address": "0x50000000",
+        "defaultval": 0,
+        "value": "0x00000001",
+        "value_off": 0,
+        "mask": "0xFFFFFFFE"
+      },
+      {
+        "name": "Restart Game",
+        "id": 2,
+        "type": "action",
+        "enabled": true,
+        "address": "0x50000010",
+        "value": 1
+      }
+    ],
+    "messages": []
+  }
+}

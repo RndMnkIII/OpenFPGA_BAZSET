@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "build": "P001",
+  "owner_hardware_result": "Owner confirmed working perfectly on Analogue Pocket 2026-12-23 (private Namco NB-2 two-game test pack)",
+  "tested_bitstream_sha256": "871f588e457b79d168fe97d9d43b000bc9ba089b97743a3b2453969757565534",
+  "bitstream_unchanged": true,
+  "metadata_changes_from_tested_pack": "separate core id and platform, single ROM slot 16 instead of a game picker, bitstream file name",
+  "zip_sha256": "ee3a60796e75f20d5bdd9315109417acd1634ef4b46bf5bb59cb175780303b62",
+  "zip_bytes": 927335,
+  "builder_sha256": "a0c861141eb5612d3304b282dc05511e1e0165bc322d48709304bac7a822bd49",
+  "manager_adapter_sha256": "eba58b66b81c04d763a92fd60dc9615d7503d22c457d2f04393afe3813b5f996",
+  "rom_output_sha256": "ceba8219d5024620ca804c03407c4e28ee0a3474fa9d70f5dd398de12a618a97",
+  "mra_sets": 1,
+  "mra_parity": "byte-identical to builder output (mra-tools-c cbd01ba)",
+  "roms_in_zip": false,
+  "worst_setup_slack_ns": 0.2,
+  "permissions": "NB-2 core GPL-3.0-or-later (Kyle Lester); TG68K.C LGPL-3.0-or-later; BAZFRAME and Pocket port by BAZSET"
+}
