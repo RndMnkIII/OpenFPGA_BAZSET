@@ -15,6 +15,20 @@ internal static class ImportedMra {
  static int Num(string s){return s.StartsWith("0x",StringComparison.OrdinalIgnoreCase)?Convert.ToInt32(s.Substring(2),16):Int32.Parse(s,System.Globalization.CultureInfo.InvariantCulture);}
  static int Attr(XmlElement x,string key,int def){return x.HasAttribute(key)?Num(x.GetAttribute(key)):def;}
  static void Require(bool ok,string msg){if(!ok)throw new IOException(msg);}
+ // In the MiSTer loader a nonzero address specifies the transfer destination,
+ // not an offset to prepend to the exported byte stream. Preserve it in the filename.
+ static uint Address(XmlElement rom){
+  if(!rom.HasAttribute("address"))return 0;
+  string s=rom.GetAttribute("address").Trim();uint value=0;bool ok=false;
+  if(s.StartsWith("0x",StringComparison.OrdinalIgnoreCase))ok=UInt32.TryParse(s.Substring(2),System.Globalization.NumberStyles.AllowHexSpecifier,System.Globalization.CultureInfo.InvariantCulture,out value);
+  else if(s.Length>1&&s[0]=='0'){
+   if(Regex.IsMatch(s,@"\A[0-7]+\z"))try{value=Convert.ToUInt32(s,8);ok=true;}catch(OverflowException){}
+  }else ok=UInt32.TryParse(s,System.Globalization.NumberStyles.None,System.Globalization.CultureInfo.InvariantCulture,out value);
+  Require(ok,"Invalid 32-bit ROM load address: "+s);return value;
+ }
+ static bool HasDigest(string value){return !String.IsNullOrEmpty(value)&&!Equal(value,"none");}
+ static void ValidateDigest(string value,string field){if(HasDigest(value))Require(Regex.IsMatch(value,@"\A[0-9a-fA-F]{32}\z"),"Invalid "+field);}
+
  static void Attributes(XmlElement e,params string[] supported){foreach(XmlAttribute a in e.Attributes)Require(supported.Contains(a.Name),"Unsupported "+e.Name+" attribute: "+a.Name);}
  static XmlDocument Load(string path){
   Require(new FileInfo(path).Length<=4*1024*1024,"MRA exceeds 4 MiB");
@@ -72,26 +86,50 @@ internal static class ImportedMra {
  static string Digest(Stream s){long old=s.Position;s.Position=0;try{using(var h=MD5.Create())return BitConverter.ToString(h.ComputeHash(s)).Replace("-","").ToLowerInvariant();}finally{s.Position=old;}}
  static bool Equal(string a,string b){return String.Equals(a,b,StringComparison.OrdinalIgnoreCase);}
  static string BuildStream(XmlElement r,string root,string temp,CancellationToken token){
-  Attributes(r,"index","zip","md5","type","name","address");Require(!r.HasAttribute("address"),"Addressed ROM streams require a reviewed recipe");string[] archives=Archives(r.GetAttribute("zip"));bool allCrc=true;
+  Attributes(r,"index","zip","md5","asm_md5","type","name","address");uint address=Address(r);
+  string md5=r.GetAttribute("md5"),assembled=r.GetAttribute("asm_md5");ValidateDigest(md5,"MD5");ValidateDigest(assembled,"asm_md5");
+  bool checkedMd5=HasDigest(md5),checkedAssembled=HasDigest(assembled);
+  string[] archives=Archives(r.GetAttribute("zip"));bool allCrc=true;
   using(var raw=MD5.Create())using(var f=new FileStream(temp,FileMode.CreateNew,FileAccess.ReadWrite)){
    foreach(XmlElement el in r.ChildNodes.OfType<XmlElement>()){token.ThrowIfCancellationRequested();if(el.Name=="part"){Require(!el.HasAttribute("map"),"Map outside interleave");var data=Part(el,root,archives,token,ref allCrc);raw.TransformBlock(data,0,data.Length,data,0);Write(f,data);}else if(el.Name=="interleave")Write(f,Interleave(el,root,archives,token,ref allCrc,raw));else Require(el.Name=="patch","Unsupported ROM element: "+el.Name);}
-   Require(f.Length>0,"Empty ROM stream");string md5=r.GetAttribute("md5");bool checkedMd5=md5.Length>0&&!Equal(md5,"none");if(checkedMd5)Require(Regex.IsMatch(md5,@"\A[0-9a-fA-F]{32}\z"),"Invalid MD5");raw.TransformFinalBlock(new byte[0],0,0);string sourceDigest=BitConverter.ToString(raw.Hash).Replace("-","").ToLowerInvariant();string before=checkedMd5?Digest(f):"";
+   Require(f.Length>0,"Empty ROM stream");
+   Require(address==0||(ulong)address+(ulong)f.Length<=0x100000000UL,"Addressed ROM stream exceeds 32-bit address space");
+   raw.TransformFinalBlock(new byte[0],0,0);string sourceDigest=BitConverter.ToString(raw.Hash).Replace("-","").ToLowerInvariant();
+   string before=(checkedMd5||checkedAssembled)?Digest(f):"";
+   // JTFRAME records asm_md5 after assembly and before applying patch nodes.
+   // It must match that exact representation, not source-order or patched bytes.
+   if(checkedAssembled)Require(Equal(before,assembled),"Assembled ROM MD5 (asm_md5) mismatch");
    foreach(XmlElement patch in r.SelectNodes("patch")){Attributes(patch,"offset","operation");Require(patch.HasAttribute("offset"),"Patch offset missing");var b=Literal(patch.InnerText);int off=Attr(patch,"offset",-1);Require(off>=0&&off<=f.Length-b.Length,"Patch out of bounds");if(patch.HasAttribute("operation")){Require(Equal(patch.GetAttribute("operation"),"xor"),"Unsupported patch operation");f.Position=off;for(int i=0;i<b.Length;i++)b[i]^=(byte)f.ReadByte();}f.Position=off;Write(f,b);}
    if(checkedMd5)Require(Equal(sourceDigest,md5)||Equal(before,md5)||Equal(Digest(f),md5),"ROM MD5 mismatch");
-   return checkedMd5?(Equal(sourceDigest,md5)?"MRA source MD5 matched":"Packed-image MD5 matched"):allCrc?"CRC checks passed (no final MD5)":"WARNING: missing source CRC or final MD5";
+   var checks=new List<string>();
+   if(checkedAssembled)checks.Add("Assembled ROM MD5 matched (asm_md5, before patches)");
+   if(checkedMd5)checks.Add(Equal(sourceDigest,md5)?"MRA source MD5 matched":"Packed-image MD5 matched");
+   if(checks.Count==0)checks.Add(allCrc?"CRC checks passed (no final MD5)":"WARNING: missing source CRC or final MD5");
+   if(address!=0)checks.Add("MiSTer load address 0x"+address.ToString("X8")+" retained in filename; separate payload, not a Pocket install recipe");
+   return String.Join("; ",checks);
   }
  }
  internal static string Build(string mra,string root,string output,Catalog catalog,CancellationToken token){
   var x=Load(mra);var roms=x.DocumentElement.SelectNodes("rom").Cast<XmlElement>().ToArray();Require(roms.Length>0&&roms.Length<=32,"No ROM streams or too many streams");
-  var groups=roms.GroupBy(r=>Attr(r,"index",-1)).ToArray();Require(groups.All(g=>g.Key>=0&&g.Key<=255)&&groups.Any(g=>g.Key==0),"ROM index 0 required");
+  var groups=roms.GroupBy(r=>new {Index=Attr(r,"index",-1),Address=Address(r)}).ToArray();
+  Require(groups.All(g=>g.Key.Index>=0&&g.Key.Index<=255)&&groups.Any(g=>g.Key.Index==0),"ROM index 0 required");
+  bool addressed=groups.Any(g=>g.Key.Address!=0);
+  // Multiple definitions with the same nonzero destination are ambiguous (alternative
+  // or successive writes); never silently drop or merge one.
+  Require(groups.All(g=>g.Key.Address==0||g.Count()==1),"Multiple ROM definitions target the same load address; cannot safely determine export order");
   string stem=Path.GetFileNameWithoutExtension(mra);Require(stem.Length>0&&stem.Length<=150,"MRA filename is too long");var pending=new List<Tuple<string,string>>();var moved=new List<string>();var notes=new List<string>();
   try{
-   foreach(var group in groups){token.ThrowIfCancellationRequested();string name=stem+(group.Key==0?"":".index"+group.Key)+".rom";string dest=Manager.Safe(output,name);Require(!File.Exists(dest),"Output already exists: "+name);string temp=Manager.Safe(output,"mra-"+Guid.NewGuid().ToString("N")+".part");string last="";
+   foreach(var group in groups){token.ThrowIfCancellationRequested();
+    string suffix=group.Key.Address!=0?".index"+group.Key.Index+".addr"+group.Key.Address.ToString("X8"):(group.Key.Index==0?"":".index"+group.Key.Index);
+    string name=stem+suffix+".rom";string dest=Manager.Safe(output,name);Require(!File.Exists(dest),"Output already exists: "+name);string temp=Manager.Safe(output,"mra-"+Guid.NewGuid().ToString("N")+".part");string last="";
     foreach(var r in group){try{last=BuildStream(r,root,temp,token);break;}catch(OperationCanceledException){if(File.Exists(temp))File.Delete(temp);throw;}catch(Exception e){last=e.Message;if(File.Exists(temp))File.Delete(temp);}}
-    Require(File.Exists(temp),"ROM index "+group.Key+": "+last);pending.Add(Tuple.Create(temp,dest));notes.Add(name+" | "+last);
+    Require(File.Exists(temp),"ROM index "+group.Key.Index+(group.Key.Address!=0?" address 0x"+group.Key.Address.ToString("X8"):"")+": "+last);pending.Add(Tuple.Create(temp,dest));notes.Add(name+" | "+last);
    }
-   var main=pending.First(p=>Equal(Path.GetFileName(p.Item2),stem+".rom"));string sha=Manager.Hash(main.Item1);var matches=catalog==null?new string[0]:catalog.Entries().Where(c=>c.games.Any(g=>g.size==new FileInfo(main.Item1).Length&&Equal(g.sha256,sha))).Select(c=>c.title).Distinct().ToArray();
-   notes.Add(matches.Length>0?"Pocket catalogue exact SHA-256 match: "+String.Join(", ",matches):"Pocket compatibility not verified; export only.");token.ThrowIfCancellationRequested();
+   if(addressed)notes.Add("Addressed ROM export only: MiSTer destination addresses do not establish a Pocket layout. No SD install or automatic merge.");
+   else {
+    var main=pending.First(p=>Equal(Path.GetFileName(p.Item2),stem+".rom"));string sha=Manager.Hash(main.Item1);var matches=catalog==null?new string[0]:catalog.Entries().Where(c=>c.games.Any(g=>g.size==new FileInfo(main.Item1).Length&&Equal(g.sha256,sha))).Select(c=>c.title).Distinct().ToArray();
+    notes.Add(matches.Length>0?"Pocket catalogue exact SHA-256 match: "+String.Join(", ",matches):"Pocket compatibility not verified; export only.");
+   }token.ThrowIfCancellationRequested();
    foreach(var f in pending){File.Move(f.Item1,f.Item2);moved.Add(f.Item2);}return String.Join(Environment.NewLine,notes);
   }catch{foreach(var f in moved)File.Delete(f);throw;}finally{foreach(var f in pending)if(File.Exists(f.Item1))File.Delete(f.Item1);}
  }
