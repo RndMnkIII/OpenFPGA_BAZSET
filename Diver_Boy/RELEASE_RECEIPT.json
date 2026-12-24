@@ -14,5 +14,16 @@
   "mra_parity": "byte-identical to builder output (mra-tools-c cbd01ba)",
   "roms_in_zip": false,
   "worst_setup_slack_ns": 0.863,
-  "permissions": "Arcade core, BAZFRAME and Pocket port by BAZSET; fx68k GPL-3.0 (Jorge Cwik); TV80 MIT-style (Guy Hutchison)"
+  "permissions": "Arcade core, BAZFRAME and Pocket port by BAZSET; fx68k GPL-3.0 (Jorge Cwik); TV80 MIT-style (Guy Hutchison)",
+  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)",
+  "public_core_commit": "a1bf3a161976b4d96cc0d921f493e8f815b3ab45",
+  "verified_public_zip": true,
+  "verified_public_builder": true,
+  "manager_catalogue_commit": "9a5b358",
+  "manager_install_test": "PASS from live catalogue, isolated card folder, real local ROM",
+  "site_url": "https://bazset.github.io/OpenFPGA_BAZSET/#diver_boy",
+  "site_deployed": true,
+  "library_issue": "https://github.com/openfpga-library/analogue-pocket/issues/2498",
+  "library_registration_pr": "https://github.com/openfpga-library/analogue-pocket/pull/2499",
+  "library_validator_run": "https://github.com/openfpga-library/analogue-pocket/actions/runs/51496005127"
 }
