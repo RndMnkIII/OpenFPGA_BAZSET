@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "a1bf3a161976b4d96cc0d921f493e8f815b3ab45",
+ "revision": "e9f202ab682642d79b97ad7107ea731b068676eb",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -14086,6 +14086,896 @@
    "first_release_at": "2026-12-12T19:07:02+00:00"
   },
   {
+   "id": "technos6809",
+   "title": "Technos 6809",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/e9f202ab682642d79b97ad7107ea731b068676eb/Technos6809/Technos6809_Pocket.zip",
+   "package_sha256": "8b4d30b7eb0117d780d5ac42b88e5c06264bcd49ededfde5adefe4d6e228467d",
+   "package_size": 2369046,
+   "core_ids": [
+    "bazset.Technos6809"
+   ],
+   "platform_ids": [
+    "technos6809"
+   ],
+   "files": [
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Battle Lane! Vol. 5 (Set 2).json",
+     "sha256": "4e985385c58ecc44616eb8823981970a108cd46274619be21de4d85c433f318b",
+     "size": 254
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Battle Lane! Vol. 5 (Set 2).mra",
+     "sha256": "f97b7c36c6afd99454f232aaf53a01030ad8beb728896b932617bd957cab7fb9",
+     "size": 1231
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Battle Lane! Vol. 5 (Set 3).json",
+     "sha256": "4c24050df0cb622cdd7cb9a307bcb3330c46bf16ea2fead82d580e5e34ae447c",
+     "size": 254
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Battle Lane! Vol. 5 (Set 3).mra",
+     "sha256": "053814f59d194cbe13ecff8af203a2f7745ad0bfc10da0111d122db08e11b185",
+     "size": 1240
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Battle Lane! Vol. 5.json",
+     "sha256": "fb87f7f337756056220339595617251f00589f398ef97efa23865f0a3b89c1bd",
+     "size": 253
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Battle Lane! Vol. 5.mra",
+     "sha256": "86f287e71260f68517de15fb7a4e602b77c8d4dc977c5804cbd74ef0655c3ffc",
+     "size": 1208
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/China Gate.json",
+     "sha256": "9e6bc90b663e48ba6084047752ec5eb7ac10b52806a91cc70b633bbd46e744d2",
+     "size": 253
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/China Gate.mra",
+     "sha256": "f6b891d3eaab3540ca1ae30af4fb3c49dd7c6cddc2bacdff4f9de23c5490ef66",
+     "size": 2125
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Dangerous Dungeons (Set 2).json",
+     "sha256": "fa26ba705bee5dfff4aac55bcb98c22fc0cf9178c91b31b48a350b9ebc7a6a5f",
+     "size": 254
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Dangerous Dungeons (Set 2).mra",
+     "sha256": "7bc1950b7220df64f0e83e0ef3276f0f1c82af416a4486859724107c3929f5a6",
+     "size": 1717
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Dangerous Dungeons.json",
+     "sha256": "9123a89b38fe73aa1eee12bccd02db14421f5381947dbfe8bb1173d7e917d9b1",
+     "size": 253
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Dangerous Dungeons.mra",
+     "sha256": "445375c207c07e383100d9fae926d399f190242e1c8f6ea494a63e41c57e1fe3",
+     "size": 1694
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Dark Tower.json",
+     "sha256": "fa710603395a4be0f571e9191c5336a0d7877897ddfcfc75504e99fb86405227",
+     "size": 253
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Dark Tower.mra",
+     "sha256": "bee32daa223c61c2bd189ee6a05a15a58c427a774e8b39157cc263d1b3c69091",
+     "size": 2547
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Double Dragon (Bootleg With HD6309).json",
+     "sha256": "f356fdb7698a00b9a22090ecea1402e60df68058b58f40fe0897942388361bb9",
+     "size": 254
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Double Dragon (Bootleg With HD6309).mra",
+     "sha256": "adbd08ed4f137a1d330f97c5dbf0d4646b2b9b351dbd9c5e506f3aee95994817",
+     "size": 2536
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Double Dragon (Bootleg With MC6803).json",
+     "sha256": "1ea18663e0fe6bdcc68496bce98307b3a9162f632caaa5364cbba7e6b669ec09",
+     "size": 255
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Double Dragon (Bootleg With MC6803).mra",
+     "sha256": "5a7a2dd40118250917399e50d946b324b3f640df86523e6bc54ef0edf6b62a7b",
+     "size": 2587
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Double Dragon (Bootleg).json",
+     "sha256": "515bca26dea49311cf0ec5670d64dbf1ddd5f81dd544c82abe9a261f89efe80c",
+     "size": 255
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Double Dragon (Bootleg).mra",
+     "sha256": "72b896cbe4423288be5593d815c9f39d5efeee480f8a922e331a51d7dba29323",
+     "size": 2547
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Double Dragon (Japan Set 1).json",
+     "sha256": "7b70fb354458ce9a2c181cbbfd9debb7920f4c8d249ccb26b5c5f357c61efbd1",
+     "size": 253
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Double Dragon (Japan Set 1).mra",
+     "sha256": "6136564a40a3d8bf954d442cf279bca851880e65c1b00b074cbd1783930cedef",
+     "size": 2537
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Double Dragon (Japan Set 2).json",
+     "sha256": "363ee8670b7b4ce55b02e6cdcaddda8ea04db9f8625ab7cf737bfe5946eb7ba6",
+     "size": 254
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Double Dragon (Japan Set 2).mra",
+     "sha256": "2bca8d5bb0c61d931b2e70064f406dd55a0405ddae94c52e33afc2338aab99fc",
+     "size": 2539
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Double Dragon (US Set 1).json",
+     "sha256": "7267e565ce11290d0ba6096a4aa9f05f2aba9e2a36154d223e6e82fc18fa533a",
+     "size": 253
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Double Dragon (US Set 1).mra",
+     "sha256": "259d33d7c7261b5d614bc762b008460fc6ef1abadad79e1423ffc4e22ef279b1",
+     "size": 2532
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Double Dragon (US Set 2).json",
+     "sha256": "dd50b75f57dd82bc44241df11c57b6cd9cdb8db7b01061fdb627496057f9dd03",
+     "size": 254
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Double Dragon (US Set 2).mra",
+     "sha256": "dcc2b3652b662fceb6623cde24cf01a7c03e7b31b989a1ba3b67794eb6f39cfd",
+     "size": 2522
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Double Dragon (US Set 3).json",
+     "sha256": "15c6c8994f1fdcb6a69591022e55e52ffbf514364736ee792c947fc5d9cdcf8d",
+     "size": 254
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Double Dragon (US Set 3).mra",
+     "sha256": "6f235e384be7c62febd5cce67d0d9f3e7754bb33d9e6d7798d781e7df53c058c",
+     "size": 2528
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Double Dragon (World Set 2).json",
+     "sha256": "3a605fb31a34d7dd713f0c2a5d89b09a99cf3f885470211fb2016b286bad5217",
+     "size": 253
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Double Dragon (World Set 2).mra",
+     "sha256": "b6200e0d30e3829dbc365ac2ffcb77bed6debe45963b22bcdd688d7375203cd4",
+     "size": 2531
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Double Dragon II- The Revenge (Japan).json",
+     "sha256": "b43b4a75f419b8798f04d922ea2629b9c5a673912d5498181caf935a6217598e",
+     "size": 254
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Double Dragon II- The Revenge (Japan).mra",
+     "sha256": "49d47dd863cf78e63bd36f351009b4bb6352ce4a254fb319b3ad7062dbf1e030",
+     "size": 2223
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Double Dragon II- The Revenge (US).json",
+     "sha256": "1d55464edb25169f0e8cb4e9cceef3e9d396ca2d5f7f142ac1c20e54196ab067",
+     "size": 254
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Double Dragon II- The Revenge (US).mra",
+     "sha256": "cdc458e6b270819370fd1908585ac26e9ece80fe1f93e623723dee74eb0943bc",
+     "size": 2211
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Double Dragon II- The Revenge (US, Bootleg).json",
+     "sha256": "7dd3ef22f064713937bc9107f132c3cbf83028a88f1703c45ed82aa0ed242aa1",
+     "size": 255
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Double Dragon II- The Revenge (US, Bootleg).mra",
+     "sha256": "bc9fe67535f3e60a4f727e6b80730057ab91e483e12bd6598631acbdf2ff4a1e",
+     "size": 3007
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Double Dragon II- The Revenge.json",
+     "sha256": "fca35875ac6e6995649aa50d7d97f53f2a33c927745d92916b01592162ad7d3d",
+     "size": 253
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Double Dragon II- The Revenge.mra",
+     "sha256": "a19d175717102f8d7d3c45eee18f5c9cbbd6744b9719ba165f1074b677f92012",
+     "size": 2190
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Double Dragon.json",
+     "sha256": "0130d012d670e2751a27e029cfb83fd32f9622547f1c0830cceb3d689a3bf215",
+     "size": 252
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Double Dragon.mra",
+     "sha256": "fd31776a3a8ccc412882b44a67b5c9c3fe44e338fb057a47931a53a50d2bdb38",
+     "size": 2505
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Sai Yu Gou Ma Roku (Japan Bootleg 1).json",
+     "sha256": "c7822ec3bc2c5dd92c8922634d06cfa55a4932ffa4dd58433d37564a21227b67",
+     "size": 255
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Sai Yu Gou Ma Roku (Japan Bootleg 1).mra",
+     "sha256": "3415847f2a8fcabc8f6f5e453ea3267da672b32fd647421a51a96528fcc3268d",
+     "size": 2267
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Sai Yu Gou Ma Roku (Japan Bootleg 2).json",
+     "sha256": "41d0617b98f27a5c98ce040e1dd11abd49d2930a48ee100fecfaa3552cf210f3",
+     "size": 255
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Sai Yu Gou Ma Roku (Japan Bootleg 2).mra",
+     "sha256": "27cc7f0c30ec4e34035725b1a6c7384e0cfd833bc450e7ab7e5502ad5eab4642",
+     "size": 2221
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Sai Yu Gou Ma Roku (Japan).json",
+     "sha256": "aa37801859ac35800d3ef13b029333b9c71bab0aee52743185809aa3f81e7271",
+     "size": 253
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Sai Yu Gou Ma Roku (Japan).mra",
+     "sha256": "6705bc6528ae738d4603b26962e25678fbe4a4bc1a4e26195e97b09bd5abb697",
+     "size": 2148
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Solar-Warrior (US).json",
+     "sha256": "a08cebf24e4b6e09a35fe32dfca551d5bf684ee49ac407d62212052650eccf88",
+     "size": 253
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Solar-Warrior (US).mra",
+     "sha256": "4929acc24b18d731620f580b9fdc4eb5d040b27ceb618b407b17503404ff836b",
+     "size": 3906
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Super Toffy (Unico License).json",
+     "sha256": "a759ef9f8bcbb8b8558834e741eb9303785bb8631968d07a5d732c71d300d496",
+     "size": 252
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Super Toffy (Unico License).mra",
+     "sha256": "469c5207c70c0218cc8d86ca7b249fc42b79251a60dbbad13c8588e44cc4dd4c",
+     "size": 1558
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Super Toffy.json",
+     "sha256": "028e64ae280832b2304da4c11269f65fda775b269614fad524a9d99633acbcca",
+     "size": 251
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Super Toffy.mra",
+     "sha256": "4607fe25883fcaa8c54dc64bb2301231ce49fbd1500484a1ed69d7737198298a",
+     "size": 1529
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Thunder Strike (Set 2, Older).json",
+     "sha256": "28a81ed588d8ce2dbca4c64ff6062d1ea513b3860c02d72052f4fd227f6f1dc3",
+     "size": 253
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Thunder Strike (Set 2, Older).mra",
+     "sha256": "b662d9a45750314d318b04889a23fe9ad2742ee6a587b6cbddbd7e094a0339ba",
+     "size": 2634
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Thunder Strike.json",
+     "sha256": "a24c2e7a62fd2d0877caabaf6079857ddd85e6fa61f72c0b3c5ff0cf4da3d64f",
+     "size": 252
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Thunder Strike.mra",
+     "sha256": "57c0d0156013d3b5cdc93eee6580ce6cf208c306a56ec6893a271a838b88b65b",
+     "size": 2602
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Toffy (Unencrypted).json",
+     "sha256": "093191c52dcae9750ceae76ce551ed9de4dc289c5b4095be8ebb5f1e7c4bf020",
+     "size": 251
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Toffy (Unencrypted).mra",
+     "sha256": "c8983866b90d68290a1cbbfe982e98cd55bd891acccc4572e303ae13e181f5bb",
+     "size": 1571
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Toffy.json",
+     "sha256": "41c1e6252c66b5e2b36cb282d7a4ea4a512ab9813ee9322282941ac0436ce0f0",
+     "size": 250
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Toffy.mra",
+     "sha256": "3a299b7c04eb1bc7b090a01ee638cccf2c9eaab6b425d78b4825ec160f12c9ef",
+     "size": 1563
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Xain'd Sleena (Bootleg, Bugfixed).json",
+     "sha256": "95ce52281d8db1724495799327eddad14120d10ade65ba55b3f54981baafa9bc",
+     "size": 254
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Xain'd Sleena (Bootleg, Bugfixed).mra",
+     "sha256": "1e054c10f9d1ecf9f19b44bf2073c9097ee27c3f8d64c5adb40be8c9ec614697",
+     "size": 3831
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Xain'd Sleena (Bootleg, Set 1).json",
+     "sha256": "41894b668b326fbb655f9ab879e0fea22bf0f0686a965de7b73b60605bd2dea6",
+     "size": 253
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Xain'd Sleena (Bootleg, Set 1).mra",
+     "sha256": "41ef738fa3f4bdd91719ba249ebde1c1411c46210d30ffbf9f019c2640c9ddf0",
+     "size": 3816
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Xain'd Sleena (Bootleg, Set 2).json",
+     "sha256": "9603293bb22e570b7b372236b321b578ac2a9a9bd05c03171a7b5367d5875719",
+     "size": 254
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Xain'd Sleena (Bootleg, Set 2).mra",
+     "sha256": "737b84f3ae915fd2bf6d757eef1ef4908ec35651f8ba6398f28b6f49605e4728",
+     "size": 3672
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Xain'd Sleena (Japan).json",
+     "sha256": "897e9037e84bbcb16d063f8809d1dc67239659cb2ded306a2db728f577cddecd",
+     "size": 253
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Xain'd Sleena (Japan).mra",
+     "sha256": "b84538e869e61d4b5aa20f48cd1bb0b943aed14d1a423725f63b3255a0e62c2d",
+     "size": 3900
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Xain'd Sleena.json",
+     "sha256": "48b296c894db23bbdcb7dd4ac2928f3783d531bdaa3d1c761c1409af81954088",
+     "size": 252
+    },
+    {
+     "path": "Assets/technos6809/bazset.Technos6809/Xain'd Sleena.mra",
+     "sha256": "aaf1679b5c2b19c6855b7912ec56206ee518f53443554da322cf44ef9908d164",
+     "size": 3880
+    },
+    {
+     "path": "Assets/technos6809/common/README.txt",
+     "sha256": "7392c700a44c712fdb8c76a24ec2f70d530be3fb3a31504ae2ce80f533be4447",
+     "size": 67
+    },
+    {
+     "path": "Cores/bazset.Technos6809/LICENSE.txt",
+     "sha256": "d0802374522d72107e9271421d03286c1f5d52b6a2a0bf4130890fb9869553eb",
+     "size": 27704
+    },
+    {
+     "path": "Cores/bazset.Technos6809/audio.json",
+     "sha256": "22d9536084f85980842ae4a1b09501c1d139354695dfc2a330cd512bf87f674f",
+     "size": 45
+    },
+    {
+     "path": "Cores/bazset.Technos6809/core.json",
+     "sha256": "6d90254202c30487d33a8b06ab89f70614dbfeab15fa033007561c477204866c",
+     "size": 1009
+    },
+    {
+     "path": "Cores/bazset.Technos6809/data.json",
+     "sha256": "8617e5de5cb8677e5f042cb7a2d6a7f32cec2ede45a48f6806e60823b00e4c09",
+     "size": 556
+    },
+    {
+     "path": "Cores/bazset.Technos6809/dragon.rbf_r",
+     "sha256": "bb596be6088c5969e763dda459593de49fba9cb02479aeeea8e9c635fabccd30",
+     "size": 1845652
+    },
+    {
+     "path": "Cores/bazset.Technos6809/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.Technos6809/info.txt",
+     "sha256": "5cc1b347e0da6b742f78d62bf560e6103919f32522641a098aa0f611f34fe9f3",
+     "size": 126
+    },
+    {
+     "path": "Cores/bazset.Technos6809/input.json",
+     "sha256": "e9d4128f50438779f6f3ee3cc3d050e4f318e155964d72cce0148144150c9b6a",
+     "size": 804
+    },
+    {
+     "path": "Cores/bazset.Technos6809/interact.json",
+     "sha256": "c38b368f65ccecef3f18554d41d963376acc555c1ff490beca0d003451f51b59",
+     "size": 831
+    },
+    {
+     "path": "Cores/bazset.Technos6809/revenge.rbf_r",
+     "sha256": "fee014da43e9cd5207d8cc69db0671424ae7db838f01df7ced5357e135df2021",
+     "size": 1887584
+    },
+    {
+     "path": "Cores/bazset.Technos6809/sleena.rbf_r",
+     "sha256": "bc586036b4ef65c3a1f5571130f0bf581d29b5d67220cf7bc064f99b8c8f2c72",
+     "size": 1862176
+    },
+    {
+     "path": "Cores/bazset.Technos6809/variants.json",
+     "sha256": "872668fd31f159c9c35957b75b0f9bffffc052e04aa796506de5f2afa90745bd",
+     "size": 72
+    },
+    {
+     "path": "Cores/bazset.Technos6809/video.json",
+     "sha256": "44612f72350721d638c16584241916ba607fca81650c350b1d7a164fbd2f93e5",
+     "size": 376
+    },
+    {
+     "path": "Platforms/_images/technos6809.bin",
+     "sha256": "fe996ed44e034e11f2dc708a58d6242850e27a9af2bc3b11b39ca64dfe9d09f6",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/technos6809.json",
+     "sha256": "24839818285870128fe568cfd98273a0f98e604db3bebf6d97d1204a2b85d819",
+     "size": 131
+    }
+   ],
+   "adapter": "adapters/by-sha256/daffce25d03b9efc825aad984d588d6c59c44e338d1136262f4bc13bb0445e6a/technos6809.exe",
+   "adapter_sha256": "daffce25d03b9efc825aad984d588d6c59c44e338d1136262f4bc13bb0445e6a",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Double Dragon",
+     "output": "Assets/technos6809/common/ddragon.rom",
+     "canonical_output": "Assets/technos6809/common/ddragon.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ddragon.zip"
+     ],
+     "sha256": "983e3bbacc326c606db61f1cb418939a8fc0f4f53baff1f2b78edff3f2935106",
+     "size": 1572992
+    },
+    {
+     "title": "Battle Lane! Vol. 5",
+     "output": "Assets/technos6809/common/battlane.rom",
+     "canonical_output": "Assets/technos6809/common/battlane.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "battlane.zip"
+     ],
+     "sha256": "b68d9e005865366841a83cb634ff6e9e25eb54e9528af012dfd46d9dc411ea47",
+     "size": 1147008
+    },
+    {
+     "title": "Battle Lane! Vol. 5 (Set 2)",
+     "output": "Assets/technos6809/common/battlane2.rom",
+     "canonical_output": "Assets/technos6809/common/battlane2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "battlane2.zip",
+      "battlane.zip"
+     ],
+     "sha256": "93f76619d17a6fb1fda4ad52f1864eddb08b57f3ae87a264db0a4e947cde42c6",
+     "size": 1147008
+    },
+    {
+     "title": "Battle Lane! Vol. 5 (Set 3)",
+     "output": "Assets/technos6809/common/battlane3.rom",
+     "canonical_output": "Assets/technos6809/common/battlane3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "battlane3.zip",
+      "battlane.zip"
+     ],
+     "sha256": "0b4322de637f24c62989ddc5da01e72553cdb43783a36052aa8c718924dfbbab",
+     "size": 1147008
+    },
+    {
+     "title": "China Gate",
+     "output": "Assets/technos6809/common/chinagat.rom",
+     "canonical_output": "Assets/technos6809/common/chinagat.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "chinagat.zip"
+     ],
+     "sha256": "69ac96acf4af1842ff75c825ce0307b36fe3c40548e8897957eeb0bb21830020",
+     "size": 1572992
+    },
+    {
+     "title": "Dangerous Dungeons",
+     "output": "Assets/technos6809/common/ddungeon.rom",
+     "canonical_output": "Assets/technos6809/common/ddungeon.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ddungeon.zip"
+     ],
+     "sha256": "ea87ef6ad52730426f0a3b373161ca14be1b893eed485a4c2707c49834119c13",
+     "size": 1114240
+    },
+    {
+     "title": "Dangerous Dungeons (Set 2)",
+     "output": "Assets/technos6809/common/ddungeone.rom",
+     "canonical_output": "Assets/technos6809/common/ddungeone.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ddungeone.zip",
+      "ddungeon.zip"
+     ],
+     "sha256": "2e89a688e7bffeb839e4b86f7da2bb6c3c879118c5f78f8bdeea14acee1b9b59",
+     "size": 1114240
+    },
+    {
+     "title": "Dark Tower",
+     "output": "Assets/technos6809/common/darktowr.rom",
+     "canonical_output": "Assets/technos6809/common/darktowr.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "darktowr.zip"
+     ],
+     "sha256": "1671e82276469f286b3d00ffa3dc04ae06c070c1ad8a79ff09720af525c721f8",
+     "size": 1572992
+    },
+    {
+     "title": "Double Dragon (Bootleg With HD6309)",
+     "output": "Assets/technos6809/common/ddragonbl.rom",
+     "canonical_output": "Assets/technos6809/common/ddragonbl.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ddragonbl.zip",
+      "ddragon.zip"
+     ],
+     "sha256": "ced8124b2403edc3950f7065a7daaeb61f603ad6578ac104768b1aeaca645c3e",
+     "size": 1572992
+    },
+    {
+     "title": "Double Dragon (Bootleg With MC6803)",
+     "output": "Assets/technos6809/common/ddragonbla.rom",
+     "canonical_output": "Assets/technos6809/common/ddragonbla.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ddragonbla.zip",
+      "ddragon.zip"
+     ],
+     "sha256": "a116619add1f335fce86e57a3a315b2c0050fb9babf78518acdaa934392d61f3",
+     "size": 1572992
+    },
+    {
+     "title": "Double Dragon (Bootleg)",
+     "output": "Assets/technos6809/common/ddragonbl2.rom",
+     "canonical_output": "Assets/technos6809/common/ddragonbl2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ddragonbl2.zip",
+      "ddragon.zip"
+     ],
+     "sha256": "739f29992dfb2b2ca64ddd76db93c7a5cd0af8f3d401cd076ae9738d26fc4adb",
+     "size": 1572992
+    },
+    {
+     "title": "Double Dragon (Japan Set 1)",
+     "output": "Assets/technos6809/common/ddragonj.rom",
+     "canonical_output": "Assets/technos6809/common/ddragonj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ddragonj.zip",
+      "ddragon.zip"
+     ],
+     "sha256": "1999435359886f489f98597ae712a7b368a6ef0f6c603068adef379b821183b7",
+     "size": 1572992
+    },
+    {
+     "title": "Double Dragon (Japan Set 2)",
+     "output": "Assets/technos6809/common/ddragonja.rom",
+     "canonical_output": "Assets/technos6809/common/ddragonja.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ddragonja.zip",
+      "ddragon.zip"
+     ],
+     "sha256": "f28668a065cb517d050302c8aaa194837f654796f68110f5dba8ec60f9148644",
+     "size": 1572992
+    },
+    {
+     "title": "Double Dragon (US Set 1)",
+     "output": "Assets/technos6809/common/ddragonu.rom",
+     "canonical_output": "Assets/technos6809/common/ddragonu.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ddragonu.zip",
+      "ddragon.zip"
+     ],
+     "sha256": "b2e81401c460e3e4d6e8877dbe41eb15cb5a524d0da03b93dc20302703c78773",
+     "size": 1572992
+    },
+    {
+     "title": "Double Dragon (US Set 2)",
+     "output": "Assets/technos6809/common/ddragonua.rom",
+     "canonical_output": "Assets/technos6809/common/ddragonua.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ddragonua.zip",
+      "ddragon.zip"
+     ],
+     "sha256": "53be3a81734bf495a3dad09bc602a38e2b00e010a800c44fb2cc0afa60747bd0",
+     "size": 1572992
+    },
+    {
+     "title": "Double Dragon (US Set 3)",
+     "output": "Assets/technos6809/common/ddragonub.rom",
+     "canonical_output": "Assets/technos6809/common/ddragonub.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ddragonub.zip",
+      "ddragon.zip"
+     ],
+     "sha256": "4a5e8fa83204ebf786db0e594ef32af076b03be7de13fed956cb802f0c661c4f",
+     "size": 1572992
+    },
+    {
+     "title": "Double Dragon (World Set 2)",
+     "output": "Assets/technos6809/common/ddragona.rom",
+     "canonical_output": "Assets/technos6809/common/ddragona.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ddragona.zip",
+      "ddragon.zip"
+     ],
+     "sha256": "6abb2b332b1aacd859b61ce37a47469edc976f0b8e88b5f0598044640037321c",
+     "size": 1572992
+    },
+    {
+     "title": "Double Dragon II- The Revenge",
+     "output": "Assets/technos6809/common/ddragon2.rom",
+     "canonical_output": "Assets/technos6809/common/ddragon2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ddragon2.zip"
+     ],
+     "sha256": "62b95f6a39d913e19e0bbbe41fa5f3b39688e6035df6ff1c30f67d2ee2812bf4",
+     "size": 1835136
+    },
+    {
+     "title": "Double Dragon II- The Revenge (Japan)",
+     "output": "Assets/technos6809/common/ddragon2j.rom",
+     "canonical_output": "Assets/technos6809/common/ddragon2j.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ddragon2j.zip",
+      "ddragon2.zip"
+     ],
+     "sha256": "aa1e60fccec8c24f63f7d32a0978aeb6e0c8dba6c89fae2d386622875900ff98",
+     "size": 1835136
+    },
+    {
+     "title": "Double Dragon II- The Revenge (US)",
+     "output": "Assets/technos6809/common/ddragon2u.rom",
+     "canonical_output": "Assets/technos6809/common/ddragon2u.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ddragon2u.zip",
+      "ddragon2.zip"
+     ],
+     "sha256": "8b8e30397afa0f2543af0c21b6792158b46429b420754748e8475f7aab7be427",
+     "size": 1835136
+    },
+    {
+     "title": "Double Dragon II- The Revenge (US, Bootleg)",
+     "output": "Assets/technos6809/common/ddragon2bl.rom",
+     "canonical_output": "Assets/technos6809/common/ddragon2bl.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ddragon2bl.zip",
+      "ddragon2.zip"
+     ],
+     "sha256": "3ad5e1304096fc0f2e94659432a0f7347d7f37dcc162b8175999c932accb8b01",
+     "size": 1835136
+    },
+    {
+     "title": "Sai Yu Gou Ma Roku (Japan Bootleg 1)",
+     "output": "Assets/technos6809/common/saiyugoub1.rom",
+     "canonical_output": "Assets/technos6809/common/saiyugoub1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "saiyugoub1.zip",
+      "chinagat.zip"
+     ],
+     "sha256": "bcbcc6f13faeaa46916d5f9bd62065555fc89f35b9f0e2bfde9e9eedc5a6db12",
+     "size": 1572992
+    },
+    {
+     "title": "Sai Yu Gou Ma Roku (Japan Bootleg 2)",
+     "output": "Assets/technos6809/common/saiyugoub2.rom",
+     "canonical_output": "Assets/technos6809/common/saiyugoub2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "saiyugoub2.zip",
+      "chinagat.zip"
+     ],
+     "sha256": "dc0f1440cd1fbad73215817072da8837bd5a6498c7ca5a6a05c6f15f03d3bc00",
+     "size": 1572992
+    },
+    {
+     "title": "Sai Yu Gou Ma Roku (Japan)",
+     "output": "Assets/technos6809/common/saiyugou.rom",
+     "canonical_output": "Assets/technos6809/common/saiyugou.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "saiyugou.zip",
+      "chinagat.zip"
+     ],
+     "sha256": "1de2ff2f1129875c0b3005e49ce000e5f7c9f2ad90a94df91747127c9d3de391",
+     "size": 1572992
+    },
+    {
+     "title": "Solar-Warrior (US)",
+     "output": "Assets/technos6809/common/solrwarr.rom",
+     "canonical_output": "Assets/technos6809/common/solrwarr.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "solrwarr.zip",
+      "xsleena.zip"
+     ],
+     "sha256": "7d36cbe56aa56be84b661631b6e88243e007ff44bdc59423884f829a95808c83",
+     "size": 1310848
+    },
+    {
+     "title": "Super Toffy",
+     "output": "Assets/technos6809/common/stoffy.rom",
+     "canonical_output": "Assets/technos6809/common/stoffy.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "stoffy.zip"
+     ],
+     "sha256": "4bf64a4c143b8095c28e65585e153c1d0882e0f467edc72d2f1ad4255d845612",
+     "size": 1179776
+    },
+    {
+     "title": "Super Toffy (Unico License)",
+     "output": "Assets/technos6809/common/stoffyu.rom",
+     "canonical_output": "Assets/technos6809/common/stoffyu.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "stoffyu.zip",
+      "stoffy.zip"
+     ],
+     "sha256": "5cb90bfd0e17abb4501a7b06faa9b35aa3d9296b1ee71d2046d13ce4d12c57bc",
+     "size": 1179776
+    },
+    {
+     "title": "Thunder Strike",
+     "output": "Assets/technos6809/common/tstrike.rom",
+     "canonical_output": "Assets/technos6809/common/tstrike.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tstrike.zip"
+     ],
+     "sha256": "e3cc7388c65a2be60a03b520dc5d94fc0e80216008263eba8fbbc2d152f49e5c",
+     "size": 1572992
+    },
+    {
+     "title": "Thunder Strike (Set 2, Older)",
+     "output": "Assets/technos6809/common/tstrikea.rom",
+     "canonical_output": "Assets/technos6809/common/tstrikea.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tstrikea.zip",
+      "tstrike.zip"
+     ],
+     "sha256": "5ce641a0239f5c479456186a55686166b8e8ddfef107a7a76dff4feb48af4beb",
+     "size": 1572992
+    },
+    {
+     "title": "Toffy",
+     "output": "Assets/technos6809/common/toffy.rom",
+     "canonical_output": "Assets/technos6809/common/toffy.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "toffy.zip"
+     ],
+     "sha256": "9b616cdfba833bedc59385d4dfa74e6a6618d63dc5eaa0447576cf66ae0741d0",
+     "size": 1179776
+    },
+    {
+     "title": "Toffy (Unencrypted)",
+     "output": "Assets/technos6809/common/toffya.rom",
+     "canonical_output": "Assets/technos6809/common/toffya.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "toffya.zip",
+      "toffy.zip"
+     ],
+     "sha256": "3362f74891739c465e34a6f17ae7f4c887086c4a3ff95ba430ea19d0ec4efed8",
+     "size": 1179776
+    },
+    {
+     "title": "Xain'd Sleena",
+     "output": "Assets/technos6809/common/xsleena.rom",
+     "canonical_output": "Assets/technos6809/common/xsleena.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "xsleena.zip"
+     ],
+     "sha256": "5bc878692eeae07a943781cf1b4924a5907023bf3843dd8d1f42aed607f91a4b",
+     "size": 1310848
+    },
+    {
+     "title": "Xain'd Sleena (Bootleg, Bugfixed)",
+     "output": "Assets/technos6809/common/xsleenaba.rom",
+     "canonical_output": "Assets/technos6809/common/xsleenaba.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "xsleenaba.zip",
+      "xsleena.zip"
+     ],
+     "sha256": "c5932142c7640f3c617e43b90e609e1cfc4299211b1999d0108fa2d875118b32",
+     "size": 1310848
+    },
+    {
+     "title": "Xain'd Sleena (Bootleg, Set 1)",
+     "output": "Assets/technos6809/common/xsleenab.rom",
+     "canonical_output": "Assets/technos6809/common/xsleenab.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "xsleenab.zip",
+      "xsleena.zip"
+     ],
+     "sha256": "6ac24d33804f4a564351494a7ee422744f44c072ade8ce372b29fb740255a86d",
+     "size": 1310848
+    },
+    {
+     "title": "Xain'd Sleena (Bootleg, Set 2)",
+     "output": "Assets/technos6809/common/xsleenabb.rom",
+     "canonical_output": "Assets/technos6809/common/xsleenabb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "xsleenabb.zip",
+      "xsleena.zip"
+     ],
+     "sha256": "dc3f2ddd98e2c0ae66400b79b32844fafe8852bdc4155d3bb4576bcec21785f4",
+     "size": 1310848
+    },
+    {
+     "title": "Xain'd Sleena (Japan)",
+     "output": "Assets/technos6809/common/xsleenaj.rom",
+     "canonical_output": "Assets/technos6809/common/xsleenaj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "xsleenaj.zip",
+      "xsleena.zip"
+     ],
+     "sha256": "56ef8e4ebdf7b3bfb3304aef346b4a06d1bce26242e43d5bb64649e061e0c241",
+     "size": 1310848
+    }
+   ],
+   "release_date": "2026-12-24",
+   "studio": "Technos Japan",
+   "description": "Double Dragon, China Gate, Xain'd Sleena, Battle Lane and more. 36 sets. Owner-tested on Analogue Pocket.",
+   "artwork_sha256": "7de99b77012ba4148aec90c9130e6522687b7de7482c4c01af43d88f980c4f9d",
+   "artwork_size": 299625,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/technos6809-7de99b77012ba414.jpg"
+  },
+  {
    "id": "the_berlin_wall",
    "title": "The Berlin Wall",
    "version": "1.0.0",
@@ -15701,7 +16591,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-24T02:54:36.807766+00:00",
+ "generated_at": "2026-12-24T22:06:53.882599+00:00",
  "previews": [
   {
    "id": "gals_panic_ii",
