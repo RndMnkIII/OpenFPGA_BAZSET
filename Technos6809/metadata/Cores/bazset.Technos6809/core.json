@@ -1,0 +1,46 @@
+{
+  "core": {
+    "magic": "APF_VER_1",
+    "metadata": {
+      "platform_ids": [
+        "technos6809"
+      ],
+      "shortname": "Technos6809",
+      "description": "Double Dragon, China Gate, Sleena, Battle Lane",
+      "author": "bazset",
+      "url": "https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Technos6809",
+      "version": "1.0.0",
+      "date_release": "2026-12-24"
+    },
+    "framework": {
+      "target_product": "Analogue Pocket",
+      "version_required": "1.1",
+      "sleep_supported": false,
+      "dock": {
+        "supported": true,
+        "analog_output": false
+      },
+      "hardware": {
+        "link_port": false,
+        "cartridge_adapter": -1
+      }
+    },
+    "cores": [
+      {
+        "name": "dragon",
+        "id": 0,
+        "filename": "dragon.rbf_r"
+      },
+      {
+        "name": "sleena",
+        "id": 1,
+        "filename": "sleena.rbf_r"
+      },
+      {
+        "name": "revenge",
+        "id": 2,
+        "filename": "revenge.rbf_r"
+      }
+    ]
+  }
+}

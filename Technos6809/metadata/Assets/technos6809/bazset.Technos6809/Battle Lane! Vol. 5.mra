@@ -1,0 +1,18 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Technos6809 1.0.0 -->
+  <name>Battle Lane! Vol. 5</name>
+  <setname>battlane</setname>
+  <rom index="0" zip="battlane.zip"><part>05 90 00 00 ff ff df ff ff ff 80 80 00 01 80 80 05 06 02 01 03 04 13 14 0d 0e 0a 09 0b 0c 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 11 12 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 df ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="7a6c3f02" name="da01-5" />
+        <part crc="85b4ed73" name="da00-5" offset="0x0" length="0x4000" />
+        <part repeat="0x4000">00</part>
+        <part crc="69d8dafe" name="da02-2" />
+        <part crc="85b4ed73" name="da00-5" offset="0x4000" length="0x4000" />
+        <part repeat="0x64000">00</part>
+        <part crc="9c6a51b3" name="da06" />
+        <part crc="56df4077" name="da07" />
+        <part repeat="0x74000">00</part>
+        <part crc="834829d4" name="da05" />
+        <part crc="f083fd4c" name="da04" />
+        <part crc="cf187f25" name="da03" />
+    </rom>
+</misterromdescription>

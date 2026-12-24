@@ -1,0 +1,3 @@
+dragon.rbf_r: worst setup slack +1.810 ns, no negative slack in any reported check
+sleena.rbf_r: worst setup slack +2.337 ns, no negative slack in any reported check
+revenge.rbf_r: worst setup slack +0.319 ns, no negative slack in any reported check

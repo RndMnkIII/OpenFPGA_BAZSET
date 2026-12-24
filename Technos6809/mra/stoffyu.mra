@@ -1,0 +1,22 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Technos6809 1.0.0 -->
+  <name>Super Toffy (Unico License)</name>
+  <setname>stoffyu</setname>
+  <rom index="0" zip="stoffyu.zip|stoffy.zip"><part>01 01 00 3b ff ff 17 00 89 ff 80 80 80 00 01 80 04 03 01 02 05 06 13 14 0c 0b 09 0a 0d 0e 11 12 16 07 0f 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 89 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="3c156610" name="u70.2" offset="0x8000" length="0x8000" />
+        <part crc="3c156610" name="u70.2" offset="0x0" length="0x8000" />
+        <part repeat="0x10000">00</part>
+        <part crc="541bd7f0" name="1.u142" offset="0x8000" length="0x8000" />
+        <part repeat="0x38000">00</part>
+        <part crc="83735d25" name="u35.7" />
+        <part repeat="0x10000">00</part>
+        <interleave input="8" output="16">
+            <part crc="9743a74d" name="u78.4" offset="0x0" length="0x10000" map="01" />
+            <part crc="f267109a" name="u77.3" offset="0x0" length="0x10000" map="10" />
+        </interleave>
+        <part repeat="0x60000">00</part>
+        <interleave input="8" output="16">
+            <part crc="ff190865" name="6.u80" offset="0x0" length="0x10000" map="01" />
+            <part crc="333d5b8a" name="5.u79" offset="0x0" length="0x10000" map="10" />
+        </interleave>
+    </rom>
+</misterromdescription>

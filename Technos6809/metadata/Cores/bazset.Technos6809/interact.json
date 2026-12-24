@@ -1,0 +1,40 @@
+{
+  "interact": {
+    "magic": "APF_VER_1",
+    "variables": [
+      {
+        "name": "DIP 1 flip bits",
+        "id": 11,
+        "type": "slider_u32",
+        "enabled": true,
+        "persist": false,
+        "address": "0x11000000",
+        "defaultval": 0,
+        "graphical": {
+          "signed": false,
+          "min": 0,
+          "max": 255,
+          "adjust_small": 1,
+          "adjust_large": 16
+        }
+      },
+      {
+        "name": "DIP 2 flip bits",
+        "id": 12,
+        "type": "slider_u32",
+        "enabled": true,
+        "persist": false,
+        "address": "0x11000004",
+        "defaultval": 0,
+        "graphical": {
+          "signed": false,
+          "min": 0,
+          "max": 255,
+          "adjust_small": 1,
+          "adjust_large": 16
+        }
+      }
+    ],
+    "messages": []
+  }
+}
