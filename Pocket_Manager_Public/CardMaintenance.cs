@@ -4,6 +4,9 @@ using System.Linq;
 using System.Text;
 using System.Drawing;
 using System.Diagnostics;
+using System.Globalization;
+using System.Reflection;
+using System.Text.RegularExpressions;
 using System.Threading;
 using System.Threading.Tasks;
 using System.Windows.Forms;
@@ -13,18 +16,33 @@ public static class CardMaintenance {
   if(drive.DriveType!=DriveType.Removable&&!(Directory.Exists(Path.Combine(root,"Cores"))&&Directory.Exists(Path.Combine(root,"Assets"))&&Directory.Exists(Path.Combine(root,"Platforms"))))throw new IOException("Select a removable Pocket card or a drive with the Pocket folder structure.");
   return root;
  }
- static string PS(string s){return "'"+s.Replace("'","''")+"'";}
- static string Encoded(string s){return Convert.ToBase64String(Encoding.Unicode.GetBytes(s));}
- static string SerialGuard(string root,uint serial){return "$ErrorActionPreference='Stop'; $v=Get-CimInstance Win32_LogicalDisk -Filter "+PS("DeviceID='"+root.Substring(0,2)+"'")+"; if(-not $v -or ($v.VolumeSerialNumber -replace '-','') -ne "+PS(serial.ToString("X8"))+"){throw 'Selected card changed or cannot be identified; operation refused.'}; ";}
  static bool Mounted(string root){try{return new DriveInfo(root).IsReady&&Directory.Exists(root);}catch{return false;}}
  static string LogPath(string kind){string dir=Path.Combine(Manager.Data,"logs");Directory.CreateDirectory(dir);return Path.Combine(dir,kind+"-"+DateTime.Now.ToString("yyyyMMdd-HHmmss")+"-"+Guid.NewGuid().ToString("N").Substring(0,6)+".txt");}
- static int RunCheck(string root,uint serial,string log,bool repair){
-  // Elevated Windows CHKDSK; no force dismount, sector scan, or format. EOF declines interactive prompts.
+static int RunCheck(string root,uint serial,string log,bool repair){
+  // Elevates this program in a check-only mode; it starts Windows CHKDSK directly, with no script host.
   CardValidation.RequireCard(root,serial,false);
-  string drive=root.Substring(0,2);string command="chkdsk.exe "+drive+(repair?" /F":"")+" <NUL";
-  string script="try{"+SerialGuard(root,serial)+"$out="+PS(log)+"; & cmd.exe /d /c "+PS(command)+" 2>&1 | Out-File -LiteralPath $out -Append -Encoding utf8; exit $LASTEXITCODE}catch{ $_ | Out-File -LiteralPath "+PS(log)+" -Append -Encoding utf8; exit 99}";
-  var info=new ProcessStartInfo("powershell.exe","-NoProfile -NonInteractive -EncodedCommand "+Encoded(script)){UseShellExecute=true,Verb="runas",WindowStyle=ProcessWindowStyle.Hidden};
+  string args="--chkdsk "+root.Substring(0,2)+" "+serial.ToString("X8")+" "+(repair?"repair":"scan")+" \""+log+"\"";
+  var info=new ProcessStartInfo(Application.ExecutablePath,args){UseShellExecute=true,Verb="runas"};
   using(var child=Process.Start(info)){if(child==null)throw new IOException("Windows did not start CHKDSK.");child.WaitForExit();return child.ExitCode;}
+ }
+ // Runs elevated, so every argument is checked again and the log is only ever created, never overwritten.
+ public static int RunElevatedCheck(string drive,string serialHex,string mode,string log){
+  try{
+   if(!Regex.IsMatch(drive,"^[A-Za-z]:$")||(mode!="scan"&&mode!="repair")||!Regex.IsMatch(Path.GetFileName(log),@"^sd-(check|repair)-\d{8}-\d{6}-[0-9a-f]{6}\.txt$"))return 99;
+   using(var stream=new FileStream(log,FileMode.CreateNew,FileAccess.Write,FileShare.Read))using(var writer=new StreamWriter(stream,Encoding.UTF8){AutoFlush=true}){
+    try{
+     CardValidation.RequireCard(drive+"\\",UInt32.Parse(serialHex,NumberStyles.HexNumber),false);
+     var oem=Encoding.GetEncoding(CultureInfo.CurrentCulture.TextInfo.OEMCodePage);
+     var info=new ProcessStartInfo(Path.Combine(Environment.SystemDirectory,"chkdsk.exe"),drive+(mode=="repair"?" /F":"")){UseShellExecute=false,CreateNoWindow=true,RedirectStandardInput=true,RedirectStandardOutput=true,RedirectStandardError=true,StandardOutputEncoding=oem,StandardErrorEncoding=oem};
+     var gate=new object();
+     using(var p=new Process{StartInfo=info}){
+      DataReceivedEventHandler save=(s,e)=>{if(e.Data!=null)lock(gate)writer.WriteLine(e.Data);};p.OutputDataReceived+=save;p.ErrorDataReceived+=save;
+      p.Start();p.StandardInput.Close(); // End of input declines interactive prompts.
+      p.BeginOutputReadLine();p.BeginErrorReadLine();p.WaitForExit();return p.ExitCode;
+     }
+    }catch(Exception e){writer.WriteLine(e.Message);return 99;}
+   }
+  }catch{return 99;}
  }
  public static void ShowCheck(IWin32Window owner,string sd,Action<string> log){
   string root;uint serial;try{root=ValidateTarget(sd);serial=CardFiles.ArtChange.Identity(root);}catch(Exception e){MessageBox.Show(owner,e.Message,"Select Pocket card");return;}
@@ -53,8 +71,17 @@ public static class CardMaintenance {
   using(var f=new Form{Text="Safely eject Pocket SD",ClientSize=new Size(480,150),StartPosition=FormStartPosition.CenterParent,BackColor=ArcadeTheme.Bg,ForeColor=ArcadeTheme.Ink}){
    var label=ArcadeTheme.Label("Asking Windows to safely eject "+root+"...",ArcadeTheme.Cyan,ArcadeTheme.Body(11));label.Dock=DockStyle.Fill;f.Controls.Add(label);bool busy=true;f.FormClosing+=(s,e)=>{if(busy)e.Cancel=true;};
    f.Shown+=async(s,e)=>{string result;try{result=await Task.Run(()=>{
-    CardValidation.RequireCard(root,serial,false);string script=SerialGuard(root,serial)+"$shell=New-Object -ComObject Shell.Application; $item=$shell.NameSpace(17).ParseName("+PS(root.Substring(0,2))+"); if(-not $item){throw 'Windows cannot identify this volume'}; $item.InvokeVerb('Eject');";
-    var info=new ProcessStartInfo("powershell.exe","-NoProfile -NonInteractive -STA -EncodedCommand "+Encoded(script)){UseShellExecute=false,CreateNoWindow=true};using(var p=Process.Start(info)){if(p==null)throw new IOException("Windows eject helper failed.");if(!p.WaitForExit(10000))return "Windows did not confirm ejection. Use the Windows Safely Remove Hardware tray icon.";if(p.ExitCode!=0)return "Windows refused eject; close any applications using the card and try again.";}
+    CardValidation.RequireCard(root,serial,false);string failure=null;
+    var shellThread=new Thread(()=>{try{
+      var type=Type.GetTypeFromProgID("Shell.Application");object shell=Activator.CreateInstance(type);
+      object computer=type.InvokeMember("NameSpace",BindingFlags.InvokeMethod,null,shell,new object[]{17});
+      object item=computer.GetType().InvokeMember("ParseName",BindingFlags.InvokeMethod,null,computer,new object[]{root.Substring(0,2)});
+      if(item==null)throw new IOException("Windows cannot identify this volume.");
+      item.GetType().InvokeMember("InvokeVerb",BindingFlags.InvokeMethod,null,item,new object[]{"Eject"});
+     }catch(Exception error){failure=(error.InnerException??error).Message;}}){IsBackground=true};
+    shellThread.SetApartmentState(ApartmentState.STA);shellThread.Start();
+    if(!shellThread.Join(10000))return "Windows did not confirm ejection. Use the Windows Safely Remove Hardware tray icon.";
+    if(failure!=null)return "Windows refused eject; close any applications using the card and try again.";
     for(int i=0;i<32;i++){if(!Mounted(root))return "Windows has unmounted "+root+". It is safe to remove the card.";Thread.Sleep(250);}
     return "Windows did not confirm ejection. Do not remove the card yet; use the Windows Safely Remove Hardware tray icon.";
    });}catch(Exception ex){result="Eject failed: "+ex.Message;}busy=false;label.Text=result;log(result);try{File.WriteAllText(LogPath("sd-eject"),DateTime.Now.ToString("s")+" | "+result);}catch{};var close=ArcadeTheme.Button("Close");close.Dock=DockStyle.Bottom;close.Click+=(o,x)=>f.Close();f.Controls.Add(close);};

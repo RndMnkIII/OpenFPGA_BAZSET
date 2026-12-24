@@ -114,6 +114,6 @@ public sealed class PublicWindow:Form{
 }
 
 static class Program{
- [STAThread] static int Main(string[] args){try{if(args.Length==2&&args[0]=="--apply-update")return PortableUpdate.Apply(args[1]);Application.EnableVisualStyles();Application.SetCompatibleTextRenderingDefault(false);using(var w=new PublicWindow(Manager.Startup(Path.Combine(Manager.Home,"catalogue.json")))){if(args.Length==2&&args[0]=="--post-update")w.Shown+=(s,e)=>PortableUpdate.ConfirmStartup(args[1]);Application.Run(w);}return 0;}catch(Exception e){MessageBox.Show(e.Message,"BAZSET Pocket Manager");return 1;}}
+ [STAThread] static int Main(string[] args){try{if(args.Length==2&&args[0]=="--apply-update")return PortableUpdate.Apply(args[1]);if(args.Length==5&&args[0]=="--chkdsk")return CardMaintenance.RunElevatedCheck(args[1],args[2],args[3],args[4]);Application.EnableVisualStyles();Application.SetCompatibleTextRenderingDefault(false);using(var w=new PublicWindow(Manager.Startup(Path.Combine(Manager.Home,"catalogue.json")))){if(args.Length==2&&args[0]=="--post-update")w.Shown+=(s,e)=>PortableUpdate.ConfirmStartup(args[1]);PortableUpdate.SweepLater();Application.Run(w);}return 0;}catch(Exception e){MessageBox.Show(e.Message,"BAZSET Pocket Manager");return 1;}}
 }
 
