@@ -756,5 +756,24 @@
   "packaging_source": "Mach_Breakers/artwork/machbreakers.bin",
   "owner_approved": true,
   "artwork_round_trip_exact": true
+ },
+ {
+  "id": "diverboy",
+  "name": "Diver Boy",
+  "kind": "Genuine title-screen art captured from the game, scaled; the menu image is the logo in grayscale on black",
+  "source_url": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/docs/assets/arcade/diver_boy/marquee-color.jpg",
+  "sha256": "65c9abfe03feb20179ba2b714003eb8c8dd9e58f7a2f204233f304523833f8bb",
+  "core_directory": "Diver_Boy",
+  "published_package": "Diver_Boy/DiverBoy_Pocket.zip",
+  "platform_image": "Platforms/_images/diverboy.bin",
+  "artwork_bin_sha256": "49b4bbc26971976d6199d9eed6ad77ffc6d953bab55fe903abdccbf67430166f",
+  "new_zip_sha256": "907d7899c69a80b86da64a54ef81db053ddb28cb83cbbc3478a2605ee03be9e8",
+  "new_zip_bytes": 645771,
+  "bitstream_sha256": {
+   "Cores/bazset.DiverBoy/bitstream.rbf_r": "a7a838c2927f73e25eb9eea52849c2889b8f775709f28fe606c88253e3b710fd"
+  },
+  "packaging_source": "Diver_Boy/artwork/diverboy.bin",
+  "owner_approved": true,
+  "artwork_round_trip_exact": true
  }
 ]

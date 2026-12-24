@@ -48,6 +48,7 @@ A fresh install includes the menu picture when you copy the full `Platforms` fol
 | [Space Gun](../Space_Gun/) | `Platforms/_images/spacegun.bin` | [View](assets/marquees/spacegun.png) |
 | [The Outfoxies](../The_Outfoxies/) | `Platforms/_images/outfoxies.bin` | [View](assets/marquees/outfoxies.png) |
 | [Mach Breakers](../Mach_Breakers/) | `Platforms/_images/machbreakers.bin` | [View](assets/marquees/machbreakers.png) |
+| [Diver Boy](../Diver_Boy/) | `Platforms/_images/diverboy.bin` | [View](assets/marquees/diverboy.png) |
 | [Qix](../Qix/) | `Platforms/_images/qix.bin` | [View](assets/marquees/qix.png) |
 | [Kyugo Arcade Collection](../Kyugo_Arcade_Collection/) | `Platforms/_images/kyugo.bin` | [View](assets/marquees/kyugo.png) |
 | [UPL Arcade Collection](../UPL_Arcade_Collection/) | `Platforms/_images/uplarcade.bin` | [View](assets/marquees/uplarcade.png) |
@@ -158,6 +159,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 | [Puckman Multi](../Puckman_Multi/) — 1.1.0 | Your MAME sets; use **BUILD ALL GAMES** | `Assets/pacman_bf/common/roms/<set>.rom` |
 | [The Outfoxies](../The_Outfoxies/) — 1.0.0 | `outfxies.zip` + `namcoc75.zip` | `Assets/outfoxies/common/outfoxies.rom` |
 | [Mach Breakers](../Mach_Breakers/) — 1.0.0 | `machbrkr.zip` + `namcoc75.zip` | `Assets/machbreakers/common/machbreakers.rom` |
+| [Diver Boy](../Diver_Boy/) — 1.0.0 | `diverboy.zip` | `Assets/diverboy/common/diverboy.rom` |
 | [Pack 'n Bang Bang](../Pack_n_Bang_Bang/) — 1.0.1 | `packbang.zip` | `Assets/packbang/common/packbang.rom` |
 | [Sega System 1 / System 2](../Sega_System_1_2/) — 1.0.1 | [59 selectable sets — matching archives](../Sega_System_1_2/README.md) | `Assets/segasys12/common/` — use the builder’s exact generated filenames |
 | [Sega System E Arcade Multi](../Sega_System_E/) — 1.0.1 | [9 selectable sets — matching archives](../Sega_System_E/README.md) | `Assets/segasysteme/bazset.SegaSystemE/roms/` — use the builder’s exact generated filenames |

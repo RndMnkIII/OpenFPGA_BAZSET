@@ -1,5 +1,11 @@
 ## December 17, 2026 - Pocket Manager v0.1.5.2
 
+## December 23, 2026 - Diver Boy 1.0.0
+
+- Released Diver Boy 1.0.0, owner-tested on Analogue Pocket.
+- Includes a Windows ROM Builder and one MRA recipe. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Diver_Boy/DiverBoy_Pocket.zip) · [Game guide](../Diver_Boy/README.md)
+
 ## December 23, 2026 - The Outfoxies 1.0.0
 
 - Released The Outfoxies 1.0.0 (World version), owner-tested on Analogue Pocket.
