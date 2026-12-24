@@ -14,5 +14,17 @@
   "mra_parity": "byte-identical to builder output (mra-tools-c cbd01ba)",
   "roms_in_zip": false,
   "worst_setup_slack_ns": 0.091,
-  "permissions": "NB-2 core GPL-3.0-or-later (Kyle Lester); TG68K.C LGPL-3.0-or-later; BAZFRAME and Pocket port by BAZSET"
+  "permissions": "NB-2 core GPL-3.0-or-later (Kyle Lester); TG68K.C LGPL-3.0-or-later; BAZFRAME and Pocket port by BAZSET",
+  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)",
+  "public_core_commit": "8cd9f5e2f78343a005529658e8b5364d77ec9007",
+  "verified_public_zip": true,
+  "verified_public_builder": true,
+  "manager_catalogue_commit": "8e003101cdae163b13dbed7713a0b1b3b2d7f884",
+  "manager_install_test": "PASS from live catalogue, isolated card folder, real local ROM",
+  "site_url": "https://bazset.github.io/OpenFPGA_BAZSET/#the_outfoxies",
+  "site_deployed": true,
+  "library_issue": "https://github.com/openfpga-library/analogue-pocket/issues/2492",
+  "library_registration_pr": "https://github.com/openfpga-library/analogue-pocket/pull/2495",
+  "library_validator_run": "https://github.com/openfpga-library/analogue-pocket/actions/runs/51493573774",
+  "library_inventory": "Tracked in sources.yml 2026-12-23; core listing pending the Library scheduled update"
 }

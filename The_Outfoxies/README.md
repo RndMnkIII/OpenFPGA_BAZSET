@@ -42,7 +42,7 @@ The Outfoxies drops two hired killers into one stage and lets them use anything 
 
 <table>
 <tr><td align="center" width="50%"><img src="../docs/assets/references/the_outfoxies/title.webp" alt="The Outfoxies: Title screen" width="380"><br><b>Title screen</b></td><td align="center" width="50%"><img src="../docs/assets/references/the_outfoxies/select.webp" alt="The Outfoxies: Character select" width="380"><br><b>Character select</b></td></tr>
-<tr><td align="center" width="50%"><img src="../docs/assets/references/the_outfoxies/intro.webp" alt="The Outfoxies: The seven assassins" width="380"><br><b>The seven assassins</b></td><td align="center" width="50%"><img src="../docs/assets/references/the_outfoxies/fight.webp" alt="The Outfoxies: The bomber stage" width="380"><br><b>The bomber stage</b></td></tr>
+<tr><td align="center" width="50%"><img src="../docs/assets/references/the_outfoxies/intro.webp" alt="The Outfoxies: Your six rivals" width="380"><br><b>Your six rivals</b></td><td align="center" width="50%"><img src="../docs/assets/references/the_outfoxies/fight.webp" alt="The Outfoxies: The bomber stage" width="380"><br><b>The bomber stage</b></td></tr>
 </table>
 
 *Captured from this core's video output in simulation, not photographed on a Pocket. Game imagery belongs to Bandai Namco Entertainment.*
