@@ -1,0 +1,27 @@
+('hold', 'audio0|audio0') 0.171 Fast 1100mV 0C Model
+('hold', 'bridge_spiclk|bridge_spiclk') 0.153 Fast 1100mV 0C Model io_bridge_peripheral:ibs|rx_dat[4]|io_bridge_peripheral:ibs|rx_byte[4]
+('hold', 'bridge_spiclk|clk_74a') 1.49 Fast 1100mV 0C Model 
+('hold', 'clk_74a|clk_74a') 0.125 Fast 1100mV 0C Model
+('hold', 'dram_clk_pin|video0') 0.302 Fast 1100mV 0C Model dram_dq[12]|bf_nb2_apf_core:ic|bf_nb2_guest:game|nb2_core:board|nb2_sdram:sdram|dq_q[12]
+('hold', 'video0|dram_clk_pin') 3.482 Slow 1100mV 85C Model 
+('hold', 'video0|video0') 0.124 Fast 1100mV 0C Model
+('hold', 'video0|video1') 0.144 Fast 1100mV 0C Model
+('hold', 'video1|video1') 0.17 Fast 1100mV 0C Model
+('recovery', 'audio0|audio0') 79.308 Slow 1100mV 85C Model 
+('recovery', 'clk_74a|clk_74a') 2.149 Slow 1100mV 85C Model 
+('recovery', 'video0|video0') 4.301 Slow 1100mV 85C Model 
+('removal', 'audio0|audio0') 0.31 Fast 1100mV 0C Model
+('removal', 'clk_74a|clk_74a') 0.419 Fast 1100mV 0C Model
+('removal', 'video0|video0') 0.267 Fast 1100mV 0C Model
+('setup', 'audio0|audio0') 76.513 Slow 1100mV 85C Model 
+('setup', 'bridge_spiclk|bridge_spiclk') 10.308 Slow 1100mV 85C Model 
+('setup', 'bridge_spiclk|clk_74a') 4.911 Slow 1100mV 85C Model 
+('setup', 'clk_74a|clk_74a') 0.88 Slow 1100mV 85C Model
+('setup', 'clk_74a|video0') 3.808 Slow 1100mV 0C Model 
+('setup', 'dram_clk_pin|video0') 1.054 Slow 1100mV 85C Model 
+('setup', 'video0|audio0') 57.193 Slow 1100mV 85C Model 
+('setup', 'video0|dram_clk_pin') 2.008 Slow 1100mV 0C Model 
+('setup', 'video0|video0') 0.2 Slow 1100mV 85C Model
+('setup', 'video0|video1') 5.953 Slow 1100mV 85C Model 
+('setup', 'video1|video1') 159.032 Slow 1100mV 85C Model 
+NEGATIVE PAIRS: 0

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Atlantic City Action</name>
+  <setname>acitya</setname>
+  <rom index="0" md5="none" zip="acitya.zip|bwcasino.zip">
+    <part crc="261c2fdc" name="aca_u2.bin" />
+    <part crc="05fab4ca" name="aca_u3.bin" />
+    <part repeat="0xC000">00</part>
+    <part crc="7f2dd2c9" name="aca_5e.bin" offset="0x0" length="0x1000" />
+    <part crc="7f2dd2c9" name="aca_5e.bin" offset="0x0" length="0x1000" />
+    <part repeat="0xE000">00</part>
+    <part crc="133bb744" name="aca_7f.bin" />
+    <part crc="8e29208f" name="aca_4a.bin" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="82s126.1m" />
+    <part repeat="14080">00</part>
+    <part>0c 90 00 00 ff ff fe 00 ff ff 80 80 02 80 80 80 05 06 07 08 16 11 00 00 00 00 00 00 16 20 21 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff fe ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

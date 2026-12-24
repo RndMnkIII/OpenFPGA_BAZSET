@@ -43,6 +43,12 @@ A fresh install includes the menu picture when you copy the full `Platforms` fol
 | [Zero Team USA](../Zero_Team_USA/) | `Platforms/_images/zeroteamusa.bin` | [View](assets/marquees/zeroteamusa.png) |
 | [Taito F2 Arcade Collection](../Taito_F2/) | `Platforms/_images/taitof2.bin` | [View](assets/marquees/taitof2.png) |
 | [Galaxian Hardware](../Galaxian_Hardware/) | `Platforms/_images/galaxianhw.bin` | [View](assets/marquees/galaxianhw.png) |
+| [Puckman Multi](../Puckman_Multi/) | `Platforms/_images/pacman_bf.bin` | [View](assets/marquees/pacman_bf.png) |
+| [Chase H.Q.](../Chase_HQ/) | `Platforms/_images/chasehq.bin` | [View](assets/marquees/chasehq.png) |
+| [Space Gun](../Space_Gun/) | `Platforms/_images/spacegun.bin` | [View](assets/marquees/spacegun.png) |
+| [The Outfoxies](../The_Outfoxies/) | `Platforms/_images/outfoxies.bin` | [View](assets/marquees/outfoxies.png) |
+| [Mach Breakers](../Mach_Breakers/) | `Platforms/_images/machbreakers.bin` | [View](assets/marquees/machbreakers.png) |
+| [Diver Boy](../Diver_Boy/) | `Platforms/_images/diverboy.bin` | [View](assets/marquees/diverboy.png) |
 | [Qix](../Qix/) | `Platforms/_images/qix.bin` | [View](assets/marquees/qix.png) |
 | [Kyugo Arcade Collection](../Kyugo_Arcade_Collection/) | `Platforms/_images/kyugo.bin` | [View](assets/marquees/kyugo.png) |
 | [UPL Arcade Collection](../UPL_Arcade_Collection/) | `Platforms/_images/uplarcade.bin` | [View](assets/marquees/uplarcade.png) |
@@ -134,6 +140,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 | [Bonk's Adventure](../Bonks_Adventure/) — 1.0.0 | `bonkadv.zip` | `Assets/bonkadv/common/bonkadv.rom` |
 | [Bonze Adventure](../Bonze_Adventure/) — 1.0.1 | `bonzeadv.zip` + `cchip.zip`<br>`jigkmgri.zip` + `bonzeadv.zip` + `cchip.zip` | `Assets/bonzeadv/common/Bonze Adventure (World).rom`<br>`Assets/bonzeadv/common/Jigoku Meguri (Japan).rom` |
 | [Chack'n Pop](../Chack_n_Pop/) — B01 | `chaknpop.zip` | `Assets/chaknpop/common/chaknpop.rom` |
+| [Chase H.Q.](../Chase_HQ/) — 1.0.0 | `chasehq.zip` | `Assets/chasehq/common/chasehq.rom` |
 | [Diamond Run](../Diamond_Run/) — 1.0.0 | `diamrun.zip` | `Assets/diamrun/common/diamrun.rom` |
 | [Dooyong Arcade](../Dooyong_Arcade/) — 1.0.0 | [25 selectable sets — matching archives](../Dooyong_Arcade/README.md) | `Assets/dooyong/bazset.Dooyong/roms/` — use the builder’s exact generated filenames |
 | [Dragon Gun](../Dragon_Gun/) - 1.0.0 | [US and Japan DGR2 builder](../Dragon_Gun/ROM_BUILDER_GUIDE.md) | Assets/dragngun/bazset.DragonGun/ - exact .rom files |
@@ -149,11 +156,16 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 | [Mug Smashers](../Mug_Smashers/) — 1.0.0 | `mugsmash.zip` | `Assets/mugsmash/common/mugsmash.rom` |
 | [Mysterious Stones](../Mysterious_Stones/) — 1.0.0 | `mystston.zip`<br>`myststono.zip` + `mystston.zip`<br>`myststonoi.zip` + `mystston.zip` | `Assets/mystston/common/mystston.rom`<br>`Assets/mystston/common/myststono.rom`<br>`Assets/mystston/common/myststonoi.rom` |
 | [Nintendo 8080 Arcade Collection](../Nintendo_8080/) — 1.0.1 | `sheriff.zip`<br>`spacefev.zip`<br>`highsplt.zip`<br>`spacelnc.zip`<br>`helifire.zip`<br>`bandido.zip` + `sheriff.zip` | `Assets/nintendo8080/common/sheriff.rom`<br>`Assets/nintendo8080/common/spacefev.rom`<br>`Assets/nintendo8080/common/highsplt.rom`<br>`Assets/nintendo8080/common/spacelnc.rom`<br>`Assets/nintendo8080/common/helifire.rom`<br>`Assets/nintendo8080/common/Bandido.rom` |
+| [Puckman Multi](../Puckman_Multi/) — 1.1.0 | Your MAME sets; use **BUILD ALL GAMES** | `Assets/pacman_bf/common/roms/<set>.rom` |
+| [The Outfoxies](../The_Outfoxies/) — 1.0.0 | `outfxies.zip` + `namcoc75.zip` | `Assets/outfoxies/common/outfoxies.rom` |
+| [Mach Breakers](../Mach_Breakers/) — 1.0.0 | `machbrkr.zip` + `namcoc75.zip` | `Assets/machbreakers/common/machbreakers.rom` |
+| [Diver Boy](../Diver_Boy/) — 1.0.0 | `diverboy.zip` | `Assets/diverboy/common/diverboy.rom` |
 | [Pack 'n Bang Bang](../Pack_n_Bang_Bang/) — 1.0.1 | `packbang.zip` | `Assets/packbang/common/packbang.rom` |
 | [Sega System 1 / System 2](../Sega_System_1_2/) — 1.0.1 | [59 selectable sets — matching archives](../Sega_System_1_2/README.md) | `Assets/segasys12/common/` — use the builder’s exact generated filenames |
 | [Sega System E Arcade Multi](../Sega_System_E/) — 1.0.1 | [9 selectable sets — matching archives](../Sega_System_E/README.md) | `Assets/segasysteme/bazset.SegaSystemE/roms/` — use the builder’s exact generated filenames |
 | [Seicross Arcade Multi](../Seicross/) — 1.0.2 | `seicross.zip`<br>`friskyt.zip`<br>`radrad.zip`<br>`sectrzon.zip` + `seicross.zip`<br>`radradj.zip` + `radrad.zip` | `Assets/seicross/bazset.Seicross/roms/seicross.rom`<br>`Assets/seicross/bazset.Seicross/roms/friskyt.rom`<br>`Assets/seicross/bazset.Seicross/roms/radrad.rom`<br>`Assets/seicross/bazset.Seicross/roms/sectrzon.rom`<br>`Assets/seicross/bazset.Seicross/roms/Radical Radial (Japan).rom` |
 | [Solomon's Key](../Solomons_Key/) — 1.0.0 | `solomon.zip` | `Assets/solomon/common/solomon.rom` |
+| [Space Gun](../Space_Gun/) — 1.0.0 | `spacegun.zip` | `Assets/spacegun/common/spacegun.rom` |
 | [Sunsoft Arcade Collection](../Sunsoft_Arcade_Collection/) — 1.0.1 | `ikki.zip`<br>`markham.zip`<br>`strnskil.zip`<br>`banbam.zip`<br>`farmer.zip` + `ikki.zip`<br>`guiness.zip` + `strnskil.zip`<br>`pettanp.zip` + `banbam.zip` | `Assets/ikkisunsoft/common/ikki.rom`<br>`Assets/ikkisunsoft/common/markham.rom`<br>`Assets/ikkisunsoft/common/strnskil.rom`<br>`Assets/ikkisunsoft/common/banbam.rom`<br>`Assets/ikkisunsoft/common/farmer.rom`<br>`Assets/ikkisunsoft/common/guiness.rom`<br>`Assets/ikkisunsoft/common/pettanp.rom` |
 | [Taito F2 Arcade Collection](../Taito_F2/) — 1.0.1 | [42 selectable sets — matching archives](../Taito_F2/README.md) | `Assets/taitof2/common/roms/` — use the builder’s exact generated filenames |
 | [Taito L System](../Taito_L_System/) — 1.0.0 | [35 selectable sets — matching archives](../Taito_L_System/README.md) | `Assets/taitol/bazset.TaitoLSystem/roms/` — use the builder’s exact generated filenames |
@@ -175,7 +187,7 @@ Regional sets may also need their parent ZIP (shown with `+`); merged sets may c
 
 **Gals Panic II experimental (P029):** Use the matching included ROM Builder with your own regional MAME archives. Build to a normal folder, leave direct installation unchecked, and copy the generated .rom to Assets/gp2_bazset/common/. See [known issues and installation](../Gals_Panic_II/).
 
-**[Capcom CPS III P1240](../CPS3/) is in development.** In the public Pocket Manager, enable experimental downloads in Settings and refresh the catalogue. Select Capcom CPS III under In development and supply your own MAME 0.289 ZIPs. For a manual install, use `PC Tools/BAZSET_CPS3_ROM_Builder.exe` inside the P1240 download. Back up older images and rebuild them in a clean folder. P1240 is in development. Setup timing failed by 6.307 ns. Second Impact runs slowly and can show missing or scrambled fighters. Red Earth can show black lines. Third Strike may briefly show corrupted character graphics at fight load. Full boot regression testing is incomplete.
+**[Capcom CPS III 1.0.0](../CPS3/)** covers all six games. Use the public Pocket Manager, or `PC Tools/BAZSET_CPS3_ROM_Builder.exe` inside the download, with your own MAME 0.289 ZIPs. If you built 2nd Impact for the 0.1240.0 preview, build it again. The builder replaces that older file for you and leaves any other different file alone.
 
 **Galaxian Hardware (released 1.0.1):** [23 selectable sets](../Galaxian_Hardware/#games). Run the supplied Windows GUI, select your own MAME ZIP directory and write output into `Assets/galaxianhw/common/`. See the [complete setup and list](../Galaxian_Hardware/).
 

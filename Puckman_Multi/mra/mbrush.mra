@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Magic Brush (Bootleg Of Crush Roller)</name>
+  <setname>mbrush</setname>
+  <rom index="0" md5="none" zip="mbrush.zip|crush.zip">
+    <part crc="750fbff7" name="mbrush.6e" />
+    <part crc="27eb4299" name="mbrush.6f" />
+    <part crc="d297108e" name="mbrush.6h" />
+    <part crc="6fd719d0" name="mbrush.6j" />
+    <part repeat="0xC000">00</part>
+    <part crc="c7617198" name="tpa" />
+    <part crc="c15b6967" name="mbrush.5h" />
+    <part crc="d5bc5cb8" name="mbrush.5f" />
+    <part crc="d35d1caf" name="tpd" />
+    <part repeat="0xE000">00</part>
+    <part crc="2fc650bd" name="82s123.7f" />
+    <part crc="63efb927" name="2s140.4a" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="82s126.1m" />
+    <part repeat="14080">00</part>
+    <part>09 91 00 00 ef 6f 39 00 ff ff 00 80 02 80 80 80 01 03 04 02 00 11 12 16 09 0b 0c 0a 00 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ef 6f 39 ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

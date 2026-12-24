@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Pac-Man (Hearts)</name>
+  <setname>pacheart</setname>
+  <rom index="0" md5="none" zip="pacheart.zip|puckman.zip">
+    <part crc="d844b679" name="pacheart1.6e" />
+    <part crc="b9152a38" name="pacheart.pg2" />
+    <part crc="7d177853" name="pacheart2.6f" />
+    <part crc="842d6574" name="pacheart.pg4" />
+    <part crc="9045a44c" name="pacheart3.6h" />
+    <part crc="888f3c3e" name="pacheart7.6n" />
+    <part crc="f5265c10" name="pacheart.pg7" />
+    <part crc="1a21a381" name="pacheart.pg8" />
+    <part repeat="0xC000">00</part>
+    <part crc="c62bbabf" name="pacheart.ch1" />
+    <part crc="3591b89d" name="chg2" />
+    <part crc="ca8c184c" name="pacheart.ch3" />
+    <part crc="1b1d9096" name="pacheart.ch4" />
+    <part repeat="0xE000">00</part>
+    <part crc="2fc650bd" name="82s123.7f" />
+    <part crc="3eb3a8e4" name="82s126.4a" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="82s126.1m" />
+    <part repeat="14080">00</part>
+    <part>00 91 00 00 ff ff c9 00 ff ff 00 01 02 80 80 80 01 03 04 02 25 11 12 16 09 0b 0c 0a 00 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff c9 ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

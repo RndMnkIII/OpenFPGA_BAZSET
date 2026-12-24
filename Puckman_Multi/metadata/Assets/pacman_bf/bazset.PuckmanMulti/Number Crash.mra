@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Number Crash</name>
+  <setname>numcrash</setname>
+  <rom index="0" md5="none" zip="numcrash.zip">
+    <part crc="c85a79ba" name="nc-1.6e" />
+    <part crc="20e6c64d" name="nc-5.6k" />
+    <part crc="a9d50002" name="nc-2.6f" />
+    <part crc="7b8de692" name="nc-6.6m" />
+    <part crc="e47f7cf3" name="nc-3.6h" />
+    <part repeat="0x800">00</part>
+    <part crc="d9dee8cd" name="nc-4.6j" />
+    <part repeat="0x4800">00</part>
+    <part crc="440c67e4" name="nc-7.6n" />
+    <part crc="7dabb3e5" name="nc-8.6p" />
+    <part repeat="0x6000">00</part>
+    <part crc="6a30b507" name="nc-9.5e" />
+    <part crc="5f54d8e6" name="nc-11.5h" />
+    <part crc="bdd352db" name="nc-10.5f" />
+    <part crc="b104a8a9" name="nc-12.5j" />
+    <part repeat="0xE000">00</part>
+    <part crc="2fc650bd" name="7051p1.7f" />
+    <part crc="2bc5d339" name="7052.4a" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="7611p3.1m" />
+    <part repeat="14080">00</part>
+    <part>0f 91 00 00 bf ff f8 ff ff ff 00 80 02 80 80 80 01 04 03 02 25 00 00 00 05 00 00 00 00 11 13 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 bf ff f8 ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Pacman Club (Argentina)</name>
+  <setname>clubpacma</setname>
+  <rom index="0" md5="none" zip="clubpacma.zip|clubpacm.zip">
+    <part crc="6d79d3f2" name="new_club.bin" offset="0x0" length="0x4000" />
+    <part repeat="0x4000">00</part>
+    <part crc="6d79d3f2" name="new_club.bin" offset="0x4000" length="0x4000" />
+    <part repeat="0x4000">00</part>
+    <part crc="93933d1d" name="12.5e" />
+    <part crc="7409fbec" name="14.5h" />
+    <part crc="22b0188a" name="13.5f" />
+    <part crc="50c7477d" name="15.5j" />
+    <part repeat="0xE000">00</part>
+    <part crc="2fc650bd" name="n82s123n.7f" />
+    <part crc="3eb3a8e4" name="m7611.4a" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="m7611.1m" />
+    <part repeat="14080">00</part>
+    <part>11 91 08 00 ff ff c9 ff ff ff 80 01 02 80 80 80 01 03 04 02 00 11 12 16 09 0b 0c 0a 16 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff c9 ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

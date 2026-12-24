@@ -1,0 +1,68 @@
+{
+  "interact": {
+    "magic": "APF_VER_1",
+    "variables": [
+      {
+        "name": "Aim Speed",
+        "id": 1,
+        "type": "list",
+        "enabled": true,
+        "persist": true,
+        "address": "0x11000008",
+        "defaultval": 0,
+        "options": [
+          {
+            "name": "High",
+            "value": 0
+          },
+          {
+            "name": "Highest",
+            "value": 1
+          },
+          {
+            "name": "Lowest",
+            "value": 2
+          },
+          {
+            "name": "Low",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "name": "Aim Reticles",
+        "id": 2,
+        "type": "list",
+        "enabled": true,
+        "persist": true,
+        "address": "0x1100000c",
+        "defaultval": 1,
+        "options": [
+          {
+            "name": "Off",
+            "value": 0
+          },
+          {
+            "name": "Auto (Joypads)",
+            "value": 1
+          },
+          {
+            "name": "Always",
+            "value": 2
+          }
+        ]
+      },
+      {
+        "name": "Service input",
+        "id": 3,
+        "type": "check",
+        "enabled": true,
+        "persist": false,
+        "address": "0x11000010",
+        "defaultval": 0,
+        "value": 1,
+        "value_off": 0
+      }
+    ]
+  }
+}

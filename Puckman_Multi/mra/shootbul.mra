@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Shoot The Bull</name>
+  <setname>shootbul</setname>
+  <rom index="0" md5="none" zip="shootbul.zip">
+    <part crc="25daa5e9" name="sb6e.cpu" />
+    <part crc="92144044" name="sb6f.cpu" />
+    <part crc="43b7f99d" name="sb6h.cpu" />
+    <part crc="bc4d3bbf" name="sb6j.cpu" />
+    <part repeat="0xC000">00</part>
+    <part crc="07c6c5aa" name="sb5e.cpu" />
+    <part crc="eaec6837" name="sb5f.cpu" />
+    <part repeat="0xE000">00</part>
+    <part crc="ec578b98" name="7f.rom" />
+    <part crc="81a6b30f" name="4a.rom" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="82s126.1m" />
+    <part repeat="14080">00</part>
+    <part>00 90 03 20 f0 f0 ff 00 ff ff 80 01 02 80 80 80 18 19 1a 1b 00 11 12 17 1c 1d 1e 1f 00 05 13 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 f0 f0 ff ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

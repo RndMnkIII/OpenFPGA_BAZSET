@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket ROM recipe; contains no game ROM data. Not a MiSTer launcher. -->
+  <name>The Outfoxies (World)</name>
+  <setname>outfxies</setname>
+  <mameversion>0289</mameversion>
+  <manufacturer>Namco</manufacturer>
+  <year>1994</year>
+  <!-- Exact Pocket output: outfoxies.rom; 38289408 bytes; SHA-256 9f55ad51ecd9dfb454b1dffea82d2b0cc59cde12e41a11d315df13df864142fa -->
+  <rom index="0" zip="outfxies.zip|namcoc75.zip" md5="none">
+    <part name="ou1obj0l.4c" crc="1b4f7184" length="2097152" />
+    <part name="ou1obj0u.8c" crc="d0a69794" length="2097152" />
+    <part name="ou1obj1l.4b" crc="48a93e84" length="2097152" />
+    <part name="ou1obj1u.8b" crc="999de386" length="2097152" />
+    <part name="ou1obj2l.4a" crc="30386cd0" length="2097152" />
+    <part name="ou1obj2u.8a" crc="ccada5f8" length="2097152" />
+    <part name="ou1obj3l.6c" crc="5f41b44e" length="2097152" />
+    <part name="ou1obj3u.9c" crc="bc852c8e" length="2097152" />
+    <part name="ou1obj4l.6b" crc="99a5f9d7" length="2097152" />
+    <part name="ou1obj4u.9b" crc="70ecaabb" length="2097152" />
+    <part name="ou1-rot0.3d" crc="a50c67c8" length="2097152" />
+    <part name="ou1-rot1.3c" crc="14866780" length="2097152" />
+    <part name="ou1-rot2.3b" crc="55ccf3af" length="2097152" />
+    <part name="ou1-scr0.1d" crc="b3b3f2e9" length="2097152" />
+    <part name="ou1voi0.6n" crc="2d8fb271" length="2097152" />
+    <part name="ou1shas.12s" crc="9bcb0397" length="2097152" />
+    <part name="ou1shar.18s" crc="fbb48194" length="2097152" />
+    <part name="ou2_mpru.11d" crc="ab5083fb" length="524288" />
+    <part name="ou2_mprl.11c" crc="f414a32e" length="524288" />
+    <part name="ou1dat0.20a" crc="1a49aead" length="524288" />
+    <part name="ou1dat1.20b" crc="63bb119d" length="524288" />
+    <part name="ou1spr0.5b" crc="60cee566" length="524288" />
+    <part name="c75.bin" crc="42f539a5" length="16384" />
+  </rom>
+</misterromdescription>

@@ -1,0 +1,8 @@
+Diver Boy (Gamart, 1992) - BAZSET Analogue Pocket port, 1.0.0 / P001.
+Combined work: GPL-3.0. Source: https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Diver_Boy/source
+Arcade core, Pocket port, BAZFRAME and ROM Builder: BAZSET. Hardware behaviour follows MAME research.
+fx68k 68000 core: Copyright (C) Jorge Cwik, GPL-3.0. https://github.com/ijor/fx68k
+TV80 Z80 core: Copyright (C) 2004 Guy Hutchison, MIT-style licence. https://github.com/hutch31/tv80
+Analogue APF files: Analogue's terms apply. Intel megafunctions: Intel's terms apply.
+Diver Boy and its artwork belong to their respective owners.
+Not affiliated with or endorsed by them. No game ROMs included.

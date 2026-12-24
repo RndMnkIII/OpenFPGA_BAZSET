@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Ms. Pac-Man (Elmac Bootleg, Later)</name>
+  <setname>mspacmane2</setname>
+  <rom index="0" md5="none" zip="mspacmane2.zip|mspacman.zip">
+    <part crc="3ad0ae2f" name="mpe1.6e" />
+    <part crc="0d32de5e" name="mpe2.6f" />
+    <part crc="1821ee0b" name="mpe3.6h" />
+    <part crc="d5e5d2aa" name="mpe4.6j" />
+    <part repeat="0x4000">00</part>
+    <part crc="8c3e6de6" name="mpe5.6l" />
+    <part crc="375f0693" name="mpe6.6m" />
+    <part repeat="0x6000">00</part>
+    <part crc="93933d1d" name="mpe7.5e" />
+    <part crc="7409fbec" name="mpe9.5h" />
+    <part crc="22b0188a" name="mpe8.5f" />
+    <part crc="50c7477d" name="mpe10.5j" />
+    <part repeat="0xE000">00</part>
+    <part crc="2c3cc909" name="8h" />
+    <part crc="4c8e83a4" name="4a" />
+    <part repeat="0x6E0">00</part>
+    <part crc="7b1f9b71" name="1m" />
+    <part repeat="14080">00</part>
+    <part>04 91 00 00 ff ff c9 00 ff ff 00 01 02 80 80 80 01 03 04 02 25 11 12 16 09 0b 0c 0a 00 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff c9 ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Crush Roller (Set 5)</name>
+  <setname>crush5</setname>
+  <rom index="0" md5="none" zip="crush5.zip|crush.zip">
+    <part crc="adbd21f7" name="crtwt.2" offset="0x8000" length="0x8000" />
+    <part crc="adbd21f7" name="crtwt.2" offset="0x0" length="0x8000" />
+    <part crc="4250a9ea" name="crtwt.1" offset="0x0" length="0x800" />
+    <part crc="4250a9ea" name="crtwt.1" offset="0x1000" length="0x800" />
+    <part crc="4250a9ea" name="crtwt.1" offset="0x800" length="0x800" />
+    <part crc="4250a9ea" name="crtwt.1" offset="0x1800" length="0x800" />
+    <part crc="4250a9ea" name="crtwt.1" offset="0x2000" length="0x800" />
+    <part crc="4250a9ea" name="crtwt.1" offset="0x3000" length="0x800" />
+    <part crc="4250a9ea" name="crtwt.1" offset="0x2800" length="0x800" />
+    <part crc="4250a9ea" name="crtwt.1" offset="0x3800" length="0x800" />
+    <part repeat="0xC000">00</part>
+    <part crc="2fc650bd" name="82s123.7f" />
+    <part crc="2bc5d339" name="82s129.bin" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="82s126.1m" />
+    <part repeat="14080">00</part>
+    <part>00 91 00 08 ef 6f 31 00 ff ff 00 80 02 80 80 80 01 03 04 02 00 11 12 16 09 0b 0c 0a 00 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ef 6f 31 ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

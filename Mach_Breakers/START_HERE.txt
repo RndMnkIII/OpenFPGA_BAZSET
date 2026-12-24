@@ -1,0 +1,9 @@
+BAZSET Mach Breakers - 1.0.0 / P001
+1. Extract Cores, Assets and Platforms to the root of your Pocket SD card.
+2. Put your own machbrkr.zip (World version) and namcoc75.zip in one folder.
+3. Run BAZSET_MachBreakers_ROM_Builder.exe on Windows. Choose that folder,
+   then choose the SD card root.
+4. Open openFPGA > Arcade > Mach Breakers. Loading takes several seconds.
+A, B and X are arcade buttons 1, 2 and 3. The D-pad is not used. Select is coin. Start is start.
+High scores and settings are not saved when you quit.
+No ROMs included. Happy Gaming!

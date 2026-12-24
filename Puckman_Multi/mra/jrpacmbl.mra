@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Jr. Pac-Man (Pengo Hardware, Bootleg)</name>
+  <setname>jrpacmbl</setname>
+  <rom index="0" md5="none" zip="jrpacmbl.zip|jrpacman.zip">
+    <part crc="98049df4" name="jrpacpe-05.ic8" />
+    <part crc="b7a5cef8" name="jrpacpe-01.ic7" />
+    <part crc="ecf39785" name="jrpacpe-06.ic6" />
+    <part crc="c090145c" name="jrpacpe-02.ic5" />
+    <part crc="659b9956" name="jrpacpe-07.ic4" />
+    <part crc="0ebcfac9" name="jrpacpe-03.ic3" />
+    <part crc="0624ffd6" name="jrpacpe-08.ic2" />
+    <part crc="d3a8448c" name="jrpacpe-04.ic1" />
+    <part repeat="0x8000">00</part>
+    <part crc="2128d9b4" name="jrpacpe-09.ic92" />
+    <part crc="73477193" name="jrpacpe-10.ic105" />
+    <part repeat="0xC020">00</part>
+    <part crc="9f6ea9d8" name="jrprom.9p" />
+    <part repeat="0x4E0">00</part>
+    <part crc="029d35c4" name="jrprom.9e" />
+    <part crc="eee34a79" name="jrprom.9f" />
+    <part crc="a9cc86bf" name="jrprom.7p" />
+    <part repeat="14080">00</part>
+    <part>18 91 00 00 ff ff c9 ff ff ff 80 01 02 80 80 80 01 02 03 04 11 12 17 00 09 0a 0b 0c 00 13 14 00 00 00 00 00 00 00 24 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff c9 ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

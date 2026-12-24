@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Naughty Mouse</name>
+  <setname>nmouse</setname>
+  <rom index="0" md5="none" zip="nmouse.zip">
+    <part crc="e447ecfa" name="naumouse.d7" />
+    <part crc="2e6f13d9" name="naumouse.d6" />
+    <part crc="44a80f97" name="naumouse.e7" />
+    <part crc="9c7a46bd" name="naumouse.e6" />
+    <part crc="5bc94c5d" name="naumouse.h7" />
+    <part crc="1af29e22" name="naumouse.h6" />
+    <part crc="cc3be185" name="naumouse.j7" />
+    <part crc="66b3e5dc" name="naumouse.j6" />
+    <part repeat="0xC000">00</part>
+    <part crc="2ea7cc3f" name="naumouse.d5" />
+    <part crc="0511fcea" name="naumouse.h5" />
+    <part crc="f5a627cd" name="naumouse.e5" />
+    <part crc="65f2580e" name="naumouse.j5" />
+    <part repeat="0xE000">00</part>
+    <part crc="2fc650bd" name="82s123.7f" />
+    <part crc="d8772167" name="naumouse.a4" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="82s126.1m" />
+    <part repeat="14080">00</part>
+    <part>06 91 01 01 ff ff c9 00 ff ff 00 01 02 80 80 80 01 03 04 02 25 11 12 16 09 0b 0c 0a 00 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff c9 ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

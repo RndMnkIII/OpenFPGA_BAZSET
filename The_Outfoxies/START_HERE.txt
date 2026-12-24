@@ -1,0 +1,9 @@
+BAZSET The Outfoxies - 1.0.0 / P001
+1. Extract Cores, Assets and Platforms to the root of your Pocket SD card.
+2. Put your own outfxies.zip (World version) and namcoc75.zip in one folder.
+3. Run BAZSET_Outfoxies_ROM_Builder.exe on Windows. Choose that folder,
+   then choose the SD card root.
+4. Open openFPGA > Arcade > The Outfoxies. Loading takes several seconds.
+D-pad moves. A, B and X are arcade buttons 1, 2 and 3. Select is coin. Start is start.
+High scores and settings are not saved when you quit.
+No ROMs included. Happy Gaming!

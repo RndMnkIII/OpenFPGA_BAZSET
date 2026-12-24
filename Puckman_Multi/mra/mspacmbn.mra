@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Ms. Pac-Man (Novatronic Bootleg)</name>
+  <setname>mspacmbn</setname>
+  <rom index="0" md5="none" zip="mspacmbn.zip|mspacman.zip">
+    <part crc="40257a62" name="3_sub.bin" offset="0x0" length="0x200" />
+    <part crc="0839a86e" name="1_sub.bin" offset="0x200" length="0x200" />
+    <part crc="40257a62" name="3_sub.bin" offset="0x400" length="0x200" />
+    <part crc="0839a86e" name="1_sub.bin" offset="0x600" length="0xA00" />
+    <part crc="269e0bdb" name="4_sub.bin" offset="0x0" length="0x200" />
+    <part crc="f40b1ce9" name="2_sub.bin" offset="0x200" length="0x200" />
+    <part crc="269e0bdb" name="4_sub.bin" offset="0x400" length="0x200" />
+    <part crc="f40b1ce9" name="2_sub.bin" offset="0x600" length="0xA00" />
+    <part crc="0839a86e" name="1_sub.bin" offset="0x0" length="0x200" />
+    <part crc="40257a62" name="3_sub.bin" offset="0x200" length="0x200" />
+    <part crc="0839a86e" name="1_sub.bin" offset="0x400" length="0x200" />
+    <part crc="40257a62" name="3_sub.bin" offset="0x600" length="0xA00" />
+    <part crc="f40b1ce9" name="2_sub.bin" offset="0x0" length="0x200" />
+    <part crc="269e0bdb" name="4_sub.bin" offset="0x200" length="0x200" />
+    <part crc="f40b1ce9" name="2_sub.bin" offset="0x400" length="0x200" />
+    <part crc="269e0bdb" name="4_sub.bin" offset="0x600" length="0xA00" />
+    <part repeat="0x4000">00</part>
+    <part crc="d0c0f66b" name="6_sub.bin" offset="0x0" length="0x200" />
+    <part crc="370b55a4" name="5_sub.bin" offset="0x200" length="0x200" />
+    <part crc="d0c0f66b" name="6_sub.bin" offset="0x400" length="0x200" />
+    <part crc="370b55a4" name="5_sub.bin" offset="0x600" length="0xA00" />
+    <part crc="370b55a4" name="5_sub.bin" offset="0x0" length="0x200" />
+    <part crc="d0c0f66b" name="6_sub.bin" offset="0x200" length="0x200" />
+    <part crc="370b55a4" name="5_sub.bin" offset="0x400" length="0x200" />
+    <part crc="d0c0f66b" name="6_sub.bin" offset="0x600" length="0xA00" />
+    <part crc="0839a86e" name="1_sub.bin" offset="0x0" length="0x200" />
+    <part crc="40257a62" name="3_sub.bin" offset="0x200" length="0x200" />
+    <part crc="0839a86e" name="1_sub.bin" offset="0x400" length="0x200" />
+    <part crc="40257a62" name="3_sub.bin" offset="0x600" length="0xA00" />
+    <part crc="f40b1ce9" name="2_sub.bin" offset="0x0" length="0x200" />
+    <part crc="269e0bdb" name="4_sub.bin" offset="0x200" length="0x200" />
+    <part crc="f40b1ce9" name="2_sub.bin" offset="0x400" length="0x200" />
+    <part crc="269e0bdb" name="4_sub.bin" offset="0x600" length="0xA00" />
+    <part repeat="0x4000">00</part>
+    <part crc="93933d1d" name="7.bin" />
+    <part crc="7409fbec" name="8.bin" />
+    <part crc="22b0188a" name="9.bin" />
+    <part crc="50c7477d" name="10.bin" />
+    <part repeat="0xE000">00</part>
+    <part crc="2fc650bd" name="82s123.7f" />
+    <part crc="3eb3a8e4" name="82s126.4a" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="82s126.1m" />
+    <part repeat="14080">00</part>
+    <part>04 91 07 00 ff ff c9 00 ff ff 00 01 02 80 80 80 01 03 04 02 25 11 12 16 09 0b 0c 0a 00 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff c9 ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

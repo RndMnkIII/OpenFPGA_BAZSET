@@ -1,0 +1,57 @@
+{
+  "input": {
+    "magic": "APF_VER_1",
+    "controllers": [
+      {
+        "type": "default",
+        "mappings": [
+          {
+            "id": 0,
+            "name": "Dive / Fire",
+            "key": "pad_btn_a"
+          },
+          {
+            "id": 1,
+            "name": "Continue (Alt)",
+            "key": "pad_btn_b"
+          },
+          {
+            "id": 2,
+            "name": "Start 1P",
+            "key": "pad_btn_start"
+          },
+          {
+            "id": 3,
+            "name": "Coin",
+            "key": "pad_btn_select"
+          }
+        ]
+      },
+      {
+        "type": "default",
+        "mappings": [
+          {
+            "id": 0,
+            "name": "Dive / Fire",
+            "key": "pad_btn_a"
+          },
+          {
+            "id": 1,
+            "name": "Continue (Alt)",
+            "key": "pad_btn_b"
+          },
+          {
+            "id": 2,
+            "name": "Start 2P",
+            "key": "pad_btn_start"
+          },
+          {
+            "id": 3,
+            "name": "Coin",
+            "key": "pad_btn_select"
+          }
+        ]
+      }
+    ]
+  }
+}

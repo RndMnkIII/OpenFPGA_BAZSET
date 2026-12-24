@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "d45bc97d7461d1296202b738c34bedd3981952b7",
+ "revision": "a1bf3a161976b4d96cc0d921f493e8f815b3ab45",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -155,7 +155,7 @@
     }
    ],
    "release_date": "2026-12-13",
-   "studio": "Taito / Visco · 1988-1993",
+   "studio": "Taito / Visco \u00b7 1988-1993",
    "description": "Three owner-tested vertical shooters: Asuka & Asuka, Earth Joker and Galmedes, plus bonus game Maze of Flott. Replaces the original Asuka core in place.",
    "artwork_sha256": "1af724524aef84c48e50ed65ebf6dcbbf68e52491e2918eb4accd25f304bced1",
    "artwork_size": 190255,
@@ -267,7 +267,7 @@
     }
    ],
    "release_date": "2026-12-17",
-   "studio": "Kaneko · 1992",
+   "studio": "Kaneko \u00b7 1992",
    "description": "Hip-hop, street brawls and three heroes on wheels.",
    "artwork_sha256": "e7e29d22d3a63da60441333107ffc01700d8cc33e810b4dd490f7f79cd907b54",
    "artwork_size": 206976,
@@ -404,7 +404,7 @@
     }
    ],
    "release_date": "2026-12-13",
-   "studio": "Kaneko · 1994",
+   "studio": "Kaneko \u00b7 1994",
    "description": "Digitized fighters battle in a brutal arcade tournament.",
    "artwork_sha256": "b2b110653a740a3d3823534154cb0febf09c8fbba23156570c1923adf95db896",
    "artwork_size": 100201,
@@ -526,7 +526,7 @@
     }
    ],
    "release_date": "2026-12-11",
-   "studio": "Kaneko • 1994",
+   "studio": "Kaneko \u2022 1994",
    "description": "Guide the prehistoric hero through short, colourful arcade stages, head-butting enemies, jumping over hazards and collecting bonuses.",
    "artwork_sha256": "7841e179cd9c68510dc7772b84e29c5162b1b178657d122b1c077d65017792ca",
    "artwork_size": 174165,
@@ -652,12 +652,177 @@
     }
    ],
    "release_date": "2026-12-13",
-   "studio": "Taito · 1988",
+   "studio": "Taito \u00b7 1988",
    "description": "A monk battles supernatural creatures through a colourful underworld. Owner-tested on Pocket.",
    "artwork_sha256": "43fcf45cd87c838a8ef0b7fe62c3363bff7f592dd5e474718a15972996dd110c",
    "artwork_size": 95774,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/bonze_adventure-43fcf45cd87c838a.jpg",
    "first_release_at": "2026-12-10T21:25:47+00:00"
+  },
+  {
+   "id": "cps3",
+   "title": "Capcom CPS III",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/7496cad95487ea8ddff0feaa899bfb99881a02f1/CPS3/CPS3_Pocket.zip",
+   "package_sha256": "c9636480fe168c06f8a338942ca9bcc3d644044d500324e04ac84bb6eda4ee2c",
+   "package_size": 12072359,
+   "core_ids": [
+    "bazset.CPS3"
+   ],
+   "platform_ids": [
+    "cps3"
+   ],
+   "files": [
+    {
+     "path": "Assets/cps3/common/README.txt",
+     "sha256": "b9d00613ae48922d0b10f50eb83ddb5c3b91820cf577c767319bbdb118d64b1b",
+     "size": 1446
+    },
+    {
+     "path": "Cores/bazset.CPS3/audio.json",
+     "sha256": "5d3d74f35364df9be2096196a8e9ebf89c9d7685adffc0f33e48812dc17e2cf1",
+     "size": 51
+    },
+    {
+     "path": "Cores/bazset.CPS3/bitstream.rbf_r",
+     "sha256": "ca31067b412c1bee3200924e9dead57dd5073a90cd57af75978f5f5083bc2335",
+     "size": 2206404
+    },
+    {
+     "path": "Cores/bazset.CPS3/core.json",
+     "sha256": "4919c08a9a2e092f8d7ff0ab742607dc1a0ab895604fb47d92e6041cb59abbec",
+     "size": 753
+    },
+    {
+     "path": "Cores/bazset.CPS3/data.json",
+     "sha256": "f7cbc028145476771c46e142bb7006a1b93442cf96c9e86825a7b53417a842aa",
+     "size": 345
+    },
+    {
+     "path": "Cores/bazset.CPS3/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.CPS3/info.txt",
+     "sha256": "341c51fdfa0b0d086597ff00d9773556baa8f5c0bd4feca5b84be918fa8af45b",
+     "size": 242
+    },
+    {
+     "path": "Cores/bazset.CPS3/input.json",
+     "sha256": "28ac7929c08c78ae707efa16f2d2cc3f119845a0c293aaa3c1754671aae55b69",
+     "size": 2106
+    },
+    {
+     "path": "Cores/bazset.CPS3/interact.json",
+     "sha256": "9a5498ff033ebf754a57823ca1f8e8acebb13631d13901c627abcbfa6a4a1be1",
+     "size": 97
+    },
+    {
+     "path": "Cores/bazset.CPS3/variants.json",
+     "sha256": "74f6e88ddfe0a4eeaf8846627625e35528cf90dc4887dbe82abb77bab48bed04",
+     "size": 79
+    },
+    {
+     "path": "Cores/bazset.CPS3/video.json",
+     "sha256": "517ee84ff5c2625779747f901213e129c5f7dc3f99b08aa12f81ca417fb3c5a1",
+     "size": 240
+    },
+    {
+     "path": "Platforms/_images/cps3.bin",
+     "sha256": "07bd59105ac87646ca68e1613738884b3c8a4a80d6905bcdc6d302af69fa365e",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/cps3.json",
+     "sha256": "b8e961f431298d6461b8ad85226404e5fafef6cee7035367e4174115bb4fdff1",
+     "size": 139
+    }
+   ],
+   "adapter": "adapters/by-sha256/6ef693fe794fb9d677f74859aceb2be855f29fd86054a820d2f0261705477ef2/cps3_100_adapter.exe",
+   "adapter_sha256": "6ef693fe794fb9d677f74859aceb2be855f29fd86054a820d2f0261705477ef2",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Street Fighter III - New Generation (Asia 970204, NO CD, BIOS set 1)",
+     "output": "Assets/cps3/common/Street Fighter III - New Generation (Asia 970204, NO CD, BIOS set 1).rom",
+     "canonical_output": "Assets/cps3/common/Street Fighter III - New Generation (Asia 970204, NO CD, BIOS set 1).rom",
+     "archives": [
+      "sfiiin.zip",
+      "sfiii.zip"
+     ],
+     "sha256": "7c3609ebd4a745ac23bfcd0dabdd8f6c4e2883f7a15e7292b7b20b042e9d03c7",
+     "size": 48758816,
+     "legacy_outputs": []
+    },
+    {
+     "title": "Red Earth (Asia 961121, NO CD)",
+     "output": "Assets/cps3/common/Red Earth (Asia 961121, NO CD).rom",
+     "canonical_output": "Assets/cps3/common/Red Earth (Asia 961121, NO CD).rom",
+     "archives": [
+      "redearthn.zip",
+      "redearth.zip"
+     ],
+     "sha256": "8af5375f5a8bcb6f42955db626aa9b6744ea690d4bd86a3e0db6eea6a72d60de",
+     "size": 50855968,
+     "legacy_outputs": []
+    },
+    {
+     "title": "JoJo's Venture (Asia 990128, NO CD)",
+     "output": "Assets/cps3/common/JoJo's Venture (Asia 990128, NO CD).rom",
+     "canonical_output": "Assets/cps3/common/JoJo's Venture (Asia 990128, NO CD).rom",
+     "archives": [
+      "jojon.zip",
+      "jojo.zip"
+     ],
+     "sha256": "edd753dcc9cffe7f0463eff2905e2d726140ba9626e1688b62a736e992fdf724",
+     "size": 57147424,
+     "legacy_outputs": []
+    },
+    {
+     "title": "Street Fighter III - 2nd Impact (Asia 970930, NO CD)",
+     "output": "Assets/cps3/common/Street Fighter III - 2nd Impact (Asia 970930, NO CD).rom",
+     "canonical_output": "Assets/cps3/common/Street Fighter III - 2nd Impact (Asia 970930, NO CD).rom",
+     "archives": [
+      "sfiii2n.zip",
+      "sfiii2.zip"
+     ],
+     "sha256": "d6ec3d31189ad2171da6fca9ea419dadeb22f883d0db0f3d9ab5ad7051b20be6",
+     "size": 73924640,
+     "legacy_outputs": []
+    },
+    {
+     "title": "JoJo's Bizarre Adventure (Europe 991015, NO CD)",
+     "output": "Assets/cps3/common/JoJo's Bizarre Adventure (Europe 991015, NO CD).rom",
+     "canonical_output": "Assets/cps3/common/JoJo's Bizarre Adventure (Europe 991015, NO CD).rom",
+     "archives": [
+      "jojoba.zip"
+     ],
+     "sha256": "4bde77ca3af1915672dcf1815891c6df298b3874ee147e61f095cf552e00ab21",
+     "size": 67633184,
+     "legacy_outputs": []
+    },
+    {
+     "title": "Street Fighter III - 3rd Strike (Japan 990608, NO CD)",
+     "output": "Assets/cps3/common/Street Fighter III - 3rd Strike (Japan 990608, NO CD).rom",
+     "canonical_output": "Assets/cps3/common/Street Fighter III - 3rd Strike (Japan 990608, NO CD).rom",
+     "archives": [
+      "sfiii3n.zip",
+      "sfiii3.zip"
+     ],
+     "sha256": "a27b5adb3f7ad93489a4b529495ac2c1a8481dac79fc18da5133b2d6d66958fa",
+     "size": 84410400,
+     "legacy_outputs": []
+    }
+   ],
+   "release_date": "2026-12-23",
+   "studio": "Capcom \u00b7 1996\u20131999",
+   "description": "All six CPS III games: Street Fighter III, 2nd Impact, 3rd Strike, Red Earth and both JoJo fighters. Rebuild 2nd Impact when updating from the preview.",
+   "artwork_sha256": "90020c868ba17b1a0e12dad6edc79ef8be62825f3e8aa517dc7e5b62b67aa073",
+   "artwork_size": 88605,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/cps3-90020c868ba17b1a.jpg",
+   "first_release_at": "2026-12-23T00:00:00+00:00"
   },
   {
    "id": "chack_n_pop",
@@ -769,12 +934,121 @@
     }
    ],
    "release_date": "2026-12-06",
-   "studio": "Taito · 1983 (copyright)",
+   "studio": "Taito \u00b7 1983 (copyright)",
    "description": "Escape the maze, rescue the hearts and watch the hatching eggs.",
    "artwork_sha256": "ac87a97234ef358e61b0c5b88aa70131fadc7fea103452a6c75e7b20d7ec0f7b",
    "artwork_size": 123969,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/chack_n_pop-ac87a97234ef358e.jpg",
    "first_release_at": "2026-12-06T06:00:00+00:00"
+  },
+  {
+   "id": "chase_hq",
+   "title": "Chase H.Q.",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/1ad950426fac9608169682e63d8cba12559e38f5/Chase_HQ/ChaseHQ_Pocket.zip",
+   "package_sha256": "8c449b71f026ab5d9560f60b4367bf8eae180f2e01f8031b863fc7f4311346e1",
+   "package_size": 879956,
+   "core_ids": [
+    "bazset.ChaseHQ"
+   ],
+   "platform_ids": [
+    "chasehq"
+   ],
+   "files": [
+    {
+     "path": "Assets/chasehq/bazset.ChaseHQ/Chase H.Q. (World).json",
+     "sha256": "574c05a311cb69cbadc0d320610a49809fb8f18d130a60d10ee2fad537f7f6c9",
+     "size": 256
+    },
+    {
+     "path": "Assets/chasehq/common/README.txt",
+     "sha256": "042fb537606392997e02b38ae6fb53660d8d40771b9c4598e88ae5f4056f2ce9",
+     "size": 78
+    },
+    {
+     "path": "Cores/bazset.ChaseHQ/audio.json",
+     "sha256": "22d9536084f85980842ae4a1b09501c1d139354695dfc2a330cd512bf87f674f",
+     "size": 45
+    },
+    {
+     "path": "Cores/bazset.ChaseHQ/bitstream.rbf_r",
+     "sha256": "1532bde29a35393f61a9ebbbc61d6d153343bd726a4847d39fcb2f72c764abb9",
+     "size": 1991284
+    },
+    {
+     "path": "Cores/bazset.ChaseHQ/core.json",
+     "sha256": "1bd4d1842ef52ec96c7d4abebe74c4d1ed4a0b80e5065bc710ab7d6e0844251d",
+     "size": 773
+    },
+    {
+     "path": "Cores/bazset.ChaseHQ/data.json",
+     "sha256": "13604279e7ac3cfa0c023bd2e240fb3a60fb9fb65b998a8e14a6b2d450b0a9ab",
+     "size": 810
+    },
+    {
+     "path": "Cores/bazset.ChaseHQ/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.ChaseHQ/info.txt",
+     "sha256": "01d1ad98bc99d66975a2f45cbb1bc46cf46bf0fe7637b7e5fea0fd8de50c4f85",
+     "size": 116
+    },
+    {
+     "path": "Cores/bazset.ChaseHQ/input.json",
+     "sha256": "0bd5e63b500ece92b62b82cc3cc6122bb3e3603f53170906400d2b775cd2ab21",
+     "size": 905
+    },
+    {
+     "path": "Cores/bazset.ChaseHQ/interact.json",
+     "sha256": "69f0b05889779383134f364cfa5040b33b08795e86838a00917a207048bbaccb",
+     "size": 69
+    },
+    {
+     "path": "Cores/bazset.ChaseHQ/variants.json",
+     "sha256": "872668fd31f159c9c35957b75b0f9bffffc052e04aa796506de5f2afa90745bd",
+     "size": 72
+    },
+    {
+     "path": "Cores/bazset.ChaseHQ/video.json",
+     "sha256": "159893abb6409ca5b1e69a429b38093ecb1c64851f16fb98b2780e303c13fd9a",
+     "size": 224
+    },
+    {
+     "path": "Platforms/_images/chasehq.bin",
+     "sha256": "507d083be4b5b43bca8066214041e5260c75091c943b70d8135011c9a0cf99a0",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/chasehq.json",
+     "sha256": "e6cd3e3e57e558f7a539001f52640a825999207c875fc824ac020d24b6f1a864",
+     "size": 122
+    }
+   ],
+   "adapter": "adapters/by-sha256/f8956393c7f9b58236b461ba31cc7878a4bb1b3a2ea98101640170c7a1ed7f62/chase_hq.exe",
+   "adapter_sha256": "f8956393c7f9b58236b461ba31cc7878a4bb1b3a2ea98101640170c7a1ed7f62",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Chase H.Q. (World)",
+     "output": "Assets/chasehq/common/chasehq.rom",
+     "canonical_output": "Assets/chasehq/common/chasehq.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "chasehq.zip"
+     ],
+     "sha256": "7a288b26d1ff3c6f4bcac2bf9cd696880aa6de59f542764dbded561b4716ed41",
+     "size": 8650752
+    }
+   ],
+   "release_date": "2026-12-23",
+   "studio": "Taito \u00b7 1988",
+   "description": "Chase down fleeing criminals in an undercover police car. Taito\u2019s 1988 pursuit racer, owner-tested on Analogue Pocket.",
+   "artwork_sha256": "33bf458aaee2e65e862bdc96b111263798101677289be0babbe2769c4f5036e7",
+   "artwork_size": 72126,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/chase_hq-33bf458aaee2e65e.jpg"
   },
   {
    "id": "diamond_run",
@@ -882,12 +1156,116 @@
     }
    ],
    "release_date": "2026-12-13",
-   "studio": "KH Video · 1989",
-   "description": "Dig underground, collect gems and outsmart falling rocks. BAZSET’s MiSTer core is now on Analogue Pocket; owner-tested P001.",
+   "studio": "KH Video \u00b7 1989",
+   "description": "Dig underground, collect gems and outsmart falling rocks. BAZSET\u2019s MiSTer core is now on Analogue Pocket; owner-tested P001.",
    "artwork_sha256": "a364849a987fc2c3a1eb6a92aa4f5e2ccfa4c44be89263ac43cca93781a0d54e",
    "artwork_size": 85056,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/diamond_run-a364849a987fc2c3.jpg",
    "first_release_at": "2026-12-13T15:40:10+00:00"
+  },
+  {
+   "id": "diver_boy",
+   "title": "Diver Boy",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a1bf3a161976b4d96cc0d921f493e8f815b3ab45/Diver_Boy/DiverBoy_Pocket.zip",
+   "package_sha256": "907d7899c69a80b86da64a54ef81db053ddb28cb83cbbc3478a2605ee03be9e8",
+   "package_size": 645771,
+   "core_ids": [
+    "bazset.DiverBoy"
+   ],
+   "platform_ids": [
+    "diverboy"
+   ],
+   "files": [
+    {
+     "path": "Assets/diverboy/common/README.txt",
+     "sha256": "f0210e190f2b82f49d91c2b9170c4a96e4197c969e59f552aac9521646f2d200",
+     "size": 57
+    },
+    {
+     "path": "Cores/bazset.DiverBoy/audio.json",
+     "sha256": "32ecc527ee672b4f478b86e35bd0ee5eff474c73183b1b46d5169f09f224e182",
+     "size": 46
+    },
+    {
+     "path": "Cores/bazset.DiverBoy/bitstream.rbf_r",
+     "sha256": "a7a838c2927f73e25eb9eea52849c2889b8f775709f28fe606c88253e3b710fd",
+     "size": 1525096
+    },
+    {
+     "path": "Cores/bazset.DiverBoy/core.json",
+     "sha256": "8c4509ed814b928683b5889282d0cb82018fee3825a8c2c0dc4b96c2391d3aa0",
+     "size": 772
+    },
+    {
+     "path": "Cores/bazset.DiverBoy/data.json",
+     "sha256": "595c576883f111e124587614d4ea2e72e03b76b98a6b2bbc15cb484f1fd4f9b1",
+     "size": 372
+    },
+    {
+     "path": "Cores/bazset.DiverBoy/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.DiverBoy/info.txt",
+     "sha256": "702ab069b243eca51a48559912079294e996fb3b7111208dc3a917161616364e",
+     "size": 145
+    },
+    {
+     "path": "Cores/bazset.DiverBoy/input.json",
+     "sha256": "7f18f7a618a70bc74113920e21c1a0ac70e14d57150346ef6f7a9d611d308a62",
+     "size": 1123
+    },
+    {
+     "path": "Cores/bazset.DiverBoy/interact.json",
+     "sha256": "737bc249737b8403affdd95b80801a96e2f47c566cfc6608f7af8348624044ea",
+     "size": 2529
+    },
+    {
+     "path": "Cores/bazset.DiverBoy/variants.json",
+     "sha256": "2c69bdff29586e2e6e32a9dfc1efb7b77b18ba367187713de5c655b843b716ea",
+     "size": 73
+    },
+    {
+     "path": "Cores/bazset.DiverBoy/video.json",
+     "sha256": "8abfa81cd45ee7fef123ce002552613619c39c4e7c5c70cdae2c941d2a709434",
+     "size": 225
+    },
+    {
+     "path": "Platforms/_images/diverboy.bin",
+     "sha256": "49b4bbc26971976d6199d9eed6ad77ffc6d953bab55fe903abdccbf67430166f",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/diverboy.json",
+     "sha256": "9dcd4dc00d665028beb8ccd55fae9726546201b46f9c789dc497e2ac0ce3f2ef",
+     "size": 122
+    }
+   ],
+   "adapter": "adapters/by-sha256/1f41c50855f732035b2939d851b77fbef1581ebd536f3f82de0e8574821b6bb0/diver_boy.exe",
+   "adapter_sha256": "1f41c50855f732035b2939d851b77fbef1581ebd536f3f82de0e8574821b6bb0",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Diver Boy",
+     "output": "Assets/diverboy/common/diverboy.rom",
+     "canonical_output": "Assets/diverboy/common/diverboy.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "diverboy.zip"
+     ],
+     "sha256": "37699fe1ef3f38d7aad08e1ed8aeebbcd870fd0081d4d0ba7176c929116ee0d4",
+     "size": 2523136
+    }
+   ],
+   "release_date": "2026-12-23",
+   "studio": "Gamart \u00b7 1992",
+   "description": "Dive through single-screen underwater stages, grab every pearl and stay away from the sea life. Owner-tested on Analogue Pocket.",
+   "artwork_sha256": "3001edc488159c67db737cdbebbf52262759d6c00f0891677b66c88b6f3ed6e0",
+   "artwork_size": 156384,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/diver_boy-3001edc488159c67.jpg"
   },
   {
    "id": "dooyong_arcade",
@@ -1819,7 +2197,7 @@
     }
    ],
    "release_date": "2026-12-13",
-   "studio": "Philko · 1989",
+   "studio": "Philko \u00b7 1989",
    "description": "Vertical scrolling shooter, tested on Pocket with the correct ROT270 orientation. Standalone core using the shared Turtle Ship FPGA logic.",
    "artwork_sha256": "108e1f593727b32f454f83762be9080a7b8acf5c0a4533969cb41e3f2c213304",
    "artwork_size": 179884,
@@ -2503,7 +2881,7 @@
     }
    ],
    "release_date": "2026-12-20",
-   "studio": "Kaneko / Comad · 1990–2002",
+   "studio": "Kaneko / Comad \u00b7 1990\u20132002",
    "description": "Gals Panic, Fantasia and 32 more Qix-style territory puzzlers in one core.",
    "artwork_sha256": "a0f7ddb784d0fdcaaba609b095e51644a063b27ca484f4aed218cecc9f47638d",
    "artwork_size": 133168,
@@ -2879,7 +3257,7 @@
      "legacy_outputs": []
     }
    ],
-   "studio": "Namco and related hardware • 1979 onward",
+   "studio": "Namco and related hardware \u2022 1979 onward",
    "description": "23 selectable ROM sets covering 21 named arcade games in one owner-tested Galaxian hardware core.",
    "artwork_sha256": "07c79a0fb17424d00cf6188271950543ed322d58183274ec27a886a9da5f35b4",
    "artwork_size": 236796,
@@ -2992,7 +3370,7 @@
     }
    ],
    "release_date": "2026-12-11",
-   "studio": "Dave Nutting Associates / Midway · 1981",
+   "studio": "Dave Nutting Associates / Midway \u00b7 1981",
    "description": "Defend Earth across five space battles. Owner-tested on Pocket with synthesized speech restored.",
    "artwork_sha256": "36f3caf068e4544c4e9c484aa1e12b2ec3ff8d9977be56b86a224a37b8e72b6c",
    "artwork_size": 169087,
@@ -3556,8 +3934,8 @@
     }
    ],
    "release_date": "2026-12-13",
-   "studio": "Irem - 1984–1986",
-   "description": "Eleven arcade classics plus curated Japanese variants, including Kung-Fu Master, Kid Niki, Lode Runner I–IV and Spelunker I–II. Owner-tested on Pocket.",
+   "studio": "Irem - 1984\u20131986",
+   "description": "Eleven arcade classics plus curated Japanese variants, including Kung-Fu Master, Kid Niki, Lode Runner I\u2013IV and Spelunker I\u2013II. Owner-tested on Pocket.",
    "artwork_sha256": "8551a92b2618d6da35f8cb5c063af4f5bd4bf782cfb934afd4e36653eef953ce",
    "artwork_size": 174539,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/irem_m62-8551a92b2618d6da.jpg",
@@ -3666,7 +4044,7 @@
     }
    ],
    "release_date": "2026-12-12",
-   "studio": "Gottlieb · 1983",
+   "studio": "Gottlieb \u00b7 1983",
    "description": "Enter Gottlieb's fantasy arcade adventure with four-direction combat. Hardware tested by BAZSET.",
    "artwork_sha256": "e696c207ebdd920a4d0bf03ed89bab0bdeb77fbc8977ee4c3455f0092ba0402b",
    "artwork_size": 157977,
@@ -3856,7 +4234,7 @@
     }
    ],
    "release_date": "2026-12-17",
-   "studio": "Kyugo / Orca · 1984–1987",
+   "studio": "Kyugo / Orca \u00b7 1984\u20131987",
    "description": "Six original arcade titles in one owner-tested Pocket Arcade Multi core, featuring Airwolf, Flashgal, Gyrodine, Legend, Repulse and S.R.D. Mission.",
    "artwork_sha256": "cd20a281b38e036c4d96d40012608a88823257ded895e26787ecaba2635dd665",
    "artwork_size": 136764,
@@ -3968,8 +4346,113 @@
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/locked_n_loaded-606c100d3910c7aa.jpg"
   },
   {
+   "id": "mach_breakers",
+   "title": "Mach Breakers",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/8cd9f5e2f78343a005529658e8b5364d77ec9007/Mach_Breakers/MachBreakers_Pocket.zip",
+   "package_sha256": "ee3a60796e75f20d5bdd9315109417acd1634ef4b46bf5bb59cb175780303b62",
+   "package_size": 927335,
+   "core_ids": [
+    "bazset.MachBreakers"
+   ],
+   "platform_ids": [
+    "machbreakers"
+   ],
+   "files": [
+    {
+     "path": "Assets/machbreakers/common/README.txt",
+     "sha256": "0beb736492d32bd9ccea3ec064bbbd22063ba8396efa04a4eac09595f2643974",
+     "size": 61
+    },
+    {
+     "path": "Cores/bazset.MachBreakers/audio.json",
+     "sha256": "32ecc527ee672b4f478b86e35bd0ee5eff474c73183b1b46d5169f09f224e182",
+     "size": 46
+    },
+    {
+     "path": "Cores/bazset.MachBreakers/bitstream.rbf_r",
+     "sha256": "871f588e457b79d168fe97d9d43b000bc9ba089b97743a3b2453969757565534",
+     "size": 1930248
+    },
+    {
+     "path": "Cores/bazset.MachBreakers/core.json",
+     "sha256": "1cac48b97db7e3e31137201117d03eb8263b6cbe38cbb944a3e964a95036d14a",
+     "size": 783
+    },
+    {
+     "path": "Cores/bazset.MachBreakers/data.json",
+     "sha256": "df165d92c72e7a36f53460333c45243e93c1876a2366132969207f23d07548da",
+     "size": 379
+    },
+    {
+     "path": "Cores/bazset.MachBreakers/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.MachBreakers/info.txt",
+     "sha256": "b05140392636aabb31077d7b470d3625fe01205ef4a26bd1c98032a66705a01d",
+     "size": 170
+    },
+    {
+     "path": "Cores/bazset.MachBreakers/input.json",
+     "sha256": "cfcd1eb6fcf8397078ac16ecb40a9954ddd9872d3f31759eee8094795973a951",
+     "size": 1323
+    },
+    {
+     "path": "Cores/bazset.MachBreakers/interact.json",
+     "sha256": "63f56c305c4437547dddb171752464298e2cf9536e0bbe90c003b5a7a045557f",
+     "size": 547
+    },
+    {
+     "path": "Cores/bazset.MachBreakers/variants.json",
+     "sha256": "2c69bdff29586e2e6e32a9dfc1efb7b77b18ba367187713de5c655b843b716ea",
+     "size": 73
+    },
+    {
+     "path": "Cores/bazset.MachBreakers/video.json",
+     "sha256": "bbeed61ec455133903c7b1770b163803b6b247b0eff4b7773ee056a63f8e5572",
+     "size": 225
+    },
+    {
+     "path": "Platforms/_images/machbreakers.bin",
+     "sha256": "3799a857bd0b9e0187c4ecf3ac45cdb6f857bd7e1f2271f39d772b6a5e5fcc46",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/machbreakers.json",
+     "sha256": "31c6a8a4def1c4513d09c6dba3a7eadfcfe8fe7b45a6d9fdb51ab181ae5b3a41",
+     "size": 125
+    }
+   ],
+   "adapter": "adapters/by-sha256/eba58b66b81c04d763a92fd60dc9615d7503d22c457d2f04393afe3813b5f996/mach_breakers.exe",
+   "adapter_sha256": "eba58b66b81c04d763a92fd60dc9615d7503d22c457d2f04393afe3813b5f996",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Mach Breakers (World)",
+     "output": "Assets/machbreakers/common/machbreakers.rom",
+     "canonical_output": "Assets/machbreakers/common/machbreakers.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "machbrkr.zip",
+      "namcoc75.zip"
+     ],
+     "sha256": "ceba8219d5024620ca804c03407c4e28ee0a3474fa9d70f5dd398de12a618a97",
+     "size": 39337984
+    }
+   ],
+   "release_date": "2026-12-23",
+   "studio": "Namco \u00b7 1995",
+   "description": "Seven superhuman athletes and a run of impossible events. Namco\u2019s sequel to Numan Athletics, owner-tested on Analogue Pocket.",
+   "artwork_sha256": "b760f201ef1c92a9a278f7f7ad911691572a3e000badbee997a085bcb290af14",
+   "artwork_size": 106714,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/mach_breakers-b760f201ef1c92a9.jpg"
+  },
+  {
    "id": "meikyu_jima",
-   "title": "Meikyū Jima",
+   "title": "Meiky\u016b Jima",
    "version": "1.0.0",
    "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Meikyu_Jima/MeikyuJima_Pocket.zip",
    "package_sha256": "ed503da5f26b2fb9de98918f5f9d7aad9acee95dbfbeda474d968b54cc5c6caf",
@@ -4058,7 +4541,7 @@
    "mode": "diamond",
    "games": [
     {
-     "title": "Meikyū Jima (Japan)",
+     "title": "Meiky\u016b Jima (Japan)",
      "output": "Assets/meikyujima/bazset.MeikyuJima/roms/kikcubic.rom",
      "archives": [
       "kikcubic.zip"
@@ -4071,7 +4554,7 @@
     }
    ],
    "release_date": "2026-12-14",
-   "studio": "Irem · 1988",
+   "studio": "Irem \u00b7 1988",
    "description": "Original Japanese arcade maze puzzle. BAZSET owner-tested P004, timing gate passed. Supply your own lawful local game archive.",
    "artwork_sha256": "17b21a9364d301b015bdafa28a39ebb9265e128f8219313d18e6ff4c7271fa40",
    "artwork_size": 155850,
@@ -4300,7 +4783,7 @@
     }
    ],
    "release_date": "2026-12-10",
-   "studio": "Electronic Devices · 1990",
+   "studio": "Electronic Devices \u00b7 1990",
    "description": "A colourful Italian street brawler with weapon pickups. Owner-tested Pocket release with corrected sound effects.",
    "artwork_sha256": "ccab8bfd9a0b1add026c69e1f5fe1109b5f44e0211f4150d6e1e261c8b3b6103",
    "artwork_size": 166803,
@@ -4467,7 +4950,7 @@
     }
    ],
    "release_date": "2026-12-12",
-   "studio": "Technos Japan · 1984",
+   "studio": "Technos Japan \u00b7 1984",
    "description": "Explore ancient temples in the original arcade adventure. Owner-tested P001 with three ROM revisions and mappable pause.",
    "artwork_sha256": "8321b0a5d4c639d0235644bfe8311bac02bc4321f033036a60156063ad7e9c0e",
    "artwork_size": 213120,
@@ -4697,6 +5180,3570 @@
    "first_release_at": "2026-12-12T19:04:07+00:00"
   },
   {
+   "id": "puckman_multi",
+   "title": "Puckman Multi",
+   "version": "1.1.1",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/309da3bf0118d336d09aaad6d7090fa308bdc651/Puckman_Multi/Puckman_Multi_Pocket.zip",
+   "package_sha256": "ed9cf5839c93291b20d1b3b528a53e2319e7402bbdb5a958ed05790488332225",
+   "package_size": 956400,
+   "core_ids": [
+    "bazset.PuckmanMulti"
+   ],
+   "platform_ids": [
+    "pacman_bf"
+   ],
+   "files": [
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Ali Baba And 40 Thieves.json",
+     "sha256": "0a90c1cdf503d77993bc1712ebff0f75bcf8f74b444193c729a890273c5ed33f",
+     "size": 195
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Ali Baba And 40 Thieves.mra",
+     "sha256": "8a57f3cd087c3296ebd239085a874152aea1ced00b5eff639eb4787ace492ce4",
+     "size": 1928
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Birdiy.json",
+     "sha256": "51369c298cb64a1addf1f272a0789de8dbadc7084a27d88aa2d189e8dd91b797",
+     "size": 194
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Birdiy.mra",
+     "sha256": "c566f2264f84e443ffc4c58345834b41c89d67f675a7968af504ef08c54a51e1",
+     "size": 1525
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Boardwalk Casino.json",
+     "sha256": "322a0b7c6f2d7a2274029e5829e5fde45ca05df019aab96f11df77f5893b3937",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Boardwalk Casino.mra",
+     "sha256": "57d68bc9e93bdd0719f45524636659a80debec068ff64e8cd2ff4aceb4c47aea",
+     "size": 1616
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Cannon Ball.json",
+     "sha256": "7eda1775864f90f0097c709bae9349dd932fc719f907fcc26c5f14b347a2714d",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Cannon Ball.mra",
+     "sha256": "9b65364205079ee900d92937f114d3f8ae7192a37e91fcb996a819e05a211d9c",
+     "size": 1699
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Crush Roller.json",
+     "sha256": "33fd30f0eff19fa6346277ceac55e3029e6c76155e45406e7dad18c14e25ff3b",
+     "size": 193
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Crush Roller.mra",
+     "sha256": "ee2cdb2b12c2767c03bb66578a8b780c323560dc24f711939ff5f416e947f9c6",
+     "size": 1557
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Dream Shopper.json",
+     "sha256": "ecf6a72bcba947c8a36a0d4a83a2923a0dd019adbf85f943528653c074b9bb0d",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Dream Shopper.mra",
+     "sha256": "5367e99dc350c81b6dbfe574eb26e186ceb1164dca2b9dbaee7a4d410067c92e",
+     "size": 1638
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Driving Force.json",
+     "sha256": "271d5b601e283e2c556f5fa4e79f529c7c7ff90b206d273495df24a834a46f93",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Driving Force.mra",
+     "sha256": "e1db498aabad7507468534da237a9e372d0ba8ede1e828e0d992d0f84d5a5cf8",
+     "size": 2251
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Eggor.json",
+     "sha256": "e66aa6b3b86e1b4a6e8922c415992a02a45a90ad9e5841bf8ee229b990053067",
+     "size": 193
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Eggor.mra",
+     "sha256": "5f5f06d39ed7ee69d860270366acbf0f48ba1005965eec8cbc2a1a455b320583",
+     "size": 1770
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Eyes.json",
+     "sha256": "39ad28417bdfefb2b5c5826a87386a69a014185a46f625b7f27fa9ea8e8f24eb",
+     "size": 192
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Eyes.mra",
+     "sha256": "5626b2cedb0d03417772cbc51a188bfa27195a76a095edde4495e387397f4f16",
+     "size": 1494
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Jr. Pac-Man.json",
+     "sha256": "032f5420970b4598f5b33c3326be3aa770b3fdc5fc55d41cff15665ba5ca4fdf",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Jr. Pac-Man.mra",
+     "sha256": "66946215e6921700453fe1e518a9d2bda5663b040dae5b8052d44a2d5f6bea6e",
+     "size": 1821
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Jump Shot.json",
+     "sha256": "f8638d21bdcef249f13c8981ae012a988df96317d0bfa355f29bc592d67c4056",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Jump Shot.mra",
+     "sha256": "b0af998bb1d979e180240e2de816d675ad67b08ac48384842bad0fc0c1050d32",
+     "size": 1503
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Lizard Wizard.json",
+     "sha256": "4cd25a9522cbb3b2fb3b483db79bbaa5a196461e7a77b22aa375ec261623e481",
+     "size": 194
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Lizard Wizard.mra",
+     "sha256": "450403e5c1621974d8d41379cfc31593bec14de35667a4ef2a0db38ec006ae62",
+     "size": 1644
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Mr. TNT.json",
+     "sha256": "6d8522328441445ce63f823d1750dd307841c4aed392bf918b5266a427b1b563",
+     "size": 193
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Mr. TNT.mra",
+     "sha256": "19c1453c4fbcbc2a70728790b88e291fe518fd3b0939fbb4626b80de2de4751f",
+     "size": 1517
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Ms Pac Man Twin.json",
+     "sha256": "808d51c6f8d62168e098b3a46ba55db1879da29a687c8b46573fc44a21098a9b",
+     "size": 197
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Ms Pac Man Twin.mra",
+     "sha256": "d54d658cc4d59953aa01fd5095a048720f4cbb89aa3098c1c78850ae21e8b999",
+     "size": 1661
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Ms. Pac-Man.json",
+     "sha256": "d5616f02218710dd60d4c37e92ef4a3864bd8a18f7a64ebb53a47f4c5fe0165a",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Ms. Pac-Man.mra",
+     "sha256": "9f46e21437c48cd513406b718b48224ac87f0a85c91203c81aa2363af53ac3d5",
+     "size": 1764
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Naughty Mouse.json",
+     "sha256": "01317aeb96a0f6ab95556ddc2f18d151caaf4c9803530ed7607a4acd6d40440b",
+     "size": 194
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Naughty Mouse.mra",
+     "sha256": "e4766f84699dce2bf727cb805e702a5006656338f385ecfdddc0edab2bbe3f07",
+     "size": 1851
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Number Crash.json",
+     "sha256": "98ef231c3df6231d3acd8054ffbf7424cda581977a4e73a79a141e9ff9b224f7",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Number Crash.mra",
+     "sha256": "01c55737ec3c3875a62156edada563f5fb7bbd1af6803c5c9878f5a82da7bb13",
+     "size": 1878
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Pac-Man Plus.json",
+     "sha256": "47ac6d9a2710979a466730a398e0086cc063f07af7efc5ee9804aa924b32a204",
+     "size": 195
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Pac-Man Plus.mra",
+     "sha256": "c7a98fae974dc1de2958f08e4e51ab3d7a0f1aaa7d38a52f6f3e89bd1dd89a1f",
+     "size": 1558
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Pacman Club - Club Lambada.json",
+     "sha256": "21e20fe6af15d25d16ecd9927519b441ead2b79833e985fee6faa94bf67b4433",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Pacman Club - Club Lambada.mra",
+     "sha256": "07ef90b4517b75d4e637c217f86791780f9e167c188f8b0f92f6d5297d2e52d0",
+     "size": 1642
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Pengo.json",
+     "sha256": "ec47ccf0a690159fcbbed73b562b6043db74fdb043fd7d69da83157b3bc579c0",
+     "size": 193
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Pengo.mra",
+     "sha256": "406bc5d6b58122ace15b57d9db8d74e377670868a312e06339efbcd4fd822396",
+     "size": 1993
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Ponpoko.json",
+     "sha256": "74d303ccbeac4365829cfda72882b2ac920864dad36939213e645165218c8c5f",
+     "size": 195
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Ponpoko.mra",
+     "sha256": "980116754934f2f2ebcaf58ac579bb019ad5421918d81bc7b5bacd09214730d7",
+     "size": 1782
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Porky.json",
+     "sha256": "6f1e43ec673b283e8cac409b6de55be72531586bcb8619eb471e034cf56b991c",
+     "size": 193
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Porky.mra",
+     "sha256": "1eb307d10a271c89a694831ba1b8e59c069710fdb64bb934da98adc48ad31fa6",
+     "size": 2550
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Puck Man.json",
+     "sha256": "1d252dcd1876af9c6ca8577c2e21ff00380883d079a73cb4f0c1129c5f0e485f",
+     "size": 195
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Puck Man.mra",
+     "sha256": "ee61a55f0249a41493f253c9a3b6aa75d164239af204e9747ae85fa19c80c2c4",
+     "size": 1843
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Shoot The Bull.json",
+     "sha256": "57c6c156015225dc24272c96edfc00ace8ccdf2be0446a28bcb7a79e1287e552",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Shoot The Bull.mra",
+     "sha256": "0066d549a08be5358174c0dd758301a2b6cfc53b12c3fe87a1becb5ba039a28c",
+     "size": 1542
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Super Chick.json",
+     "sha256": "1175569dbb18084701988227e7128c4f40381e5bc57868260d4420f114fb9f4c",
+     "size": 194
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Super Chick.mra",
+     "sha256": "bda0e82c530b5a747e089a7013aee25234293af143e9442d742842aeb8a7b9b1",
+     "size": 1239
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Van-Van Car.json",
+     "sha256": "ec28f1326a3af65834a4f934d96d09b9973835ec3ca1d63a64341ba43d295dce",
+     "size": 194
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Van-Van Car.mra",
+     "sha256": "fdcb4dbc0aaee4dc7077be7d7b5792c183c3ef26846497cda43d6b006976117f",
+     "size": 1542
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Woodpecker.json",
+     "sha256": "09d3174971f9cd9bf5ea250767aad26ed9a463aa4e429ec105c90a891bcfcfe9",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/Woodpecker.mra",
+     "sha256": "a334a82d96a6bd5e10999599442b49c87dccd13c7cdc5fbdda9877eb9a0603be",
+     "size": 1673
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ali Baba And 40 Thieves/Mustafa And 40 Thieves (Bootleg).json",
+     "sha256": "d916a478de393d2c66f275102d48109a07f8c260af590a7d131e219de63b9765",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ali Baba And 40 Thieves/Mustafa And 40 Thieves (Bootleg).mra",
+     "sha256": "2b85cc538cd8db6cc7cbcb262a0065e36f85d19e3e8ccf2ce39847c98518281a",
+     "size": 1956
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Beastie Feastie/Beastie Feastie (Pac-Man Conversion, Set 1).json",
+     "sha256": "d9023804672959e0617cf3d74eca9f2856a1c497ba7b3653130a9a47d7b89ed3",
+     "size": 195
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Beastie Feastie/Beastie Feastie (Pac-Man Conversion, Set 1).mra",
+     "sha256": "8851786519243c768f0e087dbfcb0ef872b86db935f53049326d9cdd52fb290b",
+     "size": 1514
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Beastie Feastie/Beastie Feastie (Pac-Man Conversion, Set 2).json",
+     "sha256": "45982afbf5a3efc7e7b1dea138c188c26db3683f51131891808d6534e1fc586a",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Beastie Feastie/Beastie Feastie (Pac-Man Conversion, Set 2).mra",
+     "sha256": "2580bfd84ab11a84cb00553e4aa257a2f37497d0989715382ac8dcb08348dafc",
+     "size": 1556
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Boardwalk Casino/Atlantic City Action.json",
+     "sha256": "2a11fbdc9f3519d6013e9b58106fb9e7bb315af0e032079ba2e3cd9dc0f9f31a",
+     "size": 194
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Boardwalk Casino/Atlantic City Action.mra",
+     "sha256": "1c78f66ab5381b03daf2c86b55fb09ed0b5f15022bd7f60b803c689a699bdfc4",
+     "size": 1541
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Crush Roller/Crush Roller (Bootleg, Set 1).json",
+     "sha256": "a6a702aa1a3059a0f46910fe62cfe741d4cbc45839a0baacdba22852584f00b3",
+     "size": 195
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Crush Roller/Crush Roller (Bootleg, Set 1).mra",
+     "sha256": "30ccfc5d8cabeb8013b69f0923ba883010b4f5bf188d4b83a5637db201669119",
+     "size": 1572
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Crush Roller/Crush Roller (Bootleg, Set 2).json",
+     "sha256": "f5336f03c8fb92239632a5182fa255ec28d822f8aa2f9541f8527239a58a9a42",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Crush Roller/Crush Roller (Bootleg, Set 2).mra",
+     "sha256": "061bb917d38cb4b94f33820b5f95900732172bbbec951df9e370ac2c06e72fd1",
+     "size": 1646
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Crush Roller/Crush Roller (Bootleg, Set 3).json",
+     "sha256": "98521bb9733a074f7237a8c8b67d48590b8c364c93d2e4611176837dfbb92eae",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Crush Roller/Crush Roller (Bootleg, Set 3).mra",
+     "sha256": "e9c2ec7514985550a63074b6577e67432788c6cabd3ccdb67d3e09e3cfcdcd59",
+     "size": 1650
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Crush Roller/Crush Roller (Bootleg, Set 4).json",
+     "sha256": "ef7d26234a67497e8f35900e52a3349a3a83e1865cf6f3694818dc9d45195637",
+     "size": 194
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Crush Roller/Crush Roller (Bootleg, Set 4).mra",
+     "sha256": "33481dc0ea5b98a892112b00dce4965a5634b56d4a692e5cbc72dafc0010b057",
+     "size": 1498
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Crush Roller/Crush Roller (Famare SA PCB).json",
+     "sha256": "fc1df127089c3bc431cc65080dac9c51d0768eaa4b26d8c86d8e40ccf0d32fa4",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Crush Roller/Crush Roller (Famare SA PCB).mra",
+     "sha256": "d605f486a852a8e73ac125c54377627a7cadaa360c1c2dc93c9fbb3dd801d46b",
+     "size": 2768
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Crush Roller/Crush Roller (Set 2).json",
+     "sha256": "cfd6e2555c8ad18c2dc60903da77d2c00b780a813e8a3950a2f3579382fe871e",
+     "size": 194
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Crush Roller/Crush Roller (Set 2).mra",
+     "sha256": "efdaef2bd0225330715fb102402115020c0ce1f0e864cef224d5b715eb628a75",
+     "size": 1770
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Crush Roller/Crush Roller (Set 3).json",
+     "sha256": "040d796afd545a76f4e39231c9d213985b413840fc28d4f6d7cc6e9056d24815",
+     "size": 194
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Crush Roller/Crush Roller (Set 3).mra",
+     "sha256": "6acebd4860b16b6b1efd8422bac17ff5ac170f939d4e8320dbb8f35ff219f793",
+     "size": 1536
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Crush Roller/Crush Roller (Set 4).json",
+     "sha256": "19b6f7c46b90407920d70b757ccc393c9560963694fab18c60b805e9d8c1e7ff",
+     "size": 194
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Crush Roller/Crush Roller (Set 4).mra",
+     "sha256": "1d214f85a79eb403a0be2061bcfc38368abb7b3aed2b3b3f6ae74095eb4cccc0",
+     "size": 1841
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Crush Roller/Crush Roller (Set 5).json",
+     "sha256": "7bb3e68d94e1261626275183fd303176c966e38322ec1bbc0c4383a4fe17d72a",
+     "size": 194
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Crush Roller/Crush Roller (Set 5).mra",
+     "sha256": "68bc1a58d9dc2b854cd127e812d017e857cc18ef28942a648088fefc42d94bc4",
+     "size": 1999
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Crush Roller/Korosuke Roller (Japan).json",
+     "sha256": "3c30c0f92dd62721d1ca038e922c0a6850737f6d04702265ff0e97d98e9c79ea",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Crush Roller/Korosuke Roller (Japan).mra",
+     "sha256": "baa2516b08f3313bd40ba8850956f8cd3e88000ab349d285aa58adb13cf55135",
+     "size": 1548
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Crush Roller/Magic Brush (Bootleg Of Crush Roller).json",
+     "sha256": "6af94a242cf8e351484ff71d00a765b21306dac8965d74f310323e171ecbaea0",
+     "size": 194
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Crush Roller/Magic Brush (Bootleg Of Crush Roller).mra",
+     "sha256": "f27aae56d5818df2e1eae58ff7402aa9b312a981ccceaa6a8bf47a98d45d0b98",
+     "size": 1662
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Crush Roller/Make Trax (US Set 1).json",
+     "sha256": "f744857d109957f3cf006c84a86e409cd94177d1fa68a8c3043b0731aaa0870c",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Crush Roller/Make Trax (US Set 1).mra",
+     "sha256": "49824e274fbdeda7a93e92f7fdf6db1219439951f4b535f4666123fc96379b31",
+     "size": 1581
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Crush Roller/Make Trax (US Set 2).json",
+     "sha256": "cc2420aec6c54c69269f911e36402818649bbe805e3450a92b4f31019fa7ceb5",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Crush Roller/Make Trax (US Set 2).mra",
+     "sha256": "96917a35b9079797fbecea0603749cf64f42fb43a8b953d25df506e84f0f3375",
+     "size": 1581
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Crush Roller/Paint Roller (Bootleg Of Crush Roller).json",
+     "sha256": "c110e3fce72abc6e76af2e72d8298102f96bf3e29685b9331e5480ff698807a5",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Crush Roller/Paint Roller (Bootleg Of Crush Roller).mra",
+     "sha256": "62ac59473d8d2baa81d8dc07eda42589d1544c25578c87250c9b79db535097f6",
+     "size": 1859
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Crush Roller/Painter (Hack Of Crush Roller).json",
+     "sha256": "322a45f0c3593c77a90f84769e43e707113b0f528edc89c36aef4242c88971cf",
+     "size": 195
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Crush Roller/Painter (Hack Of Crush Roller).mra",
+     "sha256": "fb89f4d13dbb9be173439c254bd261da4834a87dce6d13fdaba0384540a5ea4f",
+     "size": 1584
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Eeekk!/Eeekk! (Pac-Man Conversion).json",
+     "sha256": "248ba4802b1ed3b2826c5340541788e8c141830278e3673daef8e046d9c41a5c",
+     "size": 194
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Eeekk!/Eeekk! (Pac-Man Conversion).mra",
+     "sha256": "091aff9678dd83540a0fb1daf1df5504e998ffa6d2541b8bdd9897c68eaf667b",
+     "size": 1531
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Eight Ball Action/Eight Ball Action (Pac-Man Conversion).json",
+     "sha256": "7ce1bb902073998e865667f970a266196be06329dc4ac1d2f7c5ba461b4274af",
+     "size": 192
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Eight Ball Action/Eight Ball Action (Pac-Man Conversion).mra",
+     "sha256": "8483780e012ee7a17258bbbecdbae693d490ad0e59f5e849e3b2a0f6ebac1ce3",
+     "size": 2259
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Eyes/Eyes (Bootleg, Set 1).json",
+     "sha256": "ad484010414d9b6127e11d1ac5a39979eb88b617e5be842d17c1405591fad378",
+     "size": 193
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Eyes/Eyes (Bootleg, Set 1).mra",
+     "sha256": "a183fa8d25fe6375a8f44e53c24e8315bfd092f74ba3aae32d734e016db08d95",
+     "size": 1795
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Eyes/Eyes (Bootleg, Set 2, Decrypted).json",
+     "sha256": "8188b1ee66a350c0dda1067145a90b21e827e3d3101d8787b7dd042116b0cc74",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Eyes/Eyes (Bootleg, Set 2, Decrypted).mra",
+     "sha256": "527474b9bbf0a995496f3174baef8138c3048ebfb5d3e17b7bb50465c955fcb0",
+     "size": 1849
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Eyes/Eyes (Italy).json",
+     "sha256": "1bb76a796b3f94c68985c3fa722fbdfe8566a3f33b4d4cc455398bf1112520a8",
+     "size": 195
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Eyes/Eyes (Italy).mra",
+     "sha256": "307ecc742ea1cc0551e18c87b278146452b457071aeaf2e3419340b6f08583c5",
+     "size": 1529
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Eyes/Eyes (US, Set 2).json",
+     "sha256": "6c30c13925395d4e956742e2613f3e2120df60dcaad826c6ca8043e622bdfa77",
+     "size": 193
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Eyes/Eyes (US, Set 2).mra",
+     "sha256": "9ddcc7e4811e12ebd008fbf343f9719b18de97606b42982199cdb21caf3b0cf4",
+     "size": 1559
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Jr. Pac-Man/Jr. Pac-Man (Pengo Hardware, Bootleg).json",
+     "sha256": "2173ed5f0a9f1c93ede2065d58bcd2cf47567ce29f8aea2bb5a7e65e4d37e54a",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Jr. Pac-Man/Jr. Pac-Man (Pengo Hardware, Bootleg).mra",
+     "sha256": "ca3bfb0c7837a1dbe74b6e867167a0eca49b8b22e2c1bc8f4f4ea41952900c56",
+     "size": 1873
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Jr. Pac-Man/Jr. Pac-Man (Speedup Hack).json",
+     "sha256": "98247485bf716e56a6c61bb7c850a7cc0760e32310549b593cc7f4124e7ee792",
+     "size": 197
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Jr. Pac-Man/Jr. Pac-Man (Speedup Hack).mra",
+     "sha256": "1ba056dc751803c5ebbf43ea1a974ea4a40a50f37f3a9c5cfef37c3b88fb6e4f",
+     "size": 1837
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Jump Shot/Jump Shot Engineering Sample.json",
+     "sha256": "9cf8e706db39ef9f8348acd9d85bd0b6e533bbfdda38e79ade27138d9c881660",
+     "size": 197
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Jump Shot/Jump Shot Engineering Sample.mra",
+     "sha256": "0e886e3d441215a1d4b8cbda4a7cfa790632cf41eb42a896d6572a27ad8ceb79",
+     "size": 1561
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Mr. TNT/Gorkans.json",
+     "sha256": "6050045f79afb8c70814026dbc449ad760585674992a023a8abd7c666e33baa0",
+     "size": 195
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Mr. TNT/Gorkans.mra",
+     "sha256": "d5225a191da8a420ff168b2db57e4e972f7b8e5f9416cbc05461d2867e64fa1c",
+     "size": 1870
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms Pac Man Twin/Ms Pac Man Twin (Argentina, Set 2).json",
+     "sha256": "15b779b829517b9a042de54897ae10e79b37e17934b4707963aa050cfd3a4292",
+     "size": 198
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms Pac Man Twin/Ms Pac Man Twin (Argentina, Set 2).mra",
+     "sha256": "b2b59ab9365aba0b82e18feded4ccc6ebe0d668b24636dcaae323db050dac2d4",
+     "size": 1666
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Come-Cocos (Ms. Pac-Man) ('Made In Greece' Herle SA Bootleg).json",
+     "sha256": "f69391d77b4ec6c476ceffaaa835cc2faa5f959fd4afac0be6bef55590da1856",
+     "size": 199
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Come-Cocos (Ms. Pac-Man) ('Made In Greece' Herle SA Bootleg).mra",
+     "sha256": "7cf9ab4bab3aba0f47b95460b896485059026c86f49879565b18a645c4aa733d",
+     "size": 1817
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Come-Cocos (Ms. Pac-Man) ('Made In Greece' Tecnausa Bootleg).json",
+     "sha256": "d3c29a6deb87131d3232b1c294bc4d038ba32e53dedc0c7706737f1975d38448",
+     "size": 199
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Come-Cocos (Ms. Pac-Man) ('Made In Greece' Tecnausa Bootleg).mra",
+     "sha256": "3f177bcde18027ed82eac1c625f17baa97d9b9cad37295f50277861c1be1c283",
+     "size": 1833
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Come-Cocos (Ms. Pac-Man) ('Made In Greece' Triunvi Bootleg, Set 1).json",
+     "sha256": "4b15141a7ef4efb701293cdfec40a295aee127d2d584417f391569abcba5f64e",
+     "size": 199
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Come-Cocos (Ms. Pac-Man) ('Made In Greece' Triunvi Bootleg, Set 1).mra",
+     "sha256": "c5f7656dcc9daa494859bf5d5ad1c833c00df43581c0220de5f71870cdd842ae",
+     "size": 1871
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Come-Cocos (Ms. Pac-Man) ('Made In Greece' Triunvi Bootleg, Set 2).json",
+     "sha256": "70865dc6624a4695f9db3c5209ee781cf7dac61e795f84327781d3d4a3e181a2",
+     "size": 200
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Come-Cocos (Ms. Pac-Man) ('Made In Greece' Triunvi Bootleg, Set 2).mra",
+     "sha256": "79c66dd9719b4d5de0aecdabbcb8253c368abf22c28bb8f34857719b0d914b83",
+     "size": 1831
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Come-Cocos (Ms. Pac-Man) ('Made In Greece' Triunvi Bootleg, Set 3).json",
+     "sha256": "55232fb5ea2b66b439f6c5eddb5cadb9da38a8aa299cc66693e93559fdd62f44",
+     "size": 200
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Come-Cocos (Ms. Pac-Man) ('Made In Greece' Triunvi Bootleg, Set 3).mra",
+     "sha256": "1ec3b5d8ae461fa41e4858fd508f796b90d43e39df8d248355a5e71cda6ff7fe",
+     "size": 1831
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Come-Cocos (Ms. Pac-Man) (Cocamatic Bootleg).json",
+     "sha256": "0ae6e619562b991e75182c69071010ff652aa385ddc952eba604322fd34418e9",
+     "size": 199
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Come-Cocos (Ms. Pac-Man) (Cocamatic Bootleg).mra",
+     "sha256": "187cc5ba6f87c821176694d52f28aa4f7d42dd2ba4de04cb9f9124b40643b507",
+     "size": 1805
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Miss Packman Plus.json",
+     "sha256": "224c0bbb22d915c19d3b57f847bc5abd529cf0efe7237b1f954a46e39bd96cd9",
+     "size": 197
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Miss Packman Plus.mra",
+     "sha256": "e38d06b16fad612a6d8e1d85bfd9d036a454d25626ab53aa738f8d7dc5c3614c",
+     "size": 2323
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Miss Pukman ('Made In Greece' Datamat Bootleg).json",
+     "sha256": "0e242f6fb83e1a2684817471d7eda6b1657a8b0933c8aff40ef3f6fd61d6d32a",
+     "size": 199
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Miss Pukman ('Made In Greece' Datamat Bootleg).mra",
+     "sha256": "ecd722ad6b318cf1b8df2f0939b67bd0ed7f81992dba5facaa6ce0650f816555",
+     "size": 1809
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Mr Pac-Turbo ('Made In Greece' Fermin Bootleg).json",
+     "sha256": "f6d8dfdc5ca786ebae872d1278f4280824dd0d57566dbac38f0d7b94c89f7580",
+     "size": 199
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Mr Pac-Turbo ('Made In Greece' Fermin Bootleg).mra",
+     "sha256": "2369df89f4c9ebb58938d3a9c9adb8cb935393b98501af3b2c0657475a3e82dd",
+     "size": 1821
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac Attack.json",
+     "sha256": "1d08e84debb58a465ea83c1f6e7042c3b61cfddab986c1e51fa680311ce13668",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac Attack.mra",
+     "sha256": "2c4bf63820a787953d8c6c6f5f2517611d3dda830ae257629cdbc5b4b2828912",
+     "size": 1786
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man ('Made In Greece' Bootleg, Set 1).json",
+     "sha256": "b4aa66d1f38d5818d2837e0f15b98e0990d63d34d4d8ddc49981b5f72fc8c4d5",
+     "size": 198
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man ('Made In Greece' Bootleg, Set 1).mra",
+     "sha256": "4cad2fe56e9eae7690c46b390a09f3d9d1f8c258711d667769f593bef8aa7afb",
+     "size": 1798
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man ('Made In Greece' Bootleg, Set 2).json",
+     "sha256": "e90b5afb883dbaea2895319d1529ea24a360050ba910e195db26b0cf193f0de1",
+     "size": 199
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man ('Made In Greece' Bootleg, Set 2).mra",
+     "sha256": "be491419f66617a28b22157c86d1cc4e8ee35844481932e88ee9a3f7ae40bd26",
+     "size": 1832
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man ('Made In Greece' Enavi Bootleg).json",
+     "sha256": "364e7cb515f58b0f7b0cd2e7a96f239faa944040bc1f23ab81e8d5bac3c906c3",
+     "size": 199
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man ('Made In Greece' Enavi Bootleg).mra",
+     "sha256": "2a3c53d9b392ddce977938ad766b0a1b48bc6c3fcf66c059cc1be4800b1b3e3f",
+     "size": 1803
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man ('Made In Greece' Triunvi Bootleg).json",
+     "sha256": "5282c4cf876752c69f2a56b63dd6d238fb6a61611d5f44efa3235efa325f0df1",
+     "size": 200
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man ('Made In Greece' Triunvi Bootleg).mra",
+     "sha256": "fe413a1ae2807101b305cfed578613554f32095bbc7c8465e9a23e00d06d4f0a",
+     "size": 1805
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man (Bootleg On Crush Roller Hardware).json",
+     "sha256": "3b1c44e111e4306575190ed65e023dc5b630272327340e9388b571c1ab38fafa",
+     "size": 198
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man (Bootleg On Crush Roller Hardware).mra",
+     "sha256": "f0fc3d15db1a881714d897df8ca37b19144f3d8bd0070ad12ed2f22aa03917fe",
+     "size": 1820
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man (Bootleg, Encrypted).json",
+     "sha256": "f695570cf2fe8ac5d4845f304c72c63c2878d7c48bcc2d1103e905c22c91d229",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man (Bootleg, Encrypted).mra",
+     "sha256": "e4416054f4300538b745c0b3168a2351b2c4b651f45b0183221efe78f05c6b87",
+     "size": 1676
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man (Bootleg, Set 1).json",
+     "sha256": "9a6f4b38938668fcc906d25def952180cc6ab265e327f1f1a953762a9e00ab3c",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man (Bootleg, Set 1).mra",
+     "sha256": "ae22a7b4ad140f9fd3cabc860303103d18680e913e0d7e93e2a890e7d5e9d407",
+     "size": 1672
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man (Bootleg, Set 2).json",
+     "sha256": "c3dc99625cb667f7266e5572ea4575922bb749cec3fb9630a537e3c7ca86e97c",
+     "size": 197
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man (Bootleg, Set 2).mra",
+     "sha256": "ddc5900cb02de264a6a14c622fee356d101cd1b6f7e4b8052af1e297fb14754d",
+     "size": 1574
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man (Bootleg, Set 4).json",
+     "sha256": "e3141f7f91c2c05f315492b0e0552f2278ed6dcaee2d82d4d406c9ba95935656",
+     "size": 197
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man (Bootleg, Set 4).mra",
+     "sha256": "c926dab658e45d7055c5bfba0823cb19eedd9903a6aedff89c35c23ec3c952d4",
+     "size": 1557
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man (Bootleg, Set 6).json",
+     "sha256": "75aca649f6a137d6ff74107dab9e6aded6af9e81e7faecb60cbee8ebd638eb67",
+     "size": 197
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man (Bootleg, Set 6).mra",
+     "sha256": "d9e66816c75076398edcc7d4d19935250eca4f469fb501b59af762b28e20c9a3",
+     "size": 1877
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man (Elmac Bootleg, Earlier).json",
+     "sha256": "8fb522de0209d92efc0c0ac75e9308d7d27f867a3fe2603b7e098ada289e7213",
+     "size": 197
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man (Elmac Bootleg, Earlier).mra",
+     "sha256": "e64321d810f44dbffbd4ecda173156606d49c07d7ebd6595e5c5f24b2d0678b3",
+     "size": 1721
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man (Elmac Bootleg, Later).json",
+     "sha256": "134234dc64066acd068d3f3d59190259d336e5cadcbeb1bc6766637c058885eb",
+     "size": 198
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man (Elmac Bootleg, Later).mra",
+     "sha256": "89bcf3a13dffb8124b4ad62056dc3f47fee8aa6c91300ff6e2771af7a1947b47",
+     "size": 1772
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man (Impeuropex Bootleg).json",
+     "sha256": "02bdfe8b18b47a990c7c0e26b3449ca00c9ea50667124efe7f505540f3534343",
+     "size": 198
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man (Impeuropex Bootleg).mra",
+     "sha256": "3dd8a2006f35bc57a3a3dc942de157061cc833ba6be677948b2d3e92f7c1d5fc",
+     "size": 2215
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man (Leisure And Allied Bootleg).json",
+     "sha256": "afd40fec7e0bba13ef50b65fc27515c85430021786db8d47bcd57e3b2aaddb8f",
+     "size": 199
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man (Leisure And Allied Bootleg).mra",
+     "sha256": "d3371cff7bd18c2f2b9798e7c9ca7f64f1b0b35045f828093bb2883e689a17ab",
+     "size": 1822
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man (Marti Colls Bootleg).json",
+     "sha256": "eb119cd3c43ba2e0df1f3916d92defd5d108689e336ec1dfbbe5eefb6d614143",
+     "size": 197
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man (Marti Colls Bootleg).mra",
+     "sha256": "8111ff5603df732f5a7736e0907e8f9cdbd5070768b9ceb89b9da2e2c7aa311e",
+     "size": 1781
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man (Novatronic Bootleg).json",
+     "sha256": "cb29b6f5045850fc05333830dca92d431dc7f107094689a37c676af3e8103f6e",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man (Novatronic Bootleg).mra",
+     "sha256": "7a3ef1a11dfb974dc9d36c737813a10ea097c2dbc8956d2b9209e6fce7a342e3",
+     "size": 3931
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man (Playmark Bootleg).json",
+     "sha256": "9117299aab2960c52f9c39f062fcba8c6cae5ef85097e24f5867981ade136051",
+     "size": 199
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man (Playmark Bootleg).mra",
+     "sha256": "074bfad9aa5d2b98a18c865c11dcc8904433a94c5a45e3df5cdbab176e70d8ae",
+     "size": 1885
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man (Speedup Hack).json",
+     "sha256": "ac35a1ca583b41741bbeeed24c7303776758805fe9cfb9c4f3af599849892357",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man (Speedup Hack).mra",
+     "sha256": "985f30eb072ca8d268a5f95a9f50122492c1907b64650cdc441723e3e2092961",
+     "size": 1793
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man Heart Burn.json",
+     "sha256": "2f2cdbeadeb1a1f24e77dfc5a6bea627c73e27b1983e3c07486da51c4af0c1e6",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man Heart Burn.mra",
+     "sha256": "24317db5e5eb17dc7be95de8ab9d2548a4cafd5e05acc213e2609e9d56cb7a12",
+     "size": 1788
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man II (Orca Bootleg, Set 1).json",
+     "sha256": "357241565359b7a63340c7713081b6f086d85a9b5a72967749ad9b46b180fc0d",
+     "size": 195
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man II (Orca Bootleg, Set 1).mra",
+     "sha256": "0b0af57951fa07c73e555f9cd1e9010020687d5137b57d923f843ec21676f8c3",
+     "size": 1684
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man II (Orca Bootleg, Set 2).json",
+     "sha256": "3f8d7bfe0c38467dc35c250b323a6d9825101641a3abd1fd99f46020c64f2a47",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man II (Orca Bootleg, Set 2).mra",
+     "sha256": "574523470e202b3eb0c28e206cb6104f65b880c0ef4c1a3975172cf90d004981",
+     "size": 1694
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man Plus.json",
+     "sha256": "e2c9bab3b064b4fea2ba586392b2542f56448b342448a25b1dabe4202864ba7e",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pac-Man Plus.mra",
+     "sha256": "c5316c54868b60b85a4268a8170217d20d77c818e9cfd8cd0f2b7bb1261e27aa",
+     "size": 1675
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pacman Champion Edition - Super Zola-Puc Gal.json",
+     "sha256": "1bb55b6dc8f6c5a8b75df7dd1dd59e7a513ac4ce6f948f3310d1f6c784a467c5",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pacman Champion Edition - Super Zola-Puc Gal.mra",
+     "sha256": "b598a4eac6f616e7dcba7ae4fca7f2469ad3de55f95ae9b4f613230f3a1d84cb",
+     "size": 1628
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pacman Champion Edition - Zola-Puc Gal.json",
+     "sha256": "a38fd0d744c041fe687b97776a3d170c0da12409fbe146169fa7497ea1ea79c4",
+     "size": 195
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Ms. Pacman Champion Edition - Zola-Puc Gal.mra",
+     "sha256": "6f37dc3868d22ab16eed1a4af3f85995d4b5695f84ea017d78ab8ea87257c273",
+     "size": 1616
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Pac-Gal (Set 1).json",
+     "sha256": "e67ae8bdec3791dfae9979e5b42fb4d58153c7d815d812898b4686e1920ada8e",
+     "size": 194
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Pac-Gal (Set 1).mra",
+     "sha256": "0cd9fa59292a3585d0c7c34b554e39d137d6cbd16be6ca481015f85967de1714",
+     "size": 1720
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Pac-Gal (Set 2).json",
+     "sha256": "d122d395e4e9fa9c4101ac159069155a82c8af0b1072cb1d3e0ce71e2a8cd869",
+     "size": 195
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Pac-Gal (Set 2).mra",
+     "sha256": "aa4d1daa8fb16536dc3ad803d03d3cb5eee11898a4ad99dc167acbfeb6a1a132",
+     "size": 2074
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Super Ms. Pac-Man (Turbo Hack, NVC284 - NVC285 Hardware).json",
+     "sha256": "0bbfa700e484116331647a6e678251874a0613e45df9ada4edd4334fbbd8cd39",
+     "size": 199
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ms. Pac-Man/Super Ms. Pac-Man (Turbo Hack, NVC284 - NVC285 Hardware).mra",
+     "sha256": "55ffbd1bca396d9fb928068c1b831bf4af3bbaa4e7a816561c17556352cc3432",
+     "size": 2006
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Naughty Mouse/Naughty Mouse (Set 2).json",
+     "sha256": "f9d1c79337a7bf28aeb2925ffed0b04c44a66b268083b2b4aa6e212be02808c0",
+     "size": 195
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Naughty Mouse/Naughty Mouse (Set 2).mra",
+     "sha256": "ad301f549e2c05a8f0d6149bf6dab92a8a07ef62a67093cf277650ad61d82601",
+     "size": 1873
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Pacman Club - Club Lambada/Pacman Club (Argentina).json",
+     "sha256": "b386e7e7e27154125d2535be1356f79f260b14d964f35a4abe5c4ce668f1d82a",
+     "size": 197
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Pacman Club - Club Lambada/Pacman Club (Argentina).mra",
+     "sha256": "eef3458f4fba0e3849be755ff3c9363d3fc5a8cd5cee91388633842d8262320e",
+     "size": 1666
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Pengo/Pengo (Bootleg On Pac-Man Hardware, Set 1).json",
+     "sha256": "bb5b96a7b48a4cf66f45f41c40ea6d7e4d3d3bcf21b0b2e4873df56b3b911b05",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Pengo/Pengo (Bootleg On Pac-Man Hardware, Set 1).mra",
+     "sha256": "6c14ba02ff245274ee2060c328b58f85abb07d656f372bd5962298e502cdf3a7",
+     "size": 1881
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Pengo/Pengo (Bootleg On Pac-Man Hardware, Set 2).json",
+     "sha256": "82eee7063757924cfa206c928623ee9b873bdf1546d1b0a9e959419883a91123",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Pengo/Pengo (Bootleg On Pac-Man Hardware, Set 2).mra",
+     "sha256": "aa920ddec58bcfa3390bc9be80058b0194d50e9f624d4da9f4cacc8731091dfd",
+     "size": 1782
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Pengo/Pengo (Japan, 315-5007 Type, Rev A).json",
+     "sha256": "5c00ab3f2eb5b8b80e948c2f87dd822f7cff0a3704a9c97f89d2ba4ff51c5fa3",
+     "size": 195
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Pengo/Pengo (Japan, 315-5007 Type, Rev A).mra",
+     "sha256": "d4e8d8ccc205b1cf910d474b6addaeb9ebdcdb37468710c70d944cb4b4d33589",
+     "size": 2037
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Pengo/Pengo (Japan, 315-5010 Type, Rev C).json",
+     "sha256": "9b7cf1b7853ea588a4f27f484524239bd96739eb9ee9b840ba4b3438943c50d8",
+     "size": 195
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Pengo/Pengo (Japan, 315-5010 Type, Rev C).mra",
+     "sha256": "1f93326ba9d1f52990b9e393320db643e24a12da800aaca7ce410b3d35000e3b",
+     "size": 2043
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Pengo/Pengo (Japan, Bootleg).json",
+     "sha256": "95a37fce9cefdb4b61284dfc05adc4a3e0b2b0e1a9999c57f4cd257403b82b4c",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Pengo/Pengo (Japan, Bootleg).mra",
+     "sha256": "4b39ee9cc2303c639f1f93bd41b9497987c74e4deb07fec8550f3eb784fa4a32",
+     "size": 1728
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Pengo/Pengo (Japan, Not Encrypted).json",
+     "sha256": "dcdb194b965f656986a6bed5b3ebf2cf85890482dcb9fb20ec1f396b2d818d72",
+     "size": 194
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Pengo/Pengo (Japan, Not Encrypted).mra",
+     "sha256": "ab9d73cf28e987503ff87dcaf337723d30f639fc661da4c671c1b1a891d7fa1a",
+     "size": 2026
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Pengo/Pengo (Marti Colls Bootleg On Pac-Man Hardware, Set 1).json",
+     "sha256": "94690f40ab34a91d5bed9bf2ab28c45c81c041f018ee9f9937cf4bbfea8dbc29",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Pengo/Pengo (Marti Colls Bootleg On Pac-Man Hardware, Set 1).mra",
+     "sha256": "a7d807b4dd3fee72155730c0ff7070edae1995944569848ffd727eff98540bc5",
+     "size": 2031
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Pengo/Pengo (Marti Colls Bootleg On Pac-Man Hardware, Set 2).json",
+     "sha256": "58cf3c8a419d9d52a08f11a20d9a1d20e32d143119fef8b34ed6e7a296c59af9",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Pengo/Pengo (Marti Colls Bootleg On Pac-Man Hardware, Set 2).mra",
+     "sha256": "a3311aae71d9245da4201de6215de67a9a237967088888a4c7045277a653d326",
+     "size": 2049
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Pengo/Pengo (World, 315-5010 Type, Set 1).json",
+     "sha256": "fad54b9e9b63e0015c53cd008106378422f82629d211082a70cffd09691542db",
+     "size": 194
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Pengo/Pengo (World, 315-5010 Type, Set 1).mra",
+     "sha256": "fa64dfb72880c15b0bb6906fe518b31fed5112f8252b4042380ed3fa43e52bf2",
+     "size": 1993
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Pengo/Pengo (World, 315-5010 Type, Set 2).json",
+     "sha256": "b33b1d158cf6c975c1739ef1d79b7cb295d26d5068dae338de88ac0065913837",
+     "size": 194
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Pengo/Pengo (World, 315-5010 Type, Set 2).mra",
+     "sha256": "ade9078ee4de354d67c6f5eae2a8ba7eb26cf8e9f884c134342b88ba4d871447",
+     "size": 2046
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Pengo/Pengo (World, 315-5010 Type, Set 3).json",
+     "sha256": "b03609a59fb40dcdac198892d10410bc2345d7e0b9bccd01daa317c88ac63aa0",
+     "size": 194
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Pengo/Pengo (World, 315-5010 Type, Set 3).mra",
+     "sha256": "8840bd8486c4446e2fb8f3cb2c277f93c25cf64f4f384746efc04f4dd69e3897",
+     "size": 2033
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Pengo/Penta (Bootleg).json",
+     "sha256": "b54c19265ae3cee25feb5dae249c915702a38acd6d8c6a0529632d1eee282b6b",
+     "size": 193
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Pengo/Penta (Bootleg).mra",
+     "sha256": "e7059e3b0038eacde36b9a4194ea3671d318c46d54b3f99f61df1910c18a2499",
+     "size": 1999
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Pengo/Pinguinos (Spanish Bootleg On Pac-Man Hardware).json",
+     "sha256": "880cd3083c0be313f5438f7bd2c9b17e2bb8b298e493cd9a9f597c2963454a80",
+     "size": 197
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Pengo/Pinguinos (Spanish Bootleg On Pac-Man Hardware).mra",
+     "sha256": "cd8724d20c0e98ecc8dc0e68281e04773bce33f71c35353c9793fcffc40db1ed",
+     "size": 1801
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ponpoko/Candory (Ponpoko Bootleg With Mario).json",
+     "sha256": "37b0e6ba9bfb66276113f90016a921b1b736f7e71d652d4c7f050503d415e50c",
+     "size": 195
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ponpoko/Candory (Ponpoko Bootleg With Mario).mra",
+     "sha256": "ac56434bb229003af768e781dea0ffe12b17cc13d211730c4626aa43bcac422d",
+     "size": 1822
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ponpoko/Ponpoko (Venture Line).json",
+     "sha256": "40ad39721200f30ccf444c17b6eb2c2738fe03fe4661f7cebab574e607338580",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Ponpoko/Ponpoko (Venture Line).mra",
+     "sha256": "a783876c2313b3a0025dd09d8e18b4bfa2fb315f9d1a8b87d748867fe9b73762",
+     "size": 1806
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Abscam.json",
+     "sha256": "a39d63d43e13b7219abb6b3415f6670d044cdfd3a5d1b8454244fbb338838831",
+     "size": 194
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Abscam.mra",
+     "sha256": "89691b4819e865745340050fe976426d9536b25c7852d729f735104807e289dd",
+     "size": 1807
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Barracuda.json",
+     "sha256": "45b31877ae37ce8936d0b1d02df0c844f022b1dec595ad3a113a8b1b71b53cbd",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Barracuda.mra",
+     "sha256": "25dd1e43464864de6f336de2aa809e9ddcacba659f16aaab90642390b5bccaa4",
+     "size": 1693
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Buccaneer (Set 1).json",
+     "sha256": "b8abf69716b698131a6be2bcd13f0327e3de0bb142613c4d60a259825db36f54",
+     "size": 195
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Buccaneer (Set 1).mra",
+     "sha256": "ebb9f770efd6e439307b7435c01047a8f3849b91f5a63273223c61cffffa3be8",
+     "size": 1822
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Buccaneer (Set 2).json",
+     "sha256": "82288d69433f39dd1332668f20e7793ea711e25d71f72cd4c6c1c2cd00ad900a",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Buccaneer (Set 2).mra",
+     "sha256": "20a5c86ba88fb2dff3cd8cbd8e53c23e5ec94f1602fae8b971784690d69e212b",
+     "size": 1788
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Caterpillar Pacman Hack.json",
+     "sha256": "f23b78b384965cb61df59bd77dace73404b3ea2279caa18aec1794cca7682bf5",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Caterpillar Pacman Hack.mra",
+     "sha256": "321e1360c4cc2bc37c22f2d2a640d01a3ae96f28c5dbf5268bbf9ef630eb5dbc",
+     "size": 1818
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Come Come (Petaco SA Bootleg Of Puck Man).json",
+     "sha256": "17a6b23bb8759570d43b8bdeb4a25b0e1b4b1729561c869858015ac21b5c043b",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Come Come (Petaco SA Bootleg Of Puck Man).mra",
+     "sha256": "08fbcd2f9d993d6c799e19012cdbd32af1ec0765c1472e1545e69e69a72ae853",
+     "size": 1857
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Crock-Man (Marti Colls Bootleg Of Rene Pierre Crock-Man).json",
+     "sha256": "816d51fd81f779563ea07309ec68dc66df910550f71b018d837581ba6e08a8b5",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Crock-Man (Marti Colls Bootleg Of Rene Pierre Crock-Man).mra",
+     "sha256": "8a9384bed5eba2789ce7e8aa4eb2933474b19fda6064b7563a1a2a233c00de50",
+     "size": 1944
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Crock-Man.json",
+     "sha256": "1e737719d6d393b33c63434ecb083e121b5dd9f54f2facdf34814b295484079e",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Crock-Man.mra",
+     "sha256": "4fc118a44d0178c3b57f31eb517b1213d995ae9ad411c340e51b85aebe44a89c",
+     "size": 1792
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Hangly-Man (Set 1).json",
+     "sha256": "05c461c6a728da94f705e6611dc2e8f2c7f5b0598395a675343022381f4b5a82",
+     "size": 194
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Hangly-Man (Set 1).mra",
+     "sha256": "876f46a9e21c004ff2d107d07e38818cd942aaf38d00bc8108a35cce02747739",
+     "size": 1566
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Hangly-Man (Set 2).json",
+     "sha256": "46f1360e1ec92e2ed7ca368f7835490f261aa4577883281cec23fb5c377e5c59",
+     "size": 195
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Hangly-Man (Set 2).mra",
+     "sha256": "b8d64f514cedc36c843ba74cc86ccb065d2d1f23261c8020f7db178f1d01eada",
+     "size": 1665
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Hangly-Man (Set 3).json",
+     "sha256": "4a141c38ad55e0fa5c80bb4e73f5a399d2221cb39b7f559a4034e43fa7762c2f",
+     "size": 195
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Hangly-Man (Set 3).mra",
+     "sha256": "4a3f39c2bdc45512a9b168c7515bb302d0a08a6694e7d79970ad2ec3a31903e1",
+     "size": 1819
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Joyman.json",
+     "sha256": "40e7fac10d2fb9f65432e04690efc72dd41286372fe678783bba0e3fc063088b",
+     "size": 194
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Joyman.mra",
+     "sha256": "5530d95d82b7c3756a63d36d3d8230e4d5000b0bdb9423dafff2148c7c3cb8f0",
+     "size": 1809
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Ms. Pac-Man (Bootleg, Set 3).json",
+     "sha256": "7b97898fca388d72096b31f8aba4680043c21b6131689ce6177cb3d9270b3705",
+     "size": 197
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Ms. Pac-Man (Bootleg, Set 3).mra",
+     "sha256": "a1b468382b903b0234e6d09cc3bb9b1ec5abd72256bde3351509060ddae44aac",
+     "size": 1824
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Ms. Pac-Man (Bootleg, Set 5).json",
+     "sha256": "e0be5c38949c045844ed057561a3c2dce17f9dfdc61a2445b8fc09532ea527f5",
+     "size": 197
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Ms. Pac-Man (Bootleg, Set 5).mra",
+     "sha256": "7348ab22bed7c8991cdad9bd2d48b269cf5d9b02fee87b2b58a5af8a6000ac09",
+     "size": 1760
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/New Puck-X.json",
+     "sha256": "fbad7a682ce386fb18a152f50b8db627323b21207915ba81e64dc64e96a039f9",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/New Puck-X.mra",
+     "sha256": "3b70cb0612c22d60e1aa12fde8284732906a36bf256d1bba1903394540446a2b",
+     "size": 1565
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Newpuc2 (Set 1).json",
+     "sha256": "fb3c463afb92f515f8c8ca87a8f144ab3eadf73dfc74b32371c237a8f5dbf407",
+     "size": 195
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Newpuc2 (Set 1).mra",
+     "sha256": "78a039ad23f067c325b459e93f6de193a189faa39723ddd62fddf26908089eff",
+     "size": 1805
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Newpuc2 (Set 2).json",
+     "sha256": "38ac34cbbc3d8aec5cfe5173bc3ef6ec98c040d206ad59aced096f77b8aea710",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Newpuc2 (Set 2).mra",
+     "sha256": "3160252fa1faf88825270d8cd74ee4d187b1c7156f23ff62a3de4e0db57c43aa",
+     "size": 1819
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Pac Man (FAMARE S.A. Bootleg Of Puck Man).json",
+     "sha256": "6506b21b503fe1e97b8eb45de486a6448a9bb8fe23ad2e4d898a041dd74190c9",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Pac Man (FAMARE S.A. Bootleg Of Puck Man).mra",
+     "sha256": "2e9e8bc595af1185d3b93d2ba2bb6ceecf3350556179eaf9ce96e35db0c03785",
+     "size": 1926
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Pac Man (U.Games Bootleg Of Puck Man).json",
+     "sha256": "884125503d0a477919112e197a401c8c38839821a7d20dc0f944ecf2107f33aa",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Pac Man (U.Games Bootleg Of Puck Man).mra",
+     "sha256": "1317e0ba3a455114f4d96c335d8a159ba63d57f662524f6f213b1483d1403ea0",
+     "size": 1834
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Pac-Man (Hearts).json",
+     "sha256": "22f3b6719cdad8b81223b4ae8a0321dee98a2350f468555d5ddd936b02daa531",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Pac-Man (Hearts).mra",
+     "sha256": "92976e83c3061024bdd751e88a655630997689ad35a3e29675c4cd84c3af3717",
+     "size": 1872
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Pac-Man (JPM Bootleg).json",
+     "sha256": "7f6c71f8e3878380fd0b68df47c0d8088621ef4e16a37ee8704bf50fa5dda9fc",
+     "size": 197
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Pac-Man (JPM Bootleg).mra",
+     "sha256": "048857d73bb27a4cafe97782d98732988cc6f1f274027bbba0fd6be48377f5b8",
+     "size": 1794
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Pac-Man (Midway).json",
+     "sha256": "57dc1fd7a5d7ff42484c505c78532fc49e991d257a3b54dad30c9f20a2cbb5c4",
+     "size": 194
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Pac-Man (Midway).mra",
+     "sha256": "f224b510aa8511de7c1ae33328852b6405b8d8a95c95410648b5176362cca460",
+     "size": 1564
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Pac-Man (Midway, Harder).json",
+     "sha256": "ae3c5670d07dce17eaa34265df8b9e7b60941dd956b3dfe763a1d09575466a8a",
+     "size": 194
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Pac-Man (Midway, Harder).mra",
+     "sha256": "43e0d1b12b8414b9cd66e183bdfb6c3d6646f64fcd28556e3716043ab739ff53",
+     "size": 1576
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Pac-Man (Midway, Speedup Hack).json",
+     "sha256": "25c5ebc5a92ebe4c9a061d5a8c18122a78119f6895cc50260d35bf96ffdee6d3",
+     "size": 195
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Pac-Man (Midway, Speedup Hack).mra",
+     "sha256": "b859d2b1ddb9d7881835b4f0db81b511b8a8c03e74f175d02d623e200dd1e3f9",
+     "size": 1581
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Pac-Man (Model Racing Bootleg).json",
+     "sha256": "a1dd42cf29abd4c0836fd2774efb1204d35a891fb7e179ee0aca6c5d730aa521",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Pac-Man (Model Racing Bootleg).mra",
+     "sha256": "e6dce4ab5b30dd4d7b46dd9419ac201ba2f472be1a2c576130c10c2a5000362d",
+     "size": 1838
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Pac-Man (SegaSA - Sonic).json",
+     "sha256": "aab470d8285b6499c6cc0ba0f374a129b3d889ae6b50d2f713a9a48828dc14b1",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Pac-Man (SegaSA - Sonic).mra",
+     "sha256": "09c0764c3c32ab732f98cec861807122e9c7761c0dd35943faecec40cfa484c5",
+     "size": 1840
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Pac-Man (Video Game SA Bootleg).json",
+     "sha256": "cde4495034f90387436dda4d61db265b51050056df46a8b3d4114c0f8387d7c9",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Pac-Man (Video Game SA Bootleg).mra",
+     "sha256": "09448e27e601ec6b17be9844433de0a5a612911e62c9263fd79275272472ba0f",
+     "size": 1847
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Pacu-Man (Spanish Bootleg Of Puck Man).json",
+     "sha256": "46253afe5deffdf477e04d6f28005d240a8ea3b88ceb97ff9e46ecb0065e21d3",
+     "size": 195
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Pacu-Man (Spanish Bootleg Of Puck Man).mra",
+     "sha256": "ee7930cd9e9d1281461ece3f3a491540bc4040bb18dcf9e55bf005a81960344a",
+     "size": 1904
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Piranha (Hack).json",
+     "sha256": "17be92db1cce87577bb6e5eae99270c8584be442e2028828a05bff1b03990010",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Piranha (Hack).mra",
+     "sha256": "281d116c9edf757105ec972baec6bb3ea0ebd492c55e75241b2bf610deadd1f5",
+     "size": 1644
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Piranha (Older).json",
+     "sha256": "adeddb20cbb8878f9bd781156d698b9285a411c69c6925fb2e1034127cd3403e",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Piranha (Older).mra",
+     "sha256": "ed309662fd3fec79a12a0015752728b502173364382e91534ebabf3822b92638",
+     "size": 1807
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Piranha.json",
+     "sha256": "91b4154b5ecdc1a691808fc223b77042bd0f5e482d1150b9219f9ccd7ed6c15d",
+     "size": 195
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Piranha.mra",
+     "sha256": "8001583978cf724f986986ab8fb6d81fa289015601dd46cf0ebac3bfa7072cfa",
+     "size": 1813
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Popeye-Man.json",
+     "sha256": "9deff026042a05441492a3a5ab599cd1b3bc5c17cab9bafd1eab258ebce6708f",
+     "size": 197
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Popeye-Man.mra",
+     "sha256": "960e8d4789fc092f8e769d2c5aa7fec2a386bf4a13ddd78538b2903386bfa194",
+     "size": 1819
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Puck Man (Alca Bootleg).json",
+     "sha256": "697c8143c4ffaed71f5c6ecae0d026d0e0e147f9400849193fc2ee1f396fb0ca",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Puck Man (Alca Bootleg).mra",
+     "sha256": "b564c99d042c99c4088a234ac15ade0a367fcd331bc32f076320a5f3155192d6",
+     "size": 1791
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Puck Man (Bootleg, Set 1).json",
+     "sha256": "496fb87bee3b36f3110825e1be15eda9f11985545c04fa4d787faf624d8b49f1",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Puck Man (Bootleg, Set 1).mra",
+     "sha256": "040b652dde2ac31d5de3f07b3d1806941d824e4a0ea6db574ecad2b5055e12de",
+     "size": 1585
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Puck Man (Bootleg, Set 2).json",
+     "sha256": "54d7e1ea877d88960c73f8f0076928bd4fee12b290d0d9b53c88f090170d013b",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Puck Man (Bootleg, Set 2).mra",
+     "sha256": "904e0b3ca4052f2588c3547f32ca51020c3153f629b9e62a33d3cabb646b74f3",
+     "size": 1652
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Puck Man (Bootleg, Set 3).json",
+     "sha256": "010a43119c9a399553c6f75853d5ec4902309ef763a382787693a559f6ab4b2a",
+     "size": 197
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Puck Man (Bootleg, Set 3).mra",
+     "sha256": "8e3b854953981ac2243cbb7817fa04b324351805ad3932b55cda17de5b8028f8",
+     "size": 1792
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Puck Man (Japan, Set 2).json",
+     "sha256": "8d62cc1740617577ca1762ce76992397e9733a1dd863e375288deaaccbda62e7",
+     "size": 195
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Puck Man (Japan, Set 2).mra",
+     "sha256": "6dbf132a155976d2b657fd5178d441122f272f9b9f2a6efc565f58c49524336d",
+     "size": 1580
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Puck Man (Spanish, 'Made In Greece' Bootleg).json",
+     "sha256": "3e5593a621684de3595512a7f5bfc7bad06dbc52e1dcb903607de0ad84baae7d",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Puck Man (Spanish, 'Made In Greece' Bootleg).mra",
+     "sha256": "d26ae106dc8bb404de87de4b1ab7fc2c5af9568ffe695404d7f8236f600a7e56",
+     "size": 1790
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Puck Man (Speedup Hack).json",
+     "sha256": "265b94d3e4cf2f81e4d215082b544b01a85deb0e30f4fa30d1f523828bfcf011",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Puck Man (Speedup Hack).mra",
+     "sha256": "ad323f66fd976442992f9bbbbad998aacde93bc08b00a3836bf011608221e6c0",
+     "size": 1583
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Titan (Hack Of Pac-Man).json",
+     "sha256": "e17f523dad462638da052f350eec6c1e3c66d97ceffef2d28ae58e026ac918ff",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Puck Man/Titan (Hack Of Pac-Man).mra",
+     "sha256": "08324a8282db49907fd5ecc2a5d1fae5b68a3ff291f269d620d4d4e8fc45cfb4",
+     "size": 1826
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Super Glob/Super Glob (Pac-Man Hardware).json",
+     "sha256": "f77d060d84c244540580a5be229694261e1ed82e090f660d8ce85b6d710d6a23",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Super Glob/Super Glob (Pac-Man Hardware).mra",
+     "sha256": "9e9840e23564733abb811a67dcc3d566c4b66c8941b79bcb28443d1f8903ae7e",
+     "size": 1546
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Super Glob/Super Glob (Pac-Man Hardware, German Bootleg).json",
+     "sha256": "9b7f4594956fff41669e2ffb39b7af930f0b40cc5eacac00839dec03c7edfa78",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Super Glob/Super Glob (Pac-Man Hardware, German Bootleg).mra",
+     "sha256": "c7d136cd8792a47a8522a36561571e8ec9d09081394fea7a50543f7e934a0598",
+     "size": 1532
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_The Glob/The Glob (Pac-Man Hardware, Magic Electronics).json",
+     "sha256": "2befda9408e22c9e4f14e5ab97af02c42829a65bfe681877e2b264d5a6dc2299",
+     "size": 197
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_The Glob/The Glob (Pac-Man Hardware, Magic Electronics).mra",
+     "sha256": "1f108453d9d02e1ab067cf19d515cecae76c914f60e1ef00b811f38878a3300a",
+     "size": 1587
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_The Glob/The Glob (Pac-Man Hardware, Set 1).json",
+     "sha256": "527c7cfb8230da060282f028038096a88ac66b61e34d9ddd68c2f742ce619b44",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_The Glob/The Glob (Pac-Man Hardware, Set 1).mra",
+     "sha256": "9330b3591cab54c41696e0e87ad838158fbdfd4622eed268b2aeaf7f2164da6a",
+     "size": 1587
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_The Glob/The Glob (Pac-Man Hardware, Set 2).json",
+     "sha256": "b2f520d3aee63a3b703b6e28dd05257c1ebc7b0043dcf85ce8067c1b5809726c",
+     "size": 197
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_The Glob/The Glob (Pac-Man Hardware, Set 2).mra",
+     "sha256": "f76c0206952defaa226442a5f0e77cd94d656b71c30e0933bf2e1db361a409e8",
+     "size": 1883
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Van-Van Car/Van-Van Car (Karateco, Set 1).json",
+     "sha256": "5f739d56f5c01e258abba6e8ae9c14843e8b0b3359423a83e5b11a9bf9f713b9",
+     "size": 195
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Van-Van Car/Van-Van Car (Karateco, Set 1).mra",
+     "sha256": "194bfd25b70a0c04ad84204fcb17864bc69b0c7bd669550b0cc0a67b0f7974e7",
+     "size": 1573
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Van-Van Car/Van-Van Car (Karateco, Set 2).json",
+     "sha256": "cfca202e53f02d45406dbaa98c3e6f86f52818426372e35ccf2057311bf3e9eb",
+     "size": 195
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Van-Van Car/Van-Van Car (Karateco, Set 2).mra",
+     "sha256": "7d8a03aaf1a398f405d6815372684850ff25956255c4d5e098a30daee5eff994",
+     "size": 1566
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Woodpecker/Woodpecker (Set 2).json",
+     "sha256": "09f027070cb3c3e32f640eae2e926678c421081c14e53c9923637cef2e5dc27f",
+     "size": 196
+    },
+    {
+     "path": "Assets/pacman_bf/bazset.PuckmanMulti/_alternatives/_Woodpecker/Woodpecker (Set 2).mra",
+     "sha256": "668af3d441be907d91be6f685f8fd43a20834ba2b3404f57109175eca2b020bd",
+     "size": 1594
+    },
+    {
+     "path": "Assets/pacman_bf/common/README.txt",
+     "sha256": "1f302a2b3ca73ccba6eaba7603db94c311d5b7cbc2c467a2e600606a3706a839",
+     "size": 167
+    },
+    {
+     "path": "Cores/bazset.PuckmanMulti/audio.json",
+     "sha256": "32ecc527ee672b4f478b86e35bd0ee5eff474c73183b1b46d5169f09f224e182",
+     "size": 46
+    },
+    {
+     "path": "Cores/bazset.PuckmanMulti/bitstream.rbf_r",
+     "sha256": "f50b74e0e89922d91773b4ce52ab734f77bffdf5a38fa2b954be36c290487c8d",
+     "size": 1513676
+    },
+    {
+     "path": "Cores/bazset.PuckmanMulti/core.json",
+     "sha256": "e363b3acd835aa5a5089ab893bc5146376c701c8b33111856b45b9785c03189a",
+     "size": 795
+    },
+    {
+     "path": "Cores/bazset.PuckmanMulti/data.json",
+     "sha256": "29337c0c4e26c53c2e8f62ca06a97bd28762717bac2589fde793ed80da297e4d",
+     "size": 501
+    },
+    {
+     "path": "Cores/bazset.PuckmanMulti/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.PuckmanMulti/info.txt",
+     "sha256": "1ea2d56c3915f82d4bf8d33e70219daad721dd3da574602deea6be9b5563dbd7",
+     "size": 137
+    },
+    {
+     "path": "Cores/bazset.PuckmanMulti/input.json",
+     "sha256": "d1ecf1b356d8371dd55daaaf366978c9f5f5a45762fd7697f55e25c9689af524",
+     "size": 1490
+    },
+    {
+     "path": "Cores/bazset.PuckmanMulti/interact.json",
+     "sha256": "ec6df9dd48158b2ffbe22958dde4378c24b99e1f856e90e2297aa1280ca37f51",
+     "size": 90
+    },
+    {
+     "path": "Cores/bazset.PuckmanMulti/variants.json",
+     "sha256": "2c69bdff29586e2e6e32a9dfc1efb7b77b18ba367187713de5c655b843b716ea",
+     "size": 73
+    },
+    {
+     "path": "Cores/bazset.PuckmanMulti/video.json",
+     "sha256": "648e2f6b60f1dec5c11e6cc6dcd907ec64ce0af24777ed7c1a7cc71ce281b5f1",
+     "size": 431
+    },
+    {
+     "path": "Platforms/_images/pacman_bf.bin",
+     "sha256": "40769fc17162aee3018c861ea6960deaa3ea8fac38bf5bb7efc898bf28e0c4d9",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/pacman_bf.json",
+     "sha256": "5915e1f1561e399dbf2978f825629daadbacedcc2c65cdf2e1a727b4d85c164e",
+     "size": 125
+    }
+   ],
+   "adapter": "adapters/by-sha256/aae0b446dde4314d3403cf977c6aac979b87436ebde989c96f2a956b5f23f4a5/puckman_multi.exe",
+   "adapter_sha256": "aae0b446dde4314d3403cf977c6aac979b87436ebde989c96f2a956b5f23f4a5",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Abscam",
+     "output": "Assets/pacman_bf/common/roms/abscam.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/abscam.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "abscam.zip",
+      "puckman.zip"
+     ],
+     "sha256": "629d366c4d418941f04bfc12672c5108db1c3e6d61fa3f67d7e46a354d58d767",
+     "size": 147712
+    },
+    {
+     "title": "Ali Baba And 40 Thieves",
+     "output": "Assets/pacman_bf/common/roms/alibaba.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/alibaba.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "alibaba.zip"
+     ],
+     "sha256": "e5250bf1f52ec68d8d5eb2d30d25c06bc98a9e796f7dbf0ae626246308b03789",
+     "size": 147712
+    },
+    {
+     "title": "Atlantic City Action",
+     "output": "Assets/pacman_bf/common/roms/acitya.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/acitya.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "acitya.zip",
+      "bwcasino.zip"
+     ],
+     "sha256": "010d63fa1bc07f9f5cc0f69797ef14e2eb6b08948c1c6c19c4c1827e8a7abc99",
+     "size": 147712
+    },
+    {
+     "title": "Barracuda",
+     "output": "Assets/pacman_bf/common/roms/baracuda.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/baracuda.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "baracuda.zip",
+      "puckman.zip"
+     ],
+     "sha256": "3df16fc9983cf62a957ad2b2f3f8903dd5bd749eb31bdebe0ee02da275cb4af9",
+     "size": 147712
+    },
+    {
+     "title": "Birdiy",
+     "output": "Assets/pacman_bf/common/roms/birdiy.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/birdiy.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "birdiy.zip"
+     ],
+     "sha256": "8e541c560269095ff2f11fddbacc83ab201f83a3a6fe57433abe033aebdf1b18",
+     "size": 147712
+    },
+    {
+     "title": "Boardwalk Casino",
+     "output": "Assets/pacman_bf/common/roms/bwcasino.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/bwcasino.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "bwcasino.zip"
+     ],
+     "sha256": "f9c15ebf0f54d547158ddc2299063de6f2e088168412e8914f7bc03a50b33404",
+     "size": 147712
+    },
+    {
+     "title": "Cannon Ball",
+     "output": "Assets/pacman_bf/common/roms/cannonbp.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/cannonbp.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "cannonbp.zip"
+     ],
+     "sha256": "8f4cbd730551d4f8acde13490fdbf491875fa98707514b5702e4b2bf7beb55da",
+     "size": 147712
+    },
+    {
+     "title": "Caterpillar Pacman Hack",
+     "output": "Assets/pacman_bf/common/roms/ctrpllrp.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/ctrpllrp.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ctrpllrp.zip",
+      "puckman.zip"
+     ],
+     "sha256": "31f3959fe714db447359c061276b8303b1aeadb07bb3abde2c4cafc29b3d2776",
+     "size": 147712
+    },
+    {
+     "title": "Crock-Man",
+     "output": "Assets/pacman_bf/common/roms/crockman.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/crockman.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "crockman.zip",
+      "puckman.zip"
+     ],
+     "sha256": "605c43cfd907dbbf2234ce0b4d5aef02dc1b1fd2c0eda6793cd045dc8f1265db",
+     "size": 147712
+    },
+    {
+     "title": "Crush Roller",
+     "output": "Assets/pacman_bf/common/roms/crush.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/crush.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "crush.zip"
+     ],
+     "sha256": "a9cab00f561de28f10ea09332e98a1d331e50591e9f7f5c9333bc04fd80f9142",
+     "size": 147712
+    },
+    {
+     "title": "Dream Shopper",
+     "output": "Assets/pacman_bf/common/roms/dremshpr.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/dremshpr.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dremshpr.zip"
+     ],
+     "sha256": "fe7f6c8ccbc1c0e0d4ac280d23084085efaa884aa992eb90e7e401c33a13381d",
+     "size": 147712
+    },
+    {
+     "title": "Driving Force",
+     "output": "Assets/pacman_bf/common/roms/drivfrcp.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/drivfrcp.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "drivfrcp.zip"
+     ],
+     "sha256": "e3acc4a300e161305ff23f9f211b204bd096707e90c9abf899a30b9ac5d8db79",
+     "size": 147712
+    },
+    {
+     "title": "Eggor",
+     "output": "Assets/pacman_bf/common/roms/eggor.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/eggor.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "eggor.zip"
+     ],
+     "sha256": "6a0c5d1c7238f7b005a3b4377a8da04220666159f82e57914a3a67d53fe3b94a",
+     "size": 147712
+    },
+    {
+     "title": "Eyes",
+     "output": "Assets/pacman_bf/common/roms/eyes.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/eyes.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "eyes.zip"
+     ],
+     "sha256": "8a709b6c0d619cfa18628f035902f2ce020e1c8eb46b5aeb8ac719a6594cb3ff",
+     "size": 147712
+    },
+    {
+     "title": "Gorkans",
+     "output": "Assets/pacman_bf/common/roms/gorkans.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/gorkans.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gorkans.zip",
+      "mrtnt.zip"
+     ],
+     "sha256": "3bc2a94a5fce73ffce4996152996bbf9eed4918609a465cd611c1ac13c4abccd",
+     "size": 147712
+    },
+    {
+     "title": "Joyman",
+     "output": "Assets/pacman_bf/common/roms/joyman.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/joyman.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "joyman.zip",
+      "puckman.zip"
+     ],
+     "sha256": "76b3c718f68da36c3797c2734f04e93982f1d3f67755427fbb0e33d0fb008225",
+     "size": 147712
+    },
+    {
+     "title": "Jr. Pac-Man",
+     "output": "Assets/pacman_bf/common/roms/jrpacman.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/jrpacman.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "jrpacman.zip"
+     ],
+     "sha256": "3f32f152578a67fa5f21bb4c945f57a62e53c2ce20a022d28155b2f2e48f0220",
+     "size": 147712
+    },
+    {
+     "title": "Jump Shot",
+     "output": "Assets/pacman_bf/common/roms/jumpshot.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/jumpshot.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "jumpshot.zip"
+     ],
+     "sha256": "16a064ff7308af0818c3c35bcef798e729a7917a2cdae2b5f4d53dcd0d0bbcf4",
+     "size": 147712
+    },
+    {
+     "title": "Jump Shot Engineering Sample",
+     "output": "Assets/pacman_bf/common/roms/jumpshotp.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/jumpshotp.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "jumpshotp.zip",
+      "jumpshot.zip"
+     ],
+     "sha256": "30f952e6893c26887d2eb215b9574e590445436fcd2703574ab8c1c5f355ca94",
+     "size": 147712
+    },
+    {
+     "title": "Lizard Wizard",
+     "output": "Assets/pacman_bf/common/roms/lizwiz.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/lizwiz.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "lizwiz.zip"
+     ],
+     "sha256": "0c91a61fd027df11c22dbe79f82977e11ff69041878fb7597640acf8bf7982ed",
+     "size": 147712
+    },
+    {
+     "title": "Miss Packman Plus",
+     "output": "Assets/pacman_bf/common/roms/mspackpls.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspackpls.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspackpls.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "aa1e29acb5c9d38487d129af334c261045d7d2379a684e9956ad71a492903ded",
+     "size": 147712
+    },
+    {
+     "title": "Mr. TNT",
+     "output": "Assets/pacman_bf/common/roms/mrtnt.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mrtnt.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mrtnt.zip"
+     ],
+     "sha256": "581d8959151dbc2158494a86bd90a598eb8702ab5196309d18097a7c6243e1f2",
+     "size": 147712
+    },
+    {
+     "title": "Ms Pac Man Twin",
+     "output": "Assets/pacman_bf/common/roms/mspactwin.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspactwin.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspactwin.zip"
+     ],
+     "sha256": "4bce4e8b67e8cb0d0ef66c18ade452297d277ba748bf7aa30d00b86cb12bd139",
+     "size": 147712
+    },
+    {
+     "title": "Ms. Pac Attack",
+     "output": "Assets/pacman_bf/common/roms/mspacmat.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspacmat.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspacmat.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "ab6f7d32486492995da770402a0780195819e05060862a899ddcecad358df530",
+     "size": 147712
+    },
+    {
+     "title": "Ms. Pac-Man",
+     "output": "Assets/pacman_bf/common/roms/mspacman.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspacman.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspacman.zip"
+     ],
+     "sha256": "c3311cd2b225412be3cc3bbff93af1f23441023440ff19c9421abe5c137b693f",
+     "size": 147712
+    },
+    {
+     "title": "Ms. Pac-Man Heart Burn",
+     "output": "Assets/pacman_bf/common/roms/msheartb.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/msheartb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "msheartb.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "bb42920ed47fdb3b9473b06eae8eb550eceefd4949d7017f26554c3ef89c2ead",
+     "size": 147712
+    },
+    {
+     "title": "Ms. Pac-Man Plus",
+     "output": "Assets/pacman_bf/common/roms/mspacpls.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspacpls.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspacpls.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "27ca4c8d87db5331c055d51383ec9a96c932487980e1a826a5c61958b4ee4487",
+     "size": 147712
+    },
+    {
+     "title": "Ms. Pacman Champion Edition - Super Zola-Puc Gal",
+     "output": "Assets/pacman_bf/common/roms/mschamps.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mschamps.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mschamps.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "837006c87eed4d2e4180b20475c9cc14e29f911e468000ce6b1d140ce961c564",
+     "size": 147712
+    },
+    {
+     "title": "Ms. Pacman Champion Edition - Zola-Puc Gal",
+     "output": "Assets/pacman_bf/common/roms/mschamp.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mschamp.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mschamp.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "e6a2e330837670bfdb7d076b4d3425b002d281950e5bf0faa43e1250bfd10c97",
+     "size": 147712
+    },
+    {
+     "title": "Naughty Mouse",
+     "output": "Assets/pacman_bf/common/roms/nmouse.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/nmouse.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "nmouse.zip"
+     ],
+     "sha256": "3660c1e216298e6a2344caa7072c537e6eec11099c4e7b54b2a8a05388809827",
+     "size": 147712
+    },
+    {
+     "title": "New Puck-X",
+     "output": "Assets/pacman_bf/common/roms/newpuckx.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/newpuckx.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "newpuckx.zip",
+      "puckman.zip"
+     ],
+     "sha256": "f952416bcf2720c29a80c76d414497dc216cae417cbb03caf06a21346073516c",
+     "size": 147712
+    },
+    {
+     "title": "Number Crash",
+     "output": "Assets/pacman_bf/common/roms/numcrash.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/numcrash.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "numcrash.zip"
+     ],
+     "sha256": "b8d18b855c478219d0e7d7712751939e98416742d15a864b88a5b9d354eb14b8",
+     "size": 147712
+    },
+    {
+     "title": "Pac-Man Plus",
+     "output": "Assets/pacman_bf/common/roms/pacplus.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/pacplus.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pacplus.zip"
+     ],
+     "sha256": "1ed9a2dc1a69c8ee51c03801c864893aa476302319a14401e47f1c18b9385d8d",
+     "size": 147712
+    },
+    {
+     "title": "Pacman Club - Club Lambada",
+     "output": "Assets/pacman_bf/common/roms/clubpacm.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/clubpacm.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "clubpacm.zip"
+     ],
+     "sha256": "abe4e957c6a4c59e918492b6c7ed2e3267fa500059453eae7d86b70867ac095e",
+     "size": 147712
+    },
+    {
+     "title": "Pengo",
+     "output": "Assets/pacman_bf/common/roms/pengo.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/pengo.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pengo.zip"
+     ],
+     "sha256": "3d33322ff8a3a4ad80ecbe881a1b2b49995f1b7a7232014eea89806f181d36ac",
+     "size": 147712
+    },
+    {
+     "title": "Piranha",
+     "output": "Assets/pacman_bf/common/roms/piranha.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/piranha.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "piranha.zip",
+      "puckman.zip"
+     ],
+     "sha256": "5f38b7f6cea29f2b418b5cba5e9f890944780d9a150db5150fcd679f999c60c6",
+     "size": 147712
+    },
+    {
+     "title": "Ponpoko",
+     "output": "Assets/pacman_bf/common/roms/ponpoko.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/ponpoko.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ponpoko.zip"
+     ],
+     "sha256": "68e44729a6e864c2296bd081712c7fac75afedb6b94aaa95ac9584a744b4f7e5",
+     "size": 147712
+    },
+    {
+     "title": "Popeye-Man",
+     "output": "Assets/pacman_bf/common/roms/popeyeman.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/popeyeman.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "popeyeman.zip",
+      "puckman.zip"
+     ],
+     "sha256": "410db1c2d49988ab3b0d3eb28681ac4fa5ec9e63eb0b7a4a1606441c558d30e6",
+     "size": 147712
+    },
+    {
+     "title": "Porky",
+     "output": "Assets/pacman_bf/common/roms/porky.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/porky.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "porky.zip"
+     ],
+     "sha256": "307cf26fc75a8b765d6501b64f62ee87d499901696b162a3f2d760313c4f750b",
+     "size": 147712
+    },
+    {
+     "title": "Puck Man",
+     "output": "Assets/pacman_bf/common/roms/puckman.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/puckman.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "puckman.zip"
+     ],
+     "sha256": "b2345e6ba89af3b18e30782be00de1f53019cc2d16e7a2931b009064df56364a",
+     "size": 147712
+    },
+    {
+     "title": "Shoot The Bull",
+     "output": "Assets/pacman_bf/common/roms/shootbul.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/shootbul.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "shootbul.zip"
+     ],
+     "sha256": "ee30f8c868212c74e40e10c982ee68e773877371b9ffd74931f7c489d63172e7",
+     "size": 147712
+    },
+    {
+     "title": "Super Chick",
+     "output": "Assets/pacman_bf/common/roms/schick.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/schick.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "schick.zip"
+     ],
+     "sha256": "f9ec452a5d3d7aad29aa04cc2c423d8006b5ef48553e0790b229a4d3ad969da6",
+     "size": 147712
+    },
+    {
+     "title": "Van-Van Car",
+     "output": "Assets/pacman_bf/common/roms/vanvan.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/vanvan.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vanvan.zip"
+     ],
+     "sha256": "2ce9909ce1cbd469a67abbde392f9bf06cd427f744699a0e649251f31496b94c",
+     "size": 147712
+    },
+    {
+     "title": "Woodpecker",
+     "output": "Assets/pacman_bf/common/roms/woodpeck.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/woodpeck.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "woodpeck.zip"
+     ],
+     "sha256": "9341f8a2dbd1cfcc3e78a09dffd3f3ab6f1a0997ac37d35c82fd987eabb28b50",
+     "size": 147712
+    },
+    {
+     "title": "Beastie Feastie (Pac-Man Conversion, Set 1)",
+     "output": "Assets/pacman_bf/common/roms/beastfp.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/beastfp.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "beastfp.zip",
+      "suprglob.zip"
+     ],
+     "sha256": "6db41404d40cd8fd1a282850cda562e7c6cb2e0623e17b868e076a7a9e257e76",
+     "size": 147712
+    },
+    {
+     "title": "Beastie Feastie (Pac-Man Conversion, Set 2)",
+     "output": "Assets/pacman_bf/common/roms/beastfpa.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/beastfpa.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "beastfpa.zip",
+      "suprglob.zip"
+     ],
+     "sha256": "14dd59fb4c939f7485d1cd3a719a65aaddda8d46aa3faa592e0d9a2f08fd25f6",
+     "size": 147712
+    },
+    {
+     "title": "Buccaneer (Set 1)",
+     "output": "Assets/pacman_bf/common/roms/bucaner.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/bucaner.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "bucaner.zip",
+      "puckman.zip"
+     ],
+     "sha256": "8c3a002df8c01c8e09b848937552981232f8da659fa8f2305e899a4500fa2eb4",
+     "size": 147712
+    },
+    {
+     "title": "Buccaneer (Set 2)",
+     "output": "Assets/pacman_bf/common/roms/bucanera.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/bucanera.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "bucanera.zip",
+      "puckman.zip"
+     ],
+     "sha256": "df287091942c25c399630dd1cb81898df4d61d40262af139ec87c528aa24f20a",
+     "size": 147712
+    },
+    {
+     "title": "Candory (Ponpoko Bootleg With Mario)",
+     "output": "Assets/pacman_bf/common/roms/candory.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/candory.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "candory.zip",
+      "ponpoko.zip"
+     ],
+     "sha256": "01d0a66254a37df4aa9133fd2f775f57d1265ba0135ca0205cf80c5ad92079b5",
+     "size": 147712
+    },
+    {
+     "title": "Come Come (Petaco SA Bootleg Of Puck Man)",
+     "output": "Assets/pacman_bf/common/roms/pacmanpe.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/pacmanpe.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pacmanpe.zip",
+      "puckman.zip"
+     ],
+     "sha256": "6a3e54dccf8790873ad079905cc7c75467b6410c64f43194d8c8c12d21853474",
+     "size": 147712
+    },
+    {
+     "title": "Come-Cocos (Ms. Pac-Man) ('Made In Greece' Herle SA Bootleg)",
+     "output": "Assets/pacman_bf/common/roms/mspacmanbhe.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspacmanbhe.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspacmanbhe.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "6d079dd43c38deae3384cc0bb439d2b822eada04fb816fd371c182203be65ebc",
+     "size": 147712
+    },
+    {
+     "title": "Come-Cocos (Ms. Pac-Man) ('Made In Greece' Tecnausa Bootleg)",
+     "output": "Assets/pacman_bf/common/roms/mspacmanbcc.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspacmanbcc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspacmanbcc.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "e42d7bd8e67d652f731d6e94cad1a252ac2b7eb55782ad10db02aa9acadddeac",
+     "size": 147712
+    },
+    {
+     "title": "Come-Cocos (Ms. Pac-Man) ('Made In Greece' Triunvi Bootleg, Set 1)",
+     "output": "Assets/pacman_bf/common/roms/mspacmanblt.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspacmanblt.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspacmanblt.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "e33d8d4631c9536fa509e1ebd798b5eab0f2d88702bfbd94101a90597399be24",
+     "size": 147712
+    },
+    {
+     "title": "Come-Cocos (Ms. Pac-Man) ('Made In Greece' Triunvi Bootleg, Set 2)",
+     "output": "Assets/pacman_bf/common/roms/mspacmanblt2.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspacmanblt2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspacmanblt2.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "ba016055a72d17a45eb201aaff9489316c84f238d13f2d689fcd915ae8a7b007",
+     "size": 147712
+    },
+    {
+     "title": "Come-Cocos (Ms. Pac-Man) ('Made In Greece' Triunvi Bootleg, Set 3)",
+     "output": "Assets/pacman_bf/common/roms/mspacmanblt3.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspacmanblt3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspacmanblt3.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "6db79b44b4cfa8499b4eacc00183fe9f3780a76f4e34d1a23c1fb4e85a0ed0eb",
+     "size": 147712
+    },
+    {
+     "title": "Come-Cocos (Ms. Pac-Man) (Cocamatic Bootleg)",
+     "output": "Assets/pacman_bf/common/roms/mspacmanbco.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspacmanbco.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspacmanbco.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "f2275417ea8da4c60ac427937d21936a5fb04f2da5f3e36cd661415dcaa98ba3",
+     "size": 147712
+    },
+    {
+     "title": "Crock-Man (Marti Colls Bootleg Of Rene Pierre Crock-Man)",
+     "output": "Assets/pacman_bf/common/roms/crockmnf.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/crockmnf.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "crockmnf.zip",
+      "puckman.zip"
+     ],
+     "sha256": "e981ca4bb1a7456631d8524fcd264a9a56dc46e4166f52fb1f6e55297a3cdf80",
+     "size": 147712
+    },
+    {
+     "title": "Crush Roller (Bootleg, Set 1)",
+     "output": "Assets/pacman_bf/common/roms/crushbl.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/crushbl.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "crushbl.zip",
+      "crush.zip"
+     ],
+     "sha256": "9aec1f1187ade0621a0e5fce0788e3a4377fbf9c9c8d7d47fff692b452332679",
+     "size": 147712
+    },
+    {
+     "title": "Crush Roller (Bootleg, Set 2)",
+     "output": "Assets/pacman_bf/common/roms/crushbl2.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/crushbl2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "crushbl2.zip",
+      "crush.zip"
+     ],
+     "sha256": "827d56376f00b3dd6152422872e669c5f230e91ec7d1613289c9bb38d09107fc",
+     "size": 147712
+    },
+    {
+     "title": "Crush Roller (Bootleg, Set 3)",
+     "output": "Assets/pacman_bf/common/roms/crushbl3.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/crushbl3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "crushbl3.zip",
+      "crush.zip"
+     ],
+     "sha256": "1484c9ceac237bdd990b3956a91d157f9252b0c7f7b29a2f708543f483d3f1d1",
+     "size": 147712
+    },
+    {
+     "title": "Crush Roller (Bootleg, Set 4)",
+     "output": "Assets/pacman_bf/common/roms/crushs.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/crushs.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "crushs.zip",
+      "crush.zip"
+     ],
+     "sha256": "e6028d89ba0a666c00fdb0ce2fb279e388a6131604bde4b15ffc24a722b5182b",
+     "size": 147712
+    },
+    {
+     "title": "Crush Roller (Famare SA PCB)",
+     "output": "Assets/pacman_bf/common/roms/crushrlf.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/crushrlf.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "crushrlf.zip",
+      "crush.zip"
+     ],
+     "sha256": "1a350a8a5fa1522adc0779677c6f98b9482c076b0ba8b7bc395272c86e492e33",
+     "size": 147712
+    },
+    {
+     "title": "Crush Roller (Set 2)",
+     "output": "Assets/pacman_bf/common/roms/crush2.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/crush2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "crush2.zip",
+      "crush.zip"
+     ],
+     "sha256": "764a764b7b9e42a1a9e2ece76f058eb2c26ad6a9f3676c271969e1c117f5fdfc",
+     "size": 147712
+    },
+    {
+     "title": "Crush Roller (Set 3)",
+     "output": "Assets/pacman_bf/common/roms/crush3.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/crush3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "crush3.zip",
+      "crush.zip"
+     ],
+     "sha256": "f63a4e633a22a0a1d77184039409e16f799cc96e344803e09018da468806ec96",
+     "size": 147712
+    },
+    {
+     "title": "Crush Roller (Set 4)",
+     "output": "Assets/pacman_bf/common/roms/crush4.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/crush4.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "crush4.zip",
+      "crush.zip"
+     ],
+     "sha256": "4934960181886f2f76f50437bf600b5d19cb9fa2dfa366817c71a524e9db1b84",
+     "size": 147712
+    },
+    {
+     "title": "Crush Roller (Set 5)",
+     "output": "Assets/pacman_bf/common/roms/crush5.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/crush5.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "crush5.zip",
+      "crush.zip"
+     ],
+     "sha256": "1ce2a0c266698167b40d2e3b537ed82d9aa66d59dbc49a5ea46fb457ec224bf0",
+     "size": 147712
+    },
+    {
+     "title": "Eeekk! (Pac-Man Conversion)",
+     "output": "Assets/pacman_bf/common/roms/eeekkp.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/eeekkp.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "eeekkp.zip",
+      "eeekk.zip"
+     ],
+     "sha256": "23755373eb3eacbdf75caab6748e91eb0c397879c348be96239d47f472ca46b2",
+     "size": 147712
+    },
+    {
+     "title": "Eight Ball Action (Pac-Man Conversion)",
+     "output": "Assets/pacman_bf/common/roms/8bpm.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/8bpm.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "8bpm.zip",
+      "8ballact.zip"
+     ],
+     "sha256": "2abd6ee4016d5ba6961a4a971da0f60d028dafd21309c9e6ad918642dd3f87fb",
+     "size": 147712
+    },
+    {
+     "title": "Eyes (Bootleg, Set 1)",
+     "output": "Assets/pacman_bf/common/roms/eyesb.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/eyesb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "eyesb.zip",
+      "eyes.zip"
+     ],
+     "sha256": "4af1545ca9c3e243e8cb59e49677df14e4f7e52f2151f95084660e80fc57533c",
+     "size": 147712
+    },
+    {
+     "title": "Eyes (Bootleg, Set 2, Decrypted)",
+     "output": "Assets/pacman_bf/common/roms/eyeszacb.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/eyeszacb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "eyeszacb.zip",
+      "eyes.zip"
+     ],
+     "sha256": "e834b42f1a6e99541aa0ad5be2fd5f3f8193ecc54a243f03890c92565ee208b7",
+     "size": 147712
+    },
+    {
+     "title": "Eyes (Italy)",
+     "output": "Assets/pacman_bf/common/roms/eyeszac.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/eyeszac.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "eyeszac.zip",
+      "eyes.zip"
+     ],
+     "sha256": "fc0aed94a0ff446fb0dd448744dd9ba6ada38e9b91d98520f216a88eb5209447",
+     "size": 147712
+    },
+    {
+     "title": "Eyes (US, Set 2)",
+     "output": "Assets/pacman_bf/common/roms/eyes2.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/eyes2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "eyes2.zip",
+      "eyes.zip"
+     ],
+     "sha256": "156d7f54edb68db0ee5c7f61d4c707b33f802494fa151f1da06d8d43cc7b3315",
+     "size": 147712
+    },
+    {
+     "title": "Hangly-Man (Set 1)",
+     "output": "Assets/pacman_bf/common/roms/hangly.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/hangly.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "hangly.zip",
+      "puckman.zip"
+     ],
+     "sha256": "4e8042d0d89a260f5358ad54f6dc8cfc72fec493a8a0b3937c616fa9e756b420",
+     "size": 147712
+    },
+    {
+     "title": "Hangly-Man (Set 2)",
+     "output": "Assets/pacman_bf/common/roms/hangly2.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/hangly2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "hangly2.zip",
+      "puckman.zip"
+     ],
+     "sha256": "869918c87247e290c921d5599f8b3fb8218802028d4080d688d24662a78411b1",
+     "size": 147712
+    },
+    {
+     "title": "Hangly-Man (Set 3)",
+     "output": "Assets/pacman_bf/common/roms/hangly3.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/hangly3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "hangly3.zip",
+      "puckman.zip"
+     ],
+     "sha256": "4c697fbb1090df79272ec2f7cab0053d749f1c832322d7319cb69b72f5a00aa9",
+     "size": 147712
+    },
+    {
+     "title": "Jr. Pac-Man (Pengo Hardware, Bootleg)",
+     "output": "Assets/pacman_bf/common/roms/jrpacmbl.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/jrpacmbl.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "jrpacmbl.zip",
+      "jrpacman.zip"
+     ],
+     "sha256": "3b2520c4562064d8f0af3a691c82667ec34004ab9bb2ce918dd1b9c93cce0ec8",
+     "size": 147712
+    },
+    {
+     "title": "Jr. Pac-Man (Speedup Hack)",
+     "output": "Assets/pacman_bf/common/roms/jrpacmanf.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/jrpacmanf.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "jrpacmanf.zip",
+      "jrpacman.zip"
+     ],
+     "sha256": "aeb0b4d5f97913dd51818c112920492f2738760ebb0fe308993125e9640952c2",
+     "size": 147712
+    },
+    {
+     "title": "Korosuke Roller (Japan)",
+     "output": "Assets/pacman_bf/common/roms/korosuke.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/korosuke.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "korosuke.zip",
+      "crush.zip"
+     ],
+     "sha256": "84527621e4ea55cf02fce1120acb2d86825d08b764f61755c0059f23bca73acb",
+     "size": 147712
+    },
+    {
+     "title": "Magic Brush (Bootleg Of Crush Roller)",
+     "output": "Assets/pacman_bf/common/roms/mbrush.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mbrush.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mbrush.zip",
+      "crush.zip"
+     ],
+     "sha256": "ccaf82db861440ba119c2c1df7c938053d21bb6ee1fe375ebf1671c37543b83e",
+     "size": 147712
+    },
+    {
+     "title": "Make Trax (US Set 1)",
+     "output": "Assets/pacman_bf/common/roms/maketrax.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/maketrax.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "maketrax.zip",
+      "crush.zip"
+     ],
+     "sha256": "01e8e3dd732b92038d62a46e02f8ac104b6c8e33484ce0605c4b76e431df77af",
+     "size": 147712
+    },
+    {
+     "title": "Make Trax (US Set 2)",
+     "output": "Assets/pacman_bf/common/roms/maketrxb.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/maketrxb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "maketrxb.zip",
+      "crush.zip"
+     ],
+     "sha256": "9fb1073751c316052ce1bf825209e7328269579e74100fdb48c825967ff7800c",
+     "size": 147712
+    },
+    {
+     "title": "Miss Pukman ('Made In Greece' Datamat Bootleg)",
+     "output": "Assets/pacman_bf/common/roms/mspacmanbgd.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspacmanbgd.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspacmanbgd.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "e2886b452035dd171d97889331b06df81dfa7536ce0473387d16463a961c58c4",
+     "size": 147712
+    },
+    {
+     "title": "Mr Pac-Turbo ('Made In Greece' Fermin Bootleg)",
+     "output": "Assets/pacman_bf/common/roms/mspacmanbgf.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspacmanbgf.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspacmanbgf.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "b2951c11f66448a6b919b711f74a13612622beba42397d460c80207db1421915",
+     "size": 147712
+    },
+    {
+     "title": "Ms Pac Man Twin (Argentina, Set 2)",
+     "output": "Assets/pacman_bf/common/roms/mspactwina.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspactwina.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspactwina.zip",
+      "mspactwin.zip"
+     ],
+     "sha256": "7b20a74d7e03e0d0bdc546c5f93d2ece7e1acaff502693ae32fb6426eab51b8f",
+     "size": 147712
+    },
+    {
+     "title": "Ms. Pac-Man ('Made In Greece' Bootleg, Set 1)",
+     "output": "Assets/pacman_bf/common/roms/mspacmanbg.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspacmanbg.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspacmanbg.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "91c6fee5183015f1f91c4f8f563c0250ed1a960fcecb14295f8e4846d4e861d0",
+     "size": 147712
+    },
+    {
+     "title": "Ms. Pac-Man ('Made In Greece' Bootleg, Set 2)",
+     "output": "Assets/pacman_bf/common/roms/mspacmanbg2.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspacmanbg2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspacmanbg2.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "ec12f4c65c90a9e62f526318733c0a61ec87eb339862dcc8b720ce027564c922",
+     "size": 147712
+    },
+    {
+     "title": "Ms. Pac-Man ('Made In Greece' Enavi Bootleg)",
+     "output": "Assets/pacman_bf/common/roms/mspacmanbgc.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspacmanbgc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspacmanbgc.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "bf5a4052b1f7a40f865ff8582a31ccb9b3250608273b06f95215b74e0e35148c",
+     "size": 147712
+    },
+    {
+     "title": "Ms. Pac-Man ('Made In Greece' Triunvi Bootleg)",
+     "output": "Assets/pacman_bf/common/roms/mspacmanblt4.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspacmanblt4.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspacmanblt4.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "171cc395fd9f081308622be82cbcdddca4a7eb72b5d5b18b658cf18937d18c9d",
+     "size": 147712
+    },
+    {
+     "title": "Ms. Pac-Man (Bootleg On Crush Roller Hardware)",
+     "output": "Assets/pacman_bf/common/roms/mspacmancr.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspacmancr.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspacmancr.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "8062e78499eb21367d7570076577968359bfb89893a2a19341ea37b567fbec30",
+     "size": 147712
+    },
+    {
+     "title": "Ms. Pac-Man (Bootleg, Encrypted)",
+     "output": "Assets/pacman_bf/common/roms/mspacmbe.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspacmbe.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspacmbe.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "f8165a803df27accd2b005fea395b1aa4a90417c218a7260357083534385efd5",
+     "size": 147712
+    },
+    {
+     "title": "Ms. Pac-Man (Bootleg, Set 1)",
+     "output": "Assets/pacman_bf/common/roms/mspacmab.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspacmab.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspacmab.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "1071a6c7dfb0e1f7934bd22758856f35105bb66a891533cffa4f29193df6bd48",
+     "size": 147712
+    },
+    {
+     "title": "Ms. Pac-Man (Bootleg, Set 2)",
+     "output": "Assets/pacman_bf/common/roms/mspacmab2.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspacmab2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspacmab2.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "20d39e58f361d602c319baef7fcf3784020c2ed9945bf634562d66d084d27cfb",
+     "size": 147712
+    },
+    {
+     "title": "Ms. Pac-Man (Bootleg, Set 3)",
+     "output": "Assets/pacman_bf/common/roms/mspacmab3.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspacmab3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspacmab3.zip",
+      "puckman.zip"
+     ],
+     "sha256": "19405fa727dd61efdf9788409c4faf7f93f1d5c2344e87f7b8fc81d7b889d7a9",
+     "size": 147712
+    },
+    {
+     "title": "Ms. Pac-Man (Bootleg, Set 4)",
+     "output": "Assets/pacman_bf/common/roms/mspacmab4.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspacmab4.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspacmab4.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "4ed2ce7a589d3cd205d21a4dbf395aa80a10550e337da15c564be0d2761361c8",
+     "size": 147712
+    },
+    {
+     "title": "Ms. Pac-Man (Bootleg, Set 5)",
+     "output": "Assets/pacman_bf/common/roms/mspacmab5.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspacmab5.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspacmab5.zip",
+      "puckman.zip"
+     ],
+     "sha256": "4e5879e47f6c1b08be0cff565380681b4f2ed369d96d6d4a6f064983bd4b4e13",
+     "size": 147712
+    },
+    {
+     "title": "Ms. Pac-Man (Bootleg, Set 6)",
+     "output": "Assets/pacman_bf/common/roms/mspacmab6.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspacmab6.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspacmab6.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "14969e8296e11ba0719f03ab3c115686a9fe91cf22513489cca6a6ca0af64ded",
+     "size": 147712
+    },
+    {
+     "title": "Ms. Pac-Man (Elmac Bootleg, Earlier)",
+     "output": "Assets/pacman_bf/common/roms/mspacmane.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspacmane.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspacmane.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "831c2d91738ec40c3cb539a517d2d49bcd97b04915f4f6ea1e36a30a331d4bf3",
+     "size": 147712
+    },
+    {
+     "title": "Ms. Pac-Man (Elmac Bootleg, Later)",
+     "output": "Assets/pacman_bf/common/roms/mspacmane2.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspacmane2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspacmane2.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "40f455855888b87961299fe28a77e0a12d8f6d9f13db64cd04d301cb97788d33",
+     "size": 147712
+    },
+    {
+     "title": "Ms. Pac-Man (Impeuropex Bootleg)",
+     "output": "Assets/pacman_bf/common/roms/mspacmanbi.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspacmanbi.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspacmanbi.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "df6bd29278c53aa5ad2d23d3d271a3dcd0c5a2145f8ded21e9050dd89c23954f",
+     "size": 147712
+    },
+    {
+     "title": "Ms. Pac-Man (Leisure And Allied Bootleg)",
+     "output": "Assets/pacman_bf/common/roms/mspacmanlai.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspacmanlai.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspacmanlai.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "8a3f60e769c5f438c80904bd962275ef0165d658689e2ff29f39bf0e651a243f",
+     "size": 147712
+    },
+    {
+     "title": "Ms. Pac-Man (Marti Colls Bootleg)",
+     "output": "Assets/pacman_bf/common/roms/mspacmbmc.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspacmbmc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspacmbmc.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "1ec9b9f672a38504087601a4c4ca6a4c8a46d8e142703c08e6b85941712d5422",
+     "size": 147712
+    },
+    {
+     "title": "Ms. Pac-Man (Novatronic Bootleg)",
+     "output": "Assets/pacman_bf/common/roms/mspacmbn.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspacmbn.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspacmbn.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "a662c3c66b77792239c46e6bfcd1f8b9c6aeb82ba15b16b8fb6fc2138a37aa4a",
+     "size": 147712
+    },
+    {
+     "title": "Ms. Pac-Man (Playmark Bootleg)",
+     "output": "Assets/pacman_bf/common/roms/mspacmanbpl.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspacmanbpl.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspacmanbpl.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "3c440298dd477e6d6c1c9cfd911e6e1aabdaf8cb111ecaf09d6fa91fbcc666d3",
+     "size": 147712
+    },
+    {
+     "title": "Ms. Pac-Man (Speedup Hack)",
+     "output": "Assets/pacman_bf/common/roms/mspacmnf.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspacmnf.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspacmnf.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "7e9606ec3f4e758082b13659b37dd69b185dfb1dbd8e71ffcd7d8544bf0920f1",
+     "size": 147712
+    },
+    {
+     "title": "Ms. Pac-Man II (Orca Bootleg, Set 1)",
+     "output": "Assets/pacman_bf/common/roms/mspacii.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspacii.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspacii.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "ee55be95ed51c2c68b91e7a25b1450ec6721c1fcdf7a614643d64df722df0898",
+     "size": 147712
+    },
+    {
+     "title": "Ms. Pac-Man II (Orca Bootleg, Set 2)",
+     "output": "Assets/pacman_bf/common/roms/mspacii2.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspacii2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspacii2.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "90bab6b649ab3636fe8712f3dd0480daa39bc4e3865d6f0a7dc56313ad01b112",
+     "size": 147712
+    },
+    {
+     "title": "Mustafa And 40 Thieves (Bootleg)",
+     "output": "Assets/pacman_bf/common/roms/alibabab.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/alibabab.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "alibabab.zip",
+      "alibaba.zip"
+     ],
+     "sha256": "8f3488b4a7ed317b6db383c93cb15017282ac54ef0700abf723c12cab6c43a4d",
+     "size": 147712
+    },
+    {
+     "title": "Naughty Mouse (Set 2)",
+     "output": "Assets/pacman_bf/common/roms/nmouseb.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/nmouseb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "nmouseb.zip",
+      "nmouse.zip"
+     ],
+     "sha256": "99a50725c5da43276121d4ce6b607af381ab2b4df3dd8e679b50db5dd5ed32b5",
+     "size": 147712
+    },
+    {
+     "title": "Newpuc2 (Set 1)",
+     "output": "Assets/pacman_bf/common/roms/newpuc2.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/newpuc2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "newpuc2.zip",
+      "puckman.zip"
+     ],
+     "sha256": "18b8c47d87d46205fbd8f35e3e24a3f296bfc96a55ca6c64dfc6b22ca74ef46c",
+     "size": 147712
+    },
+    {
+     "title": "Newpuc2 (Set 2)",
+     "output": "Assets/pacman_bf/common/roms/newpuc2b.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/newpuc2b.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "newpuc2b.zip",
+      "puckman.zip"
+     ],
+     "sha256": "d7479fcb0925ef59efd7b1d2e98ee1efd3fb0668b023b4ef14d01385fd16cc5c",
+     "size": 147712
+    },
+    {
+     "title": "Pac Man (FAMARE S.A. Bootleg Of Puck Man)",
+     "output": "Assets/pacman_bf/common/roms/pacmanfm.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/pacmanfm.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pacmanfm.zip",
+      "puckman.zip"
+     ],
+     "sha256": "b55ee5ee000274303810c06cdc909ee6363fbf3077e5f0a392fda64400375c9a",
+     "size": 147712
+    },
+    {
+     "title": "Pac Man (U.Games Bootleg Of Puck Man)",
+     "output": "Assets/pacman_bf/common/roms/pacmanug.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/pacmanug.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pacmanug.zip",
+      "puckman.zip"
+     ],
+     "sha256": "07ff05eb7ead7e74ec20f469295c294fdd052ee33ab8b7d695427f5738a5898d",
+     "size": 147712
+    },
+    {
+     "title": "Pac-Gal (Set 1)",
+     "output": "Assets/pacman_bf/common/roms/pacgal.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/pacgal.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pacgal.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "356a27adb5bd781dd991418177da50f97c6adf70d34692055c6694f18db1cc4b",
+     "size": 147712
+    },
+    {
+     "title": "Pac-Gal (Set 2)",
+     "output": "Assets/pacman_bf/common/roms/pacgal2.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/pacgal2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pacgal2.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "1b1012c1158f255a20d0c497ad60a1b89cd5e929ce023422e022c75d73139716",
+     "size": 147712
+    },
+    {
+     "title": "Pac-Man (Hearts)",
+     "output": "Assets/pacman_bf/common/roms/pacheart.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/pacheart.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pacheart.zip",
+      "puckman.zip"
+     ],
+     "sha256": "cd7496af3ef6f064294cda07d70b3008694456b7d9e3006ef7343d5369977716",
+     "size": 147712
+    },
+    {
+     "title": "Pac-Man (JPM Bootleg)",
+     "output": "Assets/pacman_bf/common/roms/pacmanjpm.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/pacmanjpm.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pacmanjpm.zip",
+      "puckman.zip"
+     ],
+     "sha256": "05599f7a295698a906751d1fc7a5afaa4e714f4c23b6fbc36d9925b31f83f121",
+     "size": 147712
+    },
+    {
+     "title": "Pac-Man (Midway)",
+     "output": "Assets/pacman_bf/common/roms/pacman.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/pacman.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pacman.zip",
+      "puckman.zip"
+     ],
+     "sha256": "cd3129efae961a6c183765c1134bff17930a30cbd117c255fedaa810f92a03ce",
+     "size": 147712
+    },
+    {
+     "title": "Pac-Man (Midway, Harder)",
+     "output": "Assets/pacman_bf/common/roms/pacmod.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/pacmod.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pacmod.zip",
+      "puckman.zip"
+     ],
+     "sha256": "ddd81ae3b619a9ae103cd742e979ca31d8e9875dd3001b3e3ce1cbc5f0e88fa8",
+     "size": 147712
+    },
+    {
+     "title": "Pac-Man (Midway, Speedup Hack)",
+     "output": "Assets/pacman_bf/common/roms/pacmanf.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/pacmanf.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pacmanf.zip",
+      "puckman.zip"
+     ],
+     "sha256": "d647245e02bdcb7e9a5bdbdedc88d8ca75be23beccc57d9c80ae3d7cb2b54b84",
+     "size": 147712
+    },
+    {
+     "title": "Pac-Man (Model Racing Bootleg)",
+     "output": "Assets/pacman_bf/common/roms/pacmanmr.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/pacmanmr.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pacmanmr.zip",
+      "puckman.zip"
+     ],
+     "sha256": "0648172f3066352ac60faf69b55996d790930d628a9d7169d66931787011e8a6",
+     "size": 147712
+    },
+    {
+     "title": "Pac-Man (SegaSA - Sonic)",
+     "output": "Assets/pacman_bf/common/roms/pacmanso.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/pacmanso.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pacmanso.zip",
+      "puckman.zip"
+     ],
+     "sha256": "41662d90bb2d187cc372e5afb75b3e3d158a03f9219849ae20d1cb34f6ac1f3f",
+     "size": 147712
+    },
+    {
+     "title": "Pac-Man (Video Game SA Bootleg)",
+     "output": "Assets/pacman_bf/common/roms/pacmanvg.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/pacmanvg.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pacmanvg.zip",
+      "puckman.zip"
+     ],
+     "sha256": "1d6b76df22de6c249c2ccc4adc92bb2cbfb6b686acc33b7b0aa9685df58b851b",
+     "size": 147712
+    },
+    {
+     "title": "Pacman Club (Argentina)",
+     "output": "Assets/pacman_bf/common/roms/clubpacma.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/clubpacma.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "clubpacma.zip",
+      "clubpacm.zip"
+     ],
+     "sha256": "9c584b613c0b062d8c01c44d13ae8b80d16fce8158a0b08a77cedda4e3fb5e95",
+     "size": 147712
+    },
+    {
+     "title": "Pacu-Man (Spanish Bootleg Of Puck Man)",
+     "output": "Assets/pacman_bf/common/roms/pacuman.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/pacuman.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pacuman.zip",
+      "puckman.zip"
+     ],
+     "sha256": "3f2808ec9d34481ae17fafca922bfff5bd834eb8b1d2fb54445c2e3f78b66206",
+     "size": 147712
+    },
+    {
+     "title": "Paint Roller (Bootleg Of Crush Roller)",
+     "output": "Assets/pacman_bf/common/roms/paintrlr.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/paintrlr.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "paintrlr.zip",
+      "crush.zip"
+     ],
+     "sha256": "c61881d5fccb4784752b13783a93b8d9290515ba70c40ff2ef791f94474b7c93",
+     "size": 147712
+    },
+    {
+     "title": "Painter (Hack Of Crush Roller)",
+     "output": "Assets/pacman_bf/common/roms/painter.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/painter.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "painter.zip",
+      "crush.zip"
+     ],
+     "sha256": "f9079b210d3b5defa66dc92f14d5d41944f5b8aacd016ebf9e655ca6fbfb0d41",
+     "size": 147712
+    },
+    {
+     "title": "Pengo (Bootleg On Pac-Man Hardware, Set 1)",
+     "output": "Assets/pacman_bf/common/roms/pengojpm.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/pengojpm.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pengojpm.zip",
+      "pengo.zip"
+     ],
+     "sha256": "41197abe3f036ce39e6ac666c340f3d10d8b6dbd7a62daabb04ce3f8b0b19a4f",
+     "size": 147712
+    },
+    {
+     "title": "Pengo (Bootleg On Pac-Man Hardware, Set 2)",
+     "output": "Assets/pacman_bf/common/roms/pengopac.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/pengopac.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pengopac.zip",
+      "pengo.zip"
+     ],
+     "sha256": "629e567da6ef8684cd3ec88768bb8ec1a5b5cf933ac5e80ec6b739f16915cf3e",
+     "size": 147712
+    },
+    {
+     "title": "Pengo (Japan, 315-5007 Type, Rev A)",
+     "output": "Assets/pacman_bf/common/roms/pengojb.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/pengojb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pengojb.zip",
+      "pengo.zip"
+     ],
+     "sha256": "b4087acee9295dbca1e5bbaf0a9bf7873f0630ace944897299d4025a1e7dd378",
+     "size": 147712
+    },
+    {
+     "title": "Pengo (Japan, 315-5010 Type, Rev C)",
+     "output": "Assets/pacman_bf/common/roms/pengoja.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/pengoja.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pengoja.zip",
+      "pengo.zip"
+     ],
+     "sha256": "12e7d0da5f4f96cec3d513a7c3a944537ee92d8d5e6ed25d0a33d89367be13f1",
+     "size": 147712
+    },
+    {
+     "title": "Pengo (Japan, Bootleg)",
+     "output": "Assets/pacman_bf/common/roms/pengojbl.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/pengojbl.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pengojbl.zip",
+      "pengo.zip"
+     ],
+     "sha256": "3037ccee41f0a5aefa065a66dd1aedf12fe20d72bd30976d196f6886c59a011e",
+     "size": 147712
+    },
+    {
+     "title": "Pengo (Japan, Not Encrypted)",
+     "output": "Assets/pacman_bf/common/roms/pengoj.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/pengoj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pengoj.zip",
+      "pengo.zip"
+     ],
+     "sha256": "efc849b1d169f150ed40cc53df1e01dad34f36157f404bfa2bebe9b1d2b41130",
+     "size": 147712
+    },
+    {
+     "title": "Pengo (Marti Colls Bootleg On Pac-Man Hardware, Set 1)",
+     "output": "Assets/pacman_bf/common/roms/pengomc1.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/pengomc1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pengomc1.zip",
+      "pengo.zip"
+     ],
+     "sha256": "ce9cff1ec7ec998d8e964b8d497648e57a86aea95e47dd1e725a79ac956cde44",
+     "size": 147712
+    },
+    {
+     "title": "Pengo (Marti Colls Bootleg On Pac-Man Hardware, Set 2)",
+     "output": "Assets/pacman_bf/common/roms/pengomc2.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/pengomc2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pengomc2.zip",
+      "pengo.zip"
+     ],
+     "sha256": "41197abe3f036ce39e6ac666c340f3d10d8b6dbd7a62daabb04ce3f8b0b19a4f",
+     "size": 147712
+    },
+    {
+     "title": "Pengo (World, 315-5010 Type, Set 1)",
+     "output": "Assets/pacman_bf/common/roms/pengoa.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/pengoa.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pengoa.zip",
+      "pengo.zip"
+     ],
+     "sha256": "dfecdd7bec2fd827f3050be492fb14225d12c4f9a92c27e6a9b82bc119f5176d",
+     "size": 147712
+    },
+    {
+     "title": "Pengo (World, 315-5010 Type, Set 2)",
+     "output": "Assets/pacman_bf/common/roms/pengob.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/pengob.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pengob.zip",
+      "pengo.zip"
+     ],
+     "sha256": "0d772faa8a565ce9d95688dee0fdc21975facca4a8893a83ccbc509f356ed5c3",
+     "size": 147712
+    },
+    {
+     "title": "Pengo (World, 315-5010 Type, Set 3)",
+     "output": "Assets/pacman_bf/common/roms/pengoc.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/pengoc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pengoc.zip",
+      "pengo.zip"
+     ],
+     "sha256": "3da1ca9c696d973a5cd37aadce9fb1cb7c8651b40009861e593f736361e19663",
+     "size": 147712
+    },
+    {
+     "title": "Penta (Bootleg)",
+     "output": "Assets/pacman_bf/common/roms/penta.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/penta.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "penta.zip",
+      "pengo.zip"
+     ],
+     "sha256": "a8bef90882080a1c85d9b319fc4c6a6de4cb893bcd866e18a07b08a0a60595f1",
+     "size": 147712
+    },
+    {
+     "title": "Pinguinos (Spanish Bootleg On Pac-Man Hardware)",
+     "output": "Assets/pacman_bf/common/roms/pinguinos.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/pinguinos.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pinguinos.zip",
+      "pengo.zip"
+     ],
+     "sha256": "c93a712eee1e5242ba5c48d03a1299395cb77d3e0042640d6c7e9d82198c0a25",
+     "size": 147712
+    },
+    {
+     "title": "Piranha (Hack)",
+     "output": "Assets/pacman_bf/common/roms/piranhah.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/piranhah.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "piranhah.zip",
+      "puckman.zip"
+     ],
+     "sha256": "5e6bbd6257c0efcf5fc80c997680043d9d44760953e2841d6200930fb7a66a11",
+     "size": 147712
+    },
+    {
+     "title": "Piranha (Older)",
+     "output": "Assets/pacman_bf/common/roms/piranhao.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/piranhao.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "piranhao.zip",
+      "puckman.zip"
+     ],
+     "sha256": "ab0eb8f5f3938da6703b4a0fcc78cc365e157c2422ce3bd85bfaf5777cc61e11",
+     "size": 147712
+    },
+    {
+     "title": "Ponpoko (Venture Line)",
+     "output": "Assets/pacman_bf/common/roms/ponpokov.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/ponpokov.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ponpokov.zip",
+      "ponpoko.zip"
+     ],
+     "sha256": "eeb42e832ccfac05da7bb17ed5146f67ccbf44540e9ebebe93fac659cbac2fa7",
+     "size": 147712
+    },
+    {
+     "title": "Puck Man (Alca Bootleg)",
+     "output": "Assets/pacman_bf/common/roms/puckmana.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/puckmana.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "puckmana.zip",
+      "puckman.zip"
+     ],
+     "sha256": "2e8776c93e6b8a593fa0db30e701e711481fc61f1afc95c2d09646d543596cda",
+     "size": 147712
+    },
+    {
+     "title": "Puck Man (Bootleg, Set 1)",
+     "output": "Assets/pacman_bf/common/roms/puckmanb.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/puckmanb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "puckmanb.zip",
+      "puckman.zip"
+     ],
+     "sha256": "b91393bf1c88c48ff14a8590cc452d46b7b60472d2b9498872036d20f869d591",
+     "size": 147712
+    },
+    {
+     "title": "Puck Man (Bootleg, Set 2)",
+     "output": "Assets/pacman_bf/common/roms/puckmanh.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/puckmanh.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "puckmanh.zip",
+      "puckman.zip"
+     ],
+     "sha256": "01fc9249db84fc053cea0d1a0f1a26fe5a14f7dded22cd1f05ef392b2e3bd50b",
+     "size": 147712
+    },
+    {
+     "title": "Puck Man (Bootleg, Set 3)",
+     "output": "Assets/pacman_bf/common/roms/puckmanb3.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/puckmanb3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "puckmanb3.zip",
+      "puckman.zip"
+     ],
+     "sha256": "5975eba420dfa6fa6abc2b0906e125d81a8f4083b83ecc54b9ffe099831b6cd5",
+     "size": 147712
+    },
+    {
+     "title": "Puck Man (Japan, Set 2)",
+     "output": "Assets/pacman_bf/common/roms/puckmod.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/puckmod.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "puckmod.zip",
+      "puckman.zip"
+     ],
+     "sha256": "a83d485d33ba930165ffadc13bd5962a6fbe8d5a96aade57354708f529a51f6d",
+     "size": 147712
+    },
+    {
+     "title": "Puck Man (Spanish, 'Made In Greece' Bootleg)",
+     "output": "Assets/pacman_bf/common/roms/pacmansp.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/pacmansp.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pacmansp.zip",
+      "puckman.zip"
+     ],
+     "sha256": "f8a900cf274af063e3595cf880a50a707a292a7e17ce74c29acc2ee801b76d58",
+     "size": 147712
+    },
+    {
+     "title": "Puck Man (Speedup Hack)",
+     "output": "Assets/pacman_bf/common/roms/puckmanf.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/puckmanf.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "puckmanf.zip",
+      "puckman.zip"
+     ],
+     "sha256": "49cda08f08ffba802e2b8506f44690c3637b47d299e9e8bb8e7df1af26210ff2",
+     "size": 147712
+    },
+    {
+     "title": "Super Glob (Pac-Man Hardware)",
+     "output": "Assets/pacman_bf/common/roms/sprglobp.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/sprglobp.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sprglobp.zip",
+      "suprglob.zip"
+     ],
+     "sha256": "9463f9e6ed201917bf968c475de7f2a7941353aabc27aa0cd77f600403f4f53d",
+     "size": 147712
+    },
+    {
+     "title": "Super Glob (Pac-Man Hardware, German Bootleg)",
+     "output": "Assets/pacman_bf/common/roms/sprglbpg.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/sprglbpg.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sprglbpg.zip",
+      "suprglob.zip"
+     ],
+     "sha256": "fa716259697492961de8bb5dd5da30936d15b63090985664214a18e657f26f18",
+     "size": 147712
+    },
+    {
+     "title": "Super Ms. Pac-Man (Turbo Hack, NVC284 - NVC285 Hardware)",
+     "output": "Assets/pacman_bf/common/roms/mspacmanhnc.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/mspacmanhnc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mspacmanhnc.zip",
+      "mspacman.zip"
+     ],
+     "sha256": "e20c0f4f016341183f13e81273baf36149a0e07974a45a3ec06ffeb2be7e503f",
+     "size": 147712
+    },
+    {
+     "title": "The Glob (Pac-Man Hardware, Magic Electronics)",
+     "output": "Assets/pacman_bf/common/roms/theglobme.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/theglobme.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "theglobme.zip",
+      "suprglob.zip"
+     ],
+     "sha256": "a36f146ecb501af4c90599fd25b52d895e9511ca96fd891c6e7aa03d430c9524",
+     "size": 147712
+    },
+    {
+     "title": "The Glob (Pac-Man Hardware, Set 1)",
+     "output": "Assets/pacman_bf/common/roms/theglobp.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/theglobp.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "theglobp.zip",
+      "suprglob.zip"
+     ],
+     "sha256": "a266c1203f0718e4253f7b65f5e86cbcf5ef7048a761f1bacb93be85cf5d992c",
+     "size": 147712
+    },
+    {
+     "title": "The Glob (Pac-Man Hardware, Set 2)",
+     "output": "Assets/pacman_bf/common/roms/theglobpa.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/theglobpa.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "theglobpa.zip",
+      "suprglob.zip"
+     ],
+     "sha256": "a9dba8fd96a889a138378ce78f4df27c9c4e649dc184f188b8a8d24ba682b6fc",
+     "size": 147712
+    },
+    {
+     "title": "Titan (Hack Of Pac-Man)",
+     "output": "Assets/pacman_bf/common/roms/titanpac.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/titanpac.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "titanpac.zip",
+      "puckman.zip"
+     ],
+     "sha256": "abb599ba610349d3222e0046bf6b83f5d906cfe4dbacadd9a842a596a2709f96",
+     "size": 147712
+    },
+    {
+     "title": "Van-Van Car (Karateco, Set 1)",
+     "output": "Assets/pacman_bf/common/roms/vanvank.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/vanvank.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vanvank.zip",
+      "vanvan.zip"
+     ],
+     "sha256": "4637e8ce594a30324df54bae97bd2a6700a848b96eed2643915a07af0e117acc",
+     "size": 147712
+    },
+    {
+     "title": "Van-Van Car (Karateco, Set 2)",
+     "output": "Assets/pacman_bf/common/roms/vanvanb.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/vanvanb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vanvanb.zip",
+      "vanvan.zip"
+     ],
+     "sha256": "fc961a78408070745c0ae94e83b0ce9d7b8dfe45e5d03ab1e9f28c9cb73c2222",
+     "size": 147712
+    },
+    {
+     "title": "Woodpecker (Set 2)",
+     "output": "Assets/pacman_bf/common/roms/woodpeca.rom",
+     "canonical_output": "Assets/pacman_bf/common/roms/woodpeca.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "woodpeca.zip",
+      "woodpeck.zip"
+     ],
+     "sha256": "7f34503438cca302fb702cf51941cae0daa86afca18c2413e8bc9776d7f0f75f",
+     "size": 147712
+    }
+   ],
+   "release_date": "2026-12-23",
+   "studio": "Namco / Midway and others \u00b7 1980",
+   "description": "Pac-Man, Ms. Pac-Man and many more: 159 games, hacks and bootlegs on Pac-Man hardware in one multicore.",
+   "artwork_sha256": "6b96d627028ca4e37b18237bb10f9e2d48327243b56579b976e90c75c049dd66",
+   "artwork_size": 221506,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/puckman_multi-6b96d627028ca4e3.jpg"
+  },
+  {
    "id": "pack_n_bang_bang",
    "title": "Pack'n Bang Bang",
    "version": "1.0.1",
@@ -4811,7 +8858,7 @@
     }
    ],
    "release_date": "2026-12-09",
-   "studio": "Kaneko · 1994",
+   "studio": "Kaneko \u00b7 1994",
    "description": "A rare vertical arcade bomb-throwing adventure.",
    "artwork_sha256": "2b557d697997595deafebffbed6b7aafebb2288538f215e560e375fb6238f25f",
    "artwork_size": 109425,
@@ -4916,7 +8963,7 @@
     }
    ],
    "release_date": "2026-12-15",
-   "studio": "Taito · 1981",
+   "studio": "Taito \u00b7 1981",
    "description": "The original Taito territory puzzle, owner-tested on Analogue Pocket. Draw boundaries to claim the screen while evading Qix and Sparx.",
    "artwork_sha256": "9ee317790def684495383fb0aec9ffa57c28cedb243bf512cda5e42f62aa1829",
    "artwork_size": 186967,
@@ -6464,7 +10511,7 @@
     }
    ],
    "release_date": "2026-12-13",
-   "studio": "Sega · 1983–1987",
+   "studio": "Sega \u00b7 1983\u20131987",
    "description": "Wonder Boy, Monster Land, Flicky, Choplifter and more in one Arcade Multi core. B01 public beta; owner-tested on Pocket.",
    "artwork_sha256": "f3ccae3cdffef92255c16903afa833363815862bd8198bdb3b485aa95a67d1ae",
    "artwork_size": 103705,
@@ -7737,6 +11784,110 @@
    "first_release_at": "2026-12-12T13:38:41+00:00"
   },
   {
+   "id": "space_gun",
+   "title": "Space Gun",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/7002fdae30f6a11fe481d48c11b091e872c4dee0/Space_Gun/SpaceGun_Pocket.zip",
+   "package_sha256": "25cf0779c733650519375561c5e319348db7f00ff3b9ac0dcd81c739e1758b8c",
+   "package_size": 714899,
+   "core_ids": [
+    "bazset.SpaceGun"
+   ],
+   "platform_ids": [
+    "spacegun"
+   ],
+   "files": [
+    {
+     "path": "Assets/spacegun/common/README.txt",
+     "sha256": "85b42a17f8c0819d6e765859a537597fa0c775b58ad7727207b5640849912940",
+     "size": 57
+    },
+    {
+     "path": "Cores/bazset.SpaceGun/audio.json",
+     "sha256": "32ecc527ee672b4f478b86e35bd0ee5eff474c73183b1b46d5169f09f224e182",
+     "size": 46
+    },
+    {
+     "path": "Cores/bazset.SpaceGun/bitstream.rbf_r",
+     "sha256": "8c5c323173637b47f59f878b7418b8a2b4c075dd364e9cedebf2f97ed45a9d7b",
+     "size": 1764020
+    },
+    {
+     "path": "Cores/bazset.SpaceGun/core.json",
+     "sha256": "3ec2fa67788dd08869f53dbe607592effeaf373e54af5f06a1931e41decc21fd",
+     "size": 771
+    },
+    {
+     "path": "Cores/bazset.SpaceGun/data.json",
+     "sha256": "f260221c29d76ce7e0c561364e3ba51ac9f1cc70008ff2d38fd0b96887a38611",
+     "size": 674
+    },
+    {
+     "path": "Cores/bazset.SpaceGun/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.SpaceGun/info.txt",
+     "sha256": "34d9c1873c739584714d573fc29742b167bb612b7cb688b7ea40326baedd4439",
+     "size": 115
+    },
+    {
+     "path": "Cores/bazset.SpaceGun/input.json",
+     "sha256": "4c99e2008ff57060bee812589059202d63ab658689c7bd66843274e5cb8c3271",
+     "size": 1370
+    },
+    {
+     "path": "Cores/bazset.SpaceGun/interact.json",
+     "sha256": "ce7cd3da01fe0cca60ccd53fc10c1b7f103e712ad7620f9741cd536276ff060f",
+     "size": 1386
+    },
+    {
+     "path": "Cores/bazset.SpaceGun/variants.json",
+     "sha256": "2c69bdff29586e2e6e32a9dfc1efb7b77b18ba367187713de5c655b843b716ea",
+     "size": 73
+    },
+    {
+     "path": "Cores/bazset.SpaceGun/video.json",
+     "sha256": "b9f6854aa3cb7aba5dd9909d15efd16a1e7fe591713acaa78f8308144d54efc0",
+     "size": 240
+    },
+    {
+     "path": "Platforms/_images/spacegun.bin",
+     "sha256": "b826e44a74de97f48a26561588cee93bbc37bc6b8aca8cf9630cb01ac89220d6",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/spacegun.json",
+     "sha256": "175f30bfede629b0cfe6b676eddeefcea2b826720ec62b74dab136340d7b9589",
+     "size": 129
+    }
+   ],
+   "adapter": "adapters/by-sha256/4fcb4c03a353c5cfdf85b32e4735019a3293d99ea378e9ae4e0803b0e428d6e2/space_gun.exe",
+   "adapter_sha256": "4fcb4c03a353c5cfdf85b32e4735019a3293d99ea378e9ae4e0803b0e428d6e2",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Space Gun (World)",
+     "output": "Assets/spacegun/common/spacegun.rom",
+     "canonical_output": "Assets/spacegun/common/spacegun.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "spacegun.zip"
+     ],
+     "sha256": "afdddceba7cebb52a8b795544c8ab4735d0aaef5ee466df61bfb8ab296a31db4",
+     "size": 7077888
+    }
+   ],
+   "release_date": "2026-12-23",
+   "studio": "Taito \u00b7 1990",
+   "description": "Rescue hostages in an alien-infested spaceship. Taito\u2019s first-person horror shooter, owner-tested on Analogue Pocket.",
+   "artwork_sha256": "e3fbd48854ed2765a742fc98db1e0f0de49b4cd842cf0fbbcca2f11752d97059",
+   "artwork_size": 119599,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/space_gun-e3fbd48854ed2765.jpg"
+  },
+  {
    "id": "sunsoft_arcade_collection",
    "title": "Sunsoft Arcade Collection",
    "version": "1.0.1",
@@ -8984,7 +13135,7 @@
     }
    ],
    "release_date": "2026-12-13",
-   "studio": "Taito · 1988–1993",
+   "studio": "Taito \u00b7 1988\u20131993",
    "description": "42 selectable arcade sets in one Pocket core: Don Doko Don, Liquid Kids, Metal Black, Growl, Final Blow, Cameltry and more. Owner-tested P101 is now released.",
    "artwork_sha256": "e8a3cb664e3fad46e59097f8ecea939214fe82bf09d47819b993d7935d020be9",
    "artwork_size": 222986,
@@ -10054,12 +14205,117 @@
     }
    ],
    "release_date": "2026-12-11",
-   "studio": "Kaneko · 1991",
-   "description": "Trap monsters, break blocks and collect fruit in Kaneko’s platform puzzle. Owner-tested Pocket release; crash and sprite snapshot corrections.",
+   "studio": "Kaneko \u00b7 1991",
+   "description": "Trap monsters, break blocks and collect fruit in Kaneko\u2019s platform puzzle. Owner-tested Pocket release; crash and sprite snapshot corrections.",
    "artwork_sha256": "b06d3634dd70e689398ba937e1a3edc8cd06f038317ad329c08500298116091e",
    "artwork_size": 96468,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/the_berlin_wall-b06d3634dd70e689.jpg",
    "first_release_at": "2026-12-12T02:21:34+00:00"
+  },
+  {
+   "id": "the_outfoxies",
+   "title": "The Outfoxies",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/8cd9f5e2f78343a005529658e8b5364d77ec9007/The_Outfoxies/Outfoxies_Pocket.zip",
+   "package_sha256": "b32ce1b5f35d62ae373dbcc82d2a329fbf162d69a769641df6e6b1c1ee50fe50",
+   "package_size": 941675,
+   "core_ids": [
+    "bazset.Outfoxies"
+   ],
+   "platform_ids": [
+    "outfoxies"
+   ],
+   "files": [
+    {
+     "path": "Assets/outfoxies/common/README.txt",
+     "sha256": "7e975d3af8f066f4a159474c0db0bc0710fb1c1e39e27573a31dc657b8822b30",
+     "size": 58
+    },
+    {
+     "path": "Cores/bazset.Outfoxies/audio.json",
+     "sha256": "32ecc527ee672b4f478b86e35bd0ee5eff474c73183b1b46d5169f09f224e182",
+     "size": 46
+    },
+    {
+     "path": "Cores/bazset.Outfoxies/bitstream.rbf_r",
+     "sha256": "e952a47a48da88ce9b04ed044b3363da6a445c9d19b6197da049c5d3629e5933",
+     "size": 1929648
+    },
+    {
+     "path": "Cores/bazset.Outfoxies/core.json",
+     "sha256": "f213f1c0524ff75f585dc743b0acf3f44240157cb70cf860c1f55854982b51a2",
+     "size": 777
+    },
+    {
+     "path": "Cores/bazset.Outfoxies/data.json",
+     "sha256": "d83d63629f538b36a71b46812c912de1100cd3bc112e176f750bafa480b1e34f",
+     "size": 376
+    },
+    {
+     "path": "Cores/bazset.Outfoxies/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.Outfoxies/info.txt",
+     "sha256": "4fcbd984c1df3946cbf68c00df67d0089f12fc6e95727795e0657608f6c23086",
+     "size": 170
+    },
+    {
+     "path": "Cores/bazset.Outfoxies/input.json",
+     "sha256": "cfcd1eb6fcf8397078ac16ecb40a9954ddd9872d3f31759eee8094795973a951",
+     "size": 1323
+    },
+    {
+     "path": "Cores/bazset.Outfoxies/interact.json",
+     "sha256": "63f56c305c4437547dddb171752464298e2cf9536e0bbe90c003b5a7a045557f",
+     "size": 547
+    },
+    {
+     "path": "Cores/bazset.Outfoxies/variants.json",
+     "sha256": "2c69bdff29586e2e6e32a9dfc1efb7b77b18ba367187713de5c655b843b716ea",
+     "size": 73
+    },
+    {
+     "path": "Cores/bazset.Outfoxies/video.json",
+     "sha256": "bbeed61ec455133903c7b1770b163803b6b247b0eff4b7773ee056a63f8e5572",
+     "size": 225
+    },
+    {
+     "path": "Platforms/_images/outfoxies.bin",
+     "sha256": "3d1d2ab4060d43d509eccd187203328c0a66b8c2c62408d1cb491fc3b02d2868",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/outfoxies.json",
+     "sha256": "b130199862ad44fe2e7f57a8569cc1b86de366ef4d0882b52d0cbee92083cc7c",
+     "size": 125
+    }
+   ],
+   "adapter": "adapters/by-sha256/0030b1466d57d6f13808b59c21f337c40cf6206c75f953af363c764519b64540/the_outfoxies.exe",
+   "adapter_sha256": "0030b1466d57d6f13808b59c21f337c40cf6206c75f953af363c764519b64540",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "The Outfoxies (World)",
+     "output": "Assets/outfoxies/common/outfoxies.rom",
+     "canonical_output": "Assets/outfoxies/common/outfoxies.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "outfxies.zip",
+      "namcoc75.zip"
+     ],
+     "sha256": "9f55ad51ecd9dfb454b1dffea82d2b0cc59cde12e41a11d315df13df864142fa",
+     "size": 38289408
+    }
+   ],
+   "release_date": "2026-12-23",
+   "studio": "Namco \u00b7 1994",
+   "description": "Two assassins, one arena, any weapon you can grab. Namco\u2019s 1994 arena fighter with zooming stages, owner-tested on Analogue Pocket.",
+   "artwork_sha256": "de16979961c9f02a4c5a2b7271749b39f7fcda5c4baed0911aa1682081d2b2b9",
+   "artwork_size": 120247,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/the_outfoxies-de16979961c9f02a.jpg"
   },
   {
    "id": "toki",
@@ -10201,7 +14457,7 @@
     }
    ],
    "release_date": "2026-12-10",
-   "studio": "TAD Corporation · 1989",
+   "studio": "TAD Corporation \u00b7 1989",
    "description": "Owner-play-tested arcade accuracy, authentic slowdown and optional Cutting Room Floor extras.",
    "artwork_sha256": "7e55270bff18018cd15723c42cf36746545583978718e34ee8d87bfc8d82282c",
    "artwork_size": 267249,
@@ -10438,7 +14694,7 @@
     }
    ],
    "release_date": "2026-12-06",
-   "studio": "Philko · 1988",
+   "studio": "Philko \u00b7 1988",
    "description": "A mythical warship takes to the skies.",
    "artwork_sha256": "ed718c2bfe018d5f248d3c1f8efa39c28843299e4d970ec0650a75c2ef8c861a",
    "artwork_size": 163943,
@@ -10745,7 +15001,7 @@
     }
    ],
    "release_date": "2026-12-12",
-   "studio": "Universal · 1983–1987",
+   "studio": "Universal \u00b7 1983\u20131987",
    "description": "Nine arcade classics in one Arcade Multi core. Owner-tested B01/P005; switch games and pause without manually leaving the core.",
    "artwork_sha256": "26c07a5d90a97658039354851416ec47cf9936014ec4c9fc06eef09b1a932285",
    "artwork_size": 200261,
@@ -11223,7 +15479,7 @@
     }
    ],
    "release_date": "2026-12-13",
-   "studio": "UPL · 1987–1989",
+   "studio": "UPL \u00b7 1987\u20131989",
    "description": "Five UPL arcade classics, from Ninja-Kid II to Atomic Robo-Kid and Omega Fighter, together in one owner-tested Analogue Pocket Arcade Multi core with 16 selectable sets.",
    "artwork_sha256": "69d33aacc4788e0bcd057cec3656bc05ba0c1d06b2626a86c632ca5f6d4fda0f",
    "artwork_size": 187112,
@@ -11332,7 +15588,7 @@
     }
    ],
    "release_date": "2026-12-13",
-   "studio": "Midway · 1980",
+   "studio": "Midway \u00b7 1980",
    "description": "Battle the dungeon creatures in Midway's maze shooter. Standalone owner-tested Astrocade core with corrected start and fire controls.",
    "artwork_sha256": "ac0d3016d74a713d2072bb401933c06213284354b0ca0ba5bd9af56e59d1bae8",
    "artwork_size": 207020,
@@ -11437,7 +15693,7 @@
     }
    ],
    "release_date": "2026-12-15",
-   "studio": "Seibu Kaihatsu · 1993",
+   "studio": "Seibu Kaihatsu \u00b7 1993",
    "description": "A team-based arcade brawler.",
    "artwork_sha256": "7ca9667dfa9cc3ca5997e12d04c580b01d5db96f58a8cc98b580f97d0e56219c",
    "artwork_size": 151373,
@@ -11445,174 +15701,8 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-20T14:25:04.508197+00:00",
+ "generated_at": "2026-12-24T02:54:36.807766+00:00",
  "previews": [
-  {
-   "id": "cps3",
-   "title": "Capcom CPS III",
-   "version": "0.1240.0",
-   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/d45bc97d7461d1296202b738c34bedd3981952b7/CPS3/CPS3_Pocket.zip",
-   "package_sha256": "2cb2e540ad0488c62ffa5ff88b303f59d8152f4cd5529977e97698f7b4e78ebf",
-   "package_size": 11999548,
-   "core_ids": [
-    "bazset.CPS3"
-   ],
-   "platform_ids": [
-    "cps3"
-   ],
-   "files": [
-    {
-     "path": "Cores/bazset.CPS3/audio.json",
-     "sha256": "5d3d74f35364df9be2096196a8e9ebf89c9d7685adffc0f33e48812dc17e2cf1",
-     "size": 51
-    },
-    {
-     "path": "Cores/bazset.CPS3/bitstream.rbf_r",
-     "sha256": "d3b7298c96eed8c57fd86e8a7c94dbc7a63fb7886212c9054978dc09c5845f22",
-     "size": 2198168
-    },
-    {
-     "path": "Cores/bazset.CPS3/core.json",
-     "sha256": "6aaf7d41604979131fa828dcfc182684572543258e98e0c547bb39ecb8e1f8d0",
-     "size": 740
-    },
-    {
-     "path": "Cores/bazset.CPS3/data.json",
-     "sha256": "efebbf8ce3420b4d605478388e4e2c8d7dbc8095b3e4c56758e21cabf5f6ff79",
-     "size": 665
-    },
-    {
-     "path": "Cores/bazset.CPS3/icon.bin",
-     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
-     "size": 2592
-    },
-    {
-     "path": "Cores/bazset.CPS3/info.txt",
-     "sha256": "341c51fdfa0b0d086597ff00d9773556baa8f5c0bd4feca5b84be918fa8af45b",
-     "size": 242
-    },
-    {
-     "path": "Cores/bazset.CPS3/input.json",
-     "sha256": "28ac7929c08c78ae707efa16f2d2cc3f119845a0c293aaa3c1754671aae55b69",
-     "size": 2106
-    },
-    {
-     "path": "Cores/bazset.CPS3/interact.json",
-     "sha256": "e9612538282e7a3e8a5e669b3b9769c83e4d43cb9634ba0532dfbbb72738f5de",
-     "size": 2114
-    },
-    {
-     "path": "Cores/bazset.CPS3/variants.json",
-     "sha256": "74f6e88ddfe0a4eeaf8846627625e35528cf90dc4887dbe82abb77bab48bed04",
-     "size": 79
-    },
-    {
-     "path": "Cores/bazset.CPS3/video.json",
-     "sha256": "517ee84ff5c2625779747f901213e129c5f7dc3f99b08aa12f81ca417fb3c5a1",
-     "size": 240
-    },
-    {
-     "path": "Platforms/_images/cps3.bin",
-     "sha256": "07bd59105ac87646ca68e1613738884b3c8a4a80d6905bcdc6d302af69fa365e",
-     "size": 171930
-    },
-    {
-     "path": "Platforms/cps3.json",
-     "sha256": "b8e961f431298d6461b8ad85226404e5fafef6cee7035367e4174115bb4fdff1",
-     "size": 139
-    },
-    {
-     "path": "Assets/cps3/common/README.txt",
-     "sha256": "3435e7a5c1ef2de8f72d1f478472f8d1c118df3f15d2c7e0e4af926c82fe1a5c",
-     "size": 2440
-    }
-   ],
-   "adapter": "adapters/by-sha256/07e50bc7ed84ccef6a995a479dd4573a0abc83665b6e54fcd9b8acae674c66b9/cps3_p1240_adapter.exe",
-   "adapter_sha256": "07e50bc7ed84ccef6a995a479dd4573a0abc83665b6e54fcd9b8acae674c66b9",
-   "extras": [],
-   "mode": "common",
-   "games": [
-    {
-     "title": "Street Fighter III - New Generation (Asia 970204, NO CD, BIOS set 1)",
-     "output": "Assets/cps3/common/Street Fighter III - New Generation (Asia 970204, NO CD, BIOS set 1).rom",
-     "canonical_output": "Assets/cps3/common/Street Fighter III - New Generation (Asia 970204, NO CD, BIOS set 1).rom",
-     "archives": [
-      "sfiiin.zip",
-      "sfiii.zip"
-     ],
-     "sha256": "7c3609ebd4a745ac23bfcd0dabdd8f6c4e2883f7a15e7292b7b20b042e9d03c7",
-     "size": 48758816,
-     "legacy_outputs": []
-    },
-    {
-     "title": "Red Earth (Asia 961121, NO CD)",
-     "output": "Assets/cps3/common/Red Earth (Asia 961121, NO CD).rom",
-     "canonical_output": "Assets/cps3/common/Red Earth (Asia 961121, NO CD).rom",
-     "archives": [
-      "redearthn.zip",
-      "redearth.zip"
-     ],
-     "sha256": "8af5375f5a8bcb6f42955db626aa9b6744ea690d4bd86a3e0db6eea6a72d60de",
-     "size": 50855968,
-     "legacy_outputs": []
-    },
-    {
-     "title": "JoJo's Venture (Asia 990128, NO CD)",
-     "output": "Assets/cps3/common/JoJo's Venture (Asia 990128, NO CD).rom",
-     "canonical_output": "Assets/cps3/common/JoJo's Venture (Asia 990128, NO CD).rom",
-     "archives": [
-      "jojon.zip",
-      "jojo.zip"
-     ],
-     "sha256": "edd753dcc9cffe7f0463eff2905e2d726140ba9626e1688b62a736e992fdf724",
-     "size": 57147424,
-     "legacy_outputs": []
-    },
-    {
-     "title": "Street Fighter III - 2nd Impact (Asia 970930, NO CD)",
-     "output": "Assets/cps3/common/Street Fighter III - 2nd Impact (Asia 970930, NO CD).rom",
-     "canonical_output": "Assets/cps3/common/Street Fighter III - 2nd Impact (Asia 970930, NO CD).rom",
-     "archives": [
-      "sfiii2n.zip",
-      "sfiii2.zip"
-     ],
-     "sha256": "dbaa14cbe8fab6f548e2d55806c04495e15345ffbf5e6607a6bee395c16890ea",
-     "size": 73924640,
-     "legacy_outputs": []
-    },
-    {
-     "title": "JoJo's Bizarre Adventure (Europe 991015, NO CD)",
-     "output": "Assets/cps3/common/JoJo's Bizarre Adventure (Europe 991015, NO CD).rom",
-     "canonical_output": "Assets/cps3/common/JoJo's Bizarre Adventure (Europe 991015, NO CD).rom",
-     "archives": [
-      "jojoba.zip"
-     ],
-     "sha256": "4bde77ca3af1915672dcf1815891c6df298b3874ee147e61f095cf552e00ab21",
-     "size": 67633184,
-     "legacy_outputs": []
-    },
-    {
-     "title": "Street Fighter III - 3rd Strike (Japan 990608, NO CD)",
-     "output": "Assets/cps3/common/Street Fighter III - 3rd Strike (Japan 990608, NO CD).rom",
-     "canonical_output": "Assets/cps3/common/Street Fighter III - 3rd Strike (Japan 990608, NO CD).rom",
-     "archives": [
-      "sfiii3n.zip",
-      "sfiii3.zip"
-     ],
-     "sha256": "a27b5adb3f7ad93489a4b529495ac2c1a8481dac79fc18da5133b2d6d66958fa",
-     "size": 84410400,
-     "legacy_outputs": []
-    }
-   ],
-   "release_date": "2026-12-18",
-   "studio": "Capcom · In development",
-   "description": "P1240 | All six CPS III games. P1240 is in development. Setup timing failed by 6.307 ns. Second Impact runs slowly and can show missing or scrambled fighters. Red Earth can show black lines. Third Strike may briefly show corrupted character graphics at fight load. Full boot regression testing is incomplete.",
-   "artwork_sha256": "90020c868ba17b1a0e12dad6edc79ef8be62825f3e8aa517dc7e5b62b67aa073",
-   "artwork_size": 88605,
-   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/cps3-90020c868ba17b1a.jpg",
-   "preview_status": "In development / public preview",
-   "known_issues": "P1240 is in development. Setup timing failed by 6.307 ns. Second Impact runs slowly and can show missing or scrambled fighters. Red Earth can show black lines. Third Strike may briefly show corrupted character graphics at fight load. Full boot regression testing is incomplete."
-  },
   {
    "id": "gals_panic_ii",
    "title": "Gals Panic II",
@@ -11749,7 +15839,7 @@
     }
    ],
    "release_date": "2026-12-08",
-   "studio": "Kaneko Â· Experimental",
+   "studio": "Kaneko \u00c2\u00b7 Experimental",
    "description": "P029 experimental preview. Known crashes, percentage and background issues. Adult-themed original game. ROM conversion verified; gameplay is not fully qualified.",
    "artwork_sha256": "981cc3b659deb504ca164f3f7cc15fd6c8e96fd725d9e31d76a24711c456582f",
    "artwork_size": 109689,
@@ -11758,26 +15848,5 @@
    "known_issues": "P029 experimental preview. Known crashes, percentage and background issues. Adult-themed original game. ROM conversion verified; gameplay is not fully qualified."
   }
  ],
- "development": [
-  {
-   "id": "chase_hq",
-   "title": "Chase H.Q.",
-   "studio": "Taito · 1988",
-   "description": "Take the wheel of an undercover police car, race against the clock and stop fleeing criminals. BAZSET's B02-derived Pocket port is in development; not yet hardware-qualified.",
-   "preview_status": "In development",
-   "artwork_sha256": "33bf458aaee2e65e862bdc96b111263798101677289be0babbe2769c4f5036e7",
-   "artwork_size": 72126,
-   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/chase_hq-33bf458aaee2e65e.jpg"
-  },
-  {
-   "id": "space_gun",
-   "title": "Space Gun",
-   "studio": "Taito · 1990",
-   "description": "Rescue hostages in an alien-infested spaceship. In development; no public installable release.",
-   "preview_status": "In development",
-   "artwork_sha256": "e3fbd48854ed2765a742fc98db1e0f0de49b4cd842cf0fbbcca2f11752d97059",
-   "artwork_size": 119599,
-   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/space_gun-e3fbd48854ed2765.jpg"
-  }
- ]
+ "development": []
 }

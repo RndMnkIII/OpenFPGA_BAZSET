@@ -1,0 +1,12 @@
+-- APF build identity (independent generator)
+DEPTH = 256;
+WIDTH = 32;
+ADDRESS_RADIX = HEX;
+DATA_RADIX = HEX;
+CONTENT BEGIN
+[00..DF] : 00000000;
+E0 : 20261206;
+E1 : 00104701;
+E2 : DDB0011D;
+[E3..FF] : 00000000;
+END;

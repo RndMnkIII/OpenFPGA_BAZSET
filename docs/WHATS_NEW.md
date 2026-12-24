@@ -1,5 +1,59 @@
 ## December 17, 2026 - Pocket Manager v0.1.5.2
 
+## December 23, 2026 - Diver Boy 1.0.0
+
+- Released Diver Boy 1.0.0, owner-tested on Analogue Pocket.
+- Includes a Windows ROM Builder and one MRA recipe. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Diver_Boy/DiverBoy_Pocket.zip) · [Game guide](../Diver_Boy/README.md)
+
+## December 23, 2026 - The Outfoxies 1.0.0
+
+- Released The Outfoxies 1.0.0 (World version), owner-tested on Analogue Pocket.
+- Includes a Windows ROM Builder and one MRA recipe. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/The_Outfoxies/Outfoxies_Pocket.zip) · [Game guide](../The_Outfoxies/README.md)
+
+## December 23, 2026 - Mach Breakers 1.0.0
+
+- Released Mach Breakers 1.0.0 (World version), owner-tested on Analogue Pocket.
+- Includes a Windows ROM Builder and one MRA recipe. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mach_Breakers/MachBreakers_Pocket.zip) · [Game guide](../Mach_Breakers/README.md)
+
+## December 23, 2026 - Puckman Multi 1.1.1
+
+- New Puckman Multi marquee, including in the Pocket menu. The core and ROMs are unchanged, so no rebuild is needed.
+
+## December 23, 2026 - Puckman Multi 1.1.0
+
+- The Pac-Man core is now **Puckman Multi**: 159 games, hacks and bootlegs in one multicore.
+- Updating? Run the new ROM Builder, then open Puckman Multi. You can delete `Cores/bazset.PacMan`.
+- Includes a Windows ROM Builder and one MRA recipe per set. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Puckman_Multi/Puckman_Multi_Pocket.zip) · [Game guide](../Puckman_Multi/README.md)
+
+## December 23, 2026 - Chase H.Q. 1.0.0
+
+- Released Chase H.Q. 1.0.0 (World version) for Analogue Pocket.
+- B accelerates, Y brakes, A is turbo and R changes gear.
+- Includes a Windows ROM Builder and one MRA recipe. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Chase_HQ/ChaseHQ_Pocket.zip) · [Game guide](../Chase_HQ/README.md)
+
+## December 23, 2026 - Space Gun 1.0.0
+
+- Released Space Gun 1.0.0 (World version), owner-tested on Analogue Pocket.
+- Includes a Windows ROM Builder and one MRA recipe. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Space_Gun/SpaceGun_Pocket.zip) · [Game guide](../Space_Gun/README.md)
+
+## December 23, 2026 - Pac-Man 1.0.0
+
+- Released Pac-Man 1.0.0 (Midway version), owner-tested on Analogue Pocket.
+- Includes a Windows ROM Builder and one MRA recipe. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Pac_Man/PacMan_Pocket.zip) · [Game guide](../Pac_Man/README.md)
+
+## December 23, 2026 - Capcom CPS III 1.0.0
+
+- Released Capcom CPS III 1.0.0: all six games in one core.
+- Updating from the preview? Rebuild 2nd Impact with the ROM Builder or Pocket Manager. Its ROM has new graphics data. The other five are unchanged.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/CPS3/CPS3_Pocket.zip) · [Game guide](../CPS3/README.md)
+
 ## December 20, 2026 - EXPRO-02 Arcade Collection 1.0.0
 
 - Released the EXPRO-02 Arcade Collection 1.0.0: 34 Kaneko/Comad game and revision profiles (Gals Panic, Fantasia, Fantasy '95, Miss World, Super Model, Zip & Zap and more) as one Arcade Multi core.
@@ -241,7 +295,7 @@ Already playing? [Copy just the menu image](ROM_BUILDER_GUIDE.md#pocket-menu-art
 
 ## New Development Lab entries
 
-- [Space Gun](../Space_Gun/) — in development; no public installable package.
+- [Space Gun](../Space_Gun/) — released as 1.0.0 on December 23, 2026.
 - [Dragon Gun](../Dragon_Gun/) — in development; no public installable package.
 
 ## Published core snapshots
@@ -307,9 +361,9 @@ Public Pocket package with BAZSET branding, mapped bomb controls and ROM Builder
 
 Public ROM-free P024 (0.24.4) package, using the owner-tested FPGA image unchanged. Native ROM Builder verified both World and Japan; highlights authentic arcade slowdown, music, and optional early Toki sprites and other Cutting Room Floor extras. Validator v0.7.0 passed.
 
-### [Capcom CPS III](../CPS3/) · P1240 in development
+### [Capcom CPS III](../CPS3/) · 1.0.0 (P1285)
 
-The public manager and the Windows builder now cover all six games, including Third Strike. P1240 is in development. Setup timing failed by 6.307 ns. Second Impact runs slowly and can show missing or scrambled fighters. Red Earth can show black lines. Third Strike may briefly show corrupted character graphics at fight load. Full boot regression testing is incomplete.
+All six games are supported by the Pocket Manager and the Windows builder.
 
 See each game's documentation for technical history and full qualification details.
 

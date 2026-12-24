@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Dream Shopper</name>
+  <setname>dremshpr</setname>
+  <rom index="0" md5="none" zip="dremshpr.zip">
+    <part crc="830c6361" name="red_1.50" />
+    <part crc="d22551cc" name="red_2.51" />
+    <part crc="0713a34a" name="red_3.52" />
+    <part crc="f38bcaaa" name="red_4.53" />
+    <part repeat="0x4000">00</part>
+    <part crc="6a382267" name="red_5.39" />
+    <part crc="4cf8b121" name="red_6.40" />
+    <part crc="bd4fc4ba" name="red_7.41" />
+    <part repeat="0x5000">00</part>
+    <part crc="2d6698dc" name="red-20.18" />
+    <part crc="38c9ce9b" name="red-21.19" />
+    <part repeat="0xE000">00</part>
+    <part crc="ce1d9503" name="6331-1.6" />
+    <part crc="39d6fb5c" name="6301-1.37" />
+    <part repeat="16096">00</part>
+    <part>12 13 00 00 ff ff ff 00 ff ff 80 80 02 03 80 80 01 03 04 02 05 11 00 12 09 0b 0c 0a 0d 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff ff 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

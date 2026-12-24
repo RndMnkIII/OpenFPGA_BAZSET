@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Cannon Ball</name>
+  <setname>cannonbp</setname>
+  <rom index="0" md5="none" zip="cannonbp.zip">
+    <part crc="c68878c7" name="n1-6e" />
+    <part crc="ff3951a5" name="n2-6k" />
+    <part crc="2329079d" name="n3-6f" />
+    <part crc="fcc57ecb" name="n4-6m" />
+    <part crc="52846c9d" name="n5-6h" />
+    <part crc="59e890dd" name="n6-6n" />
+    <part repeat="0xD000">00</part>
+    <part crc="125779e0" name="z1-5e" />
+    <part crc="78f866c0" name="z3-5h" />
+    <part crc="fbd2c99d" name="z2-5f" />
+    <part crc="8734c904" name="z4-5j" />
+    <part repeat="0xE000">00</part>
+    <part crc="08f8ae7e" name="colorprom_1" />
+    <part crc="359a15dc" name="colorprom_2" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="82s126.1m" />
+    <part repeat="14080">00</part>
+    <part>0e 91 00 00 ff ff e7 00 ff ff 80 80 02 80 80 80 01 03 04 02 00 11 12 05 09 0b 0c 0a 00 13 14 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff e7 ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

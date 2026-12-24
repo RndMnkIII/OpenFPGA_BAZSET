@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Pac Man (U.Games Bootleg Of Puck Man)</name>
+  <setname>pacmanug</setname>
+  <rom index="0" md5="none" zip="pacmanug.zip|puckman.zip">
+    <part crc="f36e88ab" name="1p.6e" />
+    <part crc="618bd9b3" name="5p.6k" />
+    <part crc="7d177853" name="2p.6f" />
+    <part crc="d3e8914c" name="6p.6m" />
+    <part crc="6bf4f625" name="3p.6h" />
+    <part crc="a948ce83" name="7p.6n" />
+    <part crc="b6289b26" name="4p.6j" />
+    <part crc="17a88c13" name="8p.6p" />
+    <part repeat="0xC000">00</part>
+    <part crc="dc9f2a7b" name="p9bfz.5e" />
+    <part crc="3591b89d" name="11p.5h" />
+    <part crc="9e39323a" name="10p.5f" />
+    <part crc="1b1d9096" name="12p.5j" />
+    <part repeat="0xE000">00</part>
+    <part crc="2fc650bd" name="sig82s123.7f" />
+    <part crc="3eb3a8e4" name="mmi6301-1j.4a" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="mmi6301-1j.1m" />
+    <part repeat="14080">00</part>
+    <part>00 91 00 00 ff ff c9 00 ff ff 00 01 02 80 80 80 01 03 04 02 25 11 12 16 09 0b 0c 0a 00 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff c9 ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

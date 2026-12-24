@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Piranha</name>
+  <setname>piranha</setname>
+  <rom index="0" md5="none" zip="piranha.zip|puckman.zip">
+    <part crc="69a3e6ea" name="pir1.7e" />
+    <part crc="245e753f" name="pir5.6e" />
+    <part crc="62cb6954" name="pir2.7f" />
+    <part crc="cb0700bc" name="pir6.6f" />
+    <part crc="843fbfe5" name="pir3.7h" />
+    <part crc="73084d5e" name="pir7.6h" />
+    <part crc="4cdf6704" name="pir4.7j" />
+    <part crc="b86fedb3" name="pir8.6j" />
+    <part repeat="0xC000">00</part>
+    <part crc="0f19eb28" name="pir9.5e" />
+    <part crc="5f8bdabe" name="pir11.5h" />
+    <part crc="d19399fb" name="pir10.5f" />
+    <part crc="cfb4403d" name="pir12.5j" />
+    <part repeat="0xE000">00</part>
+    <part crc="2fc650bd" name="82s123.7f" />
+    <part crc="08c9447b" name="piranha.4a" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="82s126.1m" />
+    <part repeat="14080">00</part>
+    <part>05 91 01 01 ff ff c9 00 ff ff 00 01 02 80 80 80 01 03 04 02 25 11 12 16 09 0b 0c 0a 00 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff c9 ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

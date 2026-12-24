@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Buccaneer (Set 2)</name>
+  <setname>bucanera</setname>
+  <rom index="0" md5="none" zip="bucanera.zip|puckman.zip">
+    <part crc="2c0fa0ab" name="1.6e" />
+    <part crc="afeca2f1" name="5.6k" />
+    <part crc="6b53ada9" name="2.6f" />
+    <part crc="35f3ca84" name="6.6m" />
+    <part crc="9045a44c" name="3.6h" />
+    <part crc="888f3c3e" name="7.6n" />
+    <part crc="292de161" name="4.6j" />
+    <part crc="e037834d" name="8.6p" />
+    <part repeat="0xC000">00</part>
+    <part crc="f814796f" name="9.5e" />
+    <part crc="e3861283" name="11.5h" />
+    <part crc="09f66dec" name="10.5f" />
+    <part crc="653314e7" name="12.5j" />
+    <part repeat="0xE000">00</part>
+    <part crc="2fc650bd" name="82s123.7f" />
+    <part crc="3eb3a8e4" name="82s126.4a" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="82s126.1m" />
+    <part repeat="14080">00</part>
+    <part>00 91 00 00 ff ff c9 00 ff ff 00 01 02 80 80 80 01 03 04 02 25 11 12 16 09 0b 0c 0a 00 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff c9 ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>
