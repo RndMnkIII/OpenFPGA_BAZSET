@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "build": "T02 bitstreams",
-  "owner_hardware_result": "Owner: T02 test pack works great on Analogue Pocket (2026-12-24)",
+  "owner_hardware_result": "Owner: T03 test pack (release bitstreams and metadata, plus local ROMs) works perfect on Analogue Pocket (2026-12-24); T02 also passed",
   "tested_bitstream_sha256": {
     "Cores/bazset.Technos6809/dragon.rbf_r": "bb596be6088c5969e763dda459593de49fba9cb02479aeeea8e9c635fabccd30",
     "Cores/bazset.Technos6809/sleena.rbf_r": "bc586036b4ef65c3a1f5571130f0bf581d29b5d67220cf7bc064f99b8c8f2c72",
@@ -20,7 +20,7 @@
   "permissions": "Core by Rodimus; permission to release on Pocket confirmed by BAZSET in chat on 2026-12-24. Component notices in NOTICE.txt.",
   "not_done": [
     "Golden Rule 63 evidence gate",
-    "mappable Pause"
+    "mappable Pause (owner chose to release without it)"
   ],
   "public_core_commit": "e9f202ab682642d79b97ad7107ea731b068676eb",
   "manager_adapter_sha256": "daffce25d03b9efc825aad984d588d6c59c44e338d1136262f4bc13bb0445e6a",
@@ -31,5 +31,14 @@
   "site_url": "https://bazset.github.io/OpenFPGA_BAZSET/#technos6809",
   "site_deployed": true,
   "library_issue": "https://github.com/openfpga-library/analogue-pocket/issues/2509",
-  "library_registration_pr": "https://github.com/openfpga-library/analogue-pocket/pull/2510"
+  "library_registration_pr": "https://github.com/openfpga-library/analogue-pocket/pull/2510",
+  "golden_rule_63": {
+    "result": "BLOCKED, not qualified (package-only check)",
+    "reported": [
+      "core_select object in instance JSON rejected",
+      "empty address on the Arcade Game JSON picker slot rejected",
+      "--raw-rbf accepts one image; this core has three"
+    ],
+    "assessment": "appears to be gate limitations for multi-core layouts (inference); no behavioral simulation evidence produced"
+  }
 }
