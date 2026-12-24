@@ -1,0 +1,9 @@
+BAZSET Diver Boy - 1.0.0 / P001
+1. Extract Cores, Assets and Platforms to the root of your Pocket SD card.
+2. Run BAZSET_DiverBoy_ROM_Builder.exe on Windows. Choose your own diverboy.zip,
+   then choose the SD card root.
+3. Open openFPGA > Arcade > Diver Boy.
+D-pad moves. A dives or fires. B is the second button. Select is coin. Start is start.
+Changed settings take effect after Restart Game in the core settings menu.
+High scores are not saved when you quit.
+No ROMs included. Happy Gaming!

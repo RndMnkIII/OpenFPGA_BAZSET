@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "build": "P001",
+  "owner_hardware_result": "Owner confirmed working perfectly on Analogue Pocket 2026-12-23 (private P001 test pack)",
+  "tested_bitstream_sha256": "a7a838c2927f73e25eb9eea52849c2889b8f775709f28fe606c88253e3b710fd",
+  "bitstream_unchanged": true,
+  "metadata_changes_from_tested_pack": "version, date, links and ROM file name; menu image added; ROM removed",
+  "zip_sha256": "907d7899c69a80b86da64a54ef81db053ddb28cb83cbbc3478a2605ee03be9e8",
+  "zip_bytes": 645771,
+  "builder_sha256": "9f62b5dbf54326cbdd45876bf7f52e11f86678b59280e23dd4ac9460e3ba78d2",
+  "manager_adapter_sha256": "1f41c50855f732035b2939d851b77fbef1581ebd536f3f82de0e8574821b6bb0",
+  "rom_output_sha256": "37699fe1ef3f38d7aad08e1ed8aeebbcd870fd0081d4d0ba7176c929116ee0d4",
+  "mra_sets": 1,
+  "mra_parity": "byte-identical to builder output (mra-tools-c cbd01ba)",
+  "roms_in_zip": false,
+  "worst_setup_slack_ns": 0.863,
+  "permissions": "Arcade core, BAZFRAME and Pocket port by BAZSET; fx68k GPL-3.0 (Jorge Cwik); TV80 MIT-style (Guy Hutchison)"
+}

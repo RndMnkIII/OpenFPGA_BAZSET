@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket ROM recipe; contains no game ROM data. Not a MiSTer launcher. -->
+  <name>Diver Boy</name>
+  <setname>diverboy</setname>
+  <mameversion>0289</mameversion>
+  <manufacturer>Gamart</manufacturer>
+  <year>1992</year>
+  <!-- Exact Pocket output: diverboy.rom; 2523136 bytes; SHA-256 37699fe1ef3f38d7aad08e1ed8aeebbcd870fd0081d4d0ba7176c929116ee0d4 -->
+  <rom index="0" zip="diverboy.zip" md5="none">
+    <interleave output="16">
+      <part name="db_01.bin" crc="6aa11366" offset="0x0" length="0x20000" map="01" />
+      <part name="db_02.bin" crc="45f8a673" offset="0x0" length="0x20000" map="10" />
+    </interleave>
+    <part name="db_05.bin" crc="ffeb49ec" offset="0x8000" length="0x8000" />
+    <interleave output="16">
+      <part name="db_08.bin" crc="7bb96220" offset="0x0" length="0x80000" map="01" />
+      <part name="db_09.bin" crc="12b15476" offset="0x0" length="0x80000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="db_07.bin" crc="18485741" offset="0x0" length="0x20000" map="01" />
+      <part name="db_10.bin" crc="c381d1cc" offset="0x0" length="0x20000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="db_06.bin" crc="21b4e352" offset="0x0" length="0x20000" map="01" />
+      <part name="db_11.bin" crc="41d29c81" offset="0x0" length="0x20000" map="10" />
+    </interleave>
+    <part name="db_03.bin" crc="50457505" offset="0x0" length="0x80000" />
+    <part name="db_04.bin" crc="01b81da0" offset="0x0" length="0x20000" />
+  </rom>
+</misterromdescription>
