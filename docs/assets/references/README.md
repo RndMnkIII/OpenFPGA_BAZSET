@@ -128,3 +128,5 @@ Archival arcade artwork, MAME/reference screenshots and explicitly labeled upstr
 | [qix reference](qix/qix-mame-reference.webp) | [Spludlow MAME reference](https://data.spludlow.co.uk/mame/machine/qix.png) | Arcade gameplay reference, not Pocket capture |
 
 - Meikyu Jima: collection colour marquee (../arcade/meikyu_jima/marquee-color.webp), adapted from owner-supplied artwork; Pocket grayscale title image is a matching conversion, not an unmodified archival marquee. Historical references are linked from the game guide; no unapproved Pocket screenshots are published.
+- The Outfoxies: screenshots and title logo captured from this core's video output in simulation; not Pocket photographs.
+- Mach Breakers: screenshots and title logo captured from this core's video output in simulation; not Pocket photographs.

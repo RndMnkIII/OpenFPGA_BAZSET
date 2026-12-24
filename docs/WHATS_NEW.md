@@ -1,5 +1,17 @@
 ## December 17, 2026 - Pocket Manager v0.1.5.2
 
+## December 23, 2026 - The Outfoxies 1.0.0
+
+- Released The Outfoxies 1.0.0 (World version), owner-tested on Analogue Pocket.
+- Includes a Windows ROM Builder and one MRA recipe. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/The_Outfoxies/Outfoxies_Pocket.zip) · [Game guide](../The_Outfoxies/README.md)
+
+## December 23, 2026 - Mach Breakers 1.0.0
+
+- Released Mach Breakers 1.0.0 (World version), owner-tested on Analogue Pocket.
+- Includes a Windows ROM Builder and one MRA recipe. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mach_Breakers/MachBreakers_Pocket.zip) · [Game guide](../Mach_Breakers/README.md)
+
 ## December 23, 2026 - Puckman Multi 1.1.1
 
 - New Puckman Multi marquee, including in the Pocket menu. The core and ROMs are unchanged, so no rebuild is needed.

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": "309da3bf0118d336d09aaad6d7090fa308bdc651",
+  "revision": "8cd9f5e2f78343a005529658e8b5364d77ec9007",
   "cores": [
     {
       "id": "asuka_and_asuka",
@@ -4240,6 +4240,111 @@
       "artwork_sha256": "606c100d3910c7aa84b9f5e39d3635a483ac9df4c691a8813c91af9f8d112d31",
       "artwork_size": 147014,
       "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/locked_n_loaded-606c100d3910c7aa.jpg"
+    },
+    {
+      "id": "mach_breakers",
+      "title": "Mach Breakers",
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/8cd9f5e2f78343a005529658e8b5364d77ec9007/Mach_Breakers/MachBreakers_Pocket.zip",
+      "package_sha256": "ee3a60796e75f20d5bdd9315109417acd1634ef4b46bf5bb59cb175780303b62",
+      "package_size": 927335,
+      "core_ids": [
+        "bazset.MachBreakers"
+      ],
+      "platform_ids": [
+        "machbreakers"
+      ],
+      "files": [
+        {
+          "path": "Assets/machbreakers/common/README.txt",
+          "sha256": "0beb736492d32bd9ccea3ec064bbbd22063ba8396efa04a4eac09595f2643974",
+          "size": 61
+        },
+        {
+          "path": "Cores/bazset.MachBreakers/audio.json",
+          "sha256": "32ecc527ee672b4f478b86e35bd0ee5eff474c73183b1b46d5169f09f224e182",
+          "size": 46
+        },
+        {
+          "path": "Cores/bazset.MachBreakers/bitstream.rbf_r",
+          "sha256": "871f588e457b79d168fe97d9d43b000bc9ba089b97743a3b2453969757565534",
+          "size": 1930248
+        },
+        {
+          "path": "Cores/bazset.MachBreakers/core.json",
+          "sha256": "1cac48b97db7e3e31137201117d03eb8263b6cbe38cbb944a3e964a95036d14a",
+          "size": 783
+        },
+        {
+          "path": "Cores/bazset.MachBreakers/data.json",
+          "sha256": "df165d92c72e7a36f53460333c45243e93c1876a2366132969207f23d07548da",
+          "size": 379
+        },
+        {
+          "path": "Cores/bazset.MachBreakers/icon.bin",
+          "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+          "size": 2592
+        },
+        {
+          "path": "Cores/bazset.MachBreakers/info.txt",
+          "sha256": "b05140392636aabb31077d7b470d3625fe01205ef4a26bd1c98032a66705a01d",
+          "size": 170
+        },
+        {
+          "path": "Cores/bazset.MachBreakers/input.json",
+          "sha256": "cfcd1eb6fcf8397078ac16ecb40a9954ddd9872d3f31759eee8094795973a951",
+          "size": 1323
+        },
+        {
+          "path": "Cores/bazset.MachBreakers/interact.json",
+          "sha256": "63f56c305c4437547dddb171752464298e2cf9536e0bbe90c003b5a7a045557f",
+          "size": 547
+        },
+        {
+          "path": "Cores/bazset.MachBreakers/variants.json",
+          "sha256": "2c69bdff29586e2e6e32a9dfc1efb7b77b18ba367187713de5c655b843b716ea",
+          "size": 73
+        },
+        {
+          "path": "Cores/bazset.MachBreakers/video.json",
+          "sha256": "bbeed61ec455133903c7b1770b163803b6b247b0eff4b7773ee056a63f8e5572",
+          "size": 225
+        },
+        {
+          "path": "Platforms/_images/machbreakers.bin",
+          "sha256": "3799a857bd0b9e0187c4ecf3ac45cdb6f857bd7e1f2271f39d772b6a5e5fcc46",
+          "size": 171930
+        },
+        {
+          "path": "Platforms/machbreakers.json",
+          "sha256": "31c6a8a4def1c4513d09c6dba3a7eadfcfe8fe7b45a6d9fdb51ab181ae5b3a41",
+          "size": 125
+        }
+      ],
+      "adapter": "adapters/by-sha256/eba58b66b81c04d763a92fd60dc9615d7503d22c457d2f04393afe3813b5f996/mach_breakers.exe",
+      "adapter_sha256": "eba58b66b81c04d763a92fd60dc9615d7503d22c457d2f04393afe3813b5f996",
+      "extras": [],
+      "mode": "common",
+      "games": [
+        {
+          "title": "Mach Breakers (World)",
+          "output": "Assets/machbreakers/common/machbreakers.rom",
+          "canonical_output": "Assets/machbreakers/common/machbreakers.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "machbrkr.zip",
+            "namcoc75.zip"
+          ],
+          "sha256": "ceba8219d5024620ca804c03407c4e28ee0a3474fa9d70f5dd398de12a618a97",
+          "size": 39337984
+        }
+      ],
+      "release_date": "2026-12-23",
+      "studio": "Namco \u00b7 1995",
+      "description": "Seven superhuman athletes and a run of impossible events. Namco\u2019s sequel to Numan Athletics, owner-tested on Analogue Pocket.",
+      "artwork_sha256": "b760f201ef1c92a9a278f7f7ad911691572a3e000badbee997a085bcb290af14",
+      "artwork_size": 106714,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/mach_breakers-b760f201ef1c92a9.jpg"
     },
     {
       "id": "meikyu_jima",
@@ -14004,6 +14109,111 @@
       "first_release_at": "2026-12-12T02:21:34+00:00"
     },
     {
+      "id": "the_outfoxies",
+      "title": "The Outfoxies",
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/8cd9f5e2f78343a005529658e8b5364d77ec9007/The_Outfoxies/Outfoxies_Pocket.zip",
+      "package_sha256": "b32ce1b5f35d62ae373dbcc82d2a329fbf162d69a769641df6e6b1c1ee50fe50",
+      "package_size": 941675,
+      "core_ids": [
+        "bazset.Outfoxies"
+      ],
+      "platform_ids": [
+        "outfoxies"
+      ],
+      "files": [
+        {
+          "path": "Assets/outfoxies/common/README.txt",
+          "sha256": "7e975d3af8f066f4a159474c0db0bc0710fb1c1e39e27573a31dc657b8822b30",
+          "size": 58
+        },
+        {
+          "path": "Cores/bazset.Outfoxies/audio.json",
+          "sha256": "32ecc527ee672b4f478b86e35bd0ee5eff474c73183b1b46d5169f09f224e182",
+          "size": 46
+        },
+        {
+          "path": "Cores/bazset.Outfoxies/bitstream.rbf_r",
+          "sha256": "e952a47a48da88ce9b04ed044b3363da6a445c9d19b6197da049c5d3629e5933",
+          "size": 1929648
+        },
+        {
+          "path": "Cores/bazset.Outfoxies/core.json",
+          "sha256": "f213f1c0524ff75f585dc743b0acf3f44240157cb70cf860c1f55854982b51a2",
+          "size": 777
+        },
+        {
+          "path": "Cores/bazset.Outfoxies/data.json",
+          "sha256": "d83d63629f538b36a71b46812c912de1100cd3bc112e176f750bafa480b1e34f",
+          "size": 376
+        },
+        {
+          "path": "Cores/bazset.Outfoxies/icon.bin",
+          "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+          "size": 2592
+        },
+        {
+          "path": "Cores/bazset.Outfoxies/info.txt",
+          "sha256": "4fcbd984c1df3946cbf68c00df67d0089f12fc6e95727795e0657608f6c23086",
+          "size": 170
+        },
+        {
+          "path": "Cores/bazset.Outfoxies/input.json",
+          "sha256": "cfcd1eb6fcf8397078ac16ecb40a9954ddd9872d3f31759eee8094795973a951",
+          "size": 1323
+        },
+        {
+          "path": "Cores/bazset.Outfoxies/interact.json",
+          "sha256": "63f56c305c4437547dddb171752464298e2cf9536e0bbe90c003b5a7a045557f",
+          "size": 547
+        },
+        {
+          "path": "Cores/bazset.Outfoxies/variants.json",
+          "sha256": "2c69bdff29586e2e6e32a9dfc1efb7b77b18ba367187713de5c655b843b716ea",
+          "size": 73
+        },
+        {
+          "path": "Cores/bazset.Outfoxies/video.json",
+          "sha256": "bbeed61ec455133903c7b1770b163803b6b247b0eff4b7773ee056a63f8e5572",
+          "size": 225
+        },
+        {
+          "path": "Platforms/_images/outfoxies.bin",
+          "sha256": "3d1d2ab4060d43d509eccd187203328c0a66b8c2c62408d1cb491fc3b02d2868",
+          "size": 171930
+        },
+        {
+          "path": "Platforms/outfoxies.json",
+          "sha256": "b130199862ad44fe2e7f57a8569cc1b86de366ef4d0882b52d0cbee92083cc7c",
+          "size": 125
+        }
+      ],
+      "adapter": "adapters/by-sha256/0030b1466d57d6f13808b59c21f337c40cf6206c75f953af363c764519b64540/the_outfoxies.exe",
+      "adapter_sha256": "0030b1466d57d6f13808b59c21f337c40cf6206c75f953af363c764519b64540",
+      "extras": [],
+      "mode": "common",
+      "games": [
+        {
+          "title": "The Outfoxies (World)",
+          "output": "Assets/outfoxies/common/outfoxies.rom",
+          "canonical_output": "Assets/outfoxies/common/outfoxies.rom",
+          "legacy_outputs": [],
+          "archives": [
+            "outfxies.zip",
+            "namcoc75.zip"
+          ],
+          "sha256": "9f55ad51ecd9dfb454b1dffea82d2b0cc59cde12e41a11d315df13df864142fa",
+          "size": 38289408
+        }
+      ],
+      "release_date": "2026-12-23",
+      "studio": "Namco \u00b7 1994",
+      "description": "Two assassins, one arena, any weapon you can grab. Namco\u2019s 1994 arena fighter with zooming stages, owner-tested on Analogue Pocket.",
+      "artwork_sha256": "de16979961c9f02a4c5a2b7271749b39f7fcda5c4baed0911aa1682081d2b2b9",
+      "artwork_size": 120247,
+      "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/the_outfoxies-de16979961c9f02a.jpg"
+    },
+    {
       "id": "toki",
       "title": "Toki / JuJu Densetsu",
       "version": "0.24.4",
@@ -15387,7 +15597,7 @@
       "first_release_at": "2026-12-16T00:37:00.260464Z"
     }
   ],
-  "generated_at": "2026-12-23T23:49:37.156374+00:00",
+  "generated_at": "2026-12-24T02:33:45.253640+00:00",
   "previews": [
     {
       "id": "gals_panic_ii",

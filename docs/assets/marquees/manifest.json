@@ -718,5 +718,43 @@
   "packaging_source": "Pac_Man/artwork/pacman_bf.bin",
   "owner_approved": true,
   "artwork_round_trip_exact": true
+ },
+ {
+  "id": "outfoxies",
+  "name": "The Outfoxies",
+  "kind": "Genuine title-screen logo captured from the game, scaled; grayscale conversion on black",
+  "source_url": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/docs/assets/arcade/the_outfoxies/marquee-color.jpg",
+  "sha256": "9d39785a03bca6c1dcf37bbfb3173a7aaa89dc26bd116d00dad9d01cd93f5013",
+  "core_directory": "The_Outfoxies",
+  "published_package": "The_Outfoxies/Outfoxies_Pocket.zip",
+  "platform_image": "Platforms/_images/outfoxies.bin",
+  "artwork_bin_sha256": "3d1d2ab4060d43d509eccd187203328c0a66b8c2c62408d1cb491fc3b02d2868",
+  "new_zip_sha256": "b32ce1b5f35d62ae373dbcc82d2a329fbf162d69a769641df6e6b1c1ee50fe50",
+  "new_zip_bytes": 941675,
+  "bitstream_sha256": {
+   "Cores/bazset.Outfoxies/bitstream.rbf_r": "e952a47a48da88ce9b04ed044b3363da6a445c9d19b6197da049c5d3629e5933"
+  },
+  "packaging_source": "The_Outfoxies/artwork/outfoxies.bin",
+  "owner_approved": true,
+  "artwork_round_trip_exact": true
+ },
+ {
+  "id": "machbreakers",
+  "name": "Mach Breakers",
+  "kind": "Genuine title-screen logo captured from the game, scaled; grayscale conversion on black",
+  "source_url": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/docs/assets/arcade/mach_breakers/marquee-color.jpg",
+  "sha256": "dfeae3b115960d8dcc491f2d5efe707878ca05a67107d4ba477687f41fe936d0",
+  "core_directory": "Mach_Breakers",
+  "published_package": "Mach_Breakers/MachBreakers_Pocket.zip",
+  "platform_image": "Platforms/_images/machbreakers.bin",
+  "artwork_bin_sha256": "3799a857bd0b9e0187c4ecf3ac45cdb6f857bd7e1f2271f39d772b6a5e5fcc46",
+  "new_zip_sha256": "ee3a60796e75f20d5bdd9315109417acd1634ef4b46bf5bb59cb175780303b62",
+  "new_zip_bytes": 927335,
+  "bitstream_sha256": {
+   "Cores/bazset.MachBreakers/bitstream.rbf_r": "871f588e457b79d168fe97d9d43b000bc9ba089b97743a3b2453969757565534"
+  },
+  "packaging_source": "Mach_Breakers/artwork/machbreakers.bin",
+  "owner_approved": true,
+  "artwork_round_trip_exact": true
  }
 ]
