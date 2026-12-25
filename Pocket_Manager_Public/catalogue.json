@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "42d2f7a3a0e85a61ea0ecb3993b8e2d0e819260e",
+ "revision": "041d9e03b263e37bc03d1764edb6a9c4246189c2",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -25240,7 +25240,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-25T21:29:26.000478+00:00",
+ "generated_at": "2026-12-25T21:33:34.812099+00:00",
  "previews": [
   {
    "id": "gals_panic_ii",
@@ -25390,9 +25390,9 @@
    "id": "primal_rage_ii",
    "title": "Primal Rage II",
    "version": "0.83.0-experimental",
-   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/4a07a0a1e982d9c9cf298d3055c7ff2064d6e96c/Primal_Rage_II/PrimalRageII_Pocket.zip",
-   "package_sha256": "c07aa5ace1322f9f3604ca8d8d988775fe91e0c27e30798a92b15d60729c2833",
-   "package_size": 1020267,
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/041d9e03b263e37bc03d1764edb6a9c4246189c2/Primal_Rage_II/PrimalRageII_Pocket.zip",
+   "package_sha256": "4a9da8a8b87ace9d5d3961e8dd01130117bc95e84aa95a181b20fceafcd8fd92",
+   "package_size": 1050184,
    "core_ids": [
     "bazset.PrimalRageII"
    ],
@@ -25457,7 +25457,7 @@
     },
     {
      "path": "Platforms/_images/primalrage2.bin",
-     "sha256": "99ccaafcf6581ae5cc07a15eea5c6a1196e530c307199bd7517d9939dace8340",
+     "sha256": "af7a1a4798b018a24a6b40d24fce7f218a18893ea105e497d1634a09642fad14",
      "size": 171930
     },
     {
@@ -25519,9 +25519,9 @@
    "release_date": "2026-12-25",
    "studio": "Atari Games",
    "description": "Experimental. Animation, sound and background faults remain. Keep primrag2.zip, coh1000w.zip and primrag2.vhd in your ROM folder, then copy primrag2.vhd to Assets/primalrage2/common yourself.",
-   "artwork_sha256": "28925f61e7e5da63a1e0d93fdd6bfc9c925b7b17ae1dc16e0f35f0506de00f1b",
-   "artwork_size": 19751,
-   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/primal_rage_ii-28925f61e7e5da63.jpg",
+   "artwork_sha256": "5dfdc0725577fda8eb4c08ab20d52e83592315dc4ce5c404a58c914f5bd6100b",
+   "artwork_size": 28598,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/primal_rage_ii-5dfdc0725577fda8.jpg",
    "preview_status": "In development / public preview",
    "known_issues": "Experimental. Animation, sound and background faults remain. Keep primrag2.zip, coh1000w.zip and primrag2.vhd in your ROM folder, then copy primrag2.vhd to Assets/primalrage2/common yourself."
   }
