@@ -1,0 +1,24 @@
+{
+  "version": "1.0.0",
+  "build": "T02 bitstream",
+  "owner_hardware_result": "Owner: T02 test pack, \"this is perfect\" on Analogue Pocket (2026-12-25)",
+  "tested_bitstream_sha256": {
+    "Cores/bazset.NintendoVS/bitstream.rbf_r": "1ce97480af762c68699b2afa28d68d43bb5fcbb17468f4162a1b684b4a0b9a31"
+  },
+  "bitstream_unchanged": true,
+  "metadata_changes_from_tested_pack": "version, date, link, MRA recipes; ROMs removed",
+  "zip_sha256": "ece3f335141096940cf7e0a805c45dc2546eb1202cd06665b726f03d1d256fab",
+  "zip_bytes": 948208,
+  "builder_sha256": "c03720e029155a7b06ada1b0dd2ae5a8d773e9aedfdaacb664fe2e3afe5475ff",
+  "rom_outputs_verified": 28,
+  "mra_sets": 28,
+  "mra_parity": "byte-identical to builder output (mra-tools-c)",
+  "roms_in_zip": false,
+  "worst_setup_slack_ns": 1.062,
+  "permissions": "Core by RodimusFVC; permission given to BAZSET. Component notices in NOTICE.txt.",
+  "not_done": [
+    "simulation",
+    "Golden Rule 63 evidence gate",
+    "gameplay screenshots and fun facts"
+  ]
+}

@@ -816,5 +816,24 @@
   "packaging_source": "IremM72/artwork/irem_m72.bin",
   "owner_approved": true,
   "artwork_round_trip_exact": true
+ },
+ {
+  "id": "nintendovs",
+  "name": "Nintendo VS. System",
+  "kind": "Platform artwork supplied by the owner, converted to grayscale on black",
+  "source_url": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/docs/assets/arcade/nintendovs/marquee-color.jpg",
+  "sha256": "cf06e5286546d7285df517d29ca1f3813b0ac9f29633375e12dd0c93489f9475",
+  "core_directory": "NintendoVS",
+  "published_package": "NintendoVS/NintendoVS_Pocket.zip",
+  "platform_image": "Platforms/_images/nintendovs.bin",
+  "artwork_bin_sha256": "38115e9973d1716597e997300a2fa28037cee54679f007e8bf9424245c4bba58",
+  "new_zip_sha256": "ece3f335141096940cf7e0a805c45dc2546eb1202cd06665b726f03d1d256fab",
+  "new_zip_bytes": 948208,
+  "bitstream_sha256": {
+   "Cores/bazset.NintendoVS/bitstream.rbf_r": "1ce97480af762c68699b2afa28d68d43bb5fcbb17468f4162a1b684b4a0b9a31"
+  },
+  "packaging_source": "NintendoVS/artwork/nintendovs.bin",
+  "owner_approved": true,
+  "artwork_round_trip_exact": true
  }
 ]
