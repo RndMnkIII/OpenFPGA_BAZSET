@@ -25,5 +25,6 @@
   "public_core_commit": "42d2f7a3a0e85a61ea0ecb3993b8e2d0e819260e",
   "manager_adapter_sha256": "aa2b1a8437ac99e18abc52b4097065f2c98cfcda7e6310300979188b606bb67d",
   "manager_install_test": "51 of 51 sets, isolated card folder, real local ROMs",
-  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)"
+  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)",
+  "openfpga_library": "issue 2527, validator exit code 0, automated PR 2528 merged; Library inventory file not yet generated"
 }
