@@ -88,6 +88,8 @@ Sony ZN-1 based board (MIPS CPU, PlayStation-family graphics and sound) with a h
 
 [Build](BUILD.md) · [Source](source/) · [Credits and licences](NOTICE.txt)
 
+Marquee artwork: Primal Rage II © 1995 Atari Games Corp. All rights reserved by the rights holders.
+
 ## Follow BAZSET
 
 [Patreon](https://www.patreon.com/c/bazset) · [Slop Goblins Discord](https://discord.gg/epjZXhukK) · [X](https://x.com/bazset_)
