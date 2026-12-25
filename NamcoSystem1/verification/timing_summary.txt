@@ -1,0 +1,2 @@
+system1.rbf_r: worst setup slack +0.650 ns, no negative slack in any reported check
+system86.rbf_r: worst setup slack +1.414 ns, no negative slack in any reported check

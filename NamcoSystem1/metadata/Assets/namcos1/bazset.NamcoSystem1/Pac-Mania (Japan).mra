@@ -1,0 +1,59 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET NamcoSystem1 1.0.0 -->
+  <name>Pac-Mania (Japan)</name>
+  <setname>pacmaniaj</setname>
+  <rom index="0" zip="pacmaniaj.zip|pacmania.zip"><part>01 90 00 00 ff ff ff f8 ff ff ff ff 80 80 00 80 80 80 80 80 04 03 02 01 05 06 07 13 0c 0b 0a 09 0d 0e 0f 14 00 00 00 00 00 00 00 00 00 00 00 12 11 32 33 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="ffb5c0bd" name="cus64-64a1.m4" />
+        <part repeat="0x800">00</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">02</part>
+        <part repeat="0x1">12</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1E7E0">00</part>
+        <part crc="f3afd65d" name="pn1_c8.t8" />
+        <part repeat="0x10000">00</part>
+        <part crc="d5ef5eee" name="pn1_s0.a10" />
+        <part crc="411bc134" name="pn1_s1.b10" />
+        <part repeat="0x20000">00</part>
+        <part crc="e2689f79" name="pn1_v0.a4" />
+        <part repeat="0x170000">00</part>
+        <part crc="7c57644c" name="pn1_c0.a8" />
+        <part crc="7eaa67ed" name="pn1_c1.b8" />
+        <part crc="27e739ac" name="pn1_c2.e8" />
+        <part crc="1dfda293" name="pn1_c3.f8" />
+        <part repeat="0x80000">00</part>
+        <part crc="fda57e8b" name="pn1_o0.a9" />
+        <part crc="27bdf440" name="pnx_o1.b9" />
+        <part repeat="0x3C0000">00</part>
+        <part crc="fe94900c" name="pn1_p6.s10" />
+        <part repeat="0x60000">00</part>
+        <part crc="2aa99e2b" name="pn1_p7.t10" />
+    </rom>
+</misterromdescription>

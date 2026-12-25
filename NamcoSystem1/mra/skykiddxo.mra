@@ -1,0 +1,61 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET NamcoSystem1 1.0.0 -->
+  <name>Sky Kid Deluxe (Set 2)</name>
+  <setname>skykiddxo</setname>
+  <rom index="0" zip="skykiddxo.zip|skykiddx.zip"><part>02 00 00 01 ff ff ff ff ff ff ff ff 80 80 80 00 01 80 80 80 00 06 02 0a 0c 11 13 32 00 0e 01 09 33 12 14 00 00 00 00 05 03 04 0d 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="076ea82a" name="cus60-60a1.mcu" />
+        <part repeat="0x800">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x7E0">00</part>
+        <part crc="9e81dedd" name="sk3-1.3r" />
+        <part crc="cbfec4dd" name="sk3-2.3s" />
+        <part crc="81714109" name="sk3-3.4v" />
+        <part crc="1bf25acc" name="sk3-4.5v" />
+        <part crc="e4130804" name="sk3-5.6u" />
+        <part repeat="0x3CBE0">00</part>
+        <part crc="74b8f8e2" name="sk3_2.9d" />
+        <part crc="5722a291" name="sk3_1.9c" />
+        <part repeat="0x8000">00</part>
+        <part crc="6d1084c4" name="sk3_3.12c" />
+        <part crc="e6cae2d6" name="sk3_4.6b" />
+        <part repeat="0x1C000">00</part>
+        <part crc="48675b17" name="sk3_9.7r" />
+        <part crc="7418465a" name="sk3_10.7s" />
+        <part repeat="0x14000">00</part>
+        <part crc="4036b735" name="sk3_7.4r" />
+        <part crc="044bfd21" name="sk3_8.4s" />
+        <part repeat="0x254000">00</part>
+        <part crc="5c7d4399" name="sk3_5.12h" />
+        <part crc="c908a3b2" name="sk3_6.12k" />
+    </rom>
+</misterromdescription>

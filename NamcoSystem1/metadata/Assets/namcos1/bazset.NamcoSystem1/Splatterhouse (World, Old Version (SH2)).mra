@@ -1,0 +1,80 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET NamcoSystem1 1.0.0 -->
+  <name>Splatterhouse (World, Old Version (SH2))</name>
+  <setname>splatter2</setname>
+  <rom index="0" zip="splatter2.zip|splatter.zip"><part>01 00 00 01 ff ff ff f8 ff ff ff ff 80 80 00 80 80 80 80 80 04 03 02 01 05 06 07 13 0c 0b 0a 09 0d 0e 0f 14 00 00 00 00 00 00 00 00 00 00 00 12 11 32 33 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="ffb5c0bd" name="cus64-64a1.mcu" />
+        <part repeat="0x800">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">03</part>
+        <part repeat="0x1">B5</part>
+        <part repeat="0x1">03</part>
+        <part repeat="0x1">04</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1E7E0">00</part>
+        <part crc="321f483b" name="sh_chr-8.bin" />
+        <part crc="90abd4ad" name="sh1_snd0.bin" />
+        <part crc="8ece9e0a" name="sh1_snd1.bin" />
+        <part repeat="0x20000">00</part>
+        <part crc="2199cb66" name="sh_voi-0.bin" />
+        <part crc="9b6472af" name="sh_voi-1.bin" />
+        <part crc="25ea75b6" name="sh_voi-2.bin" />
+        <part crc="5eebcdb4" name="sh_voi-3.bin" />
+        <part repeat="0x100000">00</part>
+        <part crc="4dd2ef05" name="sh_chr-0.bin" />
+        <part crc="7a764999" name="sh_chr-1.bin" />
+        <part crc="6e6526ee" name="sh_chr-2.bin" />
+        <part crc="8d05abdb" name="sh_chr-3.bin" />
+        <part crc="1e1f8488" name="sh_chr-4.bin" />
+        <part crc="684cf554" name="sh_chr-5.bin" />
+        <part repeat="0x40000">00</part>
+        <part crc="1cedbbae" name="sh_obj-0.bin" />
+        <part crc="e56e91ee" name="sh_obj-1.bin" />
+        <part crc="3dfb0230" name="sh_obj-2.bin" />
+        <part crc="e4e5a581" name="sh_obj-3.bin" />
+        <part crc="b2422182" name="sh_obj-4.bin" />
+        <part crc="24d0266f" name="sh_obj-5.bin" />
+        <part crc="80830b0e" name="sh_obj-6.bin" />
+        <part crc="08b1953a" name="sh_obj-7.bin" />
+        <part crc="4e07e6d9" name="sh1_prg0.bin" />
+        <part repeat="0x70000">00</part>
+        <part crc="7a3efe09" name="sh1_prg1.bin" />
+        <part repeat="0x70000">00</part>
+        <part crc="434dbe7d" name="sh1_prg2.bin" />
+        <part repeat="0x70000">00</part>
+        <part crc="955ce93f" name="sh1_prg3.bin" />
+        <part repeat="0x70000">00</part>
+        <part crc="350dee5b" name="sh1_prg4.bin" />
+        <part repeat="0x70000">00</part>
+        <part crc="0187de9a" name="sh1_prg5.bin" />
+        <part repeat="0x70000">00</part>
+        <part crc="054d6275" name="sh2_prg6.bin" />
+        <part repeat="0x70000">00</part>
+        <part crc="942cb61e" name="sh2_prg7.bin" />
+    </rom>
+</misterromdescription>

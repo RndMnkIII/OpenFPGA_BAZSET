@@ -1,0 +1,74 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET NamcoSystem1 1.0.0 -->
+  <name>Bakutotsu Kijuutei</name>
+  <setname>bakutotu</setname>
+  <rom index="0" zip="bakutotu.zip"><part>01 00 00 01 ff ff ff f8 ff ff ff ff 80 80 00 80 80 80 80 80 04 03 02 01 05 06 07 13 0c 0b 0a 09 0d 0e 0f 14 00 00 00 00 00 00 00 00 00 00 00 12 11 32 33 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="ffb5c0bd" name="cus64-64a1.mcu" />
+        <part repeat="0x800">00</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">02</part>
+        <part repeat="0x1">22</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1E7E0">00</part>
+        <part crc="6c8d4029" name="bk_chr-8.bin" />
+        <part crc="c35d7df6" name="bk1_s0.bin" />
+        <part repeat="0x30000">00</part>
+        <part crc="008e290e" name="bk1_v0.bin" />
+        <part repeat="0x170000">00</part>
+        <part crc="4e011058" name="bk_chr-0.bin" />
+        <part crc="496fcb9b" name="bk_chr-1.bin" />
+        <part crc="dc812e28" name="bk_chr-2.bin" />
+        <part crc="2b6120f4" name="bk_chr-3.bin" />
+        <part repeat="0x80000">00</part>
+        <part crc="88c627c1" name="bk_obj-0.bin" />
+        <part crc="f7d1909a" name="bk_obj-3.bin" offset="0x0" length="0x20000" />
+        <part crc="27ed1441" name="bk_obj-4.bin" offset="0x0" length="0x20000" />
+        <part crc="f7d1909a" name="bk_obj-3.bin" offset="0x0" length="0x20000" />
+        <part crc="27ed1441" name="bk_obj-4.bin" offset="0x0" length="0x20000" />
+        <part crc="790560c0" name="bk_obj-5.bin" />
+        <part crc="2cd4d2ea" name="bk_obj-6.bin" />
+        <part crc="809aa0e6" name="bk_obj-7.bin" />
+        <part crc="4529c362" name="bk_prg-0.bin" />
+        <part repeat="0x60000">00</part>
+        <part crc="d389d6d4" name="bk1_p1.bin" />
+        <part repeat="0x70000">00</part>
+        <part crc="7a686daa" name="bk1_p2.bin" />
+        <part repeat="0x70000">00</part>
+        <part crc="e608234f" name="bk1_p3.bin" />
+        <part repeat="0x60000">00</part>
+        <part crc="96446d48" name="bk1_p4.bin" />
+        <part repeat="0x70000">00</part>
+        <part crc="dceed7cb" name="bk1_p5.bin" />
+        <part repeat="0x70000">00</part>
+        <part crc="57a3ce42" name="bk1_p6.bin" />
+        <part repeat="0x60000">00</part>
+        <part crc="fac1c1bf" name="bk1_prg7.bin" />
+    </rom>
+</misterromdescription>

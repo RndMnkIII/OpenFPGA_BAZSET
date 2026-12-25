@@ -4,6 +4,12 @@
 - Built on v0.1.5.3; catalogue and converters unchanged.
 - [Release and downloads](https://github.com/bazset/OpenFPGA_BAZSET/releases/tag/pocket-manager-public-v0.1.5.4).
 
+## December 25, 2026 - Namco System 1 Multicore 1.0.0
+
+- Released Namco System 1 Multicore 1.0.0 (Arcade Multi), 51 sets, owner-tested on Analogue Pocket.
+- Includes a Windows ROM Builder and 51 MRA recipes. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/NamcoSystem1/NamcoSystem1_Pocket.zip) · [Game guide](../NamcoSystem1/README.md)
+
 ## December 25, 2026 - Primal Rage II 0.83.0-experimental
 
 - New core under development, published as an experimental preview. Expect animation, sound and graphics faults.

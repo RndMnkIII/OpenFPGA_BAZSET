@@ -1,0 +1,73 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET NamcoSystem1 1.0.0 -->
+  <name>Genpei ToumaDen</name>
+  <setname>genpeitd</setname>
+  <rom index="0" zip="genpeitd.zip"><part>02 00 00 00 ff ff ff ff fc ff ff ff 80 80 80 00 01 80 80 80 00 06 02 0a 0c 11 13 32 00 0e 01 09 33 12 14 00 00 00 00 05 03 04 0d 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fc ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="076ea82a" name="cus60-60a1.mcu" />
+        <part repeat="0x800">00</part>
+        <part repeat="0x1">02</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">02</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">02</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x7E0">00</part>
+        <part crc="2f0ddddb" name="gt1-1.3r" />
+        <part crc="87d27025" name="gt1-2.3s" />
+        <part crc="c178de99" name="gt1-3.4v" />
+        <part crc="9f48ef17" name="gt1-4.5v" />
+        <part crc="e4130804" name="gt1-5.6u" />
+        <part repeat="0x44BE0">00</part>
+        <part crc="75396194" name="gt1_1b.9c" />
+        <part repeat="0xC000">00</part>
+        <part crc="302f2cb6" name="gt1_2.12c" />
+        <part crc="315cd988" name="gt1_3.6b" />
+        <part repeat="0x18000">00</part>
+        <part crc="ea77a211" name="gt1_7.7r" />
+        <part crc="1b128a2e" name="gt1_6.7s" />
+        <part repeat="0x8000">00</part>
+        <part crc="44d58b06" name="gt1_5.4r" />
+        <part crc="db8d45b0" name="gt1_4.4s" />
+        <part repeat="0x14000">00</part>
+        <part crc="5721ad0d" name="gt1_10b.f1" />
+        <part repeat="0x30000">00</part>
+        <part crc="26181ff8" name="gt1_17.f3" />
+        <part crc="7ef9e5ea" name="gt1_18.h3" />
+        <part crc="38e11f6c" name="gt1_19.k3" />
+        <part repeat="0x1A0000">00</part>
+        <part crc="3181a5fe" name="gt1_11.12h" />
+        <part crc="76b729ab" name="gt1_12.12k" />
+        <part crc="e332a36e" name="gt1_13.12l" />
+        <part crc="e5ffaef5" name="gt1_14.12m" />
+        <part crc="198b6878" name="gt1_15.12p" />
+        <part crc="801e29c7" name="gt1_16.12r" />
+        <part crc="ad7bc770" name="gt1_8.12t" />
+        <part repeat="0x10000">00</part>
+        <part crc="d95a5fd7" name="gt1_9.12u" />
+    </rom>
+</misterromdescription>

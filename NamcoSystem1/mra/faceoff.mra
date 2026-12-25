@@ -1,0 +1,63 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET NamcoSystem1 1.0.0 -->
+  <name>Face Off</name>
+  <setname>faceoff</setname>
+  <rom index="0" zip="faceoff.zip"><part>01 00 00 01 ff ff ff f8 ff ff ff ff 80 80 00 80 80 80 80 80 00 00 00 00 00 00 00 13 00 00 00 00 00 00 00 14 00 00 00 00 00 00 00 00 00 00 00 12 11 32 33 00 04 03 02 01 05 00 00 00 26 27 28 29 06 00 00 00 0c 0b 0a 09 0d 00 00 00 2a 2b 2c 2d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="ffb5c0bd" name="cus64-64a1.mcu" />
+        <part repeat="0x800">00</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">03</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1E7E0">00</part>
+        <part crc="d397216c" name="fo1_c8.bin" />
+        <part repeat="0x10000">00</part>
+        <part crc="9a00d97d" name="fo1_s0.bin" />
+        <part repeat="0x30000">00</part>
+        <part crc="e6edf63e" name="fo1_v0.bin" />
+        <part repeat="0x10000">00</part>
+        <part crc="132a5d90" name="fo1_v1.bin" />
+        <part repeat="0x150000">00</part>
+        <part crc="27884ac0" name="fo1_c0.bin" />
+        <part crc="4d423499" name="fo1_c1.bin" />
+        <part crc="d62d86f1" name="fo1_c2.bin" />
+        <part crc="c2a08694" name="fo1_c3.bin" />
+        <part repeat="0x80000">00</part>
+        <part crc="41af669d" name="fo1_o0.bin" />
+        <part crc="ad5fbaa7" name="fo1_o1.bin" />
+        <part crc="c1f7eb52" name="fo1_o2.bin" />
+        <part crc="aa95d2e0" name="fo1_o3.bin" />
+        <part crc="985f04c7" name="fo1_o4.bin" />
+        <part repeat="0x360000">00</part>
+        <part crc="a48ee82b" name="fo1_p6.bin" />
+        <part repeat="0x70000">00</part>
+        <part crc="6791d221" name="fo1_p7.bin" />
+    </rom>
+</misterromdescription>

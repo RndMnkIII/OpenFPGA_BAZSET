@@ -1,0 +1,41 @@
+{
+  "core": {
+    "magic": "APF_VER_1",
+    "metadata": {
+      "platform_ids": [
+        "namcos1"
+      ],
+      "shortname": "NamcoSystem1",
+      "description": "Namco System 1 Multicore",
+      "author": "bazset",
+      "url": "https://github.com/bazset/OpenFPGA_BAZSET",
+      "version": "1.0.0",
+      "date_release": "2026-12-25"
+    },
+    "framework": {
+      "target_product": "Analogue Pocket",
+      "version_required": "1.1",
+      "sleep_supported": false,
+      "dock": {
+        "supported": true,
+        "analog_output": false
+      },
+      "hardware": {
+        "link_port": false,
+        "cartridge_adapter": -1
+      }
+    },
+    "cores": [
+      {
+        "name": "system1",
+        "id": 0,
+        "filename": "system1.rbf_r"
+      },
+      {
+        "name": "system86",
+        "id": 1,
+        "filename": "system86.rbf_r"
+      }
+    ]
+  }
+}

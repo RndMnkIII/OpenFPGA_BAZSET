@@ -1,0 +1,67 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET NamcoSystem1 1.0.0 -->
+  <name>The Return Of Ishtar</name>
+  <setname>roishtar</setname>
+  <rom index="0" zip="roishtar.zip"><part>02 00 00 00 ff ff ff ff bf ff ff ff 80 80 80 00 01 80 80 80 00 06 02 28 26 11 13 32 00 00 01 29 33 12 14 00 00 00 00 05 03 04 00 27 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff bf ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="076ea82a" name="cus60-60a1.mcu" />
+        <part repeat="0x800">00</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x7E0">00</part>
+        <part crc="29cd0400" name="ri1-1.3r" />
+        <part crc="02fd278d" name="ri1-2.3s" />
+        <part crc="cbd7e53f" name="ri1-3.4v" />
+        <part crc="22921617" name="ri1-4.5v" />
+        <part crc="e2188075" name="ri1-5.6u" />
+        <part repeat="0x40BE0">00</part>
+        <part crc="fcd58d91" name="ri1_2.9d" />
+        <part repeat="0x2000">00</part>
+        <part crc="14acbacb" name="ri1_1c.9c" />
+        <part repeat="0x8000">00</part>
+        <part crc="a39829f7" name="ri1_3.12c" />
+        <part crc="552172b8" name="ri1_4.6b" />
+        <part repeat="0x18000">00</part>
+        <part crc="de8154b4" name="ri1_14.7r" />
+        <part crc="4298822b" name="ri1_15.7s" />
+        <part repeat="0x1A000">00</part>
+        <part crc="557e54d3" name="ri1_12.4r" />
+        <part crc="9ebe8e32" name="ri1_13.4s" />
+        <part repeat="0x25A000">00</part>
+        <part crc="46b59239" name="ri1_5.12h" />
+        <part crc="94d9ef48" name="ri1_6.12k" />
+        <part crc="da802b59" name="ri1_7.12l" />
+        <part crc="16b88b74" name="ri1_8.12m" />
+        <part crc="f3de3c2a" name="ri1_9.12p" />
+        <part crc="6dacc70d" name="ri1_10.12r" />
+        <part crc="fb6bc533" name="ri1_11.12t" />
+    </rom>
+</misterromdescription>

@@ -1,0 +1,62 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET NamcoSystem1 1.0.0 -->
+  <name>Tank Force (Japan)</name>
+  <setname>tankfrcej</setname>
+  <rom index="0" zip="tankfrcej.zip|tankfrce.zip"><part>01 00 00 00 ff ff ff f8 ff ff ff ff 80 80 00 80 80 80 80 80 04 03 02 01 05 06 07 13 0c 0b 0a 09 0d 0e 0f 14 00 00 00 00 00 00 00 00 00 00 00 12 11 32 33 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="ffb5c0bd" name="cus64-64a1.mcu" />
+        <part repeat="0x800">00</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">03</part>
+        <part repeat="0x1">B9</part>
+        <part repeat="0x1">05</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">02</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1E7E0">00</part>
+        <part crc="7d53b31e" name="tf1_chr8.bin" />
+        <part crc="4d9cf7aa" name="tf1_snd0.bin" />
+        <part repeat="0x20000">00</part>
+        <part crc="f542676a" name="tf1_voi0.bin" />
+        <part crc="615d09cd" name="tf1_voi1.bin" />
+        <part repeat="0x140000">00</part>
+        <part crc="9e91794e" name="tf1_chr0.bin" />
+        <part crc="76e1bc56" name="tf1_chr1.bin" />
+        <part crc="fcb645d9" name="tf1_chr2.bin" />
+        <part crc="a8dbf080" name="tf1_chr3.bin" />
+        <part crc="51fedc8c" name="tf1_chr4.bin" />
+        <part crc="e6c6609a" name="tf1_chr5.bin" />
+        <part repeat="0x40000">00</part>
+        <part crc="4bedd51a" name="tf1_obj0.bin" />
+        <part crc="df674d6d" name="tf1_obj1.bin" />
+        <part repeat="0xC0000">00</part>
+        <part crc="2ae4b9eb" name="tf1_prg0.bin" />
+        <part repeat="0x60000">00</part>
+        <part crc="4a8bb251" name="tf1_prg1.bin" />
+        <part repeat="0x2E0000">00</part>
+        <part crc="9dfa0dd5" name="tf1_prg7.bin" />
+    </rom>
+</misterromdescription>

@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "build": "T08 bitstreams",
+  "owner_hardware_result": "Owner: T08 test pack is perfect on Analogue Pocket (2026-12-25)",
+  "tested_bitstream_sha256": {
+    "Cores/bazset.NamcoSystem1/system1.rbf_r": "0a1e489a69d49767e34e7f43a8704ccac6838013dc42d2b3ccf542016eba7e14",
+    "Cores/bazset.NamcoSystem1/system86.rbf_r": "899c133c36bf5567d6df7b0a9a577f71eaf562cdb913f0484b1f56641ed05255"
+  },
+  "bitstream_unchanged": true,
+  "metadata_changes_from_tested_pack": "version, date, link, icon, About text, licence note, MRA recipes; ROMs removed",
+  "zip_sha256": "fc11e6d358bea8f3d1b2765a0c2cc7dc0f4065eb4ce56c166ad389a5cf1c5319",
+  "zip_bytes": 1720097,
+  "builder_sha256": "ca0efa49ce845366b1834b49969c95b2211bee373b618549fe43557404f76c34",
+  "rom_outputs_verified": 51,
+  "mra_sets": 51,
+  "mra_parity": "byte-identical to builder output (mra-tools-c)",
+  "roms_in_zip": false,
+  "worst_setup_slack_ns": 0.65,
+  "permissions": "Core by Rodimus; permission for RodimusFVC cores confirmed by BAZSET. Notices in NOTICE.txt.",
+  "not_done": [
+    "Golden Rule 63 evidence gate",
+    "mappable Pause",
+    "in-game screenshots on the game page"
+  ]
+}
