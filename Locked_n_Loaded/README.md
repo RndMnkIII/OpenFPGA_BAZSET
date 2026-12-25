@@ -23,6 +23,10 @@
 
 **ROM generation:** [MRA reference and compatibility notes](mra/README.md).
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/) · [Compatibility](../docs/COMPATIBILITY.md)
+
 ## Welcome to Locked 'n Loaded!
 
 This BAZSET core brings Data East's 1994 arcade action game to the Analogue Pocket. The exact Pocket button assignments are transcribed from the shipped core package below.
@@ -65,6 +69,8 @@ One original-arcade screenshot for **each checked-in MRA set** in this core. Reg
 <!-- BAZSET_MAME_SCREENSHOTS_END -->
 
 <!-- BAZSET_MAME_METADATA_START -->
+<a name="guide-board"></a>
+
 ## Verified original arcade game and hardware data
 
 The following fields are taken from the matching MAME machine record. They describe the original arcade set, **not Pocket compatibility, Pocket controls, or BAZSET test results**.
@@ -96,6 +102,8 @@ This table is transcribed from the input.json inside the shipped [Locked_n_Loade
 
 <!-- BAZSET_POCKET_INPUT_END -->
 
+<a name="guide-history"></a>
+
 ## Did you know?
 
 - MAME lists the machine as **Locked 'n Loaded (US Master-0 Version 0.0, 1994-11-09, Dragon Gun conversion)** (1994), manufacturer field **Data East Corporation**.
@@ -105,6 +113,8 @@ This table is transcribed from the input.json inside the shipped [Locked_n_Loade
 *Source: the linked MAME machine records in the [set-by-set metadata audit](../docs/MAME_METADATA_AUDIT.tsv).*
 
 
+<a name="guide-tips"></a>
+
 ## Playing tips
 
 - Pocket button reference: A = Fire; B = Reload; L = Pause; R = Service Coin; Start = Start; Select = Coin. The full shipped mapping, including other controllers, is in the table above.
@@ -113,6 +123,8 @@ This table is transcribed from the input.json inside the shipped [Locked_n_Loade
 
 *Pocket assignments are taken from the input.json inside the shipped ZIP; original cabinet controls come from the linked MAME records.*
 
+
+<a name="guide-buttons"></a>
 
 ## Pocket controls
 
@@ -129,6 +141,8 @@ This table is transcribed from the input.json inside the shipped [Locked_n_Loade
 Menu options: Aim speed (1–10, Normal 5), Arcade Test Mode, and Shot flash (On/Off). Two-player Pocket/Dock operation has not been independently verified. No physical light-gun accessory compatibility is promised.
 
 <a name="pocket-setup"></a>
+
+<a name="guide-install"></a>
 
 ## Pocket setup and installation
 
@@ -159,6 +173,8 @@ References: [Data East / G-MODE official title page](https://www.dataeastgames.c
 ## Artwork references
 
 The image above uses the owner-supplied and approved cropped title artwork. It is not independently authenticated as an original cabinet scan. View the original archival arcade references: [North American flyer](https://flyers.arcade-museum.com/videogames/show/4578) • [European flyer](https://flyers.arcade-museum.com/videogames/show/2691). The approved [521 × 165 grayscale marquee](../docs/assets/marquees/lockloadu.png) ships in the Pocket package.
+
+<a name="guide-source"></a>
 
 ## Credits
 

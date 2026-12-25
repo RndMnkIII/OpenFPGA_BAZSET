@@ -22,6 +22,10 @@
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/) · [Compatibility](../docs/COMPATIBILITY.md)
+
 ## Welcome
 
 Vs. Super Mario Bros., Vs. Duck Hunt, Vs. Excitebike, Vs. Castlevania, Vs. Dr. Mario and more Nintendo VS. System arcade games in one Arcade Multi core. Owner-tested on Analogue Pocket. 28 games. Choose one from the list when the core starts.
@@ -55,6 +59,8 @@ One original-arcade screenshot for **each checked-in MRA set** in this core. Reg
 <!-- BAZSET_MAME_SCREENSHOTS_END -->
 
 <!-- BAZSET_MAME_METADATA_START -->
+<a name="guide-board"></a>
+
 ## Verified original arcade game and hardware data
 
 <details><summary>View MAME data for all 28 supported sets</summary>
@@ -116,6 +122,8 @@ This table is transcribed from the input.json inside the shipped [NintendoVS_Poc
 
 <!-- BAZSET_POCKET_INPUT_END -->
 
+<a name="guide-history"></a>
+
 ## Did you know?
 
 - The MAME reference covers **28 ROM-set entries**. Regional, revision, bootleg and prototype variants may be separate entries rather than separate game families.
@@ -126,6 +134,8 @@ This table is transcribed from the input.json inside the shipped [NintendoVS_Poc
 *Source: the linked MAME machine records in the [set-by-set metadata audit](../docs/MAME_METADATA_AUDIT.tsv).*
 
 
+<a name="guide-tips"></a>
+
 ## Playing tips
 
 - Pocket button reference: A = A; B = B; R = Start 2P; Start = Start; Select = Coin. The full shipped mapping, including other controllers, is in the table above.
@@ -134,6 +144,8 @@ This table is transcribed from the input.json inside the shipped [NintendoVS_Poc
 
 *Pocket assignments are taken from the input.json inside the shipped ZIP; original cabinet controls come from the linked MAME records.*
 
+
+<a name="guide-buttons"></a>
 
 ## Pocket controls
 
@@ -146,6 +158,8 @@ This table is transcribed from the input.json inside the shipped [NintendoVS_Poc
 | R | Start 2P |
 
 <a name="pocket-setup"></a>
+
+<a name="guide-install"></a>
 
 ## Installation
 
@@ -196,6 +210,8 @@ Split sets also need their parent archive.
 | Vs Tetris | vstetris.zip | vstetris.rom |
 | Vs The Goonies | goonies.zip | goonies.rom |
 | Vs Top Gun | topgun.zip | topgun.rom |
+
+<a name="guide-source"></a>
 
 ## Credits
 

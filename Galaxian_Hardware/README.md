@@ -18,6 +18,10 @@
 
 </div>
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/) · [Compatibility](../docs/COMPATIBILITY.md)
+
 ## Welcome
 
 Play the original Galaxian-family arcade hardware in one shared FPGA core. From Galaxian and Moon Cresta to Sky Base and Victory, this collection deliberately uses a compact shared board implementation rather than instantiating a separate board per game.
@@ -47,6 +51,8 @@ One original-arcade screenshot for **each checked-in MRA set** in this core. Reg
 <!-- BAZSET_MAME_SCREENSHOTS_END -->
 
 <!-- BAZSET_MAME_METADATA_START -->
+<a name="guide-board"></a>
+
 ## Verified original arcade game and hardware data
 
 <details><summary>View MAME data for all 23 supported sets</summary>
@@ -149,6 +155,8 @@ This table is transcribed from the input.json inside the shipped [Galaxian_Hardw
 
 Use the corresponding set ZIP first (for example `galaxianm.zip`), or an appropriate merged parent archive per the fallback column. The builder checks the required members by CRC and SHA-1, so incomplete split archives can be rejected. Catacomb retains its original experimental designation in the manifest.
 
+<a name="guide-history"></a>
+
 ## Did you know?
 
 - Galaxian was introduced by Namco in 1979 and its diving enemy formations distinguish its fixed-screen shooter gameplay.
@@ -157,6 +165,8 @@ Use the corresponding set ZIP first (for example `galaxianm.zip`), or an appropr
 - P117 corrects the four opposite-orientation games and Sky Base's two-bit graphics bank without duplicating the hardware engine.
 
 [Hardware reference: MAME Galaxian family driver](https://github.com/mamedev/mame/blob/afb4e147df7f6bed9d872664387fe07bf7dbbf4d/src/mame/galaxian/galaxian.cpp)
+
+<a name="guide-tips"></a>
 
 ## Playing tips
 
@@ -174,6 +184,8 @@ Watch for diving enemies breaking formation in Galaxian. Time shots to avoid inc
 | Tested | Owner-confirmed Pocket build; 23/23 exact-ROM startup simulations |
 | Dock | Not separately verified |
 
+<a name="guide-buttons"></a>
+
 ## Play controls
 
 | Pocket | Action |
@@ -188,6 +200,8 @@ Watch for diving enemies breaking formation in Galaxian. Time shots to avoid inc
 | Select | Coin |
 
 [Visual Pocket controller guide](../docs/assets/controls-blood_warrior.svg) (game-specific button functions vary).
+
+<a name="guide-install"></a>
 
 ## Pocket setup
 
@@ -204,6 +218,8 @@ Watch for diving enemies breaking formation in Galaxian. Time shots to avoid inc
 One tested bitstream, only 4,026 ALMs (21.8% of Pocket capacity); 60 RAM blocks and 3 DSP blocks. All 80 internal reported timing rows passed, with worst slack +0.119 ns. Vendor external I/O board delays are not separately modeled. The owner confirmed the P117 build works perfectly on Pocket; full individual-game playthrough and Dock qualification are not claimed.
 
 [Source/build instructions](source/BUILD.md) · [Credits](CREDITS.txt) · [T80 license](Licenses/T80-LICENSE.txt) · [Qualification and limitations](KNOWN_ISSUES.md) · [Release receipt](RELEASE_RECEIPT.json)
+
+<a name="guide-source"></a>
 
 ## Credits and licenses
 

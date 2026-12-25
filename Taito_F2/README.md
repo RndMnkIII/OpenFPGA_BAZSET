@@ -25,6 +25,10 @@
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/) · [Compatibility](../docs/COMPATIBILITY.md)
+
 ## Welcome to Taito F2!
 
 Taito's late-1980s and early-1990s arcade family covers a wonderfully varied range of games: boxing, platforming, beat 'em ups, overhead rally racing, football, quiz games and shooting. I've brought the existing MiSTer FPGA implementation to Analogue Pocket as a single Arcade Multi core. Pick up a hammer in Don Doko Don, roll through twisting mazes in Cameltry, fight poachers in Growl, or take on the dramatic space battles of Metal Black.
@@ -68,6 +72,8 @@ One original-arcade screenshot for **each checked-in MRA set** in this core. Reg
 <!-- BAZSET_MAME_SCREENSHOTS_END -->
 
 <!-- BAZSET_MAME_METADATA_START -->
+<a name="guide-board"></a>
+
 ## Verified original arcade game and hardware data
 
 <details><summary>View MAME data for all 42 supported sets</summary>
@@ -146,6 +152,8 @@ This table is transcribed from the input.json inside the shipped [Taito_F2_Pocke
 
 <!-- BAZSET_POCKET_INPUT_END -->
 
+<a name="guide-history"></a>
+
 ## Did you know?
 
 - The MAME reference covers **42 ROM-set entries**. Regional, revision, bootleg and prototype variants may be separate entries rather than separate game families.
@@ -220,6 +228,8 @@ These curated variants use the existing released FPGA hardware profiles. Parent 
 | The Ninja Kids (Japan) | `ninjakj.zip` + `ninjak.zip` |
 | Thunder Fox (Japan) | `thundfoxj.zip` + `thundfox.zip` |
 
+<a name="guide-tips"></a>
+
 ## Play tips
 
 - **Don Doko Don:** line up enemies before using the hammer; make the most of each platform.
@@ -235,6 +245,8 @@ The platform combines scrolling and scaling sprite hardware, multiple scrolling 
 
 [Upstream MiSTer core and hardware notes](https://github.com/MiSTer-devel/Arcade-TaitoF2_MiSTer) · [System 16 F2 hardware reference](https://www.system16.com/hardware.php?id=661)
 
+<a name="guide-buttons"></a>
+
 ## Play controls
 
 | Pocket | Default mapping |
@@ -247,6 +259,8 @@ The platform combines scrolling and scaling sprite hardware, multiple scrolling 
 | Start | Start |
 
 Actions, analog conversion and multi-player layouts vary by game. Per-title input presets are included. Dock is not marked supported; multiplayer is not separately qualified.
+
+<a name="guide-install"></a>
 
 ## Pocket setup
 
@@ -275,6 +289,8 @@ These are development simulator captures, not photographs of a Pocket running th
 *P052 simulator capture.*
 
 [Original Don Doko Don sales flyer](https://flyers.arcade-museum.com/videogames/show/3186) · [Taito official corporate logo reference](https://taito.co.jp/en/corporate/mission-vision)
+
+<a name="guide-source"></a>
 
 ## Developer information
 

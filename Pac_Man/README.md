@@ -23,6 +23,10 @@ The maze classic, owner-tested on Analogue Pocket. Clear the dots, dodge four gh
 
 <!-- BAZSET_MAME_SCREENSHOTS_START -->
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/) · [Compatibility](../docs/COMPATIBILITY.md)
+
 ## Welcome to Pac-Man!
 
 This BAZSET core brings Namco's 1980 maze-chase game to the Analogue Pocket. Original arcade controls and the shipped Pocket button assignments are documented separately below.
@@ -40,6 +44,8 @@ One original-arcade screenshot for **each checked-in MRA set** in this core. Reg
 <!-- BAZSET_MAME_SCREENSHOTS_END -->
 
 <!-- BAZSET_MAME_METADATA_START -->
+<a name="guide-board"></a>
+
 ## Verified original arcade game and hardware data
 
 The following fields are taken from the matching MAME machine record. They describe the original arcade set, **not Pocket compatibility, Pocket controls, or BAZSET test results**.
@@ -67,11 +73,15 @@ This table is transcribed from the input.json inside the shipped [PacMan_Pocket.
 
 <!-- BAZSET_POCKET_INPUT_END -->
 
+<a name="guide-history"></a>
+
 ## Did you know?
 
 - Namco released the game in Japan as Puck Man. Midway licensed it for North America as Pac-Man.
 - Each ghost follows its own targeting rule, which is why they do not simply bunch up behind you.
 - An 8-bit level counter overflows on level 256 and scrambles half the maze.
+
+<a name="guide-tips"></a>
 
 ## Playing tips
 
@@ -89,6 +99,8 @@ A Z80 at 3.072 MHz, one tile layer, eight sprites and a three-voice Namco sound 
 
 A merged puckman.zip works by itself. With split sets, keep both archives in the same folder. Other versions of the game are not supported in this release.
 
+<a name="guide-buttons"></a>
+
 ## Play controls
 
 | Pocket | Game action |
@@ -98,6 +110,8 @@ A merged puckman.zip works by itself. With split sets, keep both archives in the
 | Start | Player 1 start |
 
 DIP switches are fixed: 3 lives, bonus life at 10,000 points, 1 coin per credit.
+
+<a name="guide-install"></a>
 
 ## Pocket setup
 
@@ -111,6 +125,8 @@ No game ROMs are included.
 ## Testing and known limits
 
 The owner confirmed that this exact bitstream works on Analogue Pocket. Internal timing passes at all four corners with +0.511 ns worst setup slack. External I/O ports have no timing constraints. Dock and second-player controls are not verified. There is no save state, pause or DIP menu.
+
+<a name="guide-source"></a>
 
 ## Credits
 

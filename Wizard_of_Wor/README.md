@@ -22,6 +22,10 @@
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/) · [Compatibility](../docs/COMPATIBILITY.md)
+
 ## Welcome to Wizard of Wor!
 
 Enter a deadly dungeon, watch the radar, and battle creatures in the maze. The original arcade supports cooperative or competitive two-player action. This standalone Pocket core uses the Astrocade hardware family that also powered Gorf, with Wizard of Wor-specific controls.
@@ -42,6 +46,8 @@ One original-arcade screenshot for **each checked-in MRA set** in this core. Reg
 <!-- BAZSET_MAME_SCREENSHOTS_END -->
 
 <!-- BAZSET_MAME_METADATA_START -->
+<a name="guide-board"></a>
+
 ## Verified original arcade game and hardware data
 
 The following fields are taken from the matching MAME machine record. They describe the original arcade set, **not Pocket compatibility, Pocket controls, or BAZSET test results**.
@@ -71,6 +77,8 @@ This table is transcribed from the input.json inside the shipped [WizardOfWor_Po
 *Packaged definition: Cores/bazset.Wizard of Wor/input.json. Original arcade controls are documented separately in the MAME reference table above.*
 
 <!-- BAZSET_POCKET_INPUT_END -->
+
+<a name="guide-history"></a>
 
 ## Did you know?
 
@@ -103,6 +111,8 @@ The builder verifies the seven program chips and the speech chip data, assembles
 
 *Original arcade/MAME reference imagery, not a capture from the Pocket core.* [Artwork sources](../docs/assets/references/README.md)
 
+<a name="guide-tips"></a>
+
 ## Playing tips
 
 Watch the radar and keep track of the maze entrances. Use corners and long corridors to line up shots before creatures approach. Two-player cooperation is part of the original arcade design.
@@ -123,6 +133,8 @@ Source: [MAME 0.289 Astrocade driver](https://github.com/mamedev/mame/blob/mame0
 
 <a name="play-controls"></a>
 
+<a name="guide-buttons"></a>
+
 ## Pocket controls
 
 | Pocket | Action |
@@ -138,6 +150,8 @@ The input matrix also maps the second controller's corresponding inputs; the own
 
 <a name="pocket-setup"></a>
 
+<a name="guide-install"></a>
+
 ## Installation
 
 1. Download [WizardOfWor_Pocket.zip](WizardOfWor_Pocket.zip). Extract Cores, Platforms and Assets to the root of the Pocket SD card.
@@ -146,6 +160,8 @@ The input matrix also maps the second controller's corresponding inputs; the own
 4. The verified output is `Assets/wizardofwor/common/Wizard of Wor.rom`. Launch Wizard of Wor from openFPGA.
 
 Earlier private testers: the public platform folder is `wizardofwor`, not `wowprobe`. Use the builder to populate the new path. The core ID is unchanged; Gorf is unaffected.
+
+<a name="guide-source"></a>
 
 ## Release and credits
 

@@ -16,6 +16,10 @@
 
 </div>
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/) · [Compatibility](../docs/COMPATIBILITY.md)
+
 ## Welcome to Dyger!
 
 This BAZSET core brings Philko's 1989 vertical shooter to the Analogue Pocket. The MAME record lists a one-player machine; the shipped input.json declares no custom button mappings, so no Pocket button actions are guessed.
@@ -52,6 +56,8 @@ One original-arcade screenshot for **each checked-in MRA set** in this core. Reg
 <!-- BAZSET_MAME_SCREENSHOTS_END -->
 
 <!-- BAZSET_MAME_METADATA_START -->
+<a name="guide-board"></a>
+
 ## Verified original arcade game and hardware data
 
 The following fields are taken from the matching MAME machine record. They describe the original arcade set, **not Pocket compatibility, Pocket controls, or BAZSET test results**.
@@ -74,6 +80,8 @@ The shipped input.json declares no custom button mappings for this core. No Pock
 
 <!-- BAZSET_POCKET_INPUT_END -->
 
+<a name="guide-history"></a>
+
 ## Did you know?
 
 - MAME lists the machine as **Dyger (Korea set 1)** (1989), manufacturer field **Philko**.
@@ -83,9 +91,13 @@ The shipped input.json declares no custom button mappings for this core. No Pock
 *Source: the linked MAME machine records in the [set-by-set metadata audit](../docs/MAME_METADATA_AUDIT.tsv).*
 
 
+<a name="guide-tips"></a>
+
 ## Playing tips
 
 Watch incoming enemy formations while moving up the scrolling stage; keep room to move around incoming shots.
+
+<a name="guide-buttons"></a>
 
 ## Hardware and Pocket controls
 
@@ -95,6 +107,8 @@ See the [shared Turtle Ship hardware guide](../Turtle_Ship/README.md) for the do
 
 
 
+<a name="guide-install"></a>
+
 ## Pocket setup and installation
 
 1. Extract the ROM-free ZIP at the Pocket SD root. Run the [Windows ROM Builder](BAZSET_Dyger_ROM_Builder.exe) with your own dyger.zip and turtship.zip; the Turtle Ship parent supplies substitute PROMs when needed. A complete standalone or merged archive containing all required chips is also accepted. Select the SD root; output is `Assets/dyger/common/dyger.rom` (967,200 bytes). Chip CRC, size, SHA-256 and conflict-safe saving are verified. No game ROMs included.
@@ -102,6 +116,8 @@ See the [shared Turtle Ship hardware guide](../Turtle_Ship/README.md) for the do
 ## Known issues and qualification
 
 The original Dyger PROMs are undumped; substitutes from the related Turtle Ship board are used. Full game, DIP and multiplayer parity are not established. The owner-tested boot/gameplay result does not establish Dock support or complete original-board parity.
+
+<a name="guide-source"></a>
 
 ## Credits and source
 

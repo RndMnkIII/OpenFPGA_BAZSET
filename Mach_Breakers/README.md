@@ -24,6 +24,10 @@
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/) · [Compatibility](../docs/COMPATIBILITY.md)
+
 ## 🕹️ Welcome to Mach Breakers!
 
 Mach Breakers sends seven superhuman athletes to a five-day contest of impossible events, from Monster Drag and Ice Crusher to Deep Diver and Ground Spike. It needs only three buttons and quick hands.
@@ -52,6 +56,8 @@ One original-arcade screenshot for **each checked-in MRA set** in this core. Reg
 <!-- BAZSET_MAME_SCREENSHOTS_END -->
 
 <!-- BAZSET_MAME_METADATA_START -->
+<a name="guide-board"></a>
+
 ## Verified original arcade game and hardware data
 
 The following fields are taken from the matching MAME machine record. They describe the original arcade set, **not Pocket compatibility, Pocket controls, or BAZSET test results**.
@@ -91,6 +97,8 @@ This table is transcribed from the input.json inside the shipped [MachBreakers_P
 
 *Captured from this core's video output in simulation, not photographed on a Pocket. Game imagery belongs to Bandai Namco Entertainment.*
 
+<a name="guide-history"></a>
+
 ## 💡 Did you know?
 
 - It is the sequel to Namco’s Numan Athletics from 1993.
@@ -100,6 +108,8 @@ This table is transcribed from the input.json inside the shipped [MachBreakers_P
 *References: [Arcade History](https://www.arcade-history.com/game/1426/mach-breakers-numan-athletics-2) · [Wikipedia](https://en.wikipedia.org/wiki/Mach_Breakers:_Numan_Athletics_2) · [StrategyWiki](https://strategywiki.org/wiki/Mach_Breakers:_Numan_Athletics_2)*
 
 <a name="play-tips"></a>
+
+<a name="guide-tips"></a>
 
 ## 🏆 Playing tips
 
@@ -112,6 +122,8 @@ Check the speed and power ratings on the character select screen. Each athlete h
 Namco's NB-2 board: a 68EC020 main CPU at 24.192 MHz, a C75 (M37702) microcontroller for sound and inputs, and the C352 sound chip. The video side draws tile layers, two rotating and zooming layers, and zoomed sprites.
 
 <a name="play-controls"></a>
+
+<a name="guide-buttons"></a>
 
 ## 🎮 Pocket controls
 
@@ -135,6 +147,8 @@ The game uses only the three buttons, not the D-pad. The core settings menu on t
 
 <a name="pocket-setup"></a>
 
+<a name="guide-install"></a>
+
 ## 📥 Installation
 
 1. Download the [ROM-free ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mach_Breakers/MachBreakers_Pocket.zip) and extract it to the root of your Pocket SD card.
@@ -152,6 +166,8 @@ The owner confirmed that this exact bitstream works on Analogue Pocket. Timing p
 - High scores and settings are not saved when you quit.
 - Dock and player 2 are not verified. Players 3 and 4 are not connected.
 - There is no pause, save state or DIP menu.
+
+<a name="guide-source"></a>
 
 ## Credits and references
 

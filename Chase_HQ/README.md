@@ -26,6 +26,10 @@
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/) · [Compatibility](../docs/COMPATIBILITY.md)
+
 ## Welcome to Chase H.Q.!
 
 This BAZSET core brings Taito's 1988 pursuit-driving arcade game to the Analogue Pocket. Original cabinet controls and the shipped Pocket button assignments are documented separately below.
@@ -69,6 +73,8 @@ One original-arcade screenshot for **each checked-in MRA set** in this core. Reg
 <!-- BAZSET_MAME_SCREENSHOTS_END -->
 
 <!-- BAZSET_MAME_METADATA_START -->
+<a name="guide-board"></a>
+
 ## Verified original arcade game and hardware data
 
 The following fields are taken from the matching MAME machine record. They describe the original arcade set, **not Pocket compatibility, Pocket controls, or BAZSET test results**.
@@ -101,6 +107,8 @@ This table is transcribed from the input.json inside the shipped [ChaseHQ_Pocket
 
 <!-- BAZSET_POCKET_INPUT_END -->
 
+<a name="guide-history"></a>
+
 ## Did you know?
 
 - Taito introduced Chase H.Q. in 1988 as part of the Taito Z hardware family.
@@ -109,6 +117,8 @@ This table is transcribed from the input.json inside the shipped [ChaseHQ_Pocket
 - Taito followed the game with Special Criminal Investigation in 1989.
 
 <a name="play-tips"></a>
+
+<a name="guide-tips"></a>
 
 ## Playing tips
 
@@ -129,6 +139,8 @@ Avoid unnecessary collisions, pay attention to the route and save turbo boosts f
 Original hardware references: [Museum of the Game](https://www.arcade-museum.com/tech-center/machine/chasehq) and [System 16](https://www.system16.com/hardware.php?id=657).
 
 <a name="play-controls"></a>
+
+<a name="guide-buttons"></a>
 
 ## Pocket controls
 
@@ -155,6 +167,8 @@ Other versions of the game are not supported in this release.
 
 <a name="pocket-setup"></a>
 
+<a name="guide-install"></a>
+
 ## Installation
 
 1. Download the [ROM-free ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Chase_HQ/ChaseHQ_Pocket.zip) and extract it to the root of your Pocket SD card.
@@ -172,6 +186,8 @@ No game ROMs are included. The [illustrated ROM Builder tutorial](../docs/ROM_BU
 - Sound is normally silent for about the first 12 seconds.
 - Sprites near the top of the screen may be one frame late.
 - Dock and analogue sticks are not supported. There are no save states or DIP switch menu.
+
+<a name="guide-source"></a>
 
 ## Credits and references
 

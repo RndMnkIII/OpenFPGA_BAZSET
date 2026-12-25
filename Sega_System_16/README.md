@@ -20,6 +20,10 @@
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/) · [Compatibility](../docs/COMPATIBILITY.md)
+
 ## Welcome
 
 Golden Axe, Altered Beast, Shinobi, Tetris and more of Sega System 16A and 16B in one Arcade Multi core. Owner-tested on Analogue Pocket. 174 selectable sets. Pick another game from the core settings menu with **Arcade Game**. Games start on arcade default settings.
@@ -101,6 +105,8 @@ One original-arcade screenshot for **each checked-in MRA set** in this core. Reg
 <!-- BAZSET_MAME_SCREENSHOTS_END -->
 
 <!-- BAZSET_MAME_METADATA_START -->
+<a name="guide-board"></a>
+
 ## Verified original arcade game and hardware data
 
 <details><summary>View MAME data for all 174 supported sets</summary>
@@ -311,6 +317,8 @@ This table is transcribed from the input.json inside the shipped [SegaSystem16_P
 
 <!-- BAZSET_POCKET_INPUT_END -->
 
+<a name="guide-history"></a>
+
 ## Did you know?
 
 - The MAME reference covers **174 ROM-set entries**. Regional, revision, bootleg and prototype variants may be separate entries rather than separate game families.
@@ -321,6 +329,8 @@ This table is transcribed from the input.json inside the shipped [SegaSystem16_P
 *Source: the linked MAME machine records in the [set-by-set metadata audit](../docs/MAME_METADATA_AUDIT.tsv).*
 
 
+<a name="guide-tips"></a>
+
 ## Playing tips
 
 - Pocket button reference: A = Button 1; B = Button 2; X = Button 3; Y = Button 4; L = 2P Start; R = Pause; Start = Start; Select = Coin. The full shipped mapping, including other controllers, is in the table above.
@@ -328,6 +338,8 @@ This table is transcribed from the input.json inside the shipped [SegaSystem16_P
 
 *Pocket assignments are taken from the input.json inside the shipped ZIP; original cabinet controls come from the linked MAME records.*
 
+
+<a name="guide-buttons"></a>
 
 ## Pocket controls
 
@@ -341,6 +353,8 @@ This table is transcribed from the input.json inside the shipped [SegaSystem16_P
 | R | Pause |
 
 <a name="pocket-setup"></a>
+
+<a name="guide-install"></a>
 
 ## Installation
 
@@ -537,6 +551,8 @@ Split sets also need their parent archive.
 | Wrestle War (Set 1, Japan) (FD1094 317-0090) | wrestwar1.zip, wrestwar.zip | wrestwar1.rom |
 | Wrestle War (Set 2, World) (Bootleg Of FD1094 317-0102 Set) | wrestwar2d.zip, wrestwar.zip | wrestwar2d.rom |
 | Wrestle War (Set 2, World) (FD1094 317-0102) | wrestwar2.zip, wrestwar.zip | wrestwar2.rom |
+
+<a name="guide-source"></a>
 
 ## Credits
 

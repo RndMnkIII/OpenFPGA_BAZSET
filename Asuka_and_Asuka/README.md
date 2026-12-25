@@ -25,6 +25,10 @@
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/) · [Compatibility](../docs/COMPATIBILITY.md)
+
 ## Supported games
 
 Four arcade games, five selectable ROM sets, one FPGA core. Three vertical shooters plus bonus maze game Maze of Flott were tested on Analogue Pocket by BAZSET.

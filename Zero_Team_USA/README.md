@@ -12,6 +12,10 @@
 
 </div>
 
+## At a glance
+
+[Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/) · [Compatibility](../docs/COMPATIBILITY.md)
+
 ## Welcome to Zero Team USA
 
 Seibu Kaihatsu's 1993 side-scrolling brawler sends a team of costumed heroes into battles against street gangs and stage bosses. The original game supports cooperative play and lets players use breakable scenery against enemies. The North American cabinet was distributed under the Fabtek license.
@@ -44,6 +48,8 @@ One original-arcade screenshot for **each checked-in MRA set** in this core. Reg
 <!-- BAZSET_MAME_SCREENSHOTS_END -->
 
 <!-- BAZSET_MAME_METADATA_START -->
+<a name="guide-board"></a>
+
 ## Verified original arcade game and hardware data
 
 The following fields are taken from the matching MAME machine record. They describe the original arcade set, **not Pocket compatibility, Pocket controls, or BAZSET test results**.
@@ -91,6 +97,8 @@ This table is transcribed from the input.json inside the shipped [ZeroTeamUSA_Po
 [Historical arcade reference](https://adb.arcadeitalia.net/dettaglio_mame.php?game_name=zeroteam) · [Original artwork reference](https://gamesdb.launchbox-app.com/games/images/40273-zero-team-usa)
 
 <a name="play-controls"></a>
+<a name="guide-buttons"></a>
+
 ## Pocket controls
 
 | Pocket | Action |
@@ -103,9 +111,13 @@ This table is transcribed from the input.json inside the shipped [ZeroTeamUSA_Po
 | R | Pause |
 
 <a name="pocket-setup"></a>
+<a name="guide-install"></a>
+
 ## Installation
 
 Extract the ZIP to the Pocket SD-card root. Run the included native Windows ROM Builder with your own authorized `zeroteam.zip`; select the SD root. It verifies and constructs `Assets/zeroteamusa/common/zeroteamusa.rom`. An MRA is included. No game ROMs are provided.
+
+<a name="guide-source"></a>
 
 ## Developer information
 

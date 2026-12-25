@@ -19,6 +19,10 @@
 
 The original Taito territory puzzle, owner-tested on Analogue Pocket. Draw boundaries to claim the screen while evading Qix and Sparx.
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/) · [Compatibility](../docs/COMPATIBILITY.md)
+
 ## Welcome to Qix!
 
 This BAZSET core brings Taito's 1981 territory-capture arcade game to the Analogue Pocket. The original MAME control data and the actual shipped Pocket mapping are documented separately below.
@@ -45,6 +49,8 @@ One original-arcade screenshot for **each checked-in MRA set** in this core. Reg
 <!-- BAZSET_MAME_SCREENSHOTS_END -->
 
 <!-- BAZSET_MAME_METADATA_START -->
+<a name="guide-board"></a>
+
 ## Verified original arcade game and hardware data
 
 The following fields are taken from the matching MAME machine record. They describe the original arcade set, **not Pocket compatibility, Pocket controls, or BAZSET test results**.
@@ -77,6 +83,8 @@ This table is transcribed from the input.json inside the shipped [Qix_Pocket.zip
 
 <!-- BAZSET_POCKET_INPUT_END -->
 
+<a name="guide-history"></a>
+
 ## Did you know?
 
 - Qix is a territory-claiming puzzle rather than a conventional shooter.
@@ -84,6 +92,8 @@ This table is transcribed from the input.json inside the shipped [Qix_Pocket.zip
 - The board has separate main and video CPU logic.
 
 Hardware and original game context: [upstream FPGA board](https://github.com/RodimusFVC/Arcade-Qix_MiSTer).
+
+<a name="guide-tips"></a>
 
 ## Playing tips
 
@@ -94,6 +104,8 @@ Watch how a short line can cut off a large area. Slow drawing scores more but ex
 | Game | Required local archives | Pocket output | Bytes |
 |---|---|---|---:|
 | Qix | qix.zip | qix.rom | 61440 |
+
+<a name="guide-buttons"></a>
 
 ## Play controls
 
@@ -110,6 +122,8 @@ Watch how a short line can cut off a large area. Slow drawing scores more but ex
 
 Original Qix only; other board variants are not advertised. If the original operator/service setup appears on a cold boot, use the mapped Test Advance control.
 
+<a name="guide-install"></a>
+
 ## Pocket setup
 
 1. Download the ROM-free ZIP and extract its SD-root folders to your Analogue Pocket SD card.
@@ -118,6 +132,8 @@ Original Qix only; other board variants are not advertised. If the original oper
 4. Start the core in openFPGA under Arcade; load Qix.
 
 No game ROMs are included.
+
+<a name="guide-source"></a>
 
 ## Developer information, qualification and credits
 

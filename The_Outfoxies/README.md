@@ -24,6 +24,10 @@
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/) · [Compatibility](../docs/COMPATIBILITY.md)
+
 ## 🕹️ Welcome to The Outfoxies!
 
 The Outfoxies drops two hired killers into one stage and lets them use anything they find: pistols, rocket launchers, grenades, even hot soup. The stages are the star. You fight across a bomber in flight, a skyscraper, a moving train and a circus while the camera zooms in and out.
@@ -52,6 +56,8 @@ One original-arcade screenshot for **each checked-in MRA set** in this core. Reg
 <!-- BAZSET_MAME_SCREENSHOTS_END -->
 
 <!-- BAZSET_MAME_METADATA_START -->
+<a name="guide-board"></a>
+
 ## Verified original arcade game and hardware data
 
 The following fields are taken from the matching MAME machine record. They describe the original arcade set, **not Pocket compatibility, Pocket controls, or BAZSET test results**.
@@ -91,6 +97,8 @@ This table is transcribed from the input.json inside the shipped [Outfoxies_Pock
 
 *Captured from this core's video output in simulation, not photographed on a Pocket. Game imagery belongs to Bandai Namco Entertainment.*
 
+<a name="guide-history"></a>
+
 ## 💡 Did you know?
 
 - The title screen says 1994, but the game reached Japanese arcades in March 1995.
@@ -100,6 +108,8 @@ This table is transcribed from the input.json inside the shipped [Outfoxies_Pock
 *References: [Arcade History](https://www.arcade-history.com/game/1901/the-outfoxies) · [Museum of the Game](https://arcade-museum.com/Videogame/outfoxies-the) · [Gaming Hell](https://gaminghell.co.uk/TheOutfoxies.html)*
 
 <a name="play-tips"></a>
+
+<a name="guide-tips"></a>
 
 ## 🏆 Playing tips
 
@@ -112,6 +122,8 @@ Press Down to pick up a weapon. Picking up another one swaps it, so grab the bet
 Namco's NB-2 board: a 68EC020 main CPU at 24.192 MHz, a C75 (M37702) microcontroller for sound and inputs, and the C352 sound chip. The video side draws tile layers, two rotating and zooming layers, and zoomed sprites.
 
 <a name="play-controls"></a>
+
+<a name="guide-buttons"></a>
 
 ## 🎮 Pocket controls
 
@@ -136,6 +148,8 @@ The arcade game uses two action buttons, one to attack and one to jump. The core
 
 <a name="pocket-setup"></a>
 
+<a name="guide-install"></a>
+
 ## 📥 Installation
 
 1. Download the [ROM-free ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/The_Outfoxies/Outfoxies_Pocket.zip) and extract it to the root of your Pocket SD card.
@@ -153,6 +167,8 @@ The owner confirmed that this exact bitstream works on Analogue Pocket. Timing p
 - High scores and settings are not saved when you quit.
 - Dock and player 2 are not verified. Players 3 and 4 are not connected.
 - There is no pause, save state or DIP menu.
+
+<a name="guide-source"></a>
 
 ## Credits and references
 

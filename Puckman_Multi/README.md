@@ -19,6 +19,10 @@
 
 <!-- BAZSET_MAME_SCREENSHOTS_START -->
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/) · [Compatibility](../docs/COMPATIBILITY.md)
+
 ## Welcome to Puckman Multi!
 
 This core combines 159 Pac-Man-family MAME set entries, including Pac-Man, Puck Man, Ms. Pac-Man and many regional, bootleg and hack variants. The per-set screenshots and original hardware data distinguish those variants.
@@ -92,6 +96,8 @@ One original-arcade screenshot for **each checked-in MRA set** in this core. Reg
 <!-- BAZSET_MAME_SCREENSHOTS_END -->
 
 <!-- BAZSET_MAME_METADATA_START -->
+<a name="guide-board"></a>
+
 ## Verified original arcade game and hardware data
 
 <details><summary>View MAME data for all 159 supported sets</summary>
@@ -287,10 +293,14 @@ This table is transcribed from the input.json inside the shipped [Puckman_Multi_
 
 <!-- BAZSET_POCKET_INPUT_END -->
 
+<a name="guide-history"></a>
+
 ## Did you know?
 
 - Namco released the game in Japan as Puck Man. Midway licensed it for North America as Pac-Man.
 - Ms. Pac-Man began as an add-on board made by General Computer Corporation.
+
+<a name="guide-tips"></a>
 
 ## Playing tips
 
@@ -300,6 +310,8 @@ This table is transcribed from the input.json inside the shipped [Puckman_Multi_
 
 *Pocket assignments are taken from the input.json inside the shipped ZIP; original cabinet controls come from the linked MAME records.*
 
+<a name="guide-install"></a>
+
 ## Pocket setup
 
 1. Download the ROM-free ZIP and extract it to the root of your Pocket SD card.
@@ -307,6 +319,8 @@ This table is transcribed from the input.json inside the shipped [Puckman_Multi_
 3. Open openFPGA > Arcade > Puckman Multi and pick a game.
 
 If you had the Pac-Man core, you can delete `Cores/bazset.PacMan`. No game ROMs are included.
+
+<a name="guide-buttons"></a>
 
 ## Play controls
 
@@ -488,6 +502,8 @@ DIP switches are fixed at each game's defaults. There is no DIP menu, pause, sav
 | Van-Van Car (Karateco, Set 1) | vanvank.zip vanvan.zip |
 | Van-Van Car (Karateco, Set 2) | vanvanb.zip vanvan.zip |
 | Woodpecker (Set 2) | woodpeca.zip woodpeck.zip |
+
+<a name="guide-source"></a>
 
 ## Credits
 

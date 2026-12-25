@@ -25,6 +25,10 @@
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/) · [Compatibility](../docs/COMPATIBILITY.md)
+
 ## Welcome to UPL Arcade Collection!
 
 This core collects five UPL arcade game families across 16 supported ROM sets: Ninja-Kid II, Mutant Night, Ark Area, Atomic Robo-Kid and Omega Fighter. Related Ninja-Kid II release variants remain listed as separate ROM sets.
@@ -125,6 +129,8 @@ One original-arcade screenshot for **each checked-in MRA set** in this core. Reg
 <!-- BAZSET_MAME_SCREENSHOTS_END -->
 
 <!-- BAZSET_MAME_METADATA_START -->
+<a name="guide-board"></a>
+
 ## Verified original arcade game and hardware data
 
 <details><summary>View MAME data for all 16 supported sets</summary>
@@ -174,6 +180,8 @@ This table is transcribed from the input.json inside the shipped [UPL_Arcade_Col
 
 <!-- BAZSET_POCKET_INPUT_END -->
 
+<a name="guide-history"></a>
+
 ## Did you know?
 
 - The MAME reference covers **16 ROM-set entries** grouped into **five named game families** in the core's supported-game list.
@@ -184,6 +192,8 @@ This table is transcribed from the input.json inside the shipped [UPL_Arcade_Col
 *Source: the linked MAME machine records in the [set-by-set metadata audit](../docs/MAME_METADATA_AUDIT.tsv).*
 
 
+<a name="guide-tips"></a>
+
 ## Playing tips
 
 - Pocket button reference: A = Action 1; B = Action 2; R = Start 2P; Start = Start; Select = Coin. The full shipped mapping, including other controllers, is in the table above.
@@ -192,6 +202,8 @@ This table is transcribed from the input.json inside the shipped [UPL_Arcade_Col
 
 *Pocket assignments are taken from the input.json inside the shipped ZIP; original cabinet controls come from the linked MAME records.*
 
+
+<a name="guide-buttons"></a>
 
 ## Play controls
 
@@ -206,6 +218,8 @@ This table is transcribed from the input.json inside the shipped [UPL_Arcade_Col
 
 Omega Fighter uses vertical orientation; other families use horizontal. Dock and full alternate-player behavior have not been separately qualified.
 
+<a name="guide-install"></a>
+
 ## Pocket setup
 
 1. Download [the ROM-free ZIP](UPL_Arcade_Collection_Pocket.zip). Extract and merge the Cores, Assets and Platforms folders into the SD root.
@@ -214,6 +228,8 @@ Omega Fighter uses vertical orientation; other families use horizontal. Dock and
 4. Insert the SD card, open openFPGA > Arcade Multi > UPL Arcade Collection, and select the desired set.
 
 No game ROMs are included. See the [illustrated ROM Builder guide](../docs/ROM_BUILDER_GUIDE.md).
+
+<a name="guide-source"></a>
 
 ## Release and development
 

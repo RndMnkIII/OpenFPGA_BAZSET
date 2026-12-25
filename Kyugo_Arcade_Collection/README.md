@@ -19,6 +19,10 @@
 
 Six original arcade titles in one owner-tested Pocket Arcade Multi core, featuring Airwolf, Flashgal, Gyrodine, Legend, Repulse and S.R.D. Mission.
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/) · [Compatibility](../docs/COMPATIBILITY.md)
+
 ## Welcome to Kyugo Arcade Collection!
 
 This BAZSET core collects six Kyugo-related arcade sets. Each set has its own screenshot and original hardware record below, with the shipped Pocket mappings documented separately.
@@ -46,6 +50,8 @@ One original-arcade screenshot for **each checked-in MRA set** in this core. Reg
 <!-- BAZSET_MAME_SCREENSHOTS_END -->
 
 <!-- BAZSET_MAME_METADATA_START -->
+<a name="guide-board"></a>
+
 ## Verified original arcade game and hardware data
 
 The following fields are taken from the matching MAME machine record. They describe the original arcade set, **not Pocket compatibility, Pocket controls, or BAZSET test results**.
@@ -82,6 +88,8 @@ This table is transcribed from the input.json inside the shipped [Kyugo_Arcade_C
 
 <!-- BAZSET_POCKET_INPUT_END -->
 
+<a name="guide-history"></a>
+
 ## Did you know?
 
 - The six games share a related Kyugo arcade board.
@@ -89,6 +97,8 @@ This table is transcribed from the input.json inside the shipped [Kyugo_Arcade_C
 - The collection contains both horizontal and vertical games.
 
 Hardware and original game context: [upstream FPGA board](https://github.com/MiSTer-devel/Arcade-Kyugo_MiSTer).
+
+<a name="guide-tips"></a>
 
 ## Playing tips
 
@@ -105,6 +115,8 @@ Compare the opening of Airwolf and Gyrodine: the scenery moves in different dire
 | Repulse | repulse.zip | repulse.rom | 217928 |
 | S.R.D. Mission | srdmissn.zip | srdmissn.rom | 217928 |
 
+<a name="guide-buttons"></a>
+
 ## Play controls
 
 | Pocket | Game action |
@@ -119,6 +131,8 @@ Compare the opening of Airwolf and Gyrodine: the scenery moves in different dire
 
 Persistent high scores and custom DIP UI are not implemented in P001. Change games with the core game selector.
 
+<a name="guide-install"></a>
+
 ## Pocket setup
 
 1. Download the ROM-free ZIP and extract its SD-root folders to your Analogue Pocket SD card.
@@ -127,6 +141,8 @@ Persistent high scores and custom DIP UI are not implemented in P001. Change gam
 4. Start the core in openFPGA under Arcade Multi; select a game from the core selector.
 
 No game ROMs are included.
+
+<a name="guide-source"></a>
 
 ## Developer information, qualification and credits
 

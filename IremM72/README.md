@@ -22,6 +22,10 @@
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/) · [Compatibility](../docs/COMPATIBILITY.md)
+
 ## Welcome
 
 R-Type, R-Type II, Image Fight, Ninja Spirit, Hammerin' Harry and more of Irem M72, M81, M82, M84 and M85 in one Arcade Multi core. Owner-tested on Analogue Pocket. 14 games, 49 selectable sets. Pick another game from the core settings menu with **Arcade Game**. Vertical games keep their shape.
@@ -62,6 +66,8 @@ One original-arcade screenshot for **each checked-in MRA set** in this core. Reg
 <!-- BAZSET_MAME_SCREENSHOTS_END -->
 
 <!-- BAZSET_MAME_METADATA_START -->
+<a name="guide-board"></a>
+
 ## Verified original arcade game and hardware data
 
 <details><summary>View MAME data for all 49 supported sets</summary>
@@ -147,6 +153,8 @@ This table is transcribed from the input.json inside the shipped [IremM72_Pocket
 
 <!-- BAZSET_POCKET_INPUT_END -->
 
+<a name="guide-history"></a>
+
 ## Did you know?
 
 - The MAME reference covers **49 ROM-set entries**. Regional, revision, bootleg and prototype variants may be separate entries rather than separate game families.
@@ -157,6 +165,8 @@ This table is transcribed from the input.json inside the shipped [IremM72_Pocket
 *Source: the linked MAME machine records in the [set-by-set metadata audit](../docs/MAME_METADATA_AUDIT.tsv).*
 
 
+<a name="guide-tips"></a>
+
 ## Playing tips
 
 - Pocket button reference: A = Fire; B = Button 2; X = Button 3; Y = Button 4; L = 2P Start; R = Pause; Start = Start; Select = Coin. The full shipped mapping, including other controllers, is in the table above.
@@ -164,6 +174,8 @@ This table is transcribed from the input.json inside the shipped [IremM72_Pocket
 
 *Pocket assignments are taken from the input.json inside the shipped ZIP; original cabinet controls come from the linked MAME records.*
 
+
+<a name="guide-buttons"></a>
 
 ## Pocket controls
 
@@ -178,6 +190,8 @@ This table is transcribed from the input.json inside the shipped [IremM72_Pocket
 | R | Pause |
 
 <a name="pocket-setup"></a>
+
+<a name="guide-install"></a>
 
 ## Installation
 
@@ -249,6 +263,8 @@ Split sets also need their parent archive.
 | Saigo No Nindou (Japan) | nspiritj.zip, nspirit.zip | nspiritj.rom |
 | X Multiply | xmultipl.zip | xmultipl.rom |
 | X Multiply (Japan, M72 Hardware) | xmultiplm72.zip, xmultipl.zip | xmultiplm72.rom |
+
+<a name="guide-source"></a>
 
 ## Credits
 

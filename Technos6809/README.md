@@ -22,6 +22,10 @@
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/) · [Compatibility](../docs/COMPATIBILITY.md)
+
 ## Welcome
 
 Double Dragon, Double Dragon II, China Gate, Xain'd Sleena, Battle Lane and more in one Arcade Multi core. Owner-tested on Analogue Pocket. 36 selectable sets. Pick another game from the core settings menu with **Arcade Game**.
@@ -57,6 +61,8 @@ One original-arcade screenshot for **each checked-in MRA set** in this core. Reg
 <!-- BAZSET_MAME_SCREENSHOTS_END -->
 
 <!-- BAZSET_MAME_METADATA_START -->
+<a name="guide-board"></a>
+
 ## Verified original arcade game and hardware data
 
 <details><summary>View MAME data for all 36 supported sets</summary>
@@ -127,6 +133,8 @@ This table is transcribed from the input.json inside the shipped [Technos6809_Po
 
 <!-- BAZSET_POCKET_INPUT_END -->
 
+<a name="guide-history"></a>
+
 ## Did you know?
 
 - The MAME reference covers **36 ROM-set entries**. Regional, revision, bootleg and prototype variants may be separate entries rather than separate game families.
@@ -137,6 +145,8 @@ This table is transcribed from the input.json inside the shipped [Technos6809_Po
 *Source: the linked MAME machine records in the [set-by-set metadata audit](../docs/MAME_METADATA_AUDIT.tsv).*
 
 
+<a name="guide-tips"></a>
+
 ## Playing tips
 
 - Pocket button reference: A = Button 1; B = Button 2; X = Button 3; R = 2P Start; Start = Start; Select = Coin. The full shipped mapping, including other controllers, is in the table above.
@@ -144,6 +154,8 @@ This table is transcribed from the input.json inside the shipped [Technos6809_Po
 
 *Pocket assignments are taken from the input.json inside the shipped ZIP; original cabinet controls come from the linked MAME records.*
 
+
+<a name="guide-buttons"></a>
 
 ## Pocket controls
 
@@ -156,6 +168,8 @@ This table is transcribed from the input.json inside the shipped [Technos6809_Po
 | R | Player 2 start |
 
 <a name="pocket-setup"></a>
+
+<a name="guide-install"></a>
 
 ## Installation
 
@@ -214,6 +228,8 @@ Split sets also need their parent archive.
 | Xain'd Sleena (Bootleg, Set 1) | xsleenab.zip, xsleena.zip | xsleenab.rom |
 | Xain'd Sleena (Bootleg, Set 2) | xsleenabb.zip, xsleena.zip | xsleenabb.rom |
 | Xain'd Sleena (Japan) | xsleenaj.zip, xsleena.zip | xsleenaj.rom |
+
+<a name="guide-source"></a>
 
 ## Credits
 

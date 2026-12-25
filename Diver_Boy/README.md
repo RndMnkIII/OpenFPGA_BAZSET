@@ -24,6 +24,10 @@
 
 ---
 
+## At a glance
+
+[Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/) · [Compatibility](../docs/COMPATIBILITY.md)
+
 ## 🕹️ Welcome to Diver Boy!
 
 Diver Boy is an underwater platform game from Spain. You leap off the surface, swim between rock ledges and clear each screen of pearls while fish and other sea life close in.
@@ -52,6 +56,8 @@ One original-arcade screenshot for **each checked-in MRA set** in this core. Reg
 <!-- BAZSET_MAME_SCREENSHOTS_END -->
 
 <!-- BAZSET_MAME_METADATA_START -->
+<a name="guide-board"></a>
+
 ## Verified original arcade game and hardware data
 
 The following fields are taken from the matching MAME machine record. They describe the original arcade set, **not Pocket compatibility, Pocket controls, or BAZSET test results**.
@@ -90,6 +96,8 @@ This table is transcribed from the input.json inside the shipped [DiverBoy_Pocke
 
 *Captured from this core's video output in simulation, not photographed on a Pocket. Diver Boy and its artwork belong to their respective owners.*
 
+<a name="guide-history"></a>
+
 ## 💡 Did you know?
 
 - Gamart was a freelance group based near Barcelona, Spain.
@@ -99,6 +107,8 @@ This table is transcribed from the input.json inside the shipped [DiverBoy_Pocke
 *References: [The Cutting Room Floor](https://tcrf.net/Diver_Boy) · [Museum of the Game](https://arcade-museum.com/Videogame/diverboy)*
 
 <a name="play-tips"></a>
+
+<a name="guide-tips"></a>
 
 ## 🏆 Playing tips
 
@@ -111,6 +121,8 @@ Finding it hard? Open the core settings menu, set Difficulty to Easy and Lives t
 The board uses a 68000 main CPU, a Z80 for sound and an OKI MSM6295 sample chip. Everything on screen is drawn with sprites, including the backgrounds.
 
 <a name="play-controls"></a>
+
+<a name="guide-buttons"></a>
 
 ## 🎮 Pocket controls
 
@@ -134,6 +146,8 @@ The archive needs all 11 chips from the MAME `diverboy` set. The builder checks 
 
 <a name="pocket-setup"></a>
 
+<a name="guide-install"></a>
+
 ## 📥 Installation
 
 1. Download the [ROM-free ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Diver_Boy/DiverBoy_Pocket.zip) and extract it to the root of your Pocket SD card.
@@ -152,6 +166,8 @@ The owner confirmed that this exact bitstream works on Analogue Pocket. Timing p
 - Dock and player 2 are not verified.
 - There is no pause or save state.
 - One garbled frame (1/60 second) can appear when the island map changes to a stage. It was seen in simulation.
+
+<a name="guide-source"></a>
 
 ## Credits and references
 
