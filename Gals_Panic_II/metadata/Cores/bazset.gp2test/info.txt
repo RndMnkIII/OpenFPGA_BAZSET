@@ -5,4 +5,4 @@ X: https://x.com/bazset_
 
 Happy Gaming!
 
-EXPERIMENTAL: Completion percentage may be incorrect. Backgrounds may fail to load. Timing closure not achieved.
+KNOWN ISSUES: percentage may be wrong, some backgrounds may fail to load, crashes are possible.

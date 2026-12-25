@@ -88,7 +88,7 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 <!-- catalogue:status:development -->
 | Core | Status | Published version | Original display | Multiplayer notes | Download |
 | --- | --- | --- | --- | --- | --- |
-| [Gals Panic II](../Gals_Panic_II/) | 🟠 In development — P029 experimental preview; known percentage/background issues; timing not closed | P029 (0.29.0-experimental) | Vertical | Not fully qualified | [Experimental ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip) |
+| [Gals Panic II](../Gals_Panic_II/) | Released | 1.0.0 | Vertical | Known issues: percentage can be wrong; some backgrounds fail to load; timing not closed, crashes possible; Dock and player 2 not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip) |
 | [Primal Rage II](../Primal_Rage_II/) | 🟠 In development — experimental preview | P083 (0.83.0-experimental) | Horizontal | Experimental; animation, sound and background faults remain | [Experimental ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Primal_Rage_II/PrimalRageII_Pocket.zip) |
 
 > **Released** means a public installable package, not a promise that every feature or configuration is fully qualified. B.Rap Boys M15 retains the documented timing qualification caveat. Original arcade orientation and multiplayer do not automatically imply equivalent Pocket options.
@@ -163,7 +163,7 @@ All public packages omit game ROMs. Use the included builder where provided and 
 <!-- catalogue:rom:development -->
 | Core | Input archive | Control reference | ROM Builder |
 | --- | --- | --- | --- |
-| [Gals Panic II](../Gals_Panic_II/) | Parent / regional MAME archives | [Guide](../Gals_Panic_II/) | Included; manual copy to Assets/gp2_bazset/common/ |
+| [Gals Panic II](../Gals_Panic_II/) | Parent / regional MAME archives | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/BAZSET_GP2_Pocket_ROM_Builder_P024_Memguard_InstallSafe.exe) · [MRAs](../Gals_Panic_II/mra/README.md) | Assets/gp2_bazset/common/ |
 | [Primal Rage II](../Primal_Rage_II/) | primrag2.zip + coh1000w.zip + primrag2.vhd | [Guide](../Primal_Rage_II/) | Windows GUI in the ZIP |
 
 High-score saving, link play, save states, filters and controller compatibility are **not assumed**. Check the individual game notes for confirmed features.

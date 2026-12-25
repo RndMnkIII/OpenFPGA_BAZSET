@@ -4,6 +4,12 @@
 - Built on v0.1.5.3; catalogue and converters unchanged.
 - [Release and downloads](https://github.com/bazset/OpenFPGA_BAZSET/releases/tag/pocket-manager-public-v0.1.5.4).
 
+## December 25, 2026 - Gals Panic II 1.0.0
+
+- Out of experimental: full release with 4 versions, ROM Builder and MRA recipes.
+- Known issues remain: percentage can be wrong, some backgrounds fail to load, crashes are possible.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip) · [Game guide](../Gals_Panic_II/README.md)
+
 ## December 25, 2026 - Namco System 1 Multicore 1.0.0
 
 - Released Namco System 1 Multicore 1.0.0 (Arcade Multi), 51 sets, owner-tested on Analogue Pocket.

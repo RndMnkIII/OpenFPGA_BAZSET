@@ -9,8 +9,8 @@
       "description": "Gals Panic II",
       "author": "bazset",
       "url": "https://github.com/bazset/OpenFPGA_BAZSET",
-      "version": "0.29.0-experimental",
-      "date_release": "2026-12-08"
+      "version": "1.0.0",
+      "date_release": "2026-12-25"
     },
     "framework": {
       "target_product": "Analogue Pocket",
