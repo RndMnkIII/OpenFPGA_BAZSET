@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Noboranka (bootleg)</name>
+  <setname>nobb</setname>
+  <rom index="0" zip="nob.zip|nobb.zip" type="merged" md5="b97c1ac335ae9ade5edcae5abd8a26e5">
+    <part>53 31 82 01 00 00 2f ff</part>
+    <part crc="415adf76" name="dm03.9h" />
+    <part crc="415adf76" name="dm03.9h" />
+    <part crc="176fd168" name="nobb/nobo-t.bin" />
+    <part crc="d61cf3c9" name="nobb/nobo-r.bin" />
+    <part crc="b0e7697f" name="nobb/nobo-s.bin" />
+    <part crc="2442b86d" name="dm04.5f" />
+    <part crc="e33743a6" name="dm06.5k" />
+    <part crc="7fbba01d" name="dm05.5h" />
+    <part crc="85e7a29f" name="dm07.5l" />
+    <part crc="446fbcdd" name="dm01.12b" />
+    <part crc="f12df039" name="dm02.13b" />
+    <part crc="35f396df" name="dm00.10b" />
+    <part crc="648350b8" name="dc-11.6a" />
+    <part crc="95010ac2" name="nobo_pr.16d" />
+    <part crc="c55aac0c" name="nobo_pr.15d" />
+    <part crc="de394cee" name="dm-12.ic3" />
+    <part repeat="0x100">00</part>
+    <part repeat="162560">00</part>
+  </rom>
+</misterromdescription>

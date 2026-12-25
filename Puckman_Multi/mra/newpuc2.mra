@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Newpuc2 (Set 1)</name>
+  <setname>newpuc2</setname>
+  <rom index="0" md5="none" zip="newpuc2.zip|puckman.zip">
+    <part crc="69496a98" name="6e.cpu" />
+    <part crc="158fc01c" name="6k.cpu" />
+    <part crc="7d177853" name="6f.cpu" />
+    <part crc="70810ccf" name="6m.cpu" />
+    <part crc="81719de8" name="6h.cpu" />
+    <part crc="3f250c58" name="6n.cpu" />
+    <part crc="e6675736" name="6j.cpu" />
+    <part crc="1f81e765" name="6p.cpu" />
+    <part repeat="0xC000">00</part>
+    <part crc="2066a0b7" name="5e.cpu" />
+    <part crc="777c70d3" name="5h.cpu" />
+    <part crc="ca8c184c" name="5f.cpu" />
+    <part crc="7dc75a81" name="5j.cpu" />
+    <part repeat="0xE000">00</part>
+    <part crc="2fc650bd" name="82s123.7f" />
+    <part crc="3eb3a8e4" name="82s126.4a" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="82s126.1m" />
+    <part repeat="14080">00</part>
+    <part>00 91 00 00 ff ff c9 00 ff ff 00 01 02 80 80 80 01 03 04 02 25 11 12 16 09 0b 0c 0a 00 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff c9 ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

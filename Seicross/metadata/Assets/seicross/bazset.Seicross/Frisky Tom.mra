@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Frisky Tom</name>
+  <setname>friskyt</setname>
+  <rom index="0" zip="friskyt.zip" md5="cce428631ee131810203a0194852d02e" type="merged">
+    <part>03 00 00 00</part>
+    <part name="ftom.01" crc="bce5d486" />
+    <part name="ftom.02" crc="63157d6e" />
+    <part name="ftom.03" crc="c8d9ef2c" />
+    <part name="ftom.04" crc="23a01aac" />
+    <part name="ftom.05" crc="bfaf702a" />
+    <part name="ftom.06" crc="bce70b9c" />
+    <part name="ftom.07" crc="b2ef303a" />
+    <part name="ft8_8.rom" crc="10461a24" />
+    <part name="ftom.11" crc="1ec6ff65" />
+    <part name="ftom.12" crc="3b8f40b5" />
+    <part name="ftom.09" crc="60642f25" />
+    <part name="ftom.10" crc="07b9dcfc" />
+    <part name="ft.9c" crc="0032167e" />
+    <part name="ft.9b" crc="6b364e69" />
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 01 00 01 00 01 00 01 00 03 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

@@ -1,0 +1,19 @@
+{
+  "game": "Zero Team USA",
+  "publisher": "Seibu Kaihatsu (Fabtek license), 1993",
+  "core_version": "P011B",
+  "mame_version": "0.289",
+  "asset_directory": "Assets/zeroteamusa/common",
+  "variants": [
+    {
+      "title": "Zero Team USA (US)",
+      "output": "zeroteamusa.rom",
+      "archives": [
+        "zeroteam.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"zeroteam.zip\" md5=\"None\">\n    <interleave output=\"32\">\n      <part name=\"seibu__1.u024.5k\" crc=\"25aa5ba4\" map=\"0001\" />\n      <part name=\"seibu__2.u025.6l\" crc=\"54f3d359\" map=\"0010\" />\n      <part name=\"seibu__3.u023.6k\" crc=\"ec79a12b\" map=\"0100\" />\n      <part name=\"seibu__4.u026.5l\" crc=\"a017b8d0\" map=\"1000\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"seibu__7.u072.5s\" crc=\"9f6aa0f0\" map=\"01\" />\n      <part name=\"seibu__8.u077.5r\" crc=\"68f7dddc\" map=\"10\" />\n    </interleave>\n    <part name=\"musha_back-1.u075.4s\" crc=\"8b7f9219\" />\n    <part name=\"musha_back-2.u0714.2s\" crc=\"ce61c952\" />\n    <part repeat=\"0x280000\">00</part>\n    <part name=\"seibu__6.u105.4a\" crc=\"48be32b1\" />\n    <part name=\"seibu__5.u1110.5b\" crc=\"7ec1fbc3\" />\n    <part repeat=\"0x90000\">00</part>\n    <interleave output=\"32\">\n      <part name=\"musha_obj-1.u0811.6f\" crc=\"45be8029\" map=\"0021\" />\n      <part name=\"musha_obj-2.u082.5f\" crc=\"cb61c19d\" map=\"2100\" />\n    </interleave>\n    <part repeat=\"0x400000\">FF</part>\n  </rom>\n  ",
+      "size": 14680064,
+      "sha256": "97e23be4e1effc74ceb66d9ae9d4dbd4f6c3300cb28eb78f5850cd506ab917ee"
+    }
+  ]
+}

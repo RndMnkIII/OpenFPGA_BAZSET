@@ -1,0 +1,99 @@
+{
+  "game": "Kyugo Arcade Collection",
+  "publisher": "Kyugo / Orca, 1984-1987",
+  "core_version": "P001 private test",
+  "mame_version": "0.268 MRA; verified on local 0.289",
+  "asset_directory": "Assets/kyugo/common",
+  "variants": [
+    {
+      "title": "Airwolf",
+      "output": "airwolf.rom",
+      "archives": [
+        "airwolf.zip"
+      ],
+      "recipe": "<rom index=\"0\" md5=\"none\" zip=\"airwolf.zip\">\n\t\t<part crc=\"8c993cce\" name=\"b.2s\" />\n\t\t<part crc=\"a3c7af5c\" name=\"a.7s\" />\n\t\t<part crc=\"4df44ce9\" name=\"f.4a\" />\n\t\t<part crc=\"cf0de5e9\" name=\"10h_13.bin\" />\n\t\t<part repeat=\"8192\"> 00 </part>\n\t\t<part crc=\"25e57e1f\" name=\"09h_14.bin\" />\n\t\t<part repeat=\"8192\"> 00 </part>\n\t\t<part crc=\"4050c048\" name=\"11h_12.bin\" />\n\t\t<part repeat=\"8192\"> 00 </part>\n\t\t<part crc=\"e8fbc7d2\" name=\"e.6a\" offset=\"0x0000\" length=\"0x2000\" />\n\t\t<part crc=\"e8fbc7d2\" name=\"e.6a\" offset=\"0x4000\" length=\"0x2000\" />\n\t\t<part crc=\"e8fbc7d2\" name=\"e.6a\" offset=\"0x2000\" length=\"0x2000\" />\n\t\t<part crc=\"e8fbc7d2\" name=\"e.6a\" offset=\"0x6000\" length=\"0x2000\" />\n\t\t<part crc=\"c5d4156b\" name=\"d.8a\" offset=\"0x0000\" length=\"0x2000\" />\n\t\t<part crc=\"c5d4156b\" name=\"d.8a\" offset=\"0x4000\" length=\"0x2000\" />\n\t\t<part crc=\"c5d4156b\" name=\"d.8a\" offset=\"0x2000\" length=\"0x2000\" />\n\t\t<part crc=\"c5d4156b\" name=\"d.8a\" offset=\"0x6000\" length=\"0x2000\" />\n\t\t<part crc=\"de91dfb1\" name=\"c.10a\" offset=\"0x0000\" length=\"0x2000\" />\n\t\t<part crc=\"de91dfb1\" name=\"c.10a\" offset=\"0x4000\" length=\"0x2000\" />\n\t\t<part crc=\"de91dfb1\" name=\"c.10a\" offset=\"0x2000\" length=\"0x2000\" />\n\t\t<part crc=\"de91dfb1\" name=\"c.10a\" offset=\"0x6000\" length=\"0x2000\" />\n\t\t<part crc=\"6a94b2a3\" name=\"01j.bin\" />\n\t\t<part crc=\"ec0923d3\" name=\"01h.bin\" />\n\t\t<part crc=\"ade97052\" name=\"01f.bin\" />\n\t\t<part crc=\"190a55ad\" name=\"74s288-2.bin\" />\n\t\t<part crc=\"83a39201\" name=\"m1.2c\" />\n\t</rom>\n\n",
+      "size": 217928,
+      "sha256": "fc6fe9a6771d47398cbd782d9635c9df39bcc604ce286b48ffd944171c5da101",
+      "header": "13bbff00",
+      "payload_md5": "8ce55c7dad0281b8a1a6eb075ec4b13f",
+      "native_size": 217920,
+      "rotation": "horizontal",
+      "config": 19
+    },
+    {
+      "title": "Flashgal",
+      "output": "flashgal.rom",
+      "archives": [
+        "flashgal.zip"
+      ],
+      "recipe": "<rom index=\"0\" md5=\"none\" zip=\"flashgal.zip\">\n\t\t<part crc=\"cf5ad733\" name=\"epr-7167.4f\" />\n\t\t<part crc=\"00c4851f\" name=\"epr-7168.4h\" />\n\t\t<part crc=\"1ef0b8f7\" name=\"epr-7169.4j\" />\n\t\t<part crc=\"885d53de\" name=\"epr-7170.4k\" />\n\t\t<part crc=\"eee2134d\" name=\"epr-7163.2f\" />\n\t\t<part crc=\"e5e0cd22\" name=\"epr-7164.2h\" />\n\t\t<part crc=\"4cd3fe5e\" name=\"epr-7165.2j\" />\n\t\t<part crc=\"552ca339\" name=\"epr-7166.2k\" />\n\t\t<part crc=\"dca9052f\" name=\"epr-7177.4a\" />\n\t\t<part crc=\"2f5b62c0\" name=\"epr-7178.9h\" />\n\t\t<part repeat=\"8192\"> 00 </part>\n\t\t<part crc=\"8fbb49b5\" name=\"epr-7179.10h\" />\n\t\t<part repeat=\"8192\"> 00 </part>\n\t\t<part crc=\"26a8e5c3\" name=\"epr-7180.11h\" />\n\t\t<part repeat=\"8192\"> 00 </part>\n\t\t<part crc=\"62caf2a1\" name=\"epr-7171.6a\" />\n\t\t<part crc=\"10f78a10\" name=\"epr-7172.7a\" />\n\t\t<part crc=\"36ea1d59\" name=\"epr-7173.8a\" />\n\t\t<part crc=\"f527d837\" name=\"epr-7174.9a\" />\n\t\t<part crc=\"ba76e4c1\" name=\"epr-7175.10a\" />\n\t\t<part crc=\"f095d619\" name=\"epr-7176.11a\" />\n\t\t<part crc=\"02c4043f\" name=\"7161.1j\" />\n\t\t<part crc=\"225938d1\" name=\"7160.1h\" />\n\t\t<part crc=\"1e0a1cd3\" name=\"7159.1f\" />\n\t\t<part crc=\"cce2e29f\" name=\"7162.5j\" />\n\t\t<part crc=\"83a39201\" name=\"bpr.2c\" />\n\t</rom>\n\n\t\n\t",
+      "size": 217928,
+      "sha256": "479318639993dc6bb7e3f3ed5b4518388e702937182ce8b468fa9272fd77c7ab",
+      "header": "11afff00",
+      "payload_md5": "6a4ddc2fbcd05b30b3b6b8db3c9ccdc3",
+      "native_size": 217920,
+      "rotation": "horizontal",
+      "config": 17
+    },
+    {
+      "title": "Gyrodine",
+      "output": "gyrodine.rom",
+      "archives": [
+        "gyrodine.zip"
+      ],
+      "recipe": "<rom index=\"0\" md5=\"none\" zip=\"gyrodine.zip\">\n\t\t<part crc=\"85ddea38\" name=\"rom2\" />\n\t\t<part crc=\"4e9323bd\" name=\"a21.03\" />\n\t\t<part crc=\"57e659d4\" name=\"a21.04\" />\n\t\t<part crc=\"1e7293f3\" name=\"a21.05\" />\n\t\t<part crc=\"b2ce0aa2\" name=\"a21.01\" />\n\t\t<part repeat=\"24576\"> 00 </part>\n\t\t<part crc=\"adba18d0\" name=\"a21.15\" />\n\t\t<part crc=\"a57df1c9\" name=\"a21.08\" />\n\t\t<part repeat=\"8192\"> 00 </part>\n\t\t<part crc=\"63623ba3\" name=\"a21.07\" />\n\t\t<part repeat=\"8192\"> 00 </part>\n\t\t<part crc=\"4cc969a9\" name=\"a21.06\" />\n\t\t<part repeat=\"8192\"> 00 </part>\n\t\t<part crc=\"9c5c4d5b\" name=\"a21.14\" />\n\t\t<part repeat=\"8192\"> 00 </part>\n\t\t<part crc=\"d36b5aad\" name=\"a21.13\" />\n\t\t<part repeat=\"8192\"> 00 </part>\n\t\t<part crc=\"f387aea2\" name=\"a21.12\" />\n\t\t<part repeat=\"8192\"> 00 </part>\n\t\t<part crc=\"87967d7d\" name=\"a21.11\" />\n\t\t<part repeat=\"8192\"> 00 </part>\n\t\t<part crc=\"59640ab4\" name=\"a21.10\" />\n\t\t<part repeat=\"8192\"> 00 </part>\n\t\t<part crc=\"22ad88d8\" name=\"a21.09\" />\n\t\t<part repeat=\"8192\"> 00 </part>\n\t\t<part crc=\"cc25fb56\" name=\"a21.16\" />\n\t\t<part crc=\"ca054448\" name=\"a21.17\" />\n\t\t<part crc=\"23c0c449\" name=\"a21.18\" />\n\t\t<part crc=\"efc4985e\" name=\"a21.20\" />\n\t\t<part crc=\"83a39201\" name=\"m1.2c\" />\n\t</rom>\n\n\t\n\t",
+      "size": 217928,
+      "sha256": "b34bf85980e2a6fbde3df93880ac00ff91c7d080ffb3f07e4a5a5dd079cc3538",
+      "header": "00bfff00",
+      "payload_md5": "a2764388ee51c05c779e9a2f8cd88ead",
+      "native_size": 217920,
+      "rotation": "vertical (ccw)",
+      "config": 0
+    },
+    {
+      "title": "Legend",
+      "output": "legend.rom",
+      "archives": [
+        "legend.zip"
+      ],
+      "recipe": "<rom index=\"0\" md5=\"none\" zip=\"legend.zip\">\n\t\t<part crc=\"0cc1c4f4\" name=\"a_r2.rom\" />\n\t\t<part crc=\"4b270c6b\" name=\"a_r3.rom\" />\n\t\t<part crc=\"abfe5eb4\" name=\"a_r7.rom\" />\n\t\t<part crc=\"7e7b9ba9\" name=\"a_r8.rom\" />\n\t\t<part crc=\"66737f1e\" name=\"a_r9.rom\" />\n\t\t<part crc=\"13915a53\" name=\"a_n7.rom\" />\n\t\t<part crc=\"c7dd3cf7\" name=\"b_a4.rom\" />\n\t\t<part crc=\"1fe8644a\" name=\"b_h9.rom\" />\n\t\t<part repeat=\"8192\"> 00 </part>\n\t\t<part crc=\"5f7dc82e\" name=\"b_h10.rom\" />\n\t\t<part repeat=\"8192\"> 00 </part>\n\t\t<part crc=\"46741643\" name=\"b_h11.rom\" />\n\t\t<part repeat=\"8192\"> 00 </part>\n\t\t<part crc=\"1689f21c\" name=\"b_a6.rom\" />\n\t\t<part crc=\"f527c909\" name=\"b_a7.rom\" />\n\t\t<part crc=\"8d618629\" name=\"b_a8.rom\" />\n\t\t<part crc=\"7d7e2d55\" name=\"b_a9.rom\" />\n\t\t<part crc=\"f12232fe\" name=\"b_a10.rom\" />\n\t\t<part crc=\"8c09243d\" name=\"b_a11.rom\" />\n\t\t<part crc=\"40590ac0\" name=\"82s129.1j\" />\n\t\t<part crc=\"e542b363\" name=\"82s129.1h\" />\n\t\t<part crc=\"75536fc8\" name=\"82s129.1f\" />\n\t\t<part crc=\"c98f0651\" name=\"82s123.5j\" />\n\t\t<part crc=\"83a39201\" name=\"m1.2c\" />\n\t</rom>\n\n",
+      "size": 217928,
+      "sha256": "51fd24606287c514009898b0cc88210589fa447b336ebe030bebc45ac6f85c58",
+      "header": "14bfff00",
+      "payload_md5": "15ea49783b69109cc18964bd315e2bc9",
+      "native_size": 217920,
+      "rotation": "horizontal",
+      "config": 20
+    },
+    {
+      "title": "Repulse",
+      "output": "repulse.rom",
+      "archives": [
+        "repulse.zip"
+      ],
+      "recipe": "<rom index=\"0\" md5=\"none\" zip=\"repulse.zip\">\n\t\t<part crc=\"fb2b7c9d\" name=\"repulse.b5\" />\n\t\t<part crc=\"99129918\" name=\"repulse.b6\" />\n\t\t<part crc=\"57a8e900\" name=\"7.j4\" />\n\t\t<part repeat=\"8192\"> 00 </part>\n\t\t<part crc=\"c485c621\" name=\"1.f2\" />\n\t\t<part crc=\"b3c6a886\" name=\"2.h2\" />\n\t\t<part crc=\"197e314c\" name=\"3.j2\" />\n\t\t<part crc=\"86b267f3\" name=\"repulse.b4\" />\n\t\t<part crc=\"8e1de90a\" name=\"repulse.a11\" />\n\t\t<part crc=\"c9213469\" name=\"15.9h\" />\n\t\t<part repeat=\"8192\"> 00 </part>\n\t\t<part crc=\"7de5d39e\" name=\"16.10h\" />\n\t\t<part repeat=\"8192\"> 00 </part>\n\t\t<part crc=\"0ba5f72c\" name=\"17.11h\" />\n\t\t<part repeat=\"8192\"> 00 </part>\n\t\t<part crc=\"0e9f757e\" name=\"8.6a\" />\n\t\t<part crc=\"f7d2e650\" name=\"9.7a\" />\n\t\t<part crc=\"e717baf4\" name=\"10.8a\" />\n\t\t<part crc=\"04b2250b\" name=\"11.9a\" />\n\t\t<part crc=\"d110e140\" name=\"12.10a\" />\n\t\t<part crc=\"8fdc713c\" name=\"13.11a\" />\n\t\t<part crc=\"3ea35431\" name=\"b.1j\" />\n\t\t<part crc=\"acd7a69e\" name=\"g.1h\" />\n\t\t<part crc=\"b7f48b41\" name=\"r.1f\" />\n\t\t<part repeat=\"32\"> 00 </part>\n\t\t<part crc=\"83a39201\" name=\"m1.2c\" />\n\t</rom>\n\n\t\n\t",
+      "size": 217928,
+      "sha256": "8d567dca739b912ca337a4283e64186d53f2739511a603c595e00a4da6ab9140",
+      "header": "09bfbf00",
+      "payload_md5": "8035c0ff3224d4d0e7a8cf0a314009ed",
+      "native_size": 217920,
+      "rotation": "vertical (cw)",
+      "config": 9
+    },
+    {
+      "title": "S.R.D. Mission",
+      "output": "srdmissn.rom",
+      "archives": [
+        "srdmissn.zip"
+      ],
+      "recipe": "<rom index=\"0\" md5=\"none\" zip=\"srdmissn.zip\">\n\t\t<part crc=\"a682b48c\" name=\"5.t2\" />\n\t\t<part crc=\"1719c58c\" name=\"7.t3\" />\n\t\t<part crc=\"dc48595e\" name=\"1.t7\" />\n\t\t<part crc=\"216be1e8\" name=\"3.t8\" />\n\t\t<part crc=\"4961f7fd\" name=\"15.4a\" />\n\t\t<part crc=\"740eccd4\" name=\"18.10h\" />\n\t\t<part repeat=\"8192\"> 00 </part>\n\t\t<part crc=\"41211458\" name=\"17.9h\" />\n\t\t<part repeat=\"8192\"> 00 </part>\n\t\t<part crc=\"c1f4a5db\" name=\"16.11h\" />\n\t\t<part repeat=\"8192\"> 00 </part>\n\t\t<part crc=\"3d4c0447\" name=\"14.6a\" />\n\t\t<part crc=\"22414a67\" name=\"13.7a\" />\n\t\t<part crc=\"61e34283\" name=\"12.8a\" />\n\t\t<part crc=\"bbbaffef\" name=\"11.9a\" />\n\t\t<part crc=\"de564f97\" name=\"10.10a\" />\n\t\t<part crc=\"890dc815\" name=\"9.11a\" />\n\t\t<part crc=\"110a436e\" name=\"mr.1j\" />\n\t\t<part crc=\"0fbfd9f0\" name=\"mg.1h\" />\n\t\t<part crc=\"a342890c\" name=\"mb.1f\" />\n\t\t<part crc=\"190a55ad\" name=\"m2.5j\" />\n\t\t<part crc=\"83a39201\" name=\"m1.2c\" />\n\t</rom>\n\n\t\n\t",
+      "size": 217928,
+      "sha256": "c679980a9ff1692335e6ccd1b714d4ef8d3cb0891aefa8b205ef8bd52e88327f",
+      "header": "0bbfff00",
+      "payload_md5": "4de7ec10ef83fca5ac3401255da55af1",
+      "native_size": 217920,
+      "rotation": "vertical (cw)",
+      "config": 11
+    }
+  ]
+}

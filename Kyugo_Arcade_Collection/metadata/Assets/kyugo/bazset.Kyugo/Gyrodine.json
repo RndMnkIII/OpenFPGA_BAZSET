@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 16,
+        "filename": "gyrodine.rom",
+        "md5": "dc8f8110c942569ae0ffbdd72fc45888"
+      }
+    ],
+    "memory_writes": [],
+    "variant_select": {
+      "id": 0,
+      "select": false
+    }
+  }
+}

@@ -1,0 +1,21 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Tetris (Set 1, Japan, System 16B) (Bootleg Of FD1094 317-0091 Set)</name>
+  <setname>tetris1d</setname>
+  <rom index="0" zip="tetris1d.zip|tetris.zip"><part>02 00 00 00 ff ff ff ff ff fd ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 00 00 07 05 06 00 02 00 04 03 00 00 00 00 00 00 00 00 0f 0d 0e 00 0a 00 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 01 1f 00 00 00 00 00 ff fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="39469b3d" name="bootleg_epr-12164.a4" />
+        <part repeat="0x78000">00</part>
+        <part crc="451ea7a1" name="bootleg_epr-12163.a1" />
+        <part repeat="0x98000">00</part>
+        <part crc="bd9ba01b" name="epr-12168.a7" />
+        <part repeat="0xD8000">00</part>
+        <part crc="62640221" name="epr-12165.b9" />
+        <part repeat="0x30000">00</part>
+        <part crc="9abd183b" name="epr-12166.b10" />
+        <part repeat="0x30000">00</part>
+        <part crc="2495fd4e" name="epr-12167.b11" />
+        <part repeat="0x70000">00</part>
+        <part crc="87354e42" name="epr-12170.b5" />
+        <part repeat="0xF8000">00</part>
+        <part crc="dacc6165" name="epr-12169.b1" />
+    </rom>
+</misterromdescription>

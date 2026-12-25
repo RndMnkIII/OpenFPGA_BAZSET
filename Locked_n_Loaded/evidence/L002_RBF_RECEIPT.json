@@ -1,0 +1,29 @@
+{
+  "assembly": {
+    "path": "reports/L002_ASSEMBLY_RECEIPT.json",
+    "sha256": "c5edceb0d80c1430d8342b4a0ceaaef0982bea2b2d6e99d8cb7faf12ff402639"
+  },
+  "candidate": "L002",
+  "fit": {
+    "path": "reports/L002_FIT_RECEIPT.json",
+    "sha256": "b325cf4444fada9e86e315c9fc6fdee1f8c886de09ff265220f3a0db3467a314"
+  },
+  "pocket": {
+    "bytes": 2138216,
+    "path": "checkpoints/assembly/cpf/output_dragongunpocket_p007_q025_bankb48/DragonGunPocket_P007_Q025_bankb48.rbf_r",
+    "sha256": "1c2dc70b34959396c1a28ea428912c165678386fce44f0413884acc270904859"
+  },
+  "raw": {
+    "bytes": 2138216,
+    "path": "checkpoints/assembly/cpf/output_dragongunpocket_p007_q025_bankb48/DragonGunPocket_P007_Q025_bankb48.rbf",
+    "sha256": "7005e6478c0b3826af769de2ec358286e5d62a17b8d9b99eef59cd027c3a2c2c"
+  },
+  "source_manifest": {
+    "path": "reports/L002_SOURCE_MANIFEST.json",
+    "sha256": "960f752ddc618fa6e20161cfb468efaafd3c584bd6915b718fb3de3155732fa8"
+  },
+  "timing": {
+    "path": "reports/L002_TIMING_RECEIPT.json",
+    "sha256": "8b12c9d6ee79d1f9df983b07d8a9af5c0bef71a250b3003ed7439cb0bc986781"
+  }
+}

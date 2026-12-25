@@ -1,0 +1,24 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET IremM72 1.0.0 -->
+  <name>Ken-Go (World)</name>
+  <setname>kengo</setname>
+  <rom index="0" zip="kengo.zip|ltswords.zip"><part>05 00 2e 02 ff ff ff ff bf ff 80 80 80 80 00 01 04 03 02 01 08 07 06 05 0c 0b 0a 09 10 0f 0e 0d 13 14 11 12 16 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 bf ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="233ca1cf" name="ken_d-sp-.ic17" />
+        <part crc="04dc0f81" name="ken_d-l0-c.ic61" offset="0x0" length="0x20000" />
+        <part repeat="0x40000">00</part>
+        <part crc="04dc0f81" name="ken_d-l0-c.ic61" offset="0x0" length="0x20000" />
+        <part crc="f4ddeea5" name="ken_d-h0-c.ic55" offset="0x0" length="0x20000" />
+        <part repeat="0x40000">00</part>
+        <part crc="f4ddeea5" name="ken_d-h0-c.ic55" offset="0x0" length="0x20000" />
+        <part crc="e00b95a6" name="ken_m31.ic31" />
+        <part crc="d7722f87" name="ken_m21.ic21" />
+        <part crc="30a844c4" name="ken_m32.ic32" />
+        <part crc="a00dac85" name="ken_m22.ic22" />
+        <part repeat="0x100000">00</part>
+        <part crc="6651e9b7" name="ken_m14.ic14" />
+        <part repeat="0x20000">00</part>
+        <part crc="1646cf4f" name="ken_m51.ic51" />
+        <part crc="a9f88d90" name="ken_m57.ic57" />
+        <part crc="e9d17645" name="ken_m66.ic66" />
+        <part crc="df46709b" name="ken_m64.ic64" />
+    </rom>
+</misterromdescription>

@@ -1,0 +1,33 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Sonic Boom (Bootleg Of FD1094 317-0053 Set)</name>
+  <setname>sonicbomd</setname>
+  <rom index="0" zip="sonicbomd.zip|sonicbom.zip"><part>02 10 00 00 ff ff ff ff ff 7f ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 00 00 07 05 06 00 02 01 04 03 00 00 00 00 00 00 00 00 0f 0d 0e 00 0a 09 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 10 03 04 00 00 08 1f 00 00 00 00 00 ff 7f ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="089158ef" name="bootleg_epr-11342.a4" />
+        <part crc="edfeb7d4" name="epr-11343.a5" />
+        <part repeat="0x60000">00</part>
+        <part crc="253cbd27" name="bootleg_epr-11340.a1" />
+        <part crc="0338f771" name="epr-11341.a2" />
+        <part repeat="0x80000">00</part>
+        <part crc="b41f0ced" name="epr-11347.a7" />
+        <part repeat="0xD8000">00</part>
+        <part crc="59a9f940" name="opr-11344.b9" />
+        <part repeat="0x30000">00</part>
+        <part crc="b44c068b" name="opr-11345.b10" />
+        <part repeat="0x30000">00</part>
+        <part crc="e5ada66c" name="opr-11346.b11" />
+        <part repeat="0x70000">00</part>
+        <part crc="793fa3ac" name="opr-11354.b5" />
+        <part crc="fe0fa332" name="opr-11355.b6" />
+        <part crc="aea3c39d" name="opr-11356.b7" />
+        <part crc="a7c5ea41" name="opr-11357.b8" />
+        <part repeat="0xC0000">00</part>
+        <part crc="525ba1df" name="opr-11350.b1" />
+        <part crc="63b1f1ca" name="opr-11351.b2" />
+        <part crc="047fa4b0" name="opr-11352.b3" />
+        <part crc="4e0791f8" name="opr-11353.b4" />
+        <part repeat="0xC0000">00</part>
+        <part crc="89924588" name="epr-11348.a8" />
+        <part repeat="0x8000">00</part>
+        <part crc="8e4b6204" name="epr-11349.a9" />
+    </rom>
+</misterromdescription>

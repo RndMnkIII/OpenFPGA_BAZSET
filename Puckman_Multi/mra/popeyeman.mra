@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Popeye-Man</name>
+  <setname>popeyeman</setname>
+  <rom index="0" md5="none" zip="popeyeman.zip|puckman.zip">
+    <part crc="9d027c4a" name="pop1.6e" />
+    <part crc="194c7189" name="pop5.6k" />
+    <part crc="5ba228bb" name="pop2.6f" />
+    <part crc="baf5461e" name="pop6.6m" />
+    <part crc="08419c4a" name="pop3.6h" />
+    <part crc="ab74b51f" name="pop7.6n" />
+    <part crc="5039b082" name="pop4.6j" />
+    <part crc="931770d7" name="pop8.6p" />
+    <part repeat="0xC000">00</part>
+    <part crc="b569c4c1" name="pop9.5e" />
+    <part crc="3591b89d" name="pop11.5h" />
+    <part crc="014fb5a4" name="pop10.5f" />
+    <part crc="21b91c64" name="pop12.5j" />
+    <part repeat="0xE000">00</part>
+    <part crc="2fc650bd" name="82s123.7f" />
+    <part crc="3eb3a8e4" name="82s126.4a" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="82s126.1m" />
+    <part repeat="14080">00</part>
+    <part>00 91 00 00 ff ff c9 00 ff ff 00 01 02 80 80 80 01 03 04 02 25 11 12 16 09 0b 0c 0a 00 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff c9 ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

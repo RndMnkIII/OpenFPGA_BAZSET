@@ -619,3 +619,13 @@ footer .footer-social-arrow{font-size:12px;justify-self:end;text-align:center;op
  .dossier .detail-actions .button { flex-basis:100%; }
  .dossier .release-facts { grid-template-columns:minmax(0,1fr); }
 }
+
+/* BAZSET per-core bug report actions */
+.game-card .card-actions > .report-bug { order:1;grid-column:1/-1;min-height:36px;color:#e6d9fa; }
+.game-card .card-actions > .report-bug:hover,
+.dossier .detail-actions .report-bug:hover { border-color:var(--cyan);color:var(--paper); }
+
+/* EXPRO-02 text marquee: BAZSET title treatment; no game-ROM artwork embedded. */
+.marquee.expro02{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.45rem;background:linear-gradient(135deg,#070b12 0%,#13243a 52%,#080b12 100%);border-bottom:1px solid rgba(255,255,255,.12);color:#f1f5fb;text-align:center}
+.marquee.expro02 .expro02-mark{font-weight:900;font-size:clamp(2rem,5vw,3.7rem);letter-spacing:.14em;line-height:1;text-shadow:0 2px 0 #52627a,0 7px 18px rgba(0,0,0,.7)}
+.marquee.expro02 .expro02-sub{font-size:clamp(.55rem,1.2vw,.82rem);letter-spacing:.38em;font-weight:700;color:#c4d4e8}

@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription><name>Gals Panic (Japan, EXPRO-02 PCB)</name><setname>galsnewj</setname><mameversion>0289</mameversion><rom index="1"><part>80</part></rom><rom index="0" zip="galsnewj.zip|galsnew.zip|galpanic.zip">
+    
+    <interleave input="8" output="16">
+      <part name="pm110j.u87" crc="220b6df5" map="0001" />
+      <part name="pm109j.u88" crc="17721444" map="0010" />
+    </interleave>
+    <part repeat="0xc0000"> FF </part>
+    <interleave input="8" output="16">
+      <part name="pm005e.u85" crc="d7ec650c" map="0001" />
+      <part name="pm004e.u86" crc="d3af52bc" map="0010" />
+    </interleave>
+    <interleave input="8" output="16">
+      <part name="pm001e.u73" crc="90433eb1" map="0001" />
+      <part name="pm000e.u74" crc="5d220f3f" map="0010" />
+    </interleave>
+    <interleave input="8" output="16">
+      <part name="pm003e.u75" crc="6bb060fd" map="0001" />
+      <part name="pm002e.u76" crc="713ee898" map="0010" />
+    </interleave>
+    <part repeat="0x100000"> FF </part>
+    
+      <part name="pm006e.u83" crc="a7555d9a" />
+      <part name="pm206e.u82" crc="cc978baa" />
+      <part name="pm018e.u94" crc="f542d708" />
+    <part repeat="0x80000"> FF </part>
+    
+      <part name="pm008j.u46" crc="f394670e" />
+      <part name="pm007j.u47" crc="06780287" />
+    <part repeat="0x100000"> FF </part>
+    
+      <part name="pm013e.u89" crc="10f27b05" />
+      <part name="pm014e.u90" crc="2f367106" />
+      <part name="pm015e.u91" crc="a563f8ef" />
+      <part name="pm016e.u92" crc="c0b9494c" />
+  </rom></misterromdescription>

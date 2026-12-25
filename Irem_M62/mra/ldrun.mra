@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Lode Runner</name>
+  <setname>ldrun</setname>
+  <manufacturer>Irem, 1984-1986</manufacturer>
+  <mameversion>0289</mameversion>
+  <rom md5="7e2ae6bb45bb342b6b2137d881530b0e" index="0" zip="ldrun.zip">
+    <part>00fffd62</part>
+    <part crc="5d7e2a4d" name="lr-a-4e" />
+    <part crc="96f20473" name="lr-a-4d" />
+    <part crc="b041c4a9" name="lr-a-4b" />
+    <part crc="645e42aa" name="lr-a-4a" />
+    <part crc="5d7e2a4d" name="lr-a-4e" />
+    <part crc="96f20473" name="lr-a-4d" />
+    <part crc="b041c4a9" name="lr-a-4b" />
+    <part crc="645e42aa" name="lr-a-4a" />
+    <part crc="5d7e2a4d" name="lr-a-4e" />
+    <part crc="96f20473" name="lr-a-4d" />
+    <part crc="b041c4a9" name="lr-a-4b" />
+    <part crc="645e42aa" name="lr-a-4a" />
+    <part crc="5d7e2a4d" name="lr-a-4e" />
+    <part crc="96f20473" name="lr-a-4d" />
+    <part crc="b041c4a9" name="lr-a-4b" />
+    <part crc="645e42aa" name="lr-a-4a" />
+    <part crc="7a96accd" name="lr-a-3f" />
+    <part crc="3f7f3939" name="lr-a-3h" />
+    <part crc="7a96accd" name="lr-a-3f" />
+    <part crc="3f7f3939" name="lr-a-3h" />
+    <part crc="7a96accd" name="lr-a-3f" />
+    <part crc="3f7f3939" name="lr-a-3h" />
+    <part crc="7a96accd" name="lr-a-3f" />
+    <part crc="3f7f3939" name="lr-a-3h" />
+    <interleave output="32">
+      <part crc="24f9b58d" name="lr-e-2d" map="0001" />
+      <part crc="43175e08" name="lr-e-2j" map="0010" />
+      <part crc="e0317124" name="lr-e-2f" map="0100" />
+      <part crc="e0317124" name="lr-e-2f" map="1000" />
+    </interleave>
+    <interleave output="32">
+      <part crc="24f9b58d" name="lr-e-2d" map="0001" />
+      <part crc="43175e08" name="lr-e-2j" map="0010" />
+      <part crc="e0317124" name="lr-e-2f" map="0100" />
+      <part crc="e0317124" name="lr-e-2f" map="1000" />
+    </interleave>
+    <interleave output="32">
+      <part crc="24f9b58d" name="lr-e-2d" map="0001" />
+      <part crc="43175e08" name="lr-e-2j" map="0010" />
+      <part crc="e0317124" name="lr-e-2f" map="0100" />
+      <part crc="e0317124" name="lr-e-2f" map="1000" />
+    </interleave>
+    <interleave output="32">
+      <part crc="24f9b58d" name="lr-e-2d" map="0001" />
+      <part crc="43175e08" name="lr-e-2j" map="0010" />
+      <part crc="e0317124" name="lr-e-2f" map="0100" />
+      <part crc="e0317124" name="lr-e-2f" map="1000" />
+    </interleave>
+    <interleave output="32">
+      <part crc="8141403e" name="lr-b-4k" map="0001" />
+      <part crc="55154154" name="lr-b-3n" map="0010" />
+      <part crc="924e34d0" name="lr-b-4c" map="0100" />
+      <part crc="924e34d0" name="lr-b-4c" map="1000" />
+    </interleave>
+    <interleave output="32">
+      <part crc="8141403e" name="lr-b-4k" map="0001" />
+      <part crc="55154154" name="lr-b-3n" map="0010" />
+      <part crc="924e34d0" name="lr-b-4c" map="0100" />
+      <part crc="924e34d0" name="lr-b-4c" map="1000" />
+    </interleave>
+    <interleave output="32">
+      <part crc="8141403e" name="lr-b-4k" map="0001" />
+      <part crc="55154154" name="lr-b-3n" map="0010" />
+      <part crc="924e34d0" name="lr-b-4c" map="0100" />
+      <part crc="924e34d0" name="lr-b-4c" map="1000" />
+    </interleave>
+    <interleave output="32">
+      <part crc="8141403e" name="lr-b-4k" map="0001" />
+      <part crc="55154154" name="lr-b-3n" map="0010" />
+      <part crc="924e34d0" name="lr-b-4c" map="0100" />
+      <part crc="924e34d0" name="lr-b-4c" map="1000" />
+    </interleave>
+    <interleave output="32">
+      <part crc="8141403e" name="lr-b-4k" map="0001" />
+      <part crc="55154154" name="lr-b-3n" map="0010" />
+      <part crc="924e34d0" name="lr-b-4c" map="0100" />
+      <part crc="924e34d0" name="lr-b-4c" map="1000" />
+    </interleave>
+    <interleave output="32">
+      <part crc="8141403e" name="lr-b-4k" map="0001" />
+      <part crc="55154154" name="lr-b-3n" map="0010" />
+      <part crc="924e34d0" name="lr-b-4c" map="0100" />
+      <part crc="924e34d0" name="lr-b-4c" map="1000" />
+    </interleave>
+    <interleave output="32">
+      <part crc="8141403e" name="lr-b-4k" map="0001" />
+      <part crc="55154154" name="lr-b-3n" map="0010" />
+      <part crc="924e34d0" name="lr-b-4c" map="0100" />
+      <part crc="924e34d0" name="lr-b-4c" map="1000" />
+    </interleave>
+    <interleave output="32">
+      <part crc="8141403e" name="lr-b-4k" map="0001" />
+      <part crc="55154154" name="lr-b-3n" map="0010" />
+      <part crc="924e34d0" name="lr-b-4c" map="0100" />
+      <part crc="924e34d0" name="lr-b-4c" map="1000" />
+    </interleave>
+    <part repeat="0x10000">FF</part>
+    <part crc="4bae1c25" name="lr-b-1m" />
+    <part crc="9cd3db94" name="lr-b-1n" />
+    <part crc="08d8cf9a" name="lr-b-1l" />
+    <part crc="53040416" name="lr-e-3m" />
+    <part crc="67786037" name="lr-e-3l" />
+    <part crc="5b716837" name="lr-e-3n" />
+    <part repeat="0x300">FF</part>
+    <part crc="e01f69e2" name="lr-b-5p" />
+  </rom>
+</misterromdescription>

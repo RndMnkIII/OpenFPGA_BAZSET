@@ -28,7 +28,7 @@ The 242 files recorded in the original P066 build manifest were verified byte-fo
 
 ## Status
 
-P066 is an older experimental build, not a timing-closed public release. New Generation and Red Earth were playable in private Pocket testing; known graphics and performance issues are being addressed in the current development line. Other titles are not claimed to be qualified.
+P066 is an older build, replaced by [1.0.0](../P1285/README.md).
 
 No game ROMs, compiled bitstreams, private test archives, or artwork are distributed here. The small build identity MIF and FIR coefficient HEX are non-game build dependencies. Users must supply their own lawful game ROMs separately.
 

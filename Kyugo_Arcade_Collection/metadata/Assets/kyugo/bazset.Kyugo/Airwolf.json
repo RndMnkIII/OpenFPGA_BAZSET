@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 16,
+        "filename": "airwolf.rom",
+        "md5": "6c287ee8411c6f7cc693ead079630b95"
+      }
+    ],
+    "memory_writes": [],
+    "variant_select": {
+      "id": 0,
+      "select": false
+    }
+  }
+}

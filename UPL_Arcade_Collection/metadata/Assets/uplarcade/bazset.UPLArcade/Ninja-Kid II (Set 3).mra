@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Ninja-Kid II (Set 3)</name>
+  <setname>ninjakd2b</setname>
+  <manufacturer>UPL</manufacturer>
+  <rom index="0" zip="ninjakd2b.zip|ninjakd2.zip">
+    <part name="1.3s" crc="cb4f4624" offset="0" length="32768" />
+    <part repeat="32768">00</part>
+    <part name="2.3q" crc="0ad0c100" offset="0" length="32768" />
+    <part name="3.3r" crc="ad275654" offset="0" length="32768" />
+    <part name="4.3p" crc="e7692a77" offset="0" length="32768" />
+    <part name="5.3m" crc="5dac9426" offset="0" length="32768" />
+    <part repeat="131072">00</part>
+    <part name="nk2_06.bin" crc="7bfe6c9e" offset="32768" length="32768" />
+    <part repeat="32768">00</part>
+    <interleave output="16">
+      <part name="11.2n" crc="41a714b3" offset="0" length="16384" map="01" />
+      <part name="11.2n" crc="41a714b3" offset="16384" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="11.2n" crc="41a714b3" offset="32768" length="16384" map="01" />
+      <part name="11.2n" crc="41a714b3" offset="49152" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="10.2r" crc="c913c4ab" offset="0" length="16384" map="01" />
+      <part name="10.2r" crc="c913c4ab" offset="16384" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="10.2r" crc="c913c4ab" offset="32768" length="16384" map="01" />
+      <part name="10.2r" crc="c913c4ab" offset="49152" length="16384" map="10" />
+    </interleave>
+    <part repeat="393216">00</part>
+    <part name="nk2_06.bin" crc="7bfe6c9e" offset="0" length="32768" />
+    <part repeat="32768">00</part>
+    <part name="9.6c" crc="c1d2d170" offset="0" length="65536" />
+    <part repeat="393216">00</part>
+    <part repeat="524288">00</part>
+    <interleave output="16">
+      <part name="12.5n" crc="db5657a9" offset="0" length="8192" map="01" />
+      <part name="12.5n" crc="db5657a9" offset="8192" length="8192" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="12.5n" crc="db5657a9" offset="16384" length="8192" map="01" />
+      <part name="12.5n" crc="db5657a9" offset="24576" length="8192" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="8.6l" crc="1b79c50a" offset="0" length="16384" map="01" />
+      <part name="8.6l" crc="1b79c50a" offset="16384" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="8.6l" crc="1b79c50a" offset="32768" length="16384" map="01" />
+      <part name="8.6l" crc="1b79c50a" offset="49152" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="7.6n" crc="0be5cd13" offset="0" length="16384" map="01" />
+      <part name="7.6n" crc="0be5cd13" offset="16384" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="7.6n" crc="0be5cd13" offset="32768" length="16384" map="01" />
+      <part name="7.6n" crc="0be5cd13" offset="49152" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="8.6l" crc="1b79c50a" offset="0" length="16384" map="01" />
+      <part name="8.6l" crc="1b79c50a" offset="16384" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="8.6l" crc="1b79c50a" offset="32768" length="16384" map="01" />
+      <part name="8.6l" crc="1b79c50a" offset="49152" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="7.6n" crc="0be5cd13" offset="0" length="16384" map="01" />
+      <part name="7.6n" crc="0be5cd13" offset="16384" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="7.6n" crc="0be5cd13" offset="32768" length="16384" map="01" />
+      <part name="7.6n" crc="0be5cd13" offset="49152" length="16384" map="10" />
+    </interleave>
+    <part>55 50 4c 00</part>
+  </rom>
+</misterromdescription>

@@ -1,0 +1,124 @@
+{
+  "interact": {
+    "magic": "APF_VER_1",
+    "variables": [
+      {
+        "name": "Lives",
+        "id": 1,
+        "type": "list",
+        "enabled": true,
+        "persist": true,
+        "address": "0x50000004",
+        "defaultval": 1,
+        "options": [
+          {
+            "value": "0x0",
+            "name": "2"
+          },
+          {
+            "value": "0x1",
+            "name": "3"
+          }
+        ]
+      },
+      {
+        "name": "Difficulty",
+        "id": 2,
+        "type": "list",
+        "enabled": true,
+        "persist": true,
+        "address": "0x50000008",
+        "defaultval": 1,
+        "options": [
+          {
+            "value": "0x0",
+            "name": "Easy"
+          },
+          {
+            "value": "0x1",
+            "name": "Normal"
+          },
+          {
+            "value": "0x2",
+            "name": "Hard"
+          },
+          {
+            "value": "0x3",
+            "name": "Hardest"
+          }
+        ]
+      },
+      {
+        "name": "Coinage",
+        "id": 3,
+        "type": "list",
+        "enabled": true,
+        "persist": true,
+        "address": "0x50000000",
+        "defaultval": 0,
+        "options": [
+          {
+            "value": "0x0",
+            "name": "1 Coin 1 Credit"
+          },
+          {
+            "value": "0x1",
+            "name": "1 Coin 2 Credits"
+          },
+          {
+            "value": "0x2",
+            "name": "1 Coin 3 Credits"
+          },
+          {
+            "value": "0x3",
+            "name": "1 Coin 4 Credits"
+          },
+          {
+            "value": "0x4",
+            "name": "1 Coin 6 Credits"
+          },
+          {
+            "value": "0x5",
+            "name": "2 Coins 1 Credit"
+          },
+          {
+            "value": "0x6",
+            "name": "3 Coins 1 Credit"
+          },
+          {
+            "value": "0x7",
+            "name": "4 Coins 1 Credit"
+          }
+        ]
+      },
+      {
+        "name": "Free Play",
+        "id": 4,
+        "type": "list",
+        "enabled": true,
+        "persist": true,
+        "address": "0x5000000C",
+        "defaultval": 0,
+        "options": [
+          {
+            "value": "0x0",
+            "name": "Off"
+          },
+          {
+            "value": "0x1",
+            "name": "On"
+          }
+        ]
+      },
+      {
+        "name": "Restart Game",
+        "id": 5,
+        "type": "action",
+        "enabled": true,
+        "address": "0x50000010",
+        "value": 1
+      }
+    ],
+    "messages": []
+  }
+}

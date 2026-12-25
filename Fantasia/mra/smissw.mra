@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription><name>Super Miss World</name><setname>smissw</setname><mameversion>0289</mameversion><rom index="1"><part>04</part></rom><rom index="0" zip="smissw.zip|missw96.zip">
+    
+    <interleave input="8" output="16">
+      <part name="10_prog2.ue17" crc="e99e520f" map="0001" />
+      <part name="6_prog1.ud17" crc="22831657" map="0010" />
+    </interleave>
+    <interleave input="8" output="16">
+      <part name="9_im1-b.ue16b" crc="fff1eee4" map="0001" />
+      <part name="5_im1-a.ue16a" crc="2134a72d" map="0010" />
+    </interleave>
+    <interleave input="8" output="16">
+      <part name="8_im2-b.ue15b" crc="cf44b638" map="0001" />
+      <part name="4_im2-a.ue15a" crc="d22b270f" map="0010" />
+    </interleave>
+    <interleave input="8" output="16">
+      <part name="7_im3-b.ue14b" crc="12a9441d" map="0001" />
+      <part name="3_im3-a.ue14a" crc="8c656fc9" map="0010" />
+    </interleave>
+    <part repeat="0x100000"> FF </part>
+    
+      <part name="15_obj11.u5" crc="3983152f" />
+    <part repeat="0x180000"> FF </part>
+    
+      <part name="1_music1.ub6" crc="e78a659e" />
+      <part name="2_music2.uc6" crc="60fa0c00" />
+    <part repeat="0x100000"> FF </part>
+    
+    <part repeat="0x200000"> FF </part>
+  </rom></misterromdescription>

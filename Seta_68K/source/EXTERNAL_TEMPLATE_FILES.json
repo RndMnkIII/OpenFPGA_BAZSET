@@ -1,0 +1,26 @@
+{
+  "repository": "https://github.com/open-fpga/core-template",
+  "commit": "da3a021b1eaf742604d86d8dc9b33a6666263e6a",
+  "files": [
+    {
+      "path": "framework/apf/mf_datatable.qip",
+      "template_path": "src/fpga/apf/mf_datatable.qip",
+      "sha256": "8d4fac9c708f86c426e5241055d8000063e16dbe9b5c414f320a8b24c44a0632"
+    },
+    {
+      "path": "framework/apf/mf_datatable.v",
+      "template_path": "src/fpga/apf/mf_datatable.v",
+      "sha256": "e2cc2e33ccc22b9a8be3c426141848e0ea7800abb45ce55530eebe17dd23ffd7"
+    },
+    {
+      "path": "framework/apf/mf_ddio_bidir_12.qip",
+      "template_path": "src/fpga/apf/mf_ddio_bidir_12.qip",
+      "sha256": "f0ed4e73a07d734115bbde6501b43fe5878a7409f9b3b68bb4c7e0424b31b42e"
+    },
+    {
+      "path": "framework/apf/mf_ddio_bidir_12.v",
+      "template_path": "src/fpga/apf/mf_ddio_bidir_12.v",
+      "sha256": "31c8b62114d7bc916104a6199d919d9e2235a164aba518360b339867a08426aa"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Ms. Pac-Man II (Orca Bootleg, Set 2)</name>
+  <setname>mspacii2</setname>
+  <rom index="0" md5="none" zip="mspacii2.zip|mspacman.zip">
+    <part crc="df673b57" name="p3.bin" />
+    <part crc="7591f606" name="p4.bin" />
+    <part crc="c8ef1a7f" name="p5.bin" />
+    <part crc="d498f435" name="p6.bin" />
+    <part repeat="0x4000">00</part>
+    <part crc="fbbc3d2e" name="p2.bin" />
+    <part crc="aa3887c5" name="p1.bin" />
+    <part repeat="0x6000">00</part>
+    <part crc="04333722" name="p7.bin" />
+    <part crc="615af909" name="p8.bin" />
+    <part repeat="0xE000">00</part>
+    <part crc="2fc650bd" name="82s123.7f" />
+    <part crc="3eb3a8e4" name="82s126.4a" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="82s126.1m" />
+    <part repeat="14080">00</part>
+    <part>07 91 00 00 ff ff c9 00 ff ff 00 01 02 80 80 80 01 03 04 02 25 11 12 16 09 0b 0c 0a 00 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff c9 ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

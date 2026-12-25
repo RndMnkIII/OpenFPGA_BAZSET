@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Titan (Hack Of Pac-Man)</name>
+  <setname>titanpac</setname>
+  <rom index="0" md5="none" zip="titanpac.zip|puckman.zip">
+    <part crc="5538c288" name="t101.7e" />
+    <part crc="095f5a5f" name="t105.7e" />
+    <part crc="8117a6a2" name="t102.7f" />
+    <part crc="cb0700bc" name="t106.6f" />
+    <part crc="060e514e" name="t103.7h" />
+    <part crc="9209882a" name="t107.6h" />
+    <part crc="2c8c7299" name="t104.7j" />
+    <part crc="ff943d70" name="t108.6j" />
+    <part repeat="0xC000">00</part>
+    <part crc="412e723e" name="t109.5e" />
+    <part crc="87d28931" name="t111.5h" />
+    <part crc="3be1601b" name="t110.5f" />
+    <part crc="f773cb8b" name="t112.5j" />
+    <part repeat="0xE000">00</part>
+    <part crc="2fc650bd" name="82s123.7f" />
+    <part crc="b67a0c10" name="titan.4a" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="82s126.1m" />
+    <part repeat="14080">00</part>
+    <part>05 91 01 01 ff ff c9 00 ff ff 00 01 02 80 80 80 01 03 04 02 25 11 12 16 09 0b 0c 0a 00 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff c9 ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

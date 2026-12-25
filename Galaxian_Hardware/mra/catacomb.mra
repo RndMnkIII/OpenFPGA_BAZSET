@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Catacomb (Experimental)</name>
+  <setname>catacomb</setname>
+  <rom index="0" zip="catacomb.zip">
+    <part>47 58 48 57 01 00 07 00 00 01 00 00 00 00 10 00 00 00 00 20 00 00 00 00 00 00 00 00 14 4d d7 1a 30 4b ea d4 7e 0b 79 cb 00 00 00 00 00 00 00 00 00 01 10 60 dd 46 69 3f 00 00 00 00 00 00 00 00</part>
+    <part name="catacomb.u" crc="35cc28d2" length="2048" />
+    <part name="catacomb.v" crc="1d1ce133" length="2048" />
+    <part name="catacomb.w" crc="479bbde7" length="2048" />
+    <part repeat="2048">00</part>
+    <part name="catacomb.y" crc="5e3da534" length="2048" />
+    <part repeat="6144">00</part>
+    <part repeat="49152">00</part>
+    <part name="cat-gfx1" crc="e871e65c" length="2048" />
+    <part name="cat-gfx2" crc="b14dafaa" length="2048" />
+    <part name="74s288.bin" crc="7e0b79cb" length="32" />
+  </rom>
+</misterromdescription>

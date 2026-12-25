@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket ROM recipe from the checked-in ROM builder manifest; not a MiSTer core launcher. No game ROM data included. -->
+  <name>Dyger</name>
+  <setname>dyger</setname>
+  <mameversion>0289</mameversion>
+  <year>1989</year>
+  <manufacturer>Philko</manufacturer>
+  <!-- Expected Pocket output: dyger.rom; size 967200 bytes; SHA-256 2542491ad7c5da730768b20944029357bc98ef43082d59cfc7069f1db057db8e. -->
+  <rom index="0" zip="dyger.zip|turtship.zip" md5="none">
+    <part crc="bae9882e" name="d-3.5g" />
+    <part crc="059ac4dc" name="d-2.3g" />
+    <part crc="d8440f66" name="d-1.3e" />
+    <part crc="8a256c09" name="d-4.8a" />
+    <interleave output="16">
+      <part offset="0x4000" length="0x4000" map="12" crc="c4bc72a5" name="d-5.8k" />
+    </interleave>
+    <interleave output="16">
+      <part map="01" crc="4ba7a437" name="d-6.1a" />
+      <part map="10" crc="9715880d" name="d-10.1d" />
+    </interleave>
+    <interleave output="16">
+      <part map="01" crc="6c0f0e0c" name="d-8.1c" />
+      <part map="10" crc="628dae72" name="d-9.3c" />
+    </interleave>
+    <interleave output="16">
+      <part map="01" crc="2c50a229" name="d-7.3a" />
+      <part map="10" crc="23248db1" name="d-11.3d" />
+    </interleave>
+    <interleave output="16">
+      <part map="01" crc="6c0f0e0c" name="d-8.1c" />
+      <part map="10" crc="628dae72" name="d-9.3c" />
+    </interleave>
+    <interleave output="16">
+      <part map="01" crc="e345705f" name="d-12.1g" />
+      <part map="10" crc="99c60b26" name="d-14.1i" />
+    </interleave>
+    <interleave output="16">
+      <part map="01" crc="faf4be3a" name="d-13.3g" />
+      <part map="10" crc="d6475ecc" name="d-15.3i" />
+    </interleave>
+    <interleave output="16">
+      <part map="12" crc="0792e8f2" name="d-16.9f" />
+    </interleave>
+    <part crc="75af3553" name="82s129.11p" />
+    <part crc="c47c182a" name="82s129.11r" />
+    <part crc="c5817816" name="82s123.9e" />
+  </rom>
+</misterromdescription>

@@ -1,0 +1,501 @@
+------------------------------------------------------------
+TimeQuest Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1100mV 85C Model Setup 'clocks|pll_bank|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.209
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Setup 'clocks|pll_bank|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.462
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Setup 'clocks|pll_game|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.937
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Setup 'clocks|pll_game|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 1.318
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Setup 'dram_clk'
+Slack : 2.047
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Setup 'clk_74a'
+Slack : 2.841
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Setup 'clocks|pll_sound|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 6.946
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Setup 'spi_clk'
+Slack : 8.086
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'spi_clk'
+Slack : 0.281
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'clocks|pll_game|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.288
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'clocks|pll_game|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.325
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'clocks|pll_sound|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.353
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'clk_74a'
+Slack : 0.400
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'clocks|pll_bank|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.484
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'dram_clk'
+Slack : 3.922
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'clocks|pll_bank|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 4.416
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Recovery 'clocks|pll_bank|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 5.810
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Recovery 'clocks|pll_game|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 11.053
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Removal 'clocks|pll_bank|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 1.367
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Removal 'clocks|pll_game|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 3.643
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'clocks|pll_bank|general[0].gpll~FRACTIONAL_PLL|vcoph[0]'
+Slack : 0.434
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'clocks|pll_game|general[0].gpll~FRACTIONAL_PLL|vcoph[0]'
+Slack : 0.811
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'clocks|pll_sound|general[0].gpll~FRACTIONAL_PLL|vcoph[0]'
+Slack : 0.830
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'clocks|pll_bank|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 4.121
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'clocks|pll_bank|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 4.898
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'spi_clk'
+Slack : 5.812
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'clk_74a'
+Slack : 5.826
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'clk_74b'
+Slack : 6.471
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'clocks|pll_game|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 7.311
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'clocks|pll_game|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 16.237
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'clocks|pll_sound|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 39.126
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Setup 'clocks|pll_bank|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.512
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Setup 'clocks|pll_bank|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.589
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Setup 'clocks|pll_game|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 1.010
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Setup 'clocks|pll_game|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 1.470
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Setup 'dram_clk'
+Slack : 2.020
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Setup 'clk_74a'
+Slack : 3.004
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Setup 'clocks|pll_sound|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 6.967
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Setup 'spi_clk'
+Slack : 8.147
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Hold 'spi_clk'
+Slack : 0.262
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Hold 'clocks|pll_game|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.287
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Hold 'clocks|pll_game|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.313
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Hold 'clocks|pll_sound|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.348
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Hold 'clk_74a'
+Slack : 0.385
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Hold 'clocks|pll_bank|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.509
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Hold 'dram_clk'
+Slack : 3.981
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Hold 'clocks|pll_bank|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 4.433
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Recovery 'clocks|pll_bank|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 5.880
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Recovery 'clocks|pll_game|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 11.199
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Removal 'clocks|pll_bank|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 1.250
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Removal 'clocks|pll_game|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 3.461
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'clocks|pll_bank|general[0].gpll~FRACTIONAL_PLL|vcoph[0]'
+Slack : 0.434
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'clocks|pll_game|general[0].gpll~FRACTIONAL_PLL|vcoph[0]'
+Slack : 0.811
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'clocks|pll_sound|general[0].gpll~FRACTIONAL_PLL|vcoph[0]'
+Slack : 0.830
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'clocks|pll_bank|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 4.092
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'clocks|pll_bank|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 4.812
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'spi_clk'
+Slack : 5.777
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'clk_74a'
+Slack : 5.813
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'clk_74b'
+Slack : 6.460
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'clocks|pll_game|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 7.258
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'clocks|pll_game|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 16.179
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'clocks|pll_sound|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 39.047
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Setup 'dram_clk'
+Slack : 2.504
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Setup 'clocks|pll_bank|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 3.356
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Setup 'clocks|pll_bank|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 3.912
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Setup 'clocks|pll_game|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 5.091
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Setup 'clocks|pll_game|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 5.272
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Setup 'clk_74a'
+Slack : 6.517
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Setup 'clocks|pll_sound|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 8.485
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Setup 'spi_clk'
+Slack : 10.855
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'clocks|pll_game|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.102
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'spi_clk'
+Slack : 0.131
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'clocks|pll_game|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.141
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'clocks|pll_sound|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.165
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'clocks|pll_bank|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.177
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'clk_74a'
+Slack : 0.181
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'clocks|pll_bank|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 2.387
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'dram_clk'
+Slack : 4.194
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Recovery 'clocks|pll_bank|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 8.396
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Recovery 'clocks|pll_game|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 14.308
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Removal 'clocks|pll_bank|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.600
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Removal 'clocks|pll_game|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 1.676
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'clocks|pll_bank|general[0].gpll~FRACTIONAL_PLL|vcoph[0]'
+Slack : 0.434
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'clocks|pll_game|general[0].gpll~FRACTIONAL_PLL|vcoph[0]'
+Slack : 0.811
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'clocks|pll_sound|general[0].gpll~FRACTIONAL_PLL|vcoph[0]'
+Slack : 0.830
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'clocks|pll_bank|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 4.730
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'clocks|pll_bank|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 5.047
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'clk_74a'
+Slack : 5.828
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'spi_clk'
+Slack : 6.327
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'clk_74b'
+Slack : 6.655
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'clocks|pll_game|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 7.806
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'clocks|pll_game|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 16.743
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'clocks|pll_sound|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 39.578
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Setup 'dram_clk'
+Slack : 2.507
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Setup 'clocks|pll_bank|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 3.552
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Setup 'clocks|pll_bank|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 4.108
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Setup 'clocks|pll_game|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 5.501
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Setup 'clocks|pll_game|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 5.628
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Setup 'clk_74a'
+Slack : 6.985
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Setup 'clocks|pll_sound|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 8.584
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Setup 'spi_clk'
+Slack : 10.854
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'clocks|pll_game|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.036
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'spi_clk'
+Slack : 0.119
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'clocks|pll_game|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.128
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'clocks|pll_sound|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.152
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'clk_74a'
+Slack : 0.167
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'clocks|pll_bank|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.169
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'clocks|pll_bank|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 2.246
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'dram_clk'
+Slack : 4.203
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Recovery 'clocks|pll_bank|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 8.549
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Recovery 'clocks|pll_game|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 14.698
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Removal 'clocks|pll_bank|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.491
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Removal 'clocks|pll_game|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 1.483
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'clocks|pll_bank|general[0].gpll~FRACTIONAL_PLL|vcoph[0]'
+Slack : 0.434
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'clocks|pll_game|general[0].gpll~FRACTIONAL_PLL|vcoph[0]'
+Slack : 0.811
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'clocks|pll_sound|general[0].gpll~FRACTIONAL_PLL|vcoph[0]'
+Slack : 0.830
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'clocks|pll_bank|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 4.733
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'clocks|pll_bank|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 5.035
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'clk_74a'
+Slack : 5.772
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'spi_clk'
+Slack : 6.334
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'clk_74b'
+Slack : 6.664
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'clocks|pll_game|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 7.809
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'clocks|pll_game|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 16.743
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'clocks|pll_sound|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 39.578
+TNS   : 0.000
+
+------------------------------------------------------------

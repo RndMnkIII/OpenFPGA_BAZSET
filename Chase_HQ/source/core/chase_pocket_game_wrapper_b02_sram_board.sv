@@ -1,0 +1,273 @@
+// B02 Oct6 source-only Pocket game seam. No SDRAM implementation or APF/control CDC.
+// Every input is already synchronous to clk_sys. External platform must hold
+// game_release low through ROM completion, verified memory init and reset sync.
+// Memory clients use original toggle request/ack and burst word protocols.
+module chase_pocket_game_wrapper_b02_sram_board #(
+ parameter bit SOUND_SRAM=1'b0,
+ parameter logic [16:0] SOUND_SRAM_BASE_WORD=17'd0
+)(
+ input wire clk_sys,
+ input wire platform_reset, // active high, synchronous release required
+ input wire game_release, // synchronized all-complete/ready-to-run gate
+ input wire [15:0] pad_key,input wire [7:0] pad_lstick_x,
+ input wire analog_enable,input wire in_menu,
+ input wire [7:0] pad_gas,input wire analog_gas_enable,
+ input wire dips_valid,input wire [7:0] dip_a,dip_b,
+ input wire audio_options_valid,input wire [2:0] music_gain_sel,sfx_gain_sel,
+ input wire enhanced_stereo_opt,
+ input wire video_options_valid,input wire mode_60hz_opt,
+ // High-score transport independent of diagnostic trace. Address select
+ // asserted while capturing the snapshot, before actual upload/commit.
+ input wire hs_save_req,hs_upload,hs_addr_select,
+ input wire [24:0] hs_upload_addr,
+ output wire [7:0] hs_din,
+ output wire hs_upload_req,hs_busy_save,hs_save_done,hs_save_refused,hs_restored,
+ input wire ioctl_download,ioctl_wr,input wire [24:0] ioctl_addr,
+ input wire [7:0] ioctl_dout,ioctl_index,output wire ioctl_wait,
+ output wire [24:1] sdram_addr0,output wire [15:0] sdram_din0,
+ output wire sdram_wrl0,sdram_wrh0,sdram_req0,input wire sdram_ack0,
+ input wire [15:0] sdram_dout0,
+ output wire [24:1] sdram_addr1,output wire sdram_req1,input wire sdram_ack1,
+ input wire [15:0] sdram_dout1,
+ output wire [24:1] sdram_addr2,output wire [3:0] sdram_len2,
+ output wire sdram_req2,input wire sdram_ack2,
+ input wire [15:0] burst2_dout,input wire burst2_dout_valid,
+ output wire [24:1] sdram_addr3,output wire [3:0] sdram_len3,
+ output wire sdram_req3,input wire sdram_ack3,
+ input wire [15:0] burst3_dout,input wire burst3_dout_valid,
+ output wire [23:0] video_rgb,
+ output wire video_de,video_skip,video_hs,video_vs,
+ output wire signed [15:0] pcm_l,pcm_r,
+ output wire native_ce,native_hblank,native_vblank,native_hs,native_vs,
+ output wire [8:0] native_h,native_v,output wire [4:0] native_r,native_g,native_b,
+ output wire game_running,
+ output wire main_fetch,sub_fetch,sub_running, output wire [15:0] debug_ctrl,
+ output wire [23:0] dbg_main_pc,dbg_sub_pc,output wire [15:0] dbg_frame_count,dbg_irq_count,
+ output wire sound_sram_load_busy,sound_sram_raw_busy,sound_sram_image_complete,sound_sram_fault,
+ output wire [16:0] sound_sram_a,input wire [15:0] sound_sram_dq_in,
+ output wire [15:0] sound_sram_dq_out,
+ output wire sound_sram_dq_oe,sound_sram_oe_n,sound_sram_we_n,sound_sram_lb_n,sound_sram_ub_n
+);
+ // PROPOSED ONLY; ORIGINAL EARLY RESET FAULT NOT YET REPRODUCED IN SIM.
+ // In this board-owned profile the memory sequencer gates initial release
+ // on SRAM completion, and drains accepted SDRAM work on runtime fault.
+ wire game_reset;
+ p001_b02_sram_board_reset_gate reset_owner(.clk(clk_sys),.platform_reset(platform_reset),
+   .game_release(game_release),.ioctl_download(ioctl_download),.game_reset(game_reset));
+ assign game_running=!game_reset;
+ wire [7:0] dip_dsa=dips_valid?dip_a:8'hff;
+ wire [7:0] dip_dsb=dips_valid?dip_b:8'hff;
+ wire [24:0] hs_trace_addr=hs_addr_select?hs_upload_addr:ioctl_addr;
+ function automatic [7:0] user_audio_gain(input [2:0] sel);
+    case (sel)
+        3'd0: user_audio_gain = 8'hff; // 100% (special-cased as exact unity)
+        3'd1: user_audio_gain = 8'hc0; // 75%
+        3'd2: user_audio_gain = 8'h80; // 50%
+        3'd3: user_audio_gain = 8'h40; // 25%
+        default: user_audio_gain = 8'h00; // mute / unused encodings
+    endcase
+endfunction
+wire [7:0] music_gain_user=audio_options_valid?user_audio_gain(music_gain_sel):8'hff;
+ wire [7:0] sfx_gain_user=audio_options_valid?user_audio_gain(sfx_gain_sel):8'hff;
+ wire enhanced_stereo=audio_options_valid&&enhanced_stereo_opt;
+ wire mode_60hz=video_options_valid&&mode_60hz_opt;
+ wire [7:0] unknown_io[0:3];
+ genvar i;
+ generate for(i=0;i<4;i=i+1)begin: unknown_idle
+    assign unknown_io[i]=8'hff;
+ end endgenerate
+ wire [7:0] ioc_in_1p,ioc_in_2p,ioc_coin_in,ioc_steer;
+ wire pause;
+ chase_pocket_controls_b02 controls(
+    .clk_sys(clk_sys),.reset(game_reset),.pad_key(pad_key),
+    .pad_lstick_x(pad_lstick_x),.analog_enable(analog_enable),.in_menu(in_menu),
+    .dip_dsa(dip_dsa),.pad_gas(pad_gas),.analog_gas_enable(analog_gas_enable),
+    .ioc_in_1p(ioc_in_1p),.ioc_in_2p(ioc_in_2p),.ioc_coin_in(ioc_coin_in),
+    .ioc_steer(ioc_steer),.pause(pause));
+ chase_pocket_native_video native_video(
+    .clk_sys(clk_sys),.reset(game_reset),.run(game_running),.native_ce(native_ce),
+    .native_h(native_h),.native_v(native_v),.native_hblank(native_hblank),
+    .native_vblank(native_vblank),.native_r(native_r),.native_g(native_g),.native_b(native_b),
+    .video_rgb(video_rgb),.video_de(video_de),.video_skip(video_skip),.video_hs(video_hs),.video_vs(video_vs));
+ wire [15:0] raw_pcm_l,raw_pcm_r;
+ assign pcm_l=game_running?$signed(raw_pcm_l):16'sd0;
+ assign pcm_r=game_running?$signed(raw_pcm_r):16'sd0;
+ chasehq_top #(.DTACK_DELAY(1'b1),.CPU_CEN_DIV(8),.SOUND_SRAM(SOUND_SRAM),
+     .SOUND_SRAM_BASE_WORD(SOUND_SRAM_BASE_WORD)) hardware(
+    .clk_sys(clk_sys),
+    .reset(game_reset),
+    .pocket_cold_reset(platform_reset),
+    .pause(pause),
+    .mode_60hz(mode_60hz),
+    .main_fetch(main_fetch),
+    .sub_fetch(sub_fetch),
+    .main_cpu_a(),
+    .sub_cpu_a(),
+    .main_cpu_dout(),
+    .sub_cpu_dout(),
+    .sub_running(sub_running),
+    .debug_ctrl(debug_ctrl),
+    .debug_share_main(),
+    .debug_share_sub(),
+    .dbg_hcnt(native_h),
+    .dbg_vcnt(native_v),
+    .dbg_main_pc(dbg_main_pc),
+    .dbg_sub_pc(dbg_sub_pc),
+    .dbg_irq_count(dbg_irq_count),
+    .dbg_frame_count(dbg_frame_count),
+    .dbg_scn_count(),
+    .dbg_spr_count(),
+    .dbg_rod_count(),
+    .dbg_map_count(),
+    .dbg_z80_pc(),
+    .dbg_z80_fetch(),
+    .dbg_ym_writes(),
+    .dbg_syt_dout(),
+    .dbg_syt_port(),
+    .dbg_syt_comm(),
+    .dbg_region(),
+    .dbg_last_wr(),
+    .dbg_last_rd(),
+    .dbg_rv0(),
+    .dbg_rv1(),
+    .dbg_wd_count(),
+    .dbg_main_max(),
+    .dbg_sub_max(),
+    .dbg_sub_fetch(),
+    .dbg_sub_lastwr(),
+    .dbg_dtack_max(),
+    .dbg_p1_req(),
+    .dbg_p1_ack(),
+    .dbg_p2_req(),
+    .dbg_p3_req(),
+    .dbg_dl_addr(),
+    .dbg_h(),
+    .dbg_v(),
+    .dbg_hb(),
+    .dbg_vb(),
+    .dbg_ce(),
+    .dbg_pal_writes(),
+    .dbg_dsa(),
+    .dbg_dsb(),
+    .dbg_1p(),
+    .dbg_2p(),
+    .dbg_cn(),
+    .dbg_str(),
+    .dbg_iop(),
+    .dbg_ioc_port_hist(),
+    .dbg_ioc_last_data(),
+    .dbg_ioc_last_sel(),
+    .dbg_ioc_rd(),
+    .dbg_ioc_wr(),
+    .ioc_dsa(dip_dsa),
+    .ioc_dsb(dip_dsb),
+    .ioc_in_1p(ioc_in_1p),
+    .ioc_in_2p(ioc_in_2p),
+    .ioc_coin_in(ioc_coin_in),
+    .ioc_coin_ctrl(),
+    .ioc_watchdog_kick(),
+    .ioc_unknown_io(unknown_io),
+    .ioc_steer(ioc_steer),
+    .video_hs(native_hs),
+    .video_vs(native_vs),
+    .video_hblank_o(native_hblank),
+    .video_vblank_o(native_vblank),
+    .video_ce_pix(native_ce),
+    .video_r(native_r),
+    .video_g(native_g),
+    .video_b(native_b),
+    .spr_dbg_big(),
+    .spr_dbg_mid(),
+    .spr_dbg_small(),
+    .spr_dbg_wr(),
+    .spr_dbg_skips(),
+    .spr_dbg_collide(),
+    .spr_dbg_over(),
+    .spr_dbg_chunks(),
+    .spr_dbg_builds(),
+    .spr_dbg_mapff(),
+    .spr_dbg_bank0(),
+    .spr_dbg_race(),
+    .spr_dbg_wract(),
+    .spr_dbg_bstop(),
+    .spr_dbg_p70(),
+    .spr_dbg_target(8'hff),
+    .spr_dbg_target_hide(1'b0),
+    .spr_dbg_tgt_state(),
+    .spr_dbg_tgt_tile(),
+    .spr_dbg_tgt_xy(),
+    .spr_dbg_tgt_gen(),
+    .spr_dbg_tgt_wr(),
+    .spr_dbg_tgt_mix(),
+    .spr_dbg_tgt_block(),
+    .spr_dbg_cursor_x(9'd160),
+    .spr_dbg_cursor_y(9'd190),
+    .spr_dbg_owner_at_cursor(),
+    .spr_dbg_auto_target(),
+    .spr_dbg_auto_count(),
+    .spr_sat_stall(),
+    .spr_sat_wline(),
+    .spr_sat_chunk(),
+    .spr_sat_map(),
+    .spr_sat_pfhit(),
+    .layer_kill(5'd0),
+    .spr_dbg_sw(3'd0),
+    .bw_kill(2'd0),
+    .dbg_sprblk(),
+    .dbg_fg0hit(),
+    .spr_dbg_minahead(),
+    .trace_save(1'b0),
+    .trace_upload(hs_upload),
+    .trace_addr(hs_trace_addr),
+    .trace_index(8'd2),
+    .trace_din(),
+    .trace_upload_req(),
+    .hs_save_req(hs_save_req),
+    .hs_din(hs_din),
+    .hs_upload_req(hs_upload_req),
+    .hs_busy_save(hs_busy_save),
+    .hs_save_done(hs_save_done),
+    .hs_save_refused(hs_save_refused),
+    .hs_restored(hs_restored),
+    .audio_l(raw_pcm_l),
+    .audio_r(raw_pcm_r),
+    .music_gain_user(music_gain_user),
+    .sfx_gain_user(sfx_gain_user),
+    .enhanced_stereo(enhanced_stereo),
+    .sdram_addr2(sdram_addr2),
+    .sdram_len2(sdram_len2),
+    .sdram_req2(sdram_req2),
+    .sdram_ack2(sdram_ack2),
+    .sdram_addr3(sdram_addr3),
+    .sdram_len3(sdram_len3),
+    .sdram_req3(sdram_req3),
+    .sdram_ack3(sdram_ack3),
+    .burst2_dout(burst2_dout),
+    .burst2_dout_valid(burst2_dout_valid),
+    .burst3_dout(burst3_dout),
+    .burst3_dout_valid(burst3_dout_valid),
+    .ioctl_download(ioctl_download),
+    .ioctl_wr(ioctl_wr),
+    .ioctl_addr(ioctl_addr),
+    .ioctl_dout(ioctl_dout),
+    .ioctl_index(ioctl_index),
+    .ioctl_wait(ioctl_wait),
+    .sdram_dout0(sdram_dout0),
+    .sdram_addr0(sdram_addr0),
+    .sdram_din0(sdram_din0),
+    .sdram_wrl0(sdram_wrl0),
+    .sdram_wrh0(sdram_wrh0),
+    .sdram_req0(sdram_req0),
+    .sdram_ack0(sdram_ack0),
+    .sdram_addr1(sdram_addr1),
+    .sdram_req1(sdram_req1),
+    .sdram_ack1(sdram_ack1),
+    .sdram_dout1(sdram_dout1),
+    .sound_sram_reset_n(!platform_reset),.sound_sram_runtime_enable(game_release&&!sound_sram_fault),
+    .sound_sram_load_busy(sound_sram_load_busy),.sound_sram_raw_busy(sound_sram_raw_busy),.sound_sram_image_complete(sound_sram_image_complete),
+    .sound_sram_fault(sound_sram_fault),.sound_sram_a(sound_sram_a),
+    .sound_sram_dq_in(sound_sram_dq_in),.sound_sram_dq_out(sound_sram_dq_out),
+    .sound_sram_dq_oe(sound_sram_dq_oe),.sound_sram_oe_n(sound_sram_oe_n),
+    .sound_sram_we_n(sound_sram_we_n),.sound_sram_lb_n(sound_sram_lb_n),.sound_sram_ub_n(sound_sram_ub_n)
+ );
+endmodule

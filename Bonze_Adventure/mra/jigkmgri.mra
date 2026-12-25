@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!--Pocket image recipe for BAZSET Bonze_Adventure; source: tools/rom_builder/manifest.json (1.0.1 (P011)); use with standalone MRA tool, not as a MiSTer launch descriptor.-->
+  <name>Jigoku Meguri (Japan)</name>
+  <setname>jigkmgri</setname>
+  <mameversion>0289</mameversion>
+  <manufacturer>Taito</manufacturer>
+  <year>1988</year>
+  <!--Required output: Assets/bonzeadv/common/Jigoku Meguri (Japan).rom; length 2699264 bytes; SHA-256 3b60fdb169d6d6487a45129e014f3fa774ec88fe9367fd1dc4e62646e949b2c9-->
+  <rom index="0" zip="jigkmgri.zip|bonzeadv.zip|cchip.zip" type="merged" md5="none">
+    <interleave output="16">
+      <part name="b41-09-1.17" crc="af821fbc" map="01" />
+      <part name="b41-11-1.26" crc="823fff00" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="b41-10.16" crc="4ca94d77" map="01" />
+      <part name="jigkmgri/b41-12.25" crc="40d9c1fc" map="10" />
+    </interleave>
+    <part repeat="0x40000">00</part>
+    <part name="b41-01.15" crc="5d072fa4" />
+    <part name="b41-13.20" crc="9e464254" />
+    <part name="b41-03.1" crc="736d35d0" />
+    <part name="b41-02.7" crc="29f205d9" />
+    <part name="b41-04.48" crc="c668638f" />
+    <part name="cchip_upd78c11.bin" crc="43021521" />
+    <part name="cchip_b41-05.43" crc="75c52553" />
+  </rom>
+</misterromdescription>

@@ -1,0 +1,20 @@
+{
+  "data": {
+    "magic": "APF_VER_1",
+    "data_slots": [
+      {
+        "name": "Locked n Loaded",
+        "id": 0,
+        "required": true,
+        "parameters": "0xA",
+        "extensions": [
+          "rom"
+        ],
+        "nonvolatile": false,
+        "size_exact": 22872080,
+        "size_maximum": 22872080,
+        "address": "0x10000000"
+      }
+    ]
+  }
+}

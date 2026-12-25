@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Ms. Pac-Man (Playmark Bootleg)</name>
+  <setname>mspacmanbpl</setname>
+  <rom index="0" md5="none" zip="mspacmanbpl.zip|mspacman.zip">
+    <part crc="31e24ca4" name="playmark.ic12" offset="0x8000" length="0x4000" />
+    <part crc="31e24ca4" name="playmark.ic12" offset="0x4000" length="0x4000" />
+    <part crc="31e24ca4" name="playmark.ic12" offset="0xC000" length="0x4000" />
+    <part repeat="0x4000">00</part>
+    <part crc="3944ea2d" name="playmark.ic13" offset="0xC000" length="0x800" />
+    <part crc="3944ea2d" name="playmark.ic13" offset="0xD000" length="0x800" />
+    <part crc="3944ea2d" name="playmark.ic13" offset="0xC800" length="0x800" />
+    <part crc="3944ea2d" name="playmark.ic13" offset="0xD800" length="0x800" />
+    <part repeat="0xE000">00</part>
+    <part crc="3545e7e9" name="82s123.h7" />
+    <part crc="3eb3a8e4" name="82s129-3.d1" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="82s126.1m" />
+    <part repeat="14080">00</part>
+    <part>04 91 00 00 ff ff c9 00 ff ff 00 01 02 80 80 80 01 03 04 02 25 11 12 16 09 0b 0c 0a 00 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff c9 ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

@@ -1,0 +1,17 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "ktiger.rom"
+      }
+    ],
+    "memory_writes": [],
+    "core_select": {
+      "id": 0,
+      "select": true
+    }
+  }
+}

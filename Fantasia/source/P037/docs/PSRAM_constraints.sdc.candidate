@@ -1,0 +1,44 @@
+# EXPRO02 Pocket PSRAM candidate timing envelope -- NOT automatically sourced.
+# Supply the real Quartus PLL 48 MHz output pin collection (must be one node).
+# Parent QSF/APF constraints must derive PLL clocks before invoking this proc.
+# No false paths; no timing exception for gated output; inspect generated clock source.
+proc expro02_psram_constraints {clk48_source} {
+    if {[get_collection_size $clk48_source] != 1} {
+        error "PSRAM clock source must select exactly one 48 MHz pin or port"
+    }
+    foreach bank {0 1} {
+        set gname [format {expro02_cram%d_fwd} $bank]
+        set cport [get_ports [format {cram%d_clk} $bank]]
+        if {[get_collection_size $cport] != 1} {
+            error "PSRAM forwarded clock pin not found"
+        }
+        create_generated_clock -name $gname -source $clk48_source -divide_by 1 $cport
+        set gclk [get_clocks $gname]
+        set controls {}
+        foreach suffix {adv_n cre ce0_n ce1_n oe_n we_n ub_n lb_n} {
+            lappend controls [format {cram%d_%s} $bank $suffix]
+        }
+        set outgoing [get_ports [concat $controls [list [format {cram%d_a[*]} $bank] [format {cram%d_dq[*]} $bank]]]]
+        set incoming [get_ports [list [format {cram%d_dq[*]} $bank] [format {cram%d_wait} $bank]]]
+        if {[get_collection_size $outgoing] != 30 || [get_collection_size $incoming] != 17} {
+            error "PSRAM bus pin selection failed; confirm bus name syntax"
+        }
+        # 48 MHz worst device input setup: CE# 4ns, other inputs 3ns;
+        # 2ns hold. Add 1ns relative board skew allowance, unmeasured.
+        # Output launch uses negedge FFs; do not change output delay clock edge.
+        set_output_delay -clock $gclk -max 5.0 $outgoing
+        set_output_delay -clock $gclk -min -3.0 $outgoing
+        # DQ tACLK and WAIT tKHTL both max 9ns; +2ns estimated total flight.
+        # Min 0ns is conservative vs device output hold 2ns; include WAIT.
+        set_input_delay -clock $gclk -max 11.0 $incoming
+        set_input_delay -clock $gclk -min 0.0 $incoming
+    }
+}
+# Example only: expro02_psram_constraints [get_pins {exact_pll_instance|outclk[0]}]
+# Use real PLL pin name from report_clocks / netlist, never a guessed hierarchy.
+# Apply derive_clock_uncertainty once all generated clocks have been defined.
+# Check all corners and unconstrained paths; review clock pulse widths,
+# internal posedge->negedge phase staging, post-fit DDR DQ output enable,
+# and WAIT/DQ capture path jointly. Verify the generated clock is propagated
+# from the 48 MHz source through the negedge-enable gate and pad.
+

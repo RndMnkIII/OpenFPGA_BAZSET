@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Opa Opa (MC-8123, 317-0042)</name>
+  <setname>opaopa</setname>
+  <rom index="0" zip="opaopa.zip" type="merged" md5="0be8f107b47ca34bb22d937ae5987dfd">
+    <part crc="6BC41D6E" name="epr-11050.ic5" />
+    <part crc="395C1D0A" name="epr-11051.ic4" />
+    <part crc="4CA132A2" name="epr-11052.ic3" />
+    <part crc="A165E2EF" name="epr-11053.ic2" />
+    <part crc="6BC41D6E" name="epr-11050.ic5" />
+    <part crc="395C1D0A" name="epr-11051.ic4" />
+    <part crc="4CA132A2" name="epr-11052.ic3" />
+    <part crc="A165E2EF" name="epr-11053.ic2" />
+    <part crc="024B1244" name="epr-11054.ic7" />
+    <part crc="D6312538" name="317-0042.key" />
+    <part>c3 ff ff ff</part>
+  </rom>
+</misterromdescription>

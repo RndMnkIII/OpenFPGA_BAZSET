@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Lode Runner III (Japan)</name>
+  <setname>ldrun3jc</setname>
+  <manufacturer>Irem, 1984-1986</manufacturer>
+  <mameversion>0289</mameversion>
+  <rom md5="6e2bde23805f99954fccd6215a71923b" index="0" zip="ldrun3jc.zip|ldrun3.zip">
+    <part>02fffd62</part>
+    <part crc="9cdd7c9f" name="ldrun3jc/lr3-a-4e-c" />
+    <part crc="858b339f" name="ldrun3jc/lr3-a-4d-c" />
+    <part crc="63052776" name="ldrun3jc/lr3-a-4b-c" />
+    <part crc="63052776" name="ldrun3jc/lr3-a-4b-c" />
+    <part crc="9cdd7c9f" name="ldrun3jc/lr3-a-4e-c" />
+    <part crc="858b339f" name="ldrun3jc/lr3-a-4d-c" />
+    <part crc="63052776" name="ldrun3jc/lr3-a-4b-c" />
+    <part crc="63052776" name="ldrun3jc/lr3-a-4b-c" />
+    <part crc="28be68cd" name="lr3-a-3d" />
+    <part crc="cb7186b7" name="lr3-a-3f" />
+    <part crc="28be68cd" name="lr3-a-3d" />
+    <part crc="cb7186b7" name="lr3-a-3f" />
+    <interleave output="32">
+      <part crc="f9b74dee" name="lr3-n-2a" map="0001" />
+      <part crc="fef707ba" name="lr3-n-2c" map="0010" />
+      <part crc="af3d27b9" name="lr3-n-2b" map="0100" />
+      <part crc="af3d27b9" name="lr3-n-2b" map="1000" />
+    </interleave>
+    <interleave output="32">
+      <part crc="f9b74dee" name="lr3-n-2a" map="0001" />
+      <part crc="fef707ba" name="lr3-n-2c" map="0010" />
+      <part crc="af3d27b9" name="lr3-n-2b" map="0100" />
+      <part crc="af3d27b9" name="lr3-n-2b" map="1000" />
+    </interleave>
+    <interleave output="32">
+      <part crc="63f070c7" name="ldrun3j/lr3-b-4k" map="0001" />
+      <part crc="eab7ad91" name="ldrun3j/lr3-b-3n" map="0010" />
+      <part crc="1a460a46" name="ldrun3j/lr3-b-4c" map="0100" />
+      <part crc="1a460a46" name="ldrun3j/lr3-b-4c" map="1000" />
+    </interleave>
+    <interleave output="32">
+      <part crc="63f070c7" name="ldrun3j/lr3-b-4k" map="0001" />
+      <part crc="eab7ad91" name="ldrun3j/lr3-b-3n" map="0010" />
+      <part crc="1a460a46" name="ldrun3j/lr3-b-4c" map="0100" />
+      <part crc="1a460a46" name="ldrun3j/lr3-b-4c" map="1000" />
+    </interleave>
+    <interleave output="32">
+      <part crc="63f070c7" name="ldrun3j/lr3-b-4k" map="0001" />
+      <part crc="eab7ad91" name="ldrun3j/lr3-b-3n" map="0010" />
+      <part crc="1a460a46" name="ldrun3j/lr3-b-4c" map="0100" />
+      <part crc="1a460a46" name="ldrun3j/lr3-b-4c" map="1000" />
+    </interleave>
+    <interleave output="32">
+      <part crc="63f070c7" name="ldrun3j/lr3-b-4k" map="0001" />
+      <part crc="eab7ad91" name="ldrun3j/lr3-b-3n" map="0010" />
+      <part crc="1a460a46" name="ldrun3j/lr3-b-4c" map="0100" />
+      <part crc="1a460a46" name="ldrun3j/lr3-b-4c" map="1000" />
+    </interleave>
+    <part repeat="0x10000">FF</part>
+    <part crc="f02d7167" name="lr3-b-1m" />
+    <part crc="9e37f181" name="lr3-b-1n" />
+    <part crc="5b11c41d" name="lr3-b-1l" />
+    <part crc="e880b86b" name="lr3-n-2l" />
+    <part crc="047ee051" name="lr3-n-2k" />
+    <part crc="69ad8678" name="lr3-n-2m" />
+    <part repeat="0x300">FF</part>
+    <part crc="e01f69e2" name="lr3-b-5p" />
+  </rom>
+</misterromdescription>

@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-15",
+  "status": "owner-local exact MRA output parity",
+  "sha256_by_set": {
+    "arkarea": "d1c8c01926f2a8dbe9fb84c2f2a731551189a76e5f32cff29fb132ceb769e17e",
+    "robokidj": "c47875697fc5245c6b02204a2e4ea10f634e97fe2d4896da10c4c83048da07e2",
+    "mnight": "5874755ab10d076ce52821050971505456097926906689601ad7f8435f6847a1",
+    "robokidj3": "30336523101085281c1d32ccf0deaadb12cb02605678caf45f1d8f88c0d5caac",
+    "ninjakd2a": "5ab95cd600cb7574b93fd4e8e45427b401a4a75971258295ed9dbb11b9405398",
+    "mnightj": "7c1588ba112d7cf904ea6a12c5f3563bd9d0a0be5a3c50be52a8778acfe5fb97",
+    "robokid": "687cd3e6c62afe732de006ea938b3f056ed2fe5076c3b6b8094e9377eb36be8f",
+    "omegafs": "e22d8a0c7f53d2660252ebcbbee83a25a5a9fe8b4a462cc718b7bba403ed9c6f",
+    "robokidj2": "cf7c4fa3d37a36fcc8e1e1b59f8e055b6f5fb7088b897867198cb3f927ee24c9",
+    "omegaf": "ef0e927edd9f3b18387a37390e98841125f15d5ee1a8edbb62fed49ec72a0bcd",
+    "ninjakd2b": "f95030403b3feec4228829985c772db699f032a5b196e15a3b5072be463b799e",
+    "omegafa": "84c90e4e9f1736aa64faaa7d36654719042d10783ceabc93f5a334835e6b8d05"
+  }
+}

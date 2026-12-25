@@ -10,7 +10,7 @@
 
 **KANEKO • 1992 • ANALOGUE POCKET**
 
-![CORE](https://img.shields.io/badge/CORE-M15%20(0.1.0--m15)-8b5cf6?style=for-the-badge) ![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-Full%20release-2ea44f?style=for-the-badge)
+![CORE](https://img.shields.io/badge/CORE-M15%20(0.1.1--m15)-8b5cf6?style=for-the-badge) ![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-Full%20release-2ea44f?style=for-the-badge)
 
 M15 is a full public release. Timing closure and full hardware qualification remain unconfirmed.
 
@@ -23,6 +23,9 @@ M15 is a full public release. Timing closure and full hardware qualification rem
 [Controls](#play-controls) &nbsp; · &nbsp; [Setup](#pocket-setup) &nbsp; · &nbsp; [Playing tips](#play-tips) &nbsp; · &nbsp; [Hardware](#arcade-board) &nbsp; · &nbsp; [Gallery](#arcade-gallery)
 
 </div>
+
+
+**ROM generation:** [MRA recipes and compatibility notes](mra/README.md) (the existing ROM Builder remains available where applicable).
 
 ---
 
@@ -195,3 +198,7 @@ Follow my arcade builds on [Patreon](https://www.patreon.com/c/bazset) for Quips
 **Happy Gaming!**
 
 </div>
+
+
+### 0.1.1-m15 — artwork-only update (2026-12-17)
+Reframed the existing arcade artwork and regenerated the exact native 521 × 165 grayscale marquee. FPGA bitstream, MRA recipes and ROM builder are unchanged.

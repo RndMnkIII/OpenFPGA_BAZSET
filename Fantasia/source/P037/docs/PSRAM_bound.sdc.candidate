@@ -1,0 +1,81 @@
+# EXPRO02 Pocket physical PSRAM constraints -- staging candidate.
+# Requires externally recorded exact MAP source-lock + live gate proof.
+# No map.rpt or verification log access from normal SDC/FIT/STA. This file
+# deliberately does not auto-call; core_constraints.sdc must invoke after
+# derive_pll_clocks and before final derive_clock_uncertainty.
+# Device timing envelope: 5/-3/11/0 ns includes estimated board allowances.
+# No board-measured timing or physical closure is claimed by this SDC.
+proc expro02_psram_bound_one {tag coll} {
+ if {[get_collection_size $coll]!=1} {
+  error "EXPRO02_PSRAM_BOUND $tag count=[get_collection_size $coll], expected one"
+ }
+ foreach_in_collection n $coll {return $n}
+}
+proc expro02_psram_bound_exact_port {name} {
+ set c [get_ports -nowarn [list $name]]
+ set n [expro02_psram_bound_one $name $c]
+ if {[get_node_info -name $n] ne $name} {error "EXPRO02_PSRAM_BOUND exact port mismatch $name"}
+ return $c
+}
+proc expro02_psram_bound_names {b} {
+ set out {}
+ set in {}
+ foreach s {adv_n cre ce0_n ce1_n oe_n we_n ub_n lb_n} {
+  lappend out [format {cram%d_%s} $b $s]
+ }
+ for {set i 16} {$i<=21} {incr i} {lappend out [format {cram%d_a[%d]} $b $i]}
+ for {set i 0} {$i<16} {incr i} {
+  set n [format {cram%d_dq[%d]} $b $i]
+  lappend out $n
+  lappend in $n
+ }
+ lappend in [format {cram%d_wait} $b]
+ return [list $out $in]
+}
+proc expro02_psram_bound_constraints {} {
+ # Clock identity frozen from actual P007 semantic PLL outclk[0], NOT chosen
+ # by frequency or phase. A changed mapped name must fail and be re-audited.
+ set sys_name {ic|clocks|game_pll|general[0].gpll~PLL_OUTPUT_COUNTER|divclk}
+ set sys_sel [get_clocks -nowarn [list $sys_name]]
+ set sys [expro02_psram_bound_one SYS_CLOCK $sys_sel]
+ if {[get_clock_info -name $sys] ne $sys_name} {error "EXPRO02_PSRAM_BOUND SYS clock selector alias"}
+ set src [get_clock_info -targets $sys]
+ set src_id [expro02_psram_bound_one SYS_TARGET $src]
+ if {[get_node_info -name $src_id] ne $sys_name} {error "EXPRO02_PSRAM_BOUND SYS target selector alias"}
+ # Independent timing sanity; no alternate selector/fallback.
+ if {abs([get_clock_info -period $sys]-20.827)>0.025} {error "EXPRO02_PSRAM_BOUND unexpected SYS period"}
+ foreach b {0 1} {
+  set cport [format {cram%d_clk} $b]
+  set cp($b) [expro02_psram_bound_exact_port $cport]
+  set g($b) [format {expro02_cram%d_fwd} $b]
+  if {[get_collection_size [get_clocks -nowarn $g($b)]]!=0} {error "EXPRO02_PSRAM_BOUND clock collision $g($b)"}
+  lassign [expro02_psram_bound_names $b] out in
+  foreach n [lsort -unique [concat $out $in]] {expro02_psram_bound_exact_port $n}
+  set op($b) [get_ports -nowarn $out]
+  set ip($b) [get_ports -nowarn $in]
+  if {[get_collection_size $op($b)]!=30 || [get_collection_size $ip($b)]!=17} {error "EXPRO02_PSRAM_BOUND bus count mismatch bank $b"}
+ }
+ # The per-bank negedge gate FF and combinational AND branch were reconciled
+ # separately against locked MAP source and exact graph. No false path for
+ # the enable, phase staging or synchronous DQ/WAIT pair.
+ foreach b {0 1} {
+  # P026: CRAM clock pins are driven by dedicated PLL output general[3] (-4.5 ns).
+  set cram_pll {ic|clocks|game_pll|general[3].gpll~PLL_OUTPUT_COUNTER|divclk}
+  set cram_src [get_clock_info -targets [get_clocks $cram_pll]]
+  create_generated_clock -name $g($b) -master_clock $cram_pll -source $cram_src -divide_by 1 $cp($b)
+  set gc [get_clocks -nowarn $g($b)]
+  set id [expro02_psram_bound_one $g($b) $gc]
+  if {[get_clock_info -name $id] ne $g($b)} {error "EXPRO02_PSRAM_BOUND generated clock selector alias"}
+  # Falling-edge launch of outputs into external rising-edge memory clock.
+  set_output_delay -clock $gc -max 5.0 $op($b)
+  set_output_delay -clock $gc -min -3.0 $op($b)
+  # Device-driven rising-edge DQ/WAIT checked to next SYS sampling edge.
+  set_input_delay -clock $gc -max 11.0 $ip($b)
+  set_input_delay -clock $gc -min 0.0 $ip($b)
+ }
+ # Parent invokes derive_clock_uncertainty once all generated clocks exist.
+ # Post-fit requirements: exact source/propgation graph, gate duty/pulse,
+ # gate enable and all phase staging min/max, OE turnaround, DQ/WAIT and
+ # full PCB margin at all corners. No uncertainty/exception override here.
+}
+

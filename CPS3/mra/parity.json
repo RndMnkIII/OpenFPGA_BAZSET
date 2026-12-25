@@ -1,0 +1,22 @@
+{
+  "method": "Independent XML lane reconstruction matched native Windows builder output by SHA-256 and length.",
+  "builder_sha256": "ea7d09b3100860353f3fd89987d020a108f2267331f2fae458fc06bd76762b6c",
+  "games": {
+    "jojoba": {
+      "output": "Assets/cps3/common/JoJo's Bizarre Adventure (Europe 991015, NO CD).rom",
+      "sha256": "4bde77ca3af1915672dcf1815891c6df298b3874ee147e61f095cf552e00ab21",
+      "bytes": 67633184,
+      "crc32": "9bd649ec",
+      "header": "0000010021004100610081008100000023323ee3030219720197000000000000",
+      "recipe_sha256": "7331c3ed25083004b69c150ccacff1c564ee435fd7f1f0f60438054574ac5e59"
+    },
+    "sfiii3n": {
+      "output": "Assets/cps3/common/Street Fighter III - 3rd Strike (Japan 990608, NO CD).rom",
+      "sha256": "a27b5adb3f7ad93489a4b529495ac2c1a8481dac79fc18da5133b2d6d66958fa",
+      "bytes": 84410400,
+      "crc32": "882a5183",
+      "header": "000001002100410061008100a1000000a55432b40c129981019f000000000000",
+      "recipe_sha256": "ab55711c33bd7f100a07e8affd031f96edecf6b24a4ff5c15bdd1a57b7b22aa8"
+    }
+  }
+}

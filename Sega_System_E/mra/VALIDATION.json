@@ -1,0 +1,99 @@
+{
+  "qualification": "Actual on-device conversion using lawful owner-local MAME archives; no game ROM data transferred or retained in this repository.",
+  "converter": "mist-devel/mra-tools-c Windows executable pinned at cbd01ba45bd9fd6b30efe867bc3a7e8c50819a9a; synthetic Linux comparison separately used sebdel/mra-tools-c at 1452b094a438bcb88405905772f6a87d54bd5e56.",
+  "scope": "Exact generated ROM size and expected published digest; not a new Pocket gameplay test.",
+  "total": 9,
+  "passed": 9,
+  "results": [
+    {
+      "name": "Astro Flash (Japan).mra",
+      "size": 303108,
+      "algo": "sha256",
+      "digest": "bdc9b9b8ea1812d104bab39fec88b07e4006ba8607a847ca8f3928f2a1ea9902",
+      "actual_size": 303108,
+      "actual_digest": "bdc9b9b8ea1812d104bab39fec88b07e4006ba8607a847ca8f3928f2a1ea9902",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "fantzn2.mra",
+      "size": 303108,
+      "algo": "sha256",
+      "digest": "e931467414057720e7a6e8b8d4d4ba9202777801e510d20c139277feccb5eda1",
+      "actual_size": 303108,
+      "actual_digest": "e931467414057720e7a6e8b8d4d4ba9202777801e510d20c139277feccb5eda1",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "hangonjr.mra",
+      "size": 303108,
+      "algo": "sha256",
+      "digest": "d063e80f3550f75a21d44d7d58276036ab2c1ef8e972bc0e91132b9ad369114d",
+      "actual_size": 303108,
+      "actual_digest": "d063e80f3550f75a21d44d7d58276036ab2c1ef8e972bc0e91132b9ad369114d",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "megrescu.mra",
+      "size": 303108,
+      "algo": "sha256",
+      "digest": "d9c9dac8be73baa3c374d4a9e593c0dbc30a1b8a6f699d8af381e8d976625bf5",
+      "actual_size": 303108,
+      "actual_digest": "d9c9dac8be73baa3c374d4a9e593c0dbc30a1b8a6f699d8af381e8d976625bf5",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "opaopa.mra",
+      "size": 303108,
+      "algo": "sha256",
+      "digest": "9fa1b804a71d47cfcc5e6db53af9ebf2324479d911bb4093481650df83ae1905",
+      "actual_size": 303108,
+      "actual_digest": "9fa1b804a71d47cfcc5e6db53af9ebf2324479d911bb4093481650df83ae1905",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "ridleofp.mra",
+      "size": 303108,
+      "algo": "sha256",
+      "digest": "b51b96398e7b040746a89b3658400f6d4fbaf7b5c8b886696046735fbe718de2",
+      "actual_size": 303108,
+      "actual_digest": "b51b96398e7b040746a89b3658400f6d4fbaf7b5c8b886696046735fbe718de2",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "slapshtr.mra",
+      "size": 303108,
+      "algo": "sha256",
+      "digest": "b1e2ebbaa834e7163b20da98669b0ee13daf010fbd014361e2969ee1a4c2c06b",
+      "actual_size": 303108,
+      "actual_digest": "b1e2ebbaa834e7163b20da98669b0ee13daf010fbd014361e2969ee1a4c2c06b",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "tetrisse.mra",
+      "size": 303108,
+      "algo": "sha256",
+      "digest": "eb1ba43a20dc7e53a2ef0d7ed4efffacdd1e2aac46d5926552315828a716bbb1",
+      "actual_size": 303108,
+      "actual_digest": "eb1ba43a20dc7e53a2ef0d7ed4efffacdd1e2aac46d5926552315828a716bbb1",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "transfrm.mra",
+      "size": 303108,
+      "algo": "sha256",
+      "digest": "77166bf3828fd25a834d602eb3c42571fe671a72c8bd91a2b67cb3a894015ae1",
+      "actual_size": 303108,
+      "actual_digest": "77166bf3828fd25a834d602eb3c42571fe671a72c8bd91a2b67cb3a894015ae1",
+      "returncode": 0,
+      "status": "PASS"
+    }
+  ]
+}

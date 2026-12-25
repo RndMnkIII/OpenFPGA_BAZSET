@@ -1,0 +1,41 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Time Scanner (Set 3, Japan, System 16B) (FD1089B 317-0024)</name>
+  <setname>timescan3</setname>
+  <rom index="0" zip="timescan3.zip|timescan.zip"><part>02 10 00 00 ff ff ff ff ff ff ff ff 80 80 00 80 01 02 80 80 11 12 16 16 13 14 00 00 07 05 06 00 00 01 04 03 00 00 00 00 00 00 00 00 0f 0d 0e 00 00 09 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 03 03 00 00 08 8f 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="7be282cf" name="epr-10559.a4" />
+        <part crc="f4c38aa1" name="epr-10560.a5" />
+        <part crc="cb45981f" name="epr-10561.a6" />
+        <part repeat="0x68000">00</part>
+        <part crc="f8bc7db8" name="epr-10556.a1" />
+        <part crc="cbf8dbea" name="epr-10557.a2" />
+        <part crc="d63c8eb7" name="epr-10558.a3" />
+        <part repeat="0x88000">00</part>
+        <part crc="3f5028bf" name="epr-10562.a7" />
+        <part repeat="0x2000">00</part>
+        <part crc="dcd41d24" name="317-0024.key" />
+        <part repeat="0xD4000">00</part>
+        <part crc="07dccc37" name="epr-10543.b9" />
+        <part repeat="0x38000">00</part>
+        <part crc="84fb9a3a" name="epr-10544.b10" />
+        <part repeat="0x38000">00</part>
+        <part crc="c8694bc0" name="epr-10545.b11" />
+        <part repeat="0x78000">00</part>
+        <part crc="6fcbb9f7" name="epr-10552.b5" />
+        <part repeat="0x8000">00</part>
+        <part crc="8a220a9f" name="epr-10553.b6" />
+        <part repeat="0x8000">00</part>
+        <part crc="dc64f809" name="epr-10554.b7" />
+        <part repeat="0x8000">00</part>
+        <part crc="2143c471" name="epr-10555.b8" />
+        <part repeat="0xC8000">00</part>
+        <part crc="aa150735" name="epr-10548.b1" />
+        <part repeat="0x8000">00</part>
+        <part crc="2f59f067" name="epr-10549.b2" />
+        <part repeat="0x8000">00</part>
+        <part crc="f05069ff" name="epr-10550.b3" />
+        <part repeat="0x8000">00</part>
+        <part crc="435d811f" name="epr-10551.b4" />
+        <part repeat="0xC8000">00</part>
+        <part crc="9db7eddf" name="epr-10563.a8" />
+    </rom>
+</misterromdescription>

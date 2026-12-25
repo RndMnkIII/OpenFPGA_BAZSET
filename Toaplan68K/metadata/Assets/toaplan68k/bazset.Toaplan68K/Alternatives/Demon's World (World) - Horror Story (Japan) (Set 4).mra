@@ -1,0 +1,33 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Toaplan68K 1.0.0 -->
+  <name>Demon's World (World) - Horror Story (Japan) (Set 4)</name>
+  <setname>demonwld3</setname>
+  <rom index="0" zip="demonwld3.zip|demonwld.zip"><part>03 00 00 00 00 00 00 00 00 02 80 80 80 00 01 02 01 02 03 04 05 06 07 00 09 0a 0b 0c 0d 0e 0f 00 16 15 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="397eca1b" name="rom11" />
+        <interleave input="8" output="16">
+            <part crc="2d135376" name="dsp_21.bin" offset="0x0" length="0x800" map="01" />
+            <part crc="79389a71" name="dsp_22.bin" offset="0x0" length="0x800" map="10" />
+        </interleave>
+        <part repeat="0x1000">00</part>
+        <part crc="bc88cced" name="prom12.bpr" />
+        <part crc="a1e17492" name="prom13.bpr" />
+        <part repeat="0x5FC0">00</part>
+        <interleave input="8" output="16">
+            <part crc="84ee5218" name="o16-10-2.bin" offset="0x0" length="0x20000" map="01" />
+            <part crc="cf474cb2" name="o16-09-2.bin" offset="0x0" length="0x20000" map="10" />
+        </interleave>
+        <part repeat="0xB0000">00</part>
+        <interleave input="8" output="32">
+            <part crc="6506c982" name="rom05" offset="0x0" length="0x20000" map="0001" />
+            <part crc="4fc5e5f3" name="rom06" offset="0x0" length="0x20000" map="0010" />
+            <part crc="a3a0d993" name="rom07" offset="0x0" length="0x20000" map="0100" />
+            <part crc="eb53ab09" name="rom08" offset="0x0" length="0x20000" map="1000" />
+        </interleave>
+        <part repeat="0x80000">00</part>
+        <interleave input="8" output="32">
+            <part crc="1b3724e9" name="rom01" offset="0x0" length="0x20000" map="0001" />
+            <part crc="2cacdcd0" name="rom03" offset="0x0" length="0x20000" map="0010" />
+            <part crc="7b20a44d" name="rom02" offset="0x0" length="0x20000" map="0100" />
+            <part crc="76fd3201" name="rom04" offset="0x0" length="0x20000" map="1000" />
+        </interleave>
+    </rom>
+</misterromdescription>

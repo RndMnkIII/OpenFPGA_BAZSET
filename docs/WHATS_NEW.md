@@ -1,7 +1,164 @@
+## December 24, 2026 - Pocket Manager v0.1.5.4
+
+- The manager no longer launches PowerShell, to reduce antivirus triggers. It is still unsigned, so some warnings may remain.
+- Built on v0.1.5.3; catalogue and converters unchanged.
+- [Release and downloads](https://github.com/bazset/OpenFPGA_BAZSET/releases/tag/pocket-manager-public-v0.1.5.4).
+
+## December 25, 2026 - Sega System 16 1.0.0
+
+- Released Sega System 16 1.0.0 (Arcade Multi), 174 sets, owner-tested on Analogue Pocket.
+- Includes a Windows ROM Builder and 174 MRA recipes. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_16/SegaSystem16_Pocket.zip) · [Game guide](../Sega_System_16/README.md)
+
+## December 25, 2026 - Toaplan 68k Multicore 1.0.0
+
+- Released Toaplan 68k Multicore 1.0.0 (Arcade Multi), 74 sets, owner-tested on Analogue Pocket.
+- Includes a Windows ROM Builder and 74 MRA recipes. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Toaplan68K/Toaplan68K_Pocket.zip) · [Game guide](../Toaplan68K/README.md)
+
+## December 25, 2026 - Nintendo VS. System 1.0.0
+
+- Released Nintendo VS. System 1.0.0 (Arcade Multi), 28 sets, owner-tested on Analogue Pocket.
+- Includes a Windows ROM Builder and 28 MRA recipes. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/NintendoVS/NintendoVS_Pocket.zip) · [Game guide](../NintendoVS/README.md)
+
+## December 25, 2026 - Irem M72 1.0.0
+
+- Released Irem M72 1.0.0 (Arcade Multi), 49 sets, owner-tested on Analogue Pocket.
+- Includes a Windows ROM Builder and 49 MRA recipes. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/IremM72/IremM72_Pocket.zip) · [Game guide](../IremM72/README.md)
+
+## December 24, 2026 - Technos 6809 1.0.0
+
+- Released Technos 6809 1.0.0 (Arcade Multi), 36 sets, owner-tested on Analogue Pocket.
+- Includes a Windows ROM Builder and 36 MRA recipes. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Technos6809/Technos6809_Pocket.zip) · [Game guide](../Technos6809/README.md)
+
+## December 17, 2026 - Pocket Manager v0.1.5.2
+
+## December 23, 2026 - Diver Boy 1.0.0
+
+- Released Diver Boy 1.0.0, owner-tested on Analogue Pocket.
+- Includes a Windows ROM Builder and one MRA recipe. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Diver_Boy/DiverBoy_Pocket.zip) · [Game guide](../Diver_Boy/README.md)
+
+## December 23, 2026 - The Outfoxies 1.0.0
+
+- Released The Outfoxies 1.0.0 (World version), owner-tested on Analogue Pocket.
+- Includes a Windows ROM Builder and one MRA recipe. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/The_Outfoxies/Outfoxies_Pocket.zip) · [Game guide](../The_Outfoxies/README.md)
+
+## December 23, 2026 - Mach Breakers 1.0.0
+
+- Released Mach Breakers 1.0.0 (World version), owner-tested on Analogue Pocket.
+- Includes a Windows ROM Builder and one MRA recipe. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mach_Breakers/MachBreakers_Pocket.zip) · [Game guide](../Mach_Breakers/README.md)
+
+## December 23, 2026 - Puckman Multi 1.1.1
+
+- New Puckman Multi marquee, including in the Pocket menu. The core and ROMs are unchanged, so no rebuild is needed.
+
+## December 23, 2026 - Puckman Multi 1.1.0
+
+- The Pac-Man core is now **Puckman Multi**: 159 games, hacks and bootlegs in one multicore.
+- Updating? Run the new ROM Builder, then open Puckman Multi. You can delete `Cores/bazset.PacMan`.
+- Includes a Windows ROM Builder and one MRA recipe per set. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Puckman_Multi/Puckman_Multi_Pocket.zip) · [Game guide](../Puckman_Multi/README.md)
+
+## December 23, 2026 - Chase H.Q. 1.0.0
+
+- Released Chase H.Q. 1.0.0 (World version) for Analogue Pocket.
+- B accelerates, Y brakes, A is turbo and R changes gear.
+- Includes a Windows ROM Builder and one MRA recipe. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Chase_HQ/ChaseHQ_Pocket.zip) · [Game guide](../Chase_HQ/README.md)
+
+## December 23, 2026 - Space Gun 1.0.0
+
+- Released Space Gun 1.0.0 (World version), owner-tested on Analogue Pocket.
+- Includes a Windows ROM Builder and one MRA recipe. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Space_Gun/SpaceGun_Pocket.zip) · [Game guide](../Space_Gun/README.md)
+
+## December 23, 2026 - Pac-Man 1.0.0
+
+- Released Pac-Man 1.0.0 (Midway version), owner-tested on Analogue Pocket.
+- Includes a Windows ROM Builder and one MRA recipe. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Pac_Man/PacMan_Pocket.zip) · [Game guide](../Pac_Man/README.md)
+
+## December 23, 2026 - Capcom CPS III 1.0.0
+
+- Released Capcom CPS III 1.0.0: all six games in one core.
+- Updating from the preview? Rebuild 2nd Impact with the ROM Builder or Pocket Manager. Its ROM has new graphics data. The other five are unchanged.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/CPS3/CPS3_Pocket.zip) · [Game guide](../CPS3/README.md)
+
+## December 20, 2026 - EXPRO-02 Arcade Collection 1.0.0
+
+- Released the EXPRO-02 Arcade Collection 1.0.0: 34 Kaneko/Comad game and revision profiles (Gals Panic, Fantasia, Fantasy '95, Miss World, Super Model, Zip & Zap and more) as one Arcade Multi core.
+- Owner-tested P037 bitstream, unchanged; new grayscale Pocket platform marquee; openfpga-validator 0.7.0 passes.
+- New GitHub and website pages, Pocket Manager catalogue entry and openFPGA Library submission.
+- Known issue: Fantasia's CONTINUE text is upside down.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Fantasia/EXPRO02_Pocket.zip) · [Game guide](../Fantasia/README.md)
+
+## December 20, 2026 - EXPRO-02 P037 V1 candidate
+
+- Added the owner-selected P037 PSRAM row-map candidate, a ROM-free Pocket ZIP, and a dedicated website page.
+- Added a native Windows EXP2 ROM Builder, source, license notices, and per-set MRA/EXP2 documentation.
+- Follow-up qualification: found the exact local missw02.zip; native Windows builder and independent MRA+EXP2 now pass 34/34 real-archive parity, including u81/u80 CRCs 86ca4d5f and 96d40592. Outputs match P037 byte-for-byte.
+- No game ROMs or MAME archives are distributed. Direct MRA conversion is explicitly documented as unsupported for this custom EXP2 container.
+- Candidate only; builder/MRA parity is complete, but P037 physical Pocket boot regression and Rule 65 Manager catalogue/install parity remain pending. Library issue #2429 remains a review request, not acceptance.
+
+
+- Fixed header overlap, sidebar navigation and artwork tile resizing; added icon buttons with Settings at the bottom.
+- Audited 43 color marquees and normalized the collection tile proportions; corrected source-backed gallery choices for 13 reported platforms and introduced exact title matching and read-only previews.
+- Experimental tiles always visible, with downloads controlled by Settings.
+- [Public release and downloads](https://github.com/bazset/OpenFPGA_BAZSET/releases/tag/pocket-manager-public-v0.1.5.2).
+
+## December 17, 2026 - Pocket Manager v0.1.5.1
+
+- Separate in-development and experimental tiles at the bottom; non-installable previews are informational only.
+- Removed generated title cards, added original-source marquee selections, and restored native BAZSET gallery artwork.
+- Corrected Kyugo, Seta 68K, B.Rap Boys and Dooyong release package artwork without changing their bitstreams.
+- [Public release and downloads](https://github.com/bazset/OpenFPGA_BAZSET/releases/tag/pocket-manager-public-v0.1.5.1).
+
+## December 17, 2026 - Pocket Manager v0.1.5
+
+- Improved external MRA imports with assembled-image asm_md5 verification, separate addressed stream exports, and saved MRA activity logs.
+- 28 synthetic regression checks passed and the updater payload was validated; third-party real-archive conversion and Pocket playback remain unverified.
+- [Public release and downloads](https://github.com/bazset/OpenFPGA_BAZSET/releases/tag/pocket-manager-public-v0.1.5).
+
+## December 16, 2026 - Locked 'n Loaded 1.0.0
+
+- [Locked 'n Loaded](../Locked_n_Loaded/) released using the exact owner-accepted L002 bitstream. All four internal timing corners pass, active-player reticles, optional white shot flash and normal coin controls. ROM-free Pocket ZIP, verified Windows builder, grayscale marquee and builder-input MRA. Detailed external hardware and Dock qualification not independently logged. [Arcade website](https://bazset.github.io/OpenFPGA_BAZSET/#locked_n_loaded).
+
+## December 16, 2026 - Dragon Gun 1.0.0
+
+- [Dragon Gun](../Dragon_Gun/) - exact owner-tested Q205 build, four-corner internal timing pass, Windows builder, greyscale Pocket marquee and builder-input MRA. No ROMs included.
+
 <div align="center">
+
+## December 15, 2026 - Seta 68K Arcade Collection 1.0.0
+
+- Owner-tested P069R: timing closed; 27 primary game profiles. ROM-free package includes Windows builder, 27 MRA reference recipes and greyscale Pocket marquee.
+
 <img src="assets/bazset-logo-transparent.png" alt="BAZSET" width="180">
 
 # What's new
+
+## December 15, 2026 — Zero Team USA released
+
+- [Zero Team USA v0.1.0](../Zero_Team_USA/) — native Windows ROM Builder, single canonical ROM recipe and MRA. No ROM files distributed. Owner-tested on Pocket.
+
+## December 15, 2026 - Pocket Manager v0.1.3
+
+- Read-only verification recognizes valid legacy ROM filenames, distinguishes genuinely absent or incompatible ROMs, and accepts authentic original APF metadata. Detailed diagnostics are available in Settings > Open activity logs.
+- Regression fixtures and update-payload validation passed; physical Pocket and full MAME 0.289 split-set conversion testing remain outstanding.
+- [Public release and downloads](https://github.com/bazset/OpenFPGA_BAZSET/releases/tag/pocket-manager-public-v0.1.3).
+
+## December 15, 2026 — Qix and Kyugo Arcade Collection
+
+- [Qix v1.0.0](../Qix/) — owner-tested P015, one qualified MRA.
+- [Kyugo Arcade Collection v1.0.0](../Kyugo_Arcade_Collection/) — owner-tested P001, six qualified MRAs.
+
+Both releases preserve the exact prior hardware-tested bitstreams and native Windows ROM Builders; full corresponding source, credits and ROM-free ZIPs are available. Thanks to RodimusFVC for permission. No Quartus rebuild.
 
 ## December 14, 2026 - Meikyū Jima released
 
@@ -101,7 +258,7 @@ All 32 projects now have quick links and testing notes. Try a one-credit challen
 
 ## December 12, 2026 - Permission-pending Pocket ports
 
-Qix and Kyugo Arcade Collection have owner-tested Pocket builds, but public distribution is on hold pending RodimusFVC redistribution permission. The new project placeholders and arcade catalogue show **Awaiting permission**; no source, bitstream or ROM downloads are offered. [Qix request](https://github.com/MiSTer-devel/Arcade-Qix_MiSTer/issues/5) / [Kyugo request](https://github.com/MiSTer-devel/Arcade-Kyugo_MiSTer/issues/4).
+Qix and Kyugo Arcade Collection are now publicly released with RodimusFVC permission; see the December 15 release note above.
 
 ## December 12, 2026 - Six new Pocket marquees
 
@@ -174,7 +331,7 @@ Already playing? [Copy just the menu image](ROM_BUILDER_GUIDE.md#pocket-menu-art
 
 ## New Development Lab entries
 
-- [Space Gun](../Space_Gun/) — in development; no public installable package.
+- [Space Gun](../Space_Gun/) — released as 1.0.0 on December 23, 2026.
 - [Dragon Gun](../Dragon_Gun/) — in development; no public installable package.
 
 ## Published core snapshots
@@ -240,9 +397,9 @@ Public Pocket package with BAZSET branding, mapped bomb controls and ROM Builder
 
 Public ROM-free P024 (0.24.4) package, using the owner-tested FPGA image unchanged. Native ROM Builder verified both World and Japan; highlights authentic arcade slowdown, music, and optional early Toki sprites and other Cutting Room Floor extras. Validator v0.7.0 passed.
 
-### [Capcom CPS III](../CPS3/) · P066
+### [Capcom CPS III](../CPS3/) · 1.0.0 (P1285)
 
-Historical experimental package; New Generation and Red Earth privately tested, other titles unqualified. Newer development separate.
+All six games are supported by the Pocket Manager and the Windows builder.
 
 See each game's documentation for technical history and full qualification details.
 

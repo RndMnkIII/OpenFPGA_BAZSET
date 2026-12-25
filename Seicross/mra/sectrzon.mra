@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Sector Zone</name>
+  <setname>sectrzon</setname>
+  <rom index="0" zip="sectrzon.zip|seicross.zip" md5="419bc6ae03bfc585e40e57933e4ac0d2" type="merged">
+    <part>01 00 00 00</part>
+    <part name="crc_f6c3aeca" crc="f6c3aeca" />
+    <part name="crc_f167f10e" crc="f167f10e" />
+    <part name="crc_ceb3c8f4" crc="ceb3c8f4" />
+    <part name="crc_3112af59" crc="3112af59" />
+    <part name="crc_b494a993" crc="b494a993" />
+    <part name="crc_09d5b9da" crc="09d5b9da" />
+    <part name="crc_13052b03" crc="13052b03" />
+    <part name="crc_019f9651" crc="019f9651" />
+    <part name="crc_fbd9b91d" crc="fbd9b91d" />
+    <part name="crc_2bdef9ad" crc="2bdef9ad" />
+    <part name="crc_4819f0cd" crc="4819f0cd" />
+    <part name="crc_4c268778" crc="4c268778" />
+    <part name="crc_4d218a3c" crc="4d218a3c" />
+    <part name="crc_c550531c" crc="c550531c" />
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>My Hero (bootleg (B22 source-only candidate)</name>
+  <setname>myherobl</setname>
+  <rom index="0" zip="myhero.zip|myherobl.zip" type="merged" md5="6cdcc3549620bc68ecb3a0e9690bf6fe">
+    <part>53 31 80 00 00 00 ff 7e</part>
+    <part crc="af467223" name="myherobl/6.e10" />
+    <part crc="af467223" name="myherobl/6.e10" />
+    <part crc="af467223" name="myherobl/6.e10" />
+    <part crc="af467223" name="myherobl/6.e10" />
+    <part crc="c1d354dc" name="myherobl/1.f2" />
+    <part crc="688c9ede" name="myherobl/2.g2" />
+    <part crc="3cbbaf64" name="epr-6927.96" />
+    <part crc="3cbbaf64" name="epr-6927.96" />
+    <part crc="3cbbaf64" name="epr-6927.96" />
+    <part crc="3cbbaf64" name="epr-6927.96" />
+    <part crc="f19e05a1" name="epr-6921.117" />
+    <part crc="7988adc3" name="epr-6923.04" />
+    <part crc="37f77a78" name="epr-6922.110" />
+    <part crc="42bdc8f6" name="epr-6924.05" />
+    <part crc="f19e05a1" name="epr-6921.117" />
+    <part crc="7988adc3" name="epr-6923.04" />
+    <part crc="37f77a78" name="epr-6922.110" />
+    <part crc="42bdc8f6" name="epr-6924.05" />
+    <part name="b13.r10" crc="9a4861b1" repeat="2" />
+    <part name="b11.r7" crc="0d6f248a" repeat="2" />
+    <part name="x.r8" crc="24537709" repeat="2" />
+    <part crc="648350b8" name="pr-5317.76" />
+    <part repeat="0x300">00</part>
+    <part>20 00 a0 80 80 a0 88 a8 20 00 a0 80 80 a0 88 a8 a8 a0 88 80 a8 a0 88 80 08 88 00 80 80 a0 88 a8 20 00 a0 80 28 a8 08 88 20 00 a0 80 08 88 00 80 28 a8 08 88 a8 a0 88 80 08 88 00 80 a8 a0 88 80 28 a8 08 88 20 00 a0 80 80 a0 88 a8 20 00 a0 80 80 a0 88 a8 80 a0 88 a8 a8 a0 88 80 80 a0 88 a8 88 80 08 00 88 80 08 00 88 80 08 00 08 88 00 80 88 80 08 00 a8 a0 88 80 88 80 08 00 a8 a0 88 80 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part repeat="162560">00</part>
+  </rom>
+</misterromdescription>

@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket recipe generated from the released ROM Builder manifest. No copyrighted ROM data. -->
+  <name>Sheriff</name>
+  <setname>sheriff</setname>
+  <rom index="0" zip="sheriff.zip" md5="none">
+    <part>00 FC 00 00</part>
+    <part name="sh.f1" crc="e79df6e8" />
+    <part name="sh.f2" crc="da67721a" />
+    <part name="sh.g1" crc="3fb7888e" />
+    <part name="sh.g2" crc="585fcfee" />
+    <part name="sh.h1" crc="e59eab52" />
+    <part name="sh.h2" crc="79e69a6a" />
+    <part name="sh.i1" crc="dda7d1e8" />
+    <part name="sh.i2" crc="5c5f3f86" />
+    <part name="sh.j1" crc="0aa8b79a" />
+    <part repeat="7168">00</part>
+    <part name="sh.snd" crc="75731745" />
+    <part name="82s137.3l" crc="820f8cdd" />
+    <part repeat="1024">00</part>
+    <part>84 3B 06 79</part>
+  </rom>
+</misterromdescription>

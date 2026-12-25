@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Gorkans</name>
+  <setname>gorkans</setname>
+  <rom index="0" md5="none" zip="gorkans.zip|mrtnt.zip">
+    <part crc="55100b18" name="gorkans8.rom" />
+    <part crc="b5c604bf" name="gorkans4.rom" />
+    <part crc="b8c6def4" name="gorkans7.rom" />
+    <part crc="4602c840" name="gorkans3.rom" />
+    <part crc="21412a62" name="gorkans6.rom" />
+    <part crc="a013310b" name="gorkans2.rom" />
+    <part crc="122969b2" name="gorkans5.rom" />
+    <part crc="f2524b11" name="gorkans1.rom" />
+    <part repeat="0xC000">00</part>
+    <part crc="39cd0dbc" name="gorkgfx4.rom" />
+    <part crc="33d52535" name="gorkgfx2.rom" />
+    <part crc="4b6b7970" name="gorkgfx3.rom" />
+    <part crc="ed70bb3c" name="gorkgfx1.rom" />
+    <part repeat="0xE000">00</part>
+    <part crc="2fc650bd" name="gorkprom.4" />
+    <part crc="3eb3a8e4" name="gorkprom.1" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="gorkprom.3" />
+    <part repeat="14080">00</part>
+    <part>00 91 00 00 ff ff fb 00 ff ff 00 80 02 80 80 80 01 03 04 02 00 11 15 12 09 0b 0c 0a 05 13 14 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff fb ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

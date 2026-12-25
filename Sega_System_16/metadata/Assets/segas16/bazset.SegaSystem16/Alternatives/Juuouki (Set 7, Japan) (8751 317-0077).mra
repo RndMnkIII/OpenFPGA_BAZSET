@@ -1,0 +1,56 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Juuouki (Set 7, Japan) (8751 317-0077)</name>
+  <setname>altbeastj</setname>
+  <rom index="0" zip="altbeastj.zip|altbeast.zip"><part>02 00 00 00 ff ff ff ff ff fd ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 00 00 07 05 06 00 02 01 04 03 00 00 00 00 00 00 00 00 0f 0d 0e 00 0a 09 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 20 03 04 01 00 20 7f 00 00 00 00 00 ff fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="5bb715aa" name="epr-11885.a7" />
+        <part repeat="0x60000">00</part>
+        <part crc="e1707090" name="epr-11884.a5" />
+        <part repeat="0x80000">00</part>
+        <part crc="2b71343b" name="epr-11671.a10" />
+        <part repeat="0x2000">00</part>
+        <part crc="eef80d68" name="317-0077.c2" />
+        <part repeat="0xD5000">00</part>
+        <part crc="adaa8db5" name="epr-11722.a14" />
+        <part repeat="0x10000">00</part>
+        <part crc="e9ad5e89" name="epr-11736.b14" />
+        <part repeat="0x10000">00</part>
+        <part crc="131a3f9a" name="epr-11723.a15" />
+        <part repeat="0x10000">00</part>
+        <part crc="2e420023" name="epr-11737.b15" />
+        <part repeat="0x10000">00</part>
+        <part crc="6f2ed50a" name="epr-11724.a16" />
+        <part repeat="0x10000">00</part>
+        <part crc="de3d6d02" name="epr-11738.b16" />
+        <part repeat="0x50000">00</part>
+        <part crc="ae3c2793" name="epr-11729.b5" />
+        <part repeat="0x10000">00</part>
+        <part crc="3af62b55" name="epr-11730.b6" />
+        <part repeat="0x10000">00</part>
+        <part crc="2a87744a" name="epr-11731.b7" />
+        <part repeat="0x10000">00</part>
+        <part crc="2fb3e355" name="epr-11732.b8" />
+        <part repeat="0x10000">00</part>
+        <part crc="802cac94" name="epr-11733.b10" />
+        <part repeat="0x10000">00</part>
+        <part crc="76c704d2" name="epr-11734.b11" />
+        <part repeat="0x10000">00</part>
+        <part crc="4fe406aa" name="epr-11735.b12" />
+        <part repeat="0x30000">00</part>
+        <part crc="f8b3684e" name="epr-11725.b1" />
+        <part repeat="0x10000">00</part>
+        <part crc="3cce5419" name="epr-11726.b2" />
+        <part repeat="0x10000">00</part>
+        <part crc="b0390078" name="epr-11727.b3" />
+        <part repeat="0x10000">00</part>
+        <part crc="f3a43fd8" name="epr-11728.b4" />
+        <part repeat="0x10000">00</part>
+        <part crc="676be0cb" name="epr-11717.a1" />
+        <part repeat="0x10000">00</part>
+        <part crc="882864c2" name="epr-11718.a2" />
+        <part repeat="0x10000">00</part>
+        <part crc="339987f7" name="epr-11719.a3" />
+        <part repeat="0x30000">00</part>
+        <part crc="bbd7f460" name="opr-11672.a11" />
+        <part crc="400c4a36" name="opr-11673.a12" />
+    </rom>
+</misterromdescription>

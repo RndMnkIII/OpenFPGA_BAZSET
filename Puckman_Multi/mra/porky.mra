@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Porky</name>
+  <setname>porky</setname>
+  <rom index="0" md5="none" zip="porky.zip">
+    <part crc="00592624" name="pp" offset="0x0" length="0x1000" />
+    <part repeat="0x1000">00</part>
+    <part crc="00592624" name="pp" offset="0x1000" length="0x1000" />
+    <part repeat="0x1000">00</part>
+    <part crc="00592624" name="pp" offset="0x2000" length="0x1000" />
+    <part repeat="0x1000">00</part>
+    <part crc="00592624" name="pp" offset="0x3000" length="0x1000" />
+    <part repeat="0x1000">00</part>
+    <part crc="2efb9861" name="ps" offset="0x0" length="0x1000" />
+    <part repeat="0x1000">00</part>
+    <part crc="2efb9861" name="ps" offset="0x1000" length="0x1000" />
+    <part repeat="0x1000">00</part>
+    <part crc="2efb9861" name="ps" offset="0x2000" length="0x1000" />
+    <part repeat="0x1000">00</part>
+    <part crc="2efb9861" name="ps" offset="0x3000" length="0x1000" />
+    <part repeat="0x1000">00</part>
+    <part crc="a20e3d39" name="pc" offset="0x0" length="0x1000" />
+    <part crc="a20e3d39" name="pc" offset="0x2000" length="0x1000" />
+    <part crc="a20e3d39" name="pc" offset="0x1000" length="0x1000" />
+    <part crc="a20e3d39" name="pc" offset="0x3000" length="0x1000" />
+    <part crc="a20e3d39" name="pc" offset="0x0" length="0x1000" />
+    <part crc="a20e3d39" name="pc" offset="0x2000" length="0x1000" />
+    <part crc="a20e3d39" name="pc" offset="0x1000" length="0x1000" />
+    <part crc="a20e3d39" name="pc" offset="0x3000" length="0x1000" />
+    <part repeat="0x8000">00</part>
+    <part crc="98bce7cc" name="7f" />
+    <part crc="30fe0266" name="4a" />
+    <part repeat="16096">00</part>
+    <part>20 92 0a 00 ff ff 00 ff ff ff 80 80 02 80 80 80 05 03 04 06 00 11 12 16 0d 0b 0c 0e 00 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff 00 ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

@@ -1,0 +1,36 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Bay Route (Set 1, US) (Unprotected)</name>
+  <setname>bayroute1</setname>
+  <rom index="0" zip="bayroute1.zip|bayroute.zip"><part>02 00 00 00 ff ff ff ff ff bd ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 00 00 07 05 06 00 02 01 04 03 00 00 00 00 00 00 00 00 0f 0d 0e 00 0a 09 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 10 03 06 00 00 08 1f 00 00 00 00 00 ff bd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="91c6424b" name="br.a4" />
+        <part crc="9d6fd183" name="br.a5" />
+        <part crc="ed97ad4c" name="br.a6" />
+        <part repeat="0x50000">00</part>
+        <part crc="76954bf3" name="br.a1" />
+        <part crc="5ca1e3d2" name="br.a2" />
+        <part crc="0d362905" name="br.a3" />
+        <part repeat="0x70000">00</part>
+        <part crc="e91e55cb" name="sound.a7" offset="0x0" length="0x8000" />
+        <part repeat="0xD8000">00</part>
+        <part crc="a19943b5" name="opr-12462.a14" />
+        <part repeat="0x30000">00</part>
+        <part crc="62f8200d" name="opr-12463.a15" />
+        <part repeat="0x30000">00</part>
+        <part crc="c8c59703" name="opr-12464.a16" />
+        <part repeat="0x70000">00</part>
+        <part crc="85238af9" name="br_obj0e.b5" />
+        <part crc="d3123315" name="br_obj1e.b6" />
+        <part crc="b73b12cb" name="br_obj2e.b7" />
+        <part crc="d8de78ff" name="br.b8" />
+        <part repeat="0xC0000">00</part>
+        <part crc="098a5e82" name="br_obj0o.b1" />
+        <part crc="cc641da1" name="br_obj1o.b2" />
+        <part crc="84efac1f" name="br_obj2o.b3" />
+        <part crc="a2e238ac" name="br_obj3o.b4" />
+        <part repeat="0xC0000">00</part>
+        <part crc="077e9981" name="sound.a8" />
+        <part crc="3c3f5f41" name="sound.a9" />
+        <part crc="7c251347" name="sound.a10" />
+        <part crc="a602ea2d" name="sound.a11" />
+    </rom>
+</misterromdescription>

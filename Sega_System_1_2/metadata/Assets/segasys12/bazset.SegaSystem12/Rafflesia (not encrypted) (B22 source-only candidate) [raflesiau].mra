@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Rafflesia (not encrypted) (B22 source-only candidate)</name>
+  <setname>raflesiau</setname>
+  <rom index="0" zip="raflesia.zip|raflesiau.zip" type="merged" md5="447704e61cdc75aa0e2eeb6421765088">
+    <part>53 31 02 00 00 00 ff fc</part>
+    <part crc="14387666" name="epr-7420.120" />
+    <part crc="14387666" name="epr-7420.120" />
+    <part crc="14387666" name="epr-7420.120" />
+    <part crc="14387666" name="epr-7420.120" />
+    <part name="raflesiau/epr-7433.129" crc="6f4931b0" />
+    <part name="raflesiau/epr-7434.130" crc="ec46e21b" />
+    <part name="raflesiau/epr-7435.131" crc="e035ff6b" />
+    <part name="raflesiau/epr-7436.132" crc="6527aae7" />
+    <part name="raflesiau/epr-7437.133" crc="e13dd5e4" />
+    <part name="raflesiau/epr-7438.134" crc="a0aa4729" />
+    <part name="raflesiau/epr-7437.133" crc="e13dd5e4" />
+    <part name="raflesiau/epr-7438.134" crc="a0aa4729" />
+    <part name="raflesiau/epr-7437.133" crc="e13dd5e4" />
+    <part name="raflesiau/epr-7438.134" crc="a0aa4729" />
+    <part name="raflesiau/epr-7437.133" crc="e13dd5e4" />
+    <part name="raflesiau/epr-7438.134" crc="a0aa4729" />
+    <part crc="f09fc057" name="epr-7407.117" />
+    <part crc="819fedb8" name="epr-7409.04" />
+    <part crc="3189f33c" name="epr-7408.110" />
+    <part crc="ced74789" name="epr-7410.05" />
+    <part crc="f09fc057" name="epr-7407.117" />
+    <part crc="819fedb8" name="epr-7409.04" />
+    <part crc="3189f33c" name="epr-7408.110" />
+    <part crc="ced74789" name="epr-7410.05" />
+    <part crc="bfd5f34c" name="epr-7419.62" />
+    <part crc="f8cbc9b6" name="epr-7418.61" />
+    <part crc="bfd5f34c" name="epr-7419.62" />
+    <part crc="f8cbc9b6" name="epr-7418.61" />
+    <part crc="e63501bc" name="epr-7417.64" />
+    <part crc="093e5693" name="epr-7416.63" />
+    <part crc="e63501bc" name="epr-7417.64" />
+    <part crc="093e5693" name="epr-7416.63" />
+    <part crc="1a8d6bd6" name="epr-7415.66" />
+    <part crc="5d20f218" name="epr-7414.65" />
+    <part crc="1a8d6bd6" name="epr-7415.66" />
+    <part crc="5d20f218" name="epr-7414.65" />
+    <part crc="648350b8" name="pr-5317.76" />
+    <part repeat="0x300">00</part>
+    <part repeat="256">00</part>
+    <part repeat="162560">00</part>
+  </rom>
+</misterromdescription>

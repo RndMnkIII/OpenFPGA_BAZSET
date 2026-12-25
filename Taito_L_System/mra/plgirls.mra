@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Play Girls</name>
+  <setname>plgirls</setname>
+  <manufacturer>Taito, 1988-1993</manufacturer>
+  <mameversion>0289</mameversion>
+  <rom index="0" zip="plgirls.zip">
+    <part name="pg03.ic6" crc="6ca73092" />
+    <part repeat="0xC0000">00</part>
+    <interleave output="16">
+      <part name="pg02.ic9" crc="3cf05ca9" map="01" />
+      <part name="pg01.ic7" crc="79e41e74" map="10" />
+    </interleave>
+    <part repeat="0x100000">00</part>
+    <part repeat="0x80000">00</part>
+    <part repeat="0x20000">00</part>
+    <part repeat="0x80000">00</part>
+    <part repeat="0x800">00</part>
+    <part>03 00 40 FF 3F 00 FF FF 03 03 00 00 00 00 00 00 13 14 0F 10 11 12 05 06 01 02 03 04 08 09 0A 0B 0C 0D 00 00 00 00 00 00 FF FF FF FF FF 00 00 00</part>
+  </rom>
+</misterromdescription>

@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket recipe generated from the released ROM Builder manifest. No copyrighted ROM data. -->
+  <name>American Soccer</name>
+  <setname>asoccer</setname>
+  <rom index="0" zip="idsoccer.zip|asoccer.zip" md5="none">
+    <part>08 FF FF 00</part>
+    <part name="as1.e10" crc="e9d61bbf" />
+    <part name="as2.f10" crc="62b2e4c8" />
+    <part repeat="8192">00</part>
+    <part name="as3.h10" crc="25bbd0d8" />
+    <part name="as4.k10" crc="8d8bdc08" />
+    <part repeat="24576">00</part>
+    <part name="as0.e2" crc="05d613bf" />
+    <part name="200b.p8" crc="2747ca77" />
+    <part name="as5-2.e6" crc="430295c4" />
+    <part name="as6.p3-2" crc="ae577023" />
+    <part name="as7.n3-2" crc="a20ddd9b" />
+    <part name="as8.l3-2" crc="dafad065" />
+    <part name="as9.j3-2" crc="3a2ae776" />
+    <part name="1.ic1" crc="3bb65dc7" />
+    <part repeat="16384">00</part>
+    <part name="3.ic3" crc="27bebba3" />
+    <part name="4.ic4" crc="dd5ffaa2" />
+    <part name="3-2d.d3-2" crc="a433ff62" />
+    <part>01 CA 60 AC</part>
+  </rom>
+</misterromdescription>

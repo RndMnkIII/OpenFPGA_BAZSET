@@ -1,0 +1,8 @@
+Qix (Taito, 1981) BAZSET Analogue Pocket port, P015.
+Upstream: RodimusFVC Arcade-Qix_MiSTer commit 3428e82bb60ac967f814cadc408058313c648b42.
+Retain original notices. CRTC derivative licensed non-commercial, no fee charged.
+Component notices retained; RodimusFVC granted explicit redistribution permission as documented below.
+Arcade art reference: https://gamesdb.launchbox-app.com/games/images/24337-qix.
+No game ROMs included.
+
+Original MiSTer FPGA board and original recipe: RodimusFVC. Pocket adaptation: BAZSET. Permission: https://github.com/MiSTer-devel/Arcade-Kyugo_MiSTer/issues/4 (Qix confirmation: https://github.com/MiSTer-devel/Arcade-Qix_MiSTer/issues/5). Free distribution, full attribution, corresponding source available; review upstream weekly. Existing individual component license notices and Analogue APF terms apply. No game ROMs included.

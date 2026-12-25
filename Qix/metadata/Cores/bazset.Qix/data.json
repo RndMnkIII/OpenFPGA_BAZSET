@@ -1,0 +1,20 @@
+{
+  "data": {
+    "magic": "APF_VER_1",
+    "data_slots": [
+      {
+        "name": "Qix ROM",
+        "id": 0,
+        "required": true,
+        "parameters": 8,
+        "extensions": [
+          "rom"
+        ],
+        "size_exact": 61440,
+        "size_maximum": 61440,
+        "address": "0x00000000",
+        "filename": "qix.rom"
+      }
+    ]
+  }
+}

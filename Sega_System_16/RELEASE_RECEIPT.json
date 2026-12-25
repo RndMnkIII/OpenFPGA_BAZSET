@@ -1,0 +1,29 @@
+{
+  "version": "1.0.0",
+  "build": "T03 bitstreams",
+  "owner_hardware_result": "Owner: T03 test pack, \"ok it works\" on Analogue Pocket (2026-12-25)",
+  "bitstream_sha256": {
+    "Cores/bazset.SegaSystem16/s16a.rbf_r": "c29b02b1d89428c2fc22affe5fbfccbb5cd59c8a441fcad103ec973fe94fbdff",
+    "Cores/bazset.SegaSystem16/s16b.rbf_r": "b28ee9f35606367186085f626c52a6852788b9798a426a39b29e9d22477ec633"
+  },
+  "bitstream_unchanged": true,
+  "metadata_changes_from_tested_pack": "version, date, About/licence text, platform banner polarity, MRA recipes; ROMs removed",
+  "zip_sha256": "1ea1e75424a003388dc6c6772a0c4672669b981ea3e6c4fcd5fa634ae053555c",
+  "zip_bytes": 2116014,
+  "builder_sha256": "e397694a552099e8e3e92aad4d5e3fdc049eb905208fb55dcb77212032ef4943",
+  "rom_outputs_verified": 174,
+  "mra_sets": 174,
+  "mra_parity": "byte-identical to builder output (mra-tools-c)",
+  "roms_in_zip": false,
+  "worst_setup_slack_ns": 0.366,
+  "permissions": "Core by RodimusFVC; permission given to BAZSET (asked on GitHub). Component notices in NOTICE.txt.",
+  "not_done": [
+    "Golden Rule 63 evidence gate",
+    "gameplay screenshots and fun facts"
+  ],
+  "public_core_commit": "eee104cbaf174b1aa172243d85e0ababe87fce97",
+  "manager_adapter_sha256": "99acb54cd11ed6f0f0fce315e17ff26d4b10803691a11336287fd2a2b2d3b20b",
+  "manager_install_test": "174 of 174 sets, isolated card folder, real local ROMs",
+  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)",
+  "library": "Issue openfpga-library/analogue-pocket#2525; validator exit 0; automated PR #2526 merged 2026-12-25"
+}

@@ -1,0 +1,28 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET IremM72 1.0.0 -->
+  <name>Hammerin' Harry</name>
+  <setname>hharry</setname>
+  <rom index="0" zip="hharry.zip"><part>02 00 2a 01 ff ff ff ff bf fd 80 80 80 80 00 01 04 03 02 01 08 07 06 05 0c 0b 0a 09 10 0f 0e 0d 13 14 11 12 16 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 bf fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="80e210e7" name="gen=m81=_a-sp-0.ic14" />
+        <part crc="f463074c" name="gen=m81=_a-l0-v.ic68" />
+        <part repeat="0x10000">00</part>
+        <part crc="bc6ac5f9" name="gen=m81=_a-l1-0.ic67" offset="0x0" length="0x10000" />
+        <part repeat="0x30000">00</part>
+        <part crc="bc6ac5f9" name="gen=m81=_a-l1-0.ic67" offset="0x0" length="0x10000" />
+        <part crc="c52802a5" name="gen=m81=_a-h0-v.ic59" />
+        <part repeat="0x10000">00</part>
+        <part crc="3ae21335" name="gen=m81=_a-h1-0.ic58" offset="0x0" length="0x10000" />
+        <part repeat="0x30000">00</part>
+        <part crc="3ae21335" name="gen=m81=_a-h1-0.ic58" offset="0x0" length="0x10000" />
+        <part crc="ec5127ef" name="gen=m81=_00.ic3" />
+        <part crc="def65294" name="gen=m81=_10.ic5" />
+        <part crc="bb0d6ad4" name="gen=m81=_20.ic12" />
+        <part crc="4351044e" name="gen=m81=_30.ic14" />
+        <part repeat="0x100000">00</part>
+        <part crc="faaacaff" name="gen=m81=_a-v0-0.ic11" />
+        <part repeat="0x20000">00</part>
+        <part crc="c577ba5f" name="gen=m81=_a0.ic50" />
+        <part crc="429d12ab" name="gen=m81=_a1.ic49" />
+        <part crc="b5b163b0" name="gen=m81=_a2.ic51" />
+        <part crc="8ef566a1" name="gen=m81=_a3.ic52" />
+    </rom>
+</misterromdescription>

@@ -1,0 +1,15 @@
+{
+    "video":  {
+                  "magic":  "APF_VER_1",
+                  "scaler_modes":  [
+                                       {
+                                           "aspect_h":  3,
+                                           "width":  320,
+                                           "rotation":  0,
+                                           "mirror":  0,
+                                           "aspect_w":  4,
+                                           "height":  256
+                                       }
+                                   ]
+              }
+}

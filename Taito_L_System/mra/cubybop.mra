@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Cuby Bop (Japan, location test)</name>
+  <setname>cubybop</setname>
+  <manufacturer>Taito, 1988-1993</manufacturer>
+  <mameversion>0289</mameversion>
+  <rom index="0" zip="cubybop.zip">
+    <part name="cb06.6" crc="66b89a85" />
+    <part repeat="0xC0000">00</part>
+    <interleave output="16">
+      <part name="cb09.9" crc="5f831e59" map="01" />
+      <part name="cb07.7" crc="3582de99" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="cb10.10" crc="430510fc" map="01" />
+      <part name="cb08.8" crc="09e18a51" map="10" />
+    </interleave>
+    <part repeat="0x80000">00</part>
+    <part repeat="0x80000">00</part>
+    <part repeat="0x20000">00</part>
+    <part repeat="0x80000">00</part>
+    <part repeat="0x800">00</part>
+    <part>03 00 80 FF 7F 00 FF FF 03 00 00 00 00 00 00 00 13 14 0F 10 11 12 05 06 01 02 03 04 08 09 0A 0B 0C 0D 00 00 00 00 00 00 FF FF FF FF FF 00 00 00</part>
+  </rom>
+</misterromdescription>

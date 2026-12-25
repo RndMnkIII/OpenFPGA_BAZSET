@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Abscam</name>
+  <setname>abscam</setname>
+  <rom index="0" md5="none" zip="abscam.zip|puckman.zip">
+    <part crc="0b102302" name="as0.bin" />
+    <part crc="3116a8ec" name="as4.bin" />
+    <part crc="bc0281e0" name="as1.bin" />
+    <part crc="428ee2e8" name="as5.bin" />
+    <part crc="e05d46ad" name="as2.bin" />
+    <part crc="3ae9a8cb" name="as6.bin" />
+    <part crc="b39eb940" name="as3.bin" />
+    <part crc="16cf1c67" name="as7.bin" />
+    <part repeat="0xC000">00</part>
+    <part crc="61daabe5" name="as8.bin" />
+    <part crc="81d50c98" name="as10.bin" />
+    <part crc="a3bd1613" name="as9.bin" />
+    <part crc="9d802b68" name="as11.bin" />
+    <part repeat="0xE000">00</part>
+    <part crc="2fc650bd" name="82s123.7f" />
+    <part crc="1605b324" name="as4a.bin" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="82s126.1m" />
+    <part repeat="14080">00</part>
+    <part>05 91 01 01 ff ff c9 00 ff ff 00 01 02 80 80 80 01 03 04 02 25 11 12 16 09 0b 0c 0a 00 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff c9 ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

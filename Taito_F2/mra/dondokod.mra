@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Don Doko Don (World, rev 1)</name>
+  <setname>dondokod</setname>
+  <rom index="0" zip="dondokod.zip" type="merged" md5="8602f159c50c292f7ec574078eaece38">
+    <part>01 00</part>
+    <part>00 08 00 00</part>
+    <interleave output="16">
+      <part crc="d0fce87a" name="b95-12.bin" map="10" />
+      <part crc="dad40cd3" name="b95-11-1.bin" map="01" />
+    </interleave>
+    <interleave output="16">
+      <part crc="a46e1f0b" name="b95-10.bin" map="10" />
+      <part crc="6e4e1351" name="b95-14.bin" map="01" />
+    </interleave>
+    <part>01 08 00 00</part>
+    <part crc="67b4e979" name="b95-02.bin" />
+    <part>02 08 00 00</part>
+    <part crc="51c176ce" name="b95-01.bin" />
+    <part>06 08 00 00</part>
+    <part crc="543aa0d1" name="b95-03.bin" />
+    <part>03 01 00 00</part>
+    <part crc="b5aa49e1" name="b95-08.bin" />
+    <part>04 08 00 00</part>
+    <part crc="ac4c1716" name="b95-04.bin" />
+  </rom>
+</misterromdescription>

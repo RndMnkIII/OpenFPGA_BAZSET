@@ -1,0 +1,2 @@
+# Build
+Open source/P015/project/ap_core.qpf with Quartus Prime 17.0.2 Cyclone V support. Run map, fit, STA, then assembler only if timing passes. Source tree contains the upstream files used in the QSF, platform wrappers and final constrained signoff project. Compressed RBF is converted to Pocket bit-reversed byte order. Builder source is in tools. Do not modify the tested bitstream or redistribute ROMs.

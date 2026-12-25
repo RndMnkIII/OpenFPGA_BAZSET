@@ -1,0 +1,35 @@
+{
+  "status": "PASS_PUBLIC_DATA_EXACT_SOURCE_AND_NO_ROM_ARCHIVE_ENTRIES",
+  "executables": {
+    "BAZSET_Locked_n_Loaded_ROM_Builder.exe": {
+      "archive_entries": 958,
+      "embedded_public_data": {
+        "deco74_descriptor.hex": {
+          "bytes": 14336,
+          "sha256": "855532c81395ed564c6ecb964b46c9b22a838044e44104b50288617c7fad48a7"
+        },
+        "lockloadu_recipe.json": {
+          "bytes": 7717,
+          "sha256": "72d6063f937459437cbd85ae743ef7a04538cbfd441940955469493d57c2db4c"
+        }
+      },
+      "prohibited_payload_names": [],
+      "standard_runtime_archive": "base_library.zip"
+    },
+    "LockedNLoaded_Manager_Adapter.exe": {
+      "archive_entries": 958,
+      "embedded_public_data": {
+        "deco74_descriptor.hex": {
+          "bytes": 14336,
+          "sha256": "855532c81395ed564c6ecb964b46c9b22a838044e44104b50288617c7fad48a7"
+        },
+        "lockloadu_recipe.json": {
+          "bytes": 7717,
+          "sha256": "72d6063f937459437cbd85ae743ef7a04538cbfd441940955469493d57c2db4c"
+        }
+      },
+      "prohibited_payload_names": [],
+      "standard_runtime_archive": "base_library.zip"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Technos6809 1.0.0 -->
+  <name>Dark Tower</name>
+  <setname>darktowr</setname>
+  <rom index="0" zip="darktowr.zip"><part>01 01 00 04 ff ff 17 00 ff ff 80 80 80 00 01 80 04 03 01 02 05 06 13 14 0c 0b 09 0a 0d 0e 11 12 16 07 0f 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="8134a472" name="dt.26" />
+        <part crc="5779705e" name="21j-2-3.25" />
+        <part crc="523a5413" name="dt.24" />
+        <part repeat="0x8000">00</part>
+        <part crc="9efa95bb" name="21j-0-1" />
+        <part crc="f5232d03" name="63701.bin" />
+        <part crc="34cbb2d3" name="68705prt.mcu" />
+        <part repeat="0x33800">00</part>
+        <part crc="860b0298" name="dt.20" />
+        <part repeat="0x18000">00</part>
+        <interleave input="8" output="16">
+      <part crc="72c15604" name="dt.78" offset="0x0" length="0x10000" map="01" />
+      <part crc="15bdcb62" name="dt.109" offset="0x0" length="0x10000" map="10" />
+      </interleave>
+    <interleave input="8" output="16">
+      <part crc="c6640aed" name="21j-9" offset="0x0" length="0x10000" map="01" />
+      <part crc="5fb42e7c" name="21j-j" offset="0x0" length="0x10000" map="10" />
+      </interleave>
+    <part crc="34755de3" name="21j-6" />
+        <part crc="904de6f8" name="21j-7" />
+        <part repeat="0x20000">00</part>
+        <interleave input="8" output="16">
+      <part crc="750dd0fa" name="dt.117" offset="0x0" length="0x10000" map="01" />
+      <part crc="7b4bbf9c" name="dt.113" offset="0x0" length="0x10000" map="10" />
+      </interleave>
+    <interleave input="8" output="16">
+      <part crc="22cfa87b" name="dt.116" offset="0x0" length="0x10000" map="01" />
+      <part crc="df3709d4" name="dt.112" offset="0x0" length="0x10000" map="10" />
+      </interleave>
+    <interleave input="8" output="16">
+      <part crc="8a9f1c34" name="dt.115" offset="0x0" length="0x10000" map="01" />
+      <part crc="59032154" name="dt.111" offset="0x0" length="0x10000" map="10" />
+      </interleave>
+    <interleave input="8" output="16">
+      <part crc="cb4f231b" name="21j-d" offset="0x0" length="0x10000" map="01" />
+      <part crc="65c7517d" name="21j-h" offset="0x0" length="0x10000" map="10" />
+      </interleave>
+    </rom>
+</misterromdescription>

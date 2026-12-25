@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>The Togyu (315-5065 (B22 source-only candidate)</name>
+  <setname>thetogyu</setname>
+  <rom index="0" zip="bullfgt.zip|thetogyu.zip" type="merged" md5="c06e1a8d98321fafd09a805e262d977c">
+    <part>53 31 80 00 00 00 ff fc</part>
+    <part name="epr-6077.120" crc="02a37602" />
+    <part name="epr-6077.120" crc="02a37602" />
+    <part name="epr-6077.120" crc="02a37602" />
+    <part name="epr-6077.120" crc="02a37602" />
+    <part name="epr-6071.116" crc="96b57df9" />
+    <part name="epr-6072.109" crc="f7baadd0" />
+    <part name="epr-6073.96" crc="721af166" />
+    <part name="epr-6073.96" crc="721af166" />
+    <part name="epr-6073.96" crc="721af166" />
+    <part name="epr-6073.96" crc="721af166" />
+    <part name="epr-6069.117" crc="fe691e41" />
+    <part name="epr-6070.110" crc="34f080df" />
+    <part name="epr-6069.117" crc="fe691e41" />
+    <part name="epr-6070.110" crc="34f080df" />
+    <part name="epr-6069.117" crc="fe691e41" />
+    <part name="epr-6070.110" crc="34f080df" />
+    <part name="epr-6069.117" crc="fe691e41" />
+    <part name="epr-6070.110" crc="34f080df" />
+    <part name="epr-6089.62" crc="a183e5ff" />
+    <part name="epr-6088.61" crc="b919b4a6" />
+    <part name="epr-6089.62" crc="a183e5ff" />
+    <part name="epr-6088.61" crc="b919b4a6" />
+    <part name="epr-6087.64" crc="2677742c" />
+    <part name="epr-6086.63" crc="76b5a084" />
+    <part name="epr-6087.64" crc="2677742c" />
+    <part name="epr-6086.63" crc="76b5a084" />
+    <part name="epr-6085.66" crc="9c3ddc62" />
+    <part name="epr-6084.65" crc="90e1fa5f" />
+    <part name="epr-6085.66" crc="9c3ddc62" />
+    <part name="epr-6084.65" crc="90e1fa5f" />
+    <part name="pr-5317.76" crc="648350b8" />
+    <part repeat="0x300">00</part>
+    <part>a0 a8 20 28 80 a0 00 20 20 28 00 08 20 28 00 08 a0 a8 20 28 08 28 00 20 88 08 a8 28 88 08 a8 28 a0 a8 20 28 20 28 00 08 28 a8 20 a0 20 28 00 08 a0 a8 20 28 08 28 00 20 88 08 a8 28 88 08 a8 28 28 a8 20 a0 a0 a8 20 28 88 08 a8 28 80 a0 00 20 28 a8 20 a0 08 28 00 20 28 a8 20 a0 80 a0 00 20 20 28 00 08 20 28 00 08 88 08 a8 28 20 28 00 08 08 28 00 20 80 a0 00 20 08 28 00 20 88 08 a8 28 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part repeat="162560">00</part>
+  </rom>
+</misterromdescription>

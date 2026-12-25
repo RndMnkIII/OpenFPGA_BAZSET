@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription><name>Pocket Gals V.I.P (set 2)</name><setname>pgalvipa</setname><mameversion>0289</mameversion><rom index="1"><part>07</part></rom><rom index="0" zip="pgalvipa.zip|pgalvip.zip|galhustl.zip">
+    
+    <interleave input="8" output="16">
+      <part name="pgalvip_3.ue17" crc="a48e8255" map="0001" />
+      <part name="pgalvip_4.ud17" crc="829a2085" map="0010" />
+    </interleave>
+    <part repeat="0x400000"> FF </part>
+    
+      <part name="pgalvip_5.u5" crc="2d6e5a90" />
+    <part repeat="0x180000"> FF </part>
+    
+      <part name="pgalvip_1.ub6" crc="d32a6c0c" />
+    <part repeat="0x60000"> FF </part>
+      <part name="pgalvip_2.uc6" crc="2168e54a" />
+    <part repeat="0x100000"> FF </part>
+    
+    <part repeat="0x200000"> FF </part>
+  </rom></misterromdescription>

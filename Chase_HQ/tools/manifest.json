@@ -1,0 +1,19 @@
+{
+  "game": "Chase H.Q.",
+  "publisher": "Taito, 1988",
+  "core_version": "1.0.0",
+  "mame_version": "chasehq",
+  "asset_directory": "Assets/chasehq/common",
+  "variants": [
+    {
+      "title": "Chase H.Q. (World)",
+      "output": "chasehq.rom",
+      "archives": [
+        "chasehq.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"chasehq.zip\"><interleave output=\"16\"><part name=\"b52-130.36\" crc=\"4e7beb46\" length=\"131072\" map=\"01\" /><part name=\"b52-136.29\" crc=\"2f414df0\" length=\"131072\" map=\"10\" /></interleave><interleave output=\"16\"><part name=\"b52-131.37\" crc=\"aa945d83\" length=\"131072\" map=\"01\" /><part name=\"b52-129.30\" crc=\"0eaebc08\" length=\"131072\" map=\"10\" /></interleave><interleave output=\"16\"><part name=\"b52-132.39\" crc=\"a2f54789\" length=\"65536\" map=\"01\" /><part name=\"b52-133.55\" crc=\"12232f95\" length=\"65536\" map=\"10\" /></interleave><part name=\"b52-137.51\" crc=\"37abb74a\" length=\"65536\" /><interleave output=\"16\"><part name=\"b52-29.27\" crc=\"8366d27c\" length=\"524288\" map=\"12\" /></interleave><interleave output=\"64\"><part name=\"b52-34.5\" crc=\"7d8dce36\" length=\"524288\" map=\"00000012\" /><part name=\"b52-35.7\" crc=\"78eeec0d\" length=\"524288\" map=\"00001200\" /><part name=\"b52-36.9\" crc=\"61e89e91\" length=\"524288\" map=\"00120000\" /><part name=\"b52-37.11\" crc=\"f02e47b9\" length=\"524288\" map=\"12000000\" /></interleave><part name=\"b52-28.4\" crc=\"963bc82b\" length=\"524288\" /><interleave output=\"64\"><part name=\"b52-30.4\" crc=\"1b8cc647\" length=\"524288\" map=\"00000012\" /><part name=\"b52-31.6\" crc=\"f1998e20\" length=\"524288\" map=\"00001200\" /><part name=\"b52-32.8\" crc=\"8620780c\" length=\"524288\" map=\"00120000\" /><part name=\"b52-33.10\" crc=\"e6f4b8c4\" length=\"524288\" map=\"12000000\" /></interleave><part name=\"b52-38.34\" crc=\"5b5bf7f6\" length=\"524288\" /><part name=\"b52-115.71\" crc=\"4e117e93\" length=\"524288\" /><part name=\"b52-114.72\" crc=\"3a73d6b1\" length=\"524288\" /><part name=\"b52-113.73\" crc=\"2c6a3a05\" length=\"524288\" /><part name=\"b52-116.70\" crc=\"ad46983c\" length=\"524288\" /><part name=\"b52-50.66\" crc=\"c189781c\" length=\"65536\" /></rom>",
+      "size": 8650752,
+      "sha256": "7a288b26d1ff3c6f4bcac2bf9cd696880aa6de59f542764dbded561b4716ed41"
+    }
+  ]
+}

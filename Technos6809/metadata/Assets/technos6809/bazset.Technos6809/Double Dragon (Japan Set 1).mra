@@ -1,0 +1,42 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Technos6809 1.0.0 -->
+  <name>Double Dragon (Japan Set 1)</name>
+  <setname>ddragonj</setname>
+  <rom index="0" zip="ddragonj.zip|ddragon.zip"><part>01 00 00 00 ff ff 17 ff ff ff 80 80 80 00 01 80 04 03 01 02 05 06 13 14 0c 0b 09 0a 0d 0e 11 12 16 07 0f 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="42045dfd" name="21j-1-5.26" />
+        <part crc="5779705e" name="21j-2-3.25" />
+        <part crc="3bdea613" name="21j-3.24" />
+        <part crc="728f87b9" name="21j-4-1.23" />
+        <part crc="9efa95bb" name="21j-0-1" />
+        <part crc="f5232d03" name="21jm-0.ic55" />
+        <part repeat="0x34000">00</part>
+        <part crc="7a8b8db4" name="21j-5" />
+        <part repeat="0x18000">00</part>
+        <interleave input="8" output="16">
+      <part crc="7c435887" name="21j-8" offset="0x0" length="0x10000" map="01" />
+      <part crc="5effb0a0" name="21j-i" offset="0x0" length="0x10000" map="10" />
+      </interleave>
+    <interleave input="8" output="16">
+      <part crc="c6640aed" name="21j-9" offset="0x0" length="0x10000" map="01" />
+      <part crc="5fb42e7c" name="21j-j" offset="0x0" length="0x10000" map="10" />
+      </interleave>
+    <part crc="34755de3" name="21j-6" />
+        <part crc="904de6f8" name="21j-7" />
+        <part repeat="0x20000">00</part>
+        <interleave input="8" output="16">
+      <part crc="574face3" name="21j-a" offset="0x0" length="0x10000" map="01" />
+      <part crc="a0a0c261" name="21j-e" offset="0x0" length="0x10000" map="10" />
+      </interleave>
+    <interleave input="8" output="16">
+      <part crc="40507a76" name="21j-b" offset="0x0" length="0x10000" map="01" />
+      <part crc="6ba152f6" name="21j-f" offset="0x0" length="0x10000" map="10" />
+      </interleave>
+    <interleave input="8" output="16">
+      <part crc="bb0bc76f" name="21j-c" offset="0x0" length="0x10000" map="01" />
+      <part crc="3220a0b6" name="21j-g" offset="0x0" length="0x10000" map="10" />
+      </interleave>
+    <interleave input="8" output="16">
+      <part crc="cb4f231b" name="21j-d" offset="0x0" length="0x10000" map="01" />
+      <part crc="65c7517d" name="21j-h" offset="0x0" length="0x10000" map="10" />
+      </interleave>
+    </rom>
+</misterromdescription>

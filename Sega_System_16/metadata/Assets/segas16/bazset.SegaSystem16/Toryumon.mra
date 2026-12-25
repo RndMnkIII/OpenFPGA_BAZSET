@@ -1,0 +1,27 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Toryumon</name>
+  <setname>toryumon</setname>
+  <rom index="0" zip="toryumon.zip"><part>02 00 00 00 ff ff ff ff ff fe ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 00 00 07 05 06 00 02 01 04 03 00 00 00 00 00 00 00 00 0f 0d 0e 00 0a 09 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 40 05 04 00 00 10 7f 00 00 00 00 00 ff fe ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="4f0dee19" name="epr-17689.a2" />
+        <part repeat="0x60000">00</part>
+        <part crc="717d81c7" name="epr-17688.a1" />
+        <part repeat="0x80000">00</part>
+        <part crc="14205388" name="epr-17691.a13" />
+        <part repeat="0xD8000">00</part>
+        <part crc="8f288b37" name="epr-17700.b11" />
+        <part crc="6dfb025b" name="epr-17701.b12" />
+        <part crc="ae0b7eab" name="epr-17702.b13" />
+        <part repeat="0x40000">00</part>
+        <part crc="ee60f244" name="epr-17695.b4" />
+        <part crc="6edb54f1" name="epr-17696.b5" />
+        <part crc="6ccb7b28" name="epr-17697.b6" />
+        <part crc="2694ecce" name="epr-17699.b8" />
+        <part repeat="0x80000">00</part>
+        <part crc="543c4327" name="epr-17692.b1" />
+        <part crc="4a350b3e" name="epr-17693.b2" />
+        <part crc="b296d71d" name="epr-17694.b3" />
+        <part crc="cd4dfb82" name="epr-17698.b7" />
+        <part repeat="0x80000">00</part>
+        <part crc="4f9ba4e4" name="epr-17690.a11" />
+    </rom>
+</misterromdescription>

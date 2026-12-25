@@ -1,0 +1,2 @@
+s16a.rbf_r: worst setup slack +0.672 ns, no negative slack in any reported check
+s16b.rbf_r: worst setup slack +0.366 ns, no negative slack in any reported check

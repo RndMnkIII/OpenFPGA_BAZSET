@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Triple Draw Poker</name>
+  <setname>tdpgal</setname>
+  <rom index="0" zip="tdpgal.zip">
+    <part>47 58 48 57 01 00 0f 00 00 01 00 00 00 00 10 00 00 00 00 20 00 00 00 00 00 00 00 00 2f 2a a4 5f 81 57 e7 02 2b 4c f5 3f 00 00 00 00 00 00 00 00 00 01 10 60 77 34 74 57 00 00 00 00 00 00 00 00</part>
+    <part name="1.bin" crc="7be819fe" length="2048" />
+    <part name="2.bin" crc="70c83a5e" length="2048" />
+    <part name="3.bin" crc="475eb5a0" length="2048" />
+    <part name="4.bin" crc="20a71943" length="2048" />
+    <part name="5.bin" crc="72c4f2dc" length="2048" />
+    <part name="6.bin" crc="fa4e2be4" length="2048" />
+    <part repeat="53248">00</part>
+    <part name="8.bin" crc="d701b1d4" length="2048" />
+    <part name="7.bin" crc="3113bcfd" length="2048" />
+    <part name="bprom.bin" crc="2b4cf53f" length="32" />
+  </rom>
+</misterromdescription>

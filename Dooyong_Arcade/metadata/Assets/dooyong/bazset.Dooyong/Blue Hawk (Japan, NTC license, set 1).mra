@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Blue Hawk (Japan, NTC license, set 1)</name>
+  <setname>bluehawkn</setname>
+  <manufacturer>Dooyong, 1990-1996</manufacturer>
+  <mameversion>0289</mameversion>
+  <rom index="0" zip="bluehawkn.zip|bluehawk.zip">
+    <part>04 FF FF 00</part>
+    <part name="rom19" crc="24149246" offset="0x0" length="0x20000" />
+    <part repeat="0x20000">00</part>
+    <part name="rom1" crc="eef22920" offset="0x0" length="0x10000" />
+    <part name="rom3ntc" crc="31eb221a" offset="0x0" length="0x10000" />
+    <part repeat="0x20000">00</part>
+    <part name="rom4" crc="f7318919" offset="0x0" length="0x20000" />
+    <part repeat="0xA0000">00</part>
+    <interleave output="16">
+      <part name="dy-bh-m3" crc="8809d157" offset="0x0" length="0x80000" map="12" />
+    </interleave>
+    <part repeat="0x180000">00</part>
+    <interleave output="16">
+      <part name="dy-bh-m1" crc="51816b2c" offset="0x0" length="0x80000" map="12" />
+    </interleave>
+    <part repeat="0x180000">00</part>
+    <interleave output="16">
+      <part name="dy-bh-m2" crc="f9daace6" offset="0x0" length="0x80000" map="12" />
+    </interleave>
+    <part repeat="0x80000">00</part>
+    <interleave output="16">
+      <part name="rom6" crc="e6bd9daa" offset="0x0" length="0x20000" map="01" />
+      <part name="rom5" crc="5c654dc6" offset="0x0" length="0x20000" map="10" />
+    </interleave>
+    <part repeat="0xc0000">00</part>
+  </rom>
+</misterromdescription>

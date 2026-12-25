@@ -1,0 +1,41 @@
+{
+  "core": {
+    "magic": "APF_VER_1",
+    "metadata": {
+      "platform_ids": [
+        "segas16"
+      ],
+      "shortname": "SegaSystem16",
+      "description": "Sega System 16 Multicore",
+      "author": "bazset",
+      "url": "https://github.com/bazset/OpenFPGA_BAZSET",
+      "version": "1.0.0",
+      "date_release": "2026-12-25"
+    },
+    "framework": {
+      "target_product": "Analogue Pocket",
+      "version_required": "1.1",
+      "sleep_supported": false,
+      "dock": {
+        "supported": true,
+        "analog_output": false
+      },
+      "hardware": {
+        "link_port": false,
+        "cartridge_adapter": -1
+      }
+    },
+    "cores": [
+      {
+        "name": "s16a",
+        "id": 0,
+        "filename": "s16a.rbf_r"
+      },
+      {
+        "name": "s16b",
+        "id": 1,
+        "filename": "s16b.rbf_r"
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket recipe generated from the released ROM Builder manifest. No copyrighted ROM data. -->
+  <name>Markham</name>
+  <setname>markham</setname>
+  <rom index="0" zip="markham.zip" md5="none">
+    <part>01 02 7E 00</part>
+    <part name="tv3.9" crc="59391637" offset="0x0" length="0x2000" />
+    <part name="tvg4.10" crc="1837bcce" offset="0x0" length="0x2000" />
+    <part name="tvg5.11" crc="651da602" offset="0x0" length="0x2000" />
+    <part repeat="0x4000">00</part>
+    <part name="tvg1.5" crc="c5299766" offset="0x0" length="0x2000" />
+    <part repeat="0x2000">00</part>
+    <part name="tvg2.6" crc="b216300a" offset="0x0" length="0x2000" />
+    <part name="tvg6.84" crc="ab933ae5" offset="0x0" length="0x2000" />
+    <part name="tvg7.85" crc="ce8edda7" offset="0x0" length="0x2000" />
+    <part name="tvg8.86" crc="74d1536a" offset="0x0" length="0x2000" />
+    <part repeat="0x6000">00</part>
+    <part name="tvg9.87" crc="42168675" offset="0x0" length="0x2000" />
+    <part name="tvg10.88" crc="fa9feb67" offset="0x0" length="0x2000" />
+    <part name="tvg11.89" crc="71f3dd49" offset="0x0" length="0x2000" />
+    <part repeat="0x6000">00</part>
+    <part name="14-3.99" crc="89d09126" offset="0x0" length="0x100" />
+    <part name="14-4.100" crc="e1cafe6c" offset="0x0" length="0x100" />
+    <part name="14-5.101" crc="2d444fa6" offset="0x0" length="0x100" />
+    <part name="14-1.61" crc="3ad8306d" offset="0x0" length="0x200" />
+    <part name="14-2.115" crc="12a4f1ff" offset="0x0" length="0x200" />
+    <part repeat="0x2b00">00</part>
+    <part>53 3E 1A 20</part>
+  </rom>
+</misterromdescription>

@@ -1,0 +1,19 @@
+{
+  "game": "Diver Boy",
+  "publisher": "Gamart, 1992",
+  "core_version": "1.0.0 (P001)",
+  "mame_version": "0289",
+  "asset_directory": "Assets/diverboy/common",
+  "variants": [
+    {
+      "title": "Diver Boy",
+      "output": "diverboy.rom",
+      "archives": [
+        "diverboy.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"diverboy.zip\" md5=\"none\">\n    <interleave output=\"16\">\n      <part name=\"db_01.bin\" crc=\"6aa11366\" offset=\"0x0\" length=\"0x20000\" map=\"01\" />\n      <part name=\"db_02.bin\" crc=\"45f8a673\" offset=\"0x0\" length=\"0x20000\" map=\"10\" />\n    </interleave>\n    <part name=\"db_05.bin\" crc=\"ffeb49ec\" offset=\"0x8000\" length=\"0x8000\" />\n    <interleave output=\"16\">\n      <part name=\"db_08.bin\" crc=\"7bb96220\" offset=\"0x0\" length=\"0x80000\" map=\"01\" />\n      <part name=\"db_09.bin\" crc=\"12b15476\" offset=\"0x0\" length=\"0x80000\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"db_07.bin\" crc=\"18485741\" offset=\"0x0\" length=\"0x20000\" map=\"01\" />\n      <part name=\"db_10.bin\" crc=\"c381d1cc\" offset=\"0x0\" length=\"0x20000\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"db_06.bin\" crc=\"21b4e352\" offset=\"0x0\" length=\"0x20000\" map=\"01\" />\n      <part name=\"db_11.bin\" crc=\"41d29c81\" offset=\"0x0\" length=\"0x20000\" map=\"10\" />\n    </interleave>\n    <part name=\"db_03.bin\" crc=\"50457505\" offset=\"0x0\" length=\"0x80000\" />\n    <part name=\"db_04.bin\" crc=\"01b81da0\" offset=\"0x0\" length=\"0x20000\" />\n  </rom>",
+      "size": 2523136,
+      "sha256": "37699fe1ef3f38d7aad08e1ed8aeebbcd870fd0081d4d0ba7176c929116ee0d4"
+    }
+  ]
+}

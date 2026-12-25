@@ -1,0 +1,29 @@
+========================================================================
+
+pacman_board.sv - the Pac-Man board family: Namco / Midway Pac-Man and every derivative the core runs
+Copyright (C) 2026 Rodimus
+Based on MAME pacman.cpp (Nicola Salmoria, Stephane Humbert, BSD-3-Clause)
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of this software and associated documentation files (the "Software"),
+to deal in the Software without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, sublicense,
+and/or sell copies of the Software, and to permit persons to whom the
+Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+One board, many variants (the variant byte below): 6.144 MHz pixel clock, 384 x 264 raster (hcnt 080-1FF,
+vcnt 0F8-1FF), Z80 at 3.072 MHz (or the S2650 daughterboard's CPU on the same bus), and the sync bus: the
+1K video RAM / 1K colour RAM / 1K work RAM / sprite registers / I/O at 4000-7FFF are shared by time slots, the
+CPU while 2H (hcnt[1]) is low and the video while it is high; a CPU read in the video half waits.
+Per variant: ROM map, protection / decryption, I/O map, sound board (WSG, AY, SN76496, Super Chick's own Z80).

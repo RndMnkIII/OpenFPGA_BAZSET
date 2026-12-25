@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Metal Black (Japan)</name>
+  <setname>metalbj</setname>
+  <rom index="0" zip="metalbj.zip|metalb.zip" type="merged" md5="ffa260be2205eaa23249052557131092">
+    <part>13 00</part>
+    <part>00 0c 00 00</part>
+    <interleave output="16">
+      <part crc="556f82b2" name="metalba/ic48" map="10" />
+      <part crc="af9ee28d" name="metalbj/d12-11.7" map="01" />
+    </interleave>
+    <interleave output="16">
+      <part crc="e07f5136" name="d12-07.9" map="10" />
+      <part crc="131df731" name="d12-06.6" map="01" />
+    </interleave>
+    <part>07 10 00 00</part>
+    <interleave output="32">
+      <part crc="46b498c0" name="d12-03.14" map="1200" />
+      <part crc="ab66d141" name="d12-04.13" map="0012" />
+    </interleave>
+    <part>02 10 00 00</part>
+    <part crc="b81523b9" name="d12-01.20" />
+    <part>03 02 00 00</part>
+    <part crc="bcca2649" name="d12-13.5" />
+    <part>04 10 00 00</part>
+    <part crc="79263e74" name="d12-02.10" />
+    <part>05 08 00 00</part>
+    <part crc="7fd036c5" name="d12-05.16" />
+  </rom>
+</misterromdescription>

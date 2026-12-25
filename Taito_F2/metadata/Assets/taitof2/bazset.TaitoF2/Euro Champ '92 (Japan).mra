@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Euro Champ '92 (Japan)</name>
+  <setname>euroch92j</setname>
+  <rom index="0" zip="euroch92j.zip|euroch92.zip" type="merged" md5="0a1e89813fe4a32c992a2d370d684bf2">
+    <part>0c 00</part>
+    <part>00 08 00 00</part>
+    <interleave output="16">
+      <part crc="98482202" name="ec92_25.rom" map="10" />
+      <part crc="ae5e75e9" name="ec92_23.rom" map="01" />
+    </interleave>
+    <interleave output="16">
+      <part crc="b986ccb2" name="ec92_26.rom" map="10" />
+      <part crc="5d13f580" name="euroch92j/c80-28.ic5" map="01" />
+    </interleave>
+    <part>07 10 00 00</part>
+    <interleave output="32">
+      <part crc="5759ed37" name="ec92_21.rom" map="1200" />
+      <part crc="d9a0d38e" name="ec92_22.rom" map="0012" />
+    </interleave>
+    <part>02 20 00 00</part>
+    <part crc="219141a5" name="ec92_19.rom" />
+    <part crc="060a8b61" name="c80-02.10" />
+    <part>03 01 00 00</part>
+    <part crc="2db48e65" name="ec92_27.rom" />
+    <part>04 10 00 00</part>
+    <part crc="609938d5" name="c80-03.57" />
+  </rom>
+</misterromdescription>

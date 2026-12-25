@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!--Pocket image recipe for BAZSET Asuka_and_Asuka; source: tools/rom_builder/manifest.json (1.0.3 (P011)); use with standalone MRA tool, not as a MiSTer launch descriptor.-->
+  <name>Galmedes</name>
+  <setname>galmedes</setname>
+  <mameversion>0289</mameversion>
+  <manufacturer>Taito / Visco</manufacturer>
+  <year>1992</year>
+  <!--Required output: Assets/asuka/common/Galmedes.rom; length 2359296 bytes; SHA-256 bf9576e1608a7fed1c25205ea85c5732ee392ee70137f0a511475227a7fceca5-->
+  <rom index="0" zip="galmedes.zip" md5="none">
+    <interleave output="16">
+      <part map="01" crc="32a70753" name="gm-prg1.bin" />
+      <part map="10" crc="fae546a4" name="gm-prg0.bin" />
+    </interleave>
+    <part repeat="0x40000">00</part>
+    <part crc="4da2a407" name="gm-30.rom" />
+    <part crc="d6f56c21" name="gm-snd.bin" />
+    <part crc="3bab0581" name="gm-scn.bin" />
+    <part crc="7a4a1315" name="gm-obj.bin" />
+    <part repeat="0x20000">00</part>
+    <part repeat="0x10000">ff</part>
+  </rom>
+</misterromdescription>

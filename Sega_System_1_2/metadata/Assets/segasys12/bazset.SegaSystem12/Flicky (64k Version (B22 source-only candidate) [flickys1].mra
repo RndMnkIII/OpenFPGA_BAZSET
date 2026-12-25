@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Flicky (64k Version (B22 source-only candidate)</name>
+  <setname>flickys1</setname>
+  <rom index="0" zip="flicky.zip|flickys1.zip" type="merged" md5="d9740ee2a706596a351a3bc42473e668">
+    <part>53 31 00 00 00 00 ff fe</part>
+    <part name="epr-5869.120" crc="6d220d4e" />
+    <part name="epr-5869.120" crc="6d220d4e" />
+    <part name="epr-5869.120" crc="6d220d4e" />
+    <part name="epr-5869.120" crc="6d220d4e" />
+    <part name="ic129" crc="7011275c" />
+    <part name="ic130" crc="e7ed012d" />
+    <part name="ic131" crc="c5e98cd1" />
+    <part name="ic132" crc="0e5122c2" />
+    <part repeat="0x10000">00</part>
+    <part name="epr-5855.117" crc="b5f894a1" />
+    <part name="epr-5856.110" crc="266af78f" />
+    <part name="epr-5855.117" crc="b5f894a1" />
+    <part name="epr-5856.110" crc="266af78f" />
+    <part name="epr-5855.117" crc="b5f894a1" />
+    <part name="epr-5856.110" crc="266af78f" />
+    <part name="epr-5855.117" crc="b5f894a1" />
+    <part name="epr-5856.110" crc="266af78f" />
+    <part name="epr-5868.62" crc="7402256b" />
+    <part name="epr-5867.61" crc="2f5ce930" />
+    <part name="epr-5868.62" crc="7402256b" />
+    <part name="epr-5867.61" crc="2f5ce930" />
+    <part name="epr-5866.64" crc="967f1d9a" />
+    <part name="epr-5865.63" crc="03d9a34c" />
+    <part name="epr-5866.64" crc="967f1d9a" />
+    <part name="epr-5865.63" crc="03d9a34c" />
+    <part name="epr-5864.66" crc="e659f358" />
+    <part name="epr-5863.65" crc="a496ca15" />
+    <part name="epr-5864.66" crc="e659f358" />
+    <part name="epr-5863.65" crc="a496ca15" />
+    <part name="pr-5317.76" crc="648350b8" />
+    <part repeat="0x300">00</part>
+    <part>08 88 00 80 a0 80 a8 88 80 00 a0 20 88 80 08 00 a0 80 a8 88 28 08 20 00 28 08 20 00 a0 80 a8 88 08 88 00 80 80 00 a0 20 80 00 a0 20 88 80 08 00 28 08 20 00 28 08 20 00 28 08 20 00 88 80 08 00 08 88 00 80 a8 88 28 08 a8 88 28 08 80 00 a0 20 28 08 20 00 88 80 08 00 a8 88 28 08 88 80 08 00 08 88 00 80 80 00 a0 20 a8 88 28 08 80 00 a0 20 28 08 20 00 28 08 20 00 08 88 00 80 88 80 08 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part repeat="162560">00</part>
+  </rom>
+</misterromdescription>

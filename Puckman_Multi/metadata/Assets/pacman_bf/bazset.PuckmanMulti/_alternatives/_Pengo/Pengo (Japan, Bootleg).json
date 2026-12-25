@@ -1,0 +1,13 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 16,
+        "filename": "roms/pengojbl.rom"
+      }
+    ],
+    "memory_writes": []
+  }
+}

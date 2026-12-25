@@ -1,0 +1,8 @@
+BAZSET Technos 6809 1.0.0 - START HERE
+
+1. Copy the Assets, Cores and Platforms folders to the root of your Pocket SD card.
+2. Run BAZSET_Technos6809_ROM_Builder.exe, choose your game version and your MAME ROM ZIP or folder.
+3. Choose the SD card root as the output and press VERIFY & BUILD ROM.
+4. On the Pocket: openFPGA > Arcade Multi > Technos 6809.
+
+No game ROMs are included.

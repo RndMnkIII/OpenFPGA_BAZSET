@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Champion Wrestler (US)</name>
+  <setname>champwru</setname>
+  <manufacturer>Taito, 1988-1993</manufacturer>
+  <mameversion>0289</mameversion>
+  <rom index="0" zip="champwru.zip|champwr.zip">
+    <part name="c01-12.rom" crc="09f345b3" />
+    <part name="c01-04.rom" crc="358bd076" />
+    <part repeat="0xC0000">00</part>
+    <part name="c01-01.rom" crc="f302e6e9" />
+    <part name="c01-02.rom" crc="1e0476c4" />
+    <part name="c01-03.rom" crc="2a142dbc" />
+    <part name="c01-08.rom" crc="810efff8" />
+    <part repeat="0x70000">00</part>
+    <part name="c01-07.rom" crc="5117c98f" />
+    <part name="c01-05.rom" crc="22efad4a" />
+    <part repeat="0x60000">00</part>
+    <part repeat="0x800">00</part>
+    <part>08 00 C0 FF FF 00 FF FF 03 00 00 00 00 00 00 00 06 05 11 12 0D 0C 14 13 10 0F 00 00 00 00 00 00 0B 0A 09 08 04 03 02 01 FF FF FF FF FF 00 00 00</part>
+  </rom>
+</misterromdescription>

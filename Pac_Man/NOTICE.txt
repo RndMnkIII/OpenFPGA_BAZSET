@@ -1,0 +1,8 @@
+Pac-Man (Namco / Midway, 1980) - BAZSET Analogue Pocket port, 1.0.0 / P004.
+Arcade hardware HDL: RodimusFVC, https://github.com/RodimusFVC/Arcade-Pacman_MiSTer
+commit 30b43fde59d6ad624db7432a933437ca05cf56d2, MIT license (kept in each source file).
+Based on MAME research, BSD-3-Clause: Nicola Salmoria, Stephane Humbert, David Haywood.
+T80 CPU core: see its LICENSE file. Analogue APF files: Analogue's terms apply.
+BAZFRAME, Pocket adaptation and ROM Builder: BAZSET.
+Pac-Man and the marquee artwork belong to Bandai Namco Entertainment and their respective owners.
+Not affiliated with or endorsed by them. No game ROMs included.

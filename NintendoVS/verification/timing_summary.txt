@@ -1,0 +1,1 @@
+bitstream.rbf_r: worst setup slack +1.062 ns, worst slack of any check +0.117 ns, no negative slack

@@ -1,0 +1,7 @@
+Puckman Multi - BAZSET Analogue Pocket port, 1.1.0.
+Arcade hardware HDL: RodimusFVC, https://github.com/RodimusFVC/Arcade-Pacman_MiSTer
+commit 30b43fde59d6ad624db7432a933437ca05cf56d2, MIT license. See LICENSES/ for the CPU and sound chip terms.
+Based on MAME research, BSD-3-Clause: Nicola Salmoria, Stephane Humbert, David Haywood and others.
+Analogue APF files: Analogue's terms apply. BAZFRAME, Pocket adaptation and ROM Builder: BAZSET.
+Game names and the marquee artwork belong to their respective owners.
+Not affiliated with or endorsed by them. No game ROMs included.

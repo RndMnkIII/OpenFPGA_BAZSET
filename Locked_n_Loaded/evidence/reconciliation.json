@@ -1,0 +1,103 @@
+{
+  "candidate": "L002",
+  "fit_checkpoint_sha256": "aa74ef44996f3659a996f48b45251545132c352ef91292e0798790cca2989f61",
+  "source_manifest_sha256": "960f752ddc618fa6e20161cfb468efaafd3c584bd6915b718fb3de3155732fa8",
+  "scope": "candidate only; not applied to active source or timing signoff",
+  "inventory_sha256": "81fe93ce59bf9610b33068d49cd4d1eacf96686c9564990dde2a66037157e012",
+  "candidate_sha256": "d6ddecbdd8391981559a80c825d932b3939756f485a9afb359eb85327160cfca",
+  "baseline_pairs": 1554,
+  "fresh_total": 16233,
+  "accepted": 1554,
+  "absent_prior_physical_pairs": [
+    [
+      "dg_pocket_apf_controls:controls|dg_pocket_control_mailbox:pads|ack~DUPLICATE",
+      "dg_pocket_apf_controls:controls|dg_pocket_control_mailbox:pads|ack_sync[0]",
+      "cpu",
+      "pad"
+    ],
+    [
+      "dg_pocket_apf_spi_phy:spi|tx_req~DUPLICATE",
+      "dg_pocket_apf_spi_phy:spi|tx_req_sync[0]",
+      "sys",
+      "pad"
+    ],
+    [
+      "dg_pocket_bank_cdc:bank_cross|dg_pocket_bank_cdc_lane:lane[0].cdc|ack_toggle~DUPLICATE",
+      "dg_pocket_bank_cdc:bank_cross|dg_pocket_bank_cdc_lane:lane[0].cdc|ack_sync[0]",
+      "bank",
+      "sys"
+    ],
+    [
+      "dg_pocket_bank_cdc:bank_cross|dg_pocket_bank_cdc_lane:lane[2].cdc|response_hold[0]",
+      "dg_pocket_native_game_top_resource_p006:game|dg_pocket_native_board_adapter_resource_p006:game|dg_pocket_native_board_resource_p006:board|dg_pocket_native_runtime_resource_p006:memory|dg_pocket_memory_stage_rowtail_p005:stage|dg_pocket_parallel_backend_rowtail_p005:backend|dg_pocket_psram_guard:bank[2].guarded.guard|rdata[0]",
+      "bank",
+      "sys"
+    ],
+    [
+      "dg_pocket_native_banks:banks|dg_pocket_async_bank:ps0|state.POWERUP~DUPLICATE",
+      "banks_init_sync[0]",
+      "bank",
+      "sys"
+    ],
+    [
+      "dg_pocket_native_banks:banks|dg_pocket_async_bank:ps1|state.POWERUP",
+      "banks_init_sync[0]",
+      "bank",
+      "sys"
+    ],
+    [
+      "dg_pocket_native_banks:banks|kaneko_sdram:sd|ready~DUPLICATE",
+      "banks_init_sync[0]",
+      "bank",
+      "sys"
+    ]
+  ],
+  "fresh_alias_pairs": [
+    [
+      "dg_pocket_apf_controls:controls|dg_pocket_control_mailbox:pads|ack",
+      "dg_pocket_apf_controls:controls|dg_pocket_control_mailbox:pads|ack_sync[0]",
+      "cpu",
+      "pad"
+    ],
+    [
+      "dg_pocket_apf_spi_phy:spi|tx_req",
+      "dg_pocket_apf_spi_phy:spi|tx_req_sync[0]",
+      "sys",
+      "pad"
+    ],
+    [
+      "dg_pocket_bank_cdc:bank_cross|dg_pocket_bank_cdc_lane:lane[0].cdc|ack_toggle",
+      "dg_pocket_bank_cdc:bank_cross|dg_pocket_bank_cdc_lane:lane[0].cdc|ack_sync[0]",
+      "bank",
+      "sys"
+    ],
+    [
+      "dg_pocket_bank_cdc:bank_cross|dg_pocket_bank_cdc_lane:lane[2].cdc|response_hold[0]~DUPLICATE",
+      "dg_pocket_native_game_top_resource_p006:game|dg_pocket_native_board_adapter_resource_p006:game|dg_pocket_native_board_resource_p006:board|dg_pocket_native_runtime_resource_p006:memory|dg_pocket_memory_stage_rowtail_p005:stage|dg_pocket_parallel_backend_rowtail_p005:backend|dg_pocket_psram_guard:bank[2].guarded.guard|rdata[0]",
+      "bank",
+      "sys"
+    ],
+    [
+      "dg_pocket_native_banks:banks|dg_pocket_async_bank:ps0|state.POWERUP",
+      "banks_init_sync[0]",
+      "bank",
+      "sys"
+    ],
+    [
+      "dg_pocket_native_banks:banks|dg_pocket_async_bank:ps1|state.POWERUP~DUPLICATE",
+      "banks_init_sync[0]",
+      "bank",
+      "sys"
+    ],
+    [
+      "dg_pocket_native_banks:banks|kaneko_sdram:sd|ready",
+      "banks_init_sync[0]",
+      "bank",
+      "sys"
+    ]
+  ],
+  "missing_logical_contracts": [],
+  "new_contracts_requiring_review": [],
+  "remaining_negative_count": 0,
+  "worst_remaining": []
+}

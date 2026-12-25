@@ -10,21 +10,12 @@
       }
     },
     {
-      "type": "dropdown",
+      "type": "input",
       "id": "core",
       "attributes": {
         "label": "Core",
-        "description": "Choose the core.",
-        "options": [
-          "Chack'n Pop",
-          "Turtle Ship",
-          "Pack 'n Bang Bang",
-          "B.Rap Boys",
-          "Blood Warrior",
-          "Toki",
-          "Capcom CPS III",
-          "Other"
-        ]
+        "description": "Core title, pre-filled when opened from a game's arcade page. Edit if needed.",
+        "placeholder": "Example: Locked 'n Loaded"
       },
       "validations": {
         "required": true

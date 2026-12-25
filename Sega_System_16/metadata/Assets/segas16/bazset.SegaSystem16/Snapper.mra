@@ -1,0 +1,15 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Snapper</name>
+  <setname>snapper</setname>
+  <rom index="0" zip="snapper.zip"><part>02 00 00 00 ff ff ff ef ff ff ff ff 80 80 00 01 80 80 80 80 01 02 03 04 05 06 07 00 11 13 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 50 10 02 80 00 00 0f 00 00 00 00 00 ff ef ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="9a9e4ed3" name="snap2.r01" />
+        <part repeat="0x70000">00</part>
+        <part crc="cd468d6a" name="snap1.r02" />
+        <part repeat="0x170000">00</part>
+        <part crc="0f848e1e" name="snap4.r03" />
+        <part repeat="0x38000">00</part>
+        <part crc="c7f8cf0e" name="snap3.r04" />
+        <part repeat="0x38000">00</part>
+        <part crc="378e08eb" name="snap5.r05" />
+    </rom>
+</misterromdescription>

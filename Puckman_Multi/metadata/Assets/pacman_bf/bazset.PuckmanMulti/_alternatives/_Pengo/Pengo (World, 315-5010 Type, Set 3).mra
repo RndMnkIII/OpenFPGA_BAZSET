@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Pengo (World, 315-5010 Type, Set 3)</name>
+  <setname>pengoc</setname>
+  <rom index="0" md5="none" zip="pengoc.zip|pengo.zip">
+    <part crc="68ba25ea" name="epr-1738.ic8" />
+    <part crc="41e7b5b3" name="epr-1739.ic7" />
+    <part crc="27f05f59" name="epr-1740.ic15" />
+    <part crc="27d93ec1" name="epr-1741.ic14" />
+    <part crc="b72084ec" name="epr-1742.ic21" />
+    <part crc="770570cf" name="epr-1743.ic20" />
+    <part crc="af7b12c4" name="epr-1744.ic32" />
+    <part crc="507e18b9" name="epr-1745.ic31" />
+    <part repeat="0x8000">00</part>
+    <part crc="d7eec6cd" name="epr-1640.ic92" offset="0x0" length="0x1000" />
+    <part crc="5bfd26e9" name="epr-1695.ic105" offset="0x0" length="0x1000" />
+    <part crc="d7eec6cd" name="epr-1640.ic92" offset="0x1000" length="0x1000" />
+    <part crc="5bfd26e9" name="epr-1695.ic105" offset="0x1000" length="0x1000" />
+    <part repeat="0xC000">00</part>
+    <part crc="3a5844ec" name="pr1633.ic78" />
+    <part crc="766b139b" name="pr1634.ic88" />
+    <part repeat="0x3E0">00</part>
+    <part crc="c29dea27" name="pr1635.ic51" />
+    <part repeat="14080">00</part>
+    <part>16 95 00 00 ff ff b0 cc ff ff 80 80 02 03 80 80 01 02 03 04 11 12 17 05 09 0a 0b 0c 16 13 14 0d 00 00 00 00 00 24 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff b0 cc ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. No ROM payload included. -->
+  <name>Orbitron</name>
+  <setname>orbitron</setname>
+  <rom index="0" zip="orbitron.zip">
+    <part>47 58 48 57 01 00 08 00 00 01 00 00 00 00 10 00 00 00 00 20 00 00 00 00 00 00 00 00 1d 90 04 93 c4 07 97 e1 6a 0c 7d 87 00 00 00 00 00 00 00 00 00 01 10 60 4c cc d9 d9 00 00 00 00 00 00 00 00</part>
+    <part name="orbitron.3" crc="419f9c9b" offset="1536" length="512" />
+    <part name="orbitron.3" crc="419f9c9b" offset="1024" length="512" />
+    <part name="orbitron.3" crc="419f9c9b" offset="512" length="512" />
+    <part name="orbitron.3" crc="419f9c9b" offset="0" length="512" />
+    <part name="orbitron.4" crc="44ad56ac" offset="1536" length="512" />
+    <part name="orbitron.4" crc="44ad56ac" offset="1024" length="512" />
+    <part name="orbitron.4" crc="44ad56ac" offset="512" length="512" />
+    <part name="orbitron.4" crc="44ad56ac" offset="0" length="512" />
+    <part name="orbitron.1" crc="da3f5168" offset="1536" length="512" />
+    <part name="orbitron.1" crc="da3f5168" offset="1024" length="512" />
+    <part name="orbitron.1" crc="da3f5168" offset="512" length="512" />
+    <part name="orbitron.1" crc="da3f5168" offset="0" length="512" />
+    <part name="orbitron.2" crc="a3b813fc" offset="1536" length="512" />
+    <part name="orbitron.2" crc="a3b813fc" offset="1024" length="512" />
+    <part name="orbitron.2" crc="a3b813fc" offset="512" length="512" />
+    <part name="orbitron.2" crc="a3b813fc" offset="0" length="512" />
+    <part name="orbitron.5" crc="20cd8bb8" offset="0" length="2048" />
+    <part repeat="55296">00</part>
+    <part name="orbitron.6" crc="2c91b83f" offset="0" length="2048" />
+    <part name="orbitron.7" crc="46f4cca4" offset="0" length="2048" />
+    <part name="l06_prom.bin" crc="6a0c7d87" offset="0" length="32" />
+  </rom>
+</misterromdescription>

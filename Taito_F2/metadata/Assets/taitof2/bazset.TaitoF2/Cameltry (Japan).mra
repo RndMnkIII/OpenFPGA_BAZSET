@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Cameltry (Japan)</name>
+  <setname>cameltryj</setname>
+  <rom index="0" zip="cameltryj.zip|cameltry.zip" type="merged" md5="ecc852d51c81f6d89be036fb82ba00c1">
+    <part>04 00</part>
+    <part>00 04 00 00</part>
+    <interleave output="16">
+      <part crc="2ae01120" name="cameltryj/c38-09.bin" map="10" />
+      <part crc="48d8ff56" name="cameltryj/c38-10.bin" map="01" />
+    </interleave>
+    <part>02 08 00 00</part>
+    <part crc="c170ff36" name="c38-01.ic1" />
+    <part>06 04 00 00</part>
+    <part crc="1a11714b" name="c38-02.ic27" />
+    <part crc="1a11714b" name="c38-02.ic29" />
+    <part>03 01 00 00</part>
+    <part crc="7ff78873" name="c38-08.ic25" />
+    <part>04 02 00 00</part>
+    <part crc="59fa59a7" name="c38-03.ic2" />
+  </rom>
+</misterromdescription>

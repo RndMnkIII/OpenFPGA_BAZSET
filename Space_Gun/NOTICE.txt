@@ -1,0 +1,10 @@
+Space Gun (Taito, 1990) - BAZSET Analogue Pocket port, 1.0.0 / P077.
+Arcade board HDL, Pocket adaptation and ROM Builder: BAZSET. GPL-3.0-or-later as a combined work.
+fx68k 68000 core: Copyright (c) 2018,2021 Jorge Cwik, GPL-3.0.
+JT12 / JT10 / JT49 sound cores (YM2610): Jose Tejada (jotego), GPL-3.0-or-later.
+SDRAM controller: based on work Copyright (c) 2018 Sorgelig, GPL.
+Hardware behaviour follows MAME research, BSD-3-Clause, including the Taito Z driver and the
+TC0100SCN and TC0110PCR devices (Nicola Salmoria, David Graves and the MAME team).
+Analogue APF files: Analogue's terms apply. Intel megafunction wrappers: Intel's terms apply.
+Space Gun and its artwork belong to Taito and their respective owners.
+Not affiliated with or endorsed by them. No game ROMs included.

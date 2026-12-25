@@ -1,0 +1,2 @@
+# Build instructions
+Open source/project_candidate_p011za_cop_fm_INDEPENDENT/ap_core.qpf with Quartus Prime Lite 17.0.2 for the Analogue Pocket Cyclone V 5CEBA4F23C8 target. The source paths match the frozen candidate; see source/SOURCE_HASHES.json and source/PROVENANCE.md. Run MAP, FIT, STA, ASM and CPF (compressed), then bit-reverse each RBF byte for the Pocket. The shipped bitstream is the exact owner-tested P011ZA artifact; do not substitute a rebuilt image. Microcode generation source and builder source are included. Third-party notices remain applicable.

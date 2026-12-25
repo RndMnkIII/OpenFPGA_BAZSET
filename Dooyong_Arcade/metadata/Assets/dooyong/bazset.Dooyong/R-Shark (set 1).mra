@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>R-Shark (set 1)</name>
+  <setname>rshark</setname>
+  <manufacturer>Dooyong, 1990-1996</manufacturer>
+  <mameversion>0289</mameversion>
+  <rom index="0" zip="rshark.zip">
+    <part>08 FF FF 00</part>
+    <interleave output="16">
+      <part name="rspl00.bin" crc="40356b9d" offset="0x0" length="0x20000" map="01" />
+      <part name="rspu00.bin" crc="6635c668" offset="0x0" length="0x20000" map="10" />
+    </interleave>
+    <part name="rse3.bin" crc="03c8fd17" offset="0x0" length="0x10000" />
+    <part repeat="0x30000">00</part>
+    <part name="rse1.bin" crc="0291166f" offset="0x0" length="0x20000" />
+    <part name="rse2.bin" crc="5a26ee72" offset="0x0" length="0x20000" />
+    <part name="rse12.bin" crc="fadbf947" offset="0x0" length="0x20000" />
+    <part name="rse13.bin" crc="323d4df6" offset="0x0" length="0x20000" />
+    <part name="rse18.bin" crc="e00c9171" offset="0x0" length="0x20000" />
+    <part name="rse19.bin" crc="d214d1d0" offset="0x0" length="0x20000" />
+    <interleave output="16">
+      <part name="rse4.bin" crc="b857e411" offset="0x0" length="0x80000" map="01" />
+      <part name="rse5.bin" crc="7822d77a" offset="0x0" length="0x80000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="rse6.bin" crc="80215c52" offset="0x0" length="0x80000" map="01" />
+      <part name="rse7.bin" crc="bd28bbdc" offset="0x0" length="0x80000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="rse21.bin" crc="2ea665af" offset="0x0" length="0x80000" map="01" />
+      <part name="rse20.bin" crc="ef93e3ac" offset="0x0" length="0x80000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="rse17.bin" crc="7ff0f3c7" offset="0x0" length="0x80000" map="01" />
+      <part name="rse16.bin" crc="c176c8bc" offset="0x0" length="0x80000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="rse15.bin" crc="d188134d" offset="0x0" length="0x80000" map="01" />
+      <part name="rse14.bin" crc="0ef637a7" offset="0x0" length="0x80000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="rse11.bin" crc="8a0c572f" offset="0x0" length="0x80000" map="01" />
+      <part name="rse10.bin" crc="139d5947" offset="0x0" length="0x80000" map="10" />
+    </interleave>
+  </rom>
+</misterromdescription>

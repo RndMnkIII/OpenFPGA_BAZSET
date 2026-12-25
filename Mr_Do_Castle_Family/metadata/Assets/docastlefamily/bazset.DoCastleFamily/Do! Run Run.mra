@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket recipe generated from the released ROM Builder manifest. No copyrighted ROM data. -->
+  <name>Do! Run Run</name>
+  <setname>dorunrun</setname>
+  <rom index="0" zip="dorunrun.zip" md5="none">
+    <part>02 DF FF 00</part>
+    <part name="2764.p1" crc="95c86f8e" />
+    <part repeat="8192">00</part>
+    <part name="2764.l1" crc="e9a65ba7" />
+    <part name="2764.k1" crc="b1195d3d" />
+    <part name="2764.n1" crc="6a8160d1" />
+    <part repeat="24576">00</part>
+    <part name="27128.p7" crc="8b06d461" />
+    <part name="bprom2.bin" crc="2747ca77" />
+    <part name="27128.a3" crc="4be96dcf" />
+    <part name="2764.m4" crc="4bb231a0" />
+    <part name="2764.l4" crc="0c08508a" />
+    <part name="2764.j4" crc="79287039" />
+    <part name="2764.h4" crc="523aa999" />
+    <part repeat="163840">00</part>
+    <part name="dorunrun.clr" crc="d5bab5d5" />
+    <part repeat="256">00</part>
+    <part>6B B1 62 84</part>
+  </rom>
+</misterromdescription>

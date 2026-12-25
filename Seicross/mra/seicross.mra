@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Seicross</name>
+  <setname>seicross</setname>
+  <rom index="0" zip="seicross.zip" md5="419bc6ae03bfc585e40e57933e4ac0d2" type="merged">
+    <part>01 00 00 00</part>
+    <part name="smc1" crc="f6c3aeca" />
+    <part name="smc2" crc="0ec6c218" />
+    <part name="smc3" crc="ceb3c8f4" />
+    <part name="smc4" crc="3112af59" />
+    <part name="smc5" crc="b494a993" />
+    <part name="smc6" crc="09d5b9da" />
+    <part name="smc7" crc="13052b03" />
+    <part name="smc8" crc="2093461d" />
+    <part name="sz11.7k" crc="fbd9b91d" />
+    <part name="smcd" crc="c3c953c4" />
+    <part name="sz9.7j" crc="4819f0cd" />
+    <part name="sz10.7h" crc="4c268778" />
+    <part name="sz73.10c" crc="4d218a3c" />
+    <part name="sz74.10b" crc="c550531c" />
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

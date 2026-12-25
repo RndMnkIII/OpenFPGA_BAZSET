@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Eyes (Bootleg, Set 1)</name>
+  <setname>eyesb</setname>
+  <rom index="0" md5="none" zip="eyesb.zip|eyes.zip">
+    <part crc="339d279a" name="1.bin" />
+    <part crc="1b68a61d" name="5.bin" />
+    <part crc="d4f9aaf8" name="2.bin" />
+    <part crc="6b41bb80" name="6.bin" />
+    <part crc="748e0e48" name="3.bin" />
+    <part crc="7b7f4a74" name="7.bin" />
+    <part crc="367a3884" name="4.bin" />
+    <part crc="2baaadae" name="8.bin" />
+    <part repeat="0xC000">00</part>
+    <part crc="342c0653" name="9.bin" />
+    <part crc="99af4b30" name="12.bin" />
+    <part crc="b247b82c" name="10.bin" />
+    <part crc="aaa7a537" name="11.bin" />
+    <part repeat="0xE000">00</part>
+    <part crc="2c3cc909" name="7051.bin" />
+    <part crc="d8d78829" name="7051-3.bin" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="82s126.1m" />
+    <part repeat="14080">00</part>
+    <part>00 91 01 01 ff ff fb 00 ff ff 00 80 02 80 80 80 01 03 04 02 00 11 15 12 09 0b 0c 0a 05 13 14 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff fb ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

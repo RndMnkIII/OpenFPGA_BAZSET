@@ -1,0 +1,9 @@
+Original MAME file-specific notices (pinned reference), not ROM contents:
+// license: BSD-3-Clause
+// copyright-holders: Dirk Best
+// license:BSD-3-Clause
+// copyright-holders:Bryan McPhail
+// license:BSD-3-Clause
+// copyright-holders:Nicola Salmoria
+
+BSD-3-Clause terms in BSD-3-Clause.txt apply to these referenced original algorithms; see THIRD_PARTY_NOTICES.txt.

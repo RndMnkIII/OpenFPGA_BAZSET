@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Pop Bingo</name>
+  <setname>popbingo</setname>
+  <manufacturer>Dooyong, 1990-1996</manufacturer>
+  <mameversion>0289</mameversion>
+  <rom index="0" zip="popbingo.zip">
+    <part>09 FB FF 00</part>
+    <interleave output="16">
+      <part name="rom2.3f" crc="b24513c6" offset="0x0" length="0x20000" map="01" />
+      <part name="rom3.3e" crc="48070081" offset="0x0" length="0x20000" map="10" />
+    </interleave>
+    <part name="rom1.3p" crc="46e8d2c4" offset="0x0" length="0x10000" />
+    <part repeat="0x30000">00</part>
+    <part name="rom4.4r" crc="0fdee034" offset="0x0" length="0x20000" />
+    <part repeat="0xA0000">00</part>
+    <interleave output="16">
+      <part name="rom5.9m" crc="e8d73e07" offset="0x0" length="0x80000" map="01" />
+      <part name="rom6.9l" crc="c3db3975" offset="0x0" length="0x80000" map="10" />
+    </interleave>
+    <part repeat="0x100000">00</part>
+    <interleave output="16">
+      <part name="rom10.9a" crc="135ab90a" offset="0x0" length="0x80000" map="01" />
+      <part name="rom9.9c" crc="c9d90007" offset="0x0" length="0x80000" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="rom7.9h" crc="b2b4c13b" offset="0x0" length="0x80000" map="01" />
+      <part name="rom8.9e" crc="66c4b00f" offset="0x0" length="0x80000" map="10" />
+    </interleave>
+    <part repeat="0x200000">00</part>
+  </rom>
+</misterromdescription>

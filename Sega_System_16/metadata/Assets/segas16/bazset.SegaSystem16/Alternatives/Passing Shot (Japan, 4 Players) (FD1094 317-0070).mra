@@ -1,0 +1,35 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Passing Shot (Japan, 4 Players) (FD1094 317-0070)</name>
+  <setname>passshtj</setname>
+  <rom index="0" zip="passshtj.zip|passsht.zip"><part>02 10 00 00 ff ff ff ff ff f0 ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 55 56 02 01 04 03 05 06 07 08 00 00 00 00 00 00 00 00 0a 09 0c 0b 0d 0e 0f 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 41 40 43 42 44 45 46 47 49 48 4b 4a 4c 4d 4e 4f 13 03 02 00 04 06 1f 00 00 00 00 00 ff f0 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="fab337e7" name="epr-11853.a4" />
+        <part repeat="0x70000">00</part>
+        <part crc="892a81fc" name="epr-11852.a1" />
+        <part repeat="0x90000">00</part>
+        <part crc="789edc06" name="epr-11857.a7" />
+        <part repeat="0x2000">00</part>
+        <part crc="5d0308aa" name="317-0070.key" />
+        <part repeat="0xD4000">00</part>
+        <part crc="d31c0b6c" name="opr-11854.b9" />
+        <part repeat="0x30000">00</part>
+        <part crc="b78762b4" name="opr-11855.b10" />
+        <part repeat="0x30000">00</part>
+        <part crc="ea49f666" name="opr-11856.b11" />
+        <part repeat="0x70000">00</part>
+        <part crc="17e8d5d5" name="opr-11865.b5" />
+        <part crc="50eb71cc" name="opr-11866.b6" />
+        <part crc="81e49697" name="opr-11867.b7" />
+        <part repeat="0xD0000">00</part>
+        <part crc="b6e94727" name="opr-11862.b1" />
+        <part crc="3e670098" name="opr-11863.b2" />
+        <part crc="05733ca8" name="opr-11864.b3" />
+        <part repeat="0xD0000">00</part>
+        <part crc="08ab0018" name="epr-11858.a8" />
+        <part repeat="0x8000">00</part>
+        <part crc="8673e01b" name="epr-11859.a9" />
+        <part repeat="0x8000">00</part>
+        <part crc="10263746" name="epr-11860.a10" />
+        <part repeat="0x8000">00</part>
+        <part crc="38b54a71" name="epr-11861.a11" />
+    </rom>
+</misterromdescription>

@@ -1,0 +1,10 @@
+# Third-party attribution & licenses
+Locked 'n Loaded (Data East, 1994); game ROMs not included.
+Pocket FPGA port, BAZSET-authored HDL, LNL-specific input wiring, gun aim/calibration and own MiSTer B01 reticle/shot flash logic: BAZSET, 2026. The combined FPGA RTL contains GPL-3.0-compatible components; the compiled port and corresponding combined source are distributed under GPL-3.0-or-later, preserving each original component's notices and license.
+JT51: Jose Tejada Gomez (GPL-3.0-or-later), via Umberto Parisi's BoogieWings core (GPL-3.0-or-later; donor commit 84085e3d19be7c0a9b3238579ce99962b0b462e5); preserved original license, authors and modified source.
+HuC6280: Sergey Dvodnenko (srg320), Sorgelig, David Shadoff; original design Gregory Estrade (FPGAPCE), MiSTer TurboGrafx16 (GPL-3). Savestate instrumentation for BoogieWings by Umberto Parisi (rmonc79). Generated/optimized Verilog plus upstream editable VHDL (source/upstream_huc6280).
+Amber ARM: Conor Santifort and OpenCores authors (LGPL-2.1-or-later); original copyright/disclaimer retained in actual source. NightSlashers donor: see original README and GPL-3 license.
+MAME reference: Bryan McPhail (dragngun.cpp), Dirk Best (deco_irq.cpp), Nicola Salmoria (decocrpt.cpp), R. Belmont (Dragon Gun DVI lookup reference) and MAME contributors. File-specific BSD-3-Clause reference notices retained; the DECO74 descriptor is derived from the algorithm/table, not a game ROM. Locked 'n Loaded does not require the Dragon Gun DVI LUT. No raw game-file payload or converted game file is distributed.
+Pocket pin locations/electrical configuration reused from BAZSET Turtle Ship Pocket hardware configuration; no Turtle Ship game HDL or content included. Original donor notices retained.
+All upstream ownership unchanged. No implication of endorsement by authors or Data East.
+The exact local L002 source manifest is preserved. Three comment-only local path redactions in public RTL/QSF are recorded independently; code unchanged. See PUBLIC_SOURCE_MANIFEST.json.

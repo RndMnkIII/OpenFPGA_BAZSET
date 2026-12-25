@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Joyman</name>
+  <setname>joyman</setname>
+  <rom index="0" md5="none" zip="joyman.zip|puckman.zip">
+    <part crc="d844b679" name="joy1.6e" />
+    <part crc="ab9c8f29" name="joy5.6k" />
+    <part crc="7d177853" name="joy2.6f" />
+    <part crc="b3c8d32e" name="joy6.6m" />
+    <part crc="9045a44c" name="joy3.6h" />
+    <part crc="888f3c3e" name="joy7.6n" />
+    <part crc="00b553f8" name="joy4.6j" />
+    <part crc="5d5ce992" name="joy8.6p" />
+    <part repeat="0xC000">00</part>
+    <part crc="39b557bc" name="joy9.5e" />
+    <part crc="33e0289e" name="joy11.5h" />
+    <part crc="338771a6" name="joy10.5f" />
+    <part crc="f4f0add5" name="joy12.5j" />
+    <part repeat="0xE000">00</part>
+    <part crc="2fc650bd" name="82s123.7f" />
+    <part crc="3eb3a8e4" name="82s126.4a" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="82s126.1m" />
+    <part repeat="14080">00</part>
+    <part>00 91 00 00 ff ff c9 00 ff ff 00 01 02 80 80 80 01 03 04 02 25 11 12 16 09 0b 0c 0a 00 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff c9 ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

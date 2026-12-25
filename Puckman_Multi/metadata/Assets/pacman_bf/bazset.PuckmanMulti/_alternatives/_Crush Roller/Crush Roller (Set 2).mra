@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Crush Roller (Set 2)</name>
+  <setname>crush2</setname>
+  <rom index="0" md5="none" zip="crush2.zip|crush.zip">
+    <part crc="f276592e" name="tp1" />
+    <part crc="3d302abe" name="tp5a" />
+    <part crc="25f42e70" name="tp2" />
+    <part crc="98279cbe" name="tp6" />
+    <part crc="8377b4cb" name="tp3" />
+    <part crc="d8e76c8c" name="tp7" />
+    <part crc="90b28fa3" name="tp4" />
+    <part crc="10854e1b" name="tp8" />
+    <part repeat="0xC000">00</part>
+    <part crc="c7617198" name="tpa" />
+    <part crc="e129d76a" name="tpc" />
+    <part crc="d1899f05" name="tpb" />
+    <part crc="d35d1caf" name="tpd" />
+    <part repeat="0xE000">00</part>
+    <part crc="2fc650bd" name="82s123.7f" />
+    <part crc="63efb927" name="2s140.4a" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="82s126.1m" />
+    <part repeat="14080">00</part>
+    <part>00 91 00 00 ef 6f 31 00 ff ff 00 80 02 80 80 80 01 03 04 02 00 11 12 16 09 0b 0c 0a 00 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ef 6f 31 ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

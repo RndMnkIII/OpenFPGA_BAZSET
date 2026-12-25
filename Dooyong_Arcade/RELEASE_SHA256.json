@@ -1,15 +1,21 @@
 {
-  "version": "1.0.0 (P004)",
+  "version": "1.0.1 (P004)",
   "hardware_feedback": "Owner reports it seems perfect; not individual variant certification",
   "worst_sta_slack_ns": -10.791,
   "timing_closed": false,
   "upstream_revision": "8f261968bd4dba40a359580fce1e913276a0f171",
   "sha256": {
-    "Dooyong_Arcade_Pocket.zip": "d29125e89361244dcd886d70c90db37778d8841735e2610ebb106506b6c9af55",
+    "Dooyong_Arcade_Pocket.zip": "dc70f88de4d685b8c92915a67f233990ec2a6a3f33e273a87c65a5d80549fa3b",
     "BAZSET_Dooyong_ROM_Builder.exe": "8112c03c032cce530758f4447a9e23429b0846841b6e7796d8deca5f12e0a3f6"
   },
   "bitstream_sha256": "742d546b218ea5512282476b025d71c559445e42195489d5e26ab088cb6c9bb2",
-  "artwork_sha256": "b6ac2c38c2f5056c01ced4557344d72e6bcab03ff574b58e29e46f94a5fd7ba2",
+  "artwork_sha256": "2cae1e2f6e0ec96481d5324ac2e89d68497dcd450517a1daa44f1b73ecdb0b4a",
   "variants": 25,
-  "roms_included": 0
+  "roms_included": 0,
+  "previous_artwork_release": {
+    "version": "1.0.0 (P004)",
+    "zip_sha256": "d29125e89361244dcd886d70c90db37778d8841735e2610ebb106506b6c9af55",
+    "artwork_sha256": "b6ac2c38c2f5056c01ced4557344d72e6bcab03ff574b58e29e46f94a5fd7ba2"
+  },
+  "artwork_only_update": true
 }

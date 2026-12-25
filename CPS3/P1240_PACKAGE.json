@@ -1,0 +1,62 @@
+{
+  "build": "P1240",
+  "version": "0.1240.0",
+  "status": "Replaced by 1.0.0",
+  "zip_sha256": "2cb2e540ad0488c62ffa5ff88b303f59d8152f4cd5529977e97698f7b4e78ebf",
+  "bytes": 11999548,
+  "rbf_r_sha256": "d3b7298c96eed8c57fd86e8a7c94dbc7a63fb7886212c9054978dc09c5845f22",
+  "mra": "Two independently verified standard images. Four graphics preprocessing recipes require the builder.",
+  "converter": {
+    "adapter": "07e50bc7ed84ccef6a995a479dd4573a0abc83665b6e54fcd9b8acae674c66b9",
+    "builder": "eacb332c6d389e9046928f940dc9c35a9388b26423284060c14c3704aaf8326e",
+    "profile": "cc134303dcc772d0f735be7e10f7389a7afaee8fd9c38ad39a58a05d5ff1564d",
+    "passed": {
+      "sfiiin": {
+        "output": "Assets/cps3/common/Street Fighter III - New Generation (Asia 970204, NO CD, BIOS set 1).rom",
+        "sha256": "7c3609ebd4a745ac23bfcd0dabdd8f6c4e2883f7a15e7292b7b20b042e9d03c7",
+        "bytes": 48758816,
+        "crc32": "ecdb7e7c",
+        "header": "00000100110031005100590059000000b5fe053efc03925a0111000000000000"
+      },
+      "redearthn": {
+        "output": "Assets/cps3/common/Red Earth (Asia 961121, NO CD).rom",
+        "sha256": "8af5375f5a8bcb6f42955db626aa9b6744ea690d4bd86a3e0db6eea6a72d60de",
+        "bytes": 50855968,
+        "crc32": "c1d1ea0e",
+        "header": "000001001100310051005900590000009e300ab1a175b82c0111000000000000"
+      },
+      "jojon": {
+        "output": "Assets/cps3/common/JoJo's Venture (Asia 990128, NO CD).rom",
+        "sha256": "edd753dcc9cffe7f0463eff2905e2d726140ba9626e1688b62a736e992fdf724",
+        "bytes": 57147424,
+        "crc32": "4718db6b",
+        "header": "0000010021004100610069006900000002203ee3013019720191000000000000"
+      },
+      "sfiii2n": {
+        "output": "Assets/cps3/common/Street Fighter III - 2nd Impact (Asia 970930, NO CD).rom",
+        "sha256": "dbaa14cbe8fab6f548e2d55806c04495e15345ffbf5e6607a6bee395c16890ea",
+        "bytes": 73924640,
+        "crc32": "a038eb28",
+        "header": "0000010021004100610081008100000000000000000000000297000000000000"
+      },
+      "jojoba": {
+        "output": "Assets/cps3/common/JoJo's Bizarre Adventure (Europe 991015, NO CD).rom",
+        "sha256": "4bde77ca3af1915672dcf1815891c6df298b3874ee147e61f095cf552e00ab21",
+        "bytes": 67633184,
+        "crc32": "9bd649ec",
+        "header": "0000010021004100610081008100000023323ee3030219720197000000000000"
+      },
+      "sfiii3n": {
+        "output": "Assets/cps3/common/Street Fighter III - 3rd Strike (Japan 990608, NO CD).rom",
+        "sha256": "a27b5adb3f7ad93489a4b529495ac2c1a8481dac79fc18da5133b2d6d66958fa",
+        "bytes": 84410400,
+        "crc32": "882a5183",
+        "header": "000001002100410061008100a1000000a55432b40c129981019f000000000000"
+      }
+    },
+    "negative_tests": [
+      "preserve mismatched file",
+      "wrong archive rejected"
+    ]
+  }
+}

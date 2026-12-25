@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Dino Rex (World)</name>
+  <setname>dinorex</setname>
+  <rom index="0" zip="dinorex.zip" type="merged" md5="78cad4f4862131efd62d98e94d9497bf">
+    <part>17 00</part>
+    <part>00 30 00 00</part>
+    <interleave output="16">
+      <part crc="e6aafdac" name="d39-14.9" map="10" />
+      <part crc="cedc8537" name="d39-16.8" map="01" />
+    </interleave>
+    <part crc="3800506d" name="d39-04.6" />
+    <part crc="e2ec3b5d" name="d39-05.7" />
+    <part>01 10 00 00</part>
+    <part crc="52f62835" name="d39-06.2" />
+    <part>02 60 00 00</part>
+    <part crc="d10e9c7d" name="d39-01.29" />
+    <part crc="6c304403" name="d39-02.28" />
+    <part crc="fc9cdab4" name="d39-03.27" />
+    <part>03 01 00 00</part>
+    <part crc="8292c7c1" name="d39-12.5" />
+    <part>04 10 00 00</part>
+    <part crc="28262816" name="d39-07.10" />
+    <part>05 08 00 00</part>
+    <part crc="377b8b7b" name="d39-08.4" />
+  </rom>
+</misterromdescription>

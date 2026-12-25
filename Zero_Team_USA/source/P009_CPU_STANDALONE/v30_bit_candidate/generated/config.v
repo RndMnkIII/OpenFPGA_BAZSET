@@ -1,0 +1,2 @@
+`define S80X86_PSEUDO_286_INT 0
+

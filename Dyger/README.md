@@ -53,3 +53,6 @@ The original Dyger PROMs are undumped; substitutes from the related Turtle Ship 
 The tested FPGA bitstream is unchanged from the [Turtle Ship release](../Turtle_Ship/); [source](../Turtle_Ship/source/), shared licenses and notices apply. Original artwork: [LaunchBox archive](https://gamesdb.launchbox-app.com/games/images/29059-dyger).
 
 Happy Gaming!
+
+
+**ROM generation:** [MRA recipes and compatibility notes](mra/README.md) (the existing ROM Builder remains available where applicable).

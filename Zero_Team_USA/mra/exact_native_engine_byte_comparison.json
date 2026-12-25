@@ -1,0 +1,16 @@
+{
+    "status":  "PASS exact native Engine.Assemble bytes vs independently converted local archive",
+    "original_exe_sha256":  "1ee007b259cbec47a41ef949aee0e6daffe0e9e8b130f8320a4c011bd070031d",
+    "native_engine_invoked_from_original_frozen_exe":  true,
+    "embedded_manifest_verified":  true,
+    "native_output_bytes":  14680064,
+    "native_hash":  "97e23be4e1effc74ceb66d9ae9d4dbd4f6c3300cb28eb78f5850cd506ab917ee",
+    "converter_sha256":  "b6d46fa285daad4b8354748d83c4371022319d6df1c3dbf4744a8ad32d8cbe8b",
+    "mra_sha256":  "f97fe3b7f2f2d29372001918e15afe81c7ff0fe33a2663fafae05d39e9ce1bd7",
+    "independent_bytes":  14680064,
+    "every_byte_compared":  true,
+    "different_bytes":  0,
+    "no_native_output_written":  true,
+    "temporary_converter_output_removed":  true,
+    "no_upload_no_publication":  true
+}

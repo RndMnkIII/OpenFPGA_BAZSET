@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription><name>Fantasia II (Explicit)</name><setname>fantsia2</setname><mameversion>0289</mameversion><rom index="1"><part>05</part></rom><rom index="0" zip="fantsia2.zip">
+    
+    <interleave input="8" output="16">
+      <part name="prog2.g17" crc="57c59972" map="0001" />
+      <part name="prog1.f17" crc="bf2d9a26" map="0010" />
+    </interleave>
+    <interleave input="8" output="16">
+      <part name="scr2.g16" crc="887b1bc5" map="0001" />
+      <part name="scr1.f16" crc="cbba3182" map="0010" />
+    </interleave>
+    <interleave input="8" output="16">
+      <part name="scr4.g15" crc="ce97e411" map="0001" />
+      <part name="scr3.f15" crc="480cc2e8" map="0010" />
+    </interleave>
+    <interleave input="8" output="16">
+      <part name="scr6.g14" crc="b29d49de" map="0001" />
+      <part name="scr5.f14" crc="d5f88b83" map="0010" />
+    </interleave>
+    <interleave input="8" output="16">
+      <part name="scr8.g20" crc="694ae2b3" map="0001" />
+      <part name="scr7.f20" crc="6068712c" map="0010" />
+    </interleave>
+    
+      <part name="obj1.1i" crc="52e6872a" />
+      <part name="obj2.2i" crc="ea6e3861" />
+    <part repeat="0x100000"> FF </part>
+    
+      <part name="music2.1b" crc="23cc4f9c" />
+      <part name="music1.1a" crc="864167c2" />
+    <part repeat="0x100000"> FF </part>
+    
+    <part repeat="0x200000"> FF </part>
+  </rom></misterromdescription>

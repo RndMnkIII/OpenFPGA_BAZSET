@@ -1,0 +1,32 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET IremM72 1.0.0 -->
+  <name>Daiku No Gensan (Japan, M82 Hardware)</name>
+  <setname>dkgensanm82</setname>
+  <rom index="0" zip="dkgensanm82.zip|hharry.zip"><part>04 00 2e 02 ff ff ff ff bf fd 80 80 80 80 00 01 04 03 02 01 08 07 06 05 0c 0b 0a 09 10 0f 0e 0d 13 14 11 12 16 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 bf fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="e83cfc2c" name="gen_=m84=_a-sp-d.ic15" />
+        <part crc="247117b0" name="gen_=m84=_a-l0-d.ic60" />
+        <part repeat="0x10000">00</part>
+        <part crc="894f8a9f" name="gen_=m84=_a-l1-d.ic59" offset="0x0" length="0x10000" />
+        <part repeat="0x30000">00</part>
+        <part crc="894f8a9f" name="gen_=m84=_a-l1-d.ic59" offset="0x0" length="0x10000" />
+        <part crc="a1ca8855" name="gen_=m84=_a-h0-d.ic52" />
+        <part repeat="0x10000">00</part>
+        <part crc="54e5b73c" name="gen_=m84=_a-h1-d.ic51" offset="0x0" length="0x10000" />
+        <part repeat="0x30000">00</part>
+        <part crc="54e5b73c" name="gen_=m84=_a-h1-d.ic51" offset="0x0" length="0x10000" />
+        <part crc="ec5127ef" name="gen_=m72=_c-l0-b.ic44" />
+        <part crc="def65294" name="gen_=m72=_c-l3-b.ic45" />
+        <part crc="bb0d6ad4" name="gen_=m72=_c-h0-b.ic46" />
+        <part crc="4351044e" name="gen_=m72=_c-h3-b.ic36" />
+        <part repeat="0x80000">00</part>
+        <part crc="2d5e05d5" name="mt_f0.ic38" />
+        <part crc="c68cd65f" name="mt_f1.ic39" />
+        <part crc="a71feb2d" name="mt_f2.ic40" />
+        <part crc="179f7562" name="mt_f3.ic41" />
+        <part crc="d8595c66" name="gen_=m84=_a-vo-d.ic12" />
+        <part repeat="0x20000">00</part>
+        <part crc="c577ba5f" name="gen_=m81=_a-l0-a.ic49" />
+        <part crc="429d12ab" name="gen_=m81=_a-l1-a.ic48" />
+        <part crc="b5b163b0" name="gen_=m81=_a-h0-a.ic57" />
+        <part crc="8ef566a1" name="gen_=m81=_a-h1-a.ic56" />
+    </rom>
+</misterromdescription>

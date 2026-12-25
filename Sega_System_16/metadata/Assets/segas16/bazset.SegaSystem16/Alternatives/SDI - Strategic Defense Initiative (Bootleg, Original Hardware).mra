@@ -1,0 +1,29 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>SDI - Strategic Defense Initiative (Bootleg, Original Hardware)</name>
+  <setname>sdibl</setname>
+  <rom index="0" zip="sdibl.zip|sdi.zip"><part>02 00 00 00 ff ff ff ff ff fd ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 05 0d 00 00 00 00 00 00 00 00 02 01 04 03 0a 09 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 05 06 1f 00 00 00 00 00 ff fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="f2c41dd6" name="a4.rom" />
+        <part crc="7952e27e" name="a5.rom" />
+        <part crc="8ee2c287" name="a6.rom" />
+        <part repeat="0x68000">00</part>
+        <part crc="a9f816ef" name="a1.rom" />
+        <part crc="369af326" name="a2.rom" />
+        <part crc="193e4231" name="a3.rom" />
+        <part repeat="0x88000">00</part>
+        <part crc="793f9f7f" name="a7.rom" />
+        <part repeat="0xD8000">00</part>
+        <part crc="182b6301" name="epr-10772.b9" />
+        <part repeat="0x30000">00</part>
+        <part crc="8f7129a2" name="epr-10773.b10" />
+        <part repeat="0x30000">00</part>
+        <part crc="4409411f" name="epr-10774.b11" />
+        <part repeat="0x70000">00</part>
+        <part crc="794e3e8b" name="b5.rom" />
+        <part crc="602da5d5" name="10764.b6" />
+        <part crc="0a73a057" name="10765.b7" />
+        <part repeat="0xD0000">00</part>
+        <part crc="30e2c50a" name="b1.rom" />
+        <part crc="6a8b3fd0" name="b2.rom" />
+        <part crc="b9de3aeb" name="b3.rom" />
+    </rom>
+</misterromdescription>

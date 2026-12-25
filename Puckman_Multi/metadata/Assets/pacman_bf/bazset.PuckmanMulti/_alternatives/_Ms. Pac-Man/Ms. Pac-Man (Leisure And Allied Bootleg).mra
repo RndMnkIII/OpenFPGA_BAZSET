@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Ms. Pac-Man (Leisure And Allied Bootleg)</name>
+  <setname>mspacmanlai</setname>
+  <rom index="0" md5="none" zip="mspacmanlai.zip|mspacman.zip">
+    <part crc="d16b31b7" name="1-cpu.6e" />
+    <part crc="0d32de5e" name="2-cpu.6f" />
+    <part crc="1821ee0b" name="3-cpu.6h" />
+    <part crc="e30f2dae" name="4-cpu.6j" />
+    <part repeat="0x4000">00</part>
+    <part crc="8c3e6de6" name="5-cpu.6k" />
+    <part crc="286041cf" name="6-cpu.6m" />
+    <part repeat="0x6800">00</part>
+    <part crc="93933d1d" name="4-vid.5e" />
+    <part crc="ec7caeba" name="2-vid.5h" />
+    <part crc="22b0188a" name="3-vid.5f" />
+    <part crc="50c7477d" name="1-vid.5j" />
+    <part repeat="0xE000">00</part>
+    <part crc="2fc650bd" name="82s123-cpu.7f" />
+    <part crc="3eb3a8e4" name="82s129-vid.4a" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="82s129-vid.1m" />
+    <part repeat="14080">00</part>
+    <part>04 91 00 00 ff ff c9 00 ff ff 00 01 02 80 80 80 01 03 04 02 25 11 12 16 09 0b 0c 0a 00 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff c9 ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

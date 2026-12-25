@@ -1,0 +1,36 @@
+{
+  "status": "PASS_EXECUTABLE_LOCAL_ONLY_PARITY_AND_GUI_LAUNCH",
+  "exe": "BAZSET_Locked_n_Loaded_ROM_Builder.exe",
+  "exe_sha256": "9f9e9f0337a8ba1313586612a1bd132cd3d89229e8905ebd142cb9427e81f58a",
+  "exe_bytes": 11198289,
+  "gui_launch": {
+    "status": "PASS_GUI_LAUNCH",
+    "title": "BAZSET Locked 'n Loaded ROM Builder",
+    "fields": [
+      "romdir",
+      "outdir"
+    ],
+    "ownership_default": false,
+    "input_payload_embedded": false
+  },
+  "gui_launch_seconds": 4.89,
+  "build_seconds": 8.82,
+  "tested_archive_profile": "merged lockload.zip; lockloadu revision",
+  "tested_output_sha256": "2ca58cf704b1e4f534cdceb37db957bc29c94c7f030124da9b06f807e1bbe1de",
+  "tested_output_bytes": 22872080,
+  "exact_header": "LNL1 / region 0",
+  "already_verified_no_overwrite": true,
+  "missing_archive_rejected": true,
+  "conflicting_output_preserved": true,
+  "source_sha256": {
+    "build_lnl1_local.py": "ef2fc66b9a2b5e7c7a26ef03ec4ad71fab4777776bec1f77add276da925cb928",
+    "deco74_descriptor.hex": "855532c81395ed564c6ecb964b46c9b22a838044e44104b50288617c7fad48a7",
+    "dvi_preprocess.py": "dc0d63e689ffc6e274995134c9861adf43c9016f8e4147751c2fb6cea84b1ca3",
+    "locked_n_loaded_builder.py": "43932bbf1beedabc5356dbb8770b88897f2d4146c55d8eeada2a7eae6d901828",
+    "lockloadu_recipe.json": "72d6063f937459437cbd85ae743ef7a04538cbfd441940955469493d57c2db4c",
+    "manager_adapter.py": "9d15a8c1511473b798a7fe7f6b6ba0c3f245797d66f8083880f94879b477780c",
+    "rom_prepare.py": "f8377a759be61878e2eccb05c5b10e232844db7ec7c10644ec2cb1c66019aed8"
+  },
+  "no_roms_packaged": true,
+  "qualification": "GUI window and build routine verified; no physical gameplay inference"
+}

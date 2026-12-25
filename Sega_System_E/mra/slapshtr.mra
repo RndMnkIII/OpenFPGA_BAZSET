@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Slap Shooter</name>
+  <setname>slapshtr</setname>
+  <rom index="0" zip="slapshtr.zip" type="merged" md5="56553344d411ac3dae69f2786e8218f0">
+    <part crc="61C938B6" name="epr-7352.ic5" />
+    <part crc="8EE2951A" name="epr-7353.ic4" />
+    <part crc="41482AA0" name="epr-7354.ic3" />
+    <part crc="C67E1AEF" name="epr-7355.ic2" />
+    <part crc="61C938B6" name="epr-7352.ic5" />
+    <part crc="8EE2951A" name="epr-7353.ic4" />
+    <part crc="41482AA0" name="epr-7354.ic3" />
+    <part crc="C67E1AEF" name="epr-7355.ic2" />
+    <part crc="894ADB04" name="epr-7351.ic7" />
+    <part repeat="8192">00</part>
+    <part>40 ff ff ff</part>
+  </rom>
+</misterromdescription>

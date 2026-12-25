@@ -1,0 +1,20 @@
+{
+  "data": {
+    "magic": "APF_VER_1",
+    "data_slots": [
+      {
+        "name": "Dragon Gun ROM",
+        "id": 0,
+        "required": true,
+        "parameters": "0xA",
+        "extensions": [
+          "rom"
+        ],
+        "nonvolatile": false,
+        "size_exact": 42795016,
+        "size_maximum": 42795016,
+        "address": "0x10000000"
+      }
+    ]
+  }
+}

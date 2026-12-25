@@ -1,0 +1,74 @@
+{
+  "used_m10k": 302,
+  "available_m10k": 308,
+  "margin_m10k": 6,
+  "projected_m10k": 302,
+  "actual_vs_projection": 0,
+  "descriptor_banks": {
+    "0": [
+      "M10K_X11_Y25_N0",
+      "M10K_X11_Y33_N0",
+      "M10K_X11_Y37_N0",
+      "M10K_X11_Y42_N0",
+      "M10K_X22_Y28_N0",
+      "M10K_X22_Y41_N0",
+      "M10K_X3_Y24_N0",
+      "M10K_X3_Y42_N0"
+    ],
+    "1": [
+      "M10K_X11_Y32_N0",
+      "M10K_X11_Y40_N0",
+      "M10K_X11_Y41_N0",
+      "M10K_X22_Y22_N0",
+      "M10K_X22_Y24_N0",
+      "M10K_X22_Y43_N0",
+      "M10K_X22_Y44_N0",
+      "M10K_X3_Y26_N0"
+    ],
+    "2": [
+      "M10K_X11_Y24_N0",
+      "M10K_X11_Y26_N0",
+      "M10K_X11_Y27_N0",
+      "M10K_X11_Y29_N0",
+      "M10K_X11_Y38_N0",
+      "M10K_X11_Y44_N0",
+      "M10K_X3_Y23_N0",
+      "M10K_X3_Y44_N0"
+    ],
+    "3": [
+      "M10K_X11_Y30_N0",
+      "M10K_X11_Y39_N0",
+      "M10K_X22_Y25_N0",
+      "M10K_X22_Y26_N0",
+      "M10K_X22_Y27_N0",
+      "M10K_X22_Y40_N0",
+      "M10K_X22_Y42_N0",
+      "M10K_X3_Y27_N0"
+    ],
+    "4": [
+      "M10K_X11_Y28_N0",
+      "M10K_X11_Y31_N0",
+      "M10K_X11_Y36_N0",
+      "M10K_X11_Y43_N0",
+      "M10K_X22_Y23_N0",
+      "M10K_X3_Y22_N0",
+      "M10K_X3_Y25_N0",
+      "M10K_X3_Y43_N0"
+    ]
+  },
+  "descriptor_m10k_total": 40,
+  "bitmap_mlab_only_count": 6,
+  "phase_m10k": [
+    "M10K_X22_Y1_N0"
+  ],
+  "envelope_shift_m10k_removed": true,
+  "distinct_m10k_locations": 302,
+  "unaffected_ram_footprints_match_q202": true,
+  "status": "PASS_Q205_FITTED_RAM",
+  "source_manifest_sha256": "23aa837fcd2851a2285a2d0d72b0d7673818b4c90b3f4e072c7c13208ef576cf",
+  "fit_receipt_sha256": "11e3f321e596bb5b46505937e0847386afa57b3476e50e6a28df763ab71609de",
+  "fit_report_sha256": "90db2c90222ffc03cd844c444f60ef2fc36ace962319836a3d404365f92ec774",
+  "fit_summary_sha256": "2b40ddf7c649f4cf9d15b130343370611b88dd94aa9d9863f6d0298c7a699efc",
+  "map_gate_receipt_sha256": "326600835428c3e462483d76ed90e0e8301ddbc1dc648d022e6eb4c9490fbe17",
+  "quartus_invocations": 0
+}

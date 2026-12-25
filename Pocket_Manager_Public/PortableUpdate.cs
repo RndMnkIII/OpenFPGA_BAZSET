@@ -26,14 +26,24 @@ public static class PortableUpdate {
  // Sandbox qualification exercises the exact file replacement and rollback implementation without opening a user window.
  public static void TestApply(string payloadExe,string target){string root=Root(payloadExe);if(!ValidRoot(root))throw new Exception("Bad test staging directory.");var changed=new List<Tuple<string,string>>();bool cleanup=true;try{CopyFiles(root,target,changed);}catch{try{Restore(changed);}catch{cleanup=false;throw;}throw;}finally{if(cleanup)try{Directory.Delete(root,true);}catch{}}}
  static void Relaunch(string exe,string ack=null){var start=new ProcessStartInfo(exe,ack==null?"":"--post-update "+Quote(ack)){WorkingDirectory=Path.GetDirectoryName(exe),UseShellExecute=false};using(var app=Process.Start(start)){if(ack==null)return;for(int i=0;i<120;i++){if(File.Exists(ack))return;if(app.HasExited)throw new Exception("Updated application closed before startup completed.");Thread.Sleep(250);}if(!app.HasExited){app.Kill();app.WaitForExit();}throw new Exception("Updated application did not confirm startup.");}}
- static void CleanAfterExit(string root,bool startup=false){if(!ValidRoot(root))return;string escaped=root.Replace("'","''");string cmd="Set-Location -LiteralPath ([IO.Path]::GetTempPath()); "+(startup?"Start-Sleep -Seconds 4; ":"")+"$p='"+escaped+"'; for($i=0;$i -lt 60;$i++){try{if(Test-Path -LiteralPath $p){Remove-Item -LiteralPath $p -Recurse -Force -ErrorAction Stop};break}catch{Start-Sleep -Milliseconds 500}}";string encoded=Convert.ToBase64String(Encoding.Unicode.GetBytes(cmd));try{Process.Start(new ProcessStartInfo("powershell.exe","-NoProfile -NonInteractive -WindowStyle Hidden -EncodedCommand "+encoded){UseShellExecute=false,CreateNoWindow=true,WorkingDirectory=Path.GetTempPath(),WindowStyle=ProcessWindowStyle.Hidden});}catch{}}
+// A finished staging folder is marked here and removed by the manager itself; no script host is launched.
+ const string Done="cleanup.ok";
+ static void MarkForCleanup(string root){if(!ValidRoot(root))return;try{File.WriteAllText(Path.Combine(root,Done),"OK");}catch{}}
+ public static void SweepFinished(){foreach(var root in Directory.GetDirectories(Path.GetTempPath(),Prefix+"*")){try{
+   string marker=Path.Combine(root,Done);if(!ValidRoot(root)||!File.Exists(marker)||(File.GetAttributes(root)&FileAttributes.ReparsePoint)!=0)continue;
+   // The marker goes last, so a folder that is still locked is retried on a later start.
+   foreach(var dir in Directory.GetDirectories(root))Directory.Delete(dir,true);
+   foreach(var file in Directory.GetFiles(root))if(!Same(file,marker))File.Delete(file);
+   File.Delete(marker);Directory.Delete(root);
+  }catch{}}}
+ public static void SweepLater(){var worker=new Thread(()=>{for(int i=0;i<5;i++){Thread.Sleep(4000);try{SweepFinished();}catch{}}}){IsBackground=true};worker.Start();}
  public static int Apply(string jobPath){string root=Path.GetDirectoryName(Path.GetFullPath(jobPath));if(!ValidRoot(root)||!Same(Application.ExecutablePath,Path.Combine(root,"updater.exe")))throw new Exception("Invalid updater invocation.");var job=new JavaScriptSerializer().Deserialize<UpdateJob>(File.ReadAllText(jobPath));var changed=new List<Tuple<string,string>>();bool rollbackFailed=false;try{
    try{using(var parent=Process.GetProcessById(job.parent)){if(parent.StartTime.ToUniversalTime().Ticks==job.started&&!parent.WaitForExit(120000))throw new Exception("Close the running Pocket Manager, then retry the update.");}}catch(ArgumentException){}catch(InvalidOperationException){}
    CopyFiles(root,job.target,changed);Relaunch(job.target,Path.Combine(root,"started.ok"));return 0;
   }catch(Exception e){try{Restore(changed);if(changed.Count>0)Relaunch(job.target);}catch(Exception rollback){rollbackFailed=true;MessageBox.Show("The update was stopped and automatic rollback needs attention.\nRecovery files: "+root+"\n"+rollback.Message,"Pocket Manager update",MessageBoxButtons.OK,MessageBoxIcon.Error);}if(!rollbackFailed)MessageBox.Show("The update was not installed; your previous program is unchanged.\n"+e.Message,"Pocket Manager update",MessageBoxButtons.OK,MessageBoxIcon.Warning);return 1;}
-  finally{if(!rollbackFailed)CleanAfterExit(root);}
+  finally{if(!rollbackFailed)MarkForCleanup(root);}
  }
- public static void ConfirmStartup(string ack){if(String.IsNullOrWhiteSpace(ack))return;string root=Path.GetDirectoryName(Path.GetFullPath(ack));if(ValidRoot(root)&&Path.GetFileName(ack)=="started.ok"){File.WriteAllText(ack,"OK");CleanAfterExit(root,true);}}
+ public static void ConfirmStartup(string ack){if(String.IsNullOrWhiteSpace(ack))return;string root=Path.GetDirectoryName(Path.GetFullPath(ack));if(ValidRoot(root)&&Path.GetFileName(ack)=="started.ok"){File.WriteAllText(ack,"OK");}}
 }
 public static class FolderMemory {
  static string PathName{get{return Path.Combine(Manager.Data,"folders.txt");}}

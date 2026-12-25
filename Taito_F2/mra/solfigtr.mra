@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Solitary Fighter (World)</name>
+  <setname>solfigtr</setname>
+  <rom index="0" zip="solfigtr.zip" type="merged" md5="bce3710520d855d0ae46528745e0b206">
+    <part>10 00</part>
+    <part>00 08 00 00</part>
+    <interleave output="16">
+      <part crc="c1260e7c" name="c91-05.59" map="10" />
+      <part crc="d82b5266" name="c91-09.61" map="01" />
+    </interleave>
+    <part>01 10 00 00</part>
+    <part crc="8965da12" name="c91-03.34" />
+    <part>02 20 00 00</part>
+    <part crc="0f3f4e00" name="c91-01.12" />
+    <part crc="e14ab98e" name="c91-02.11" />
+    <part>03 01 00 00</part>
+    <part crc="e471a05a" name="c91-07.62" />
+    <part>04 08 00 00</part>
+    <part crc="390b1065" name="c91-04.28" />
+  </rom>
+</misterromdescription>

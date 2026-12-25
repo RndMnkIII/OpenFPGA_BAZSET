@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Plotting (World set 1)</name>
+  <setname>plotting</setname>
+  <manufacturer>Taito, 1988-1993</manufacturer>
+  <mameversion>0289</mameversion>
+  <rom index="0" zip="plotting.zip">
+    <part name="ic10" crc="be240921" />
+    <part repeat="0xF0000">00</part>
+    <interleave output="16">
+      <part name="b96-07.ic9" crc="0713a387" map="01" />
+      <part name="b96-08.ic8" crc="55b8e294" map="10" />
+    </interleave>
+    <part repeat="0x160000">00</part>
+    <part repeat="0x80000">00</part>
+    <part repeat="0x20000">00</part>
+    <part repeat="0x80000">00</part>
+    <part repeat="0x800">00</part>
+    <part>00 00 10 FF 0F 00 FF FF 00 00 00 00 00 00 00 00 13 0F 11 01 02 03 04 05 14 10 12 08 09 0A 0B 0C 00 00 00 00 00 00 00 00 FF FF FF FF FF 00 00 00</part>
+  </rom>
+</misterromdescription>

@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Crock-Man</name>
+  <setname>crockman</setname>
+  <rom index="0" md5="none" zip="crockman.zip|puckman.zip">
+    <part crc="2c0fa0ab" name="p1.6e" />
+    <part crc="afeca2f1" name="p5.6k" />
+    <part crc="7d177853" name="p2.6f" />
+    <part crc="d3e8914c" name="p6.6m" />
+    <part crc="9045a44c" name="p3.6h" />
+    <part crc="93f344c5" name="p7.6n" />
+    <part crc="bed4a077" name="p4.6j" />
+    <part crc="800be41e" name="p8.6p" />
+    <part repeat="0xC000">00</part>
+    <part crc="a10218c4" name="p9.5e" />
+    <part crc="3591b89d" name="p11.5h" />
+    <part crc="9e39323a" name="p10.5f" />
+    <part crc="1b1d9096" name="p12.5j" />
+    <part repeat="0xE000">00</part>
+    <part crc="2fc650bd" name="82s123.7f" />
+    <part crc="3eb3a8e4" name="82s126.4a" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="82s126.1m" />
+    <part repeat="14080">00</part>
+    <part>00 91 00 00 ff ff c9 00 ff ff 00 01 02 80 80 80 01 03 04 02 25 11 12 16 09 0b 0c 0a 00 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff c9 ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

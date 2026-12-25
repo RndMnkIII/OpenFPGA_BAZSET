@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Pengo (Japan, 315-5007 Type, Rev A)</name>
+  <setname>pengojb</setname>
+  <rom index="0" md5="none" zip="pengojb.zip|pengo.zip">
+    <part crc="6ad6b227" name="epr-1701a.ic8" />
+    <part crc="cea1e8d1" name="epr-1702.ic7" />
+    <part crc="bc1cd590" name="epr-1703.ic15" />
+    <part crc="160f3836" name="epr-1704.ic14" />
+    <part crc="7824e3ef" name="epr-1705.ic21" />
+    <part crc="377b9663" name="epr-1706.ic20" />
+    <part crc="bfde44c1" name="epr-1707.ic32" />
+    <part crc="64e8c30d" name="epr-1708a.ic31" />
+    <part repeat="0x8000">00</part>
+    <part crc="d7eec6cd" name="epr-1640.ic92" offset="0x0" length="0x1000" />
+    <part crc="5bfd26e9" name="epr-1695.ic105" offset="0x0" length="0x1000" />
+    <part crc="d7eec6cd" name="epr-1640.ic92" offset="0x1000" length="0x1000" />
+    <part crc="5bfd26e9" name="epr-1695.ic105" offset="0x1000" length="0x1000" />
+    <part repeat="0xC000">00</part>
+    <part crc="3a5844ec" name="pr1633.ic78" />
+    <part crc="766b139b" name="pr1634.ic88" />
+    <part repeat="0x3E0">00</part>
+    <part crc="c29dea27" name="pr1635.ic51" />
+    <part repeat="14080">00</part>
+    <part>17 95 00 00 ff ff b0 cc ff ff 80 80 02 03 80 80 01 02 03 04 11 12 17 05 09 0a 0b 0c 16 13 14 0d 00 00 00 00 00 24 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff b0 cc ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

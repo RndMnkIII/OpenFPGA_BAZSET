@@ -1,0 +1,20 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Toaplan68K 1.0.0 -->
+  <name>Toppy &amp; Rappy</name>
+  <setname>toppyrap</setname>
+  <rom index="0" zip="toppyrap.zip"><part>13 00 00 84 00 00 f0 fc ef ff 80 80 80 00 01 80 01 02 03 04 05 06 07 00 09 0a 0b 0c 0d 0e 0f 00 13 14 11 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 fc ef ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="07f50947" name="u1.bin" />
+        <interleave input="8" output="16">
+            <part crc="caf5a7e1" name="ui12.bin" offset="0x0" length="0x40000" map="01" />
+            <part crc="6f5ad699" name="uh12.bin" offset="0x0" length="0x40000" map="10" />
+        </interleave>
+        <part repeat="0x80000">00</part>
+        <part crc="a3bacfd7" name="uj15.bin" />
+        <part repeat="0x22000">00</part>
+        <part crc="0704e6c7" name="protdata.bin" />
+        <part repeat="0xADE00">00</part>
+        <part crc="a9577bcf" name="ua4.bin" />
+        <part crc="7179d32d" name="ua5.bin" />
+        <part crc="4834e5b1" name="ua6.bin" />
+        <part crc="663dd099" name="ua7.bin" />
+    </rom>
+</misterromdescription>

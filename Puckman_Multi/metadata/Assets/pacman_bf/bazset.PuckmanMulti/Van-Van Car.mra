@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Van-Van Car</name>
+  <setname>vanvan</setname>
+  <rom index="0" md5="none" zip="vanvan.zip">
+    <part crc="cf1b2df0" name="van-1.50" />
+    <part crc="df58e1cb" name="van-2.51" />
+    <part crc="15571e24" name="van-3.52" />
+    <part crc="b724cbe0" name="van-4.53" />
+    <part repeat="0x4000">00</part>
+    <part crc="db67414c" name="van-5.39" />
+    <part repeat="0x7000">00</part>
+    <part crc="60efbe66" name="van-20.18" />
+    <part crc="5dd53723" name="van-21.19" />
+    <part repeat="0xE000">00</part>
+    <part crc="ce1d9503" name="6331-1.6" />
+    <part crc="4b803d9f" name="6301-1.37" />
+    <part repeat="16096">00</part>
+    <part>13 13 00 00 ff ff fe 00 ff ff 80 80 02 03 80 80 01 03 04 02 05 11 00 16 09 0b 0c 0a 0d 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff fe 00 ff ff ff ff 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

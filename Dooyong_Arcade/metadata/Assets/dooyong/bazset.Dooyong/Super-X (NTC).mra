@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Super-X (NTC)</name>
+  <setname>superx</setname>
+  <manufacturer>Dooyong, 1990-1996</manufacturer>
+  <mameversion>0289</mameversion>
+  <rom index="0" zip="superx.zip">
+    <part>07 FF FF 00</part>
+    <interleave output="16">
+      <part name="2.3m" crc="be7aebe7" offset="0x0" length="0x20000" map="01" />
+      <part name="3.3l" crc="dc4a25fc" offset="0x0" length="0x20000" map="10" />
+    </interleave>
+    <part name="1.5u" crc="6894ce05" offset="0x0" length="0x10000" />
+    <part repeat="0x30000">00</part>
+    <part name="4.7v" crc="434290b5" offset="0x0" length="0x20000" />
+    <part name="5.7u" crc="ebe6abb4" offset="0x0" length="0x20000" />
+    <part name="spxb-ms3.10f" crc="8bf8c77d" offset="0x0" length="0x20000" />
+    <part name="spxb-ms4.10j" crc="d418a900" offset="0x0" length="0x20000" />
+    <part name="spxb-ms2.10a" crc="5ec87adf" offset="0x0" length="0x20000" />
+    <part name="spxb-ms1.10c" crc="40b4fe6c" offset="0x0" length="0x20000" />
+    <interleave output="16">
+      <part name="spxo-m05.10m" crc="9120dd84" offset="0x0" length="0x200000" map="12" />
+    </interleave>
+    <interleave output="16">
+      <part name="spxb-m01.8c" crc="60c69129" offset="0x0" length="0x100000" map="12" />
+    </interleave>
+    <interleave output="16">
+      <part name="spxb-m02.8a" crc="21b8db78" offset="0x0" length="0x100000" map="12" />
+    </interleave>
+    <interleave output="16">
+      <part name="spxb-m03.8j" crc="8b42861b" offset="0x0" length="0x100000" map="12" />
+    </interleave>
+    <interleave output="16">
+      <part name="spxb-m04.8f" crc="91a7ac6e" offset="0x0" length="0x100000" map="12" />
+    </interleave>
+  </rom>
+</misterromdescription>

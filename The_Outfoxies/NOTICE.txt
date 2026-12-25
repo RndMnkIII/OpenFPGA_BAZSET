@@ -1,0 +1,11 @@
+The Outfoxies (Namco, 1994) - BAZSET Analogue Pocket port, 1.0.0 / P001.
+Combined work: GPL-3.0-or-later. Source: https://github.com/bazset/OpenFPGA_BAZSET/tree/main/The_Outfoxies/source
+NB-2 arcade core: Copyright (C) 2026 Kyle Lester, GPL-3.0-or-later.
+  https://github.com/kyledlester/Namco_NB2_MiSTer commit 9318c656090977256a23bb9c1b5e433ca520447f
+  Changed for the Pocket by BAZSET, December 2026: MiSTer framework, DDR3 and NVRAM paths removed, video
+  and work RAM moved to external SRAM, sprites to SDRAM, new ROM loader, and extra pipeline registers.
+TG68K.C 68020 core: Tobias Gubener and contributors, LGPL-3.0-or-later.
+Pocket port, BAZFRAME and ROM Builder: BAZSET. Hardware behaviour follows MAME research.
+Analogue APF files: Analogue's terms apply. Intel megafunctions: Intel's terms apply.
+The Outfoxies and its artwork belong to Bandai Namco Entertainment and their respective owners.
+Not affiliated with or endorsed by them. No game ROMs included.

@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Pengo (Marti Colls Bootleg On Pac-Man Hardware, Set 2)</name>
+  <setname>pengomc2</setname>
+  <rom index="0" md5="none" zip="pengomc2.zip|pengo.zip">
+    <part crc="41dccc7c" name="pengomc2_02.bin" offset="0x0" length="0x200" />
+    <part crc="4ebc5a8b" name="pengomc2_01.bin" offset="0x200" length="0xE00" />
+    <part repeat="0x3000">00</part>
+    <part crc="4ebc5a8b" name="pengomc2_01.bin" offset="0x0" length="0x200" />
+    <part crc="41dccc7c" name="pengomc2_02.bin" offset="0x200" length="0xE00" />
+    <part crc="1b90c32c" name="pengomc2_03.bin" />
+    <part crc="aff4fba1" name="pengomc2_04.bin" />
+    <part crc="1628eb6d" name="pengomc2_05.bin" />
+    <part repeat="0x8000">00</part>
+    <part crc="ad88978a" name="pengomc_09.bin" />
+    <part crc="cb208b9f" name="pengomc_11.bin" />
+    <part crc="bae319a3" name="pengomc_10.bin" />
+    <part crc="5a5190e8" name="pengomc_12.bin" />
+    <part repeat="0xE000">00</part>
+    <part crc="3a5844ec" name="pr1633.78" />
+    <part crc="766b139b" name="pr1634.88" />
+    <part repeat="0x3E0">00</part>
+    <part crc="a9cc86bf" name="82s126.1m" />
+    <part repeat="14080">00</part>
+    <part>10 91 00 00 ff ff bc ff ff ff 80 80 02 03 80 80 01 03 04 02 00 11 12 05 09 0b 0c 0a 00 13 14 0d 00 00 00 00 00 00 00 25 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff bc ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

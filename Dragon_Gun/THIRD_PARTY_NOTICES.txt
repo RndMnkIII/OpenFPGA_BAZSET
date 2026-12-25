@@ -1,0 +1,9 @@
+# Third-party source and attribution
+Dragon Gun arcade game (Data East, 1992); game ROM files are not included.
+Pocket port and architecture: BAZSET. The combined FPGA RTL contains GPL-3.0-compatible components. Preserve all notices in the source.
+JT51: Jose Tejada Gomez (GPL-3.0-or-later), via Umberto Parisi's BoogieWings core (GPL-3.0-or-later; donor commit 84085e3d19be7c0a9b3238579ce99962b0b462e5). Included original upstream authors list.
+HuC6280: Sergey Dvodnenko (srg320), Sorgelig, David Shadoff; original design Gregory Estrade (FPGAPCE), from MiSTer TurboGrafx16, GPL-3. The local build uses generated/optimized Verilog; original VHDL is included.
+Amber ARM: Conor Santifort and OpenCores authors (LGPL-2.1-or-later), original copyright/disclaimer retained in actual source.
+NightSlashers donor: see upstream README and GPL-3.0 license.
+MAME/reference: Bryan McPhail (dragngun.cpp), Nicola Salmoria (decocrpt.cpp), R. Belmont (reconstructed DVI lookup), and MAME contributors. File-specific BSD-3-Clause reference notices preserved; DVI LUT remains an external user-supplied input, not shipped. The DECO74 descriptor is derived from the reference algorithm/table, not game ROM data.
+The FPGA source is the actual Q205 manifest, with both the fitted QSF and original preflight QSF retained. Existing upstream license terms and ownership remain unchanged. No claim that third-party authors endorse this port.

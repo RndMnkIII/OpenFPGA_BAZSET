@@ -1,0 +1,59 @@
+{
+  "qualification": "Actual on-device conversion using lawful owner-local MAME archives; no game ROM data transferred or retained in this repository.",
+  "converter": "mist-devel/mra-tools-c Windows executable pinned at cbd01ba45bd9fd6b30efe867bc3a7e8c50819a9a; synthetic Linux comparison separately used sebdel/mra-tools-c at 1452b094a438bcb88405905772f6a87d54bd5e56.",
+  "scope": "Exact generated ROM size and expected published digest; not a new Pocket gameplay test.",
+  "total": 5,
+  "passed": 5,
+  "results": [
+    {
+      "name": "Radical Radial (Japan).mra",
+      "size": 47428,
+      "algo": "sha256",
+      "digest": "f224793063c67e141d4b8eae7e831198d4ea3e5b8981e14ebd622ee447f53578",
+      "actual_size": 47428,
+      "actual_digest": "f224793063c67e141d4b8eae7e831198d4ea3e5b8981e14ebd622ee447f53578",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "friskyt.mra",
+      "size": 47428,
+      "algo": "sha256",
+      "digest": "0e8096ae1a44861f3a4833a6f117d7b5aaef946cc3b2a5543ba955d552ef7dbe",
+      "actual_size": 47428,
+      "actual_digest": "0e8096ae1a44861f3a4833a6f117d7b5aaef946cc3b2a5543ba955d552ef7dbe",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "radrad.mra",
+      "size": 47428,
+      "algo": "sha256",
+      "digest": "5b9aa4f1a12e79d5b135a1b090c7e528e3461fb0d463c38ec2f5c7cdf71a014a",
+      "actual_size": 47428,
+      "actual_digest": "5b9aa4f1a12e79d5b135a1b090c7e528e3461fb0d463c38ec2f5c7cdf71a014a",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "sectrzon.mra",
+      "size": 47428,
+      "algo": "sha256",
+      "digest": "1d5a5c638e47988250aa0068794ec01fd0ffbd9c854b0ac7d5ac6a8655fbef5a",
+      "actual_size": 47428,
+      "actual_digest": "1d5a5c638e47988250aa0068794ec01fd0ffbd9c854b0ac7d5ac6a8655fbef5a",
+      "returncode": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "seicross.mra",
+      "size": 47428,
+      "algo": "sha256",
+      "digest": "ee0c0b48dbff205ce84bae10cdcd008682658189120cc02bf9f3cbafcc1fbd04",
+      "actual_size": 47428,
+      "actual_digest": "ee0c0b48dbff205ce84bae10cdcd008682658189120cc02bf9f3cbafcc1fbd04",
+      "returncode": 0,
+      "status": "PASS"
+    }
+  ]
+}

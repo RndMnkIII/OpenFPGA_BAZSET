@@ -1,0 +1,38 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Body Slam</name>
+  <setname>bodyslam</setname>
+  <rom index="0" zip="bodyslam.zip"><part>01 00 00 00 ff ff ff ff ff fd ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 00 00 07 05 06 00 02 01 04 03 00 00 00 00 00 00 00 00 0f 0d 0e 00 0a 09 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 11 00 01 00 04 0f 00 00 00 00 00 ff fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="6cd53290" name="epr-10066.b9" />
+        <part crc="db22a5ce" name="epr-10067.b10" />
+        <part crc="15ccc665" name="epr-10068.b11" />
+        <part repeat="0x8000">00</part>
+        <part crc="dd849a16" name="epr-10063.b6" />
+        <part crc="53d6b7e0" name="epr-10064.b7" />
+        <part crc="0e5fa314" name="epr-10065.b8" />
+        <part repeat="0x8000">00</part>
+        <part crc="cd3e7cba" name="epr-10321.c9" />
+        <part repeat="0x8000">00</part>
+        <part crc="b53d3217" name="epr-10322.c10" />
+        <part repeat="0x8000">00</part>
+        <part crc="915a3e61" name="epr-10323.c11" />
+        <part repeat="0x18000">00</part>
+        <part crc="af5dc72f" name="epr-10016.b2" />
+        <part crc="62aafd95" name="epr-10017.b3" />
+        <part crc="80d4946d" name="epr-10028.b4" />
+        <part crc="e020c38b" name="epr-10019.b5" />
+        <part repeat="0x20000">00</part>
+        <part crc="990824e8" name="epr-10012.c5" />
+        <part crc="9a0919c5" name="epr-10013.c6" />
+        <part crc="3f1c57c7" name="epr-10027.c7" />
+        <part crc="582d3b6a" name="epr-10015.c8" />
+        <part repeat="0x20000">00</part>
+        <part crc="7e4aca83" name="epr-10029.c1" />
+        <part crc="dcc1df0b" name="epr-10030.c2" />
+        <part crc="ea3c4472" name="epr-10031.c3" />
+        <part crc="0aabebce" name="epr-10032.c4" />
+        <part crc="123b69b8" name="epr-10026.b1" />
+        <part crc="6a9534fc" name="7751.bin" />
+        <part repeat="0x1C00">00</part>
+        <part crc="833869e2" name="317-0015.bin" />
+    </rom>
+</misterromdescription>

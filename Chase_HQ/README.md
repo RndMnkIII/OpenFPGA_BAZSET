@@ -9,13 +9,20 @@
 
 **Taito &middot; 1988 &middot; ANALOGUE POCKET**
 
-![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=for-the-badge)
+![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-RELEASED-16a34a?style=for-the-badge)
 
-**In development** - No installable public Pocket release yet.
+![CORE](https://img.shields.io/badge/CORE-1.0.0-555?style=for-the-badge)
 
-[All BAZSET cores](../) &middot; [Controls](#play-controls) &middot; [Availability](#pocket-setup) &middot; [Playing tips](#play-tips) &middot; [Hardware](#arcade-board) &middot; [Gallery](#arcade-gallery)
+[![Download core](https://img.shields.io/badge/DOWNLOAD-CORE_ZIP-238636?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Chase_HQ/ChaseHQ_Pocket.zip) [![ROM Builder EXE](https://img.shields.io/badge/DOWNLOAD-Windows_ROM_Builder-238636?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Chase_HQ/BAZSET_ChaseHQ_ROM_Builder.exe)
+
+**Released · 1.0.0 · Horizontal**
+
+[ROM Builder guide](../docs/ROM_BUILDER_GUIDE.md) · [MRA recipe](mra/README.md) · [Source](source/)
+
+[All BAZSET cores](../) &middot; [Controls](#play-controls) &middot; [Setup](#pocket-setup) &middot; [Playing tips](#play-tips) &middot; [Hardware](#arcade-board) &middot; [Gallery](#arcade-gallery)
 
 </div>
+
 
 ---
 
@@ -23,14 +30,13 @@
 
 Take the wheel of an undercover police car and chase suspects across winding, traffic-filled roads. Catch up before the clock expires, then stop the fugitive by making contact with their vehicle. Manage your gears, speed and limited turbo boosts as the pursuit heats up.
 
-| Pocket guide | Arcade racing - Development |
+| Pocket guide | Arcade racing · Released |
 | :--- | :--- |
 | Original display | Horizontal, 320 x 240 |
 | Original arcade players | One |
-| Initial target ROM archive | `chasehq.zip` (World) |
-| Pocket hardware status | Not qualified |
-| ROM Builder | Planned Windows GUI; not released |
-| Public package | None |
+| ROM input | `chasehq.zip` (World) |
+| Pocket hardware status | Owner-tested |
+| ROM Builder | Windows GUI, included in the ZIP |
 
 [Compatibility dashboard](../docs/COMPATIBILITY.md) &middot; [What's new](../docs/WHATS_NEW.md) &middot; [Arcade website](https://bazset.github.io/OpenFPGA_BAZSET/#chase_hq)
 
@@ -76,31 +82,59 @@ Original hardware references: [Museum of the Game](https://www.arcade-museum.com
 
 ## Pocket controls
 
-Steering, acceleration, braking, gear shift, turbo, coin and start are planned for handheld play. Final button mapping, analog behavior, Dock and accessory support remain subject to qualification.
+| Pocket | Game action |
+|---|---|
+| D-pad left / right | Steer |
+| B | Accelerate |
+| Y | Brake |
+| A | Turbo |
+| R | Change gear (high / low) |
+| Select | Coin |
+| Start | Start |
+| L | Service switch |
 
-## Development Lab
+You can change any button in the Pocket's own **Controls** menu. Opening the Pocket menu pauses the game. There is no core settings menu.
 
-The BAZSET Pocket adaptation is based on the preferred Meathax B02-derived baseline, with the high-score work retained as a development priority. The MiSTer core remains separate and unchanged by this port.
+## Supported games and ROMs
 
-Current priorities:
+| Game | Required local archive | Pocket output | Bytes |
+|---|---|---|---:|
+| Chase H.Q. (World) | chasehq.zip | chasehq.rom | 8650752 |
 
-- Reduce FPGA resource usage with Pocket-specific memory placement and targeted caching.
-- Qualify loading, memory initialization, CPU startup, video and audio.
-- Preserve high-score RAM behavior and verify real save persistence on hardware.
-- Complete physical fitting, timing and representative gameplay tests.
-- Prepare and validate a ROM-free installable package with the standard Windows ROM Builder.
-
-This announcement is not a hardware-test result. Public source and bitstream distribution are subject to upstream provenance and redistribution checks. Game ROMs are not distributed.
+Other versions of the game are not supported in this release.
 
 <a name="pocket-setup"></a>
 
 ## Installation
 
-There is currently no installable public package or downloadable ROM Builder. The initial planned archive is the World set, `chasehq.zip`. For released BAZSET cores, see the [illustrated ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md).
+1. Download the [ROM-free ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Chase_HQ/ChaseHQ_Pocket.zip) and extract it to the root of your Pocket SD card.
+2. Run `BAZSET_ChaseHQ_ROM_Builder.exe` and choose your own `chasehq.zip`, then the SD card root.
+3. Check that `chasehq.rom` is in `Assets/chasehq/common/`. The [MRA recipe](mra/README.md) is an alternative.
+4. Open openFPGA > Arcade > Chase H.Q.
+
+No game ROMs are included. The [illustrated ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md) shows each step.
+
+## Testing and known limits
+
+- The owner tested the build before this one on Analogue Pocket and it worked perfectly. Version 1.0.0 has the same game logic with the new button layout, which was checked in simulation.
+- 651 paths inside the game clock miss timing in the slowest chip corner, by up to 3.7 ns. All SDRAM pins pass at every corner, before circuit board delay. See the [verification notes](verification/README.md).
+- High scores are not saved when you quit.
+- Sound is normally silent for about the first 12 seconds.
+- Sprites near the top of the screen may be one frame late.
+- Dock and analogue sticks are not supported. There are no save states or DIP switch menu.
 
 ## Credits and references
 
-Original arcade game and hardware: Taito. MiSTer baseline: Meathax B02-derived work. Pocket adaptation: BAZSET. Full source provenance and applicable contributor credits will be documented before public core distribution.
+- MiSTer baseline: [Meathax](https://github.com/meathax/meatsauce) (Andrea Bogazzi) B02-derived work, used with permission.
+- Pocket adaptation, SDRAM controller and Windows ROM Builder: BAZSET.
+- [fx68k](https://github.com/ijor/fx68k) 68000 core: Jorge Cwik, GPL-3.0.
+- [JT12](https://github.com/jotego/jt12) YM2610 sound cores: Jose Tejada (jotego), GPL-3.0.
+- T80 Z80 core: Daniel Wallner and Sorgelig.
+- Hardware behaviour follows [MAME](https://github.com/mamedev/mame) research, BSD-3-Clause.
+
+Original arcade title: Taito. Chase H.Q. and its artwork belong to Taito and their respective owners. This project is not affiliated with or endorsed by them.
+
+[Build instructions](BUILD.md) · [Notices](NOTICE.txt) · [Release receipt](RELEASE_RECEIPT.json) · [Compatibility](../docs/COMPATIBILITY.md)
 
 <div align="center">
 

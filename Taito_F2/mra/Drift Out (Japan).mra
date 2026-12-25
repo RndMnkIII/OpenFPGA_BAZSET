@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Drift Out (Japan)</name>
+  <setname>driftoutj</setname>
+  <rom index="0" zip="driftoutj.zip|driftout.zip" type="merged" md5="80c4326152af6df5ebaadfebd82bc6fe">
+    <part>1b 00</part>
+    <part>00 10 00 00</part>
+    <interleave output="16">
+      <part crc="f960363e" name="driftoutj/do_46.rom" map="10" />
+      <part crc="e3fe66b9" name="driftoutj/do_45.rom" map="01" />
+    </interleave>
+    <part>02 08 00 00</part>
+    <part crc="5491f1c4" name="do_obj.rom" />
+    <part>06 08 00 00</part>
+    <part crc="c4f012f7" name="do_piv.rom" />
+    <part>03 01 00 00</part>
+    <part crc="ffe10124" name="do_50.rom" />
+    <part>04 08 00 00</part>
+    <part crc="f2deb82b" name="do_snd.rom" />
+  </rom>
+</misterromdescription>

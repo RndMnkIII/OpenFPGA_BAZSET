@@ -1,0 +1,30 @@
+{
+  "data": {
+    "magic": "APF_VER_1",
+    "data_slots": [
+      {
+        "name": "Arcade Game",
+        "id": 0,
+        "required": true,
+        "parameters": 275,
+        "extensions": [
+          "json"
+        ],
+        "address": "0x00000000",
+        "nonvolatile": false
+      },
+      {
+        "name": "Seta 68K ROM",
+        "id": 1,
+        "required": true,
+        "parameters": 10,
+        "extensions": [
+          "rom"
+        ],
+        "size_maximum": 32505868,
+        "address": "0x10000000",
+        "secondary": true
+      }
+    ]
+  }
+}

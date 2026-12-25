@@ -1,0 +1,42 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET IremM72 1.0.0 -->
+  <name>Legend Of Hero Tonma (Japan, Bootleg With I8751)</name>
+  <setname>lohtb2</setname>
+  <rom index="0" zip="lohtb2.zip|loht.zip"><part>01 00 05 03 ff ff ff ff fb fd 80 80 80 80 00 01 04 03 02 01 08 07 06 05 0c 0b 0a 09 10 0f 0e 0d 13 14 11 12 16 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 fb fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="ac901e17" name="loht-a26.bin" />
+        <part repeat="0xE000">00</part>
+        <part crc="3aa06730" name="loht-a10.bin" />
+        <part crc="eab1d7bc" name="loht-a11.bin" />
+        <part crc="b951346e" name="loht-a13.bin" offset="0x0" length="0x10000" />
+        <part crc="cfb0390d" name="loht-a12.bin" offset="0x0" length="0x10000" />
+        <part repeat="0x20000">00</part>
+        <part crc="b951346e" name="loht-a13.bin" offset="0x0" length="0x10000" />
+        <part crc="cfb0390d" name="loht-a12.bin" offset="0x0" length="0x10000" />
+        <part crc="ccc90e54" name="loht-a2.bin" />
+        <part crc="ff8a98de" name="loht-a3.bin" />
+        <part crc="79e007ec" name="loht-a5.bin" offset="0x0" length="0x10000" />
+        <part crc="254ea4d5" name="loht-a4.bin" offset="0x0" length="0x10000" />
+        <part repeat="0x20000">00</part>
+        <part crc="79e007ec" name="loht-a5.bin" offset="0x0" length="0x10000" />
+        <part crc="254ea4d5" name="loht-a4.bin" offset="0x0" length="0x10000" />
+        <part crc="df5ac5ee" name="loht-a16.bin" />
+        <part crc="d7ecf849" name="loht-a17.bin" />
+        <part crc="45220b01" name="loht-a8.bin" />
+        <part crc="4af9bb3c" name="loht-a9.bin" />
+        <part crc="25b85cfc" name="loht-a14.bin" />
+        <part crc="464d8579" name="loht-a15.bin" />
+        <part crc="763fa4ec" name="loht-a6.bin" />
+        <part crc="a73568c7" name="loht-a7.bin" />
+        <part repeat="0x100000">00</part>
+        <part crc="3ed51d1f" name="loht-a1.bin" />
+        <part repeat="0x30000">00</part>
+        <part crc="3ca3e771" name="loht-a19.bin" />
+        <part crc="7a05ee2f" name="loht-a20.bin" />
+        <part crc="79aa2335" name="loht-a18.bin" />
+        <part crc="789e8b24" name="loht-a21.bin" />
+        <part repeat="0xC0000">00</part>
+        <part crc="44626bf6" name="loht-a24.bin" />
+        <part crc="464952cf" name="loht-a25.bin" />
+        <part crc="3db9b2c7" name="loht-a23.bin" />
+        <part crc="f01fe899" name="loht-a22.bin" />
+    </rom>
+</misterromdescription>

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Omega Fighter</name>
+  <setname>omegaf</setname>
+  <manufacturer>UPL</manufacturer>
+  <rom index="0" zip="omegaf.zip">
+    <part name="1.5.3l" crc="57a7fd96" offset="0" length="32768" />
+    <part repeat="32768">00</part>
+    <part name="1.5.3l" crc="57a7fd96" offset="0" length="131072" />
+    <part name="6.4l" crc="6277735c" offset="0" length="131072" />
+    <part name="7.7m" crc="d40fc8d5" offset="0" length="65536" />
+    <part name="2back1.27b" crc="21f8a32e" offset="0" length="524288" />
+    <part name="1back2.15b" crc="6210ddcc" offset="0" length="524288" />
+    <part name="3back3.5f" crc="c31cae56" offset="0" length="524288" />
+    <part name="4.18h" crc="9e2d8152" offset="0" length="32768" />
+    <part name="8.23m" crc="0bd2a5d1" offset="0" length="131072" />
+    <part name="8.23m" crc="0bd2a5d1" offset="0" length="131072" />
+    <part>55 50 4c 03</part>
+  </rom>
+</misterromdescription>

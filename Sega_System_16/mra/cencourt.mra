@@ -1,0 +1,37 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Center Court (World, 4 Players, Prototype) (MC-8123B)</name>
+  <setname>cencourt</setname>
+  <rom index="0" zip="cencourt.zip|passsht.zip"><part>02 10 00 00 ff ff ff ff ff f1 ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 55 56 02 01 04 03 05 06 07 08 00 00 00 00 00 00 00 00 0a 09 0c 0b 0d 0e 0f 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 41 40 43 42 44 45 46 47 49 48 4b 4a 4c 4d 4e 4f 10 0b 02 00 04 08 1f 00 00 00 00 00 ff f1 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="7116dce6" name="a4_56f6.a4" />
+        <part repeat="0x70000">00</part>
+        <part crc="37beb770" name="a1_478b.a1" />
+        <part repeat="0x90000">00</part>
+        <part crc="9e1b81c6" name="epr-a-7.a7" />
+        <part repeat="0x2000">00</part>
+        <part crc="2be5c90b" name="mc-8123b_center_court.key" />
+        <part repeat="0xD4000">00</part>
+        <part crc="9a55cd88" name="epr-b-9.b9" />
+        <part repeat="0x30000">00</part>
+        <part crc="fc13ca35" name="epr-b-10.b10" />
+        <part repeat="0x30000">00</part>
+        <part crc="1503c203" name="epr-b-11.b11" />
+        <part repeat="0x70000">00</part>
+        <part crc="3481a8e8" name="epr-b-5.b5" />
+        <part crc="2116bcb1" name="epr-b-6.b6" />
+        <part crc="ccf6b09f" name="epr-b-7.b7" />
+        <part crc="88a90641" name="epr-b-8.b8" />
+        <part repeat="0xC0000">00</part>
+        <part crc="b18bfccf" name="epr-b-1.b1" />
+        <part crc="61a996c0" name="epr-b-2.b2" />
+        <part crc="69a2e109" name="epr-b-3.b3" />
+        <part crc="bdf63cd2" name="epr-b-4.b4" />
+        <part repeat="0xC0000">00</part>
+        <part crc="08ab0018" name="epr-a-8.a8" />
+        <part repeat="0x8000">00</part>
+        <part crc="8673e01b" name="epr-a-9.a9" />
+        <part repeat="0x8000">00</part>
+        <part crc="10263746" name="epr-a-10.a10" />
+        <part repeat="0x8000">00</part>
+        <part crc="38b54a71" name="epr-a-11.a11" />
+    </rom>
+</misterromdescription>

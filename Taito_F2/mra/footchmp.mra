@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Football Champ / Euro Football Champ (World)</name>
+  <setname>footchmp</setname>
+  <rom index="0" zip="footchmp.zip" type="merged" md5="564fea4a597c7bac30ce7e871909e757">
+    <part>0c 00</part>
+    <part>00 08 00 00</part>
+    <interleave output="16">
+      <part crc="f78630fb" name="c80-11.6" map="10" />
+      <part crc="32c109cb" name="c80-10.4" map="01" />
+    </interleave>
+    <interleave output="16">
+      <part crc="80d46fef" name="c80-12.7" map="10" />
+      <part crc="40ac4828" name="c80-14.5" map="01" />
+    </interleave>
+    <part>07 10 00 00</part>
+    <interleave output="32">
+      <part crc="9a17fe8c" name="c80-04.1" map="1200" />
+      <part crc="acde7071" name="c80-05.2" map="0012" />
+    </interleave>
+    <part>02 20 00 00</part>
+    <part crc="f43782e6" name="c80-01.9" />
+    <part crc="060a8b61" name="c80-02.10" />
+    <part>03 01 00 00</part>
+    <part crc="05aa7fd7" name="c80-15.70" />
+    <part>04 10 00 00</part>
+    <part crc="609938d5" name="c80-03.57" />
+  </rom>
+</misterromdescription>

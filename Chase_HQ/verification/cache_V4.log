@@ -1,0 +1,1 @@
+PASS_B02_CPU_CACHE_APF_RELOAD_V1 epoch=2 accepted_a=49 accepted_b=49 actual_sdram_reads=99 drained_busy=3 reset_checks=19238

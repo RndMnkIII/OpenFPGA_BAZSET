@@ -1,0 +1,33 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET IremM72 1.0.0 -->
+  <name>Daiku No Gensan (Japan, M72 Hardware)</name>
+  <setname>dkgensanm72</setname>
+  <rom index="0" zip="dkgensanm72.zip|hharry.zip"><part>01 00 25 02 ff ff ff ff bf fd 80 80 80 80 00 01 04 03 02 01 08 07 06 05 0c 0b 0a 09 10 0f 0e 0d 13 14 11 12 16 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 bf fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part repeat="0x10000">00</part>
+        <part crc="996396f0" name="ge72_l0-.ic37" />
+        <part repeat="0x10000">00</part>
+        <part crc="23d303a5" name="ge72_l3-.ic34" offset="0x0" length="0x10000" />
+        <part repeat="0x30000">00</part>
+        <part crc="23d303a5" name="ge72_l3-.ic34" offset="0x0" length="0x10000" />
+        <part crc="a0ad992c" name="ge72_h0-.ic40" />
+        <part repeat="0x10000">00</part>
+        <part crc="d8b86005" name="ge72_h3-.ic43" offset="0x0" length="0x10000" />
+        <part repeat="0x30000">00</part>
+        <part crc="d8b86005" name="ge72_h3-.ic43" offset="0x0" length="0x10000" />
+        <part crc="ec5127ef" name="hh_00.ic53" />
+        <part crc="def65294" name="hh_10.ic51" />
+        <part crc="bb0d6ad4" name="hh_20.ic49" />
+        <part crc="4351044e" name="hh_30.ic47" />
+        <part repeat="0x100000">00</part>
+        <part crc="d8595c66" name="gen-v0.ic44" />
+        <part repeat="0x20000">00</part>
+        <part crc="f5f56b2a" name="ge72b-a0.ic21" />
+        <part crc="d194ea08" name="ge72-a1.ic22" />
+        <part crc="2b06bcc3" name="ge72-a2.ic20" />
+        <part crc="94b96bfa" name="ge72-a3.ic23" />
+        <part repeat="0xC0000">00</part>
+        <part crc="208796b3" name="ge72-b0.ic26" />
+        <part crc="b4a7f490" name="ge72-b1.ic27" />
+        <part crc="34fe8f7f" name="ge72b-b2.ic25" />
+        <part crc="4b0e92f4" name="ge72b-b3.ic24" />
+    </rom>
+</misterromdescription>

@@ -1,0 +1,33 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Fantasy Zone II - The Tears Of Opa-Opa (System 16C Version, Prototype)</name>
+  <setname>fantzn2xp</setname>
+  <rom index="0" zip="fantzn2xp.zip|fantzn2x.zip"><part>02 00 00 00 ff ff ff ff ff ff ff ff 80 80 80 80 80 00 80 80 11 12 16 16 13 14 00 00 07 05 06 00 02 01 04 03 00 00 00 00 00 00 00 00 0f 0d 0e 00 0a 09 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 38 03 08 00 00 14 3f 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="d23ef944" name="cpu1b.bin" />
+        <part crc="c8c7716b" name="cpu1d.bin" />
+        <part repeat="0x40000">00</part>
+        <part crc="407490e4" name="cpu1a.bin" />
+        <part crc="242e7b6e" name="cpu1c.bin" />
+        <part repeat="0x60000">00</part>
+        <part crc="92c92924" name="cpu2a.bin" />
+        <part repeat="0xD8000">00</part>
+        <part crc="47e0e5ce" name="tilea.bin" />
+        <part repeat="0x20000">00</part>
+        <part crc="59e181b7" name="tileb.bin" />
+        <part repeat="0x20000">00</part>
+        <part crc="375d354c" name="tilec.bin" />
+        <part repeat="0x60000">00</part>
+        <part crc="2fdbca68" name="objb.bin" />
+        <part crc="8de4e7aa" name="objd.bin" />
+        <part crc="65e5d23d" name="objf.bin" />
+        <part crc="97bb7c19" name="objh.bin" />
+        <part crc="4535eb0e" name="objj.bin" />
+        <part repeat="0x60000">00</part>
+        <part crc="9af87a4d" name="obja.bin" />
+        <part crc="2587487a" name="objc.bin" />
+        <part crc="dfada4ff" name="obje.bin" />
+        <part crc="dc9fbb75" name="objg.bin" />
+        <part crc="c7790fee" name="obji.bin" />
+        <part repeat="0x60000">00</part>
+        <part crc="2c8ad475" name="cpu2b.bin" />
+    </rom>
+</misterromdescription>

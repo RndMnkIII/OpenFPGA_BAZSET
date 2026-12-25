@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Woodpecker</name>
+  <setname>woodpeck</setname>
+  <rom index="0" md5="none" zip="woodpeck.zip">
+    <part crc="37ea66ca" name="f.bin" />
+    <part repeat="0x7000">00</part>
+    <part crc="cd115dba" name="i.bin" />
+    <part crc="d40b2321" name="e.bin" />
+    <part crc="024092f4" name="g.bin" />
+    <part crc="18ef0fc8" name="h.bin" />
+    <part repeat="0x4000">00</part>
+    <part crc="15a87f62" name="a.5e" />
+    <part crc="ab4abd88" name="c.5h" />
+    <part crc="5b9ba95b" name="b.5f" />
+    <part crc="d7b80a45" name="d.5j" />
+    <part repeat="0xE000">00</part>
+    <part crc="2fc650bd" name="pr.8h" />
+    <part crc="d8772167" name="pr.4a" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="pr.1k" />
+    <part repeat="14080">00</part>
+    <part>04 91 00 01 ff ff c9 00 ff ff 00 80 02 80 80 80 01 03 04 02 25 11 12 16 09 0b 0c 0a 05 13 14 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff c9 ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

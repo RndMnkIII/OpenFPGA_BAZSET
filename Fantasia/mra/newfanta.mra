@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription><name>New Fantasia (1994 copyright)</name><setname>newfanta</setname><mameversion>0289</mameversion><rom index="1"><part>82</part></rom><rom index="0" zip="newfanta.zip|newfant.zip|fantsy95.zip">
+    
+    <interleave input="8" output="16">
+      <part name="12.ue17" crc="de43a457" map="0001" />
+      <part name="7.ud17" crc="370b45be" map="0010" />
+    </interleave>
+    <interleave input="8" output="16">
+      <part name="10.ue16b" crc="4f2da2eb" map="0001" />
+      <part name="5.ue16a" crc="63c6894f" map="0010" />
+    </interleave>
+    <interleave input="8" output="16">
+      <part name="9.ue15b" crc="725741ec" map="0001" />
+      <part name="4.ue15a" crc="51d6b362" map="0010" />
+    </interleave>
+    <interleave input="8" output="16">
+      <part name="8.ue14b" crc="178b2ef3" map="0001" />
+      <part name="3.ue14a" crc="d2b5c5fa" map="0010" />
+    </interleave>
+    <interleave input="8" output="16">
+      <part name="11.ue20b" crc="f4148528" map="0001" />
+      <part name="6.ue20a" crc="2dee0c31" map="0010" />
+    </interleave>
+    
+      <part name="13.u5" crc="832cd451" />
+    <part repeat="0x180000"> FF </part>
+    
+      <part name="1.ub6" crc="10347fce" />
+      <part name="2.uc6" crc="b9646a8c" />
+    <part repeat="0x100000"> FF </part>
+    
+    <part repeat="0x200000"> FF </part>
+  </rom></misterromdescription>

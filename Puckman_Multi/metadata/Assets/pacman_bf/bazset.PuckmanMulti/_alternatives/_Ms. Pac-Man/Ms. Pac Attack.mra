@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Ms. Pac Attack</name>
+  <setname>mspacmat</setname>
+  <rom index="0" md5="none" zip="mspacmat.zip|mspacman.zip">
+    <part crc="c1e6ab10" name="pacman.6e" />
+    <part crc="1a6fb2d4" name="pacman.6f" />
+    <part crc="bcdd1beb" name="pacman.6h" />
+    <part crc="817d94e3" name="pacman.6j" />
+    <part repeat="0x4000">00</part>
+    <part crc="f45fbbcd" name="u5" />
+    <part repeat="0x800">00</part>
+    <part crc="f6d83f4d" name="u6pacatk" />
+    <part repeat="0x1000">00</part>
+    <part crc="c82cd714" name="u7" />
+    <part repeat="0x4000">00</part>
+    <part crc="5c281d01" name="5e" />
+    <part crc="615af909" name="5f" />
+    <part repeat="0xE000">00</part>
+    <part crc="2fc650bd" name="82s123.7f" />
+    <part crc="3eb3a8e4" name="82s126.4a" />
+    <part repeat="0x6E0">00</part>
+    <part crc="a9cc86bf" name="82s126.1m" />
+    <part repeat="14080">00</part>
+    <part>01 91 00 00 ff ff c9 00 ff ff 00 01 02 80 80 80 01 03 04 02 25 11 12 16 09 0b 0c 0a 00 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff c9 ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+</misterromdescription>

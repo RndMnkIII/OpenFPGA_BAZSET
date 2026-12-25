@@ -1,0 +1,33 @@
+{
+  "candidate": "L002",
+  "status": "PASS",
+  "scope": "APF control RTL directed simulation only, not hardware gameplay",
+  "root_cause": "L001 inherited 0xfeff Dragon Gun DIP default; lockloadu Free Play bit8 active-low. L001 also enabled Reset bit14.",
+  "oracle": {
+    "file": "<local validation path omitted>/Locked n Loaded (US, B01).mra",
+    "sha256": "d82089bf02e846e8e23b45bcca32f5ff1187fbca895e04eb6a06706234908465",
+    "default": "ff,bf",
+    "cpu_dip_word": "0xbfff",
+    "free_play_bit8": 1,
+    "reset_bit14": 0
+  },
+  "tests": [
+    "cold reset host/readback/mailbox/CPU board DIP value 0xbfff",
+    "aim speed masked write keeps DIPs",
+    "arcade test masked write keeps DIPs and changes CPU test input",
+    "flash toggle keeps DIPs",
+    "P1/P2 coin active-low CPU input and release",
+    "explicit host DIP override still reaches board",
+    "cold reset returns paid coin mode"
+  ],
+  "files_sha256": {
+    "source/rtl/dg_pocket_apf_controls.sv": "8353a413f0783081023b8cced5da1e96ba0d0b5733280ffc16d06ec1abacabec",
+    "source/rtl/pocket/dg_pocket_apf_bus_class_q013.sv": "16c9c406c8f90126d3beea2895a7c97e0f782178ad3c3a0131ac4aee7cb55616",
+    "source/rtl/deco32_inputs.sv": "39114ce4084b6a31dddc9fdb1723c3126b73ca32b7384c7811cc99ab51a4f4c4",
+    "verification/l002_coin_default_tb.sv": "4d7ef1206f02e115e9409067377ca86fee780aa914be421d36beba600e79c69e",
+    "verification/l002_coin_default_tb.log": "4617a3f5c8aa0a4de6dda9c4d4a9333c27f8262638971a9d4b04a228083b9024"
+  },
+  "eeprom_modified": false,
+  "rom_modified": false,
+  "quartus_invoked": false
+}

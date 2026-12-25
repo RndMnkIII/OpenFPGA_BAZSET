@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Quiz Jinsei Gekijoh (Japan)</name>
+  <setname>qjinsei</setname>
+  <rom index="0" zip="qjinsei.zip" type="merged" md5="3c4c61c482ba6a40a93902cc9ddb0f36">
+    <part>18 00</part>
+    <part>00 20 00 00</part>
+    <interleave output="16">
+      <part crc="a573b68d" name="d48-09" map="10" />
+      <part crc="37143a5b" name="d48-10" map="01" />
+    </interleave>
+    <part repeat="0x80000">00</part>
+    <part crc="fb5ea8dc" name="d48-03" />
+    <part>01 10 00 00</part>
+    <part crc="61e4b078" name="d48-04" />
+    <part>02 20 00 00</part>
+    <interleave output="16">
+      <part crc="a7b68e63" name="d48-02" map="01" />
+      <part crc="72a94b73" name="d48-01" map="10" />
+    </interleave>
+    <part>03 01 00 00</part>
+    <part crc="656c5b54" name="d48-11" />
+    <part>04 08 00 00</part>
+    <part crc="3fefd058" name="d48-05" />
+  </rom>
+</misterromdescription>

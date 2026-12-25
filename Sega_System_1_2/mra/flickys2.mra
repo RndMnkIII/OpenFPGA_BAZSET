@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Flicky (128k Version (B22 source-only candidate)</name>
+  <setname>flickys2</setname>
+  <rom index="0" zip="flicky.zip|flickys2.zip" type="merged" md5="401a582a56b4c999e6148be909a313cf">
+    <part>53 31 00 00 00 00 ff fe</part>
+    <part crc="6d220d4e" name="epr-5869.120" />
+    <part crc="6d220d4e" name="epr-5869.120" />
+    <part crc="6d220d4e" name="epr-5869.120" />
+    <part crc="6d220d4e" name="epr-5869.120" />
+    <part crc="b21ff546" name="flickys2/epr-6621.bin" />
+    <part crc="133a8bf1" name="flickys2/epr-6622.bin" />
+    <part repeat="0x10000">00</part>
+    <part crc="b5f894a1" name="epr-5855.117" />
+    <part crc="266af78f" name="epr-5856.110" />
+    <part crc="b5f894a1" name="epr-5855.117" />
+    <part crc="266af78f" name="epr-5856.110" />
+    <part crc="b5f894a1" name="epr-5855.117" />
+    <part crc="266af78f" name="epr-5856.110" />
+    <part crc="b5f894a1" name="epr-5855.117" />
+    <part crc="266af78f" name="epr-5856.110" />
+    <part crc="7402256b" name="epr-5868.62" />
+    <part crc="2f5ce930" name="epr-5867.61" />
+    <part crc="7402256b" name="epr-5868.62" />
+    <part crc="2f5ce930" name="epr-5867.61" />
+    <part crc="967f1d9a" name="epr-5866.64" />
+    <part crc="03d9a34c" name="epr-5865.63" />
+    <part crc="967f1d9a" name="epr-5866.64" />
+    <part crc="03d9a34c" name="epr-5865.63" />
+    <part crc="e659f358" name="epr-5864.66" />
+    <part crc="a496ca15" name="epr-5863.65" />
+    <part crc="e659f358" name="epr-5864.66" />
+    <part crc="a496ca15" name="epr-5863.65" />
+    <part crc="648350b8" name="pr-5317.76" />
+    <part repeat="0x300">00</part>
+    <part repeat="256">00</part>
+    <part repeat="162560">00</part>
+  </rom>
+</misterromdescription>

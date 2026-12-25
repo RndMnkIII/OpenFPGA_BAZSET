@@ -1,0 +1,12 @@
+Seta 68K Arcade Collection - BAZSET Pocket release 1.0.0 (P069R)
+Original Seta FPGA: Paul Priest (ppriest), GPL-3.0; fx68k: Jorge Cwik, GPLv3;
+SDRAM: Sorgelig, GPL-3.0-or-later. MAME reference authors: see BSD-3-CLAUSE-NOTICE.txt.
+APF framework: Analogue, original notices retained; official core-template:
+https://github.com/open-fpga/core-template/tree/da3a021b1eaf742604d86d8dc9b33a6666263e6a
+Analogue EULA: https://www.analogue.co/legal
+Intel megafunctions: original copyright and device-use terms apply.
+The four unmodified Intel-generated wrapper/QIP files are retrieved from the
+official pinned template using the source materializer rather than bundled.
+Corresponding source, locked dependencies, build instructions, and notices:
+https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Seta_68K
+No arcade ROM data is included. Use your own lawful ROM sets.

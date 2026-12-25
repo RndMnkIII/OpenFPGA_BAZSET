@@ -1,0 +1,38 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Riot City</name>
+  <setname>riotcity</setname>
+  <rom index="0" zip="riotcity.zip"><part>02 00 00 00 ff ff ff ff ff f9 ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 00 00 07 05 06 00 02 01 04 03 00 00 00 00 00 00 00 00 0f 0d 0e 00 0a 09 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 30 03 08 00 00 1c 7f 00 00 00 00 00 ff f9 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="a1b331ec" name="epr-14612.a7" />
+        <part crc="0659df4c" name="epr-14613.a8" />
+        <part repeat="0x40000">00</part>
+        <part crc="cd4f2c50" name="epr-14610.a5" />
+        <part crc="d9e6f80b" name="epr-14611.a6" />
+        <part repeat="0x60000">00</part>
+        <part crc="c65cc69a" name="epr-14614.a10" offset="0x0" length="0x8000" />
+        <part repeat="0xD8000">00</part>
+        <part crc="46d30368" name="epr-14616.a14" />
+        <part crc="abfb80fe" name="epr-14625.b14" />
+        <part crc="884e40f9" name="epr-14617.a15" />
+        <part crc="4ef55846" name="epr-14626.b15" />
+        <part crc="00eb260e" name="epr-14618.a16" />
+        <part crc="961e5f82" name="epr-14627.b16" />
+        <part repeat="0x40000">00</part>
+        <part crc="7ca7e40d" name="epr-14622.b5" offset="0x0" length="0x20000" />
+        <part crc="98630049" name="epr-14623.b6" offset="0x0" length="0x20000" />
+        <part crc="d1a68448" name="epr-14624.b7" offset="0x0" length="0x20000" />
+        <part repeat="0x20000">00</part>
+        <part crc="7ca7e40d" name="epr-14622.b5" offset="0x20000" length="0x20000" />
+        <part crc="98630049" name="epr-14623.b6" offset="0x20000" length="0x20000" />
+        <part crc="d1a68448" name="epr-14624.b7" offset="0x20000" length="0x20000" />
+        <part repeat="0x20000">00</part>
+        <part crc="6f2b5ef7" name="epr-14619.b1" offset="0x0" length="0x20000" />
+        <part crc="66183333" name="epr-14620.b2" offset="0x0" length="0x20000" />
+        <part crc="c0f2820e" name="epr-14621.b3" offset="0x0" length="0x20000" />
+        <part repeat="0x20000">00</part>
+        <part crc="6f2b5ef7" name="epr-14619.b1" offset="0x20000" length="0x20000" />
+        <part crc="66183333" name="epr-14620.b2" offset="0x20000" length="0x20000" />
+        <part crc="c0f2820e" name="epr-14621.b3" offset="0x20000" length="0x20000" />
+        <part repeat="0x20000">00</part>
+        <part crc="46653db1" name="epr-14615.a11" />
+    </rom>
+</misterromdescription>

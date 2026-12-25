@@ -1,0 +1,34 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Technos6809 1.0.0 -->
+  <name>Sai Yu Gou Ma Roku (Japan Bootleg 1)</name>
+  <setname>saiyugoub1</setname>
+  <rom index="0" zip="saiyugoub1.zip|chinagat.zip"><part>03 00 00 05 0e bf e7 ff ff ff 80 00 01 80 80 80 00 11 12 17 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 04 03 01 02 05 06 07 13 0c 0b 09 0a 0d 0e 0f 14 00 00 00 00 00 00 00 00 bf e7 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="aa8132a2" name="23j3-0.51" offset="0x18000" length="0x8000" />
+        <part crc="aa8132a2" name="23j3-0.51" offset="0x0" length="0x18000" />
+        <part crc="46e5a6d4" name="a-1.bin" />
+        <part crc="6d28d6c5" name="mcu8748.bin" />
+        <part repeat="0x17C00">00</part>
+        <part crc="2914af38" name="23j4-0.48" offset="0x18000" length="0x8000" />
+        <part crc="2914af38" name="23j4-0.48" offset="0x0" length="0x18000" />
+        <part crc="86d33df0" name="23j6-0.18" />
+        <interleave input="8" output="16">
+      <part crc="b745cac4" name="a-13" offset="0x0" length="0x10000" map="01" />
+      <part crc="2f268f37" name="a-15" offset="0x0" length="0x10000" map="10" />
+      </interleave>
+    <interleave input="8" output="16">
+      <part crc="3c864299" name="a-12" offset="0x0" length="0x10000" map="01" />
+      <part crc="aef814c8" name="a-14" offset="0x0" length="0x10000" map="10" />
+      </interleave>
+    <part crc="4da4e935" name="a-6.bin" />
+        <part crc="6284c254" name="a-7.bin" />
+        <part crc="b728ec6e" name="a-10.bin" />
+        <part crc="a50d1895" name="a-11.bin" />
+        <interleave input="8" output="16">
+      <part crc="2f445030" name="23j7-0.103" offset="0x0" length="0x20000" map="01" />
+      <part crc="8caf6097" name="23j9-0.101" offset="0x0" length="0x20000" map="10" />
+      </interleave>
+    <interleave input="8" output="16">
+      <part crc="237f725a" name="23j8-0.102" offset="0x0" length="0x20000" map="01" />
+      <part crc="f678594f" name="23ja-0.100" offset="0x0" length="0x20000" map="10" />
+      </interleave>
+    </rom>
+</misterromdescription>

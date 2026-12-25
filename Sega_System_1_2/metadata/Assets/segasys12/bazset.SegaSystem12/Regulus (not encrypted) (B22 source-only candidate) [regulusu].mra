@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Regulus (not encrypted) (B22 source-only candidate)</name>
+  <setname>regulusu</setname>
+  <rom index="0" zip="regulus.zip|regulusu.zip" type="merged" md5="d3c9c7b80d9cd30f1ff937fdcc6c2222">
+    <part>53 31 02 00 00 00 ff 7e</part>
+    <part name="epr-5652.3" crc="74edcb98" />
+    <part name="epr-5652.3" crc="74edcb98" />
+    <part name="epr-5652.3" crc="74edcb98" />
+    <part name="epr-5652.3" crc="74edcb98" />
+    <part crc="3b047b67" name="regulusu/epr-5950.129" />
+    <part crc="d66453ab" name="regulusu/epr-5951.130" />
+    <part crc="f3d0158a" name="regulusu/epr-5952.131" />
+    <part crc="a9ad4f44" name="regulusu/epr-5953.132" />
+    <part crc="ffd05b7d" name="epr-5644.133" />
+    <part crc="65ddb2a3" name="regulusu/epr-5955.134" />
+    <part crc="ffd05b7d" name="epr-5644.133" />
+    <part crc="65ddb2a3" name="regulusu/epr-5955.134" />
+    <part crc="ffd05b7d" name="epr-5644.133" />
+    <part crc="65ddb2a3" name="regulusu/epr-5955.134" />
+    <part crc="ffd05b7d" name="epr-5644.133" />
+    <part crc="65ddb2a3" name="regulusu/epr-5955.134" />
+    <part crc="617363dd" name="epr-5638.86" />
+    <part crc="a4ec5131" name="epr-5639.93" />
+    <part crc="617363dd" name="epr-5638.86" />
+    <part crc="a4ec5131" name="epr-5639.93" />
+    <part crc="617363dd" name="epr-5638.86" />
+    <part crc="a4ec5131" name="epr-5639.93" />
+    <part crc="617363dd" name="epr-5638.86" />
+    <part crc="a4ec5131" name="epr-5639.93" />
+    <part crc="f07f3e82" name="epr-5651.82" />
+    <part crc="84c1baa2" name="epr-5650.65" />
+    <part crc="f07f3e82" name="epr-5651.82" />
+    <part crc="84c1baa2" name="epr-5650.65" />
+    <part crc="6774c895" name="epr-5649.81" />
+    <part crc="0c69e92a" name="epr-5648.64" />
+    <part crc="6774c895" name="epr-5649.81" />
+    <part crc="0c69e92a" name="epr-5648.64" />
+    <part crc="9330f7b5" name="epr-5647.80" />
+    <part crc="4dfacbbc" name="epr-5646.63" />
+    <part crc="9330f7b5" name="epr-5647.80" />
+    <part crc="4dfacbbc" name="epr-5646.63" />
+    <part name="pr-5317.106" crc="648350b8" />
+    <part repeat="0x300">00</part>
+    <part repeat="256">00</part>
+    <part repeat="162560">00</part>
+  </rom>
+</misterromdescription>

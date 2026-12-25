@@ -1,0 +1,25 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET IremM72 1.0.0 -->
+  <name>Pound For Pound</name>
+  <setname>poundfor</setname>
+  <rom index="0" zip="poundfor.zip"><part>06 10 5e 01 ff ff ff ff bf fd 80 80 80 80 00 01 00 00 00 00 00 06 05 00 00 00 00 00 00 0e 0d 00 13 14 11 12 16 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 bf fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="3f458a5b" name="pp-a-sp.4j" />
+        <part crc="bd997942" name="pp-a-l0-b.9d" />
+        <part crc="5b07b087" name="pp-a-l1-.9c" offset="0x0" length="0x20000" />
+        <part repeat="0x20000">00</part>
+        <part crc="5b07b087" name="pp-a-l1-.9c" offset="0x0" length="0x20000" />
+        <part crc="50d4a2d8" name="pp-a-h0-b.9e" />
+        <part crc="f6c82f48" name="pp-a-h1-.9f" offset="0x0" length="0x20000" />
+        <part repeat="0x20000">00</part>
+        <part crc="f6c82f48" name="pp-a-h1-.9f" offset="0x0" length="0x20000" />
+        <part crc="951a41f8" name="ppb-n0.ic21" />
+        <part crc="c609b7f2" name="ppb-n1.ic22" />
+        <part crc="318c0b5f" name="ppb-n2.ic35" />
+        <part crc="93dc9490" name="ppb-n3.ic10" />
+        <part repeat="0x80000">00</part>
+        <part crc="03321664" name="ppa-v0.ic6" />
+        <part crc="8a88a174" name="ppa-g00.ic19" />
+        <part crc="e48a66ac" name="ppa-g10.ic11" />
+        <part crc="12b93e79" name="ppa-g20.ic18" />
+        <part crc="faa39aee" name="ppa-g30.ic10" />
+    </rom>
+</misterromdescription>

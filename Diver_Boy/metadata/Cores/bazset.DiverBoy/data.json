@@ -1,0 +1,20 @@
+{
+  "data": {
+    "magic": "APF_VER_1",
+    "data_slots": [
+      {
+        "name": "Diver Boy ROM",
+        "id": 0,
+        "required": true,
+        "parameters": 8,
+        "extensions": [
+          "rom"
+        ],
+        "size_exact": 2523136,
+        "size_maximum": 2523136,
+        "address": "0x10000000",
+        "filename": "diverboy.rom"
+      }
+    ]
+  }
+}

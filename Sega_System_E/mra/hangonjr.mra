@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Hang-On Jr. (Rev. B)</name>
+  <setname>hangonjr</setname>
+  <rom index="0" zip="hangonjr.zip" type="merged" md5="e395445f4b1f33cc2a46710974495bda">
+    <part crc="EE3CAAB3" name="epr-7258.ic5" />
+    <part crc="D2BA9BC9" name="epr-7259.ic4" />
+    <part crc="E14DA070" name="epr-7260.ic3" />
+    <part crc="3810CBF5" name="epr-7261.ic2" />
+    <part crc="EE3CAAB3" name="epr-7258.ic5" />
+    <part crc="D2BA9BC9" name="epr-7259.ic4" />
+    <part crc="E14DA070" name="epr-7260.ic3" />
+    <part crc="3810CBF5" name="epr-7261.ic2" />
+    <part crc="D63925A7" name="epr-7257b.ic7" />
+    <part repeat="8192">00</part>
+    <part>3c ff ff ff</part>
+  </rom>
+</misterromdescription>

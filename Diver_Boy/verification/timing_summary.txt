@@ -1,0 +1,27 @@
+('hold', 'audio0|audio0') 0.158 Fast 1100mV 0C Model bf_pcm_cdc:audio_cross|bf_cdc_mailbox:sample_mailbox|dst_data[24]|bf_i2s_tx:i2s|right_shift[8]
+('hold', 'bridge_spiclk|bridge_spiclk') 0.216 Fast 1100mV 0C Model io_bridge_peripheral:ibs|rx_latch_idx.11|io_bridge_peripheral:ibs|rx_byte_done
+('hold', 'bridge_spiclk|clk_74a') 1.508 Fast 1100mV 0C Model 
+('hold', 'clk_74a|clk_74a') 0.049 Fast 1100mV 0C Model bf_pocket_pilot:boot|bf_pocket_word_endpoint:boot|bf_pocket_boot_diag_endpoint:boot|bf_boot_diag_regs:trace|bf_boot_observer:observer|active_cycles[7]_OTERM7527|bf_pocket_pilot:boot|bf_pocket_word_endpoint:boot|bf_pocket_boot_diag_endpoint:boot|bf_boot_diag_re
+('hold', 'dram_clk_pin|video0') 4.456 Fast 1100mV 0C Model 
+('hold', 'video0|dram_clk_pin') 6.259 Slow 1100mV 85C Model 
+('hold', 'video0|video0') 0.121 Fast 1100mV 0C Model oki_audio:audio|accum[10]|oki_audio:audio|accum[10]
+('hold', 'video0|video1') 0.19 Fast 1100mV 0C Model hold[14]|pix[14]
+('hold', 'video1|video1') 0.171 Fast 1100mV 0C Model bf_pocket_video_emit:video|active_seen|bf_pocket_video_emit:video|active_seen
+('recovery', 'audio0|audio0') 79.432 Slow 1100mV 85C Model 
+('recovery', 'clk_74a|clk_74a') 2.393 Slow 1100mV 0C Model 
+('recovery', 'video0|video0') 10.408 Slow 1100mV 85C Model 
+('removal', 'audio0|audio0') 0.412 Fast 1100mV 0C Model bf_pcm_cdc:audio_cross|bf_cdc_mailbox:sample_mailbox|bf_reset_sync:dst_release|g_stage[1].q|bf_pcm_cdc:audio_cross|bf_cdc_mailbox:sample_mailbox|dst_pending
+('removal', 'clk_74a|clk_74a') 0.612 Fast 1100mV 0C Model bf_diverboy_word_loader:loader|bf_cdc_mailbox:writes|bf_reset_sync:src_release|g_stage[1].q|bf_diverboy_word_loader:loader|bf_cdc_mailbox:writes|src_hold[47]
+('removal', 'video0|video0') 0.268 Fast 1100mV 0C Model bf_pcm_cdc:audio_cross|bf_cdc_mailbox:sample_mailbox|bf_reset_sync:src_release|g_stage[1].q|bf_diverboy_word_loader:loader|bf_cdc_mailbox:writes|src_up_dst2
+('setup', 'audio0|audio0') 76.436 Slow 1100mV 85C Model 
+('setup', 'bridge_spiclk|bridge_spiclk') 9.189 Slow 1100mV 85C Model 
+('setup', 'bridge_spiclk|clk_74a') 3.423 Slow 1100mV 85C Model 
+('setup', 'clk_74a|clk_74a') 0.863 Slow 1100mV 0C Model io_bridge_peripheral:ibs|pmp_addr[8]|bf_pocket_pilot:boot|bf_pocket_word_endpoint:boot|bf_word_ingress:capture|rd_ptr[3]
+('setup', 'clk_74a|video0') 7.753 Slow 1100mV 85C Model 
+('setup', 'dram_clk_pin|video0') 3.426 Slow 1100mV 0C Model 
+('setup', 'video0|audio0') 57.135 Slow 1100mV 85C Model 
+('setup', 'video0|dram_clk_pin') 2.045 Slow 1100mV 85C Model 
+('setup', 'video0|video0') 2.449 Slow 1100mV 0C Model 
+('setup', 'video0|video1') 11.643 Slow 1100mV 85C Model 
+('setup', 'video1|video1') 121.142 Slow 1100mV 85C Model 
+NEG 0

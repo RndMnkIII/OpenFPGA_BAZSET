@@ -115,3 +115,6 @@ One tested bitstream, only 4,026 ALMs (21.8% of Pocket capacity); 60 RAM blocks 
 [Patreon](https://www.patreon.com/c/bazset) · [X](https://x.com/bazset_) · [Arcade collection](https://bazset.github.io/OpenFPGA_BAZSET/)
 
 **Happy Gaming!**
+
+
+**ROM generation:** [MRA recipes and compatibility notes](mra/README.md) (the existing ROM Builder remains available where applicable).

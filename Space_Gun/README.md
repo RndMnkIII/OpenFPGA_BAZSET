@@ -10,15 +10,22 @@
 
 **Taito • 1990 • ANALOGUE POCKET**
 
-![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=for-the-badge)
+![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-RELEASED-16a34a?style=for-the-badge)
 
-**In development** · No installable Pocket release yet.
+![CORE](https://img.shields.io/badge/CORE-1.0.0-555?style=for-the-badge)
+
+[![Download core](https://img.shields.io/badge/DOWNLOAD-CORE_ZIP-238636?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Space_Gun/SpaceGun_Pocket.zip) [![ROM Builder EXE](https://img.shields.io/badge/DOWNLOAD-Windows_ROM_Builder-238636?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Space_Gun/BAZSET_SpaceGun_ROM_Builder.exe)
+
+**Released · 1.0.0 (P077) · Horizontal**
+
+[ROM Builder guide](../docs/ROM_BUILDER_GUIDE.md) · [MRA recipe](mra/README.md) · [Source](source/)
 
 [All BAZSET Cores](../)
 
-[Controls](#play-controls) &nbsp; · &nbsp; [Availability](#pocket-setup) &nbsp; · &nbsp; [Playing tips](#play-tips) &nbsp; · &nbsp; [Hardware](#arcade-board) &nbsp; · &nbsp; [Gallery](#arcade-gallery)
+[Controls](#play-controls) &nbsp; · &nbsp; [Setup](#pocket-setup) &nbsp; · &nbsp; [Playing tips](#play-tips) &nbsp; · &nbsp; [Hardware](#arcade-board) &nbsp; · &nbsp; [Gallery](#arcade-gallery)
 
 </div>
+
 
 ---
 
@@ -26,9 +33,9 @@
 
 [Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#space_gun) · [Compatibility](../docs/COMPATIBILITY.md)
 
-**In development · No release · Not verified**
+**Released · 1.0.0 (P077) · Horizontal**
 
-Not verified on Pocket.
+Owner-tested on Analogue Pocket.
 
 **What to watch for**
 
@@ -38,11 +45,11 @@ Watch an arcade run and count the hostages you spot before the player fires. Whi
 
 Taito’s cinematic space-horror shooter sends a rescue team into an alien-infested vessel. Save survivors while battling monsters in a first-person arcade experience.
 
-| Pocket guide | Arcade shooter · Development |
+| Pocket guide | Arcade shooter · Released |
 | :--- | :--- |
-| Original display | Not verified |
-| Multiplayer | Not verified on Pocket |
-| ROM input | Not finalized |
+| Original display | Horizontal |
+| Multiplayer | Second player is mapped but not verified |
+| ROM input | `spacegun.zip` (World) |
 
 [Compatibility dashboard](../docs/COMPATIBILITY.md) · [What’s new](../docs/WHATS_NEW.md) · [Report a core issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
@@ -101,23 +108,30 @@ Dual Motorola 68000 processors; Yamaha YM2610 audio.
 
 ## 🎮 Pocket controls
 
-Original arcade: gun aiming, firing, pump-action and pedal. Pocket aiming and button mapping are under development; no gun accessory compatibility is promised.
+| Pocket | Game action |
+|---|---|
+| D-pad | Aim |
+| A | Fire |
+| B | Alt Fire (second gun button) |
+| X or L | Pedal |
+| Select or R | Coin |
+| Start | Start |
 
-## 🧪 Development Lab
+The core settings menu on the Pocket has three options:
 
-Space Gun is in development for the BAZSET Analogue Pocket collection. This is a project announcement, not a hardware-qualified or installable release.
+- **Aim Speed:** Lowest, Low, High or Highest.
+- **Aim Reticles:** Off, Auto or Always.
+- **Service input:** presses the service switch.
 
-| | Details |
-| --- | --- |
-| Original publisher | Taito |
-| Original arcade era | 1990 |
-| Genre | Arcade shooter |
-| Target platform | Analogue Pocket |
-| Status | In development |
+The original cabinet used pump-action guns and a foot pedal. Light guns are not supported.
 
-Focus: fitting the existing hardware implementation to the Pocket and qualifying controls and data loading.
+## Supported games and ROMs
 
-No public bitstream, ROM Builder or installation instructions are available in this folder yet. No game ROMs are distributed.
+| Game | Required local archive | Pocket output | Bytes |
+|---|---|---|---:|
+| Space Gun (World) | spacegun.zip | spacegun.rom | 7077888 |
+
+Other versions of the game are not supported in this release.
 
 <a name="pocket-setup"></a>
 
@@ -125,13 +139,32 @@ No public bitstream, ROM Builder or installation instructions are available in t
 
 ## 📥 Installation
 
-There is currently no installable public package for this project. For the released cores, use the [illustrated ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md).
+1. Download the [ROM-free ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Space_Gun/SpaceGun_Pocket.zip) and extract it to the root of your Pocket SD card.
+2. Run `BAZSET_SpaceGun_ROM_Builder.exe` and choose your own `spacegun.zip`, then the SD card root.
+3. Check that `spacegun.rom` is in `Assets/spacegun/common/`. The [MRA recipe](mra/README.md) is an alternative.
+4. Open openFPGA > Arcade > Space Gun.
+
+No game ROMs are included. The [illustrated ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md) shows each step.
+
+## Testing and known limits
+
+The owner confirmed that this exact bitstream works on Analogue Pocket. Timing passes at all four corners with +0.424 ns worst setup slack and +0.038 ns worst hold slack. The memory timing assumes 0.5 ns of board delay, and 27 ports have no timing constraint. See the [verification notes](verification/README.md).
+
+Dock, analogue sticks, two-player games and saved gun calibration are not verified. There is no pause, save state or DIP menu.
 
 <a name="guide-source"></a>
 
 ## Credits and references
 
-Original arcade title: Taito. [Museum of the Game — Space Gun](https://www.arcade-museum.com/Videogame/space-gun) provides historical reference information. Any upstream FPGA hardware source and applicable contributor credits will be documented when the corresponding source snapshot is published. Game names and historical references belong to their respective rights holders.
+- Arcade board HDL, Pocket adaptation and Windows ROM Builder: BAZSET.
+- [fx68k](https://github.com/ijor/fx68k) 68000 core: Jorge Cwik, GPL-3.0.
+- [JT12](https://github.com/jotego/jt12) YM2610 sound cores: Jose Tejada (jotego), GPL-3.0.
+- SDRAM controller: based on work by Sorgelig, GPL.
+- Hardware behaviour follows [MAME](https://github.com/mamedev/mame) research, BSD-3-Clause.
+
+Original arcade title: Taito. [Museum of the Game — Space Gun](https://www.arcade-museum.com/Videogame/space-gun) provides historical reference information. Space Gun and its artwork belong to Taito and their respective owners. This project is not affiliated with or endorsed by them.
+
+[Build instructions](BUILD.md) · [Notices](NOTICE.txt) · [Release receipt](RELEASE_RECEIPT.json) · [Compatibility](../docs/COMPATIBILITY.md)
 
 <div align="center">
 

@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <!-- BAZSET Pocket offline ROM assembly only. Not a MiSTer launcher. No ROM data included. -->
+  <name>Mutant Night (Japan)</name>
+  <setname>mnightj</setname>
+  <manufacturer>UPL</manufacturer>
+  <rom index="0" zip="mnightj.zip|mnight.zip">
+    <part name="1.j19" crc="56678d14" offset="0" length="32768" />
+    <part repeat="32768">00</part>
+    <part name="2.j17" crc="2a73f88e" offset="0" length="32768" />
+    <part name="3.j16" crc="c5e42bb4" offset="0" length="32768" />
+    <part name="4.j14" crc="df6a4f7a" offset="0" length="32768" />
+    <part name="5.j12" crc="9c391d1b" offset="0" length="32768" />
+    <part repeat="131072">00</part>
+    <part name="6.j7" crc="a0782a31" offset="0" length="65536" />
+    <interleave output="16">
+      <part name="12.b20" crc="4d37e0f4" offset="0" length="16384" map="01" />
+      <part name="12.b20" crc="4d37e0f4" offset="16384" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="12.b20" crc="4d37e0f4" offset="32768" length="16384" map="01" />
+      <part name="12.b20" crc="4d37e0f4" offset="49152" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="11.b22" crc="b22cbbd3" offset="0" length="16384" map="01" />
+      <part name="11.b22" crc="b22cbbd3" offset="16384" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="11.b22" crc="b22cbbd3" offset="32768" length="16384" map="01" />
+      <part name="11.b22" crc="b22cbbd3" offset="49152" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="10.b23" crc="65714070" offset="0" length="16384" map="01" />
+      <part name="10.b23" crc="65714070" offset="16384" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="10.b23" crc="65714070" offset="32768" length="16384" map="01" />
+      <part name="10.b23" crc="65714070" offset="49152" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="12.b20" crc="4d37e0f4" offset="0" length="16384" map="01" />
+      <part name="12.b20" crc="4d37e0f4" offset="16384" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="12.b20" crc="4d37e0f4" offset="32768" length="16384" map="01" />
+      <part name="12.b20" crc="4d37e0f4" offset="49152" length="16384" map="10" />
+    </interleave>
+    <part repeat="262144">00</part>
+    <part repeat="524288">00</part>
+    <part repeat="524288">00</part>
+    <interleave output="16">
+      <part name="13.b10" crc="37b8221f" offset="0" length="8192" map="01" />
+      <part name="13.b10" crc="37b8221f" offset="8192" length="8192" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="13.b10" crc="37b8221f" offset="16384" length="8192" map="01" />
+      <part name="13.b10" crc="37b8221f" offset="24576" length="8192" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="9.e11" crc="4883059c" offset="0" length="16384" map="01" />
+      <part name="9.e11" crc="4883059c" offset="16384" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="9.e11" crc="4883059c" offset="32768" length="16384" map="01" />
+      <part name="9.e11" crc="4883059c" offset="49152" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="8.e12" crc="02b91445" offset="0" length="16384" map="01" />
+      <part name="8.e12" crc="02b91445" offset="16384" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="8.e12" crc="02b91445" offset="32768" length="16384" map="01" />
+      <part name="8.e12" crc="02b91445" offset="49152" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="7.e14" crc="9f08d160" offset="0" length="16384" map="01" />
+      <part name="7.e14" crc="9f08d160" offset="16384" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="7.e14" crc="9f08d160" offset="32768" length="16384" map="01" />
+      <part name="7.e14" crc="9f08d160" offset="49152" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="9.e11" crc="4883059c" offset="0" length="16384" map="01" />
+      <part name="9.e11" crc="4883059c" offset="16384" length="16384" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="9.e11" crc="4883059c" offset="32768" length="16384" map="01" />
+      <part name="9.e11" crc="4883059c" offset="49152" length="16384" map="10" />
+    </interleave>
+    <part>55 50 4c 01</part>
+  </rom>
+</misterromdescription>

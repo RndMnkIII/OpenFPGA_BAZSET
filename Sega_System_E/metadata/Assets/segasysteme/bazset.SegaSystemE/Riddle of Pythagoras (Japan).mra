@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Riddle of Pythagoras (Japan)</name>
+  <setname>ridleofp</setname>
+  <rom index="0" zip="ridleofp.zip" type="merged" md5="22cff7d82820707800ed419441475842">
+    <part crc="35964109" name="epr-10425.bin" />
+    <part crc="FCDA1DFA" name="epr-10424.bin" />
+    <part crc="0B87244F" name="epr-10423.bin" />
+    <part crc="14781E56" name="epr-10422.bin" />
+    <part crc="35964109" name="epr-10425.bin" />
+    <part crc="FCDA1DFA" name="epr-10424.bin" />
+    <part crc="0B87244F" name="epr-10423.bin" />
+    <part crc="14781E56" name="epr-10422.bin" />
+    <part crc="4404C7E7" name="epr-10426.bin" />
+    <part repeat="8192">00</part>
+    <part>04 ff ff ff</part>
+  </rom>
+</misterromdescription>
