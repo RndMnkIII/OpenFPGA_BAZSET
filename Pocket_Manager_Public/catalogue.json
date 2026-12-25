@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "eee104cbaf174b1aa172243d85e0ababe87fce97",
+ "revision": "4a07a0a1e982d9c9cf298d3055c7ff2064d6e96c",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -24041,7 +24041,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-25T19:14:49.728478+00:00",
+ "generated_at": "2026-12-25T21:16:15.214733+00:00",
  "previews": [
   {
    "id": "gals_panic_ii",
@@ -24186,6 +24186,145 @@
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/gals_panic_ii-981cc3b659deb504.jpg",
    "preview_status": "In development / public preview",
    "known_issues": "P029 experimental preview. Known crashes, percentage and background issues. Adult-themed original game. ROM conversion verified; gameplay is not fully qualified."
+  },
+  {
+   "id": "primal_rage_ii",
+   "title": "Primal Rage II",
+   "version": "0.83.0-experimental",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/4a07a0a1e982d9c9cf298d3055c7ff2064d6e96c/Primal_Rage_II/PrimalRageII_Pocket.zip",
+   "package_sha256": "c07aa5ace1322f9f3604ca8d8d988775fe91e0c27e30798a92b15d60729c2833",
+   "package_size": 1020267,
+   "core_ids": [
+    "bazset.PrimalRageII"
+   ],
+   "platform_ids": [
+    "primalrage2"
+   ],
+   "files": [
+    {
+     "path": "Cores/bazset.PrimalRageII/LICENSE.txt",
+     "sha256": "e339b9684521ece547c83a095323569579c4793f6827e4846e42ad1c928a39a3",
+     "size": 18444
+    },
+    {
+     "path": "Cores/bazset.PrimalRageII/audio.json",
+     "sha256": "5d3d74f35364df9be2096196a8e9ebf89c9d7685adffc0f33e48812dc17e2cf1",
+     "size": 51
+    },
+    {
+     "path": "Cores/bazset.PrimalRageII/bitstream.rbf_r",
+     "sha256": "308331fc4eb8d42f6546b9d12578992f3989b0e2277ecd6a94b991783ccdc23a",
+     "size": 2192088
+    },
+    {
+     "path": "Cores/bazset.PrimalRageII/core.json",
+     "sha256": "6488cc684c5ed866c293877847837dd5d8169af147f63cb8e61691790cb01bdf",
+     "size": 699
+    },
+    {
+     "path": "Cores/bazset.PrimalRageII/data.json",
+     "sha256": "c9a637d597116976ac4b9b8db6449945fb2e1eb544e97a92ca5ca6270acfcc89",
+     "size": 879
+    },
+    {
+     "path": "Cores/bazset.PrimalRageII/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.PrimalRageII/info.txt",
+     "sha256": "a5a4409c33267d1496a4506efed15dd0bfc302b6403eccabb3d63660d6c0dcde",
+     "size": 148
+    },
+    {
+     "path": "Cores/bazset.PrimalRageII/input.json",
+     "sha256": "169c8c3715f88df8ea4bc9a5a26ab895f50268f0df272d2b6e568ba08c4f70e9",
+     "size": 2054
+    },
+    {
+     "path": "Cores/bazset.PrimalRageII/interact.json",
+     "sha256": "e52af59a150ceb6783ee5dc9f4a04fe64d6dc2a24310f936a1d40cee90e02d50",
+     "size": 69
+    },
+    {
+     "path": "Cores/bazset.PrimalRageII/variants.json",
+     "sha256": "74f6e88ddfe0a4eeaf8846627625e35528cf90dc4887dbe82abb77bab48bed04",
+     "size": 79
+    },
+    {
+     "path": "Cores/bazset.PrimalRageII/video.json",
+     "sha256": "db246091d07fa7777705575abc127ae6e8c676787f61d6f77838e854d1bbe642",
+     "size": 1353
+    },
+    {
+     "path": "Platforms/_images/primalrage2.bin",
+     "sha256": "99ccaafcf6581ae5cc07a15eea5c6a1196e530c307199bd7517d9939dace8340",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/primalrage2.json",
+     "sha256": "2d52b0e187f1a1f94316385400e3d312bb069025cdcf41fbc0c06c2070f14fa6",
+     "size": 121
+    },
+    {
+     "path": "Assets/primalrage2/common/README.txt",
+     "sha256": "b7f92396d44700beaa3a18e2ee92abea3c1c48643a46256389fe2b2e06ecb5b5",
+     "size": 1481
+    }
+   ],
+   "adapter": "adapters/by-sha256/6ff0bc5b09541bc9431cdd6b8a9f3b321107492e33a40c7ca002b79d6f2bee92/primal_rage_ii.exe",
+   "adapter_sha256": "6ff0bc5b09541bc9431cdd6b8a9f3b321107492e33a40c7ca002b79d6f2bee92",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "BIOS only (bios.rom)",
+     "output": "Assets/primalrage2/common/bios.rom",
+     "canonical_output": "Assets/primalrage2/common/bios.rom",
+     "archives": [
+      "primrag2.zip",
+      "coh1000w.zip"
+     ],
+     "sha256": "c69b9239337b0d59b3e3a7402aa96efb1334fff863560f6ede7f4f11543efe07",
+     "size": 524288,
+     "set": "primrag2",
+     "legacy_outputs": []
+    },
+    {
+     "title": "Fixed ROM + fast load (fastload.rom)",
+     "output": "Assets/primalrage2/common/fastload.rom",
+     "canonical_output": "Assets/primalrage2/common/fastload.rom",
+     "archives": [
+      "primrag2.zip",
+      "coh1000w.zip"
+     ],
+     "sha256": "4ac5384b4197de18b5accb77a9487abdbbc8521ffc36c81b2f235dbe64c8f30e",
+     "size": 16675840,
+     "set": "primrag2",
+     "legacy_outputs": []
+    },
+    {
+     "title": "Board data only (board.rom)",
+     "output": "Assets/primalrage2/common/board.rom",
+     "canonical_output": "Assets/primalrage2/common/board.rom",
+     "archives": [
+      "primrag2.zip",
+      "coh1000w.zip"
+     ],
+     "sha256": "4ba912585b39abbedc5fc6bd3b1ee3f4a8d6f0817e6cfab59a24f797f22800a2",
+     "size": 2560,
+     "set": "primrag2",
+     "legacy_outputs": []
+    }
+   ],
+   "release_date": "2026-12-25",
+   "studio": "Atari Games",
+   "description": "Experimental. Animation, sound and background faults remain. Keep primrag2.zip, coh1000w.zip and primrag2.vhd in your ROM folder, then copy primrag2.vhd to Assets/primalrage2/common yourself.",
+   "artwork_sha256": "28925f61e7e5da63a1e0d93fdd6bfc9c925b7b17ae1dc16e0f35f0506de00f1b",
+   "artwork_size": 19751,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/primal_rage_ii-28925f61e7e5da63.jpg",
+   "preview_status": "In development / public preview",
+   "known_issues": "Experimental. Animation, sound and background faults remain. Keep primrag2.zip, coh1000w.zip and primrag2.vhd in your ROM folder, then copy primrag2.vhd to Assets/primalrage2/common yourself."
   }
  ],
  "development": []
