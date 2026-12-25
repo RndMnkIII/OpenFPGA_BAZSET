@@ -317,6 +317,26 @@ This table is transcribed from the input.json inside the shipped [SegaSystem16_P
 
 <!-- BAZSET_POCKET_INPUT_END -->
 
+
+
+## 🛠️ Inside the Sega System 16 hardware
+
+This Pocket entry combines games from **Sega System 16A and System 16B**. They are related arcade platforms, but they are not one interchangeable board revision. The selected MRA set and corresponding core configuration determine which hardware family and ROM arrangement are used.
+
+Across the supported catalogue, MAME records commonly identify a Motorola 68000 main processor, a Zilog Z80 sound processor and Yamaha YM2151 FM audio. The exact hardware varies by game and set: the set-by-set table above records each MAME machine's CPU, sound devices, display mode, refresh rate and original control layout.
+
+System 16 protection and program arrangements also vary. MAME records include protected sets using Sega FD1089A, FD1089B and FD1094 encryption devices, as well as sets with other protection or unprotected program arrangements. This is why a regional or revision-specific MRA must be paired with the matching ROM archive(s); a similarly named set is not necessarily interchangeable.
+
+**What that means when choosing a game:**
+- Select the intended regional/revision set from the core's Arcade Game setting.
+- Use the exact archive names in the supported-set table and [MRA recipe guide](mra/README.md).
+- Clone/split sets may require their parent archive in addition to the set-specific archive.
+- Some original cabinets used controls beyond a simple joystick and buttons. The MAME table identifies the original controls; the Pocket mapping below is the shared control layout and may not reproduce every specialist cabinet control.
+
+**Technical references:**
+- [Jotego — Sega System 16 FPGA core and hardware notes](https://github.com/jotego/jts16)
+- [MAME — Sega System 16A driver](https://github.com/mamedev/mame/blob/master/src/mame/sega/segas16a.cpp)
+- [MAME — Sega System 16B driver](https://github.com/mamedev/mame/blob/master/src/mame/sega/segas16b.cpp)
 <a name="guide-history"></a>
 
 ## Did you know?
@@ -367,7 +387,19 @@ No game ROMs are included.
 
 ## Testing and known limits
 
-Owner-tested; timing passes (+0.366 ns worst setup slack); not every set individually verified; high scores are not saved; no DIP switch menu; Dock and player 2 not verified. See the [verification notes](verification/README.md).
+The release receipt records the following checks for version **1.0.0**:
+
+- **Owner hardware test:** the owner reported the T03 test pack working on Analogue Pocket on December 25, 2026. The released System 16A and 16B bitstreams are byte-identical to the tested bitstreams.
+- **ROM conversion:** 174 of 174 builder outputs were verified.
+- **MRA parity:** all 174 MRA sets match the Windows ROM Builder output byte for byte using mra-tools-c.
+- **Pocket Manager:** the manager install test covered 174 of 174 sets with an isolated card folder and real local ROMs.
+- **Validator:** openfpga-validator 0.7.0 completed with exit code 0 against the exact ZIP.
+- **Timing:** worst setup slack is **+0.366 ns** (System 16B); System 16A records +0.672 ns. Neither bitstream has negative slack in the timing summary.
+- **Library:** the openFPGA Library submission issue was validated and its automated PR was merged on December 25, 2026.
+
+These checks establish release-package, ROM conversion, MRA and timing results; they do not represent 174 separate gameplay sessions. Known limits: high scores are not saved; there is no DIP-switch menu; Dock and Player 2 operation were not verified in the release test. The formal Golden Rule 63 evidence gate was not run.
+
+See the [verification notes](verification/README.md), [timing summary](verification/timing_summary.txt) and [release receipt](RELEASE_RECEIPT.json).
 
 <a name="arcade-board"></a>
 
