@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "041d9e03b263e37bc03d1764edb6a9c4246189c2",
+ "revision": "2914e7293901f821ba3594295d2399a08f2ee6e3",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -155,7 +155,7 @@
     }
    ],
    "release_date": "2026-12-13",
-   "studio": "Taito / Visco \u00b7 1988-1993",
+   "studio": "Taito / Visco · 1988-1993",
    "description": "Three owner-tested vertical shooters: Asuka & Asuka, Earth Joker and Galmedes, plus bonus game Maze of Flott. Replaces the original Asuka core in place.",
    "artwork_sha256": "1af724524aef84c48e50ed65ebf6dcbbf68e52491e2918eb4accd25f304bced1",
    "artwork_size": 190255,
@@ -267,7 +267,7 @@
     }
    ],
    "release_date": "2026-12-17",
-   "studio": "Kaneko \u00b7 1992",
+   "studio": "Kaneko · 1992",
    "description": "Hip-hop, street brawls and three heroes on wheels.",
    "artwork_sha256": "e7e29d22d3a63da60441333107ffc01700d8cc33e810b4dd490f7f79cd907b54",
    "artwork_size": 206976,
@@ -404,7 +404,7 @@
     }
    ],
    "release_date": "2026-12-13",
-   "studio": "Kaneko \u00b7 1994",
+   "studio": "Kaneko · 1994",
    "description": "Digitized fighters battle in a brutal arcade tournament.",
    "artwork_sha256": "b2b110653a740a3d3823534154cb0febf09c8fbba23156570c1923adf95db896",
    "artwork_size": 100201,
@@ -526,7 +526,7 @@
     }
    ],
    "release_date": "2026-12-11",
-   "studio": "Kaneko \u2022 1994",
+   "studio": "Kaneko • 1994",
    "description": "Guide the prehistoric hero through short, colourful arcade stages, head-butting enemies, jumping over hazards and collecting bonuses.",
    "artwork_sha256": "7841e179cd9c68510dc7772b84e29c5162b1b178657d122b1c077d65017792ca",
    "artwork_size": 174165,
@@ -652,7 +652,7 @@
     }
    ],
    "release_date": "2026-12-13",
-   "studio": "Taito \u00b7 1988",
+   "studio": "Taito · 1988",
    "description": "A monk battles supernatural creatures through a colourful underworld. Owner-tested on Pocket.",
    "artwork_sha256": "43fcf45cd87c838a8ef0b7fe62c3363bff7f592dd5e474718a15972996dd110c",
    "artwork_size": 95774,
@@ -817,7 +817,7 @@
     }
    ],
    "release_date": "2026-12-23",
-   "studio": "Capcom \u00b7 1996\u20131999",
+   "studio": "Capcom · 1996–1999",
    "description": "All six CPS III games: Street Fighter III, 2nd Impact, 3rd Strike, Red Earth and both JoJo fighters. Rebuild 2nd Impact when updating from the preview.",
    "artwork_sha256": "90020c868ba17b1a0e12dad6edc79ef8be62825f3e8aa517dc7e5b62b67aa073",
    "artwork_size": 88605,
@@ -934,7 +934,7 @@
     }
    ],
    "release_date": "2026-12-06",
-   "studio": "Taito \u00b7 1983 (copyright)",
+   "studio": "Taito · 1983 (copyright)",
    "description": "Escape the maze, rescue the hearts and watch the hatching eggs.",
    "artwork_sha256": "ac87a97234ef358e61b0c5b88aa70131fadc7fea103452a6c75e7b20d7ec0f7b",
    "artwork_size": 123969,
@@ -1044,8 +1044,8 @@
     }
    ],
    "release_date": "2026-12-23",
-   "studio": "Taito \u00b7 1988",
-   "description": "Chase down fleeing criminals in an undercover police car. Taito\u2019s 1988 pursuit racer, owner-tested on Analogue Pocket.",
+   "studio": "Taito · 1988",
+   "description": "Chase down fleeing criminals in an undercover police car. Taito’s 1988 pursuit racer, owner-tested on Analogue Pocket.",
    "artwork_sha256": "33bf458aaee2e65e862bdc96b111263798101677289be0babbe2769c4f5036e7",
    "artwork_size": 72126,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/chase_hq-33bf458aaee2e65e.jpg"
@@ -1156,8 +1156,8 @@
     }
    ],
    "release_date": "2026-12-13",
-   "studio": "KH Video \u00b7 1989",
-   "description": "Dig underground, collect gems and outsmart falling rocks. BAZSET\u2019s MiSTer core is now on Analogue Pocket; owner-tested P001.",
+   "studio": "KH Video · 1989",
+   "description": "Dig underground, collect gems and outsmart falling rocks. BAZSET’s MiSTer core is now on Analogue Pocket; owner-tested P001.",
    "artwork_sha256": "a364849a987fc2c3a1eb6a92aa4f5e2ccfa4c44be89263ac43cca93781a0d54e",
    "artwork_size": 85056,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/diamond_run-a364849a987fc2c3.jpg",
@@ -1261,7 +1261,7 @@
     }
    ],
    "release_date": "2026-12-23",
-   "studio": "Gamart \u00b7 1992",
+   "studio": "Gamart · 1992",
    "description": "Dive through single-screen underwater stages, grab every pearl and stay away from the sea life. Owner-tested on Analogue Pocket.",
    "artwork_sha256": "3001edc488159c67db737cdbebbf52262759d6c00f0891677b66c88b6f3ed6e0",
    "artwork_size": 156384,
@@ -2197,7 +2197,7 @@
     }
    ],
    "release_date": "2026-12-13",
-   "studio": "Philko \u00b7 1989",
+   "studio": "Philko · 1989",
    "description": "Vertical scrolling shooter, tested on Pocket with the correct ROT270 orientation. Standalone core using the shared Turtle Ship FPGA logic.",
    "artwork_sha256": "108e1f593727b32f454f83762be9080a7b8acf5c0a4533969cb41e3f2c213304",
    "artwork_size": 179884,
@@ -2881,7 +2881,7 @@
     }
    ],
    "release_date": "2026-12-20",
-   "studio": "Kaneko / Comad \u00b7 1990\u20132002",
+   "studio": "Kaneko / Comad · 1990–2002",
    "description": "Gals Panic, Fantasia and 32 more Qix-style territory puzzlers in one core.",
    "artwork_sha256": "a0f7ddb784d0fdcaaba609b095e51644a063b27ca484f4aed218cecc9f47638d",
    "artwork_size": 133168,
@@ -3257,12 +3257,155 @@
      "legacy_outputs": []
     }
    ],
-   "studio": "Namco and related hardware \u2022 1979 onward",
+   "studio": "Namco and related hardware • 1979 onward",
    "description": "23 selectable ROM sets covering 21 named arcade games in one owner-tested Galaxian hardware core.",
    "artwork_sha256": "07c79a0fb17424d00cf6188271950543ed322d58183274ec27a886a9da5f35b4",
    "artwork_size": 236796,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/galaxian_hardware-07c79a0fb17424d0.jpg",
    "first_release_at": "2026-12-14T03:32:09+00:00"
+  },
+  {
+   "id": "gals_panic_ii",
+   "title": "Gals Panic II",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/2914e7293901f821ba3594295d2399a08f2ee6e3/Gals_Panic_II/GalsPanicII_Pocket.zip",
+   "package_sha256": "9cc76104b66e920d33e05e8d96d986f905d2316ecb0ec5755964ca220e1f33b3",
+   "package_size": 11871018,
+   "core_ids": [
+    "bazset.gp2test"
+   ],
+   "platform_ids": [
+    "gp2_bazset"
+   ],
+   "files": [
+    {
+     "path": "Assets/gp2_bazset/common/README.txt",
+     "sha256": "67586cc9183b45a1f5d955933b03baba0efa59da866f5bd4896a5a7bceee8803",
+     "size": 118
+    },
+    {
+     "path": "Cores/bazset.gp2test/audio.json",
+     "sha256": "5d3d74f35364df9be2096196a8e9ebf89c9d7685adffc0f33e48812dc17e2cf1",
+     "size": 51
+    },
+    {
+     "path": "Cores/bazset.gp2test/bitstream.rbf_r",
+     "sha256": "64b6d960948af2db548076c104f95f1a8c0ff85074a5178ea8c7e03b1d770d37",
+     "size": 1953668
+    },
+    {
+     "path": "Cores/bazset.gp2test/core.json",
+     "sha256": "a33224acc031d5d1f586499768806762ad954a837344a8c54eff7e73bfcfb97c",
+     "size": 762
+    },
+    {
+     "path": "Cores/bazset.gp2test/data.json",
+     "sha256": "924548e5445b359db96909e43b1813d5f01e240b146883837e455a1e85585807",
+     "size": 598
+    },
+    {
+     "path": "Cores/bazset.gp2test/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.gp2test/info.txt",
+     "sha256": "c09d72e5182383677913ead6281920079a177cff22c333d6ecc03b17b45eb342",
+     "size": 217
+    },
+    {
+     "path": "Cores/bazset.gp2test/input.json",
+     "sha256": "495b907b5b0a9f492ca9b9fac2a0e9a0cefa080608903bfd18f12192b8c32543",
+     "size": 1836
+    },
+    {
+     "path": "Cores/bazset.gp2test/interact.json",
+     "sha256": "9a5498ff033ebf754a57823ca1f8e8acebb13631d13901c627abcbfa6a4a1be1",
+     "size": 97
+    },
+    {
+     "path": "Cores/bazset.gp2test/variants.json",
+     "sha256": "74f6e88ddfe0a4eeaf8846627625e35528cf90dc4887dbe82abb77bab48bed04",
+     "size": 79
+    },
+    {
+     "path": "Cores/bazset.gp2test/video.json",
+     "sha256": "ef6c86e34fca9951566165e5e52cc454f009b7f736aca998b921c3722e2e7ff9",
+     "size": 226
+    },
+    {
+     "path": "Platforms/_images/gp2_bazset.bin",
+     "sha256": "63371baa1383dd5629a1bdde70ab40283aadae49a7eff9e919f6a971f291fd21",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/gp2_bazset.json",
+     "sha256": "63d47b20178aceec4a9f2d3c244b7802e6db71358187cc95351b5a5ac2a6fd90",
+     "size": 133
+    }
+   ],
+   "adapter": "adapters/by-sha256/21d4fa94f3d5eea208b375afa300e908d05077807a8ce435d1c12f9536060da0/gp2_adapter.exe",
+   "adapter_sha256": "21d4fa94f3d5eea208b375afa300e908d05077807a8ce435d1c12f9536060da0",
+   "extras": [],
+   "mode": "gp2",
+   "games": [
+    {
+     "title": "Gals Panic II (Asia)",
+     "output": "Assets/gp2_bazset/common/Gals Panic II (Asia).rom",
+     "canonical_output": "Assets/gp2_bazset/common/Gals Panic II (Asia).rom",
+     "archives": [
+      "galpani2.zip"
+     ],
+     "sha256": "a6635e316d5a21bbb8d3fcff8f6021fdb4253ba41a85465e24c161600f6b2846",
+     "size": 44040200,
+     "set": "asia",
+     "legacy_outputs": []
+    },
+    {
+     "title": "Gals Panic II (English)",
+     "output": "Assets/gp2_bazset/common/Gals Panic II (English).rom",
+     "canonical_output": "Assets/gp2_bazset/common/Gals Panic II (English).rom",
+     "archives": [
+      "galpani2e.zip",
+      "galpani2.zip"
+     ],
+     "sha256": "a4dd89e6bde5815949ad2cd896a3538e34e6e8c22e6a94fbb61c070146b737cf",
+     "size": 44040200,
+     "set": "english",
+     "legacy_outputs": []
+    },
+    {
+     "title": "Gals Panic II - Special Edition",
+     "output": "Assets/gp2_bazset/common/Gals Panic II - Special Edition.rom",
+     "canonical_output": "Assets/gp2_bazset/common/Gals Panic II - Special Edition.rom",
+     "archives": [
+      "gp2se.zip"
+     ],
+     "sha256": "388578e4c22d08432f1c2fe2146ab6fda365d2e2abea38068c950765dcf234fc",
+     "size": 44564488,
+     "set": "special",
+     "legacy_outputs": []
+    },
+    {
+     "title": "Gals Panic II - Quiz Version",
+     "output": "Assets/gp2_bazset/common/Gals Panic II - Quiz Version.rom",
+     "canonical_output": "Assets/gp2_bazset/common/Gals Panic II - Quiz Version.rom",
+     "archives": [
+      "gp2quiz.zip"
+     ],
+     "sha256": "ecc53aa534a26b721c9986548108e61849d33c418340ca47d12b6c1b1a0d4e36",
+     "size": 44826632,
+     "set": "quiz",
+     "legacy_outputs": []
+    }
+   ],
+   "release_date": "2026-12-25",
+   "studio": "Kaneko",
+   "description": "Released with known issues: percentage can be wrong, some backgrounds fail to load, crashes are possible. Adult-themed original game.",
+   "artwork_sha256": "981cc3b659deb504ca164f3f7cc15fd6c8e96fd725d9e31d76a24711c456582f",
+   "artwork_size": 109689,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/gals_panic_ii-981cc3b659deb504.jpg",
+   "known_issues": "Percentage can be wrong; some backgrounds fail to load; crashes are possible."
   },
   {
    "id": "gorf",
@@ -3370,7 +3513,7 @@
     }
    ],
    "release_date": "2026-12-11",
-   "studio": "Dave Nutting Associates / Midway \u00b7 1981",
+   "studio": "Dave Nutting Associates / Midway · 1981",
    "description": "Defend Earth across five space battles. Owner-tested on Pocket with synthesized speech restored.",
    "artwork_sha256": "36f3caf068e4544c4e9c484aa1e12b2ec3ff8d9977be56b86a224a37b8e72b6c",
    "artwork_size": 169087,
@@ -3934,8 +4077,8 @@
     }
    ],
    "release_date": "2026-12-13",
-   "studio": "Irem - 1984\u20131986",
-   "description": "Eleven arcade classics plus curated Japanese variants, including Kung-Fu Master, Kid Niki, Lode Runner I\u2013IV and Spelunker I\u2013II. Owner-tested on Pocket.",
+   "studio": "Irem - 1984–1986",
+   "description": "Eleven arcade classics plus curated Japanese variants, including Kung-Fu Master, Kid Niki, Lode Runner I–IV and Spelunker I–II. Owner-tested on Pocket.",
    "artwork_sha256": "8551a92b2618d6da35f8cb5c063af4f5bd4bf782cfb934afd4e36653eef953ce",
    "artwork_size": 174539,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/irem_m62-8551a92b2618d6da.jpg",
@@ -5211,7 +5354,7 @@
     }
    ],
    "release_date": "2026-12-12",
-   "studio": "Gottlieb \u00b7 1983",
+   "studio": "Gottlieb · 1983",
    "description": "Enter Gottlieb's fantasy arcade adventure with four-direction combat. Hardware tested by BAZSET.",
    "artwork_sha256": "e696c207ebdd920a4d0bf03ed89bab0bdeb77fbc8977ee4c3455f0092ba0402b",
    "artwork_size": 157977,
@@ -5401,7 +5544,7 @@
     }
    ],
    "release_date": "2026-12-17",
-   "studio": "Kyugo / Orca \u00b7 1984\u20131987",
+   "studio": "Kyugo / Orca · 1984–1987",
    "description": "Six original arcade titles in one owner-tested Pocket Arcade Multi core, featuring Airwolf, Flashgal, Gyrodine, Legend, Repulse and S.R.D. Mission.",
    "artwork_sha256": "cd20a281b38e036c4d96d40012608a88823257ded895e26787ecaba2635dd665",
    "artwork_size": 136764,
@@ -5611,15 +5754,15 @@
     }
    ],
    "release_date": "2026-12-23",
-   "studio": "Namco \u00b7 1995",
-   "description": "Seven superhuman athletes and a run of impossible events. Namco\u2019s sequel to Numan Athletics, owner-tested on Analogue Pocket.",
+   "studio": "Namco · 1995",
+   "description": "Seven superhuman athletes and a run of impossible events. Namco’s sequel to Numan Athletics, owner-tested on Analogue Pocket.",
    "artwork_sha256": "b760f201ef1c92a9a278f7f7ad911691572a3e000badbee997a085bcb290af14",
    "artwork_size": 106714,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/mach_breakers-b760f201ef1c92a9.jpg"
   },
   {
    "id": "meikyu_jima",
-   "title": "Meiky\u016b Jima",
+   "title": "Meikyū Jima",
    "version": "1.0.0",
    "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0198048b7c1c24dff51c5c3b2ebe244d8a8223dc/Meikyu_Jima/MeikyuJima_Pocket.zip",
    "package_sha256": "ed503da5f26b2fb9de98918f5f9d7aad9acee95dbfbeda474d968b54cc5c6caf",
@@ -5708,7 +5851,7 @@
    "mode": "diamond",
    "games": [
     {
-     "title": "Meiky\u016b Jima (Japan)",
+     "title": "Meikyū Jima (Japan)",
      "output": "Assets/meikyujima/bazset.MeikyuJima/roms/kikcubic.rom",
      "archives": [
       "kikcubic.zip"
@@ -5721,7 +5864,7 @@
     }
    ],
    "release_date": "2026-12-14",
-   "studio": "Irem \u00b7 1988",
+   "studio": "Irem · 1988",
    "description": "Original Japanese arcade maze puzzle. BAZSET owner-tested P004, timing gate passed. Supply your own lawful local game archive.",
    "artwork_sha256": "17b21a9364d301b015bdafa28a39ebb9265e128f8219313d18e6ff4c7271fa40",
    "artwork_size": 155850,
@@ -5950,7 +6093,7 @@
     }
    ],
    "release_date": "2026-12-10",
-   "studio": "Electronic Devices \u00b7 1990",
+   "studio": "Electronic Devices · 1990",
    "description": "A colourful Italian street brawler with weapon pickups. Owner-tested Pocket release with corrected sound effects.",
    "artwork_sha256": "ccab8bfd9a0b1add026c69e1f5fe1109b5f44e0211f4150d6e1e261c8b3b6103",
    "artwork_size": 166803,
@@ -6117,7 +6260,7 @@
     }
    ],
    "release_date": "2026-12-12",
-   "studio": "Technos Japan \u00b7 1984",
+   "studio": "Technos Japan · 1984",
    "description": "Explore ancient temples in the original arcade adventure. Owner-tested P001 with three ROM revisions and mappable pause.",
    "artwork_sha256": "8321b0a5d4c639d0235644bfe8311bac02bc4321f033036a60156063ad7e9c0e",
    "artwork_size": 213120,
@@ -11789,7 +11932,7 @@
     }
    ],
    "release_date": "2026-12-23",
-   "studio": "Namco / Midway and others \u00b7 1980",
+   "studio": "Namco / Midway and others · 1980",
    "description": "Pac-Man, Ms. Pac-Man and many more: 159 games, hacks and bootlegs on Pac-Man hardware in one multicore.",
    "artwork_sha256": "6b96d627028ca4e37b18237bb10f9e2d48327243b56579b976e90c75c049dd66",
    "artwork_size": 221506,
@@ -11910,7 +12053,7 @@
     }
    ],
    "release_date": "2026-12-09",
-   "studio": "Kaneko \u00b7 1994",
+   "studio": "Kaneko · 1994",
    "description": "A rare vertical arcade bomb-throwing adventure.",
    "artwork_sha256": "2b557d697997595deafebffbed6b7aafebb2288538f215e560e375fb6238f25f",
    "artwork_size": 109425,
@@ -12015,7 +12158,7 @@
     }
    ],
    "release_date": "2026-12-15",
-   "studio": "Taito \u00b7 1981",
+   "studio": "Taito · 1981",
    "description": "The original Taito territory puzzle, owner-tested on Analogue Pocket. Draw boundaries to claim the screen while evading Qix and Sparx.",
    "artwork_sha256": "9ee317790def684495383fb0aec9ffa57c28cedb243bf512cda5e42f62aa1829",
    "artwork_size": 186967,
@@ -13563,7 +13706,7 @@
     }
    ],
    "release_date": "2026-12-13",
-   "studio": "Sega \u00b7 1983\u20131987",
+   "studio": "Sega · 1983–1987",
    "description": "Wonder Boy, Monster Land, Flicky, Choplifter and more in one Arcade Multi core. B01 public beta; owner-tested on Pocket.",
    "artwork_sha256": "f3ccae3cdffef92255c16903afa833363815862bd8198bdb3b485aa95a67d1ae",
    "artwork_size": 103705,
@@ -18825,8 +18968,8 @@
     }
    ],
    "release_date": "2026-12-23",
-   "studio": "Taito \u00b7 1990",
-   "description": "Rescue hostages in an alien-infested spaceship. Taito\u2019s first-person horror shooter, owner-tested on Analogue Pocket.",
+   "studio": "Taito · 1990",
+   "description": "Rescue hostages in an alien-infested spaceship. Taito’s first-person horror shooter, owner-tested on Analogue Pocket.",
    "artwork_sha256": "e3fbd48854ed2765a742fc98db1e0f0de49b4cd842cf0fbbcca2f11752d97059",
    "artwork_size": 119599,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/space_gun-e3fbd48854ed2765.jpg"
@@ -20079,7 +20222,7 @@
     }
    ],
    "release_date": "2026-12-13",
-   "studio": "Taito \u00b7 1988\u20131993",
+   "studio": "Taito · 1988–1993",
    "description": "42 selectable arcade sets in one Pocket core: Don Doko Don, Liquid Kids, Metal Black, Growl, Final Blow, Cameltry and more. Owner-tested P101 is now released.",
    "artwork_sha256": "e8a3cb664e3fad46e59097f8ecea939214fe82bf09d47819b993d7935d020be9",
    "artwork_size": 222986,
@@ -22039,8 +22182,8 @@
     }
    ],
    "release_date": "2026-12-11",
-   "studio": "Kaneko \u00b7 1991",
-   "description": "Trap monsters, break blocks and collect fruit in Kaneko\u2019s platform puzzle. Owner-tested Pocket release; crash and sprite snapshot corrections.",
+   "studio": "Kaneko · 1991",
+   "description": "Trap monsters, break blocks and collect fruit in Kaneko’s platform puzzle. Owner-tested Pocket release; crash and sprite snapshot corrections.",
    "artwork_sha256": "b06d3634dd70e689398ba937e1a3edc8cd06f038317ad329c08500298116091e",
    "artwork_size": 96468,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/the_berlin_wall-b06d3634dd70e689.jpg",
@@ -22145,8 +22288,8 @@
     }
    ],
    "release_date": "2026-12-23",
-   "studio": "Namco \u00b7 1994",
-   "description": "Two assassins, one arena, any weapon you can grab. Namco\u2019s 1994 arena fighter with zooming stages, owner-tested on Analogue Pocket.",
+   "studio": "Namco · 1994",
+   "description": "Two assassins, one arena, any weapon you can grab. Namco’s 1994 arena fighter with zooming stages, owner-tested on Analogue Pocket.",
    "artwork_sha256": "de16979961c9f02a4c5a2b7271749b39f7fcda5c4baed0911aa1682081d2b2b9",
    "artwork_size": 120247,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/the_outfoxies-de16979961c9f02a.jpg"
@@ -23996,7 +24139,7 @@
     }
    ],
    "release_date": "2026-12-10",
-   "studio": "TAD Corporation \u00b7 1989",
+   "studio": "TAD Corporation · 1989",
    "description": "Owner-play-tested arcade accuracy, authentic slowdown and optional Cutting Room Floor extras.",
    "artwork_sha256": "7e55270bff18018cd15723c42cf36746545583978718e34ee8d87bfc8d82282c",
    "artwork_size": 267249,
@@ -24233,7 +24376,7 @@
     }
    ],
    "release_date": "2026-12-06",
-   "studio": "Philko \u00b7 1988",
+   "studio": "Philko · 1988",
    "description": "A mythical warship takes to the skies.",
    "artwork_sha256": "ed718c2bfe018d5f248d3c1f8efa39c28843299e4d970ec0650a75c2ef8c861a",
    "artwork_size": 163943,
@@ -24540,7 +24683,7 @@
     }
    ],
    "release_date": "2026-12-12",
-   "studio": "Universal \u00b7 1983\u20131987",
+   "studio": "Universal · 1983–1987",
    "description": "Nine arcade classics in one Arcade Multi core. Owner-tested B01/P005; switch games and pause without manually leaving the core.",
    "artwork_sha256": "26c07a5d90a97658039354851416ec47cf9936014ec4c9fc06eef09b1a932285",
    "artwork_size": 200261,
@@ -25018,7 +25161,7 @@
     }
    ],
    "release_date": "2026-12-13",
-   "studio": "UPL \u00b7 1987\u20131989",
+   "studio": "UPL · 1987–1989",
    "description": "Five UPL arcade classics, from Ninja-Kid II to Atomic Robo-Kid and Omega Fighter, together in one owner-tested Analogue Pocket Arcade Multi core with 16 selectable sets.",
    "artwork_sha256": "69d33aacc4788e0bcd057cec3656bc05ba0c1d06b2626a86c632ca5f6d4fda0f",
    "artwork_size": 187112,
@@ -25127,7 +25270,7 @@
     }
    ],
    "release_date": "2026-12-13",
-   "studio": "Midway \u00b7 1980",
+   "studio": "Midway · 1980",
    "description": "Battle the dungeon creatures in Midway's maze shooter. Standalone owner-tested Astrocade core with corrected start and fire controls.",
    "artwork_sha256": "ac0d3016d74a713d2072bb401933c06213284354b0ca0ba5bd9af56e59d1bae8",
    "artwork_size": 207020,
@@ -25232,7 +25375,7 @@
     }
    ],
    "release_date": "2026-12-15",
-   "studio": "Seibu Kaihatsu \u00b7 1993",
+   "studio": "Seibu Kaihatsu · 1993",
    "description": "A team-based arcade brawler.",
    "artwork_sha256": "7ca9667dfa9cc3ca5997e12d04c580b01d5db96f58a8cc98b580f97d0e56219c",
    "artwork_size": 151373,
@@ -25240,152 +25383,8 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-25T21:33:34.812099+00:00",
+ "generated_at": "2026-12-25T21:46:33.220380+00:00",
  "previews": [
-  {
-   "id": "gals_panic_ii",
-   "title": "Gals Panic II",
-   "version": "0.29.0-experimental",
-   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/e37d35f0448f2b1c8c3aadf41eef2222708f12b1/Gals_Panic_II/GalsPanicII_Pocket.zip",
-   "package_sha256": "77fbeae5b06584d18ab6cca617ad6b2ea57f1cae5d73349a6839a4ddb8019112",
-   "package_size": 11866999,
-   "core_ids": [
-    "bazset.gp2test"
-   ],
-   "platform_ids": [
-    "gp2_bazset"
-   ],
-   "files": [
-    {
-     "path": "Assets/gp2_bazset/common/README.txt",
-     "sha256": "67586cc9183b45a1f5d955933b03baba0efa59da866f5bd4896a5a7bceee8803",
-     "size": 118
-    },
-    {
-     "path": "Cores/bazset.gp2test/audio.json",
-     "sha256": "5d3d74f35364df9be2096196a8e9ebf89c9d7685adffc0f33e48812dc17e2cf1",
-     "size": 51
-    },
-    {
-     "path": "Cores/bazset.gp2test/bitstream.rbf_r",
-     "sha256": "64b6d960948af2db548076c104f95f1a8c0ff85074a5178ea8c7e03b1d770d37",
-     "size": 1953668
-    },
-    {
-     "path": "Cores/bazset.gp2test/core.json",
-     "sha256": "55b0eba7d92b0efd1a34837b1768c4ee8d721b915fdca626e97354a51509ec8a",
-     "size": 776
-    },
-    {
-     "path": "Cores/bazset.gp2test/data.json",
-     "sha256": "924548e5445b359db96909e43b1813d5f01e240b146883837e455a1e85585807",
-     "size": 598
-    },
-    {
-     "path": "Cores/bazset.gp2test/icon.bin",
-     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
-     "size": 2592
-    },
-    {
-     "path": "Cores/bazset.gp2test/info.txt",
-     "sha256": "d8f23de46db020ce6b455e75e21e824f274b8530c999fe52cee84e4ce7cb1835",
-     "size": 234
-    },
-    {
-     "path": "Cores/bazset.gp2test/input.json",
-     "sha256": "495b907b5b0a9f492ca9b9fac2a0e9a0cefa080608903bfd18f12192b8c32543",
-     "size": 1836
-    },
-    {
-     "path": "Cores/bazset.gp2test/interact.json",
-     "sha256": "9a5498ff033ebf754a57823ca1f8e8acebb13631d13901c627abcbfa6a4a1be1",
-     "size": 97
-    },
-    {
-     "path": "Cores/bazset.gp2test/variants.json",
-     "sha256": "74f6e88ddfe0a4eeaf8846627625e35528cf90dc4887dbe82abb77bab48bed04",
-     "size": 79
-    },
-    {
-     "path": "Cores/bazset.gp2test/video.json",
-     "sha256": "ef6c86e34fca9951566165e5e52cc454f009b7f736aca998b921c3722e2e7ff9",
-     "size": 226
-    },
-    {
-     "path": "Platforms/_images/gp2_bazset.bin",
-     "sha256": "63371baa1383dd5629a1bdde70ab40283aadae49a7eff9e919f6a971f291fd21",
-     "size": 171930
-    },
-    {
-     "path": "Platforms/gp2_bazset.json",
-     "sha256": "63d47b20178aceec4a9f2d3c244b7802e6db71358187cc95351b5a5ac2a6fd90",
-     "size": 133
-    }
-   ],
-   "adapter": "adapters/by-sha256/21d4fa94f3d5eea208b375afa300e908d05077807a8ce435d1c12f9536060da0/gp2_adapter.exe",
-   "adapter_sha256": "21d4fa94f3d5eea208b375afa300e908d05077807a8ce435d1c12f9536060da0",
-   "extras": [],
-   "mode": "gp2",
-   "games": [
-    {
-     "title": "Gals Panic II (Asia)",
-     "output": "Assets/gp2_bazset/common/Gals Panic II (Asia).rom",
-     "canonical_output": "Assets/gp2_bazset/common/Gals Panic II (Asia).rom",
-     "archives": [
-      "galpani2.zip"
-     ],
-     "sha256": "a6635e316d5a21bbb8d3fcff8f6021fdb4253ba41a85465e24c161600f6b2846",
-     "size": 44040200,
-     "set": "asia",
-     "legacy_outputs": []
-    },
-    {
-     "title": "Gals Panic II (English)",
-     "output": "Assets/gp2_bazset/common/Gals Panic II (English).rom",
-     "canonical_output": "Assets/gp2_bazset/common/Gals Panic II (English).rom",
-     "archives": [
-      "galpani2e.zip",
-      "galpani2.zip"
-     ],
-     "sha256": "a4dd89e6bde5815949ad2cd896a3538e34e6e8c22e6a94fbb61c070146b737cf",
-     "size": 44040200,
-     "set": "english",
-     "legacy_outputs": []
-    },
-    {
-     "title": "Gals Panic II - Special Edition",
-     "output": "Assets/gp2_bazset/common/Gals Panic II - Special Edition.rom",
-     "canonical_output": "Assets/gp2_bazset/common/Gals Panic II - Special Edition.rom",
-     "archives": [
-      "gp2se.zip"
-     ],
-     "sha256": "388578e4c22d08432f1c2fe2146ab6fda365d2e2abea38068c950765dcf234fc",
-     "size": 44564488,
-     "set": "special",
-     "legacy_outputs": []
-    },
-    {
-     "title": "Gals Panic II - Quiz Version",
-     "output": "Assets/gp2_bazset/common/Gals Panic II - Quiz Version.rom",
-     "canonical_output": "Assets/gp2_bazset/common/Gals Panic II - Quiz Version.rom",
-     "archives": [
-      "gp2quiz.zip"
-     ],
-     "sha256": "ecc53aa534a26b721c9986548108e61849d33c418340ca47d12b6c1b1a0d4e36",
-     "size": 44826632,
-     "set": "quiz",
-     "legacy_outputs": []
-    }
-   ],
-   "release_date": "2026-12-08",
-   "studio": "Kaneko \u00c2\u00b7 Experimental",
-   "description": "P029 experimental preview. Known crashes, percentage and background issues. Adult-themed original game. ROM conversion verified; gameplay is not fully qualified.",
-   "artwork_sha256": "981cc3b659deb504ca164f3f7cc15fd6c8e96fd725d9e31d76a24711c456582f",
-   "artwork_size": 109689,
-   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/gals_panic_ii-981cc3b659deb504.jpg",
-   "preview_status": "In development / public preview",
-   "known_issues": "P029 experimental preview. Known crashes, percentage and background issues. Adult-themed original game. ROM conversion verified; gameplay is not fully qualified."
-  },
   {
    "id": "primal_rage_ii",
    "title": "Primal Rage II",

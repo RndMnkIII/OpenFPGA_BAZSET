@@ -7,7 +7,7 @@
 
 [🎮 Arcade Collection](https://bazset.github.io/OpenFPGA_BAZSET/) · [GitHub catalogue](../README.md) · [ROM Builder guide](ROM_BUILDER_GUIDE.md) · [MRA coverage](MRA_COVERAGE.md) · [What's new](WHATS_NEW.md)
 
-**53 released · 2 development / experimental · 55 total**
+**54 released · 1 development / experimental · 55 total**
 
 </div>
 
@@ -44,6 +44,7 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 | [Dyger](../Dyger/) | Released | 1.0.0 | Vertical (ROT270) | Owner-tested; substituted PROMs | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Dyger/Dyger_Pocket.zip) |
 | [EXPRO-02 Arcade Collection](../Fantasia/) | 🟢 Released | 1.0.0 (P037) | Horizontal and vertical | 34 profiles; native builder and real-MAME MRA+EXP2 parity 34/34; 34 offline MRA recipes; no ROMs; owner-tested on Pocket; known issue: Fantasia CONTINUE text upside down | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Fantasia/EXPRO02_Pocket.zip) |
 | [Galaxian Hardware](../Galaxian_Hardware/) | Released | 1.0.1 (P117, branding only) | Vertical | Owner-tested; 23/23 exact-ROM simulated startup; Dock not separately verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Galaxian_Hardware/Galaxian_Hardware_Pocket.zip) |
+| [Gals Panic II](../Gals_Panic_II/) | Released | 1.0.0 | Vertical | Known issues: percentage can be wrong; some backgrounds fail to load; timing not closed, crashes possible; Dock and player 2 not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip) |
 | [Gorf](../Gorf/) | Released | 1.1.0 (B02) | Vertical | Owner-tested with speech; multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gorf/Gorf_Pocket.zip) |
 | [Great 1000 Miles Rally 2](../Great_1000_Miles_Rally_2/) | Released | 1.0.1 (B01/P001) | Horizontal | Owner-tested; Dock/multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Great_1000_Miles_Rally_2/Great1000MilesRally2_Pocket.zip) |
 | [Irem M62](../Irem_M62/) | Released | 1.0.2 (P014) | Horizontal and vertical | Owner-tested; multiplayer and Dock not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Irem_M62/IremM62_Pocket.zip) |
@@ -88,7 +89,6 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 <!-- catalogue:status:development -->
 | Core | Status | Published version | Original display | Multiplayer notes | Download |
 | --- | --- | --- | --- | --- | --- |
-| [Gals Panic II](../Gals_Panic_II/) | Released | 1.0.0 | Vertical | Known issues: percentage can be wrong; some backgrounds fail to load; timing not closed, crashes possible; Dock and player 2 not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip) |
 | [Primal Rage II](../Primal_Rage_II/) | 🟠 In development — experimental preview | P083 (0.83.0-experimental) | Horizontal | Experimental; animation, sound and background faults remain | [Experimental ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Primal_Rage_II/PrimalRageII_Pocket.zip) |
 
 > **Released** means a public installable package, not a promise that every feature or configuration is fully qualified. B.Rap Boys M15 retains the documented timing qualification caveat. Original arcade orientation and multiplayer do not automatically imply equivalent Pocket options.
@@ -119,6 +119,7 @@ All public packages omit game ROMs. Use the included builder where provided and 
 | [Dyger](../Dyger/) | dyger.zip, turtship.zip | [Guide](../Dyger/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [EXPRO-02 Arcade Collection](../Fantasia/) | 34 B96 source recipes; user-owned MAME ZIPs; missw02 exact u81/u80 CRCs verified | [Guide](../Fantasia/README.md) / [MRA + EXP2 recipes](../Fantasia/mra/README.md) | Native Windows GUI and pinned mra-tools-c/EXP2 wrapper real-MAME parity 34/34 |
 | [Galaxian Hardware](../Galaxian_Hardware/) | 23 selectable sets (21 named titles); [exact set list](../Galaxian_Hardware/#games) | [Controls](../Galaxian_Hardware/#play-controls) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
+| [Gals Panic II](../Gals_Panic_II/) | Parent / regional MAME archives | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/BAZSET_GP2_Pocket_ROM_Builder_P024_Memguard_InstallSafe.exe) · [MRAs](../Gals_Panic_II/mra/README.md) | Assets/gp2_bazset/common/ |
 | [Gorf](../Gorf/) | `gorf.zip` (World, 8 chips) and `votrsc01.zip` (sc01.bin) | [Guide](../Gorf/README.md) | Included Windows GUI; Python fallback; [setup](ROM_BUILDER_GUIDE.md) |
 | [Great 1000 Miles Rally 2](../Great_1000_Miles_Rally_2/) |gtmr2.zip (gtmr2a merged), gtmr2u.zip | [Guide](../Great_1000_Miles_Rally_2/README.md) | Included native Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Irem M62](../Irem_M62/) |ldrun.zip, ldrun2.zip, ldrun3.zip, ldrun4.zip, kungfum.zip, horizon.zip, battroad.zip, kidniki.zip, spelunkr.zip, spelunk2.zip, youjyudn.zip, spartanx.zip, spelunkrj.zip, ldrun3jc.zip, yanchamr.zip | [Guide](../Irem_M62/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
@@ -163,7 +164,6 @@ All public packages omit game ROMs. Use the included builder where provided and 
 <!-- catalogue:rom:development -->
 | Core | Input archive | Control reference | ROM Builder |
 | --- | --- | --- | --- |
-| [Gals Panic II](../Gals_Panic_II/) | Parent / regional MAME archives | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/BAZSET_GP2_Pocket_ROM_Builder_P024_Memguard_InstallSafe.exe) · [MRAs](../Gals_Panic_II/mra/README.md) | Assets/gp2_bazset/common/ |
 | [Primal Rage II](../Primal_Rage_II/) | primrag2.zip + coh1000w.zip + primrag2.vhd | [Guide](../Primal_Rage_II/) | Windows GUI in the ZIP |
 
 High-score saving, link play, save states, filters and controller compatibility are **not assumed**. Check the individual game notes for confirmed features.

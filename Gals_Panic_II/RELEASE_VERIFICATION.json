@@ -37,6 +37,8 @@
       "ROM Builder: leave \"Install directly to Pocket SD card\" unchecked.",
       "The core can create a small .gp2diag save file.",
       "Not every version is verified; Dock and player 2 are unverified."
-    ]
+    ],
+    "public_core_commit": "2914e7293901f821ba3594295d2399a08f2ee6e3",
+    "manager_install_test": "4 of 4"
   }
 }
