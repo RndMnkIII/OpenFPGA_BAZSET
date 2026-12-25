@@ -50,6 +50,7 @@ A fresh install includes the menu picture when you copy the full `Platforms` fol
 | [Mach Breakers](../Mach_Breakers/) | `Platforms/_images/machbreakers.bin` | [View](assets/marquees/machbreakers.png) |
 | [Diver Boy](../Diver_Boy/) | `Platforms/_images/diverboy.bin` | [View](assets/marquees/diverboy.png) |
 | [Qix](../Qix/) | `Platforms/_images/qix.bin` | [View](assets/marquees/qix.png) |
+| [Sega System 16](../Sega_System_16/) | `Platforms/_images/segas16.bin` | [View](assets/marquees/segas16.png) |
 | [Toaplan 68k Multicore](../Toaplan68K/) | `Platforms/_images/toaplan68k.bin` | [View](assets/marquees/toaplan68k.png) |
 | [Nintendo VS. System](../NintendoVS/) | `Platforms/_images/nintendovs.bin` | [View](assets/marquees/nintendovs.png) |
 | [Irem M72](../IremM72/) | `Platforms/_images/irem_m72.bin` | [View](assets/marquees/irem_m72.png) |
@@ -165,6 +166,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 | [Mach Breakers](../Mach_Breakers/) — 1.0.0 | `machbrkr.zip` + `namcoc75.zip` | `Assets/machbreakers/common/machbreakers.rom` |
 | [Diver Boy](../Diver_Boy/) — 1.0.0 | `diverboy.zip` | `Assets/diverboy/common/diverboy.rom` |
 | [Pack 'n Bang Bang](../Pack_n_Bang_Bang/) — 1.0.1 | `packbang.zip` | `Assets/packbang/common/packbang.rom` |
+| [Sega System 16](../Sega_System_16/) — 1.0.0 | Your game's MAME ZIP (plus parent for split sets) | `Assets/segas16/common/<set>.rom` |
 | [Toaplan 68k Multicore](../Toaplan68K/) — 1.0.0 | Your game's MAME ZIP (plus parent for split sets) | `Assets/toaplan68k/common/<set>.rom` |
 | [Nintendo VS. System](../NintendoVS/) — 1.0.0 | Your game's MAME ZIP (plus parent for split sets) | `Assets/nintendovs/common/<set>.rom` |
 | [Irem M72](../IremM72/) — 1.0.0 | Your game's MAME ZIP (plus parent for split sets) | `Assets/irem_m72/common/<set>.rom` |

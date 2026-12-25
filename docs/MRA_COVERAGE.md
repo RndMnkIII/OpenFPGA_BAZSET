@@ -49,6 +49,7 @@ The existing BAZSET GUI ROM Builder remains available. These are offline Pocket 
 | [Mach Breakers](../Mach_Breakers/mra/README.md) | 1 | Passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
 | [Diver Boy](../Diver_Boy/mra/README.md) | 1 | Passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
 | [Qix](../Qix/mra/README.md) | 1 | All recipes passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
+| [Sega System 16](../Sega_System_16/mra/README.md) | 174 | Passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
 | [Toaplan 68k Multicore](../Toaplan68K/mra/README.md) | 74 | Passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
 | [Nintendo VS. System](../NintendoVS/mra/README.md) | 28 | Passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
 | [Irem M72](../IremM72/mra/README.md) | 49 | Passed real ROM parity; exact MRA files included in v1.0.0 ZIP |

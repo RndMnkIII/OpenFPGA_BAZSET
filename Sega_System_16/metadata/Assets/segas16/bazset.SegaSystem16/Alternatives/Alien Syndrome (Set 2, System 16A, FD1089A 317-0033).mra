@@ -1,0 +1,42 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Alien Syndrome (Set 2, System 16A, FD1089A 317-0033)</name>
+  <setname>aliensyn2</setname>
+  <rom index="0" zip="aliensyn2.zip|aliensyn.zip"><part>01 00 00 00 ff ff ff ff ff fd ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 00 00 07 05 06 00 02 01 04 03 00 00 00 00 00 00 00 00 0f 0d 0e 00 0a 09 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 0d 00 00 00 08 1f 00 00 00 00 00 ff fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="e669929f" name="epr-10808.b9" />
+        <part crc="9a424919" name="epr-10809.b10" />
+        <part crc="92171751" name="epr-10701.b11" />
+        <part repeat="0x8000">00</part>
+        <part crc="9f7f8fdd" name="epr-10806.b6" />
+        <part crc="3d2c3530" name="epr-10807.b7" />
+        <part crc="c1e4fdc0" name="epr-10698.b8" />
+        <part repeat="0x8000">00</part>
+        <part crc="a29ec207" name="epr-10739.c9" />
+        <part crc="47f93015" name="epr-10740.c10" />
+        <part crc="4970739c" name="epr-10741.c11" />
+        <part repeat="0x10000">00</part>
+        <part crc="ececde3a" name="epr-10713.b2" offset="0x0" length="0x8000" />
+        <part crc="91bf42fb" name="epr-10714.b3" offset="0x0" length="0x8000" />
+        <part crc="a7c57384" name="epr-10715.b4" offset="0x0" length="0x8000" />
+        <part crc="40ba1d48" name="epr-10716.b5" offset="0x0" length="0x8000" />
+        <part crc="ececde3a" name="epr-10713.b2" offset="0x8000" length="0x8000" />
+        <part crc="91bf42fb" name="epr-10714.b3" offset="0x8000" length="0x8000" />
+        <part crc="a7c57384" name="epr-10715.b4" offset="0x8000" length="0x8000" />
+        <part crc="40ba1d48" name="epr-10716.b5" offset="0x8000" length="0x8000" />
+        <part crc="addf0a90" name="epr-10709.c5" offset="0x0" length="0x8000" />
+        <part crc="992369eb" name="epr-10710.c6" offset="0x0" length="0x8000" />
+        <part crc="29166ef6" name="epr-10711.c7" offset="0x0" length="0x8000" />
+        <part crc="876ad019" name="epr-10712.c8" offset="0x0" length="0x8000" />
+        <part crc="addf0a90" name="epr-10709.c5" offset="0x8000" length="0x8000" />
+        <part crc="992369eb" name="epr-10710.c6" offset="0x8000" length="0x8000" />
+        <part crc="29166ef6" name="epr-10711.c7" offset="0x8000" length="0x8000" />
+        <part crc="876ad019" name="epr-10712.c8" offset="0x8000" length="0x8000" />
+        <part crc="aa114acc" name="epr-10706.c1" />
+        <part crc="800c1d82" name="epr-10707.c2" />
+        <part crc="5921ef52" name="epr-10708.c3" />
+        <part repeat="0x8000">00</part>
+        <part crc="777b749e" name="epr-10705.b1" />
+        <part crc="6a9534fc" name="7751.bin" />
+        <part repeat="0x1C00">00</part>
+        <part crc="68bb7745" name="317-0033.key" />
+    </rom>
+</misterromdescription>

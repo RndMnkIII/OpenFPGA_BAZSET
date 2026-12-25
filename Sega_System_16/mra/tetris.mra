@@ -1,0 +1,21 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Tetris</name>
+  <setname>tetris</setname>
+  <rom index="0" zip="tetris.zip"><part>01 00 00 00 ff ff ff ff ff fd ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 00 00 07 05 06 00 02 00 04 03 00 00 00 00 00 00 00 00 0f 0d 0e 00 0a 00 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 00 00 00 01 1f 00 00 00 00 00 ff fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="338e9b51" name="epr-12201.rom" />
+        <part repeat="0x18000">00</part>
+        <part crc="fb058779" name="epr-12200.rom" />
+        <part repeat="0x18000">00</part>
+        <part crc="2f7da741" name="epr-12202.rom" />
+        <part crc="a6e58ec5" name="epr-12203.rom" />
+        <part crc="0ae98e23" name="epr-12204.rom" />
+        <part repeat="0x10000">00</part>
+        <part crc="87354e42" name="epr-12170.b5" />
+        <part repeat="0x38000">00</part>
+        <part crc="dacc6165" name="epr-12169.b1" />
+        <part repeat="0x58000">00</part>
+        <part crc="6695dc99" name="epr-12205.rom" />
+        <part repeat="0x2000">00</part>
+        <part crc="e0064442" name="317-0093.key" />
+    </rom>
+</misterromdescription>

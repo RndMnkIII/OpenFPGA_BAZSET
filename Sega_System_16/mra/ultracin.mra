@@ -1,0 +1,36 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Waku Waku Ultraman Racing</name>
+  <setname>ultracin</setname>
+  <rom index="0" zip="ultracin.zip"><part>02 00 00 00 ff ff ff ff ff ff ff ff 80 80 80 80 00 01 80 80 11 00 16 16 00 00 00 00 05 00 00 06 00 00 04 03 00 00 00 00 00 00 00 00 0d 00 00 0e 00 00 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 40 05 08 00 00 1c 3f 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="7e70d62f" name="epr-18946.ic2" />
+        <part repeat="0x40000">00</part>
+        <part crc="22bc0fd9" name="epr-18945.ic1" />
+        <part repeat="0x60000">00</part>
+        <part crc="4f7f8bf5" name="epr-18949.ic8" />
+        <part repeat="0xD8000">00</part>
+        <part crc="58ce183b" name="epr-18956.ic19" />
+        <part repeat="0x20000">00</part>
+        <part crc="c807b164" name="epr-18957.ic20" />
+        <part repeat="0x20000">00</part>
+        <part crc="b263bd0c" name="epr-18958.ic21" />
+        <part repeat="0x60000">00</part>
+        <part crc="f58fdf96" name="epr-18953.ic12" offset="0x0" length="0x20000" />
+        <part crc="1255c0bf" name="epr-18954.ic13" offset="0x0" length="0x20000" />
+        <part crc="8c161f97" name="epr-18955.ic14" offset="0x0" length="0x20000" />
+        <part repeat="0x20000">00</part>
+        <part crc="f58fdf96" name="epr-18953.ic12" offset="0x20000" length="0x20000" />
+        <part crc="1255c0bf" name="epr-18954.ic13" offset="0x20000" length="0x20000" />
+        <part crc="8c161f97" name="epr-18955.ic14" offset="0x20000" length="0x20000" />
+        <part repeat="0x20000">00</part>
+        <part crc="a2724dc5" name="epr-18950.ic9" offset="0x0" length="0x20000" />
+        <part crc="8a35ddca" name="epr-18951.ic10" offset="0x0" length="0x20000" />
+        <part crc="77634b5c" name="epr-18952.ic11" offset="0x0" length="0x20000" />
+        <part repeat="0x20000">00</part>
+        <part crc="a2724dc5" name="epr-18950.ic9" offset="0x20000" length="0x20000" />
+        <part crc="8a35ddca" name="epr-18951.ic10" offset="0x20000" length="0x20000" />
+        <part crc="77634b5c" name="epr-18952.ic11" offset="0x20000" length="0x20000" />
+        <part repeat="0x20000">00</part>
+        <part crc="23122c51" name="epr-18947.ic6" />
+        <part crc="6d060a08" name="epr-18948.ic7" />
+    </rom>
+</misterromdescription>

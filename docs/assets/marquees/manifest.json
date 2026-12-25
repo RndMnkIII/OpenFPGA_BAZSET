@@ -855,5 +855,25 @@
   "packaging_source": "Toaplan68K/artwork/toaplan68k.bin",
   "owner_approved": true,
   "artwork_round_trip_exact": true
+ },
+ {
+  "id": "segas16",
+  "name": "Sega System 16",
+  "kind": "Platform artwork supplied by the owner, converted to grayscale on black",
+  "source_url": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/docs/assets/arcade/sega_system_16/marquee-color.jpg",
+  "sha256": "b429bf64881453a6ea159e09ebce8168982ce5cd0aa8f4066e4f13e9bf13eb30",
+  "core_directory": "Sega_System_16",
+  "published_package": "Sega_System_16/SegaSystem16_Pocket.zip",
+  "platform_image": "Platforms/_images/segas16.bin",
+  "artwork_bin_sha256": "af36868add931da3dbc49cfcc7fe921eaa377dbd5cbcc11ed79cdc7fd73f0fe1",
+  "new_zip_sha256": "1ea1e75424a003388dc6c6772a0c4672669b981ea3e6c4fcd5fa634ae053555c",
+  "new_zip_bytes": 2116014,
+  "bitstream_sha256": {
+   "Cores/bazset.SegaSystem16/s16a.rbf_r": "c29b02b1d89428c2fc22affe5fbfccbb5cd59c8a441fcad103ec973fe94fbdff",
+   "Cores/bazset.SegaSystem16/s16b.rbf_r": "b28ee9f35606367186085f626c52a6852788b9798a426a39b29e9d22477ec633"
+  },
+  "packaging_source": "Sega_System_16/artwork/segas16.bin",
+  "owner_approved": true,
+  "artwork_round_trip_exact": true
  }
 ]

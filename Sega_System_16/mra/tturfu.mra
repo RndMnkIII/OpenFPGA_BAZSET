@@ -1,0 +1,39 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Tough Turf (Set 1, US) (8751 317-0099)</name>
+  <setname>tturfu</setname>
+  <rom index="0" zip="tturfu.zip|tturf.zip"><part>02 00 00 00 ff ff ff ff ff 2c ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 00 00 07 05 06 00 02 01 04 03 00 00 00 00 00 00 00 00 0f 0d 0e 00 0a 09 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 10 03 04 01 00 08 1f 00 00 00 00 00 ff 2c ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="f549def8" name="epr-12266.a4" />
+        <part crc="3c3ce191" name="epr-12267.a5" />
+        <part repeat="0x60000">00</part>
+        <part crc="f7cdb289" name="epr-12264.a1" />
+        <part crc="8cdadd9a" name="epr-12265.a2" />
+        <part repeat="0x80000">00</part>
+        <part crc="99671e52" name="epr-12271.a7" />
+        <part repeat="0x2000">00</part>
+        <part crc="f676e3e4" name="317-0099.c2" />
+        <part repeat="0xD5000">00</part>
+        <part crc="e0dac07f" name="epr-12268.b9" />
+        <part repeat="0x30000">00</part>
+        <part crc="457a8790" name="epr-12269.b10" />
+        <part repeat="0x30000">00</part>
+        <part crc="69fc025b" name="epr-12270.b11" />
+        <part repeat="0x70000">00</part>
+        <part crc="639a57cb" name="epr-12280.b5" />
+        <part crc="1ef1077f" name="epr-12281.b6" />
+        <part crc="e8671ee1" name="epr-12282.b7" />
+        <part crc="ae0fa085" name="epr-12283.b8" />
+        <part repeat="0xC0000">00</part>
+        <part crc="838bd71f" name="epr-12276.b1" />
+        <part crc="f16b6ba2" name="epr-12277.b2" />
+        <part crc="961d06b7" name="epr-12278.b3" />
+        <part crc="7a169fb1" name="epr-12279.b4" />
+        <part repeat="0xC0000">00</part>
+        <part crc="7cf7e69f" name="epr-12272.a8" />
+        <part repeat="0x8000">00</part>
+        <part crc="28f0bb8b" name="epr-12273.a9" />
+        <part repeat="0x8000">00</part>
+        <part crc="8207f0c4" name="epr-12274.a10" />
+        <part repeat="0x8000">00</part>
+        <part crc="182f3c3d" name="epr-12275.a11" />
+    </rom>
+</misterromdescription>

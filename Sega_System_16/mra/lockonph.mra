@@ -1,0 +1,31 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Lock On</name>
+  <setname>lockonph</setname>
+  <rom index="0" zip="lockonph.zip"><part>02 00 00 00 ff ff ff ff ff e4 ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 00 00 05 06 00 00 02 01 04 03 00 00 00 00 00 00 00 00 0d 0e 00 00 0a 09 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 58 00 0c 06 00 10 3f 00 00 00 00 00 ff e4 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="fbb896f4" name="b4" />
+        <part crc="3f8c0215" name="b3" />
+        <part repeat="0x20000">00</part>
+        <part crc="fc1c9f81" name="b2" />
+        <part crc="f11a72ac" name="b1" />
+        <part repeat="0x40000">00</part>
+        <part crc="aa7b1880" name="b6" offset="0x0" length="0x8000" />
+        <part repeat="0xD8000">00</part>
+        <part crc="d3a8bd15" name="b10" />
+        <part repeat="0x20000">00</part>
+        <part crc="787c382e" name="b7" />
+        <part repeat="0x20000">00</part>
+        <part crc="aae2cef1" name="b9" />
+        <part repeat="0x20000">00</part>
+        <part crc="cd30abe0" name="b8" />
+        <part repeat="0x20000">00</part>
+        <part crc="9088d980" name="b12" />
+        <part crc="5da3dfcd" name="b11" />
+        <part repeat="0xA0000">00</part>
+        <part crc="af943525" name="b14" />
+        <part crc="62f4b64f" name="b13" />
+        <part repeat="0xA0000">00</part>
+        <part crc="aa7b1880" name="b6" offset="0x8000" length="0x8000" />
+        <part repeat="0x38000">00</part>
+        <part crc="d6369a39" name="b5" />
+    </rom>
+</misterromdescription>

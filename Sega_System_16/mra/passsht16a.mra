@@ -1,0 +1,38 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Passing Shot (Japan, 4 Players, System 16A) (FD1094 317-0071)</name>
+  <setname>passsht16a</setname>
+  <rom index="0" zip="passsht16a.zip|passsht.zip"><part>01 10 00 00 ff ff ff ff ff fe ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 55 56 02 01 04 03 05 06 07 08 00 00 00 00 00 00 00 00 0a 09 0c 0b 0d 0e 0f 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 41 40 43 42 44 45 46 47 49 48 4b 4a 4c 4d 4e 4f 03 11 00 00 03 08 1f 00 00 00 00 00 ff fe ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="5eb1405c" name="epr-11833.43" />
+        <part repeat="0x10000">00</part>
+        <part crc="718a3fe4" name="epr-11832.26" />
+        <part repeat="0x10000">00</part>
+        <part crc="df4e18ab" name="epr-11834.95" />
+        <part crc="6a07acc0" name="epr-11835.94" />
+        <part crc="93c74928" name="epr-11836.93" />
+        <part repeat="0x10000">00</part>
+        <part crc="17e8d5d5" name="epr-11845.11" offset="0x0" length="0x8000" />
+        <part crc="50eb71cc" name="epr-11846.18" offset="0x0" length="0x8000" />
+        <part crc="81e49697" name="epr-11847.24" offset="0x0" length="0x8000" />
+        <part repeat="0x8000">00</part>
+        <part crc="17e8d5d5" name="epr-11845.11" offset="0x8000" length="0x8000" />
+        <part crc="50eb71cc" name="epr-11846.18" offset="0x8000" length="0x8000" />
+        <part crc="81e49697" name="epr-11847.24" offset="0x8000" length="0x8000" />
+        <part repeat="0x8000">00</part>
+        <part crc="b6e94727" name="epr-11842.10" offset="0x0" length="0x8000" />
+        <part crc="3e670098" name="epr-11843.17" offset="0x0" length="0x8000" />
+        <part crc="05733ca8" name="epr-11844.23" offset="0x0" length="0x8000" />
+        <part repeat="0x8000">00</part>
+        <part crc="b6e94727" name="epr-11842.10" offset="0x8000" length="0x8000" />
+        <part crc="3e670098" name="epr-11843.17" offset="0x8000" length="0x8000" />
+        <part crc="05733ca8" name="epr-11844.23" offset="0x8000" length="0x8000" />
+        <part repeat="0x8000">00</part>
+        <part crc="a465cd69" name="epr-11838.1" />
+        <part crc="99de6197" name="epr-11839.2" />
+        <part crc="9854e8b3" name="epr-11840.4" />
+        <part crc="1e89877e" name="epr-11841.5" />
+        <part crc="74d11552" name="epr-11837.12" />
+        <part crc="6a9534fc" name="7751.bin" />
+        <part repeat="0x1C00">00</part>
+        <part crc="c69949ec" name="317-0071.key" />
+    </rom>
+</misterromdescription>

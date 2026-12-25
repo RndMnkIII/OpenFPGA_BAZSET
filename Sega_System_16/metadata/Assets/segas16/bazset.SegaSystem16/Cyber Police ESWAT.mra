@@ -1,0 +1,35 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Cyber Police ESWAT</name>
+  <setname>eswat</setname>
+  <rom index="0" zip="eswat.zip"><part>02 00 00 00 ff ff ff ff ff fd ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 00 00 07 05 06 00 02 01 04 03 00 00 00 00 00 00 00 00 0f 0d 0e 00 0a 09 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 43 05 08 00 00 1c 7f 00 00 00 00 00 ff fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="c5ab2db9" name="epr-12659.a2" />
+        <part repeat="0x40000">00</part>
+        <part crc="af40bd71" name="epr-12658.a1" />
+        <part repeat="0x60000">00</part>
+        <part crc="7efecf23" name="epr-12617.a13" />
+        <part repeat="0x2000">00</part>
+        <part crc="ba7b717b" name="317-0130.key" />
+        <part repeat="0xD4000">00</part>
+        <part crc="375a5ec4" name="mpr-12624.b11" />
+        <part crc="3b8c757e" name="mpr-12625.b12" />
+        <part crc="3efca25c" name="mpr-12626.b13" />
+        <part repeat="0x40000">00</part>
+        <part crc="18ff0799" name="mpr-12621.b4" offset="0x0" length="0x20000" />
+        <part crc="a3dfe436" name="mpr-12622.b5" offset="0x0" length="0x20000" />
+        <part crc="6773fef6" name="mpr-12623.b6" offset="0x0" length="0x20000" />
+        <part repeat="0x20000">00</part>
+        <part crc="18ff0799" name="mpr-12621.b4" offset="0x20000" length="0x20000" />
+        <part crc="a3dfe436" name="mpr-12622.b5" offset="0x20000" length="0x20000" />
+        <part crc="6773fef6" name="mpr-12623.b6" offset="0x20000" length="0x20000" />
+        <part repeat="0x20000">00</part>
+        <part crc="0d1530bf" name="mpr-12618.b1" offset="0x0" length="0x20000" />
+        <part crc="32069246" name="mpr-12619.b2" offset="0x0" length="0x20000" />
+        <part crc="f6b096e0" name="mpr-12620.b3" offset="0x0" length="0x20000" />
+        <part repeat="0x20000">00</part>
+        <part crc="0d1530bf" name="mpr-12618.b1" offset="0x20000" length="0x20000" />
+        <part crc="32069246" name="mpr-12619.b2" offset="0x20000" length="0x20000" />
+        <part crc="f6b096e0" name="mpr-12620.b3" offset="0x20000" length="0x20000" />
+        <part repeat="0x20000">00</part>
+        <part crc="254347c2" name="mpr-12616.a11" />
+    </rom>
+</misterromdescription>

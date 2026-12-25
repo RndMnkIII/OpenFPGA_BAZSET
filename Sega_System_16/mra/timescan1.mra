@@ -1,0 +1,36 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Time Scanner (Set 1, System 16A, FD1089B 317-0024)</name>
+  <setname>timescan1</setname>
+  <rom index="0" zip="timescan1.zip|timescan.zip"><part>01 10 00 00 ff ff ff ff ff ff ff ff 80 80 00 80 01 02 80 80 11 12 16 16 13 14 00 00 07 05 06 00 00 01 04 03 00 00 00 00 00 00 00 00 0f 0d 0e 00 00 09 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 05 00 00 00 04 0f 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="76848b0b" name="epr-10540a.43" />
+        <part crc="cc6d945e" name="epr-10541.42" />
+        <part crc="10217dfa" name="epr-10542.41" />
+        <part repeat="0x8000">00</part>
+        <part crc="4ddc434a" name="epr-10537a.26" />
+        <part crc="68379473" name="epr-10538.25" />
+        <part crc="10943b2e" name="epr-10539.24" />
+        <part repeat="0x8000">00</part>
+        <part crc="07dccc37" name="epr-10543.95" />
+        <part repeat="0x8000">00</part>
+        <part crc="84fb9a3a" name="epr-10544.94" />
+        <part repeat="0x8000">00</part>
+        <part crc="c8694bc0" name="epr-10545.93" />
+        <part repeat="0x18000">00</part>
+        <part crc="6fcbb9f7" name="epr-10552.11" />
+        <part crc="8a220a9f" name="epr-10553.18" />
+        <part crc="dc64f809" name="epr-10554.24" />
+        <part crc="2143c471" name="epr-10555.30" />
+        <part repeat="0x20000">00</part>
+        <part crc="aa150735" name="epr-10548.10" />
+        <part crc="2f59f067" name="epr-10549.17" />
+        <part crc="f05069ff" name="epr-10550.23" />
+        <part crc="435d811f" name="epr-10551.29" />
+        <part repeat="0x20000">00</part>
+        <part crc="d24ffc4b" name="epr-10547.1" />
+        <part repeat="0x18000">00</part>
+        <part crc="1ebee5cc" name="epr-10546.12" />
+        <part crc="6a9534fc" name="7751.bin" />
+        <part repeat="0x1C00">00</part>
+        <part crc="dcd41d24" name="317-0024.key" />
+    </rom>
+</misterromdescription>

@@ -1,0 +1,37 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>SDI - Strategic Defense Initiative (Bootleg, Set 4)</name>
+  <setname>sdibl5</setname>
+  <rom index="0" zip="sdibl5.zip|sdi.zip"><part>02 00 00 00 ff ff ff ff ff fd ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 05 0d 00 00 00 00 00 00 00 00 02 01 04 03 0a 09 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 04 02 05 06 1f 00 00 00 00 00 ff fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="3e3d4cc1" name="de1c" />
+        <part crc="770bbec5" name="de2c" />
+        <part crc="8ee2c287" name="de3" />
+        <part repeat="0x8000">00</part>
+        <part crc="d7d444d5" name="pe1c" />
+        <part crc="5cd1bfc8" name="pe2c" />
+        <part crc="19120b62" name="pe3a" />
+        <part repeat="0x48000">00</part>
+        <part crc="a71ad68c" name="do1c" />
+        <part crc="0f1f339f" name="do2c" />
+        <part crc="193e4231" name="do3" />
+        <part repeat="0x8000">00</part>
+        <part crc="1bc879dd" name="po1c" />
+        <part crc="b404d1be" name="po2c" />
+        <part crc="4dce4361" name="po3a" />
+        <part repeat="0x68000">00</part>
+        <part crc="793f9f7f" name="a7.rom" />
+        <part repeat="0xD8000">00</part>
+        <part crc="182b6301" name="epr-10772.b9" />
+        <part repeat="0x30000">00</part>
+        <part crc="8f7129a2" name="epr-10773.b10" />
+        <part repeat="0x30000">00</part>
+        <part crc="4409411f" name="epr-10774.b11" />
+        <part repeat="0x70000">00</part>
+        <part crc="99ec5cb5" name="10763.b5" />
+        <part crc="602da5d5" name="10764.b6" />
+        <part crc="0a73a057" name="10765.b7" />
+        <part repeat="0xD0000">00</part>
+        <part crc="70de327b" name="10760.b1" />
+        <part crc="4e80f80d" name="10761.b2" />
+        <part crc="464b5f78" name="10762.b3" />
+    </rom>
+</misterromdescription>

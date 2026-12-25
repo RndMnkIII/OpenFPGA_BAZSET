@@ -1,0 +1,32 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Wonder Boy III - Monster Lair (Set 1, Japan, System 16A) (Bootleg Of FD1094 317-0084 Set)</name>
+  <setname>wb31d</setname>
+  <rom index="0" zip="wb31d.zip|wb3.zip"><part>01 00 00 00 ff ff ff ff ff fd ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 00 00 07 05 06 00 02 01 04 03 00 00 00 00 00 00 00 00 0f 0d 0e 00 0a 09 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 08 1f 00 00 00 00 00 ff fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="0cfe1b00" name="bootleg_epr12084.bin" />
+        <part crc="0962098b" name="epr-12085.bin" />
+        <part crc="9e324162" name="bootleg_epr12082.bin" />
+        <part crc="3d631a8e" name="epr-12083.bin" />
+        <part crc="45b949df" name="epr-12086.bin" />
+        <part crc="6f0396b7" name="epr-12087.bin" />
+        <part crc="ba8c0749" name="epr-12088.bin" />
+        <part repeat="0x10000">00</part>
+        <part crc="615e4927" name="epr-12094.b5" offset="0x0" length="0x8000" />
+        <part crc="e774ec2c" name="epr-12095.b6" offset="0x0" length="0x8000" />
+        <part crc="0cd59d6e" name="epr-12096.b7" offset="0x0" length="0x8000" />
+        <part crc="e645902c" name="epr-12097.b8" offset="0x0" length="0x8000" />
+        <part crc="615e4927" name="epr-12094.b5" offset="0x8000" length="0x8000" />
+        <part crc="e774ec2c" name="epr-12095.b6" offset="0x8000" length="0x8000" />
+        <part crc="0cd59d6e" name="epr-12096.b7" offset="0x8000" length="0x8000" />
+        <part crc="e645902c" name="epr-12097.b8" offset="0x8000" length="0x8000" />
+        <part crc="aeeecfca" name="epr-12090.b1" offset="0x0" length="0x8000" />
+        <part crc="8409a243" name="epr-12091.b2" offset="0x0" length="0x8000" />
+        <part crc="5c2f0d90" name="epr-12092.b3" offset="0x0" length="0x8000" />
+        <part crc="4891e7bb" name="epr-12093.b4" offset="0x0" length="0x8000" />
+        <part crc="aeeecfca" name="epr-12090.b1" offset="0x8000" length="0x8000" />
+        <part crc="8409a243" name="epr-12091.b2" offset="0x8000" length="0x8000" />
+        <part crc="5c2f0d90" name="epr-12092.b3" offset="0x8000" length="0x8000" />
+        <part crc="4891e7bb" name="epr-12093.b4" offset="0x8000" length="0x8000" />
+        <part repeat="0x20000">00</part>
+        <part crc="8321eb0b" name="epr-12089.bin" />
+    </rom>
+</misterromdescription>

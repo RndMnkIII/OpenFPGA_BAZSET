@@ -1,0 +1,38 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Wrestle War (Set 2, World) (FD1094 317-0102)</name>
+  <setname>wrestwar2</setname>
+  <rom index="0" zip="wrestwar2.zip|wrestwar.zip"><part>02 10 00 00 ff ff ff ff ff fd ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 00 00 07 05 06 00 02 01 04 03 00 00 00 00 00 00 00 00 0f 0d 0e 00 0a 09 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 33 03 08 00 00 18 3f 00 00 00 00 00 ff fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="cb5dbb76" name="epr-12370.a7" />
+        <part crc="b77ba665" name="epr-12146.a8" />
+        <part repeat="0x40000">00</part>
+        <part crc="6f47dd2f" name="epr-12369.a5" />
+        <part crc="ddf075cb" name="epr-12144.a6" />
+        <part repeat="0x60000">00</part>
+        <part crc="c3609607" name="epr-12147.a10" />
+        <part repeat="0x2000">00</part>
+        <part crc="28ba1bf0" name="317-0102.key" />
+        <part repeat="0xD4000">00</part>
+        <part crc="6a821ab9" name="mpr-12150.a14" />
+        <part repeat="0x20000">00</part>
+        <part crc="2b1a0751" name="mpr-12151.a15" />
+        <part repeat="0x20000">00</part>
+        <part crc="f6e190fe" name="mpr-12152.a16" />
+        <part repeat="0x60000">00</part>
+        <part crc="8d7794c1" name="mpr-12157.b5" />
+        <part crc="99458d58" name="mpr-12158.b6" />
+        <part crc="abcf9bed" name="mpr-12159.b7" />
+        <part crc="97eac164" name="opr-12160.b8" />
+        <part crc="35a4b1b1" name="opr-12161.b10" />
+        <part crc="fa06fd24" name="opr-12162.b11" />
+        <part repeat="0x50000">00</part>
+        <part crc="ffa7d368" name="mpr-12153.b1" />
+        <part crc="0ed343f2" name="mpr-12154.b2" />
+        <part crc="3087104d" name="mpr-12155.b3" />
+        <part crc="41b6068b" name="opr-12156.b4" />
+        <part crc="260311c5" name="opr-12141.a1" />
+        <part crc="12e38a5c" name="opr-12142.a2" />
+        <part repeat="0x50000">00</part>
+        <part crc="fb9a7f29" name="mpr-12148.a11" />
+        <part crc="d6617b19" name="mpr-12149.a12" />
+    </rom>
+</misterromdescription>

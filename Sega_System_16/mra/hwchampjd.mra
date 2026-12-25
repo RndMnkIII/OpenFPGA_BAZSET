@@ -1,0 +1,39 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Heavyweight Champ (Japan) (Bootleg Of FD1094 317-0046 Set)</name>
+  <setname>hwchampjd</setname>
+  <rom index="0" zip="hwchampjd.zip|hwchamp.zip"><part>02 00 00 00 ff ff ff ff ff f9 ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 20 03 04 00 03 20 7f 00 00 00 00 00 ff f9 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="3672978a" name="bootleg_epr-11152.a7" />
+        <part repeat="0x60000">00</part>
+        <part crc="804b65bc" name="bootleg_epr-11153.a5" />
+        <part repeat="0x80000">00</part>
+        <part crc="65791275" name="epr-11154.a10" />
+        <part repeat="0xD8000">00</part>
+        <part crc="7c94ede3" name="epr-11202.a14" />
+        <part crc="aeaaa9d8" name="epr-11213.b14" />
+        <part crc="327754f7" name="epr-11203.a15" />
+        <part crc="63a82afa" name="epr-11214.b15" />
+        <part crc="dfc4cd33" name="epr-11204.a16" />
+        <part crc="5b8494a8" name="epr-11215.b16" />
+        <part repeat="0x40000">00</part>
+        <part crc="5db934a8" name="epr-11209.b5" offset="0x0" length="0x10000" />
+        <part crc="5db934a8" name="epr-11209.b5" offset="0x10000" length="0x10000" />
+        <part crc="8a6a5cf1" name="epr-11210.b6" offset="0x0" length="0x10000" />
+        <part crc="8a6a5cf1" name="epr-11210.b6" offset="0x10000" length="0x10000" />
+        <part crc="d6c7917b" name="epr-11211.b7" offset="0x0" length="0x10000" />
+        <part crc="d6c7917b" name="epr-11211.b7" offset="0x10000" length="0x10000" />
+        <part crc="57e8f9d2" name="epr-11212.b8" offset="0x0" length="0x10000" />
+        <part crc="57e8f9d2" name="epr-11212.b8" offset="0x10000" length="0x10000" />
+        <part repeat="0x80000">00</part>
+        <part crc="fc098a13" name="epr-11205.b1" offset="0x0" length="0x10000" />
+        <part crc="fc098a13" name="epr-11205.b1" offset="0x10000" length="0x10000" />
+        <part crc="1f27ee74" name="epr-11206.b2" offset="0x0" length="0x10000" />
+        <part crc="1f27ee74" name="epr-11206.b2" offset="0x10000" length="0x10000" />
+        <part crc="c0b2ba82" name="epr-11207.b3" offset="0x0" length="0x10000" />
+        <part crc="c0b2ba82" name="epr-11207.b3" offset="0x10000" length="0x10000" />
+        <part crc="35c9e44b" name="epr-11208.b4" offset="0x0" length="0x10000" />
+        <part crc="35c9e44b" name="epr-11208.b4" offset="0x10000" length="0x10000" />
+        <part repeat="0x80000">00</part>
+        <part crc="5c41a68a" name="epr-11200.a11" />
+        <part crc="9a993120" name="epr-11201.a12" />
+    </rom>
+</misterromdescription>

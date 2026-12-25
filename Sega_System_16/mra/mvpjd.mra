@@ -1,0 +1,38 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>MVP (Set 1, Japan) (Bootleg Of FD1094 317-0142 Set)</name>
+  <setname>mvpjd</setname>
+  <rom index="0" zip="mvpjd.zip|mvp.zip"><part>02 00 00 00 ff ff ff ff ff fd ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 00 00 07 05 06 00 02 01 04 03 00 00 00 00 00 00 00 00 0f 0d 0e 00 0a 09 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 30 05 08 00 00 20 7f 00 00 00 00 00 ff fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="7eb52b77" name="bootleg_epr-12967.a7" />
+        <part crc="91c772ac" name="epr-12968.a8" />
+        <part repeat="0x40000">00</part>
+        <part crc="62c961b0" name="bootleg_epr-12965.a5" />
+        <part crc="39365a79" name="epr-12966.a6" />
+        <part repeat="0x60000">00</part>
+        <part crc="ec621893" name="epr-12969.a10" />
+        <part repeat="0xD8000">00</part>
+        <part crc="245dcd1f" name="epr-12971.a14" />
+        <part crc="f3570fc9" name="epr-12983.b14" />
+        <part crc="ff7c4278" name="epr-12972.a15" />
+        <part crc="d37d1876" name="epr-12984.b15" />
+        <part crc="8dc9b9ea" name="epr-12973.a16" />
+        <part crc="e3f33a8a" name="epr-12985.b16" />
+        <part repeat="0x40000">00</part>
+        <part crc="b9eb9762" name="epr-12977.b5" />
+        <part crc="014b5442" name="epr-12978.b6" />
+        <part crc="20f603f8" name="epr-12979.b7" />
+        <part repeat="0x20000">00</part>
+        <part crc="883b792a" name="epr-12980.b10" />
+        <part crc="48636cb0" name="epr-12981.b11" />
+        <part crc="c4453292" name="epr-12982.b12" />
+        <part repeat="0x20000">00</part>
+        <part crc="e1da5597" name="epr-12974.b1" />
+        <part crc="364d51d1" name="epr-12975.b2" />
+        <part crc="43b549c0" name="epr-12976.b3" />
+        <part repeat="0x20000">00</part>
+        <part crc="9b678da3" name="epr-12962.a1" />
+        <part crc="8870f95a" name="epr-12963.a2" />
+        <part crc="f9148c5d" name="epr-12964.a3" />
+        <part repeat="0x20000">00</part>
+        <part crc="8f7d7657" name="epr-12970.a11" />
+    </rom>
+</misterromdescription>

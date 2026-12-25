@@ -1,0 +1,34 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Shinobi (Star Bootleg, System 16A)</name>
+  <setname>shinobls</setname>
+  <rom index="0" zip="shinobls.zip|shinobi.zip"><part>01 00 00 00 ff ff ff ff ff fc ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 00 00 07 05 06 00 02 01 04 03 00 00 00 00 00 00 00 00 0f 0d 0e 00 0a 09 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 00 00 08 1f 00 00 00 00 00 ff fc ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="38e59646" name="b3" />
+        <part crc="a2a620bd" name="b4" />
+        <part crc="8529d192" name="b1" />
+        <part crc="a3ceda52" name="b2" />
+        <part crc="46627e7d" name="b5" />
+        <part crc="87d0f321" name="b6" />
+        <part crc="efb4af87" name="b7" />
+        <part repeat="0x10000">00</part>
+        <part crc="5eb00fc1" name="b14" offset="0x0" length="0x8000" />
+        <part crc="25307ef8" name="b15" offset="0x0" length="0x8000" />
+        <part crc="04a437f8" name="b16" offset="0x0" length="0x8000" />
+        <part crc="0315cf42" name="b17" offset="0x0" length="0x8000" />
+        <part crc="5eb00fc1" name="b14" offset="0x8000" length="0x8000" />
+        <part crc="25307ef8" name="b15" offset="0x8000" length="0x8000" />
+        <part crc="04a437f8" name="b16" offset="0x8000" length="0x8000" />
+        <part crc="0315cf42" name="b17" offset="0x8000" length="0x8000" />
+        <part crc="611f413a" name="b10" offset="0x0" length="0x8000" />
+        <part crc="3c0797c0" name="b11" offset="0x0" length="0x8000" />
+        <part crc="c29ac34e" name="b12" offset="0x0" length="0x8000" />
+        <part crc="7e98bd36" name="b13" offset="0x0" length="0x8000" />
+        <part crc="611f413a" name="b10" offset="0x8000" length="0x8000" />
+        <part crc="3c0797c0" name="b11" offset="0x8000" length="0x8000" />
+        <part crc="c29ac34e" name="b12" offset="0x8000" length="0x8000" />
+        <part crc="7e98bd36" name="b13" offset="0x8000" length="0x8000" />
+        <part crc="6d7966da" name="b9" />
+        <part repeat="0x18000">00</part>
+        <part crc="dd50b745" name="b8" />
+        <part crc="6a9534fc" name="7751.bin" />
+    </rom>
+</misterromdescription>

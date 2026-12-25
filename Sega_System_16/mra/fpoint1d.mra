@@ -1,0 +1,21 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Flash Point (Set 1, Japan) (Bootleg Of FD1094 317-0127A Set)</name>
+  <setname>fpoint1d</setname>
+  <rom index="0" zip="fpoint1d.zip|fpoint.zip"><part>02 00 00 00 ff ff ff ff ff fd ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 00 00 07 05 06 00 02 01 04 03 00 00 00 00 00 00 00 00 0f 0d 0e 00 0a 09 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 30 00 02 00 00 02 1f 00 00 00 00 00 ff fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="f778e067" name="bootleg_epr-12591b.a7" />
+        <part repeat="0x70000">00</part>
+        <part crc="e6e2f2cc" name="bootleg_epr-12590b.a5" />
+        <part repeat="0x90000">00</part>
+        <part crc="9a8c11bb" name="epr-12592.a10" />
+        <part repeat="0xD8000">00</part>
+        <part crc="cc0582d8" name="opr-12593.a14" />
+        <part repeat="0x30000">00</part>
+        <part crc="8bfc4815" name="opr-12594.a15" />
+        <part repeat="0x30000">00</part>
+        <part crc="5b18d60b" name="opr-12595.a16" />
+        <part repeat="0x70000">00</part>
+        <part crc="6961e676" name="opr-12597.b5" />
+        <part repeat="0xF0000">00</part>
+        <part crc="4a4041f3" name="opr-12596.b1" />
+    </rom>
+</misterromdescription>
