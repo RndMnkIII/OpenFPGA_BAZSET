@@ -778,23 +778,3 @@ Follow me on Patreon for conversations, Quips and sneak peeks at upcoming projec
 </div>
 
 
-## December 13, 2026 - curated ROM compatibility update
-
-No new FPGA compilation. Every listed new ROM and existing builder entry has passed the Windows conversion hash check. Regional variants are intentionally limited to avoid menu clutter. Rally 1 excluded because it already has an independent Library core.
-
-- **Asuka and Asuka 1.0.2**: Asuka & Asuka (Japan).
-- **Bonze Adventure 1.0.1**: Jigoku Meguri (Japan).
-- **Great 1000 Miles Rally 2 1.0.1**: Great 1000 Miles Rally 2 (USA).
-- **Irem M62 1.0.1**: Spartan X (Japan), Spelunker (Japan), Lode Runner III (Japan).
-- **Nintendo 8080 1.0.1**: Bandido.
-- **Sega System E 1.0.1**: Astro Flash (Japan).
-- **Seicross 1.0.2**: Radical Radial (Japan).
-- **Taito F2 1.0.1**: Cameltry (Japan), Dino Rex (Japan), Don Doko Don (Japan), Drift Out (Japan), Euro Champ '92 (Japan), Final Blow (Japan), Hat Trick Hero (USA), Runark (Japan), Gun & Frontier (Japan), Mizubaku Daibouken (Japan), Mega Blast (Japan), Metal Black (Japan), PuLiRuLa (Japan), Majestic Twelve (Japan), The Ninja Kids (Japan), Thunder Fox (Japan).
-
-- Sega System 1 / 2: 1.0.1 (P001), Ninja Princess (Japan) and Seishun Scandal (Japan); 59 game definitions verified.
-
-- Blood Warrior 0.1.1: Oedo Fight (Japan) (oedfight.zip), verified native Windows ROM Builder; unchanged bitstream.
-
-- Irem M62 1.0.2: Kaiketsu Yanchamaru (Japan) (yanchamr.zip), verified native Windows ROM Builder; unchanged bitstream.
-
-- **Asuka Shoot 'em Up Collection 1.0.3**: adds Maze of Flott (Japan) as a bonus game; five verified ROM sets, unchanged P011 bitstream, core identity and approved marquee.
