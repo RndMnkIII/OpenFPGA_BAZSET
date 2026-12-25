@@ -38,6 +38,50 @@ The Outfoxies drops two hired killers into one stage and lets them use anything 
 
 <a name="arcade-gallery"></a>
 
+<!-- BAZSET_MAME_SCREENSHOTS_START -->
+## Game-by-game arcade screenshots
+
+One original-arcade screenshot for **each checked-in MRA set** in this core. Regional, revision and bootleg MRA variants remain separate. Additional custom-builder entries have one representative screenshot for the game. These are historical MAME images, **not BAZSET Pocket captures**. Each image links to the matching MAME machine record.
+
+<table>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/outfxies"><img src="../docs/assets/references/the_outfoxies/mame/outfxies.png" alt="The Outfoxies (World) — original arcade gameplay screenshot" width="220"></a><br><b>The Outfoxies (World)</b><br><a href="https://data.spludlow.co.uk/mame/machine/outfxies">MAME set: outfxies</a></td></tr>
+</table>
+
+*Screenshot source: [Spludlow Data Web — MAME machine database](https://data.spludlow.co.uk/). Image attribution and exact set-name mapping are recorded in [SCREENSHOT_SOURCE_AUDIT.tsv](../docs/SCREENSHOT_SOURCE_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_SCREENSHOTS_END -->
+
+<!-- BAZSET_MAME_METADATA_START -->
+## Verified original arcade game and hardware data
+
+The following fields are taken from the matching MAME machine record. They describe the original arcade set, **not Pocket compatibility, Pocket controls, or BAZSET test results**.
+
+<table>
+<thead><tr><th>MAME set</th><th>MAME title</th><th>Year</th><th>Manufacturer</th><th>Players</th><th>Original display</th><th>CPU</th><th>Audio devices</th><th>Original controls</th></tr></thead><tbody>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/outfxies">outfxies</a></td><td>The Outfoxies (World, OU2)</td><td>1994</td><td>Namco</td><td>4</td><td>288×224, rotate 0°, 59.66 Hz</td><td>Motorola MC68EC020 @ 24.19 MHz; Namco C75 (M37702) @ 16.13 MHz</td><td>Namco C352 @ 24.19 MHz</td><td>joy 8-way, 3 button(s)</td></tr>
+</tbody></table>
+
+*Source: [Spludlow Data Web MAME machine records](https://data.spludlow.co.uk/). The exact set-by-set values and source URLs are recorded in [MAME_METADATA_AUDIT.tsv](../docs/MAME_METADATA_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_METADATA_END -->
+
+<!-- BAZSET_POCKET_INPUT_START -->
+## Analogue Pocket button mappings
+
+This table is transcribed from the input.json inside the shipped [Outfoxies_Pocket.zip](Outfoxies_Pocket.zip). It documents the core's explicit Pocket button mappings; it does not infer D-pad or analog behavior.
+
+| Pocket input | Controller 1 | Controller 2 |
+|---|---|---|
+| A | Button 1 | Button 1 |
+| B | Button 2 | Button 2 |
+| X | Button 3 | Button 3 |
+| Start | Start 1P | Start 2P |
+| Select | Coin | Coin |
+
+*Packaged definition: Cores/bazset.Outfoxies/input.json. Original arcade controls are documented separately in the MAME reference table above.*
+
+<!-- BAZSET_POCKET_INPUT_END -->
+
 ## 📸 Screenshots
 
 <table>

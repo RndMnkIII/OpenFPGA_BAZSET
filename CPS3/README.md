@@ -47,6 +47,59 @@ Capcom's final in-house arcade platform is renowned for expressive hand-drawn fi
 
 [Compatibility dashboard](../docs/COMPATIBILITY.md) · [What’s new](../docs/WHATS_NEW.md) · [Report a core issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
+<!-- BAZSET_MAME_SCREENSHOTS_START -->
+## Game-by-game arcade screenshots
+
+One original-arcade screenshot for **each checked-in MRA set** in this core. Regional, revision and bootleg MRA variants remain separate. Additional custom-builder entries have one representative screenshot for the game. These are historical MAME images, **not BAZSET Pocket captures**. Each image links to the matching MAME machine record.
+
+<table>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/jojoba"><img src="../docs/assets/references/cps3/mame/jojoba.png" alt="JoJo&#x27;s Bizarre Adventure (Europe 991015, NO CD) — original arcade gameplay screenshot" width="220"></a><br><b>JoJo&#x27;s Bizarre Adventure (Europe 991015, NO CD)</b><br><a href="https://data.spludlow.co.uk/mame/machine/jojoba">MAME set: jojoba</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/jojon"><img src="../docs/assets/references/cps3/mame/jojon.png" alt="JoJo&#x27;s Venture (Asia 990128, NO CD) — original arcade gameplay screenshot" width="220"></a><br><b>JoJo&#x27;s Venture (Asia 990128, NO CD)</b><br><a href="https://data.spludlow.co.uk/mame/machine/jojon">MAME set: jojon</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/redearthn"><img src="../docs/assets/references/cps3/mame/redearthn.png" alt="Red Earth (Asia 961121, NO CD) — original arcade gameplay screenshot" width="220"></a><br><b>Red Earth (Asia 961121, NO CD)</b><br><a href="https://data.spludlow.co.uk/mame/machine/redearthn">MAME set: redearthn</a></td></tr>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/sfiii3n"><img src="../docs/assets/references/cps3/mame/sfiii3n.png" alt="Street Fighter III - 3rd Strike (Japan 990608, NO CD) — original arcade gameplay screenshot" width="220"></a><br><b>Street Fighter III - 3rd Strike (Japan 990608, NO CD)</b><br><a href="https://data.spludlow.co.uk/mame/machine/sfiii3n">MAME set: sfiii3n</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/sfiii2n"><img src="../docs/assets/references/cps3/mame/sfiii2n.png" alt="Street Fighter III 2nd Impact: Giant Attack (Asia 970930, NO CD) — original arcade gameplay screenshot" width="220"></a><br><b>Street Fighter III 2nd Impact: Giant Attack (Asia 970930, NO CD)</b><br><a href="https://data.spludlow.co.uk/mame/machine/sfiii2n">MAME set: sfiii2n</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/sfiiin"><img src="../docs/assets/references/cps3/mame/sfiiin.png" alt="Street Fighter III: New Generation (Asia 970204, NO CD, BIOS set 1) — original arcade gameplay screenshot" width="220"></a><br><b>Street Fighter III: New Generation (Asia 970204, NO CD, BIOS set 1)</b><br><a href="https://data.spludlow.co.uk/mame/machine/sfiiin">MAME set: sfiiin</a></td></tr>
+</table>
+
+*Screenshot source: [Spludlow Data Web — MAME machine database](https://data.spludlow.co.uk/). Image attribution and exact set-name mapping are recorded in [SCREENSHOT_SOURCE_AUDIT.tsv](../docs/SCREENSHOT_SOURCE_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_SCREENSHOTS_END -->
+
+<!-- BAZSET_MAME_METADATA_START -->
+## Verified original arcade game and hardware data
+
+The following fields are taken from the matching MAME machine record. They describe the original arcade set, **not Pocket compatibility, Pocket controls, or BAZSET test results**.
+
+<table>
+<thead><tr><th>MAME set</th><th>MAME title</th><th>Year</th><th>Manufacturer</th><th>Players</th><th>Original display</th><th>CPU</th><th>Audio devices</th><th>Original controls</th></tr></thead><tbody>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/jojoba">jojoba</a></td><td>JoJo&#x27;s Bizarre Adventure (Europe 991015, NO CD)</td><td>1999</td><td>Capcom</td><td>2</td><td>384×224, rotate 0°, 59.60 Hz</td><td>Hitachi SH-2 (SH7604) @ 25.00 MHz</td><td>CD/DA @ 44.1 kHz; CPS3 Custom Sound @ 14.32 MHz</td><td>joy 8-way, 6 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/jojon">jojon</a></td><td>JoJo&#x27;s Venture (Asia 990128, NO CD)</td><td>1998</td><td>Capcom</td><td>2</td><td>384×224, rotate 0°, 59.60 Hz</td><td>Hitachi SH-2 (SH7604) @ 25.00 MHz</td><td>CD/DA @ 44.1 kHz; CPS3 Custom Sound @ 14.32 MHz</td><td>joy 8-way, 6 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/redearthn">redearthn</a></td><td>Red Earth (Asia 961121, NO CD)</td><td>1996</td><td>Capcom</td><td>2</td><td>384×224, rotate 0°, 59.60 Hz</td><td>Hitachi SH-2 (SH7604) @ 25.00 MHz</td><td>CD/DA @ 44.1 kHz; CPS3 Custom Sound @ 14.32 MHz</td><td>joy 8-way, 6 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/sfiii2n">sfiii2n</a></td><td>Street Fighter III 2nd Impact: Giant Attack (Asia 970930, NO CD)</td><td>1997</td><td>Capcom</td><td>2</td><td>384×224, rotate 0°, 59.60 Hz</td><td>Hitachi SH-2 (SH7604) @ 25.00 MHz</td><td>CD/DA @ 44.1 kHz; CPS3 Custom Sound @ 14.32 MHz</td><td>joy 8-way, 6 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/sfiii3n">sfiii3n</a></td><td>Street Fighter III 3rd Strike: Fight for the Future (Japan 990608, NO CD)</td><td>1999</td><td>Capcom</td><td>2</td><td>384×224, rotate 0°, 59.60 Hz</td><td>Hitachi SH-2 (SH7604) @ 25.00 MHz</td><td>CD/DA @ 44.1 kHz; CPS3 Custom Sound @ 14.32 MHz</td><td>joy 8-way, 6 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/sfiiin">sfiiin</a></td><td>Street Fighter III: New Generation (Asia 970204, NO CD, BIOS set 1)</td><td>1997</td><td>Capcom</td><td>2</td><td>384×224, rotate 0°, 59.60 Hz</td><td>Hitachi SH-2 (SH7604) @ 25.00 MHz</td><td>CD/DA @ 44.1 kHz; CPS3 Custom Sound @ 14.32 MHz</td><td>joy 8-way, 6 button(s)</td></tr>
+</tbody></table>
+
+*Source: [Spludlow Data Web MAME machine records](https://data.spludlow.co.uk/). The exact set-by-set values and source URLs are recorded in [MAME_METADATA_AUDIT.tsv](../docs/MAME_METADATA_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_METADATA_END -->
+
+<!-- BAZSET_POCKET_INPUT_START -->
+## Analogue Pocket button mappings
+
+This table is transcribed from the input.json inside the shipped [CPS3_Pocket.zip](CPS3_Pocket.zip). It documents the core's explicit Pocket button mappings; it does not infer D-pad or analog behavior.
+
+| Pocket input | Controller 1 | Controller 2 |
+|---|---|---|
+| Y | Light Punch | Light Punch |
+| X | Medium Punch | Medium Punch |
+| R | Heavy Punch | Heavy Punch |
+| B | Light Kick | Light Kick |
+| A | Medium Kick | Medium Kick |
+| L | Heavy Kick | Heavy Kick |
+| Start | Start | Start |
+| Select | Coin | Coin |
+
+*Packaged definition: Cores/bazset.CPS3/input.json. Original arcade controls are documented separately in the MAME reference table above.*
+
+<!-- BAZSET_POCKET_INPUT_END -->
+
 ## 🎬 BAZSET gameplay & release post
 
 [![Watch the BAZSET Patreon post](https://img.shields.io/badge/BAZSET-Patreon_gameplay_post-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/bazset/posts/cps-3-system-177444858)

@@ -47,6 +47,60 @@ In Markham, alternate between ground and air targets for a full wave. Switch to 
 
 Seven early Sun Electronics arcade titles, selectable in one Pocket Arcade Multi core. BAZSET adapted Meathax's authorized MiSTer Ikki core and independently implemented the additional board functions for Markham, Strength & Skill and BanBam. P004 was tested on real Pocket hardware by BAZSET and reported working.
 
+<!-- BAZSET_MAME_SCREENSHOTS_START -->
+## Game-by-game arcade screenshots
+
+One original-arcade screenshot for **each checked-in MRA set** in this core. Regional, revision and bootleg MRA variants remain separate. Additional custom-builder entries have one representative screenshot for the game. These are historical MAME images, **not BAZSET Pocket captures**. Each image links to the matching MAME machine record.
+
+<table>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/banbam"><img src="../docs/assets/references/sunsoft_arcade_collection/mame/banbam.png" alt="BanBam — original arcade gameplay screenshot" width="220"></a><br><b>BanBam</b><br><a href="https://data.spludlow.co.uk/mame/machine/banbam">MAME set: banbam</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/farmer"><img src="../docs/assets/references/sunsoft_arcade_collection/mame/farmer.png" alt="Farmers Rebellion — original arcade gameplay screenshot" width="220"></a><br><b>Farmers Rebellion</b><br><a href="https://data.spludlow.co.uk/mame/machine/farmer">MAME set: farmer</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/ikki"><img src="../docs/assets/references/sunsoft_arcade_collection/mame/ikki.png" alt="Ikki — original arcade gameplay screenshot" width="220"></a><br><b>Ikki</b><br><a href="https://data.spludlow.co.uk/mame/machine/ikki">MAME set: ikki</a></td></tr>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/markham"><img src="../docs/assets/references/sunsoft_arcade_collection/mame/markham.png" alt="Markham — original arcade gameplay screenshot" width="220"></a><br><b>Markham</b><br><a href="https://data.spludlow.co.uk/mame/machine/markham">MAME set: markham</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/pettanp"><img src="../docs/assets/references/sunsoft_arcade_collection/mame/pettanp.png" alt="Pettan Pyuu — original arcade gameplay screenshot" width="220"></a><br><b>Pettan Pyuu</b><br><a href="https://data.spludlow.co.uk/mame/machine/pettanp">MAME set: pettanp</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/strnskil"><img src="../docs/assets/references/sunsoft_arcade_collection/mame/strnskil.png" alt="Strength &amp; Skill — original arcade gameplay screenshot" width="220"></a><br><b>Strength &amp; Skill</b><br><a href="https://data.spludlow.co.uk/mame/machine/strnskil">MAME set: strnskil</a></td></tr>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/guiness"><img src="../docs/assets/references/sunsoft_arcade_collection/mame/guiness.png" alt="The Guiness — original arcade gameplay screenshot" width="220"></a><br><b>The Guiness</b><br><a href="https://data.spludlow.co.uk/mame/machine/guiness">MAME set: guiness</a></td></tr>
+</table>
+
+*Screenshot source: [Spludlow Data Web — MAME machine database](https://data.spludlow.co.uk/). Image attribution and exact set-name mapping are recorded in [SCREENSHOT_SOURCE_AUDIT.tsv](../docs/SCREENSHOT_SOURCE_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_SCREENSHOTS_END -->
+
+<!-- BAZSET_MAME_METADATA_START -->
+## Verified original arcade game and hardware data
+
+The following fields are taken from the matching MAME machine record. They describe the original arcade set, **not Pocket compatibility, Pocket controls, or BAZSET test results**.
+
+<table>
+<thead><tr><th>MAME set</th><th>MAME title</th><th>Year</th><th>Manufacturer</th><th>Players</th><th>Original display</th><th>CPU</th><th>Audio devices</th><th>Original controls</th></tr></thead><tbody>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/banbam">banbam</a></td><td>BanBam</td><td>1984</td><td>Sun Electronics</td><td>2</td><td>240×224, rotate 0°, 59.64 Hz</td><td>Zilog Z80 @ 4.00 MHz; Fujitsu MB8841 @ 4.00 MHz</td><td>SN76496 @ 2.00 MHz; SN76496 @ 4.00 MHz</td><td>joy 4-way, 1 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/farmer">farmer</a></td><td>Farmers Rebellion</td><td>1985</td><td>Sun Electronics</td><td>2</td><td>240×224, rotate 0°, 59.64 Hz</td><td>Zilog Z80 @ 4.00 MHz</td><td>SN76489A @ 2.00 MHz; SN76489A @ 4.00 MHz</td><td>joy 8-way, 1 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/ikki">ikki</a></td><td>Ikki (Japan)</td><td>1985</td><td>Sun Electronics</td><td>2</td><td>240×224, rotate 0°, 59.64 Hz</td><td>Zilog Z80 @ 4.00 MHz</td><td>SN76489A @ 2.00 MHz; SN76489A @ 4.00 MHz</td><td>joy 8-way, 1 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/markham">markham</a></td><td>Markham</td><td>1983</td><td>Sun Electronics</td><td>2</td><td>240×224, rotate 0°, 59.64 Hz</td><td>Zilog Z80 @ 4.00 MHz</td><td>SN76496 @ 4.00 MHz</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/pettanp">pettanp</a></td><td>Pettan Pyuu (Japan)</td><td>1984</td><td>Sun Electronics</td><td>2</td><td>240×224, rotate 0°, 59.64 Hz</td><td>Zilog Z80 @ 4.00 MHz; Fujitsu MB8841 @ 4.00 MHz</td><td>SN76496 @ 2.00 MHz; SN76496 @ 4.00 MHz</td><td>joy 4-way, 1 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/strnskil">strnskil</a></td><td>Strength &amp; Skill</td><td>1984</td><td>Sun Electronics</td><td>2</td><td>240×224, rotate 0°, 59.64 Hz</td><td>Zilog Z80 @ 4.00 MHz</td><td>SN76496 @ 2.00 MHz; SN76496 @ 4.00 MHz</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/guiness">guiness</a></td><td>The Guiness (Japan)</td><td>1984</td><td>Sun Electronics</td><td>2</td><td>240×224, rotate 0°, 59.64 Hz</td><td>Zilog Z80 @ 4.00 MHz</td><td>SN76496 @ 2.00 MHz; SN76496 @ 4.00 MHz</td><td>joy 8-way, 2 button(s)</td></tr>
+</tbody></table>
+
+*Source: [Spludlow Data Web MAME machine records](https://data.spludlow.co.uk/). The exact set-by-set values and source URLs are recorded in [MAME_METADATA_AUDIT.tsv](../docs/MAME_METADATA_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_METADATA_END -->
+
+<!-- BAZSET_POCKET_INPUT_START -->
+## Analogue Pocket button mappings
+
+This table is transcribed from the input.json inside the shipped [SunsoftArcadeCollection_Pocket.zip](SunsoftArcadeCollection_Pocket.zip). It documents the core's explicit Pocket button mappings; it does not infer D-pad or analog behavior.
+
+| Pocket input | Controller 1 | Controller 2 |
+|---|---|---|
+| A | Action 1 | Action 1 |
+| B | Action 2 | Action 2 |
+| X | Service | — |
+| L | Start 2P | — |
+| R | Pause | — |
+| Start | Start 1P | Start 2P |
+| Select | Coin | Coin |
+
+*Packaged definition: Cores/bazset.IkkiSunsoft/input.json. Original arcade controls are documented separately in the MAME reference table above.*
+
+<!-- BAZSET_POCKET_INPUT_END -->
+
 ## Supported games
 
 | Game | MAME input | Year | Original display |

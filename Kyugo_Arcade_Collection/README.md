@@ -19,6 +19,10 @@
 
 Six original arcade titles in one owner-tested Pocket Arcade Multi core, featuring Airwolf, Flashgal, Gyrodine, Legend, Repulse and S.R.D. Mission.
 
+## Welcome to Kyugo Arcade Collection!
+
+This BAZSET core collects six Kyugo-related arcade sets. Each set has its own screenshot and original hardware record below, with the shipped Pocket mappings documented separately.
+
 ## Arcade gameplay reference
 
 <img src="../docs/assets/references/kyugo_arcade_collection/airwolf-mame-reference.webp" width="260" alt="airwolf original arcade gameplay reference"> <img src="../docs/assets/references/kyugo_arcade_collection/gyrodine-mame-reference.webp" width="260" alt="gyrodine original arcade gameplay reference">
@@ -26,6 +30,57 @@ Six original arcade titles in one owner-tested Pocket Arcade Multi core, featuri
 *Original arcade/MAME reference images, not Pocket captures.* [Artwork sources](../docs/assets/references/README.md)
 
 ![Pocket grayscale marquee](artwork/kyugo.png)
+
+<!-- BAZSET_MAME_SCREENSHOTS_START -->
+## Game-by-game arcade screenshots
+
+One original-arcade screenshot for **each checked-in MRA set** in this core. Regional, revision and bootleg MRA variants remain separate. Additional custom-builder entries have one representative screenshot for the game. These are historical MAME images, **not BAZSET Pocket captures**. Each image links to the matching MAME machine record.
+
+<table>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/airwolf"><img src="../docs/assets/references/kyugo_arcade_collection/mame/airwolf.png" alt="Airwolf — original arcade gameplay screenshot" width="220"></a><br><b>Airwolf</b><br><a href="https://data.spludlow.co.uk/mame/machine/airwolf">MAME set: airwolf</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/flashgal"><img src="../docs/assets/references/kyugo_arcade_collection/mame/flashgal.png" alt="Flashgal — original arcade gameplay screenshot" width="220"></a><br><b>Flashgal</b><br><a href="https://data.spludlow.co.uk/mame/machine/flashgal">MAME set: flashgal</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/gyrodine"><img src="../docs/assets/references/kyugo_arcade_collection/mame/gyrodine.png" alt="Gyrodine — original arcade gameplay screenshot" width="220"></a><br><b>Gyrodine</b><br><a href="https://data.spludlow.co.uk/mame/machine/gyrodine">MAME set: gyrodine</a></td></tr>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/legend"><img src="../docs/assets/references/kyugo_arcade_collection/mame/legend.png" alt="Legend — original arcade gameplay screenshot" width="220"></a><br><b>Legend</b><br><a href="https://data.spludlow.co.uk/mame/machine/legend">MAME set: legend</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/repulse"><img src="../docs/assets/references/kyugo_arcade_collection/mame/repulse.png" alt="Repulse — original arcade gameplay screenshot" width="220"></a><br><b>Repulse</b><br><a href="https://data.spludlow.co.uk/mame/machine/repulse">MAME set: repulse</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/srdmissn"><img src="../docs/assets/references/kyugo_arcade_collection/mame/srdmissn.png" alt="S.R.D. Mission — original arcade gameplay screenshot" width="220"></a><br><b>S.R.D. Mission</b><br><a href="https://data.spludlow.co.uk/mame/machine/srdmissn">MAME set: srdmissn</a></td></tr>
+</table>
+
+*Screenshot source: [Spludlow Data Web — MAME machine database](https://data.spludlow.co.uk/). Image attribution and exact set-name mapping are recorded in [SCREENSHOT_SOURCE_AUDIT.tsv](../docs/SCREENSHOT_SOURCE_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_SCREENSHOTS_END -->
+
+<!-- BAZSET_MAME_METADATA_START -->
+## Verified original arcade game and hardware data
+
+The following fields are taken from the matching MAME machine record. They describe the original arcade set, **not Pocket compatibility, Pocket controls, or BAZSET test results**.
+
+<table>
+<thead><tr><th>MAME set</th><th>MAME title</th><th>Year</th><th>Manufacturer</th><th>Players</th><th>Original display</th><th>CPU</th><th>Audio devices</th><th>Original controls</th></tr></thead><tbody>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/airwolf">airwolf</a></td><td>Airwolf</td><td>1987</td><td>Kyugo</td><td>2</td><td>288×224, rotate 0°, 59.67 Hz</td><td>Zilog Z80 @ 3.07 MHz</td><td>AY-3-8910A PSG @ 1.54 MHz</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/flashgal">flashgal</a></td><td>Flashgal (set 1)</td><td>1985</td><td>Kyugo / Sega</td><td>2</td><td>288×224, rotate 0°, 59.67 Hz</td><td>Zilog Z80 @ 3.07 MHz</td><td>AY-3-8910A PSG @ 1.54 MHz</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/gyrodine">gyrodine</a></td><td>Gyrodine</td><td>1984</td><td>Crux</td><td>2</td><td>288×224, rotate 90°, 59.67 Hz</td><td>Zilog Z80 @ 3.07 MHz</td><td>AY-3-8910A PSG @ 1.54 MHz</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/legend">legend</a></td><td>Legend</td><td>1986</td><td>Kyugo / Sega</td><td>2</td><td>288×224, rotate 0°, 59.67 Hz</td><td>Zilog Z80 @ 3.07 MHz</td><td>AY-3-8910A PSG @ 1.54 MHz</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/repulse">repulse</a></td><td>Repulse</td><td>1985</td><td>Crux / Sega</td><td>2</td><td>288×224, rotate 90°, 59.67 Hz</td><td>Zilog Z80 @ 3.07 MHz</td><td>AY-3-8910A PSG @ 1.54 MHz</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/srdmissn">srdmissn</a></td><td>S.R.D. Mission</td><td>1986</td><td>Kyugo / Taito</td><td>2</td><td>288×224, rotate 90°, 59.67 Hz</td><td>Zilog Z80 @ 3.07 MHz</td><td>AY-3-8910A PSG @ 1.54 MHz</td><td>joy 8-way, 2 button(s)</td></tr>
+</tbody></table>
+
+*Source: [Spludlow Data Web MAME machine records](https://data.spludlow.co.uk/). The exact set-by-set values and source URLs are recorded in [MAME_METADATA_AUDIT.tsv](../docs/MAME_METADATA_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_METADATA_END -->
+
+<!-- BAZSET_POCKET_INPUT_START -->
+## Analogue Pocket button mappings
+
+This table is transcribed from the input.json inside the shipped [Kyugo_Arcade_Collection_Pocket.zip](Kyugo_Arcade_Collection_Pocket.zip). It documents the core's explicit Pocket button mappings; it does not infer D-pad or analog behavior.
+
+| Pocket input | Controller 1 | Controller 2 |
+|---|---|---|
+| A | Fire / Attack | Fire / Attack |
+| B | Shield / Jump | Shield / Jump |
+| L | Start 2P | — |
+| R | Pause | Pause |
+| Start | Start 1P | Start 2P |
+| Select | Coin | Coin |
+
+*Packaged definition: Cores/bazset.Kyugo/input.json. Original arcade controls are documented separately in the MAME reference table above.*
+
+<!-- BAZSET_POCKET_INPUT_END -->
 
 ## Did you know?
 

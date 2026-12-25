@@ -46,6 +46,76 @@ Eleven arcade classics in a single Arcade Multi core: run and dig through the Lo
 
 [Compatibility](../docs/COMPATIBILITY.md) &middot; [What's new](../docs/WHATS_NEW.md) &middot; [Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
+<!-- BAZSET_MAME_SCREENSHOTS_START -->
+## Game-by-game arcade screenshots
+
+<details><summary>View all 15 game/set screenshots</summary>
+
+One original-arcade screenshot for **each checked-in MRA set** in this core. Regional, revision and bootleg MRA variants remain separate. Additional custom-builder entries have one representative screenshot for the game. These are historical MAME images, **not BAZSET Pocket captures**. Each image links to the matching MAME machine record.
+
+<table>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/horizon"><img src="../docs/assets/references/irem_m62/mame/horizon.png" alt="Horizon (Irem) — original arcade gameplay screenshot" width="220"></a><br><b>Horizon (Irem)</b><br><a href="https://data.spludlow.co.uk/mame/machine/horizon">MAME set: horizon</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/yanchamr"><img src="../docs/assets/references/irem_m62/mame/yanchamr.png" alt="Kaiketsu Yanchamaru (Japan) — original arcade gameplay screenshot" width="220"></a><br><b>Kaiketsu Yanchamaru (Japan)</b><br><a href="https://data.spludlow.co.uk/mame/machine/yanchamr">MAME set: yanchamr</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/kidniki"><img src="../docs/assets/references/irem_m62/mame/kidniki.png" alt="Kid Niki- Radical Ninja — original arcade gameplay screenshot" width="220"></a><br><b>Kid Niki- Radical Ninja</b><br><a href="https://data.spludlow.co.uk/mame/machine/kidniki">MAME set: kidniki</a></td></tr>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/kungfum"><img src="../docs/assets/references/irem_m62/mame/kungfum.png" alt="Kung-Fu Master — original arcade gameplay screenshot" width="220"></a><br><b>Kung-Fu Master</b><br><a href="https://data.spludlow.co.uk/mame/machine/kungfum">MAME set: kungfum</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/ldrun"><img src="../docs/assets/references/irem_m62/mame/ldrun.png" alt="Lode Runner — original arcade gameplay screenshot" width="220"></a><br><b>Lode Runner</b><br><a href="https://data.spludlow.co.uk/mame/machine/ldrun">MAME set: ldrun</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/ldrun2"><img src="../docs/assets/references/irem_m62/mame/ldrun2.png" alt="Lode Runner II- The Bungeling Strikes Back — original arcade gameplay screenshot" width="220"></a><br><b>Lode Runner II- The Bungeling Strikes Back</b><br><a href="https://data.spludlow.co.uk/mame/machine/ldrun2">MAME set: ldrun2</a></td></tr>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/ldrun3jc"><img src="../docs/assets/references/irem_m62/mame/ldrun3jc.png" alt="Lode Runner III (Japan) — original arcade gameplay screenshot" width="220"></a><br><b>Lode Runner III (Japan)</b><br><a href="https://data.spludlow.co.uk/mame/machine/ldrun3jc">MAME set: ldrun3jc</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/ldrun3"><img src="../docs/assets/references/irem_m62/mame/ldrun3.png" alt="Lode Runner III- The Golden Labyrinth — original arcade gameplay screenshot" width="220"></a><br><b>Lode Runner III- The Golden Labyrinth</b><br><a href="https://data.spludlow.co.uk/mame/machine/ldrun3">MAME set: ldrun3</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/ldrun4"><img src="../docs/assets/references/irem_m62/mame/ldrun4.png" alt="Lode Runner IV- Teikoku Karano Dasshutsu — original arcade gameplay screenshot" width="220"></a><br><b>Lode Runner IV- Teikoku Karano Dasshutsu</b><br><a href="https://data.spludlow.co.uk/mame/machine/ldrun4">MAME set: ldrun4</a></td></tr>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/spartanx"><img src="../docs/assets/references/irem_m62/mame/spartanx.png" alt="Spartan X (Japan) — original arcade gameplay screenshot" width="220"></a><br><b>Spartan X (Japan)</b><br><a href="https://data.spludlow.co.uk/mame/machine/spartanx">MAME set: spartanx</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/spelunkr"><img src="../docs/assets/references/irem_m62/mame/spelunkr.png" alt="Spelunker — original arcade gameplay screenshot" width="220"></a><br><b>Spelunker</b><br><a href="https://data.spludlow.co.uk/mame/machine/spelunkr">MAME set: spelunkr</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/spelunkrj"><img src="../docs/assets/references/irem_m62/mame/spelunkrj.png" alt="Spelunker (Japan) — original arcade gameplay screenshot" width="220"></a><br><b>Spelunker (Japan)</b><br><a href="https://data.spludlow.co.uk/mame/machine/spelunkrj">MAME set: spelunkrj</a></td></tr>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/spelunk2"><img src="../docs/assets/references/irem_m62/mame/spelunk2.png" alt="Spelunker II - 23 no Kagi — original arcade gameplay screenshot" width="220"></a><br><b>Spelunker II - 23 no Kagi</b><br><a href="https://data.spludlow.co.uk/mame/machine/spelunk2">MAME set: spelunk2</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/battroad"><img src="../docs/assets/references/irem_m62/mame/battroad.png" alt="The Battle-Road — original arcade gameplay screenshot" width="220"></a><br><b>The Battle-Road</b><br><a href="https://data.spludlow.co.uk/mame/machine/battroad">MAME set: battroad</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/youjyudn"><img src="../docs/assets/references/irem_m62/mame/youjyudn.png" alt="Youjyuden — original arcade gameplay screenshot" width="220"></a><br><b>Youjyuden</b><br><a href="https://data.spludlow.co.uk/mame/machine/youjyudn">MAME set: youjyudn</a></td></tr>
+</table>
+
+</details>
+
+*Screenshot source: [Spludlow Data Web — MAME machine database](https://data.spludlow.co.uk/). Image attribution and exact set-name mapping are recorded in [SCREENSHOT_SOURCE_AUDIT.tsv](../docs/SCREENSHOT_SOURCE_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_SCREENSHOTS_END -->
+
+<!-- BAZSET_MAME_METADATA_START -->
+## Verified original arcade game and hardware data
+
+<details><summary>View MAME data for all 15 supported sets</summary>
+
+The following fields are taken from the matching MAME machine record. They describe the original arcade set, **not Pocket compatibility, Pocket controls, or BAZSET test results**.
+
+<table>
+<thead><tr><th>MAME set</th><th>MAME title</th><th>Year</th><th>Manufacturer</th><th>Players</th><th>Original display</th><th>CPU</th><th>Audio devices</th><th>Original controls</th></tr></thead><tbody>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/horizon">horizon</a></td><td>Horizon (Irem)</td><td>1985</td><td>Irem</td><td>2</td><td>256×256, rotate 0°, 56.34 Hz</td><td>Zilog Z80 @ 4.00 MHz; Motorola MC6803 @ 3.58 MHz</td><td>AY-3-8910A PSG @ 894.9 kHz; OKI MSM5205 ADPCM @ 384.0 kHz; Netlist Sound Device</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/yanchamr">yanchamr</a></td><td>Kaiketsu Yanchamaru (Japan)</td><td>1986</td><td>Irem</td><td>2</td><td>384×256, rotate 0°, 55.02 Hz</td><td>Zilog Z80 @ 4.00 MHz; Motorola MC6803 @ 3.58 MHz</td><td>AY-3-8910A PSG @ 894.9 kHz; OKI MSM5205 ADPCM @ 384.0 kHz; Netlist Sound Device</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/kidniki">kidniki</a></td><td>Kid Niki - Radical Ninja (World)</td><td>1986</td><td>Irem</td><td>2</td><td>384×256, rotate 0°, 55.02 Hz</td><td>Zilog Z80 @ 4.00 MHz; Motorola MC6803 @ 3.58 MHz</td><td>AY-3-8910A PSG @ 894.9 kHz; OKI MSM5205 ADPCM @ 384.0 kHz; Netlist Sound Device</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/kungfum">kungfum</a></td><td>Kung-Fu Master (World)</td><td>1984</td><td>Irem</td><td>2</td><td>256×256, rotate 0°, 56.34 Hz</td><td>Zilog Z80 @ 3.07 MHz; Motorola MC6803 @ 3.58 MHz</td><td>AY-3-8910A PSG @ 894.9 kHz; OKI MSM5205 ADPCM @ 384.0 kHz; Netlist Sound Device</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/ldrun">ldrun</a></td><td>Lode Runner (set 1)</td><td>1984</td><td>Irem (licensed from Broderbund)</td><td>2</td><td>384×256, rotate 0°, 55.02 Hz</td><td>Zilog Z80 @ 4.00 MHz; Motorola MC6803 @ 3.58 MHz</td><td>AY-3-8910A PSG @ 894.9 kHz; OKI MSM5205 ADPCM @ 384.0 kHz; Netlist Sound Device</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/ldrun2">ldrun2</a></td><td>Lode Runner II - The Bungeling Strikes Back</td><td>1984</td><td>Irem (licensed from Broderbund)</td><td>2</td><td>384×256, rotate 0°, 55.02 Hz</td><td>Zilog Z80 @ 4.00 MHz; Motorola MC6803 @ 3.58 MHz</td><td>AY-3-8910A PSG @ 894.9 kHz; OKI MSM5205 ADPCM @ 384.0 kHz; Netlist Sound Device</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/ldrun3jc">ldrun3jc</a></td><td>Lode Runner III - Majin no Fukkatsu (Japan, rev. C)</td><td>1985</td><td>Irem (licensed from Broderbund)</td><td>2</td><td>384×256, rotate 0°, 55.02 Hz</td><td>Zilog Z80 @ 4.00 MHz; Motorola MC6803 @ 3.58 MHz</td><td>AY-3-8910A PSG @ 894.9 kHz; OKI MSM5205 ADPCM @ 384.0 kHz; Netlist Sound Device</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/ldrun3">ldrun3</a></td><td>Lode Runner III - The Golden Labyrinth</td><td>1985</td><td>Irem (licensed from Broderbund)</td><td>2</td><td>384×256, rotate 0°, 55.02 Hz</td><td>Zilog Z80 @ 4.00 MHz; Motorola MC6803 @ 3.58 MHz</td><td>AY-3-8910A PSG @ 894.9 kHz; OKI MSM5205 ADPCM @ 384.0 kHz; Netlist Sound Device</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/ldrun4">ldrun4</a></td><td>Lode Runner IV - Teikoku Karano Dasshutsu (Japan)</td><td>1986</td><td>Irem (licensed from Broderbund)</td><td>2</td><td>384×256, rotate 0°, 55.02 Hz</td><td>Zilog Z80 @ 4.00 MHz; Motorola MC6803 @ 3.58 MHz</td><td>AY-3-8910A PSG @ 894.9 kHz; OKI MSM5205 ADPCM @ 384.0 kHz; Netlist Sound Device</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/spartanx">spartanx</a></td><td>Spartan X (Japan)</td><td>1984</td><td>Irem</td><td>2</td><td>256×256, rotate 0°, 56.34 Hz</td><td>Zilog Z80 @ 3.07 MHz; Motorola MC6803 @ 3.58 MHz</td><td>AY-3-8910A PSG @ 894.9 kHz; OKI MSM5205 ADPCM @ 384.0 kHz; Netlist Sound Device</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/spelunkr">spelunkr</a></td><td>Spelunker</td><td>1985</td><td>Irem (licensed from Broderbund)</td><td>2</td><td>384×256, rotate 0°, 55.02 Hz</td><td>Zilog Z80 @ 4.00 MHz; Motorola MC6803 @ 3.58 MHz</td><td>AY-3-8910A PSG @ 894.9 kHz; OKI MSM5205 ADPCM @ 384.0 kHz; Netlist Sound Device</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/spelunkrj">spelunkrj</a></td><td>Spelunker (Japan)</td><td>1985</td><td>Irem (licensed from Broderbund)</td><td>2</td><td>384×256, rotate 0°, 55.02 Hz</td><td>Zilog Z80 @ 4.00 MHz; Motorola MC6803 @ 3.58 MHz</td><td>AY-3-8910A PSG @ 894.9 kHz; OKI MSM5205 ADPCM @ 384.0 kHz; Netlist Sound Device</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/spelunk2">spelunk2</a></td><td>Spelunker II - 23 no Kagi (Japan)</td><td>1986</td><td>Irem (licensed from Broderbund)</td><td>2</td><td>384×256, rotate 0°, 55.02 Hz</td><td>Zilog Z80 @ 4.00 MHz; Motorola MC6803 @ 3.58 MHz</td><td>AY-3-8910A PSG @ 894.9 kHz; OKI MSM5205 ADPCM @ 384.0 kHz; Netlist Sound Device</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/battroad">battroad</a></td><td>The Battle-Road</td><td>1984</td><td>Irem</td><td>2</td><td>256×256, rotate 90°, 56.34 Hz</td><td>Zilog Z80 @ 3.07 MHz; Motorola MC6803 @ 3.58 MHz</td><td>AY-3-8910A PSG @ 894.9 kHz; OKI MSM5205 ADPCM @ 384.0 kHz; Netlist Sound Device</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/youjyudn">youjyudn</a></td><td>Youjyuden (Japan)</td><td>1986</td><td>Irem</td><td>2</td><td>256×256, rotate 270°, 56.34 Hz</td><td>Zilog Z80 @ 3.07 MHz; Motorola MC6803 @ 3.58 MHz</td><td>AY-3-8910A PSG @ 894.9 kHz; OKI MSM5205 ADPCM @ 384.0 kHz; Netlist Sound Device</td><td>joy 8-way, 2 button(s)</td></tr>
+</tbody></table>
+
+</details>
+
+*Source: [Spludlow Data Web MAME machine records](https://data.spludlow.co.uk/). The exact set-by-set values and source URLs are recorded in [MAME_METADATA_AUDIT.tsv](../docs/MAME_METADATA_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_METADATA_END -->
+
+<!-- BAZSET_POCKET_INPUT_START -->
+## Analogue Pocket button mappings
+
+This table is transcribed from the input.json inside the shipped [IremM62_Pocket.zip](IremM62_Pocket.zip). It documents the core's explicit Pocket button mappings; it does not infer D-pad or analog behavior.
+
+| Pocket input | Controller 1 | Controller 2 |
+|---|---|---|
+| A | Action 1 | Action 1 |
+| B | Action 2 | Action 2 |
+| Start | Start | Start |
+| Select | Coin | Coin |
+| X | Start 2P | — |
+
+*Packaged definition: Cores/bazset.IremM62/input.json. Original arcade controls are documented separately in the MAME reference table above.*
+
+<!-- BAZSET_POCKET_INPUT_END -->
+
 ## Supported arcade games
 
 | Game | MAME input | Year | Native raster | Rotation |

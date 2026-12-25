@@ -1,0 +1,581 @@
+core	zip	input_path	controller	pocket_input	key	core_action
+Asuka_and_Asuka	Asuka_Pocket.zip	Cores/bazset.Asuka/input.json	1	A	pad_btn_a	Fire
+Asuka_and_Asuka	Asuka_Pocket.zip	Cores/bazset.Asuka/input.json	1	B	pad_btn_b	Bomb
+Asuka_and_Asuka	Asuka_Pocket.zip	Cores/bazset.Asuka/input.json	1	Start	pad_btn_start	Start
+Asuka_and_Asuka	Asuka_Pocket.zip	Cores/bazset.Asuka/input.json	1	Select	pad_btn_select	Coin
+Asuka_and_Asuka	Asuka_Pocket.zip	Cores/bazset.Asuka/input.json	1	R	pad_trig_r	Service
+Asuka_and_Asuka	Asuka_Pocket.zip	Cores/bazset.Asuka/input.json	2	A	pad_btn_a	Fire
+Asuka_and_Asuka	Asuka_Pocket.zip	Cores/bazset.Asuka/input.json	2	B	pad_btn_b	Bomb
+Asuka_and_Asuka	Asuka_Pocket.zip	Cores/bazset.Asuka/input.json	2	Start	pad_btn_start	Start
+Asuka_and_Asuka	Asuka_Pocket.zip	Cores/bazset.Asuka/input.json	2	Select	pad_btn_select	Coin
+Asuka_and_Asuka	Asuka_Pocket.zip	Cores/bazset.Asuka/input.json	2	R	pad_trig_r	Service
+B_Rap_Boys	BRapBoys_Pocket.zip	Cores/bazset.BRapBoys/input.json	1	A	pad_btn_a	Attack
+B_Rap_Boys	BRapBoys_Pocket.zip	Cores/bazset.BRapBoys/input.json	1	B	pad_btn_b	Jump
+B_Rap_Boys	BRapBoys_Pocket.zip	Cores/bazset.BRapBoys/input.json	1	L	pad_trig_l	Pause
+B_Rap_Boys	BRapBoys_Pocket.zip	Cores/bazset.BRapBoys/input.json	1	Start	pad_btn_start	Start
+B_Rap_Boys	BRapBoys_Pocket.zip	Cores/bazset.BRapBoys/input.json	1	Select	pad_btn_select	Coin
+B_Rap_Boys	BRapBoys_Pocket.zip	Cores/bazset.BRapBoys/input.json	2	A	pad_btn_a	Attack
+B_Rap_Boys	BRapBoys_Pocket.zip	Cores/bazset.BRapBoys/input.json	2	B	pad_btn_b	Jump
+B_Rap_Boys	BRapBoys_Pocket.zip	Cores/bazset.BRapBoys/input.json	2	L	pad_trig_l	Pause
+B_Rap_Boys	BRapBoys_Pocket.zip	Cores/bazset.BRapBoys/input.json	2	Start	pad_btn_start	Start
+B_Rap_Boys	BRapBoys_Pocket.zip	Cores/bazset.BRapBoys/input.json	2	Select	pad_btn_select	Coin
+B_Rap_Boys	BRapBoys_Pocket.zip	Cores/bazset.BRapBoys/input.json	3	A	pad_btn_a	Attack
+B_Rap_Boys	BRapBoys_Pocket.zip	Cores/bazset.BRapBoys/input.json	3	B	pad_btn_b	Jump
+B_Rap_Boys	BRapBoys_Pocket.zip	Cores/bazset.BRapBoys/input.json	3	L	pad_trig_l	Pause
+B_Rap_Boys	BRapBoys_Pocket.zip	Cores/bazset.BRapBoys/input.json	3	Start	pad_btn_start	Start
+B_Rap_Boys	BRapBoys_Pocket.zip	Cores/bazset.BRapBoys/input.json	3	Select	pad_btn_select	Coin
+Blood_Warrior	BloodWarrior_Pocket.zip	Cores/bazset.BloodWarrior/input.json	1	A	pad_btn_a	Weak Punch
+Blood_Warrior	BloodWarrior_Pocket.zip	Cores/bazset.BloodWarrior/input.json	1	B	pad_btn_b	Weak Kick
+Blood_Warrior	BloodWarrior_Pocket.zip	Cores/bazset.BloodWarrior/input.json	1	X	pad_btn_x	Strong Punch
+Blood_Warrior	BloodWarrior_Pocket.zip	Cores/bazset.BloodWarrior/input.json	1	Y	pad_btn_y	Strong Kick
+Blood_Warrior	BloodWarrior_Pocket.zip	Cores/bazset.BloodWarrior/input.json	1	L	pad_trig_l	Pause
+Blood_Warrior	BloodWarrior_Pocket.zip	Cores/bazset.BloodWarrior/input.json	1	Start	pad_btn_start	Start
+Blood_Warrior	BloodWarrior_Pocket.zip	Cores/bazset.BloodWarrior/input.json	1	Select	pad_btn_select	Coin
+Blood_Warrior	BloodWarrior_Pocket.zip	Cores/bazset.BloodWarrior/input.json	2	A	pad_btn_a	Weak Punch
+Blood_Warrior	BloodWarrior_Pocket.zip	Cores/bazset.BloodWarrior/input.json	2	B	pad_btn_b	Weak Kick
+Blood_Warrior	BloodWarrior_Pocket.zip	Cores/bazset.BloodWarrior/input.json	2	X	pad_btn_x	Strong Punch
+Blood_Warrior	BloodWarrior_Pocket.zip	Cores/bazset.BloodWarrior/input.json	2	Y	pad_btn_y	Strong Kick
+Blood_Warrior	BloodWarrior_Pocket.zip	Cores/bazset.BloodWarrior/input.json	2	L	pad_trig_l	Pause
+Blood_Warrior	BloodWarrior_Pocket.zip	Cores/bazset.BloodWarrior/input.json	2	Start	pad_btn_start	Start
+Blood_Warrior	BloodWarrior_Pocket.zip	Cores/bazset.BloodWarrior/input.json	2	Select	pad_btn_select	Coin
+Bonks_Adventure	BonksAdventure_Pocket.zip	Cores/bazset.BonksAdventure/input.json	1	A	pad_btn_a	Head Butt
+Bonks_Adventure	BonksAdventure_Pocket.zip	Cores/bazset.BonksAdventure/input.json	1	B	pad_btn_b	Jump
+Bonks_Adventure	BonksAdventure_Pocket.zip	Cores/bazset.BonksAdventure/input.json	1	L	pad_trig_l	Pause
+Bonks_Adventure	BonksAdventure_Pocket.zip	Cores/bazset.BonksAdventure/input.json	1	Start	pad_btn_start	Start
+Bonks_Adventure	BonksAdventure_Pocket.zip	Cores/bazset.BonksAdventure/input.json	1	Select	pad_btn_select	Coin
+Bonks_Adventure	BonksAdventure_Pocket.zip	Cores/bazset.BonksAdventure/input.json	2	A	pad_btn_a	Head Butt
+Bonks_Adventure	BonksAdventure_Pocket.zip	Cores/bazset.BonksAdventure/input.json	2	B	pad_btn_b	Jump
+Bonks_Adventure	BonksAdventure_Pocket.zip	Cores/bazset.BonksAdventure/input.json	2	L	pad_trig_l	Pause
+Bonks_Adventure	BonksAdventure_Pocket.zip	Cores/bazset.BonksAdventure/input.json	2	Start	pad_btn_start	Start
+Bonks_Adventure	BonksAdventure_Pocket.zip	Cores/bazset.BonksAdventure/input.json	2	Select	pad_btn_select	Coin
+Bonze_Adventure	BonzeAdventure_Pocket.zip	Cores/bazset.BonzeAdventure/input.json	1	A	pad_btn_a	Fire
+Bonze_Adventure	BonzeAdventure_Pocket.zip	Cores/bazset.BonzeAdventure/input.json	1	B	pad_btn_b	Jump
+Bonze_Adventure	BonzeAdventure_Pocket.zip	Cores/bazset.BonzeAdventure/input.json	1	Start	pad_btn_start	Start
+Bonze_Adventure	BonzeAdventure_Pocket.zip	Cores/bazset.BonzeAdventure/input.json	1	Select	pad_btn_select	Coin
+Bonze_Adventure	BonzeAdventure_Pocket.zip	Cores/bazset.BonzeAdventure/input.json	1	R	pad_trig_r	Service
+Bonze_Adventure	BonzeAdventure_Pocket.zip	Cores/bazset.BonzeAdventure/input.json	2	A	pad_btn_a	Fire
+Bonze_Adventure	BonzeAdventure_Pocket.zip	Cores/bazset.BonzeAdventure/input.json	2	B	pad_btn_b	Jump
+Bonze_Adventure	BonzeAdventure_Pocket.zip	Cores/bazset.BonzeAdventure/input.json	2	Start	pad_btn_start	Start
+Bonze_Adventure	BonzeAdventure_Pocket.zip	Cores/bazset.BonzeAdventure/input.json	2	Select	pad_btn_select	Coin
+Bonze_Adventure	BonzeAdventure_Pocket.zip	Cores/bazset.BonzeAdventure/input.json	2	R	pad_trig_r	Service
+Chack_n_Pop	ChacknPop_Pocket.zip	Cores/bazset.ChacknPop/input.json	1	B	pad_btn_b	Left Bomb
+Chack_n_Pop	ChacknPop_Pocket.zip	Cores/bazset.ChacknPop/input.json	1	A	pad_btn_a	Right Bomb
+Chack_n_Pop	ChacknPop_Pocket.zip	Cores/bazset.ChacknPop/input.json	1	R	pad_trig_r	Pause
+Chack_n_Pop	ChacknPop_Pocket.zip	Cores/bazset.ChacknPop/input.json	1	Start	pad_btn_start	Start
+Chack_n_Pop	ChacknPop_Pocket.zip	Cores/bazset.ChacknPop/input.json	1	Select	pad_btn_select	Coin
+Chack_n_Pop	ChacknPop_Pocket.zip	Cores/bazset.ChacknPop/input.json	1	X	pad_btn_x	Service
+Chack_n_Pop	ChacknPop_Pocket.zip	Cores/bazset.ChacknPop/input.json	2	B	pad_btn_b	Left Bomb
+Chack_n_Pop	ChacknPop_Pocket.zip	Cores/bazset.ChacknPop/input.json	2	A	pad_btn_a	Right Bomb
+Chack_n_Pop	ChacknPop_Pocket.zip	Cores/bazset.ChacknPop/input.json	2	R	pad_trig_r	Pause
+Chack_n_Pop	ChacknPop_Pocket.zip	Cores/bazset.ChacknPop/input.json	2	Start	pad_btn_start	Start
+Chack_n_Pop	ChacknPop_Pocket.zip	Cores/bazset.ChacknPop/input.json	2	Select	pad_btn_select	Coin
+Chack_n_Pop	ChacknPop_Pocket.zip	Cores/bazset.ChacknPop/input.json	2	X	pad_btn_x	Service
+Chase_HQ	ChaseHQ_Pocket.zip	Cores/bazset.ChaseHQ/input.json	1	B	pad_btn_b	Accelerate
+Chase_HQ	ChaseHQ_Pocket.zip	Cores/bazset.ChaseHQ/input.json	1	Y	pad_btn_y	Brake
+Chase_HQ	ChaseHQ_Pocket.zip	Cores/bazset.ChaseHQ/input.json	1	A	pad_btn_a	Turbo
+Chase_HQ	ChaseHQ_Pocket.zip	Cores/bazset.ChaseHQ/input.json	1	R	pad_trig_r	Gear
+Chase_HQ	ChaseHQ_Pocket.zip	Cores/bazset.ChaseHQ/input.json	1	L	pad_trig_l	Service
+Chase_HQ	ChaseHQ_Pocket.zip	Cores/bazset.ChaseHQ/input.json	1	Start	pad_btn_start	Start
+Chase_HQ	ChaseHQ_Pocket.zip	Cores/bazset.ChaseHQ/input.json	1	Select	pad_btn_select	Coin
+CPS3	CPS3_Pocket.zip	Cores/bazset.CPS3/input.json	1	Y	pad_btn_y	Light Punch
+CPS3	CPS3_Pocket.zip	Cores/bazset.CPS3/input.json	1	X	pad_btn_x	Medium Punch
+CPS3	CPS3_Pocket.zip	Cores/bazset.CPS3/input.json	1	R	pad_trig_r	Heavy Punch
+CPS3	CPS3_Pocket.zip	Cores/bazset.CPS3/input.json	1	B	pad_btn_b	Light Kick
+CPS3	CPS3_Pocket.zip	Cores/bazset.CPS3/input.json	1	A	pad_btn_a	Medium Kick
+CPS3	CPS3_Pocket.zip	Cores/bazset.CPS3/input.json	1	L	pad_trig_l	Heavy Kick
+CPS3	CPS3_Pocket.zip	Cores/bazset.CPS3/input.json	1	Start	pad_btn_start	Start
+CPS3	CPS3_Pocket.zip	Cores/bazset.CPS3/input.json	1	Select	pad_btn_select	Coin
+CPS3	CPS3_Pocket.zip	Cores/bazset.CPS3/input.json	2	Y	pad_btn_y	Light Punch
+CPS3	CPS3_Pocket.zip	Cores/bazset.CPS3/input.json	2	X	pad_btn_x	Medium Punch
+CPS3	CPS3_Pocket.zip	Cores/bazset.CPS3/input.json	2	R	pad_trig_r	Heavy Punch
+CPS3	CPS3_Pocket.zip	Cores/bazset.CPS3/input.json	2	B	pad_btn_b	Light Kick
+CPS3	CPS3_Pocket.zip	Cores/bazset.CPS3/input.json	2	A	pad_btn_a	Medium Kick
+CPS3	CPS3_Pocket.zip	Cores/bazset.CPS3/input.json	2	L	pad_trig_l	Heavy Kick
+CPS3	CPS3_Pocket.zip	Cores/bazset.CPS3/input.json	2	Start	pad_btn_start	Start
+CPS3	CPS3_Pocket.zip	Cores/bazset.CPS3/input.json	2	Select	pad_btn_select	Coin
+Diver_Boy	DiverBoy_Pocket.zip	Cores/bazset.DiverBoy/input.json	1	A	pad_btn_a	Dive / Fire
+Diver_Boy	DiverBoy_Pocket.zip	Cores/bazset.DiverBoy/input.json	1	B	pad_btn_b	Continue (Alt)
+Diver_Boy	DiverBoy_Pocket.zip	Cores/bazset.DiverBoy/input.json	1	Start	pad_btn_start	Start 1P
+Diver_Boy	DiverBoy_Pocket.zip	Cores/bazset.DiverBoy/input.json	1	Select	pad_btn_select	Coin
+Diver_Boy	DiverBoy_Pocket.zip	Cores/bazset.DiverBoy/input.json	2	A	pad_btn_a	Dive / Fire
+Diver_Boy	DiverBoy_Pocket.zip	Cores/bazset.DiverBoy/input.json	2	B	pad_btn_b	Continue (Alt)
+Diver_Boy	DiverBoy_Pocket.zip	Cores/bazset.DiverBoy/input.json	2	Start	pad_btn_start	Start 2P
+Diver_Boy	DiverBoy_Pocket.zip	Cores/bazset.DiverBoy/input.json	2	Select	pad_btn_select	Coin
+Dooyong_Arcade	Dooyong_Arcade_Pocket.zip	Cores/bazset.Dooyong/input.json	1	A	pad_btn_a	Action 1
+Dooyong_Arcade	Dooyong_Arcade_Pocket.zip	Cores/bazset.Dooyong/input.json	1	B	pad_btn_b	Action 2
+Dooyong_Arcade	Dooyong_Arcade_Pocket.zip	Cores/bazset.Dooyong/input.json	1	X	pad_btn_x	Action 3
+Dooyong_Arcade	Dooyong_Arcade_Pocket.zip	Cores/bazset.Dooyong/input.json	1	L	pad_trig_l	Service
+Dooyong_Arcade	Dooyong_Arcade_Pocket.zip	Cores/bazset.Dooyong/input.json	1	Start	pad_btn_start	Start
+Dooyong_Arcade	Dooyong_Arcade_Pocket.zip	Cores/bazset.Dooyong/input.json	1	Select	pad_btn_select	Coin
+Dooyong_Arcade	Dooyong_Arcade_Pocket.zip	Cores/bazset.Dooyong/input.json	1	R	pad_trig_r	Pause
+Dooyong_Arcade	Dooyong_Arcade_Pocket.zip	Cores/bazset.Dooyong/input.json	2	A	pad_btn_a	Action 1
+Dooyong_Arcade	Dooyong_Arcade_Pocket.zip	Cores/bazset.Dooyong/input.json	2	B	pad_btn_b	Action 2
+Dooyong_Arcade	Dooyong_Arcade_Pocket.zip	Cores/bazset.Dooyong/input.json	2	X	pad_btn_x	Action 3
+Dooyong_Arcade	Dooyong_Arcade_Pocket.zip	Cores/bazset.Dooyong/input.json	2	L	pad_trig_l	Service
+Dooyong_Arcade	Dooyong_Arcade_Pocket.zip	Cores/bazset.Dooyong/input.json	2	Start	pad_btn_start	Start
+Dooyong_Arcade	Dooyong_Arcade_Pocket.zip	Cores/bazset.Dooyong/input.json	2	Select	pad_btn_select	Coin
+Dooyong_Arcade	Dooyong_Arcade_Pocket.zip	Cores/bazset.Dooyong/input.json	2	R	pad_trig_r	Pause
+Dragon_Gun	Dragon_Gun_Pocket.zip	Cores/bazset.DragonGun/input.json	1	A	pad_btn_a	Fire
+Dragon_Gun	Dragon_Gun_Pocket.zip	Cores/bazset.DragonGun/input.json	1	B	pad_btn_b	Bomb / Reload
+Dragon_Gun	Dragon_Gun_Pocket.zip	Cores/bazset.DragonGun/input.json	1	L	pad_trig_l	Pause
+Dragon_Gun	Dragon_Gun_Pocket.zip	Cores/bazset.DragonGun/input.json	1	R	pad_trig_r	Service Coin
+Dragon_Gun	Dragon_Gun_Pocket.zip	Cores/bazset.DragonGun/input.json	1	Start	pad_btn_start	Start
+Dragon_Gun	Dragon_Gun_Pocket.zip	Cores/bazset.DragonGun/input.json	1	Select	pad_btn_select	Coin
+Dragon_Gun	Dragon_Gun_Pocket.zip	Cores/bazset.DragonGun/input.json	2	A	pad_btn_a	Fire
+Dragon_Gun	Dragon_Gun_Pocket.zip	Cores/bazset.DragonGun/input.json	2	B	pad_btn_b	Bomb / Reload
+Dragon_Gun	Dragon_Gun_Pocket.zip	Cores/bazset.DragonGun/input.json	2	L	pad_trig_l	Pause
+Dragon_Gun	Dragon_Gun_Pocket.zip	Cores/bazset.DragonGun/input.json	2	R	pad_trig_r	Service Coin
+Dragon_Gun	Dragon_Gun_Pocket.zip	Cores/bazset.DragonGun/input.json	2	Start	pad_btn_start	Start
+Dragon_Gun	Dragon_Gun_Pocket.zip	Cores/bazset.DragonGun/input.json	2	Select	pad_btn_select	Coin
+Fantasia	EXPRO02_Pocket.zip	Cores/bazset.EXPRO02/input.json	1	A	pad_btn_a	Shot
+Fantasia	EXPRO02_Pocket.zip	Cores/bazset.EXPRO02/input.json	1	B	pad_btn_b	Shot 2
+Fantasia	EXPRO02_Pocket.zip	Cores/bazset.EXPRO02/input.json	1	X	pad_btn_x	Shot 3 (if used)
+Fantasia	EXPRO02_Pocket.zip	Cores/bazset.EXPRO02/input.json	1	Y	pad_btn_y	Pause
+Fantasia	EXPRO02_Pocket.zip	Cores/bazset.EXPRO02/input.json	1	L	pad_trig_l	Tilt
+Fantasia	EXPRO02_Pocket.zip	Cores/bazset.EXPRO02/input.json	1	R	pad_trig_r	Service
+Fantasia	EXPRO02_Pocket.zip	Cores/bazset.EXPRO02/input.json	1	Start	pad_btn_start	Start
+Fantasia	EXPRO02_Pocket.zip	Cores/bazset.EXPRO02/input.json	1	Select	pad_btn_select	Coin
+Fantasia	EXPRO02_Pocket.zip	Cores/bazset.EXPRO02/input.json	2	A	pad_btn_a	Shot
+Fantasia	EXPRO02_Pocket.zip	Cores/bazset.EXPRO02/input.json	2	B	pad_btn_b	Shot 2
+Fantasia	EXPRO02_Pocket.zip	Cores/bazset.EXPRO02/input.json	2	X	pad_btn_x	Shot 3 (if used)
+Fantasia	EXPRO02_Pocket.zip	Cores/bazset.EXPRO02/input.json	2	Y	pad_btn_y	Pause
+Fantasia	EXPRO02_Pocket.zip	Cores/bazset.EXPRO02/input.json	2	Start	pad_btn_start	Start
+Fantasia	EXPRO02_Pocket.zip	Cores/bazset.EXPRO02/input.json	2	Select	pad_btn_select	Coin
+Galaxian_Hardware	Galaxian_Hardware_Pocket.zip	Cores/bazset.GalaxianHardware/input.json	1	A	pad_btn_a	Fire
+Galaxian_Hardware	Galaxian_Hardware_Pocket.zip	Cores/bazset.GalaxianHardware/input.json	1	B	pad_btn_b	Fire 2 / Action
+Galaxian_Hardware	Galaxian_Hardware_Pocket.zip	Cores/bazset.GalaxianHardware/input.json	1	X	pad_btn_x	Button 3
+Galaxian_Hardware	Galaxian_Hardware_Pocket.zip	Cores/bazset.GalaxianHardware/input.json	1	Y	pad_btn_y	Button 4
+Galaxian_Hardware	Galaxian_Hardware_Pocket.zip	Cores/bazset.GalaxianHardware/input.json	1	L	pad_trig_l	Action / Service
+Galaxian_Hardware	Galaxian_Hardware_Pocket.zip	Cores/bazset.GalaxianHardware/input.json	1	R	pad_trig_r	Pause
+Galaxian_Hardware	Galaxian_Hardware_Pocket.zip	Cores/bazset.GalaxianHardware/input.json	1	Start	pad_btn_start	Start
+Galaxian_Hardware	Galaxian_Hardware_Pocket.zip	Cores/bazset.GalaxianHardware/input.json	1	Select	pad_btn_select	Coin
+Galaxian_Hardware	Galaxian_Hardware_Pocket.zip	Cores/bazset.GalaxianHardware/input.json	2	A	pad_btn_a	Fire
+Galaxian_Hardware	Galaxian_Hardware_Pocket.zip	Cores/bazset.GalaxianHardware/input.json	2	B	pad_btn_b	Fire 2 / Action
+Galaxian_Hardware	Galaxian_Hardware_Pocket.zip	Cores/bazset.GalaxianHardware/input.json	2	X	pad_btn_x	Button 3
+Galaxian_Hardware	Galaxian_Hardware_Pocket.zip	Cores/bazset.GalaxianHardware/input.json	2	Y	pad_btn_y	Button 4
+Galaxian_Hardware	Galaxian_Hardware_Pocket.zip	Cores/bazset.GalaxianHardware/input.json	2	L	pad_trig_l	Action / Service
+Galaxian_Hardware	Galaxian_Hardware_Pocket.zip	Cores/bazset.GalaxianHardware/input.json	2	R	pad_trig_r	Pause
+Galaxian_Hardware	Galaxian_Hardware_Pocket.zip	Cores/bazset.GalaxianHardware/input.json	2	Start	pad_btn_start	Start
+Galaxian_Hardware	Galaxian_Hardware_Pocket.zip	Cores/bazset.GalaxianHardware/input.json	2	Select	pad_btn_select	Coin
+Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.gp2test/input.json	1	A	pad_btn_a	Button 1
+Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.gp2test/input.json	1	B	pad_btn_b	Button 2
+Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.gp2test/input.json	1	X	pad_btn_x	Button 3
+Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.gp2test/input.json	1	L	pad_trig_l	Pause
+Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.gp2test/input.json	1	R	pad_trig_r	Service
+Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.gp2test/input.json	1	Start	pad_btn_start	Start
+Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.gp2test/input.json	1	Select	pad_btn_select	Coin
+Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.gp2test/input.json	2	A	pad_btn_a	Button 1
+Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.gp2test/input.json	2	B	pad_btn_b	Button 2
+Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.gp2test/input.json	2	X	pad_btn_x	Button 3
+Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.gp2test/input.json	2	L	pad_trig_l	Pause
+Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.gp2test/input.json	2	R	pad_trig_r	Service
+Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.gp2test/input.json	2	Start	pad_btn_start	Start
+Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.gp2test/input.json	2	Select	pad_btn_select	Coin
+Gorf	Gorf_Pocket.zip	Cores/bazset.Gorf/input.json	1	A	pad_btn_a	Fire
+Gorf	Gorf_Pocket.zip	Cores/bazset.Gorf/input.json	1	B	pad_btn_b	Fire (alternate)
+Gorf	Gorf_Pocket.zip	Cores/bazset.Gorf/input.json	1	Start	pad_btn_start	Start
+Gorf	Gorf_Pocket.zip	Cores/bazset.Gorf/input.json	1	Select	pad_btn_select	Coin
+Gorf	Gorf_Pocket.zip	Cores/bazset.Gorf/input.json	2	A	pad_btn_a	Fire
+Gorf	Gorf_Pocket.zip	Cores/bazset.Gorf/input.json	2	B	pad_btn_b	Fire (alternate)
+Gorf	Gorf_Pocket.zip	Cores/bazset.Gorf/input.json	2	Start	pad_btn_start	Start
+Gorf	Gorf_Pocket.zip	Cores/bazset.Gorf/input.json	2	Select	pad_btn_select	Coin
+Great_1000_Miles_Rally_2	Great1000MilesRally2_Pocket.zip	Cores/bazset.Rally2/input.json	1	Y	pad_btn_y	Brake
+Great_1000_Miles_Rally_2	Great1000MilesRally2_Pocket.zip	Cores/bazset.Rally2/input.json	1	B	pad_btn_b	Accelerate
+Great_1000_Miles_Rally_2	Great1000MilesRally2_Pocket.zip	Cores/bazset.Rally2/input.json	1	L	pad_trig_l	Pause
+Great_1000_Miles_Rally_2	Great1000MilesRally2_Pocket.zip	Cores/bazset.Rally2/input.json	1	Start	pad_btn_start	Start
+Great_1000_Miles_Rally_2	Great1000MilesRally2_Pocket.zip	Cores/bazset.Rally2/input.json	1	Select	pad_btn_select	Coin
+Great_1000_Miles_Rally_2	Great1000MilesRally2_Pocket.zip	Cores/bazset.Rally2/input.json	2	Y	pad_btn_y	Brake
+Great_1000_Miles_Rally_2	Great1000MilesRally2_Pocket.zip	Cores/bazset.Rally2/input.json	2	B	pad_btn_b	Accelerate
+Great_1000_Miles_Rally_2	Great1000MilesRally2_Pocket.zip	Cores/bazset.Rally2/input.json	2	L	pad_trig_l	Pause
+Great_1000_Miles_Rally_2	Great1000MilesRally2_Pocket.zip	Cores/bazset.Rally2/input.json	2	Start	pad_btn_start	Start
+Great_1000_Miles_Rally_2	Great1000MilesRally2_Pocket.zip	Cores/bazset.Rally2/input.json	2	Select	pad_btn_select	Coin
+Irem_M62	IremM62_Pocket.zip	Cores/bazset.IremM62/input.json	1	A	pad_btn_a	Action 1
+Irem_M62	IremM62_Pocket.zip	Cores/bazset.IremM62/input.json	1	B	pad_btn_b	Action 2
+Irem_M62	IremM62_Pocket.zip	Cores/bazset.IremM62/input.json	1	Start	pad_btn_start	Start
+Irem_M62	IremM62_Pocket.zip	Cores/bazset.IremM62/input.json	1	Select	pad_btn_select	Coin
+Irem_M62	IremM62_Pocket.zip	Cores/bazset.IremM62/input.json	1	X	pad_btn_x	Start 2P
+Irem_M62	IremM62_Pocket.zip	Cores/bazset.IremM62/input.json	2	A	pad_btn_a	Action 1
+Irem_M62	IremM62_Pocket.zip	Cores/bazset.IremM62/input.json	2	B	pad_btn_b	Action 2
+Irem_M62	IremM62_Pocket.zip	Cores/bazset.IremM62/input.json	2	Start	pad_btn_start	Start
+Irem_M62	IremM62_Pocket.zip	Cores/bazset.IremM62/input.json	2	Select	pad_btn_select	Coin
+IremM72	IremM72_Pocket.zip	Cores/bazset.IremM72/input.json	1	A	pad_btn_a	Fire
+IremM72	IremM72_Pocket.zip	Cores/bazset.IremM72/input.json	1	B	pad_btn_b	Button 2
+IremM72	IremM72_Pocket.zip	Cores/bazset.IremM72/input.json	1	X	pad_btn_x	Button 3
+IremM72	IremM72_Pocket.zip	Cores/bazset.IremM72/input.json	1	Y	pad_btn_y	Button 4
+IremM72	IremM72_Pocket.zip	Cores/bazset.IremM72/input.json	1	Select	pad_btn_select	Coin
+IremM72	IremM72_Pocket.zip	Cores/bazset.IremM72/input.json	1	Start	pad_btn_start	Start
+IremM72	IremM72_Pocket.zip	Cores/bazset.IremM72/input.json	1	L	pad_trig_l	2P Start
+IremM72	IremM72_Pocket.zip	Cores/bazset.IremM72/input.json	1	R	pad_trig_r	Pause
+Krull	Krull_Pocket.zip	Cores/bazset.Krull/input.json	1	A	pad_btn_a	Shoot Right
+Krull	Krull_Pocket.zip	Cores/bazset.Krull/input.json	1	B	pad_btn_b	Shoot Down
+Krull	Krull_Pocket.zip	Cores/bazset.Krull/input.json	1	X	pad_btn_x	Shoot Up
+Krull	Krull_Pocket.zip	Cores/bazset.Krull/input.json	1	Y	pad_btn_y	Shoot Left
+Krull	Krull_Pocket.zip	Cores/bazset.Krull/input.json	1	Start	pad_btn_start	Start
+Krull	Krull_Pocket.zip	Cores/bazset.Krull/input.json	1	Select	pad_btn_select	Coin
+Kyugo_Arcade_Collection	Kyugo_Arcade_Collection_Pocket.zip	Cores/bazset.Kyugo/input.json	1	A	pad_btn_a	Fire / Attack
+Kyugo_Arcade_Collection	Kyugo_Arcade_Collection_Pocket.zip	Cores/bazset.Kyugo/input.json	1	B	pad_btn_b	Shield / Jump
+Kyugo_Arcade_Collection	Kyugo_Arcade_Collection_Pocket.zip	Cores/bazset.Kyugo/input.json	1	L	pad_trig_l	Start 2P
+Kyugo_Arcade_Collection	Kyugo_Arcade_Collection_Pocket.zip	Cores/bazset.Kyugo/input.json	1	R	pad_trig_r	Pause
+Kyugo_Arcade_Collection	Kyugo_Arcade_Collection_Pocket.zip	Cores/bazset.Kyugo/input.json	1	Start	pad_btn_start	Start 1P
+Kyugo_Arcade_Collection	Kyugo_Arcade_Collection_Pocket.zip	Cores/bazset.Kyugo/input.json	1	Select	pad_btn_select	Coin
+Kyugo_Arcade_Collection	Kyugo_Arcade_Collection_Pocket.zip	Cores/bazset.Kyugo/input.json	2	A	pad_btn_a	Fire / Attack
+Kyugo_Arcade_Collection	Kyugo_Arcade_Collection_Pocket.zip	Cores/bazset.Kyugo/input.json	2	B	pad_btn_b	Shield / Jump
+Kyugo_Arcade_Collection	Kyugo_Arcade_Collection_Pocket.zip	Cores/bazset.Kyugo/input.json	2	R	pad_trig_r	Pause
+Kyugo_Arcade_Collection	Kyugo_Arcade_Collection_Pocket.zip	Cores/bazset.Kyugo/input.json	2	Start	pad_btn_start	Start 2P
+Kyugo_Arcade_Collection	Kyugo_Arcade_Collection_Pocket.zip	Cores/bazset.Kyugo/input.json	2	Select	pad_btn_select	Coin
+Locked_n_Loaded	Locked_n_Loaded_Pocket.zip	Cores/bazset.LockedNLoaded/input.json	1	A	pad_btn_a	Fire
+Locked_n_Loaded	Locked_n_Loaded_Pocket.zip	Cores/bazset.LockedNLoaded/input.json	1	B	pad_btn_b	Reload
+Locked_n_Loaded	Locked_n_Loaded_Pocket.zip	Cores/bazset.LockedNLoaded/input.json	1	L	pad_trig_l	Pause
+Locked_n_Loaded	Locked_n_Loaded_Pocket.zip	Cores/bazset.LockedNLoaded/input.json	1	R	pad_trig_r	Service Coin
+Locked_n_Loaded	Locked_n_Loaded_Pocket.zip	Cores/bazset.LockedNLoaded/input.json	1	Start	pad_btn_start	Start
+Locked_n_Loaded	Locked_n_Loaded_Pocket.zip	Cores/bazset.LockedNLoaded/input.json	1	Select	pad_btn_select	Coin
+Locked_n_Loaded	Locked_n_Loaded_Pocket.zip	Cores/bazset.LockedNLoaded/input.json	2	A	pad_btn_a	Fire
+Locked_n_Loaded	Locked_n_Loaded_Pocket.zip	Cores/bazset.LockedNLoaded/input.json	2	B	pad_btn_b	Reload
+Locked_n_Loaded	Locked_n_Loaded_Pocket.zip	Cores/bazset.LockedNLoaded/input.json	2	L	pad_trig_l	Pause
+Locked_n_Loaded	Locked_n_Loaded_Pocket.zip	Cores/bazset.LockedNLoaded/input.json	2	R	pad_trig_r	Service Coin
+Locked_n_Loaded	Locked_n_Loaded_Pocket.zip	Cores/bazset.LockedNLoaded/input.json	2	Start	pad_btn_start	Start
+Locked_n_Loaded	Locked_n_Loaded_Pocket.zip	Cores/bazset.LockedNLoaded/input.json	2	Select	pad_btn_select	Coin
+Mach_Breakers	MachBreakers_Pocket.zip	Cores/bazset.MachBreakers/input.json	1	A	pad_btn_a	Button 1
+Mach_Breakers	MachBreakers_Pocket.zip	Cores/bazset.MachBreakers/input.json	1	B	pad_btn_b	Button 2
+Mach_Breakers	MachBreakers_Pocket.zip	Cores/bazset.MachBreakers/input.json	1	X	pad_btn_x	Button 3
+Mach_Breakers	MachBreakers_Pocket.zip	Cores/bazset.MachBreakers/input.json	1	Start	pad_btn_start	Start 1P
+Mach_Breakers	MachBreakers_Pocket.zip	Cores/bazset.MachBreakers/input.json	1	Select	pad_btn_select	Coin
+Mach_Breakers	MachBreakers_Pocket.zip	Cores/bazset.MachBreakers/input.json	2	A	pad_btn_a	Button 1
+Mach_Breakers	MachBreakers_Pocket.zip	Cores/bazset.MachBreakers/input.json	2	B	pad_btn_b	Button 2
+Mach_Breakers	MachBreakers_Pocket.zip	Cores/bazset.MachBreakers/input.json	2	X	pad_btn_x	Button 3
+Mach_Breakers	MachBreakers_Pocket.zip	Cores/bazset.MachBreakers/input.json	2	Start	pad_btn_start	Start 2P
+Mach_Breakers	MachBreakers_Pocket.zip	Cores/bazset.MachBreakers/input.json	2	Select	pad_btn_select	Coin
+Meikyu_Jima	MeikyuJima_Pocket.zip	Cores/bazset.MeikyuJima/input.json	1	A	pad_btn_a	Action 1
+Meikyu_Jima	MeikyuJima_Pocket.zip	Cores/bazset.MeikyuJima/input.json	1	B	pad_btn_b	Action 2
+Meikyu_Jima	MeikyuJima_Pocket.zip	Cores/bazset.MeikyuJima/input.json	1	Start	pad_btn_start	Start
+Meikyu_Jima	MeikyuJima_Pocket.zip	Cores/bazset.MeikyuJima/input.json	1	Select	pad_btn_select	Coin
+Meikyu_Jima	MeikyuJima_Pocket.zip	Cores/bazset.MeikyuJima/input.json	1	X	pad_btn_x	Start 2P
+Meikyu_Jima	MeikyuJima_Pocket.zip	Cores/bazset.MeikyuJima/input.json	1	L	pad_trig_l	Service
+Meikyu_Jima	MeikyuJima_Pocket.zip	Cores/bazset.MeikyuJima/input.json	1	R	pad_trig_r	Pause
+Meikyu_Jima	MeikyuJima_Pocket.zip	Cores/bazset.MeikyuJima/input.json	2	A	pad_btn_a	Action 1
+Meikyu_Jima	MeikyuJima_Pocket.zip	Cores/bazset.MeikyuJima/input.json	2	B	pad_btn_b	Action 2
+Meikyu_Jima	MeikyuJima_Pocket.zip	Cores/bazset.MeikyuJima/input.json	2	Start	pad_btn_start	Start
+Meikyu_Jima	MeikyuJima_Pocket.zip	Cores/bazset.MeikyuJima/input.json	2	Select	pad_btn_select	Coin
+Mr_Do	MrDo_Pocket.zip	Cores/bazset.MrDo/input.json	1	A	pad_btn_a	Fire
+Mr_Do	MrDo_Pocket.zip	Cores/bazset.MrDo/input.json	1	L	pad_trig_l	Pause
+Mr_Do	MrDo_Pocket.zip	Cores/bazset.MrDo/input.json	1	Start	pad_btn_start	Start
+Mr_Do	MrDo_Pocket.zip	Cores/bazset.MrDo/input.json	1	Select	pad_btn_select	Coin
+Mr_Do	MrDo_Pocket.zip	Cores/bazset.MrDo/input.json	2	A	pad_btn_a	Fire
+Mr_Do	MrDo_Pocket.zip	Cores/bazset.MrDo/input.json	2	L	pad_trig_l	Pause
+Mr_Do	MrDo_Pocket.zip	Cores/bazset.MrDo/input.json	2	Start	pad_btn_start	Start
+Mr_Do	MrDo_Pocket.zip	Cores/bazset.MrDo/input.json	2	Select	pad_btn_select	Coin
+Mr_Do_Castle_Family	DoCastleFamily_Pocket.zip	Cores/bazset.DoCastleFamily/input.json	1	A	pad_btn_a	Action 1 / Right
+Mr_Do_Castle_Family	DoCastleFamily_Pocket.zip	Cores/bazset.DoCastleFamily/input.json	1	B	pad_btn_b	Action 2 / Down
+Mr_Do_Castle_Family	DoCastleFamily_Pocket.zip	Cores/bazset.DoCastleFamily/input.json	1	X	pad_btn_x	Right stick: Up
+Mr_Do_Castle_Family	DoCastleFamily_Pocket.zip	Cores/bazset.DoCastleFamily/input.json	1	Y	pad_btn_y	Right stick: Left
+Mr_Do_Castle_Family	DoCastleFamily_Pocket.zip	Cores/bazset.DoCastleFamily/input.json	1	R	pad_trig_r	Pause
+Mr_Do_Castle_Family	DoCastleFamily_Pocket.zip	Cores/bazset.DoCastleFamily/input.json	1	Start	pad_btn_start	Start 1P
+Mr_Do_Castle_Family	DoCastleFamily_Pocket.zip	Cores/bazset.DoCastleFamily/input.json	1	Select	pad_btn_select	Coin 1
+Mr_Do_Castle_Family	DoCastleFamily_Pocket.zip	Cores/bazset.DoCastleFamily/input.json	2	A	pad_btn_a	Action 1 / Right
+Mr_Do_Castle_Family	DoCastleFamily_Pocket.zip	Cores/bazset.DoCastleFamily/input.json	2	B	pad_btn_b	Action 2 / Down
+Mr_Do_Castle_Family	DoCastleFamily_Pocket.zip	Cores/bazset.DoCastleFamily/input.json	2	X	pad_btn_x	Right stick: Up
+Mr_Do_Castle_Family	DoCastleFamily_Pocket.zip	Cores/bazset.DoCastleFamily/input.json	2	Y	pad_btn_y	Right stick: Left
+Mr_Do_Castle_Family	DoCastleFamily_Pocket.zip	Cores/bazset.DoCastleFamily/input.json	2	R	pad_trig_r	Pause
+Mr_Do_Castle_Family	DoCastleFamily_Pocket.zip	Cores/bazset.DoCastleFamily/input.json	2	Start	pad_btn_start	Start 2P
+Mr_Do_Castle_Family	DoCastleFamily_Pocket.zip	Cores/bazset.DoCastleFamily/input.json	2	Select	pad_btn_select	Coin 2
+Mug_Smashers	MugSmashers_Pocket.zip	Cores/bazset.MugSmashers/input.json	1	B	pad_btn_b	Punch
+Mug_Smashers	MugSmashers_Pocket.zip	Cores/bazset.MugSmashers/input.json	1	A	pad_btn_a	Jump
+Mug_Smashers	MugSmashers_Pocket.zip	Cores/bazset.MugSmashers/input.json	1	X	pad_btn_x	Kick
+Mug_Smashers	MugSmashers_Pocket.zip	Cores/bazset.MugSmashers/input.json	1	Start	pad_btn_start	Start
+Mug_Smashers	MugSmashers_Pocket.zip	Cores/bazset.MugSmashers/input.json	1	Select	pad_btn_select	Coin
+Mysterious_Stones	MysteriousStones_Pocket.zip	Cores/bazset.MysteriousStones/input.json	1	A	pad_btn_a	Fire Pistol
+Mysterious_Stones	MysteriousStones_Pocket.zip	Cores/bazset.MysteriousStones/input.json	1	B	pad_btn_b	Kick
+Mysterious_Stones	MysteriousStones_Pocket.zip	Cores/bazset.MysteriousStones/input.json	1	R	pad_trig_r	Pause
+Mysterious_Stones	MysteriousStones_Pocket.zip	Cores/bazset.MysteriousStones/input.json	1	Start	pad_btn_start	Start
+Mysterious_Stones	MysteriousStones_Pocket.zip	Cores/bazset.MysteriousStones/input.json	1	Select	pad_btn_select	Coin
+Mysterious_Stones	MysteriousStones_Pocket.zip	Cores/bazset.MysteriousStones/input.json	2	A	pad_btn_a	Fire Pistol
+Mysterious_Stones	MysteriousStones_Pocket.zip	Cores/bazset.MysteriousStones/input.json	2	B	pad_btn_b	Kick
+Mysterious_Stones	MysteriousStones_Pocket.zip	Cores/bazset.MysteriousStones/input.json	2	R	pad_trig_r	Pause
+Mysterious_Stones	MysteriousStones_Pocket.zip	Cores/bazset.MysteriousStones/input.json	2	Start	pad_btn_start	Start
+Mysterious_Stones	MysteriousStones_Pocket.zip	Cores/bazset.MysteriousStones/input.json	2	Select	pad_btn_select	Coin
+Nintendo_8080	Nintendo8080_Pocket.zip	Cores/bazset.Nintendo8080/input.json	1	A	pad_btn_a	Fire
+Nintendo_8080	Nintendo8080_Pocket.zip	Cores/bazset.Nintendo8080/input.json	1	B	pad_btn_b	Aim CW / Game A
+Nintendo_8080	Nintendo8080_Pocket.zip	Cores/bazset.Nintendo8080/input.json	1	X	pad_btn_x	Aim CCW / Game B
+Nintendo_8080	Nintendo8080_Pocket.zip	Cores/bazset.Nintendo8080/input.json	1	Y	pad_btn_y	Game C
+Nintendo_8080	Nintendo8080_Pocket.zip	Cores/bazset.Nintendo8080/input.json	1	L	pad_trig_l	Start 2P
+Nintendo_8080	Nintendo8080_Pocket.zip	Cores/bazset.Nintendo8080/input.json	1	R	pad_trig_r	Pause
+Nintendo_8080	Nintendo8080_Pocket.zip	Cores/bazset.Nintendo8080/input.json	1	Start	pad_btn_start	Start 1P
+Nintendo_8080	Nintendo8080_Pocket.zip	Cores/bazset.Nintendo8080/input.json	1	Select	pad_btn_select	Coin
+Nintendo_8080	Nintendo8080_Pocket.zip	Cores/bazset.Nintendo8080/input.json	2	A	pad_btn_a	Fire
+Nintendo_8080	Nintendo8080_Pocket.zip	Cores/bazset.Nintendo8080/input.json	2	B	pad_btn_b	Aim CW
+Nintendo_8080	Nintendo8080_Pocket.zip	Cores/bazset.Nintendo8080/input.json	2	X	pad_btn_x	Aim CCW
+Nintendo_8080	Nintendo8080_Pocket.zip	Cores/bazset.Nintendo8080/input.json	2	Start	pad_btn_start	Start 2P
+Nintendo_8080	Nintendo8080_Pocket.zip	Cores/bazset.Nintendo8080/input.json	2	Select	pad_btn_select	Coin
+NintendoVS	NintendoVS_Pocket.zip	Cores/bazset.NintendoVS/input.json	1	A	pad_btn_a	A
+NintendoVS	NintendoVS_Pocket.zip	Cores/bazset.NintendoVS/input.json	1	B	pad_btn_b	B
+NintendoVS	NintendoVS_Pocket.zip	Cores/bazset.NintendoVS/input.json	1	Start	pad_btn_start	Start
+NintendoVS	NintendoVS_Pocket.zip	Cores/bazset.NintendoVS/input.json	1	Select	pad_btn_select	Coin
+NintendoVS	NintendoVS_Pocket.zip	Cores/bazset.NintendoVS/input.json	1	R	pad_trig_r	Start 2P
+NintendoVS	NintendoVS_Pocket.zip	Cores/bazset.NintendoVS/input.json	2	A	pad_btn_a	A
+NintendoVS	NintendoVS_Pocket.zip	Cores/bazset.NintendoVS/input.json	2	B	pad_btn_b	B
+NintendoVS	NintendoVS_Pocket.zip	Cores/bazset.NintendoVS/input.json	2	Start	pad_btn_start	Start
+NintendoVS	NintendoVS_Pocket.zip	Cores/bazset.NintendoVS/input.json	2	Select	pad_btn_select	Coin
+Pac_Man	PacMan_Pocket.zip	Cores/bazset.PacMan/input.json	1	Start	pad_btn_start	Start 1P
+Pac_Man	PacMan_Pocket.zip	Cores/bazset.PacMan/input.json	1	Select	pad_btn_select	Coin
+Pac_Man	PacMan_Pocket.zip	Cores/bazset.PacMan/input.json	2	Start	pad_btn_start	Start 2P
+Pac_Man	PacMan_Pocket.zip	Cores/bazset.PacMan/input.json	2	Select	pad_btn_select	Coin
+Pack_n_Bang_Bang	PackNBangBang_Pocket.zip	Cores/bazset.PackNBangBang/input.json	1	A	pad_btn_a	Throw Bomb
+Pack_n_Bang_Bang	PackNBangBang_Pocket.zip	Cores/bazset.PackNBangBang/input.json	1	B	pad_btn_b	Jump
+Pack_n_Bang_Bang	PackNBangBang_Pocket.zip	Cores/bazset.PackNBangBang/input.json	1	Start	pad_btn_start	Start
+Pack_n_Bang_Bang	PackNBangBang_Pocket.zip	Cores/bazset.PackNBangBang/input.json	1	Select	pad_btn_select	Coin
+Pack_n_Bang_Bang	PackNBangBang_Pocket.zip	Cores/bazset.PackNBangBang/input.json	1	L	pad_trig_l	Pause
+Pack_n_Bang_Bang	PackNBangBang_Pocket.zip	Cores/bazset.PackNBangBang/input.json	1	R	pad_trig_r	Service Credit
+Pack_n_Bang_Bang	PackNBangBang_Pocket.zip	Cores/bazset.PackNBangBang/input.json	2	A	pad_btn_a	Throw Bomb
+Pack_n_Bang_Bang	PackNBangBang_Pocket.zip	Cores/bazset.PackNBangBang/input.json	2	B	pad_btn_b	Jump
+Pack_n_Bang_Bang	PackNBangBang_Pocket.zip	Cores/bazset.PackNBangBang/input.json	2	Start	pad_btn_start	Start
+Pack_n_Bang_Bang	PackNBangBang_Pocket.zip	Cores/bazset.PackNBangBang/input.json	2	Select	pad_btn_select	Coin
+Pack_n_Bang_Bang	PackNBangBang_Pocket.zip	Cores/bazset.PackNBangBang/input.json	2	L	pad_trig_l	Pause
+Puckman_Multi	Puckman_Multi_Pocket.zip	Cores/bazset.PuckmanMulti/input.json	1	A	pad_btn_a	Button 1
+Puckman_Multi	Puckman_Multi_Pocket.zip	Cores/bazset.PuckmanMulti/input.json	1	Y	pad_btn_y	Button 2
+Puckman_Multi	Puckman_Multi_Pocket.zip	Cores/bazset.PuckmanMulti/input.json	1	B	pad_btn_b	Button 3
+Puckman_Multi	Puckman_Multi_Pocket.zip	Cores/bazset.PuckmanMulti/input.json	1	X	pad_btn_x	Button 4
+Puckman_Multi	Puckman_Multi_Pocket.zip	Cores/bazset.PuckmanMulti/input.json	1	Start	pad_btn_start	Start 1P
+Puckman_Multi	Puckman_Multi_Pocket.zip	Cores/bazset.PuckmanMulti/input.json	1	Select	pad_btn_select	Coin
+Puckman_Multi	Puckman_Multi_Pocket.zip	Cores/bazset.PuckmanMulti/input.json	1	R	pad_trig_r	Start 2P
+Puckman_Multi	Puckman_Multi_Pocket.zip	Cores/bazset.PuckmanMulti/input.json	1	L	pad_trig_l	Rack Test
+Puckman_Multi	Puckman_Multi_Pocket.zip	Cores/bazset.PuckmanMulti/input.json	2	A	pad_btn_a	Button 1
+Puckman_Multi	Puckman_Multi_Pocket.zip	Cores/bazset.PuckmanMulti/input.json	2	Y	pad_btn_y	Button 2
+Puckman_Multi	Puckman_Multi_Pocket.zip	Cores/bazset.PuckmanMulti/input.json	2	B	pad_btn_b	Button 3
+Puckman_Multi	Puckman_Multi_Pocket.zip	Cores/bazset.PuckmanMulti/input.json	2	X	pad_btn_x	Button 4
+Puckman_Multi	Puckman_Multi_Pocket.zip	Cores/bazset.PuckmanMulti/input.json	2	Start	pad_btn_start	Start 2P
+Puckman_Multi	Puckman_Multi_Pocket.zip	Cores/bazset.PuckmanMulti/input.json	2	Select	pad_btn_select	Coin
+Puckman_Multi	Puckman_Multi_Pocket.zip	Cores/bazset.PuckmanMulti/input.json	2	R	pad_trig_r	Start 2P
+Puckman_Multi	Puckman_Multi_Pocket.zip	Cores/bazset.PuckmanMulti/input.json	2	L	pad_trig_l	Rack Test
+Qix	Qix_Pocket.zip	Cores/bazset.Qix/input.json	1	A	pad_btn_a	Draw Fast
+Qix	Qix_Pocket.zip	Cores/bazset.Qix/input.json	1	B	pad_btn_b	Draw Slow
+Qix	Qix_Pocket.zip	Cores/bazset.Qix/input.json	1	X	pad_btn_x	Test Advance
+Qix	Qix_Pocket.zip	Cores/bazset.Qix/input.json	1	L	pad_trig_l	Start 2P
+Qix	Qix_Pocket.zip	Cores/bazset.Qix/input.json	1	R	pad_trig_r	Pause
+Qix	Qix_Pocket.zip	Cores/bazset.Qix/input.json	1	Start	pad_btn_start	Start 1P
+Qix	Qix_Pocket.zip	Cores/bazset.Qix/input.json	1	Select	pad_btn_select	Coin
+Qix	Qix_Pocket.zip	Cores/bazset.Qix/input.json	2	A	pad_btn_a	Draw Fast
+Qix	Qix_Pocket.zip	Cores/bazset.Qix/input.json	2	B	pad_btn_b	Draw Slow
+Qix	Qix_Pocket.zip	Cores/bazset.Qix/input.json	2	Start	pad_btn_start	Start 2P
+Qix	Qix_Pocket.zip	Cores/bazset.Qix/input.json	2	Select	pad_btn_select	Coin
+Sega_System_16	SegaSystem16_Pocket.zip	Cores/bazset.SegaSystem16/input.json	1	A	pad_btn_a	Button 1
+Sega_System_16	SegaSystem16_Pocket.zip	Cores/bazset.SegaSystem16/input.json	1	B	pad_btn_b	Button 2
+Sega_System_16	SegaSystem16_Pocket.zip	Cores/bazset.SegaSystem16/input.json	1	X	pad_btn_x	Button 3
+Sega_System_16	SegaSystem16_Pocket.zip	Cores/bazset.SegaSystem16/input.json	1	Y	pad_btn_y	Button 4
+Sega_System_16	SegaSystem16_Pocket.zip	Cores/bazset.SegaSystem16/input.json	1	Select	pad_btn_select	Coin
+Sega_System_16	SegaSystem16_Pocket.zip	Cores/bazset.SegaSystem16/input.json	1	Start	pad_btn_start	Start
+Sega_System_16	SegaSystem16_Pocket.zip	Cores/bazset.SegaSystem16/input.json	1	L	pad_trig_l	2P Start
+Sega_System_16	SegaSystem16_Pocket.zip	Cores/bazset.SegaSystem16/input.json	1	R	pad_trig_r	Pause
+Sega_System_1_2	SegaSystem12_Pocket.zip	Cores/bazset.SegaSystem12/input.json	1	A	pad_btn_a	Action 1
+Sega_System_1_2	SegaSystem12_Pocket.zip	Cores/bazset.SegaSystem12/input.json	1	B	pad_btn_b	Action 2
+Sega_System_1_2	SegaSystem12_Pocket.zip	Cores/bazset.SegaSystem12/input.json	1	X	pad_btn_x	Action 3
+Sega_System_1_2	SegaSystem12_Pocket.zip	Cores/bazset.SegaSystem12/input.json	1	L	pad_trig_l	Start 2P
+Sega_System_1_2	SegaSystem12_Pocket.zip	Cores/bazset.SegaSystem12/input.json	1	R	pad_trig_r	Pause
+Sega_System_1_2	SegaSystem12_Pocket.zip	Cores/bazset.SegaSystem12/input.json	1	Start	pad_btn_start	Start 1P
+Sega_System_1_2	SegaSystem12_Pocket.zip	Cores/bazset.SegaSystem12/input.json	1	Select	pad_btn_select	Coin 1
+Sega_System_1_2	SegaSystem12_Pocket.zip	Cores/bazset.SegaSystem12/input.json	2	A	pad_btn_a	Action 1
+Sega_System_1_2	SegaSystem12_Pocket.zip	Cores/bazset.SegaSystem12/input.json	2	B	pad_btn_b	Action 2
+Sega_System_1_2	SegaSystem12_Pocket.zip	Cores/bazset.SegaSystem12/input.json	2	X	pad_btn_x	Action 3
+Sega_System_1_2	SegaSystem12_Pocket.zip	Cores/bazset.SegaSystem12/input.json	2	L	pad_trig_l	Start 1P
+Sega_System_1_2	SegaSystem12_Pocket.zip	Cores/bazset.SegaSystem12/input.json	2	R	pad_trig_r	Pause
+Sega_System_1_2	SegaSystem12_Pocket.zip	Cores/bazset.SegaSystem12/input.json	2	Start	pad_btn_start	Start 2P
+Sega_System_1_2	SegaSystem12_Pocket.zip	Cores/bazset.SegaSystem12/input.json	2	Select	pad_btn_select	Coin 2
+Sega_System_E	Sega_System_E_Pocket.zip	Cores/bazset.SegaSystemE/input.json	1	A	pad_btn_a	Action 1 / Accel.
+Sega_System_E	Sega_System_E_Pocket.zip	Cores/bazset.SegaSystemE/input.json	1	B	pad_btn_b	Action 2
+Sega_System_E	Sega_System_E_Pocket.zip	Cores/bazset.SegaSystemE/input.json	1	R	pad_trig_r	Pause
+Sega_System_E	Sega_System_E_Pocket.zip	Cores/bazset.SegaSystemE/input.json	1	Start	pad_btn_start	Start
+Sega_System_E	Sega_System_E_Pocket.zip	Cores/bazset.SegaSystemE/input.json	1	Select	pad_btn_select	Coin
+Sega_System_E	Sega_System_E_Pocket.zip	Cores/bazset.SegaSystemE/input.json	2	A	pad_btn_a	Action 1 / Accel.
+Sega_System_E	Sega_System_E_Pocket.zip	Cores/bazset.SegaSystemE/input.json	2	B	pad_btn_b	Action 2
+Sega_System_E	Sega_System_E_Pocket.zip	Cores/bazset.SegaSystemE/input.json	2	R	pad_trig_r	Pause
+Sega_System_E	Sega_System_E_Pocket.zip	Cores/bazset.SegaSystemE/input.json	2	Start	pad_btn_start	Start
+Sega_System_E	Sega_System_E_Pocket.zip	Cores/bazset.SegaSystemE/input.json	2	Select	pad_btn_select	Coin
+Seicross	Seicross_Pocket.zip	Cores/bazset.Seicross/input.json	1	A	pad_btn_a	Fire / Shoot
+Seicross	Seicross_Pocket.zip	Cores/bazset.Seicross/input.json	1	B	pad_btn_b	Jump
+Seicross	Seicross_Pocket.zip	Cores/bazset.Seicross/input.json	1	X	pad_btn_x	Service
+Seicross	Seicross_Pocket.zip	Cores/bazset.Seicross/input.json	1	L	pad_trig_l	Start 2P
+Seicross	Seicross_Pocket.zip	Cores/bazset.Seicross/input.json	1	R	pad_trig_r	Pause
+Seicross	Seicross_Pocket.zip	Cores/bazset.Seicross/input.json	1	Start	pad_btn_start	Start 1P
+Seicross	Seicross_Pocket.zip	Cores/bazset.Seicross/input.json	1	Select	pad_btn_select	Coin
+Seicross	Seicross_Pocket.zip	Cores/bazset.Seicross/input.json	2	A	pad_btn_a	Fire / Shoot
+Seicross	Seicross_Pocket.zip	Cores/bazset.Seicross/input.json	2	B	pad_btn_b	Jump
+Seicross	Seicross_Pocket.zip	Cores/bazset.Seicross/input.json	2	Start	pad_btn_start	Start 2P
+Seicross	Seicross_Pocket.zip	Cores/bazset.Seicross/input.json	2	Select	pad_btn_select	Coin
+Seta_68K	Seta_68K_Arcade_Collection_Pocket.zip	Cores/bazset.Seta68K/input.json	1	A	pad_btn_a	Action 1
+Seta_68K	Seta_68K_Arcade_Collection_Pocket.zip	Cores/bazset.Seta68K/input.json	1	B	pad_btn_b	Action 2
+Seta_68K	Seta_68K_Arcade_Collection_Pocket.zip	Cores/bazset.Seta68K/input.json	1	X	pad_btn_x	Action 3
+Seta_68K	Seta_68K_Arcade_Collection_Pocket.zip	Cores/bazset.Seta68K/input.json	1	R	pad_trig_r	Pause
+Seta_68K	Seta_68K_Arcade_Collection_Pocket.zip	Cores/bazset.Seta68K/input.json	1	Start	pad_btn_start	Start
+Seta_68K	Seta_68K_Arcade_Collection_Pocket.zip	Cores/bazset.Seta68K/input.json	1	Select	pad_btn_select	Coin
+Seta_68K	Seta_68K_Arcade_Collection_Pocket.zip	Cores/bazset.Seta68K/input.json	2	A	pad_btn_a	Action 1
+Seta_68K	Seta_68K_Arcade_Collection_Pocket.zip	Cores/bazset.Seta68K/input.json	2	B	pad_btn_b	Action 2
+Seta_68K	Seta_68K_Arcade_Collection_Pocket.zip	Cores/bazset.Seta68K/input.json	2	X	pad_btn_x	Action 3
+Seta_68K	Seta_68K_Arcade_Collection_Pocket.zip	Cores/bazset.Seta68K/input.json	2	Start	pad_btn_start	Start
+Seta_68K	Seta_68K_Arcade_Collection_Pocket.zip	Cores/bazset.Seta68K/input.json	2	Select	pad_btn_select	Coin
+Seta_68K	Seta_68K_Arcade_Collection_Pocket.zip	Cores/bazset.Seta68K/input.json	3	A	pad_btn_a	Action 1
+Seta_68K	Seta_68K_Arcade_Collection_Pocket.zip	Cores/bazset.Seta68K/input.json	3	B	pad_btn_b	Action 2
+Seta_68K	Seta_68K_Arcade_Collection_Pocket.zip	Cores/bazset.Seta68K/input.json	3	X	pad_btn_x	Action 3
+Seta_68K	Seta_68K_Arcade_Collection_Pocket.zip	Cores/bazset.Seta68K/input.json	3	Start	pad_btn_start	Start
+Seta_68K	Seta_68K_Arcade_Collection_Pocket.zip	Cores/bazset.Seta68K/input.json	4	A	pad_btn_a	Action 1
+Seta_68K	Seta_68K_Arcade_Collection_Pocket.zip	Cores/bazset.Seta68K/input.json	4	B	pad_btn_b	Action 2
+Seta_68K	Seta_68K_Arcade_Collection_Pocket.zip	Cores/bazset.Seta68K/input.json	4	X	pad_btn_x	Action 3
+Seta_68K	Seta_68K_Arcade_Collection_Pocket.zip	Cores/bazset.Seta68K/input.json	4	Start	pad_btn_start	Start
+Solomons_Key	SolomonsKey_Pocket.zip	Cores/bazset.SolomonsKey/input.json	1	A	pad_btn_a	Block
+Solomons_Key	SolomonsKey_Pocket.zip	Cores/bazset.SolomonsKey/input.json	1	B	pad_btn_b	Magic
+Solomons_Key	SolomonsKey_Pocket.zip	Cores/bazset.SolomonsKey/input.json	1	X	pad_btn_x	Start 2P
+Solomons_Key	SolomonsKey_Pocket.zip	Cores/bazset.SolomonsKey/input.json	1	Start	pad_btn_start	Start 1P
+Solomons_Key	SolomonsKey_Pocket.zip	Cores/bazset.SolomonsKey/input.json	1	Select	pad_btn_select	Coin
+Solomons_Key	SolomonsKey_Pocket.zip	Cores/bazset.SolomonsKey/input.json	2	A	pad_btn_a	Block
+Solomons_Key	SolomonsKey_Pocket.zip	Cores/bazset.SolomonsKey/input.json	2	B	pad_btn_b	Magic
+Solomons_Key	SolomonsKey_Pocket.zip	Cores/bazset.SolomonsKey/input.json	2	X	pad_btn_x	Start 2P
+Solomons_Key	SolomonsKey_Pocket.zip	Cores/bazset.SolomonsKey/input.json	2	Start	pad_btn_start	Start 1P
+Solomons_Key	SolomonsKey_Pocket.zip	Cores/bazset.SolomonsKey/input.json	2	Select	pad_btn_select	Coin
+Space_Gun	SpaceGun_Pocket.zip	Cores/bazset.SpaceGun/input.json	1	A	pad_btn_a	Fire
+Space_Gun	SpaceGun_Pocket.zip	Cores/bazset.SpaceGun/input.json	1	B	pad_btn_b	Alt Fire
+Space_Gun	SpaceGun_Pocket.zip	Cores/bazset.SpaceGun/input.json	1	X	pad_btn_x	Pedal
+Space_Gun	SpaceGun_Pocket.zip	Cores/bazset.SpaceGun/input.json	1	Start	pad_btn_start	Start
+Space_Gun	SpaceGun_Pocket.zip	Cores/bazset.SpaceGun/input.json	1	Select	pad_btn_select	Coin
+Space_Gun	SpaceGun_Pocket.zip	Cores/bazset.SpaceGun/input.json	2	A	pad_btn_a	Fire
+Space_Gun	SpaceGun_Pocket.zip	Cores/bazset.SpaceGun/input.json	2	B	pad_btn_b	Alt Fire
+Space_Gun	SpaceGun_Pocket.zip	Cores/bazset.SpaceGun/input.json	2	X	pad_btn_x	Pedal
+Space_Gun	SpaceGun_Pocket.zip	Cores/bazset.SpaceGun/input.json	2	Start	pad_btn_start	Start
+Space_Gun	SpaceGun_Pocket.zip	Cores/bazset.SpaceGun/input.json	2	Select	pad_btn_select	Coin
+Sunsoft_Arcade_Collection	SunsoftArcadeCollection_Pocket.zip	Cores/bazset.IkkiSunsoft/input.json	1	A	pad_btn_a	Action 1
+Sunsoft_Arcade_Collection	SunsoftArcadeCollection_Pocket.zip	Cores/bazset.IkkiSunsoft/input.json	1	B	pad_btn_b	Action 2
+Sunsoft_Arcade_Collection	SunsoftArcadeCollection_Pocket.zip	Cores/bazset.IkkiSunsoft/input.json	1	X	pad_btn_x	Service
+Sunsoft_Arcade_Collection	SunsoftArcadeCollection_Pocket.zip	Cores/bazset.IkkiSunsoft/input.json	1	L	pad_trig_l	Start 2P
+Sunsoft_Arcade_Collection	SunsoftArcadeCollection_Pocket.zip	Cores/bazset.IkkiSunsoft/input.json	1	R	pad_trig_r	Pause
+Sunsoft_Arcade_Collection	SunsoftArcadeCollection_Pocket.zip	Cores/bazset.IkkiSunsoft/input.json	1	Start	pad_btn_start	Start 1P
+Sunsoft_Arcade_Collection	SunsoftArcadeCollection_Pocket.zip	Cores/bazset.IkkiSunsoft/input.json	1	Select	pad_btn_select	Coin
+Sunsoft_Arcade_Collection	SunsoftArcadeCollection_Pocket.zip	Cores/bazset.IkkiSunsoft/input.json	2	A	pad_btn_a	Action 1
+Sunsoft_Arcade_Collection	SunsoftArcadeCollection_Pocket.zip	Cores/bazset.IkkiSunsoft/input.json	2	B	pad_btn_b	Action 2
+Sunsoft_Arcade_Collection	SunsoftArcadeCollection_Pocket.zip	Cores/bazset.IkkiSunsoft/input.json	2	Start	pad_btn_start	Start 2P
+Sunsoft_Arcade_Collection	SunsoftArcadeCollection_Pocket.zip	Cores/bazset.IkkiSunsoft/input.json	2	Select	pad_btn_select	Coin
+Taito_F2	Taito_F2_Pocket.zip	Cores/bazset.TaitoF2/input.json	1	A	pad_btn_a	Action 1
+Taito_F2	Taito_F2_Pocket.zip	Cores/bazset.TaitoF2/input.json	1	B	pad_btn_b	Action 2
+Taito_F2	Taito_F2_Pocket.zip	Cores/bazset.TaitoF2/input.json	1	X	pad_btn_x	Action 3
+Taito_F2	Taito_F2_Pocket.zip	Cores/bazset.TaitoF2/input.json	1	Y	pad_btn_y	Action 4
+Taito_F2	Taito_F2_Pocket.zip	Cores/bazset.TaitoF2/input.json	1	L	pad_trig_l	Action 5
+Taito_F2	Taito_F2_Pocket.zip	Cores/bazset.TaitoF2/input.json	1	R	pad_trig_r	Pause
+Taito_F2	Taito_F2_Pocket.zip	Cores/bazset.TaitoF2/input.json	1	Start	pad_btn_start	Start
+Taito_F2	Taito_F2_Pocket.zip	Cores/bazset.TaitoF2/input.json	1	Select	pad_btn_select	Coin
+Taito_F2	Taito_F2_Pocket.zip	Cores/bazset.TaitoF2/input.json	2	A	pad_btn_a	Action 1
+Taito_F2	Taito_F2_Pocket.zip	Cores/bazset.TaitoF2/input.json	2	B	pad_btn_b	Action 2
+Taito_F2	Taito_F2_Pocket.zip	Cores/bazset.TaitoF2/input.json	2	X	pad_btn_x	Action 3
+Taito_F2	Taito_F2_Pocket.zip	Cores/bazset.TaitoF2/input.json	2	Y	pad_btn_y	Action 4
+Taito_F2	Taito_F2_Pocket.zip	Cores/bazset.TaitoF2/input.json	2	L	pad_trig_l	Action 5
+Taito_F2	Taito_F2_Pocket.zip	Cores/bazset.TaitoF2/input.json	2	R	pad_trig_r	Pause
+Taito_F2	Taito_F2_Pocket.zip	Cores/bazset.TaitoF2/input.json	2	Start	pad_btn_start	Start
+Taito_F2	Taito_F2_Pocket.zip	Cores/bazset.TaitoF2/input.json	2	Select	pad_btn_select	Coin
+Taito_F2	Taito_F2_Pocket.zip	Cores/bazset.TaitoF2/input.json	3	A	pad_btn_a	Action 1
+Taito_F2	Taito_F2_Pocket.zip	Cores/bazset.TaitoF2/input.json	3	B	pad_btn_b	Action 2
+Taito_F2	Taito_F2_Pocket.zip	Cores/bazset.TaitoF2/input.json	3	X	pad_btn_x	Action 3
+Taito_F2	Taito_F2_Pocket.zip	Cores/bazset.TaitoF2/input.json	3	Y	pad_btn_y	Action 4
+Taito_F2	Taito_F2_Pocket.zip	Cores/bazset.TaitoF2/input.json	3	L	pad_trig_l	Action 5
+Taito_F2	Taito_F2_Pocket.zip	Cores/bazset.TaitoF2/input.json	3	R	pad_trig_r	Pause
+Taito_F2	Taito_F2_Pocket.zip	Cores/bazset.TaitoF2/input.json	3	Start	pad_btn_start	Start
+Taito_F2	Taito_F2_Pocket.zip	Cores/bazset.TaitoF2/input.json	3	Select	pad_btn_select	Coin
+Taito_F2	Taito_F2_Pocket.zip	Cores/bazset.TaitoF2/input.json	4	A	pad_btn_a	Action 1
+Taito_F2	Taito_F2_Pocket.zip	Cores/bazset.TaitoF2/input.json	4	B	pad_btn_b	Action 2
+Taito_F2	Taito_F2_Pocket.zip	Cores/bazset.TaitoF2/input.json	4	X	pad_btn_x	Action 3
+Taito_F2	Taito_F2_Pocket.zip	Cores/bazset.TaitoF2/input.json	4	Y	pad_btn_y	Action 4
+Taito_F2	Taito_F2_Pocket.zip	Cores/bazset.TaitoF2/input.json	4	L	pad_trig_l	Action 5
+Taito_F2	Taito_F2_Pocket.zip	Cores/bazset.TaitoF2/input.json	4	R	pad_trig_r	Pause
+Taito_F2	Taito_F2_Pocket.zip	Cores/bazset.TaitoF2/input.json	4	Start	pad_btn_start	Start
+Taito_F2	Taito_F2_Pocket.zip	Cores/bazset.TaitoF2/input.json	4	Select	pad_btn_select	Coin
+Taito_L_System	Taito_L_System_Pocket.zip	Cores/bazset.TaitoLSystem/input.json	1	A	pad_btn_a	Action 1
+Taito_L_System	Taito_L_System_Pocket.zip	Cores/bazset.TaitoLSystem/input.json	1	B	pad_btn_b	Action 2
+Taito_L_System	Taito_L_System_Pocket.zip	Cores/bazset.TaitoLSystem/input.json	1	Start	pad_btn_start	Start
+Taito_L_System	Taito_L_System_Pocket.zip	Cores/bazset.TaitoLSystem/input.json	1	Select	pad_btn_select	Coin
+Taito_L_System	Taito_L_System_Pocket.zip	Cores/bazset.TaitoLSystem/input.json	1	X	pad_btn_x	Start 2P
+Taito_L_System	Taito_L_System_Pocket.zip	Cores/bazset.TaitoLSystem/input.json	1	R	pad_trig_r	Pause
+Taito_L_System	Taito_L_System_Pocket.zip	Cores/bazset.TaitoLSystem/input.json	2	A	pad_btn_a	Action 1
+Taito_L_System	Taito_L_System_Pocket.zip	Cores/bazset.TaitoLSystem/input.json	2	B	pad_btn_b	Action 2
+Taito_L_System	Taito_L_System_Pocket.zip	Cores/bazset.TaitoLSystem/input.json	2	Start	pad_btn_start	Start
+Taito_L_System	Taito_L_System_Pocket.zip	Cores/bazset.TaitoLSystem/input.json	2	Select	pad_btn_select	Coin
+Taito_L_System	Taito_L_System_Pocket.zip	Cores/bazset.TaitoLSystem/input.json	2	R	pad_trig_r	Pause
+Technos6809	Technos6809_Pocket.zip	Cores/bazset.Technos6809/input.json	1	A	pad_btn_a	Button 1
+Technos6809	Technos6809_Pocket.zip	Cores/bazset.Technos6809/input.json	1	B	pad_btn_b	Button 2
+Technos6809	Technos6809_Pocket.zip	Cores/bazset.Technos6809/input.json	1	X	pad_btn_x	Button 3
+Technos6809	Technos6809_Pocket.zip	Cores/bazset.Technos6809/input.json	1	Select	pad_btn_select	Coin
+Technos6809	Technos6809_Pocket.zip	Cores/bazset.Technos6809/input.json	1	Start	pad_btn_start	Start
+Technos6809	Technos6809_Pocket.zip	Cores/bazset.Technos6809/input.json	1	R	pad_trig_r	2P Start
+The_Berlin_Wall	BerlinWall_Pocket.zip	Cores/bazset.BerlinWall/input.json	1	A	pad_btn_a	Dig
+The_Berlin_Wall	BerlinWall_Pocket.zip	Cores/bazset.BerlinWall/input.json	1	B	pad_btn_b	Fill
+The_Berlin_Wall	BerlinWall_Pocket.zip	Cores/bazset.BerlinWall/input.json	1	X	pad_btn_x	Mystery
+The_Berlin_Wall	BerlinWall_Pocket.zip	Cores/bazset.BerlinWall/input.json	1	R	pad_trig_r	Pause
+The_Berlin_Wall	BerlinWall_Pocket.zip	Cores/bazset.BerlinWall/input.json	1	Start	pad_btn_start	Start
+The_Berlin_Wall	BerlinWall_Pocket.zip	Cores/bazset.BerlinWall/input.json	1	Select	pad_btn_select	Coin
+The_Berlin_Wall	BerlinWall_Pocket.zip	Cores/bazset.BerlinWall/input.json	2	A	pad_btn_a	Dig
+The_Berlin_Wall	BerlinWall_Pocket.zip	Cores/bazset.BerlinWall/input.json	2	B	pad_btn_b	Fill
+The_Berlin_Wall	BerlinWall_Pocket.zip	Cores/bazset.BerlinWall/input.json	2	X	pad_btn_x	Mystery
+The_Berlin_Wall	BerlinWall_Pocket.zip	Cores/bazset.BerlinWall/input.json	2	R	pad_trig_r	Pause
+The_Berlin_Wall	BerlinWall_Pocket.zip	Cores/bazset.BerlinWall/input.json	2	Start	pad_btn_start	Start
+The_Berlin_Wall	BerlinWall_Pocket.zip	Cores/bazset.BerlinWall/input.json	2	Select	pad_btn_select	Coin
+The_Outfoxies	Outfoxies_Pocket.zip	Cores/bazset.Outfoxies/input.json	1	A	pad_btn_a	Button 1
+The_Outfoxies	Outfoxies_Pocket.zip	Cores/bazset.Outfoxies/input.json	1	B	pad_btn_b	Button 2
+The_Outfoxies	Outfoxies_Pocket.zip	Cores/bazset.Outfoxies/input.json	1	X	pad_btn_x	Button 3
+The_Outfoxies	Outfoxies_Pocket.zip	Cores/bazset.Outfoxies/input.json	1	Start	pad_btn_start	Start 1P
+The_Outfoxies	Outfoxies_Pocket.zip	Cores/bazset.Outfoxies/input.json	1	Select	pad_btn_select	Coin
+The_Outfoxies	Outfoxies_Pocket.zip	Cores/bazset.Outfoxies/input.json	2	A	pad_btn_a	Button 1
+The_Outfoxies	Outfoxies_Pocket.zip	Cores/bazset.Outfoxies/input.json	2	B	pad_btn_b	Button 2
+The_Outfoxies	Outfoxies_Pocket.zip	Cores/bazset.Outfoxies/input.json	2	X	pad_btn_x	Button 3
+The_Outfoxies	Outfoxies_Pocket.zip	Cores/bazset.Outfoxies/input.json	2	Start	pad_btn_start	Start 2P
+The_Outfoxies	Outfoxies_Pocket.zip	Cores/bazset.Outfoxies/input.json	2	Select	pad_btn_select	Coin
+Toaplan68K	Toaplan68K_Pocket.zip	Cores/bazset.Toaplan68K/input.json	1	A	pad_btn_a	Button 1
+Toaplan68K	Toaplan68K_Pocket.zip	Cores/bazset.Toaplan68K/input.json	1	B	pad_btn_b	Button 2
+Toaplan68K	Toaplan68K_Pocket.zip	Cores/bazset.Toaplan68K/input.json	1	X	pad_btn_x	Button 3
+Toaplan68K	Toaplan68K_Pocket.zip	Cores/bazset.Toaplan68K/input.json	1	Y	pad_btn_y	Button 4
+Toaplan68K	Toaplan68K_Pocket.zip	Cores/bazset.Toaplan68K/input.json	1	Select	pad_btn_select	Coin
+Toaplan68K	Toaplan68K_Pocket.zip	Cores/bazset.Toaplan68K/input.json	1	Start	pad_btn_start	Start
+Toaplan68K	Toaplan68K_Pocket.zip	Cores/bazset.Toaplan68K/input.json	1	L	pad_trig_l	2P Start / Bet
+Toaplan68K	Toaplan68K_Pocket.zip	Cores/bazset.Toaplan68K/input.json	1	R	pad_trig_r	Pause
+Toki	Toki_Pocket.zip	Cores/bazset.toki_bazset/input.json	1	A	pad_btn_a	Fire
+Toki	Toki_Pocket.zip	Cores/bazset.toki_bazset/input.json	1	B	pad_btn_b	Jump
+Toki	Toki_Pocket.zip	Cores/bazset.toki_bazset/input.json	1	R	pad_trig_r	Pause
+Toki	Toki_Pocket.zip	Cores/bazset.toki_bazset/input.json	1	Start	pad_btn_start	Start
+Toki	Toki_Pocket.zip	Cores/bazset.toki_bazset/input.json	1	Select	pad_btn_select	Coin
+Toki	Toki_Pocket.zip	Cores/bazset.toki_bazset/input.json	1	L	pad_trig_l	Capture High Scores
+Toki	Toki_Pocket.zip	Cores/bazset.toki_bazset/input.json	2	A	pad_btn_a	Fire
+Toki	Toki_Pocket.zip	Cores/bazset.toki_bazset/input.json	2	B	pad_btn_b	Jump
+Toki	Toki_Pocket.zip	Cores/bazset.toki_bazset/input.json	2	R	pad_trig_r	Pause
+Toki	Toki_Pocket.zip	Cores/bazset.toki_bazset/input.json	2	Start	pad_btn_start	Start
+Toki	Toki_Pocket.zip	Cores/bazset.toki_bazset/input.json	2	Select	pad_btn_select	Coin
+UPL_Arcade_Collection	UPL_Arcade_Collection_Pocket.zip	Cores/bazset.UPLArcade/input.json	1	A	pad_btn_a	Action 1
+UPL_Arcade_Collection	UPL_Arcade_Collection_Pocket.zip	Cores/bazset.UPLArcade/input.json	1	B	pad_btn_b	Action 2
+UPL_Arcade_Collection	UPL_Arcade_Collection_Pocket.zip	Cores/bazset.UPLArcade/input.json	1	R	pad_trig_r	Start 2P
+UPL_Arcade_Collection	UPL_Arcade_Collection_Pocket.zip	Cores/bazset.UPLArcade/input.json	1	Start	pad_btn_start	Start
+UPL_Arcade_Collection	UPL_Arcade_Collection_Pocket.zip	Cores/bazset.UPLArcade/input.json	1	Select	pad_btn_select	Coin
+UPL_Arcade_Collection	UPL_Arcade_Collection_Pocket.zip	Cores/bazset.UPLArcade/input.json	2	A	pad_btn_a	Action 1
+UPL_Arcade_Collection	UPL_Arcade_Collection_Pocket.zip	Cores/bazset.UPLArcade/input.json	2	B	pad_btn_b	Action 2
+UPL_Arcade_Collection	UPL_Arcade_Collection_Pocket.zip	Cores/bazset.UPLArcade/input.json	2	R	pad_trig_r	Start 2P
+UPL_Arcade_Collection	UPL_Arcade_Collection_Pocket.zip	Cores/bazset.UPLArcade/input.json	2	Start	pad_btn_start	Start
+UPL_Arcade_Collection	UPL_Arcade_Collection_Pocket.zip	Cores/bazset.UPLArcade/input.json	2	Select	pad_btn_select	Coin
+Wizard_of_Wor	WizardOfWor_Pocket.zip	Cores/bazset.Wizard of Wor/input.json	1	A	pad_btn_a	Fire
+Wizard_of_Wor	WizardOfWor_Pocket.zip	Cores/bazset.Wizard of Wor/input.json	1	B	pad_btn_b	Button 2
+Wizard_of_Wor	WizardOfWor_Pocket.zip	Cores/bazset.Wizard of Wor/input.json	1	Start	pad_btn_start	Player 1 Start
+Wizard_of_Wor	WizardOfWor_Pocket.zip	Cores/bazset.Wizard of Wor/input.json	1	Select	pad_btn_select	Coin
+Wizard_of_Wor	WizardOfWor_Pocket.zip	Cores/bazset.Wizard of Wor/input.json	1	L	pad_trig_l	Player 2 Start
+Wizard_of_Wor	WizardOfWor_Pocket.zip	Cores/bazset.Wizard of Wor/input.json	2	A	pad_btn_a	Fire
+Wizard_of_Wor	WizardOfWor_Pocket.zip	Cores/bazset.Wizard of Wor/input.json	2	B	pad_btn_b	Button 2
+Wizard_of_Wor	WizardOfWor_Pocket.zip	Cores/bazset.Wizard of Wor/input.json	2	Start	pad_btn_start	Player 2 Start
+Wizard_of_Wor	WizardOfWor_Pocket.zip	Cores/bazset.Wizard of Wor/input.json	2	Select	pad_btn_select	Coin
+Zero_Team_USA	ZeroTeamUSA_Pocket.zip	Cores/bazset.ZeroTeamUSA/input.json	1	A	pad_btn_a	Attack
+Zero_Team_USA	ZeroTeamUSA_Pocket.zip	Cores/bazset.ZeroTeamUSA/input.json	1	B	pad_btn_b	Jump
+Zero_Team_USA	ZeroTeamUSA_Pocket.zip	Cores/bazset.ZeroTeamUSA/input.json	1	R	pad_trig_r	Pause
+Zero_Team_USA	ZeroTeamUSA_Pocket.zip	Cores/bazset.ZeroTeamUSA/input.json	1	Start	pad_btn_start	Start
+Zero_Team_USA	ZeroTeamUSA_Pocket.zip	Cores/bazset.ZeroTeamUSA/input.json	1	Select	pad_btn_select	Coin
+Zero_Team_USA	ZeroTeamUSA_Pocket.zip	Cores/bazset.ZeroTeamUSA/input.json	2	A	pad_btn_a	Attack
+Zero_Team_USA	ZeroTeamUSA_Pocket.zip	Cores/bazset.ZeroTeamUSA/input.json	2	B	pad_btn_b	Jump
+Zero_Team_USA	ZeroTeamUSA_Pocket.zip	Cores/bazset.ZeroTeamUSA/input.json	2	R	pad_trig_r	Pause
+Zero_Team_USA	ZeroTeamUSA_Pocket.zip	Cores/bazset.ZeroTeamUSA/input.json	2	Start	pad_btn_start	Start
+Zero_Team_USA	ZeroTeamUSA_Pocket.zip	Cores/bazset.ZeroTeamUSA/input.json	2	Select	pad_btn_select	Coin
+Zero_Team_USA	ZeroTeamUSA_Pocket.zip	Cores/bazset.ZeroTeamUSA/input.json	3	A	pad_btn_a	Attack
+Zero_Team_USA	ZeroTeamUSA_Pocket.zip	Cores/bazset.ZeroTeamUSA/input.json	3	B	pad_btn_b	Jump
+Zero_Team_USA	ZeroTeamUSA_Pocket.zip	Cores/bazset.ZeroTeamUSA/input.json	3	R	pad_trig_r	Pause
+Zero_Team_USA	ZeroTeamUSA_Pocket.zip	Cores/bazset.ZeroTeamUSA/input.json	3	Start	pad_btn_start	Start
+Zero_Team_USA	ZeroTeamUSA_Pocket.zip	Cores/bazset.ZeroTeamUSA/input.json	3	Select	pad_btn_select	Coin
+Zero_Team_USA	ZeroTeamUSA_Pocket.zip	Cores/bazset.ZeroTeamUSA/input.json	4	A	pad_btn_a	Attack
+Zero_Team_USA	ZeroTeamUSA_Pocket.zip	Cores/bazset.ZeroTeamUSA/input.json	4	B	pad_btn_b	Jump
+Zero_Team_USA	ZeroTeamUSA_Pocket.zip	Cores/bazset.ZeroTeamUSA/input.json	4	R	pad_trig_r	Pause
+Zero_Team_USA	ZeroTeamUSA_Pocket.zip	Cores/bazset.ZeroTeamUSA/input.json	4	Start	pad_btn_start	Start
+Zero_Team_USA	ZeroTeamUSA_Pocket.zip	Cores/bazset.ZeroTeamUSA/input.json	4	Select	pad_btn_select	Coin

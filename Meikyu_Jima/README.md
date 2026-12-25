@@ -57,6 +57,52 @@ This project targets the original Japanese arcade edition (MAME set <code>kikcub
 
 <a name="arcade-gallery"></a>
 
+<!-- BAZSET_MAME_SCREENSHOTS_START -->
+## Game-by-game arcade screenshots
+
+One original-arcade screenshot for **each checked-in MRA set** in this core. Regional, revision and bootleg MRA variants remain separate. Additional custom-builder entries have one representative screenshot for the game. These are historical MAME images, **not BAZSET Pocket captures**. Each image links to the matching MAME machine record.
+
+<table>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/kikcubic"><img src="../docs/assets/references/meikyu_jima/mame/kikcubic.png" alt="Meikyu Jima (Japan) — original arcade gameplay screenshot" width="220"></a><br><b>Meikyu Jima (Japan)</b><br><a href="https://data.spludlow.co.uk/mame/machine/kikcubic">MAME set: kikcubic</a></td></tr>
+</table>
+
+*Screenshot source: [Spludlow Data Web — MAME machine database](https://data.spludlow.co.uk/). Image attribution and exact set-name mapping are recorded in [SCREENSHOT_SOURCE_AUDIT.tsv](../docs/SCREENSHOT_SOURCE_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_SCREENSHOTS_END -->
+
+<!-- BAZSET_MAME_METADATA_START -->
+## Verified original arcade game and hardware data
+
+The following fields are taken from the matching MAME machine record. They describe the original arcade set, **not Pocket compatibility, Pocket controls, or BAZSET test results**.
+
+<table>
+<thead><tr><th>MAME set</th><th>MAME title</th><th>Year</th><th>Manufacturer</th><th>Players</th><th>Original display</th><th>CPU</th><th>Audio devices</th><th>Original controls</th></tr></thead><tbody>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/kikcubic">kikcubic</a></td><td>Meikyu Jima (Japan)</td><td>1988</td><td>Irem</td><td>2</td><td>384×256, rotate 0°, 55.02 Hz</td><td>Zilog Z80 @ 3.58 MHz</td><td>YM2151 OPM @ 3.58 MHz; 8-Bit R-2R DAC</td><td>joy 4-way, 2 button(s)</td></tr>
+</tbody></table>
+
+*Source: [Spludlow Data Web MAME machine records](https://data.spludlow.co.uk/). The exact set-by-set values and source URLs are recorded in [MAME_METADATA_AUDIT.tsv](../docs/MAME_METADATA_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_METADATA_END -->
+
+<!-- BAZSET_POCKET_INPUT_START -->
+## Analogue Pocket button mappings
+
+This table is transcribed from the input.json inside the shipped [MeikyuJima_Pocket.zip](MeikyuJima_Pocket.zip). It documents the core's explicit Pocket button mappings; it does not infer D-pad or analog behavior.
+
+| Pocket input | Controller 1 | Controller 2 |
+|---|---|---|
+| A | Action 1 | Action 1 |
+| B | Action 2 | Action 2 |
+| Start | Start | Start |
+| Select | Coin | Coin |
+| X | Start 2P | — |
+| L | Service | — |
+| R | Pause | — |
+
+*Packaged definition: Cores/bazset.MeikyuJima/input.json. Original arcade controls are documented separately in the MAME reference table above.*
+
+<!-- BAZSET_POCKET_INPUT_END -->
+
 ## 📸 Artwork & arcade references
 
 <p align="center"><img src="../docs/assets/arcade/meikyu_jima/marquee-color.webp" alt="Colour Japanese-title Meikyū Jima marquee" width="680"></p>

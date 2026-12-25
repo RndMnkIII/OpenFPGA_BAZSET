@@ -136,3 +136,15 @@ Archival arcade artwork, MAME/reference screenshots and explicitly labeled upstr
 - Nintendo VS. System: platform artwork supplied by the BAZSET owner.
 - Toaplan 68k Multicore: platform artwork supplied by the BAZSET owner.
 - Sega System 16: platform artwork supplied by the BAZSET owner.
+
+## MAME screenshot collection
+
+The game READMEs now include one representative MAME screenshot for every checked-in MRA recipe/set, plus 16 additional supported game/set entries without individual MRA recipes (six custom-builder single-game projects, four CPS3 titles, four UPL sets and two Galaxian-family sets). Regional, revision and bootleg sets remain separate where they have separate MRA recipes; this avoids silently omitting a selectable set.
+
+- **889 screenshot records:** 873 checked-in MRA recipe/set entries, six custom-builder single-game entries, four additional CPS3 titles, four additional UPL sets and two additional Galaxian-family sets.
+- **Image location:** `<core-slug>/mame/<MAME-setname>.png` under this directory.
+- **Source:** [Spludlow Data Web — MAME machine database](https://data.spludlow.co.uk/). Each README image links to its exact machine record.
+- **Screenshot audit:** [SCREENSHOT_SOURCE_AUDIT.tsv](../../SCREENSHOT_SOURCE_AUDIT.tsv) records the game/core name, exact MAME set name, source URL, image dimensions, file size and SHA-256.
+- **Game/hardware audit:** [MAME_METADATA_AUDIT.tsv](../../MAME_METADATA_AUDIT.tsv) records the MAME title, year, manufacturer, player count, original display, CPU, audio devices, original controls and source URL for the same 889 entries.
+- **Pocket input audit:** [POCKET_INPUT_MAPPING_AUDIT.tsv](../../POCKET_INPUT_MAPPING_AUDIT.tsv) records the explicit button mappings extracted from each shipped core ZIP. The README tables distinguish these Pocket mappings from original arcade controls; cores with empty custom mappings are labelled instead of guessed.
+- **Qualification:** These are historical MAME screenshots, not captures from the BAZSET Analogue Pocket cores. MAME machine records identify the source set; the stored snapshot itself may have been captured by an earlier MAME version. Game artwork remains the property of its respective rights holders.

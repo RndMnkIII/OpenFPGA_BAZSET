@@ -51,6 +51,51 @@ Race classic sports cars along winding, timed courses in Kaneko's 1995 overhead 
 
 <a name="arcade-gallery"></a>
 
+<!-- BAZSET_MAME_SCREENSHOTS_START -->
+## Game-by-game arcade screenshots
+
+One original-arcade screenshot for **each checked-in MRA set** in this core. Regional, revision and bootleg MRA variants remain separate. Additional custom-builder entries have one representative screenshot for the game. These are historical MAME images, **not BAZSET Pocket captures**. Each image links to the matching MAME machine record.
+
+<table>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/gtmr2a"><img src="../docs/assets/references/great_1000_miles_rally_2/mame/gtmr2a.png" alt="Great 1000 Miles Rally 2 — original arcade gameplay screenshot" width="220"></a><br><b>Great 1000 Miles Rally 2</b><br><a href="https://data.spludlow.co.uk/mame/machine/gtmr2a">MAME set: gtmr2a</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/gtmr2u"><img src="../docs/assets/references/great_1000_miles_rally_2/mame/gtmr2u.png" alt="Great 1000 Miles Rally 2 (USA) — original arcade gameplay screenshot" width="220"></a><br><b>Great 1000 Miles Rally 2 (USA)</b><br><a href="https://data.spludlow.co.uk/mame/machine/gtmr2u">MAME set: gtmr2u</a></td></tr>
+</table>
+
+*Screenshot source: [Spludlow Data Web — MAME machine database](https://data.spludlow.co.uk/). Image attribution and exact set-name mapping are recorded in [SCREENSHOT_SOURCE_AUDIT.tsv](../docs/SCREENSHOT_SOURCE_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_SCREENSHOTS_END -->
+
+<!-- BAZSET_MAME_METADATA_START -->
+## Verified original arcade game and hardware data
+
+The following fields are taken from the matching MAME machine record. They describe the original arcade set, **not Pocket compatibility, Pocket controls, or BAZSET test results**.
+
+<table>
+<thead><tr><th>MAME set</th><th>MAME title</th><th>Year</th><th>Manufacturer</th><th>Players</th><th>Original display</th><th>CPU</th><th>Audio devices</th><th>Original controls</th></tr></thead><tbody>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/gtmr2u">gtmr2u</a></td><td>Great 1000 Miles Rally 2 USA (95/07/11)</td><td>1995</td><td>Kaneko</td><td>2</td><td>320×240, rotate 0°, 60.00 Hz</td><td>Motorola MC68000 @ 16.00 MHz</td><td>OKI MSM6295 ADPCM @ 2.00 MHz</td><td>joy 8-way, 8 button(s); dial; paddle; joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/gtmr2a">gtmr2a</a></td><td>Mille Miglia 2: Great 1000 Miles Rally (95/04/04)</td><td>1995</td><td>Kaneko</td><td>2</td><td>320×240, rotate 0°, 60.00 Hz</td><td>Motorola MC68000 @ 16.00 MHz</td><td>OKI MSM6295 ADPCM @ 2.00 MHz</td><td>joy 8-way, 8 button(s); dial; paddle; joy 8-way, 2 button(s)</td></tr>
+</tbody></table>
+
+*Source: [Spludlow Data Web MAME machine records](https://data.spludlow.co.uk/). The exact set-by-set values and source URLs are recorded in [MAME_METADATA_AUDIT.tsv](../docs/MAME_METADATA_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_METADATA_END -->
+
+<!-- BAZSET_POCKET_INPUT_START -->
+## Analogue Pocket button mappings
+
+This table is transcribed from the input.json inside the shipped [Great1000MilesRally2_Pocket.zip](Great1000MilesRally2_Pocket.zip). It documents the core's explicit Pocket button mappings; it does not infer D-pad or analog behavior.
+
+| Pocket input | Controller 1 | Controller 2 |
+|---|---|---|
+| Y | Brake | Brake |
+| B | Accelerate | Accelerate |
+| L | Pause | Pause |
+| Start | Start | Start |
+| Select | Coin | Coin |
+
+*Packaged definition: Cores/bazset.Rally2/input.json. Original arcade controls are documented separately in the MAME reference table above.*
+
+<!-- BAZSET_POCKET_INPUT_END -->
+
 ## Screenshots & arcade artwork
 
 <details>

@@ -69,6 +69,55 @@ A collection of three vertical arcade shooters and bonus maze game Maze of Flott
 
 <a name="arcade-gallery"></a>
 
+<!-- BAZSET_MAME_SCREENSHOTS_START -->
+## Game-by-game arcade screenshots
+
+One original-arcade screenshot for **each checked-in MRA set** in this core. Regional, revision and bootleg MRA variants remain separate. Additional custom-builder entries have one representative screenshot for the game. These are historical MAME images, **not BAZSET Pocket captures**. Each image links to the matching MAME machine record.
+
+<table>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/asukaj"><img src="../docs/assets/references/asuka_and_asuka/mame/asukaj.png" alt="Asuka &amp; Asuka (Japan) — original arcade gameplay screenshot" width="220"></a><br><b>Asuka &amp; Asuka (Japan)</b><br><a href="https://data.spludlow.co.uk/mame/machine/asukaj">MAME set: asukaj</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/asuka"><img src="../docs/assets/references/asuka_and_asuka/mame/asuka.png" alt="Asuka &amp; Asuka (World) — original arcade gameplay screenshot" width="220"></a><br><b>Asuka &amp; Asuka (World)</b><br><a href="https://data.spludlow.co.uk/mame/machine/asuka">MAME set: asuka</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/earthjkr"><img src="../docs/assets/references/asuka_and_asuka/mame/earthjkr.png" alt="Earth Joker — original arcade gameplay screenshot" width="220"></a><br><b>Earth Joker</b><br><a href="https://data.spludlow.co.uk/mame/machine/earthjkr">MAME set: earthjkr</a></td></tr>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/galmedes"><img src="../docs/assets/references/asuka_and_asuka/mame/galmedes.png" alt="Galmedes — original arcade gameplay screenshot" width="220"></a><br><b>Galmedes</b><br><a href="https://data.spludlow.co.uk/mame/machine/galmedes">MAME set: galmedes</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/mofflott"><img src="../docs/assets/references/asuka_and_asuka/mame/mofflott.png" alt="Maze of Flott (Japan) — original arcade gameplay screenshot" width="220"></a><br><b>Maze of Flott (Japan)</b><br><a href="https://data.spludlow.co.uk/mame/machine/mofflott">MAME set: mofflott</a></td></tr>
+</table>
+
+*Screenshot source: [Spludlow Data Web — MAME machine database](https://data.spludlow.co.uk/). Image attribution and exact set-name mapping are recorded in [SCREENSHOT_SOURCE_AUDIT.tsv](../docs/SCREENSHOT_SOURCE_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_SCREENSHOTS_END -->
+
+<!-- BAZSET_MAME_METADATA_START -->
+## Verified original arcade game and hardware data
+
+The following fields are taken from the matching MAME machine record. They describe the original arcade set, **not Pocket compatibility, Pocket controls, or BAZSET test results**.
+
+<table>
+<thead><tr><th>MAME set</th><th>MAME title</th><th>Year</th><th>Manufacturer</th><th>Players</th><th>Original display</th><th>CPU</th><th>Audio devices</th><th>Original controls</th></tr></thead><tbody>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/asukaj">asukaj</a></td><td>Asuka &amp; Asuka (Japan, rev 1)</td><td>1988</td><td>Taito</td><td>2</td><td>320×240, rotate 270°, 60.00 Hz</td><td>Motorola MC68000 @ 8.00 MHz; Zilog Z80 @ 4.00 MHz</td><td>YM2151 OPM @ 4.00 MHz; OKI MSM5205 ADPCM @ 384.0 kHz</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/asuka">asuka</a></td><td>Asuka &amp; Asuka (World)</td><td>1988</td><td>Taito</td><td>2</td><td>320×240, rotate 270°, 60.00 Hz</td><td>Motorola MC68000 @ 8.00 MHz; Zilog Z80 @ 4.00 MHz</td><td>YM2151 OPM @ 4.00 MHz; OKI MSM5205 ADPCM @ 384.0 kHz</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/galmedes">galmedes</a></td><td>Galmedes (Japan)</td><td>1992</td><td>Visco</td><td>2</td><td>320×240, rotate 270°, 60.00 Hz</td><td>Motorola MC68000 @ 8.00 MHz; Zilog Z80 @ 4.00 MHz</td><td>YM2151 OPM @ 4.00 MHz; OKI MSM5205 ADPCM @ 384.0 kHz</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/mofflott">mofflott</a></td><td>Maze of Flott (Japan)</td><td>1989</td><td>Taito</td><td>2</td><td>320×240, rotate 270°, 60.00 Hz</td><td>Motorola MC68000 @ 8.00 MHz; Zilog Z80 @ 4.00 MHz</td><td>YM2151 OPM @ 4.00 MHz; OKI MSM5205 ADPCM @ 384.0 kHz</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/earthjkr">earthjkr</a></td><td>U.N. Defense Force: Earth Joker (US / Japan, set 1)</td><td>1993</td><td>Visco</td><td>2</td><td>320×240, rotate 270°, 60.00 Hz</td><td>Motorola MC68000 @ 8.00 MHz; Zilog Z80 @ 4.00 MHz</td><td>YM2151 OPM @ 4.00 MHz; OKI MSM5205 ADPCM @ 384.0 kHz</td><td>joy 8-way, 2 button(s)</td></tr>
+</tbody></table>
+
+*Source: [Spludlow Data Web MAME machine records](https://data.spludlow.co.uk/). The exact set-by-set values and source URLs are recorded in [MAME_METADATA_AUDIT.tsv](../docs/MAME_METADATA_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_METADATA_END -->
+
+<!-- BAZSET_POCKET_INPUT_START -->
+## Analogue Pocket button mappings
+
+This table is transcribed from the input.json inside the shipped [Asuka_Pocket.zip](Asuka_Pocket.zip). It documents the core's explicit Pocket button mappings; it does not infer D-pad or analog behavior.
+
+| Pocket input | Controller 1 | Controller 2 |
+|---|---|---|
+| A | Fire | Fire |
+| B | Bomb | Bomb |
+| Start | Start | Start |
+| Select | Coin | Coin |
+| R | Service | Service |
+
+*Packaged definition: Cores/bazset.Asuka/input.json. Original arcade controls are documented separately in the MAME reference table above.*
+
+<!-- BAZSET_POCKET_INPUT_END -->
+
 ## Asuka & Asuka — original arcade artwork & screenshots
 
 <details>

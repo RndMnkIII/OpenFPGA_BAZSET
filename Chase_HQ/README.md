@@ -26,6 +26,10 @@
 
 ---
 
+## Welcome to Chase H.Q.!
+
+This BAZSET core brings Taito's 1988 pursuit-driving arcade game to the Analogue Pocket. Original cabinet controls and the shipped Pocket button assignments are documented separately below.
+
 ## Game information
 
 Take the wheel of an undercover police car and chase suspects across winding, traffic-filled roads. Catch up before the clock expires, then stop the fugitive by making contact with their vehicle. Manage your gears, speed and limited turbo boosts as the pursuit heats up.
@@ -50,6 +54,52 @@ Take the wheel of an undercover police car and chase suspects across winding, tr
 </table>
 
 *Historical arcade references from the [LaunchBox Games Database](https://gamesdb.launchbox-app.com/games/images/23042-chase-hq), not captures from the Pocket core. Original imagery belongs to its respective rights holders.*
+
+<!-- BAZSET_MAME_SCREENSHOTS_START -->
+## Game-by-game arcade screenshots
+
+One original-arcade screenshot for **each checked-in MRA set** in this core. Regional, revision and bootleg MRA variants remain separate. Additional custom-builder entries have one representative screenshot for the game. These are historical MAME images, **not BAZSET Pocket captures**. Each image links to the matching MAME machine record.
+
+<table>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/chasehq"><img src="../docs/assets/references/chase_hq/mame/chasehq.png" alt="Chase H.Q. (World) — original arcade gameplay screenshot" width="220"></a><br><b>Chase H.Q. (World)</b><br><a href="https://data.spludlow.co.uk/mame/machine/chasehq">MAME set: chasehq</a></td></tr>
+</table>
+
+*Screenshot source: [Spludlow Data Web — MAME machine database](https://data.spludlow.co.uk/). Image attribution and exact set-name mapping are recorded in [SCREENSHOT_SOURCE_AUDIT.tsv](../docs/SCREENSHOT_SOURCE_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_SCREENSHOTS_END -->
+
+<!-- BAZSET_MAME_METADATA_START -->
+## Verified original arcade game and hardware data
+
+The following fields are taken from the matching MAME machine record. They describe the original arcade set, **not Pocket compatibility, Pocket controls, or BAZSET test results**.
+
+<table>
+<thead><tr><th>MAME set</th><th>MAME title</th><th>Year</th><th>Manufacturer</th><th>Players</th><th>Original display</th><th>CPU</th><th>Audio devices</th><th>Original controls</th></tr></thead><tbody>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/chasehq">chasehq</a></td><td>Chase H.Q. (World)</td><td>1988</td><td>Taito</td><td>1</td><td>320×240, rotate 0°, 60.06 Hz</td><td>Motorola MC68000 @ 12.00 MHz; Zilog Z80 @ 4.00 MHz</td><td>YM2610 OPNB @ 8.00 MHz; Volume Filter</td><td>dial, 4 button(s); paddle; pedal</td></tr>
+</tbody></table>
+
+*Source: [Spludlow Data Web MAME machine records](https://data.spludlow.co.uk/). The exact set-by-set values and source URLs are recorded in [MAME_METADATA_AUDIT.tsv](../docs/MAME_METADATA_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_METADATA_END -->
+
+<!-- BAZSET_POCKET_INPUT_START -->
+## Analogue Pocket button mappings
+
+This table is transcribed from the input.json inside the shipped [ChaseHQ_Pocket.zip](ChaseHQ_Pocket.zip). It documents the core's explicit Pocket button mappings; it does not infer D-pad or analog behavior.
+
+| Pocket input | Controller 1 |
+|---|---|
+| B | Accelerate |
+| Y | Brake |
+| A | Turbo |
+| R | Gear |
+| L | Service |
+| Start | Start |
+| Select | Coin |
+
+*Packaged definition: Cores/bazset.ChaseHQ/input.json. Original arcade controls are documented separately in the MAME reference table above.*
+
+<!-- BAZSET_POCKET_INPUT_END -->
 
 ## Did you know?
 

@@ -57,6 +57,50 @@ Guide Dana through puzzle-packed rooms, create and break blocks, dodge enemies a
 
 <a name="arcade-gallery"></a>
 
+<!-- BAZSET_MAME_SCREENSHOTS_START -->
+## Game-by-game arcade screenshots
+
+One original-arcade screenshot for **each checked-in MRA set** in this core. Regional, revision and bootleg MRA variants remain separate. Additional custom-builder entries have one representative screenshot for the game. These are historical MAME images, **not BAZSET Pocket captures**. Each image links to the matching MAME machine record.
+
+<table>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/solomon"><img src="../docs/assets/references/solomons_key/mame/solomon.png" alt="Solomon&#x27;s Key (arcade) — original arcade gameplay screenshot" width="220"></a><br><b>Solomon&#x27;s Key (arcade)</b><br><a href="https://data.spludlow.co.uk/mame/machine/solomon">MAME set: solomon</a></td></tr>
+</table>
+
+*Screenshot source: [Spludlow Data Web — MAME machine database](https://data.spludlow.co.uk/). Image attribution and exact set-name mapping are recorded in [SCREENSHOT_SOURCE_AUDIT.tsv](../docs/SCREENSHOT_SOURCE_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_SCREENSHOTS_END -->
+
+<!-- BAZSET_MAME_METADATA_START -->
+## Verified original arcade game and hardware data
+
+The following fields are taken from the matching MAME machine record. They describe the original arcade set, **not Pocket compatibility, Pocket controls, or BAZSET test results**.
+
+<table>
+<thead><tr><th>MAME set</th><th>MAME title</th><th>Year</th><th>Manufacturer</th><th>Players</th><th>Original display</th><th>CPU</th><th>Audio devices</th><th>Original controls</th></tr></thead><tbody>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/solomon">solomon</a></td><td>Solomon&#x27;s Key (US)</td><td>1986</td><td>Tecmo</td><td>2</td><td>256×224, rotate 0°, 60.00 Hz</td><td>Zilog Z80 @ 4.00 MHz; Zilog Z80 @ 3.07 MHz</td><td>YM2149 SSG @ 1.50 MHz</td><td>joy 8-way, 2 button(s)</td></tr>
+</tbody></table>
+
+*Source: [Spludlow Data Web MAME machine records](https://data.spludlow.co.uk/). The exact set-by-set values and source URLs are recorded in [MAME_METADATA_AUDIT.tsv](../docs/MAME_METADATA_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_METADATA_END -->
+
+<!-- BAZSET_POCKET_INPUT_START -->
+## Analogue Pocket button mappings
+
+This table is transcribed from the input.json inside the shipped [SolomonsKey_Pocket.zip](SolomonsKey_Pocket.zip). It documents the core's explicit Pocket button mappings; it does not infer D-pad or analog behavior.
+
+| Pocket input | Controller 1 | Controller 2 |
+|---|---|---|
+| A | Block | Block |
+| B | Magic | Magic |
+| X | Start 2P | Start 2P |
+| Start | Start 1P | Start 1P |
+| Select | Coin | Coin |
+
+*Packaged definition: Cores/bazset.SolomonsKey/input.json. Original arcade controls are documented separately in the MAME reference table above.*
+
+<!-- BAZSET_POCKET_INPUT_END -->
+
 ## Screenshots
 
 <details>

@@ -23,6 +23,10 @@
 
 **ROM generation:** [MRA reference and compatibility notes](mra/README.md).
 
+## Welcome to Locked 'n Loaded!
+
+This BAZSET core brings Data East's 1994 arcade action game to the Analogue Pocket. The exact Pocket button assignments are transcribed from the shipped core package below.
+
 ## Game information
 
 Locked 'n Loaded is a 1994 Data East light-gun arcade game. It offers cooperative, target-practice and competitive shooting challenges for one or two players. The US version shares the Dragon Gun hardware lineage, making it a natural follow-up to the existing [Dragon Gun Pocket core](../Dragon_Gun/).
@@ -46,6 +50,69 @@ L002 preserves the working Dragon Gun-related Pocket FPGA implementation and inc
 Owner accepted L002 for release; four internal timing corners pass. Detailed two-player, Dock and external-interface checks not independently logged. Internal timing signoff does not establish physical-board or Dock qualification. The published bitstream is the exact gated L002 bitstream, unchanged for this release; the Pocket display name is simplified.
 
 <a name="play-controls"></a>
+
+<!-- BAZSET_MAME_SCREENSHOTS_START -->
+## Game-by-game arcade screenshots
+
+One original-arcade screenshot for **each checked-in MRA set** in this core. Regional, revision and bootleg MRA variants remain separate. Additional custom-builder entries have one representative screenshot for the game. These are historical MAME images, **not BAZSET Pocket captures**. Each image links to the matching MAME machine record.
+
+<table>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/lockloadu"><img src="../docs/assets/references/locked_n_loaded/mame/lockloadu.png" alt="Locked &#x27;n Loaded (builder input only) — original arcade gameplay screenshot" width="220"></a><br><b>Locked &#x27;n Loaded (builder input only)</b><br><a href="https://data.spludlow.co.uk/mame/machine/lockloadu">MAME set: lockloadu</a></td></tr>
+</table>
+
+*Screenshot source: [Spludlow Data Web — MAME machine database](https://data.spludlow.co.uk/). Image attribution and exact set-name mapping are recorded in [SCREENSHOT_SOURCE_AUDIT.tsv](../docs/SCREENSHOT_SOURCE_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_SCREENSHOTS_END -->
+
+<!-- BAZSET_MAME_METADATA_START -->
+## Verified original arcade game and hardware data
+
+The following fields are taken from the matching MAME machine record. They describe the original arcade set, **not Pocket compatibility, Pocket controls, or BAZSET test results**.
+
+<table>
+<thead><tr><th>MAME set</th><th>MAME title</th><th>Year</th><th>Manufacturer</th><th>Players</th><th>Original display</th><th>CPU</th><th>Audio devices</th><th>Original controls</th></tr></thead><tbody>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/lockloadu">lockloadu</a></td><td>Locked &#x27;n Loaded (US Master-0 Version 0.0, 1994-11-09, Dragon Gun conversion)</td><td>1994</td><td>Data East Corporation</td><td>2</td><td>320×240, rotate 0°, 57.80 Hz</td><td>ARM @ 7.00 MHz; Hudson Soft HuC6280 @ 2.69 MHz</td><td>Hudson Soft HuC6280 @ 2.69 MHz; Hudson Soft HuC6280 PSG @ 1.34 MHz; Sanyo LC7535; YM2151 OPM @ 3.58 MHz; OKI MSM6295 ADPCM @ 1.01 MHz; OKI MSM6295 ADPCM @ 2.01 MHz</td><td>lightgun, 2 button(s)</td></tr>
+</tbody></table>
+
+*Source: [Spludlow Data Web MAME machine records](https://data.spludlow.co.uk/). The exact set-by-set values and source URLs are recorded in [MAME_METADATA_AUDIT.tsv](../docs/MAME_METADATA_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_METADATA_END -->
+
+<!-- BAZSET_POCKET_INPUT_START -->
+## Analogue Pocket button mappings
+
+This table is transcribed from the input.json inside the shipped [Locked_n_Loaded_Pocket.zip](Locked_n_Loaded_Pocket.zip). It documents the core's explicit Pocket button mappings; it does not infer D-pad or analog behavior.
+
+| Pocket input | Controller 1 | Controller 2 |
+|---|---|---|
+| A | Fire | Fire |
+| B | Reload | Reload |
+| L | Pause | Pause |
+| R | Service Coin | Service Coin |
+| Start | Start | Start |
+| Select | Coin | Coin |
+
+*Packaged definition: Cores/bazset.LockedNLoaded/input.json. Original arcade controls are documented separately in the MAME reference table above.*
+
+<!-- BAZSET_POCKET_INPUT_END -->
+
+## Did you know?
+
+- MAME lists the machine as **Locked 'n Loaded (US Master-0 Version 0.0, 1994-11-09, Dragon Gun conversion)** (1994), manufacturer field **Data East Corporation**.
+- The original MAME record lists **2** player(s), with display **320×240, rotate 0°, 57.80 Hz** and controls **lightgun, 2 button(s)**.
+- The recorded hardware includes CPU **ARM @ 7.00 MHz; Hudson Soft HuC6280 @ 2.69 MHz** and audio **Hudson Soft HuC6280 @ 2.69 MHz; Hudson Soft HuC6280 PSG @ 1.34 MHz; Sanyo LC7535; YM2151 OPM @ 3.58 MHz; OKI MSM6295 ADPCM @ 1.01 MHz; OKI MSM6295 ADPCM @ 2.01 MHz**.
+
+*Source: the linked MAME machine records in the [set-by-set metadata audit](../docs/MAME_METADATA_AUDIT.tsv).*
+
+
+## Playing tips
+
+- Pocket button reference: A = Fire; B = Reload; L = Pause; R = Service Coin; Start = Start; Select = Coin. The full shipped mapping, including other controllers, is in the table above.
+- Check the matching MAME row for the selected game before playing: original joystick types and button counts vary between sets.
+- For multiplayer titles, check the Controller 2 and later columns in the Pocket mapping table; not every game uses every controller slot.
+
+*Pocket assignments are taken from the input.json inside the shipped ZIP; original cabinet controls come from the linked MAME records.*
+
 
 ## Pocket controls
 
@@ -98,5 +165,11 @@ The image above uses the owner-supplied and approved cropped title artwork. It i
 Original arcade game: Data East. FPGA development and Pocket port: BAZSET. See the [Dragon Gun project](../Dragon_Gun/) for the related hardware-core lineage. See the [build guide](BUILD.md) and [component credits and licenses](THIRD_PARTY_NOTICES.txt) for the corresponding source and preserved donor notices.
 
 [BAZSET arcade website](https://bazset.github.io/OpenFPGA_BAZSET/) • [BAZSET on GitHub](https://github.com/bazset)
+
+## Follow BAZSET
+
+- [Patreon](https://www.patreon.com/c/bazset) ? interaction, Quips and upcoming previews.
+- [Slop Goblins Discord](https://discord.gg/epjZXhukK) ? community chat.
+- [X](https://x.com/bazset_).
 
 **Happy Gaming!**

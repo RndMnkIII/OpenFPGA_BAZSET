@@ -55,6 +55,62 @@ The exact B01/P005 bitstream was owner-tested and reported working. All 76 inter
 
 <a name="arcade-gallery"></a>
 
+<!-- BAZSET_MAME_SCREENSHOTS_START -->
+## Game-by-game arcade screenshots
+
+One original-arcade screenshot for **each checked-in MRA set** in this core. Regional, revision and bootleg MRA variants remain separate. Additional custom-builder entries have one representative screenshot for the game. These are historical MAME images, **not BAZSET Pocket captures**. Each image links to the matching MAME machine record.
+
+<table>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/asoccer"><img src="../docs/assets/references/mr_do_castle_family/mame/asoccer.png" alt="American Soccer — original arcade gameplay screenshot" width="220"></a><br><b>American Soccer</b><br><a href="https://data.spludlow.co.uk/mame/machine/asoccer">MAME set: asoccer</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/dorunrun"><img src="../docs/assets/references/mr_do_castle_family/mame/dorunrun.png" alt="Do! Run Run — original arcade gameplay screenshot" width="220"></a><br><b>Do! Run Run</b><br><a href="https://data.spludlow.co.uk/mame/machine/dorunrun">MAME set: dorunrun</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/idsoccer"><img src="../docs/assets/references/mr_do_castle_family/mame/idsoccer.png" alt="Indoor Soccer — original arcade gameplay screenshot" width="220"></a><br><b>Indoor Soccer</b><br><a href="https://data.spludlow.co.uk/mame/machine/idsoccer">MAME set: idsoccer</a></td></tr>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/jjack"><img src="../docs/assets/references/mr_do_castle_family/mame/jjack.png" alt="Jumping Jack — original arcade gameplay screenshot" width="220"></a><br><b>Jumping Jack</b><br><a href="https://data.spludlow.co.uk/mame/machine/jjack">MAME set: jjack</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/kickridr"><img src="../docs/assets/references/mr_do_castle_family/mame/kickridr.png" alt="Kick Rider — original arcade gameplay screenshot" width="220"></a><br><b>Kick Rider</b><br><a href="https://data.spludlow.co.uk/mame/machine/kickridr">MAME set: kickridr</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/douni"><img src="../docs/assets/references/mr_do_castle_family/mame/douni.png" alt="Mr. Do! vs. Unicorns — original arcade gameplay screenshot" width="220"></a><br><b>Mr. Do! vs. Unicorns</b><br><a href="https://data.spludlow.co.uk/mame/machine/douni">MAME set: douni</a></td></tr>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/docastle"><img src="../docs/assets/references/mr_do_castle_family/mame/docastle.png" alt="Mr. Do&#x27;s Castle — original arcade gameplay screenshot" width="220"></a><br><b>Mr. Do&#x27;s Castle</b><br><a href="https://data.spludlow.co.uk/mame/machine/docastle">MAME set: docastle</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/dowild"><img src="../docs/assets/references/mr_do_castle_family/mame/dowild.png" alt="Mr. Do&#x27;s Wild Ride — original arcade gameplay screenshot" width="220"></a><br><b>Mr. Do&#x27;s Wild Ride</b><br><a href="https://data.spludlow.co.uk/mame/machine/dowild">MAME set: dowild</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/spiero"><img src="../docs/assets/references/mr_do_castle_family/mame/spiero.png" alt="Super Pierrot — original arcade gameplay screenshot" width="220"></a><br><b>Super Pierrot</b><br><a href="https://data.spludlow.co.uk/mame/machine/spiero">MAME set: spiero</a></td></tr>
+</table>
+
+*Screenshot source: [Spludlow Data Web — MAME machine database](https://data.spludlow.co.uk/). Image attribution and exact set-name mapping are recorded in [SCREENSHOT_SOURCE_AUDIT.tsv](../docs/SCREENSHOT_SOURCE_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_SCREENSHOTS_END -->
+
+<!-- BAZSET_MAME_METADATA_START -->
+## Verified original arcade game and hardware data
+
+The following fields are taken from the matching MAME machine record. They describe the original arcade set, **not Pocket compatibility, Pocket controls, or BAZSET test results**.
+
+<table>
+<thead><tr><th>MAME set</th><th>MAME title</th><th>Year</th><th>Manufacturer</th><th>Players</th><th>Original display</th><th>CPU</th><th>Audio devices</th><th>Original controls</th></tr></thead><tbody>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/asoccer">asoccer</a></td><td>American Soccer (Japan)</td><td>1987</td><td>Universal</td><td>2</td><td>240×192, rotate 0°, 59.66 Hz</td><td>Zilog Z80 @ 4.00 MHz</td><td>SN76489A @ 4.00 MHz; OKI MSM5205 ADPCM @ 384.0 kHz</td><td>doublejoy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/dorunrun">dorunrun</a></td><td>Do! Run Run (set 1)</td><td>1984</td><td>Universal</td><td>2</td><td>240×192, rotate 0°, 59.66 Hz</td><td>Zilog Z80 @ 4.00 MHz</td><td>SN76489A @ 4.00 MHz</td><td>joy 4-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/idsoccer">idsoccer</a></td><td>Indoor Soccer (set 1)</td><td>1985</td><td>Universal</td><td>2</td><td>240×192, rotate 0°, 59.66 Hz</td><td>Zilog Z80 @ 4.00 MHz</td><td>SN76489A @ 4.00 MHz; OKI MSM5205 ADPCM @ 384.0 kHz</td><td>doublejoy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/jjack">jjack</a></td><td>Jumping Jack</td><td>1984</td><td>Universal</td><td>2</td><td>240×192, rotate 270°, 59.66 Hz</td><td>Zilog Z80 @ 4.00 MHz</td><td>SN76489A @ 4.00 MHz</td><td>joy 4-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/kickridr">kickridr</a></td><td>Kick Rider</td><td>1984</td><td>Universal</td><td>2</td><td>240×192, rotate 0°, 59.66 Hz</td><td>Zilog Z80 @ 4.00 MHz</td><td>SN76489A @ 4.00 MHz</td><td>joy 4-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/douni">douni</a></td><td>Mr. Do! vs. Unicorns (Japan)</td><td>1983</td><td>Universal</td><td>2</td><td>240×192, rotate 270°, 59.66 Hz</td><td>Zilog Z80 @ 4.00 MHz</td><td>SN76489A @ 4.00 MHz</td><td>joy 4-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/docastle">docastle</a></td><td>Mr. Do&#x27;s Castle (set 1)</td><td>1983</td><td>Universal</td><td>2</td><td>240×192, rotate 270°, 59.66 Hz</td><td>Zilog Z80 @ 4.00 MHz</td><td>SN76489A @ 4.00 MHz</td><td>joy 4-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/dowild">dowild</a></td><td>Mr. Do&#x27;s Wild Ride</td><td>1984</td><td>Universal</td><td>2</td><td>240×192, rotate 0°, 59.66 Hz</td><td>Zilog Z80 @ 4.00 MHz</td><td>SN76489A @ 4.00 MHz</td><td>joy 4-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/spiero">spiero</a></td><td>Super Pierrot (Japan)</td><td>1987</td><td>Universal</td><td>2</td><td>240×192, rotate 0°, 59.66 Hz</td><td>Zilog Z80 @ 4.00 MHz</td><td>SN76489A @ 4.00 MHz</td><td>joy 4-way, 2 button(s)</td></tr>
+</tbody></table>
+
+*Source: [Spludlow Data Web MAME machine records](https://data.spludlow.co.uk/). The exact set-by-set values and source URLs are recorded in [MAME_METADATA_AUDIT.tsv](../docs/MAME_METADATA_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_METADATA_END -->
+
+<!-- BAZSET_POCKET_INPUT_START -->
+## Analogue Pocket button mappings
+
+This table is transcribed from the input.json inside the shipped [DoCastleFamily_Pocket.zip](DoCastleFamily_Pocket.zip). It documents the core's explicit Pocket button mappings; it does not infer D-pad or analog behavior.
+
+| Pocket input | Controller 1 | Controller 2 |
+|---|---|---|
+| A | Action 1 / Right | Action 1 / Right |
+| B | Action 2 / Down | Action 2 / Down |
+| X | Right stick: Up | Right stick: Up |
+| Y | Right stick: Left | Right stick: Left |
+| R | Pause | Pause |
+| Start | Start 1P | Start 2P |
+| Select | Coin 1 | Coin 2 |
+
+*Packaged definition: Cores/bazset.DoCastleFamily/input.json. Original arcade controls are documented separately in the MAME reference table above.*
+
+<!-- BAZSET_POCKET_INPUT_END -->
+
 ## Arcade artwork and reference
 
 <img src="artwork/docastlefamily.png" alt="Grayscale Mr. Do’s Castle arcade marquee" width="521">

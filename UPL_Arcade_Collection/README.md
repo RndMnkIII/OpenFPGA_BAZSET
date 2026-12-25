@@ -25,6 +25,10 @@
 
 ---
 
+## Welcome to UPL Arcade Collection!
+
+This core collects five UPL arcade game families across 16 supported ROM sets: Ninja-Kid II, Mutant Night, Ark Area, Atomic Robo-Kid and Omega Fighter. Related Ninja-Kid II release variants remain listed as separate ROM sets.
+
 ## Games
 
 Five UPL arcade families and 16 selectable sets in a single Arcade Multi core: colorful platforming, multidirectional combat, mechanical worlds and vertical shooting.
@@ -98,6 +102,97 @@ Risk point-blank attacks against giant enemy craft for higher scores. [MAME hard
 
 *Reference imagery: PlayStation / HAMSTER; not a Pocket capture.*
 
+<!-- BAZSET_MAME_SCREENSHOTS_START -->
+## Game-by-game arcade screenshots
+
+<details><summary>View all 16 game/set screenshots</summary>
+
+One original-arcade screenshot for **each checked-in MRA set** in this core. Regional, revision and bootleg MRA variants remain separate. Additional custom-builder entries have one representative screenshot for the game. These are historical MAME images, **not BAZSET Pocket captures**. Each image links to the matching MAME machine record.
+
+<table>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/arkarea"><img src="../docs/assets/references/upl_arcade_collection/mame/arkarea.png" alt="Ark Area — original arcade gameplay screenshot" width="220"></a><br><b>Ark Area</b><br><a href="https://data.spludlow.co.uk/mame/machine/arkarea">MAME set: arkarea</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/robokid"><img src="../docs/assets/references/upl_arcade_collection/mame/robokid.png" alt="Atomic Robo-Kid — original arcade gameplay screenshot" width="220"></a><br><b>Atomic Robo-Kid</b><br><a href="https://data.spludlow.co.uk/mame/machine/robokid">MAME set: robokid</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/robokidj"><img src="../docs/assets/references/upl_arcade_collection/mame/robokidj.png" alt="Atomic Robo-Kid (Japan Type-2 Set 1) — original arcade gameplay screenshot" width="220"></a><br><b>Atomic Robo-Kid (Japan Type-2 Set 1)</b><br><a href="https://data.spludlow.co.uk/mame/machine/robokidj">MAME set: robokidj</a></td></tr>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/robokidj2"><img src="../docs/assets/references/upl_arcade_collection/mame/robokidj2.png" alt="Atomic Robo-Kid (Japan Type-2 Set 2) — original arcade gameplay screenshot" width="220"></a><br><b>Atomic Robo-Kid (Japan Type-2 Set 2)</b><br><a href="https://data.spludlow.co.uk/mame/machine/robokidj2">MAME set: robokidj2</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/robokidj3"><img src="../docs/assets/references/upl_arcade_collection/mame/robokidj3.png" alt="Atomic Robo-Kid (Japan) — original arcade gameplay screenshot" width="220"></a><br><b>Atomic Robo-Kid (Japan)</b><br><a href="https://data.spludlow.co.uk/mame/machine/robokidj3">MAME set: robokidj3</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/jt104"><img src="../docs/assets/references/upl_arcade_collection/mame/jt104.png" alt="JT 104 / NinjaKun Ashura no Shou — original arcade gameplay screenshot" width="220"></a><br><b>JT 104 / NinjaKun Ashura no Shou</b><br><a href="https://data.spludlow.co.uk/mame/machine/jt104">MAME set: jt104</a></td></tr>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/mnight"><img src="../docs/assets/references/upl_arcade_collection/mame/mnight.png" alt="Mutant Night — original arcade gameplay screenshot" width="220"></a><br><b>Mutant Night</b><br><a href="https://data.spludlow.co.uk/mame/machine/mnight">MAME set: mnight</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/mnightj"><img src="../docs/assets/references/upl_arcade_collection/mame/mnightj.png" alt="Mutant Night (Japan) — original arcade gameplay screenshot" width="220"></a><br><b>Mutant Night (Japan)</b><br><a href="https://data.spludlow.co.uk/mame/machine/mnightj">MAME set: mnightj</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/ninjakd2a"><img src="../docs/assets/references/upl_arcade_collection/mame/ninjakd2a.png" alt="Ninja-Kid II (Set 2) — original arcade gameplay screenshot" width="220"></a><br><b>Ninja-Kid II (Set 2)</b><br><a href="https://data.spludlow.co.uk/mame/machine/ninjakd2a">MAME set: ninjakd2a</a></td></tr>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/ninjakd2b"><img src="../docs/assets/references/upl_arcade_collection/mame/ninjakd2b.png" alt="Ninja-Kid II (Set 3) — original arcade gameplay screenshot" width="220"></a><br><b>Ninja-Kid II (Set 3)</b><br><a href="https://data.spludlow.co.uk/mame/machine/ninjakd2b">MAME set: ninjakd2b</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/ninjakd2"><img src="../docs/assets/references/upl_arcade_collection/mame/ninjakd2.png" alt="Ninja-Kid II / NinjaKun Ashura no Shou (set 1) — original arcade gameplay screenshot" width="220"></a><br><b>Ninja-Kid II / NinjaKun Ashura no Shou (set 1)</b><br><a href="https://data.spludlow.co.uk/mame/machine/ninjakd2">MAME set: ninjakd2</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/ninjakd2c"><img src="../docs/assets/references/upl_arcade_collection/mame/ninjakd2c.png" alt="Ninja-Kid II / NinjaKun Ashura no Shou (set 4) — original arcade gameplay screenshot" width="220"></a><br><b>Ninja-Kid II / NinjaKun Ashura no Shou (set 4)</b><br><a href="https://data.spludlow.co.uk/mame/machine/ninjakd2c">MAME set: ninjakd2c</a></td></tr>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/omegaf"><img src="../docs/assets/references/upl_arcade_collection/mame/omegaf.png" alt="Omega Fighter — original arcade gameplay screenshot" width="220"></a><br><b>Omega Fighter</b><br><a href="https://data.spludlow.co.uk/mame/machine/omegaf">MAME set: omegaf</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/omegafa"><img src="../docs/assets/references/upl_arcade_collection/mame/omegafa.png" alt="Omega Fighter (Set 2) — original arcade gameplay screenshot" width="220"></a><br><b>Omega Fighter (Set 2)</b><br><a href="https://data.spludlow.co.uk/mame/machine/omegafa">MAME set: omegafa</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/omegafs"><img src="../docs/assets/references/upl_arcade_collection/mame/omegafs.png" alt="Omega Fighter Special — original arcade gameplay screenshot" width="220"></a><br><b>Omega Fighter Special</b><br><a href="https://data.spludlow.co.uk/mame/machine/omegafs">MAME set: omegafs</a></td></tr>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/rdaction"><img src="../docs/assets/references/upl_arcade_collection/mame/rdaction.png" alt="Rad Action / NinjaKun Ashura no Shou — original arcade gameplay screenshot" width="220"></a><br><b>Rad Action / NinjaKun Ashura no Shou</b><br><a href="https://data.spludlow.co.uk/mame/machine/rdaction">MAME set: rdaction</a></td></tr>
+</table>
+
+</details>
+
+*Screenshot source: [Spludlow Data Web — MAME machine database](https://data.spludlow.co.uk/). Image attribution and exact set-name mapping are recorded in [SCREENSHOT_SOURCE_AUDIT.tsv](../docs/SCREENSHOT_SOURCE_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_SCREENSHOTS_END -->
+
+<!-- BAZSET_MAME_METADATA_START -->
+## Verified original arcade game and hardware data
+
+<details><summary>View MAME data for all 16 supported sets</summary>
+
+The following fields are taken from the matching MAME machine record. They describe the original arcade set, **not Pocket compatibility, Pocket controls, or BAZSET test results**.
+
+<table>
+<thead><tr><th>MAME set</th><th>MAME title</th><th>Year</th><th>Manufacturer</th><th>Players</th><th>Original display</th><th>CPU</th><th>Audio devices</th><th>Original controls</th></tr></thead><tbody>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/arkarea">arkarea</a></td><td>Ark Area</td><td>1988</td><td>UPL</td><td>2</td><td>256×192, rotate 0°, 59.61 Hz</td><td>Zilog Z80 @ 6.00 MHz; Zilog Z80 @ 5.00 MHz</td><td>YM2203 OPN @ 1.50 MHz</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/robokidj3">robokidj3</a></td><td>Atomic Robo-kid (Japan)</td><td>1988</td><td>UPL</td><td>2</td><td>256×192, rotate 0°, 59.61 Hz</td><td>Zilog Z80 @ 6.00 MHz; Zilog Z80 @ 5.00 MHz</td><td>YM2203 OPN @ 1.50 MHz</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/robokidj">robokidj</a></td><td>Atomic Robo-kid (Japan, Type-2, set 1)</td><td>1988</td><td>UPL</td><td>2</td><td>256×192, rotate 0°, 59.61 Hz</td><td>Zilog Z80 @ 6.00 MHz; Zilog Z80 @ 5.00 MHz</td><td>YM2203 OPN @ 1.50 MHz</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/robokidj2">robokidj2</a></td><td>Atomic Robo-kid (Japan, Type-2, set 2)</td><td>1988</td><td>UPL</td><td>2</td><td>256×192, rotate 0°, 59.61 Hz</td><td>Zilog Z80 @ 6.00 MHz; Zilog Z80 @ 5.00 MHz</td><td>YM2203 OPN @ 1.50 MHz</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/robokid">robokid</a></td><td>Atomic Robo-kid (World, Type-2)</td><td>1988</td><td>UPL</td><td>2</td><td>256×192, rotate 0°, 59.61 Hz</td><td>Zilog Z80 @ 6.00 MHz; Zilog Z80 @ 5.00 MHz</td><td>YM2203 OPN @ 1.50 MHz</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/jt104">jt104</a></td><td>JT 104 / NinjaKun Ashura no Shou</td><td>1987</td><td>UPL (United Amusements license)</td><td>2</td><td>256×192, rotate 0°, 59.61 Hz</td><td>Zilog Z80 @ 6.00 MHz; MC-8123 @ 5.00 MHz</td><td>YM2203 OPN @ 1.50 MHz; Samples</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/mnight">mnight</a></td><td>Mutant Night</td><td>1987</td><td>UPL</td><td>2</td><td>256×192, rotate 0°, 59.61 Hz</td><td>Zilog Z80 @ 6.00 MHz; Zilog Z80 @ 5.00 MHz</td><td>YM2203 OPN @ 1.50 MHz</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/mnightj">mnightj</a></td><td>Mutant Night (Japan)</td><td>1987</td><td>UPL (Kawakus license)</td><td>2</td><td>256×192, rotate 0°, 59.61 Hz</td><td>Zilog Z80 @ 6.00 MHz; Zilog Z80 @ 5.00 MHz</td><td>YM2203 OPN @ 1.50 MHz</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/ninjakd2">ninjakd2</a></td><td>Ninja-Kid II / NinjaKun Ashura no Shou (set 1)</td><td>1987</td><td>UPL</td><td>2</td><td>256×192, rotate 0°, 59.61 Hz</td><td>Zilog Z80 @ 6.00 MHz; MC-8123 @ 5.00 MHz</td><td>YM2203 OPN @ 1.50 MHz; Samples</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/ninjakd2a">ninjakd2a</a></td><td>Ninja-Kid II / NinjaKun Ashura no Shou (set 2, bootleg?)</td><td>1987</td><td>UPL</td><td>2</td><td>256×192, rotate 0°, 59.61 Hz</td><td>Zilog Z80 @ 6.00 MHz; Zilog Z80 @ 5.00 MHz</td><td>YM2203 OPN @ 1.50 MHz; Samples</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/ninjakd2b">ninjakd2b</a></td><td>Ninja-Kid II / NinjaKun Ashura no Shou (set 3, bootleg?)</td><td>1987</td><td>UPL</td><td>2</td><td>256×192, rotate 0°, 59.61 Hz</td><td>Zilog Z80 @ 6.00 MHz; Zilog Z80 @ 5.00 MHz</td><td>YM2203 OPN @ 1.50 MHz; Samples</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/ninjakd2c">ninjakd2c</a></td><td>Ninja-Kid II / NinjaKun Ashura no Shou (set 4)</td><td>1987</td><td>UPL</td><td>2</td><td>256×192, rotate 0°, 59.61 Hz</td><td>Zilog Z80 @ 6.00 MHz; MC-8123 @ 5.00 MHz</td><td>YM2203 OPN @ 1.50 MHz; Samples</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/omegaf">omegaf</a></td><td>Omega Fighter (set 1)</td><td>1989</td><td>UPL</td><td>2</td><td>256×192, rotate 270°, 59.61 Hz</td><td>Zilog Z80 @ 6.00 MHz; Zilog Z80 @ 5.00 MHz</td><td>YM2203 OPN @ 1.50 MHz</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/omegafa">omegafa</a></td><td>Omega Fighter (set 2)</td><td>1989</td><td>UPL</td><td>2</td><td>256×192, rotate 270°, 59.61 Hz</td><td>Zilog Z80 @ 6.00 MHz; Zilog Z80 @ 5.00 MHz</td><td>YM2203 OPN @ 1.50 MHz</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/omegafs">omegafs</a></td><td>Omega Fighter Special</td><td>1989</td><td>UPL</td><td>2</td><td>256×192, rotate 270°, 59.61 Hz</td><td>Zilog Z80 @ 6.00 MHz; Zilog Z80 @ 5.00 MHz</td><td>YM2203 OPN @ 1.50 MHz</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/rdaction">rdaction</a></td><td>Rad Action / NinjaKun Ashura no Shou</td><td>1987</td><td>UPL (World Games license)</td><td>2</td><td>256×192, rotate 0°, 59.61 Hz</td><td>Zilog Z80 @ 6.00 MHz; MC-8123 @ 5.00 MHz</td><td>YM2203 OPN @ 1.50 MHz; Samples</td><td>joy 8-way, 2 button(s)</td></tr>
+</tbody></table>
+
+</details>
+
+*Source: [Spludlow Data Web MAME machine records](https://data.spludlow.co.uk/). The exact set-by-set values and source URLs are recorded in [MAME_METADATA_AUDIT.tsv](../docs/MAME_METADATA_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_METADATA_END -->
+
+<!-- BAZSET_POCKET_INPUT_START -->
+## Analogue Pocket button mappings
+
+This table is transcribed from the input.json inside the shipped [UPL_Arcade_Collection_Pocket.zip](UPL_Arcade_Collection_Pocket.zip). It documents the core's explicit Pocket button mappings; it does not infer D-pad or analog behavior.
+
+| Pocket input | Controller 1 | Controller 2 |
+|---|---|---|
+| A | Action 1 | Action 1 |
+| B | Action 2 | Action 2 |
+| R | Start 2P | Start 2P |
+| Start | Start | Start |
+| Select | Coin | Coin |
+
+*Packaged definition: Cores/bazset.UPLArcade/input.json. Original arcade controls are documented separately in the MAME reference table above.*
+
+<!-- BAZSET_POCKET_INPUT_END -->
+
+## Did you know?
+
+- The MAME reference covers **16 ROM-set entries** grouped into **five named game families** in the core's supported-game list.
+- The MAME year fields run from **1987** (JT 104 / NinjaKun Ashura no Shou) to **1989** (Omega Fighter Special). These fields can include bootleg, hack or prototype records and are not necessarily a release chronology.
+- The most frequent manufacturer field is **UPL** (13/16 entries).
+- The most common listed CPU is **Zilog Z80** (16/16 entries); audio hardware is recorded per set in the table below.
+
+*Source: the linked MAME machine records in the [set-by-set metadata audit](../docs/MAME_METADATA_AUDIT.tsv).*
+
+
+## Playing tips
+
+- Pocket button reference: A = Action 1; B = Action 2; R = Start 2P; Start = Start; Select = Coin. The full shipped mapping, including other controllers, is in the table above.
+- Check the matching MAME row for the selected game before playing: original joystick types and button counts vary between sets.
+- For multiplayer titles, check the Controller 2 and later columns in the Pocket mapping table; not every game uses every controller slot.
+
+*Pocket assignments are taken from the input.json inside the shipped ZIP; original cabinet controls come from the linked MAME records.*
+
+
 ## Play controls
 
 | Pocket control | Function |
@@ -137,5 +232,15 @@ The games share a related UPL hardware family with framebuffer-based video. Atom
 Marquee artwork supplied and approved by BAZSET, featuring Atomic Robo-Kid.
 
 Artwork and game images belong to their respective rights holders; reference screenshots are not BAZSET Pocket captures.
+
+## Credits and licenses
+
+Project-specific attribution, upstream references and licensing notes are in [CREDITS.txt](CREDITS.txt). The retained source tree and upstream notices are available in [source/](source/). Preserve the original license notices when using or redistributing the code.
+
+## Follow BAZSET
+
+- [Patreon](https://www.patreon.com/c/bazset) ? interaction, Quips and upcoming previews.
+- [Slop Goblins Discord](https://discord.gg/epjZXhukK) ? community chat.
+- [X](https://x.com/bazset_).
 
 **Happy Gaming!**
