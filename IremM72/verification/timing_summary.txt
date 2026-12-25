@@ -1,0 +1,2 @@
+v30.rbf_r: worst setup slack +1.493 ns, no negative slack in any reported check
+v35.rbf_r: worst setup slack +2.038 ns, no negative slack in any reported check

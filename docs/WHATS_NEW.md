@@ -4,6 +4,12 @@
 - Built on v0.1.5.3; catalogue and converters unchanged.
 - [Release and downloads](https://github.com/bazset/OpenFPGA_BAZSET/releases/tag/pocket-manager-public-v0.1.5.4).
 
+## December 25, 2026 - Irem M72 1.0.0
+
+- Released Irem M72 1.0.0 (Arcade Multi), 49 sets, owner-tested on Analogue Pocket.
+- Includes a Windows ROM Builder and 49 MRA recipes. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/IremM72/IremM72_Pocket.zip) · [Game guide](../IremM72/README.md)
+
 ## December 24, 2026 - Technos 6809 1.0.0
 
 - Released Technos 6809 1.0.0 (Arcade Multi), 36 sets, owner-tested on Analogue Pocket.

@@ -1,0 +1,22 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET IremM72 1.0.0 -->
+  <name>Armed Police Unit Gallop (Japan, M84 Hardware)</name>
+  <setname>gallop</setname>
+  <rom index="0" zip="gallop.zip|cosmccop.zip"><part>05 00 2e 01 ff ff ff ff bf f9 80 80 80 80 00 01 04 03 02 01 08 07 06 05 0c 0b 0a 09 10 0f 0e 0d 13 14 11 12 16 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 bf f9 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="3e3ace60" name="cc_d-sp-.ic17" />
+        <part crc="10e37ee1" name="cc_d-l0-.ic61" offset="0x0" length="0x40000" />
+        <part crc="10e37ee1" name="cc_d-l0-.ic61" offset="0x0" length="0x40000" />
+        <part crc="dac9eec3" name="cc_d-h0-.ic55" offset="0x0" length="0x40000" />
+        <part crc="dac9eec3" name="cc_d-h0-.ic55" offset="0x0" length="0x40000" />
+        <part crc="9d99deaa" name="cc_b-n0-.ic31" />
+        <part crc="7eb083ed" name="cc_b-n1-.ic21" />
+        <part crc="9421489e" name="cc_b-n2-.ic32" />
+        <part crc="920ec735" name="cc_b-n3-.ic22" />
+        <part repeat="0x100000">00</part>
+        <part crc="6247bade" name="cc_d-v0-.ic14" />
+        <part repeat="0x20000">00</part>
+        <part crc="e7f3d772" name="cc_d-g00-.ic51" />
+        <part crc="418b4e4c" name="cc_d-g10-.ic57" />
+        <part crc="a4b558eb" name="cc_d-g20-.ic66" />
+        <part crc="f64a3166" name="cc_d-g30-.ic64" />
+    </rom>
+</misterromdescription>

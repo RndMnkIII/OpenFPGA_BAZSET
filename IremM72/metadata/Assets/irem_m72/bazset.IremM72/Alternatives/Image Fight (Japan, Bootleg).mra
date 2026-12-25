@@ -1,0 +1,43 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET IremM72 1.0.0 -->
+  <name>Image Fight (Japan, Bootleg)</name>
+  <setname>imgfightjb</setname>
+  <rom index="0" zip="imgfightjb.zip|imgfight.zip"><part>01 10 25 05 ff ff ff ff ff f5 80 80 80 80 00 01 04 03 02 01 08 07 06 05 0c 0b 0a 09 10 0f 0e 0d 13 14 11 12 16 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff f5 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="d83359a2" name="25.ic27.2l" />
+        <part repeat="0xE000">00</part>
+        <part crc="61f89056" name="ic89.7b" />
+        <part repeat="0x10000">00</part>
+        <part crc="38fce272" name="ic92.7e" offset="0x0" length="0x10000" />
+        <part crc="d69c0722" name="ic91.7d" offset="0x0" length="0x10000" />
+        <part repeat="0x20000">00</part>
+        <part crc="38fce272" name="ic92.7e" offset="0x0" length="0x10000" />
+        <part crc="d69c0722" name="ic91.7d" offset="0x0" length="0x10000" />
+        <part crc="592d2d80" name="ic108.9b" />
+        <part repeat="0x10000">00</part>
+        <part crc="6aae3a46" name="ic111.9e" offset="0x0" length="0x10000" />
+        <part crc="0e0aefcd" name="ic110.9d" offset="0x0" length="0x10000" />
+        <part repeat="0x20000">00</part>
+        <part crc="6aae3a46" name="ic111.9e" offset="0x0" length="0x10000" />
+        <part crc="0e0aefcd" name="ic110.9d" offset="0x0" length="0x10000" />
+        <part crc="d4febb03" name="ic96.7k" />
+        <part crc="973d7bbc" name="ic97.7l" />
+        <part crc="2328880b" name="ic115.9k" />
+        <part crc="6da001ea" name="ic116.9l" />
+        <part crc="92bc7fda" name="ic94.7h" />
+        <part crc="e63a5918" name="ic95.7j" />
+        <part crc="27caec8e" name="ic113.9h" />
+        <part crc="1933eb65" name="ic114.9j" />
+        <part repeat="0x100000">00</part>
+        <part crc="cb64a194" name="ic28.lower.2n" />
+        <part crc="45b68bf5" name="ic28.upper.2n" />
+        <part repeat="0x20000">00</part>
+        <part crc="34ee2d77" name="ic30.3d" />
+        <part crc="6bd2845b" name="ic31.3e" />
+        <part crc="090d50e5" name="ic29.3c" />
+        <part crc="3a8e3083" name="ic32.3f" />
+        <part repeat="0xC0000">00</part>
+        <part crc="b425c829" name="ic35.3k" />
+        <part crc="e9bfe23e" name="ic36.3l" />
+        <part crc="256e50f2" name="ic34.3j" />
+        <part crc="4c682785" name="ic33.3h" />
+    </rom>
+</misterromdescription>

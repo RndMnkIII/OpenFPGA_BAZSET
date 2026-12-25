@@ -1,0 +1,32 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET IremM72 1.0.0 -->
+  <name>Armed Police Unit Gallop (Japan, M72 Hardware)</name>
+  <setname>gallopm72</setname>
+  <rom index="0" zip="gallopm72.zip|cosmccop.zip"><part>01 00 25 04 ff ff ff ff bf f9 80 80 80 80 00 01 04 03 02 01 08 07 06 05 0c 0b 0a 09 10 0f 0e 0d 13 14 11 12 16 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 bf f9 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="ac4421b1" name="cc_c-pr-.ic1" />
+        <part repeat="0xF000">00</part>
+        <part crc="ff39d7fb" name="cc_c-l0-.ic37" />
+        <part crc="acd3278e" name="cc_c-l3-.ic34" offset="0x0" length="0x20000" />
+        <part repeat="0x20000">00</part>
+        <part crc="acd3278e" name="cc_c-l3-.ic34" offset="0x0" length="0x20000" />
+        <part crc="2217dcd0" name="cc_c-h0-.ic40" />
+        <part crc="9b2bbab9" name="cc_c-h3-.ic43" offset="0x0" length="0x20000" />
+        <part repeat="0x20000">00</part>
+        <part crc="9b2bbab9" name="cc_c-h3-.ic43" offset="0x0" length="0x20000" />
+        <part crc="9d99deaa" name="cc_c-00.ic53" />
+        <part crc="7eb083ed" name="cc_c-10.ic51" />
+        <part crc="9421489e" name="cc_c-20.ic49" />
+        <part crc="920ec735" name="cc_c-30.ic47" />
+        <part repeat="0x100000">00</part>
+        <part crc="6247bade" name="cc_c-v0.ic44" />
+        <part repeat="0x20000">00</part>
+        <part crc="a33472bd" name="cc_b-a0.ic21" />
+        <part crc="118b1f2d" name="cc_b-a1.ic22" />
+        <part crc="83cebf48" name="cc_b-a2.ic20" />
+        <part crc="572903fc" name="cc_b-a3.ic23" />
+        <part repeat="0xC0000">00</part>
+        <part crc="0df5b439" name="cc_b-b0.ic26" />
+        <part crc="010b778f" name="cc_b-b1.ic27" />
+        <part crc="bda9f6fb" name="cc_b-b2.ic25" />
+        <part crc="d361ba3f" name="cc_b-b3.ic24" />
+    </rom>
+</misterromdescription>

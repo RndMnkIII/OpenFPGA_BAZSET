@@ -1,0 +1,36 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET IremM72 1.0.0 -->
+  <name>X Multiply (Japan, M72 Hardware)</name>
+  <setname>xmultiplm72</setname>
+  <rom index="0" zip="xmultiplm72.zip|xmultipl.zip"><part>01 00 3a 06 ff ff ff ff ff fd 80 80 80 80 00 01 04 03 02 01 08 07 06 05 0c 0b 0a 09 10 0f 0e 0d 13 14 11 12 16 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="c8ceb3cd" name="xm_c-pr-.ic1" />
+        <part repeat="0xF000">00</part>
+        <part crc="93fdd200" name="xm_c-l3-.ic34" />
+        <part crc="06a9e213" name="xm_c-l0-.ic37" offset="0x0" length="0x10000" />
+        <part repeat="0x40000">00</part>
+        <part crc="06a9e213" name="xm_c-l0-.ic37" offset="0x0" length="0x10000" />
+        <part crc="20685021" name="xm_c-h3-.ic43" />
+        <part crc="9438dd8a" name="xm_c-h0-.ic40" offset="0x0" length="0x10000" />
+        <part repeat="0x40000">00</part>
+        <part crc="9438dd8a" name="xm_c-h0-.ic40" offset="0x0" length="0x10000" />
+        <part crc="db45186e" name="t44.00.ic53" />
+        <part crc="4d0764d4" name="t45.01.ic52" />
+        <part crc="f0c465a4" name="t46.10.ic51" />
+        <part crc="1263b24b" name="t47.11.ic50" />
+        <part crc="4129944f" name="t48.20.ic49" />
+        <part crc="2346e6f9" name="t49.21.ic48" />
+        <part crc="e322543e" name="t50.30.ic47" />
+        <part crc="229bf7b1" name="t51.31.ic46" />
+        <part repeat="0x80000">00</part>
+        <part crc="2db1bd80" name="t52.v0.ic44" />
+        <part repeat="0x20000">00</part>
+        <part crc="1a082494" name="t53.a0.ic21" />
+        <part crc="076c16c5" name="t54.a1.ic22" />
+        <part crc="25d877a5" name="t55.a2.ic20" />
+        <part crc="5b1213f5" name="t56.a3.ic23" />
+        <part repeat="0x80000">00</part>
+        <part crc="0a84e0c7" name="t57.b0.ic26" />
+        <part crc="a874121d" name="t58.b1.ic27" />
+        <part crc="69deb990" name="t59.b2.ic25" />
+        <part crc="14c69f99" name="t60.b3.ic24" />
+    </rom>
+</misterromdescription>

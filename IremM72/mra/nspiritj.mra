@@ -1,0 +1,36 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET IremM72 1.0.0 -->
+  <name>Saigo No Nindou (Japan)</name>
+  <setname>nspiritj</setname>
+  <rom index="0" zip="nspiritj.zip|nspirit.zip"><part>01 00 05 03 ff ff ff ff ff f5 80 80 80 80 00 01 04 03 02 01 08 07 06 05 0c 0b 0a 09 10 0f 0e 0d 13 14 11 12 16 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff f5 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="802d440a" name="nin_c-pr-.ic1" />
+        <part repeat="0xF000">00</part>
+        <part crc="e520fa35" name="nin_c-l0-.ic37" />
+        <part crc="b75c9a4d" name="nin_c-l1-.ic36" />
+        <part crc="c52ca78c" name="nin_c-l2-.ic35" />
+        <part crc="e754a87a" name="nin_c-l3-.ic34" offset="0x0" length="0x10000" />
+        <part repeat="0x30000">00</part>
+        <part crc="e754a87a" name="nin_c-l3-.ic34" offset="0x0" length="0x10000" />
+        <part crc="8603fab2" name="nin_c-h0-.ic40" />
+        <part crc="cbc10586" name="nin_c-h1-.ic41" />
+        <part crc="8ad818fa" name="nin_c-h2-.ic42" />
+        <part crc="95b63a61" name="nin_c-h3-.ic43" offset="0x0" length="0x10000" />
+        <part repeat="0x30000">00</part>
+        <part crc="95b63a61" name="nin_c-h3-.ic43" offset="0x0" length="0x10000" />
+        <part crc="5f61d30b" name="nin-r00.ic53" />
+        <part crc="0caad107" name="nin-r10.ic51" />
+        <part crc="ef3617d3" name="nin-r20.ic49" />
+        <part crc="175d2a24" name="nin-r30.ic47" />
+        <part repeat="0x100000">00</part>
+        <part crc="a32e8caf" name="nin-v0.ic44" />
+        <part repeat="0x30000">00</part>
+        <part crc="63f8f658" name="nin_b-a0.ic21" />
+        <part crc="75eb8306" name="nin_b-a1.ic22" />
+        <part crc="df532172" name="nin_b-a2.ic20" />
+        <part crc="4dedd64c" name="nin_b-a3.ic23" />
+        <part repeat="0xC0000">00</part>
+        <part crc="1b0e08a6" name="b0.ic26" />
+        <part crc="728727f0" name="b1.ic27" />
+        <part crc="f87efd75" name="b2.ic25" />
+        <part crc="98856cb4" name="b3.ic24" />
+    </rom>
+</misterromdescription>

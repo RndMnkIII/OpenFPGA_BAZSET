@@ -1,0 +1,37 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET IremM72 1.0.0 -->
+  <name>R-Type (World Bootleg)</name>
+  <setname>rtypeb</setname>
+  <rom index="0" zip="rtypeb.zip|rtype.zip"><part>01 00 60 01 ff ff ff ff fb fd 80 80 80 80 00 01 04 03 02 01 08 07 06 05 0c 0b 0a 09 10 0f 0e 0d 13 14 11 12 16 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 fb fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part repeat="0x10000">00</part>
+        <part crc="2e5fe27b" name="1.512" />
+        <part crc="ada7b90e" name="2.512" offset="0x0" length="0x10000" />
+        <part repeat="0x50000">00</part>
+        <part crc="ada7b90e" name="2.512" offset="0x0" length="0x10000" />
+        <part crc="eacc8024" name="7.512" />
+        <part crc="22cc4950" name="8.512" offset="0x0" length="0x10000" />
+        <part repeat="0x50000">00</part>
+        <part crc="22cc4950" name="8.512" offset="0x0" length="0x10000" />
+        <part crc="dad53bc0" name="rt_r-00.1h" />
+        <part crc="5e441e7f" name="rt_r-01.1j" offset="0x0" length="0x8000" />
+        <part crc="5e441e7f" name="rt_r-01.1j" offset="0x0" length="0x8000" />
+        <part crc="d6a66298" name="rt_r-10.1k" />
+        <part crc="791df4f8" name="rt_r-11.1l" offset="0x0" length="0x8000" />
+        <part crc="791df4f8" name="rt_r-11.1l" offset="0x0" length="0x8000" />
+        <part crc="fc247c8a" name="rt_r-20.3h" />
+        <part crc="ed793841" name="rt_r-21.3j" offset="0x0" length="0x8000" />
+        <part crc="ed793841" name="rt_r-21.3j" offset="0x0" length="0x8000" />
+        <part crc="eb02a1cb" name="rt_r-30.3k" />
+        <part crc="8558355d" name="rt_r-31.3l" offset="0x0" length="0x8000" />
+        <part crc="8558355d" name="rt_r-31.3l" offset="0x0" length="0x8000" />
+        <part repeat="0x140000">00</part>
+        <part crc="4e212fb0" name="rt_b-a0.ic20" />
+        <part crc="8a65bdff" name="rt_b-a1.ic22" />
+        <part crc="5a4ae5b9" name="rt_b-a2.ic20" />
+        <part crc="73327606" name="rt_b-a3.ic23" />
+        <part repeat="0xE0000">00</part>
+        <part crc="a7b17491" name="rt_b-b0.ic26" />
+        <part crc="b9709686" name="rt_b-b1.ic27" />
+        <part crc="433b229a" name="rt_b-b2.ic25" />
+        <part crc="ad89b072" name="rt_b-b3.ic24" />
+    </rom>
+</misterromdescription>
