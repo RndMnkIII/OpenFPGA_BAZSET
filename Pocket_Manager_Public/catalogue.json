@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "4a07a0a1e982d9c9cf298d3055c7ff2064d6e96c",
+ "revision": "42d2f7a3a0e85a61ea0ecb3993b8e2d0e819260e",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -6123,6 +6123,1205 @@
    "artwork_size": 213120,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/mysterious_stones-8321b0a5d4c639d0.jpg",
    "first_release_at": "2026-12-12T15:19:37+00:00"
+  },
+  {
+   "id": "namcosystem1",
+   "title": "Namco System 1",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/42d2f7a3a0e85a61ea0ecb3993b8e2d0e819260e/NamcoSystem1/NamcoSystem1_Pocket.zip",
+   "package_sha256": "fc11e6d358bea8f3d1b2765a0c2cc7dc0f4065eb4ce56c166ad389a5cf1c5319",
+   "package_size": 1720097,
+   "core_ids": [
+    "bazset.NamcoSystem1"
+   ],
+   "platform_ids": [
+    "namcos1"
+   ],
+   "files": [
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Bakutotsu Kijuutei.json",
+     "sha256": "6f9f94122cd58d8d5e4c452caa28dd554a5a9530d22ffc08386799fc883b4b87",
+     "size": 253
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Bakutotsu Kijuutei.mra",
+     "sha256": "30aa8944774342c1527ecd0e59369eb04e9d965870d2e260e7751513475802d9",
+     "size": 3650
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Blast Off.json",
+     "sha256": "8776f216453ec443a6651f0076e5ce010b433d33410ae7bfd774210f46b9341c",
+     "size": 253
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Blast Off.mra",
+     "sha256": "acf5a82a48526fa684ecb2b35b58a8d1b3b6eadf0b3003df1ff116b896a43cf0",
+     "size": 3177
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Blazer.json",
+     "sha256": "13a1edcbe051b2c4654d7b89d94d501e5060c8e511a6ac677974bf3e615eb098",
+     "size": 251
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Blazer.mra",
+     "sha256": "bf66253f973485f82cfbd6da168b81fa15c9826d5db5f44e1af1513f7e064b97",
+     "size": 3764
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Boxy Boy (SB).json",
+     "sha256": "cf2381f897b00c2b2cd52c0d9e3de067bba20c8448b2d3ac97353229287805b2",
+     "size": 253
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Boxy Boy (SB).mra",
+     "sha256": "a08ec6e09fc0c6527fe445eef73fc9f4f62509f33cc34a5a41ddeab76eb1b9d7",
+     "size": 2807
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Boxy Boy.json",
+     "sha256": "0eb5c2a77048472ef8262ad6e4055e74f5c796272aff817512bd06460868706b",
+     "size": 252
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Boxy Boy.mra",
+     "sha256": "0371ec9314e1be5536713c3c14804192afe0c048ba26a3bcd3c10f35a3435ce1",
+     "size": 2788
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Chou Zetsurinjin Berabowman (Japan, Rev B).json",
+     "sha256": "d70ecc40b65691dd322aebfe58528a188fc9290599df79124ad53674e1542d4f",
+     "size": 254
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Chou Zetsurinjin Berabowman (Japan, Rev B).mra",
+     "sha256": "79bf2e8d8d227e7283f22d6a244f815aca5238bcb59bef11b81a04ebe5d9930b",
+     "size": 3582
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Chou Zetsurinjin Berabowman.json",
+     "sha256": "0e8d812799f4e2cbc00b9d6c5c56fb9732f226bc2ad86c43490354e362fa659e",
+     "size": 253
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Chou Zetsurinjin Berabowman.mra",
+     "sha256": "c65b4c392605f8f779a758cc5de70551f4f8cb2fbfc35cba4afc96dbf9a7e254",
+     "size": 3552
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Dangerous Seed.json",
+     "sha256": "bb8cf81eb0b37fea98545215247e4766afd3c17de83cc2a409908c8e8cd71d01",
+     "size": 253
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Dangerous Seed.mra",
+     "sha256": "2d870df33f11904bc03ac6afa4fc0b18ec7f63927361840dc1a6d2eb2f12500f",
+     "size": 3015
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Dragon Spirit (DS2).json",
+     "sha256": "9645c028528dd50a07942a52bdedbab4919c8bf66ca3b8a442f237e07addc0ce",
+     "size": 253
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Dragon Spirit (DS2).mra",
+     "sha256": "273a9e614f14f66cb64e4aa385f28805b775cb8667319e00a986f80749a540f6",
+     "size": 3891
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Dragon Spirit (Old Version (DS1)).json",
+     "sha256": "718bebeb46ec261d3065edcbd20f8d73f54c6a34e3cfb51fbb417a83f08a9701",
+     "size": 253
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Dragon Spirit (Old Version (DS1)).mra",
+     "sha256": "0278e3a66a96e8108e3445a9b1aa29c8b983a05fd5ae4e1135c06e4bc0589326",
+     "size": 3901
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Dragon Spirit.json",
+     "sha256": "21e395252cbb8c7bab07d22e517e8fceba788572fad410b10a730401cc400f7d",
+     "size": 252
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Dragon Spirit.mra",
+     "sha256": "3e8b26a117cc1a0d20ab00b8f75cdfaf3ed2ba34a3db174aca62b141a5d6a587",
+     "size": 3867
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Face Off.json",
+     "sha256": "bb3bd57eb30f739a1f8f3127d1aeb166b36f37effd50eb9f861240d6e864ab02",
+     "size": 252
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Face Off.mra",
+     "sha256": "e779434fe6265852129a52fe305592b89d89967f9f61a54bba2d8b2073cc74e3",
+     "size": 2966
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Galaga '88 (02-03-88).json",
+     "sha256": "1e2274baf0508f221d32dd1dc328742a103e56cdc5f058d1323f69b6d0605579",
+     "size": 254
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Galaga '88 (02-03-88).mra",
+     "sha256": "057f5c9a75a9d91443b10d4f870f178ca81ded2951244a9781998ff5e648ac15",
+     "size": 3763
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Galaga '88 (Japan).json",
+     "sha256": "b5df8b33b20e7a27f241d7fd44b48e0a66efb971a020c83e3bb6019417a30d0f",
+     "size": 254
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Galaga '88 (Japan).mra",
+     "sha256": "b8382bf1fb4d21731642b93763c6cebcbf7206bff1e20ad354e4cc8d09096771",
+     "size": 3710
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Galaga '88.json",
+     "sha256": "a4dafc3f5dff4f25fa7b5fb69f4406d15e3aefc9287a90f99a1c2d125a077cbf",
+     "size": 253
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Galaga '88.mra",
+     "sha256": "7250b8addfc5358460898ee8c271a0db8eead0b85b2ef2ef4bf2f1e82c1eebfe",
+     "size": 3687
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Genpei ToumaDen.json",
+     "sha256": "7452c1fdda2c4a97569419d5b93690c63b9b5681702aefa386c355e6d341e408",
+     "size": 253
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Genpei ToumaDen.mra",
+     "sha256": "c2150146daa955da6e5de29830f935708a9985730495c92f8699c57a083f10f5",
+     "size": 3434
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Hopping Mappy.json",
+     "sha256": "acd11c8f22f3f26fefc7c42f6b64632fefb8ce00df9811aa79511cb3b12c9b36",
+     "size": 253
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Hopping Mappy.mra",
+     "sha256": "042a268c7631e880f4808e7ef91454276db2dfaa2d69557d9fd496b05057273d",
+     "size": 2747
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Marchen Maze (Japan, Hack).json",
+     "sha256": "f19ed09554fe229dbc61fd2aacaba7db20812c51d68154699734a24f4c87bcfa",
+     "size": 251
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Marchen Maze (Japan, Hack).mra",
+     "sha256": "439c8e1e8a3675b2b7378e962b91926389b948d10b2f41df698d1b12d3e46e21",
+     "size": 3326
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Marchen Maze.json",
+     "sha256": "c41b4ee4876c9fe99a0468401e7773447c5cf9305d51fa3633fa350292fc2a3e",
+     "size": 250
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Marchen Maze.mra",
+     "sha256": "421e313b4e7a9c67e7b7dc7b7d01e2ce77b31ed777009222bd56b44eaea709f7",
+     "size": 3302
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Pac-Mania (111187 Sound Program).json",
+     "sha256": "6c96f7f517e0db44a4b4466ba7016a7e4e3bbb7875d1f17afc7a28c306634d37",
+     "size": 254
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Pac-Mania (111187 Sound Program).mra",
+     "sha256": "317369f774f4c9c78d25e8aa2d7df88d2611427641f5b47b49170faba9b249c0",
+     "size": 2847
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Pac-Mania (Japan).json",
+     "sha256": "1c142c4162faea76514eadadffe8ee9dc53442d5976d67f2bef1dfcae70c571d",
+     "size": 254
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Pac-Mania (Japan).mra",
+     "sha256": "933afd26c8c7efd1459909b83923c4cf47ebfe9286dd0c575a570f7ce881ee19",
+     "size": 2792
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Pac-Mania.json",
+     "sha256": "cd844e22921f231bd54bbd7edfadf1ed902f3cdb03d92f963ebf583dad712ecf",
+     "size": 253
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Pac-Mania.mra",
+     "sha256": "0f9430595410c56a0de808543c45f5dd76f6e1b25712926e870ea2c8c6e0fd73",
+     "size": 2769
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Pistol Daimyo No Bouken.json",
+     "sha256": "29d76c275c4325bcc76f22f0daca57d2ef1c69d1c0e2a9bead785b3c54d80589",
+     "size": 253
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Pistol Daimyo No Bouken.mra",
+     "sha256": "0c8842f1163ff0afd9f28c65c88979936ba5cfae29606d6aa1a72e36b64e5b12",
+     "size": 3098
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Pro Tennis World Court.json",
+     "sha256": "810e8572c0e7162f834194f8ce2005fab05b1c0a6f1876883545758a8696f19c",
+     "size": 253
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Pro Tennis World Court.mra",
+     "sha256": "8d04955241d6f84c01e2692a8099940266f45d1ae08856ed6a15018c53425f28",
+     "size": 2919
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Pro Yakyuu World Stadium '89 (Japan).json",
+     "sha256": "f371f44eee7884c5f517935265838f552f7ca8a69e0691d3c7c02a6ab11b45b0",
+     "size": 249
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Pro Yakyuu World Stadium '89 (Japan).mra",
+     "sha256": "bd10b5d804cb68b39781d7017a32f62145a10b278838d10d2f58b69c1c6ff048",
+     "size": 3315
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Pro Yakyuu World Stadium '90 (Japan).json",
+     "sha256": "7e96b57051ec267d4207011e1c361d14f6fb07219170e7bc6c929e3502fa710c",
+     "size": 249
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Pro Yakyuu World Stadium '90 (Japan).mra",
+     "sha256": "ddfd749a1a8148d5a175f3db4854b2050c61d0ca40f0d816dbf1c73721c11875",
+     "size": 3315
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Pro Yakyuu World Stadium.json",
+     "sha256": "39cbfbbd979c17f1a605342d3d318f51f3b38a9ac49f7e37f79a69a305ce8956",
+     "size": 247
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Pro Yakyuu World Stadium.mra",
+     "sha256": "456a499a74d535b1a9fed578a0bbedcc91b6fca73fe8fdadc24fca8a73fa841a",
+     "size": 3292
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Puzzle Club.json",
+     "sha256": "fbb21aa14775a5baf9cb194b9a34c9c2555cf01e80aee11f7d5f1724fdff3ecd",
+     "size": 253
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Puzzle Club.mra",
+     "sha256": "7ddfde779fad4c98a7fe45d9a0c4e567375bced27edeca3c0e0c307c3374cb00",
+     "size": 2740
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Quester Special Edition (Japan).json",
+     "sha256": "60dab45a320d5375241cd738b10019bad38b9149cc454928f98a820880aa2531",
+     "size": 253
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Quester Special Edition (Japan).mra",
+     "sha256": "dc356507fdfa24936f7c3603e5e5a4f7e36005380df52bbcda1a8a1ca5b03d42",
+     "size": 2844
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Quester.json",
+     "sha256": "8539e91589e2f1b264a467f3790450aaf15a49e029b784cca52fd9918ba3b792",
+     "size": 252
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Quester.mra",
+     "sha256": "31c8fa41ab0a29733d3850bd7871045787f52b1908d145f14da22cebb1eb650d",
+     "size": 2716
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Rolling Thunder (Oldest).json",
+     "sha256": "dc87887f9ea3c91262520e2002fc779339a7d1ae2b8f9de13e359739dd89710a",
+     "size": 254
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Rolling Thunder (Oldest).mra",
+     "sha256": "aa432e43d8da8b8c5661d232c21bce925950ce8142a87b913379eacafcc5f5a2",
+     "size": 3525
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Rolling Thunder (Rev 1).json",
+     "sha256": "d7cee76d06a9e1a4dbc3ec0e77346be326377589544ec679277376c5c27bf052",
+     "size": 254
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Rolling Thunder (Rev 1).mra",
+     "sha256": "82a25ea31cbaf029961a799fa61b9f53ee2b722b465e7d60299a37850ee3a2a1",
+     "size": 3518
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Rolling Thunder (Rev 2).json",
+     "sha256": "d98c00660e67ef14ff1d2b76292635b7d2fcd1bd48eb723baf5510881abb79d9",
+     "size": 254
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Rolling Thunder (Rev 2).mra",
+     "sha256": "abf23aa0c89cf2234eebe153ef13919ac8ff1c8b3b865110935fa05a46754108",
+     "size": 3522
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Rolling Thunder (Rev 3, Hack).json",
+     "sha256": "69e17dfbcc602f3f95b94d3a7aed7c9006c5fd13e4d51b173e1d23b4516eddf4",
+     "size": 254
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Rolling Thunder (Rev 3, Hack).mra",
+     "sha256": "6da8b5c01144f16647f0ff95d80384360da3acf1f73aae51ce8fec359da2f805",
+     "size": 3521
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Rolling Thunder.json",
+     "sha256": "e3aaa915c27fa4518fc30465f784511ba661f47bb78ed8091edc5dc1019cc595",
+     "size": 253
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Rolling Thunder.mra",
+     "sha256": "dd1e46235d398c73f924f4e9f838b861396a71ed12dc579e924941ca7692e0ef",
+     "size": 3501
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Rompers (Japan, Old Version).json",
+     "sha256": "0ea41b185b858b6cfb9a637fd16b9c32d2749e2abf2a35e7c73edb3665c09205",
+     "size": 253
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Rompers (Japan, Old Version).mra",
+     "sha256": "716aa533f082b35438ae51c3f71ee5ef3dde93801ab3421f5d7e8cd86f452792",
+     "size": 3268
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Rompers.json",
+     "sha256": "55abaa20632e45431c77deccf2be6de7cf3dc6f59f00bae21b28408ea0d909a3",
+     "size": 252
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Rompers.mra",
+     "sha256": "e767cafe30f6ea7fa205342ed32e11051ed46e16cc12189badb55348aa4e3793",
+     "size": 3233
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Shadowland.json",
+     "sha256": "c8e32004bc69edbe3f2611c7377b9e0df0a54bed7fe8876f1e377d50542473f7",
+     "size": 253
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Shadowland.mra",
+     "sha256": "1387300f8e5dad96041cc4c2b99610ed210e7e366b259571ab564ad300cc1846",
+     "size": 3687
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Sky Kid Deluxe (Set 2).json",
+     "sha256": "34fab6cc0b8de0050cd066b5a83a9f6f29152b04d405d3ddcb94ca55595c3ec0",
+     "size": 254
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Sky Kid Deluxe (Set 2).mra",
+     "sha256": "dd3037abce25b2d7a663bf0a60ceda97b0d0adad59979a86a5177d4bcfd84fc4",
+     "size": 2885
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Sky Kid Deluxe.json",
+     "sha256": "163eeb944d08134b6c513f6d4395126a4590bdce3203fb1b5b0368b781458878",
+     "size": 253
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Sky Kid Deluxe.mra",
+     "sha256": "fddfd68945c111642d6a4249f0fb48387bab02f88bb3bd48610ec9f52f71465a",
+     "size": 2863
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Souko Ban Deluxe (Japan, SB1).json",
+     "sha256": "346500c884ee09ddeb9c6b878bdcd6f9df77e6fc18fb77f552f7d45d13628bd2",
+     "size": 253
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Souko Ban Deluxe (Japan, SB1).mra",
+     "sha256": "8caec594b725277c28de11862c78d8d9c98eb386818b3d88e47dcffca40299c1",
+     "size": 2823
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Splatterhouse (Japan, SH1).json",
+     "sha256": "3647d65a319cfcffcb6b8a6fed4497d33bb3028933a7765d6679712ae409bcbf",
+     "size": 254
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Splatterhouse (Japan, SH1).mra",
+     "sha256": "3d804caf3221de3184caf1baa509144002d20bb1d30e569894646597f5f69b8b",
+     "size": 3881
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Splatterhouse (World, Old Version (SH2)).json",
+     "sha256": "c5424dc4f05a9bf54a96da746132873a7a687ae84a771fded81c7d945de0544c",
+     "size": 254
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Splatterhouse (World, Old Version (SH2)).mra",
+     "sha256": "406366191ad4e8c558fa026b63717c38db43ee627f0786174702598a97e1e218",
+     "size": 3895
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Splatterhouse.json",
+     "sha256": "e66b64ee09058bd59724194290211f67c4a6f9fab1ef89d550d747324d9a4bed",
+     "size": 253
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Splatterhouse.mra",
+     "sha256": "ed0ccd63c42fcc678dc44fc758fcc5633ae7498bcb2434d9bc2025d77cc50438",
+     "size": 3854
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Tank Force (Japan).json",
+     "sha256": "5f45a217409de98600381f7fc01e131b16ca72755327152e5462108309b97939",
+     "size": 254
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Tank Force (Japan).mra",
+     "sha256": "6fc84d27a7cee0cbc7d3bddfb055202d7bb656791383371b11711c828a37d441",
+     "size": 2982
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Tank Force (US, 4 Players).json",
+     "sha256": "769658545eee13adf51077a81db6940777a19a699a46709fa308f0ce013c4e00",
+     "size": 254
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Tank Force (US, 4 Players).mra",
+     "sha256": "e28b78f746748c62ef68808484cf7571ce4f7fd576c60a531d41ac6354fddc1f",
+     "size": 2990
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Tank Force.json",
+     "sha256": "16c7d1d800c0899b145556b61e93f1db7ff3dc513348e63f9a249068708b96b0",
+     "size": 253
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Tank Force.mra",
+     "sha256": "f8beb60d26e566fad59464d55f7b137fdf0f3466377e6bcaf4153a20e9bd976f",
+     "size": 2959
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/The Return Of Ishtar.json",
+     "sha256": "bf01d0a86abfb18b13d71222121ee70c63e0b207aba2a7e6cc6a6707656a2445",
+     "size": 253
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/The Return Of Ishtar.mra",
+     "sha256": "3141913c5031851a1d324f5a1f66523bfb2c9df361957e98a0d4dc1b26394aaa",
+     "size": 3159
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Wonder Momo.json",
+     "sha256": "32bbd47b103ec0e645dbc8976ad02324cb7d032b274041a3e0ec98edbf223261",
+     "size": 253
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Wonder Momo.mra",
+     "sha256": "2d04ba6664bba2f0652040c6832b3f2e0fb036a32558d2102a021b718abc9040",
+     "size": 3560
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Youkai Douchuuki (Japan, New Version (YD2, Rev B)).json",
+     "sha256": "a63a99e32dc2e708ec5c4c5191ee32d378b3d94fd0d9505ec9558852938107b9",
+     "size": 254
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Youkai Douchuuki (Japan, New Version (YD2, Rev B)).mra",
+     "sha256": "34e15f440e4d65fd7787371d4668d7f3a39d4fb5529d902a157b50a4cc59c844",
+     "size": 3691
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Youkai Douchuuki (Japan, Old Version (YD1)).json",
+     "sha256": "29ee1a4e97726c03534b1fd424281798ce2388ae70c1410ef8e35e9e46c89df0",
+     "size": 254
+    },
+    {
+     "path": "Assets/namcos1/bazset.NamcoSystem1/Youkai Douchuuki (Japan, Old Version (YD1)).mra",
+     "sha256": "eab5429ad5e2c3b16f83b277b9bc224d9c1689310aad0383f4d0aa041d425998",
+     "size": 3677
+    },
+    {
+     "path": "Assets/namcos1/common/README.txt",
+     "sha256": "7392c700a44c712fdb8c76a24ec2f70d530be3fb3a31504ae2ce80f533be4447",
+     "size": 67
+    },
+    {
+     "path": "Cores/bazset.NamcoSystem1/LICENSE.txt",
+     "sha256": "5d697fea68b1cc9d6b086c744c84c088bd29907494a10752c9e109fe526dc11b",
+     "size": 1805
+    },
+    {
+     "path": "Cores/bazset.NamcoSystem1/audio.json",
+     "sha256": "22d9536084f85980842ae4a1b09501c1d139354695dfc2a330cd512bf87f674f",
+     "size": 45
+    },
+    {
+     "path": "Cores/bazset.NamcoSystem1/core.json",
+     "sha256": "06c22d68bbf6ec7f4a084f746527c1fc23238fee49d605507098099eee9ac74e",
+     "size": 871
+    },
+    {
+     "path": "Cores/bazset.NamcoSystem1/data.json",
+     "sha256": "e295d58bb6f41505233461448ae629dc527bbb4c5513dd415798777f4b839180",
+     "size": 556
+    },
+    {
+     "path": "Cores/bazset.NamcoSystem1/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.NamcoSystem1/info.txt",
+     "sha256": "f5b837e689212470e19ea5b5337e242e189b5e1f13486268faa932c6cd162524",
+     "size": 130
+    },
+    {
+     "path": "Cores/bazset.NamcoSystem1/input.json",
+     "sha256": "3879c0b49fa4e7eda2da79d2a5b029f20b1020ff2615f11ffddba36377b9438f",
+     "size": 1023
+    },
+    {
+     "path": "Cores/bazset.NamcoSystem1/interact.json",
+     "sha256": "a87d3492c9dd76c7de084c3c5dbe3a504b5b43c6af6c6397419d859053d22712",
+     "size": 89
+    },
+    {
+     "path": "Cores/bazset.NamcoSystem1/system1.rbf_r",
+     "sha256": "0a1e489a69d49767e34e7f43a8704ccac6838013dc42d2b3ccf542016eba7e14",
+     "size": 1770948
+    },
+    {
+     "path": "Cores/bazset.NamcoSystem1/system86.rbf_r",
+     "sha256": "899c133c36bf5567d6df7b0a9a577f71eaf562cdb913f0484b1f56641ed05255",
+     "size": 1608880
+    },
+    {
+     "path": "Cores/bazset.NamcoSystem1/variants.json",
+     "sha256": "872668fd31f159c9c35957b75b0f9bffffc052e04aa796506de5f2afa90745bd",
+     "size": 72
+    },
+    {
+     "path": "Cores/bazset.NamcoSystem1/video.json",
+     "sha256": "14ef9c94a134cb3d9837960766fcd2898c40c9ddc59cd57da57d23d8fbc5ee8d",
+     "size": 786
+    },
+    {
+     "path": "Platforms/_images/namcos1.bin",
+     "sha256": "f41623836536cc71d046a85b49749638f121c3165d124470dc2369359affdae0",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/namcos1.json",
+     "sha256": "4d6561e20f1fa00cee6d996356276f79ca78850d70258f04062f1d7b49a3e256",
+     "size": 141
+    }
+   ],
+   "adapter": "adapters/by-sha256/aa2b1a8437ac99e18abc52b4097065f2c98cfcda7e6310300979188b606bb67d/namcosystem1.exe",
+   "adapter_sha256": "aa2b1a8437ac99e18abc52b4097065f2c98cfcda7e6310300979188b606bb67d",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Bakutotsu Kijuutei",
+     "output": "Assets/namcos1/common/bakutotu.rom",
+     "canonical_output": "Assets/namcos1/common/bakutotu.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "bakutotu.zip"
+     ],
+     "sha256": "a70d9446efe308cba7209a8229f01e8405de8e3758558e900b0e63fabf413687",
+     "size": 7995520
+    },
+    {
+     "title": "Blast Off",
+     "output": "Assets/namcos1/common/blastoff.rom",
+     "canonical_output": "Assets/namcos1/common/blastoff.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "blastoff.zip"
+     ],
+     "sha256": "1a1da2089c5ef7b5c119ad6fad8f832ec263402ac445348fe4722eac2f41f3ad",
+     "size": 7995520
+    },
+    {
+     "title": "Blazer",
+     "output": "Assets/namcos1/common/blazer.rom",
+     "canonical_output": "Assets/namcos1/common/blazer.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "blazer.zip"
+     ],
+     "sha256": "423d88139a8744e6ed3368bb84ef82eeb47ffd253557475bff1167f76e4639f6",
+     "size": 7929984
+    },
+    {
+     "title": "Boxy Boy (SB)",
+     "output": "Assets/namcos1/common/boxyboya.rom",
+     "canonical_output": "Assets/namcos1/common/boxyboya.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "boxyboya.zip",
+      "boxyboy.zip"
+     ],
+     "sha256": "ac2238c2dab7b2ae466671a63665bf8c585e85a207ca0cc69b40e1379280e321",
+     "size": 7929984
+    },
+    {
+     "title": "Boxy Boy",
+     "output": "Assets/namcos1/common/boxyboy.rom",
+     "canonical_output": "Assets/namcos1/common/boxyboy.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "boxyboy.zip"
+     ],
+     "sha256": "6bd4bde3ee85a073a7cc60f30ac3c010d1d993bd6746f6180ddd35ed6f82720f",
+     "size": 7929984
+    },
+    {
+     "title": "Chou Zetsurinjin Berabowman (Japan, Rev B)",
+     "output": "Assets/namcos1/common/berabohmb.rom",
+     "canonical_output": "Assets/namcos1/common/berabohmb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "berabohmb.zip",
+      "berabohm.zip"
+     ],
+     "sha256": "d04f9221f3f84c3644b169586635740eaf003fb7e36fe0b8dea9e6fcbf448efd",
+     "size": 7995520
+    },
+    {
+     "title": "Chou Zetsurinjin Berabowman",
+     "output": "Assets/namcos1/common/berabohm.rom",
+     "canonical_output": "Assets/namcos1/common/berabohm.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "berabohm.zip"
+     ],
+     "sha256": "8acc77865f01790a113b6a7fb28047a93291d0399bdc256c78662080ee368334",
+     "size": 7995520
+    },
+    {
+     "title": "Dangerous Seed",
+     "output": "Assets/namcos1/common/dangseed.rom",
+     "canonical_output": "Assets/namcos1/common/dangseed.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dangseed.zip"
+     ],
+     "sha256": "a17f4d28ed4ee408fd60295a934573fb92637c1146a8efa03b19ed7e868b6e33",
+     "size": 7995520
+    },
+    {
+     "title": "Dragon Spirit (DS2)",
+     "output": "Assets/namcos1/common/dspirit2.rom",
+     "canonical_output": "Assets/namcos1/common/dspirit2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dspirit2.zip",
+      "dspirit.zip"
+     ],
+     "sha256": "4002843fbb5297a8a12077eb64739ffea5b9c4f80cb0394d49900766dbb81cdd",
+     "size": 7929984
+    },
+    {
+     "title": "Dragon Spirit (Old Version (DS1))",
+     "output": "Assets/namcos1/common/dspirit1.rom",
+     "canonical_output": "Assets/namcos1/common/dspirit1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dspirit1.zip",
+      "dspirit.zip"
+     ],
+     "sha256": "0dd3c45b5ffa93d99f528e0baf0d66f5d30b2b1f1476f8152532f834eac2a541",
+     "size": 7929984
+    },
+    {
+     "title": "Dragon Spirit",
+     "output": "Assets/namcos1/common/dspirit.rom",
+     "canonical_output": "Assets/namcos1/common/dspirit.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dspirit.zip"
+     ],
+     "sha256": "5252d0706d8415641a8bc6ab112fa35df903340b89c32bdae4e905ecaea36e0e",
+     "size": 7929984
+    },
+    {
+     "title": "Face Off",
+     "output": "Assets/namcos1/common/faceoff.rom",
+     "canonical_output": "Assets/namcos1/common/faceoff.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "faceoff.zip"
+     ],
+     "sha256": "588bf02440e87c9c4a336aedcc527f46f1c32fe3d281d31940af86d90ccd6d94",
+     "size": 7929984
+    },
+    {
+     "title": "Galaga '88 (02-03-88)",
+     "output": "Assets/namcos1/common/galaga88a.rom",
+     "canonical_output": "Assets/namcos1/common/galaga88a.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "galaga88a.zip",
+      "galaga88.zip"
+     ],
+     "sha256": "8d185e50b44e39b9dd55ea1e1748b32626907cdc6819c6b7fcaf6252805b09a7",
+     "size": 7929984
+    },
+    {
+     "title": "Galaga '88 (Japan)",
+     "output": "Assets/namcos1/common/galaga88j.rom",
+     "canonical_output": "Assets/namcos1/common/galaga88j.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "galaga88j.zip",
+      "galaga88.zip"
+     ],
+     "sha256": "b57a03b22215f28bfe7399f63898ccf52b09bc2b02399c1c047dc2f25272d545",
+     "size": 7929984
+    },
+    {
+     "title": "Galaga '88",
+     "output": "Assets/namcos1/common/galaga88.rom",
+     "canonical_output": "Assets/namcos1/common/galaga88.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "galaga88.zip"
+     ],
+     "sha256": "4d98352227211799f9c3abd460193aecf83379e3227e13d6fa505d7ed87fee51",
+     "size": 7929984
+    },
+    {
+     "title": "Genpei ToumaDen",
+     "output": "Assets/namcos1/common/genpeitd.rom",
+     "canonical_output": "Assets/namcos1/common/genpeitd.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "genpeitd.zip"
+     ],
+     "sha256": "fd01bad46312c108752aeb51bf5f5d9c90d7198db468fbe0af5def16d1c81e0b",
+     "size": 4128896
+    },
+    {
+     "title": "Hopping Mappy",
+     "output": "Assets/namcos1/common/hopmappy.rom",
+     "canonical_output": "Assets/namcos1/common/hopmappy.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "hopmappy.zip"
+     ],
+     "sha256": "bb2d4bfeaedd304d7374a8b0003b591499b2aaaa1a87d1e6b9c5ace4a5fb446a",
+     "size": 3178624
+    },
+    {
+     "title": "Marchen Maze (Japan, Hack)",
+     "output": "Assets/namcos1/common/mmaze2.rom",
+     "canonical_output": "Assets/namcos1/common/mmaze2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mmaze2.zip",
+      "mmaze.zip"
+     ],
+     "sha256": "1c98760cf96f9e9aa1b21f982b87d29b6e81644d2e3238e9d8506df42251a3b1",
+     "size": 7929984
+    },
+    {
+     "title": "Marchen Maze",
+     "output": "Assets/namcos1/common/mmaze.rom",
+     "canonical_output": "Assets/namcos1/common/mmaze.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mmaze.zip"
+     ],
+     "sha256": "4152e79c8701984b2d613a04b39bbf94526cae4d979d85260a8a5cb862bd231b",
+     "size": 7929984
+    },
+    {
+     "title": "Pac-Mania (111187 Sound Program)",
+     "output": "Assets/namcos1/common/pacmaniao.rom",
+     "canonical_output": "Assets/namcos1/common/pacmaniao.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pacmaniao.zip",
+      "pacmania.zip"
+     ],
+     "sha256": "85d7574a079eb04f267d9c28210080962891c69ce67a9cdb014e01894309472b",
+     "size": 7929984
+    },
+    {
+     "title": "Pac-Mania (Japan)",
+     "output": "Assets/namcos1/common/pacmaniaj.rom",
+     "canonical_output": "Assets/namcos1/common/pacmaniaj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pacmaniaj.zip",
+      "pacmania.zip"
+     ],
+     "sha256": "2a5ffd01828283fdd0975de04e9e3bd56ad93b51ee2dc626b01618178f0f95ac",
+     "size": 7929984
+    },
+    {
+     "title": "Pac-Mania",
+     "output": "Assets/namcos1/common/pacmania.rom",
+     "canonical_output": "Assets/namcos1/common/pacmania.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pacmania.zip"
+     ],
+     "sha256": "6c05f977c5fae6517fe8e218588ecca5459142ea58749609ff08399cab48533f",
+     "size": 7929984
+    },
+    {
+     "title": "Pistol Daimyo No Bouken",
+     "output": "Assets/namcos1/common/pistoldm.rom",
+     "canonical_output": "Assets/namcos1/common/pistoldm.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pistoldm.zip"
+     ],
+     "sha256": "3c2979878fcba7ffb45de59bccf63b019e5555c5c17bb06892735f4020c6d5e5",
+     "size": 7995520
+    },
+    {
+     "title": "Pro Tennis World Court",
+     "output": "Assets/namcos1/common/wldcourt.rom",
+     "canonical_output": "Assets/namcos1/common/wldcourt.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wldcourt.zip"
+     ],
+     "sha256": "674222358fa40fd73df4d910e55b98fb2375c6a248dd421254fe05a625c5eb9a",
+     "size": 7929984
+    },
+    {
+     "title": "Pro Yakyuu World Stadium '89 (Japan)",
+     "output": "Assets/namcos1/common/ws89.rom",
+     "canonical_output": "Assets/namcos1/common/ws89.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ws89.zip",
+      "ws.zip"
+     ],
+     "sha256": "5e349fd7e485d9af8b2b6bd67fdc0e8784e5d67431c610902904020c5318fe77",
+     "size": 7929984
+    },
+    {
+     "title": "Pro Yakyuu World Stadium '90 (Japan)",
+     "output": "Assets/namcos1/common/ws90.rom",
+     "canonical_output": "Assets/namcos1/common/ws90.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ws90.zip",
+      "ws.zip"
+     ],
+     "sha256": "ae12031f7c8f837437a90acc7ce3eb7b3ddc3495f31bd88eb6f68517e8d59044",
+     "size": 7929984
+    },
+    {
+     "title": "Pro Yakyuu World Stadium",
+     "output": "Assets/namcos1/common/ws.rom",
+     "canonical_output": "Assets/namcos1/common/ws.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ws.zip"
+     ],
+     "sha256": "9a5bfdddaf4224735fb00e95d5df489264498a1bc3169ebfb26cb2c417947d63",
+     "size": 7929984
+    },
+    {
+     "title": "Puzzle Club",
+     "output": "Assets/namcos1/common/puzlclub.rom",
+     "canonical_output": "Assets/namcos1/common/puzlclub.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "puzlclub.zip"
+     ],
+     "sha256": "d0eb2e144d047e0dc9527ea85a65807202dfc7118526ebccb8c04ee37f88520c",
+     "size": 7929984
+    },
+    {
+     "title": "Quester Special Edition (Japan)",
+     "output": "Assets/namcos1/common/questers.rom",
+     "canonical_output": "Assets/namcos1/common/questers.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "questers.zip",
+      "quester.zip"
+     ],
+     "sha256": "0c13f2b0a686a0f6ff3eca74c500f5211bff53e0ef95f8640ea4bba1508720a7",
+     "size": 7929984
+    },
+    {
+     "title": "Quester",
+     "output": "Assets/namcos1/common/quester.rom",
+     "canonical_output": "Assets/namcos1/common/quester.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "quester.zip"
+     ],
+     "sha256": "32d0207e37b926159b933b4e0e452347be93bc22396250ab2694d5b207127fcc",
+     "size": 7929984
+    },
+    {
+     "title": "Rolling Thunder (Oldest)",
+     "output": "Assets/namcos1/common/rthunder0.rom",
+     "canonical_output": "Assets/namcos1/common/rthunder0.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "rthunder0.zip",
+      "rthunder.zip"
+     ],
+     "sha256": "22f17ac8c29dae72a181857fc18c25387144ff3c5ad42ac560dede5511d1c9d5",
+     "size": 3670144
+    },
+    {
+     "title": "Rolling Thunder (Rev 1)",
+     "output": "Assets/namcos1/common/rthunder1.rom",
+     "canonical_output": "Assets/namcos1/common/rthunder1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "rthunder1.zip",
+      "rthunder.zip"
+     ],
+     "sha256": "00f4ec44c6600d950912254c257ab38d8d671881f486e198502e0eb260489f28",
+     "size": 3670144
+    },
+    {
+     "title": "Rolling Thunder (Rev 2)",
+     "output": "Assets/namcos1/common/rthunder2.rom",
+     "canonical_output": "Assets/namcos1/common/rthunder2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "rthunder2.zip",
+      "rthunder.zip"
+     ],
+     "sha256": "5f9cf813471a171f9739a9e3cd99d91b2e505936beacb10cb8f970a51a56a8e1",
+     "size": 3670144
+    },
+    {
+     "title": "Rolling Thunder (Rev 3, Hack)",
+     "output": "Assets/namcos1/common/rthundera.rom",
+     "canonical_output": "Assets/namcos1/common/rthundera.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "rthundera.zip",
+      "rthunder.zip"
+     ],
+     "sha256": "69a2752c065233b9f0ab3ad9d21b525b12a389116df9a93a9f7eaf28e3ae9ce6",
+     "size": 3670144
+    },
+    {
+     "title": "Rolling Thunder",
+     "output": "Assets/namcos1/common/rthunder.rom",
+     "canonical_output": "Assets/namcos1/common/rthunder.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "rthunder.zip"
+     ],
+     "sha256": "b4a535d9e27721e6c935d743b71cd45a43198ee3b92856a5a651c25c2278bf38",
+     "size": 3670144
+    },
+    {
+     "title": "Rompers (Japan, Old Version)",
+     "output": "Assets/namcos1/common/romperso.rom",
+     "canonical_output": "Assets/namcos1/common/romperso.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "romperso.zip",
+      "rompers.zip"
+     ],
+     "sha256": "ae84e9fc514d75ea90f9b993fead2377939967bc1fc6602406b0349fc6201cad",
+     "size": 7929984
+    },
+    {
+     "title": "Rompers",
+     "output": "Assets/namcos1/common/rompers.rom",
+     "canonical_output": "Assets/namcos1/common/rompers.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "rompers.zip"
+     ],
+     "sha256": "94f6f72b06c9bbd390f79098a1948c1c45ba03fc34cd1ef14679c65bf8fbd9e4",
+     "size": 7929984
+    },
+    {
+     "title": "Shadowland",
+     "output": "Assets/namcos1/common/shadowld.rom",
+     "canonical_output": "Assets/namcos1/common/shadowld.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "shadowld.zip"
+     ],
+     "sha256": "9baad5e51c447cf6a6eeaa6ce347dac58a2c70986664d532f3d14a76cbe0c1ac",
+     "size": 7929984
+    },
+    {
+     "title": "Sky Kid Deluxe (Set 2)",
+     "output": "Assets/namcos1/common/skykiddxo.rom",
+     "canonical_output": "Assets/namcos1/common/skykiddxo.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "skykiddxo.zip",
+      "skykiddx.zip"
+     ],
+     "sha256": "c69ce057f6f0c3d9581ee27dd471fee6752e2bc8bb8f9652ccc1e3007ced0129",
+     "size": 3211392
+    },
+    {
+     "title": "Sky Kid Deluxe",
+     "output": "Assets/namcos1/common/skykiddx.rom",
+     "canonical_output": "Assets/namcos1/common/skykiddx.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "skykiddx.zip"
+     ],
+     "sha256": "e2860f69aec2274266d0d6f5ecf60a161dd03046ccd9d8a9c69ba22b9000a056",
+     "size": 3211392
+    },
+    {
+     "title": "Souko Ban Deluxe (Japan, SB1)",
+     "output": "Assets/namcos1/common/soukobdx.rom",
+     "canonical_output": "Assets/namcos1/common/soukobdx.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "soukobdx.zip",
+      "boxyboy.zip"
+     ],
+     "sha256": "cab075e1caa371ad77d5a3ef3511da29d8a3afd79a3d21238f0c3eb350edf783",
+     "size": 7929984
+    },
+    {
+     "title": "Splatterhouse (Japan, SH1)",
+     "output": "Assets/namcos1/common/splatterj.rom",
+     "canonical_output": "Assets/namcos1/common/splatterj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "splatterj.zip",
+      "splatter.zip"
+     ],
+     "sha256": "f24f6a88676f11299529f47f0d38f3ef7ab81caed1fc1ebb131f98bb2ad2079e",
+     "size": 7929984
+    },
+    {
+     "title": "Splatterhouse (World, Old Version (SH2))",
+     "output": "Assets/namcos1/common/splatter2.rom",
+     "canonical_output": "Assets/namcos1/common/splatter2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "splatter2.zip",
+      "splatter.zip"
+     ],
+     "sha256": "0fb4aafbf16397416eda77d9552fe2993a3d72c78540f1da8f08eeda46a827e5",
+     "size": 7929984
+    },
+    {
+     "title": "Splatterhouse",
+     "output": "Assets/namcos1/common/splatter.rom",
+     "canonical_output": "Assets/namcos1/common/splatter.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "splatter.zip"
+     ],
+     "sha256": "5823db0a2226904bd495b79adc232e0ebbb7ba34ddbc4009f4ebf07300b3b483",
+     "size": 7929984
+    },
+    {
+     "title": "Tank Force (Japan)",
+     "output": "Assets/namcos1/common/tankfrcej.rom",
+     "canonical_output": "Assets/namcos1/common/tankfrcej.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tankfrcej.zip",
+      "tankfrce.zip"
+     ],
+     "sha256": "da066791d371f222109e1bd3d9ede0880d66d46e452ae6ebf43b3bbe890011be",
+     "size": 7995520
+    },
+    {
+     "title": "Tank Force (US, 4 Players)",
+     "output": "Assets/namcos1/common/tankfrce4.rom",
+     "canonical_output": "Assets/namcos1/common/tankfrce4.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tankfrce4.zip",
+      "tankfrce.zip"
+     ],
+     "sha256": "cc44f2d17ee0caccea494e5772011447eb1d6b3bde11762fd8455eff17de2cb3",
+     "size": 7995520
+    },
+    {
+     "title": "Tank Force",
+     "output": "Assets/namcos1/common/tankfrce.rom",
+     "canonical_output": "Assets/namcos1/common/tankfrce.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tankfrce.zip"
+     ],
+     "sha256": "1fceccb458c2a2e2fe39bf2d822e54a8c9f8230ac7718a1ad0f77b015a498cb4",
+     "size": 7995520
+    },
+    {
+     "title": "The Return Of Ishtar",
+     "output": "Assets/namcos1/common/roishtar.rom",
+     "canonical_output": "Assets/namcos1/common/roishtar.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "roishtar.zip"
+     ],
+     "sha256": "e71e7f97677eec047c39523eccff0ab02cb2510d64e671fa765700b6683aee7d",
+     "size": 3375232
+    },
+    {
+     "title": "Wonder Momo",
+     "output": "Assets/namcos1/common/wndrmomo.rom",
+     "canonical_output": "Assets/namcos1/common/wndrmomo.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wndrmomo.zip"
+     ],
+     "sha256": "8f894b73af56c129ad47f5356e1a28888202e8f1cb104d0ae70cdd50f9fecb6a",
+     "size": 3670144
+    },
+    {
+     "title": "Youkai Douchuuki (Japan, New Version (YD2, Rev B))",
+     "output": "Assets/namcos1/common/youkaidk2.rom",
+     "canonical_output": "Assets/namcos1/common/youkaidk2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "youkaidk2.zip",
+      "shadowld.zip"
+     ],
+     "sha256": "e43704f75d66350f9c3745bff6d7d6ded3d328dd6ee879246c425056dd8b0659",
+     "size": 7929984
+    },
+    {
+     "title": "Youkai Douchuuki (Japan, Old Version (YD1))",
+     "output": "Assets/namcos1/common/youkaidk1.rom",
+     "canonical_output": "Assets/namcos1/common/youkaidk1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "youkaidk1.zip",
+      "shadowld.zip"
+     ],
+     "sha256": "a70fb47c6b3dcedb36f55a54edee91a94453b952afd9e170b7192992bc880132",
+     "size": 7929984
+    }
+   ],
+   "release_date": "2026-12-25",
+   "studio": "Namco",
+   "description": "Galaga '88, Splatterhouse, Pac-Mania, Rolling Thunder and more. 51 sets. Owner-tested on Analogue Pocket.",
+   "artwork_sha256": "9c0ec33f3b28b8b2fed62a760a860cb57f4852cecb198d265aae8d58023bfd68",
+   "artwork_size": 157326,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/namcosystem1-9c0ec33f3b28b8b2.jpg"
   },
   {
    "id": "nintendo_8080",
@@ -24041,7 +25240,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-25T21:16:15.214733+00:00",
+ "generated_at": "2026-12-25T21:29:26.000478+00:00",
  "previews": [
   {
    "id": "gals_panic_ii",
