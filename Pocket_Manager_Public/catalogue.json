@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "e9f202ab682642d79b97ad7107ea731b068676eb",
+ "revision": "34502080a1652f78fe21fde4b55fea13eeba35f4",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -3940,6 +3940,1173 @@
    "artwork_size": 174539,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/irem_m62-8551a92b2618d6da.jpg",
    "first_release_at": "2026-12-12T16:07:48+00:00"
+  },
+  {
+   "id": "iremm72",
+   "title": "Irem M72",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/34502080a1652f78fe21fde4b55fea13eeba35f4/IremM72/IremM72_Pocket.zip",
+   "package_sha256": "9514beb10507fe96930224d7bf41e5b3731dd125608382b58d89a86235ce7622",
+   "package_size": 1643373,
+   "core_ids": [
+    "bazset.IremM72"
+   ],
+   "platform_ids": [
+    "irem_m72"
+   ],
+   "files": [
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Air Duel.json",
+     "sha256": "21a6797560e07f6422ff24f6fc195779f26d34eca6d7c6ffe3f856aec89d9c1b",
+     "size": 252
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Air Duel.mra",
+     "sha256": "933b5bf1d4b1c53248bd7c37fe3e9fbfed2219471c655688154ae7366083c870",
+     "size": 2048
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Air Duel (Japan, M72 Hardware).json",
+     "sha256": "964eaf5d40ac22818f52f04d60bebf86ab7ed15b7b99a663782ab0d423b4f9b6",
+     "size": 256
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Air Duel (Japan, M72 Hardware).mra",
+     "sha256": "d142fb16ca555210e126c71721f14de5e9769e87f48c90d71a4e384cf5640765",
+     "size": 2032
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Air Duel (US Location Test, M82 Hardware).json",
+     "sha256": "e269ae95681e12a857de6ae4b3492e3684407db3cc6136c9de5a2ec021af8bff",
+     "size": 253
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Air Duel (US Location Test, M82 Hardware).mra",
+     "sha256": "941a32ed11a31f7a4010e13cf1d2b06142b300468cbfa05825ae5ef019328fde",
+     "size": 1994
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Air Duel (World, M72 Hardware).json",
+     "sha256": "c1045231b6aedde0fb221612a23fd9046789ec5f0ef61c92a83cd4d1f010b7f9",
+     "size": 255
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Air Duel (World, M72 Hardware).mra",
+     "sha256": "6db313e1a1cf3a17d4485fe01925330651ada0644a111afff4b5edabf78585fb",
+     "size": 2033
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Armed Police Unit Gallop (Japan, M72 Hardware).json",
+     "sha256": "c43a9ebb09bb98c00d9e3c7a15fcb18ac2d43a97a435475eeb6b9a325509f6ad",
+     "size": 254
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Armed Police Unit Gallop (Japan, M72 Hardware).mra",
+     "sha256": "e072a60980d100c22327fa3bdbff12925ba6cd47114c3a6468601d6dd61097e5",
+     "size": 2071
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Armed Police Unit Gallop (Japan, M84 Hardware).json",
+     "sha256": "6484aa6b5eb1932c4193160e06702671bd9283da374411d40a2f1436e64f7077",
+     "size": 251
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Armed Police Unit Gallop (Japan, M84 Hardware).mra",
+     "sha256": "f850fcf01a8f9f2a6ebab97007537bc159d19693a3d93ffde016c068c9c19624",
+     "size": 1602
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Daiku No Gensan (Japan, M72 Hardware).json",
+     "sha256": "1d3fbb79a4cc5045446d949cb7ad6cf556fd07e5a30a094fc1ed2bf02aeecc63",
+     "size": 256
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Daiku No Gensan (Japan, M72 Hardware).mra",
+     "sha256": "4b160214552fa1ba33972db10a730cf56282d5289d3dc260d4bdc1eec11196fb",
+     "size": 2089
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Daiku No Gensan (Japan, M82 Hardware).json",
+     "sha256": "cc70749ecfe5cbc5b8078641df971a29e69c08c1bc4cf8a84a56127831359621",
+     "size": 256
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Daiku No Gensan (Japan, M82 Hardware).mra",
+     "sha256": "2f4e0e3991f1d03834ed99dd33ed261ab6fa5f02a21d459d5ba09b9614264b69",
+     "size": 2194
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Daiku No Gensan (Japan, M84 Hardware, Set 1).json",
+     "sha256": "45891ae0abb64f3f7d38e94d05c59a1b6339b8dda938493d197a5fcf0cecfc84",
+     "size": 253
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Daiku No Gensan (Japan, M84 Hardware, Set 1).mra",
+     "sha256": "e7ad151990f1d66f6872f8f4f37d3842a69f19a3f4f806fdaa50fe4e754e2801",
+     "size": 1852
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Daiku No Gensan (Japan, M84 Hardware, Set 2).json",
+     "sha256": "b41426ee2dfcbfe74b2c96f8cefb542b9092936df45635e69233dcd70043b63c",
+     "size": 254
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Daiku No Gensan (Japan, M84 Hardware, Set 2).mra",
+     "sha256": "316f35da403014776f3393218a6e79d9620246626970fa4033dfaeb9d4c4ed53",
+     "size": 1878
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Dragon Breed (Japan, M72 Hardware).json",
+     "sha256": "d95f34e68be8efb34a0cfe2435c4bb81c159c864e087ae685c6edccfa3ed155b",
+     "size": 255
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Dragon Breed (Japan, M72 Hardware).mra",
+     "sha256": "258b4bb25f30bcc8b3e65d708162b7bc4709288b79881cff22feae3c4b85de71",
+     "size": 2189
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Dragon Breed (World, M72 Hardware).json",
+     "sha256": "291aa5b3ad503a1a9079f8f16db1490bf87eea7b0cd7980e1b67d1bf4e125b60",
+     "size": 254
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Dragon Breed (World, M72 Hardware).mra",
+     "sha256": "7c02d999bc759c1b6e7259e4586d524b6d08ea62206c687496191fa070e5766c",
+     "size": 2138
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Hammerin' Harry (Playmark Bootleg).json",
+     "sha256": "a7db34c8eb1b545a6d86eea91e3c86452699dbe5feb50a5fb547dc10aeff79ae",
+     "size": 253
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Hammerin' Harry (Playmark Bootleg).mra",
+     "sha256": "4f9d3cacb6842cab3d87c9426e8905795c7779a7d340dfe71b57b544c6cf7d8c",
+     "size": 2107
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Hammerin' Harry (US, M84 Hardware).json",
+     "sha256": "8decd461cd12a10f5041a0dd3a7be2c1cbd0a39736508d4bc245188fe6bfbde6",
+     "size": 252
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Hammerin' Harry (US, M84 Hardware).mra",
+     "sha256": "6fe8859c0bdf90747be36630530d35a10ad50a86e94b56a7e7d8ab943846793a",
+     "size": 1858
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Hammerin' Harry (World, M84 Hardware Bootleg).json",
+     "sha256": "646fd75227e461e79f0bf63c56c9598dcee56d0d7358a13689f885a49a933859",
+     "size": 252
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Hammerin' Harry (World, M84 Hardware Bootleg).mra",
+     "sha256": "6af14f99259dbb2d688c740bd1671bbcf6567e756a8fba8beef418d18c3cafab",
+     "size": 1900
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Image Fight (Japan).json",
+     "sha256": "5c4cae87b91dbbcb3891a84c3b45f7c84f7fb65d91a854859fbf6fe0e4becf47",
+     "size": 254
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Image Fight (Japan).mra",
+     "sha256": "e25567661006c61ad6e6565d28e8f136a5277f662c88d3b963bf873d08ee2514",
+     "size": 2178
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Image Fight (Japan, Bootleg).json",
+     "sha256": "d56b5a70c1d268258a11c3fea41bbd709129838b8c67737a857c5521705a8bd3",
+     "size": 255
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Image Fight (Japan, Bootleg).mra",
+     "sha256": "5e3e9b2094698b5f09f52a52af65bf04847373fd511995a3f4296f173740baca",
+     "size": 2598
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Ken-Go (Japan).json",
+     "sha256": "d7e3a258c8c66d8ad5bbefc34b45661481ab8c41230ac37d6fbe5a1e5ae3bb52",
+     "size": 251
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Ken-Go (Japan).mra",
+     "sha256": "438ca8833eb92365721d7fbc000c3a91cffa416ea94a039e25657c6e16e08c0c",
+     "size": 1643
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Ken-Go (World).json",
+     "sha256": "4eb5a1bebc73f4df881c43a05d114b8462e28c842d77645601c3cce0867e2550",
+     "size": 250
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Ken-Go (World).mra",
+     "sha256": "da5b62e2d748604b68f288afae7ed431e2d22160ee328b5d4a215f4222b5477b",
+     "size": 1646
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Legend Of Hero Tonma (Japan).json",
+     "sha256": "d770d6bf10978654bf27ce44504a26d4642183c780737b154c0ff5fef12f0168",
+     "size": 250
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Legend Of Hero Tonma (Japan).mra",
+     "sha256": "a181b1880007aa52c72d97a0fd47add519afc7e94f0203111546e3ff584d6163",
+     "size": 2028
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Legend Of Hero Tonma (Japan, Bootleg With I8751).json",
+     "sha256": "02412f08302284dd2c61a9d64318da4edd16603ae91ccd53d5373ec8dd8bf6ec",
+     "size": 251
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Legend Of Hero Tonma (Japan, Bootleg With I8751).mra",
+     "sha256": "2e709553f5d643a2b3bc4cbd8160365717dfa04599d6a2f73c4c35748534d82f",
+     "size": 2686
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Legend Of Hero Tonma (World, Bootleg With I8751).json",
+     "sha256": "a53f0656b0b324938f985aa079edb056ab70188971753c7eec216ce628f0cfec",
+     "size": 251
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Legend Of Hero Tonma (World, Bootleg With I8751).mra",
+     "sha256": "ff7a78b96d081a24003018a3c380b6fceef84ca0f2d2947b821238f770800ac4",
+     "size": 2430
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Major Title (Japan).json",
+     "sha256": "16e6dc9b4eaaa7d1e193e1f320d82a5a4ef5785510c1aaac5a95f73149f7b5bd",
+     "size": 254
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Major Title (Japan).mra",
+     "sha256": "7b834680393e55b03ee47ec6d771a04335ed136da100624ebbda9d6015371b29",
+     "size": 1895
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Mr. HELI No Daibouken (Japan).json",
+     "sha256": "250ce2d8a75d803a01a441283d29a6bdf8acca17c79f668c43157a1144a73ddd",
+     "size": 251
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Mr. HELI No Daibouken (Japan).mra",
+     "sha256": "34055800ef3a83ac3858341e04835385552808132eab418031e90f467ace4cc3",
+     "size": 2242
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Pound For Pound (Japan).json",
+     "sha256": "b97f3fa31c31fd5efd9dfe14058989991cbe54e2d18f7ebe7738e357cfd9fbd9",
+     "size": 254
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Pound For Pound (Japan).mra",
+     "sha256": "bf71171ebc654d7fdd9497d0990d5af9e64066ef202811ecf81fc02b2be6b421",
+     "size": 1697
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Pound For Pound (US).json",
+     "sha256": "65fb9b7309d3c6cec81194a2485c5b9ee3c50a30535b1e84ed291283a6eb7458",
+     "size": 254
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Pound For Pound (US).mra",
+     "sha256": "7f3b7d441d506702bc76d774216414bfa3a963378cf2ea0b2fb0927bf5ce017f",
+     "size": 1696
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/R-Type (Japan Prototype).json",
+     "sha256": "8dd21527da3b89352a5d6b301708b4f877338f9320f352d2633e8927812fca91",
+     "size": 252
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/R-Type (Japan Prototype).mra",
+     "sha256": "04b915770ae3fbb3cef8cdebc5b13f4ffc3e419f5abfbdbdedc7d27cb067cf66",
+     "size": 2492
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/R-Type (Japan).json",
+     "sha256": "5b712e5c5afcd3774909622734121c3ab7579ea14370ab399b2cb09a79833b3a",
+     "size": 251
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/R-Type (Japan).mra",
+     "sha256": "8a3fec55bcff3f663f1761656bd17830598b94c2cec7f1f8b0dabf29ba54ad29",
+     "size": 2498
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/R-Type (Japan, Bootleg M82 Conversion).json",
+     "sha256": "63b9ce0c3b0aaae4a94ad8788d5a9a01f2274722bd4bb46709718988c733efe2",
+     "size": 254
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/R-Type (Japan, Bootleg M82 Conversion).mra",
+     "sha256": "d8dcba10e7e989111996a0827068e96eadc3465d9fe297bbaedf225a29ed1291",
+     "size": 1932
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/R-Type (US).json",
+     "sha256": "74b30fb05ec831e3a2d49cd50e190ff2d165a1fe95550f5894a1842f0de94c1d",
+     "size": 251
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/R-Type (US).mra",
+     "sha256": "7a73ff3059947a1f350c494c863a715c49874f30ae6f0eb23056d17032d851be",
+     "size": 2501
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/R-Type (World Bootleg).json",
+     "sha256": "29a1e626574631846795210080879032fff0ac1068c97f86bf8e7cdb47fcb3ba",
+     "size": 251
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/R-Type (World Bootleg).mra",
+     "sha256": "42eb59a51d11d2f3ff1030117d6462ee3bea9285059b89dd427ef3171c9e1d65",
+     "size": 2470
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/R-Type II (Japan).json",
+     "sha256": "2a6a9901c5ac344eadc92ffe6f10f7dc0901b22f1213b71da5ad9881940d85bd",
+     "size": 252
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/R-Type II (Japan).mra",
+     "sha256": "eba7e68e4cfa29517f62b19b52d4d27688c73e1f146ddd95fa90b665eef0d876",
+     "size": 1985
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/R-Type II (Japan, Bootleg M82 Conversion).json",
+     "sha256": "929a8b87549110caff443decbad4ba2339f22802ae0d115c2c755421cc199f6b",
+     "size": 255
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/R-Type II (Japan, Bootleg M82 Conversion).mra",
+     "sha256": "03cefeb6f551d53a489b881a8e4cfc22f3273afcd8486bf5ad1ee20dcf83ef79",
+     "size": 1954
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/R-Type II (Japan, Revision C).json",
+     "sha256": "6c7c48f015bba002c1641fed579ad800e3f4268ea70e280d5166510d8b6e2222",
+     "size": 253
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/R-Type II (Japan, Revision C).mra",
+     "sha256": "8cdc274755677228e66386c4cdce28dff32ba1ccb06afc248b924496b3074dd0",
+     "size": 2005
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Saigo No Nindou (Japan).json",
+     "sha256": "488bf3817c365b69a701801f9412655556388fafdb744bd1628c5b46568a129b",
+     "size": 253
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/Saigo No Nindou (Japan).mra",
+     "sha256": "c89623eee5480b2697eb3d902cedbd2b3418ce2583864bfc7faac970433b63c8",
+     "size": 2251
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/X Multiply (Japan, M72 Hardware).json",
+     "sha256": "f544d815dcbdd47dbb374456c610da925f22c54506a1b3a3093af36e1dca94fc",
+     "size": 256
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Alternatives/X Multiply (Japan, M72 Hardware).mra",
+     "sha256": "af52d6f9afbc34784ad6365c686f81d8f88aab3a8775bf244878d569046dfc03",
+     "size": 2251
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Battle Chopper.json",
+     "sha256": "93dc29bab50f5d652b924f1c467f0f284cd318a7b66f6f26cb15f06c539900ae",
+     "size": 253
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Battle Chopper.mra",
+     "sha256": "28dc45d1de157946463a162e5717c612fec4b2c5cfeace2fe067de261bce8095",
+     "size": 2459
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Cosmic Cop.json",
+     "sha256": "dfac441648b22db2520de2ab70b4568eec254bb6e2f37097bf6802759b4961be",
+     "size": 253
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Cosmic Cop.mra",
+     "sha256": "7e6089f64906424acf1832d9a28d4cc1399cdfe3a9944e5d8a56d145bd9618f1",
+     "size": 1561
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Dragon Breed.json",
+     "sha256": "0c622c43105645252d425127dfab595f34f3a00d20dcbde372c463c57ed37a5a",
+     "size": 251
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Dragon Breed.mra",
+     "sha256": "2b9ff7aaa6c264ee133773cb6ea5bd70ab97c194fe6f4186b674578d94652e20",
+     "size": 1911
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Hammerin' Harry.json",
+     "sha256": "30618ad4ad58cea1aa5dba3a235da0b4cd287f2558354aa5d6e31b3acbb25ea0",
+     "size": 251
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Hammerin' Harry.mra",
+     "sha256": "e1c4dd51a10af607e8dc2e1701894591eb7f1f25137477f88e19defde34cfcce",
+     "size": 1902
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Image Fight.json",
+     "sha256": "409df7287fa024b57962c7813936bd546f506119c1787c36da8eaf791cdd6cd7",
+     "size": 253
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Image Fight.mra",
+     "sha256": "c5c6077280e8443214cae07d91f575118de438f190f1852f9983b4a21dbb9d04",
+     "size": 2158
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Legend Of Hero Tonma.json",
+     "sha256": "b6fcc16315ded71780973c0fcf42f6147ba027dad06cc149a8ba5a6d8e1016cb",
+     "size": 249
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Legend Of Hero Tonma.mra",
+     "sha256": "af0eb562b0740eaf175ad7485ab78d62e9b70b6965a05069964c32b7e7922b84",
+     "size": 2032
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Lightning Swords.json",
+     "sha256": "8103c0bd182e70bf2b003555ec9bf7a1baa7490017e14e3aebdf79029fc6e752",
+     "size": 253
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Lightning Swords.mra",
+     "sha256": "460ac67e602b8a7aacf36deff4f9700a8e5cf974d784889b61607ea1a54f64ee",
+     "size": 1609
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Major Title.json",
+     "sha256": "46e783c02240afbe74879447c22c005446bbedc9f47caae792a955da530e7fef",
+     "size": 253
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Major Title.mra",
+     "sha256": "bec15a268e4848f88f575c9060a876066c497b3735639fff8827d5066486be88",
+     "size": 1878
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Ninja Spirit.json",
+     "sha256": "d814a2f3f25b19ecfc3c0e7a72b6f6d6ece30fa953fd38df919a0c2a7b4a80c7",
+     "size": 252
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Ninja Spirit.mra",
+     "sha256": "6611bd13ca49fcea83931565cf78da65831b7ca2ae7322f5fe72707dde31ab8a",
+     "size": 2233
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Pound For Pound.json",
+     "sha256": "2301b155ae07656153e10b68618cf524ad504c6f549bf2f09595565adb030847",
+     "size": 253
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/Pound For Pound.mra",
+     "sha256": "359fdf26e523e4a3aa63aceff1303c8b2576dcfcb7295061636e2aec4440f63c",
+     "size": 1676
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/R-Type II.json",
+     "sha256": "e485fed49632a18de8d0c432de9b02107777a432a6ea6ceb7e0b123277ba461a",
+     "size": 251
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/R-Type II.mra",
+     "sha256": "7a59cc78c5c1fd8214ddaf6ca62650cbb86274918746d34a54e3acda5d087065",
+     "size": 1970
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/R-Type.json",
+     "sha256": "5f43ef1c5763faa5f012dfeca122dfd650c548f98e371905ca49eb95101829ad",
+     "size": 250
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/R-Type.mra",
+     "sha256": "7a13ce45d09d1c23542a428a0d70e81486e59b44f353a3a6b16dab26fec544e8",
+     "size": 2484
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/X Multiply.json",
+     "sha256": "8e7906e1416e16244c82c3936ca9d4f074055e07dcdc64fbd74fed227ddcbeb3",
+     "size": 253
+    },
+    {
+     "path": "Assets/irem_m72/bazset.IremM72/X Multiply.mra",
+     "sha256": "2cffe21a1add9fe30c84f333fe174d24638c0f87700ab35f232d120979992189",
+     "size": 2167
+    },
+    {
+     "path": "Assets/irem_m72/common/README.txt",
+     "sha256": "7392c700a44c712fdb8c76a24ec2f70d530be3fb3a31504ae2ce80f533be4447",
+     "size": 67
+    },
+    {
+     "path": "Cores/bazset.IremM72/LICENSE.txt",
+     "sha256": "e2d6205ca27d23dde9f61ddce4b61e95a89e3d83b187a2bc2ab56ba29024beda",
+     "size": 26911
+    },
+    {
+     "path": "Cores/bazset.IremM72/audio.json",
+     "sha256": "22d9536084f85980842ae4a1b09501c1d139354695dfc2a330cd512bf87f674f",
+     "size": 45
+    },
+    {
+     "path": "Cores/bazset.IremM72/core.json",
+     "sha256": "0af678e07b6ec8a5c560f3cb95062b789020d48a24ec605f6df04e18c059f74d",
+     "size": 861
+    },
+    {
+     "path": "Cores/bazset.IremM72/data.json",
+     "sha256": "ffcc69118f47739836099580e08ee8104a1d9a66e086dbbf405fe9ab661a12c3",
+     "size": 556
+    },
+    {
+     "path": "Cores/bazset.IremM72/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.IremM72/info.txt",
+     "sha256": "fff61d7b8fa5373ee75e139a801a28d4ef0e1d53edaf386279eb25104f0939b3",
+     "size": 118
+    },
+    {
+     "path": "Cores/bazset.IremM72/input.json",
+     "sha256": "8ded20d93bb816ac848ea9bf19cf86e533485036017f4e664d12f70e7e965438",
+     "size": 1016
+    },
+    {
+     "path": "Cores/bazset.IremM72/interact.json",
+     "sha256": "a87d3492c9dd76c7de084c3c5dbe3a504b5b43c6af6c6397419d859053d22712",
+     "size": 89
+    },
+    {
+     "path": "Cores/bazset.IremM72/v30.rbf_r",
+     "sha256": "145fb8ffab0b76d152ccc27ad33bd4a36d95d4126d225deac3781e961e006959",
+     "size": 1891884
+    },
+    {
+     "path": "Cores/bazset.IremM72/v35.rbf_r",
+     "sha256": "b906879c3d3bb0456a2212c24f8c8f8a6ec6f9edcfd49ac8820d2f9d5b8ca1d8",
+     "size": 1942244
+    },
+    {
+     "path": "Cores/bazset.IremM72/variants.json",
+     "sha256": "872668fd31f159c9c35957b75b0f9bffffc052e04aa796506de5f2afa90745bd",
+     "size": 72
+    },
+    {
+     "path": "Cores/bazset.IremM72/video.json",
+     "sha256": "21dea50c0f24950024be3ebf7c2b6810b9e2fb85a4a2e43e739c718c0d23e763",
+     "size": 786
+    },
+    {
+     "path": "Platforms/_images/irem_m72.bin",
+     "sha256": "737e149c920f545aea38658498ac0a5ca718409c111cc8b4817e0a3f70d7349b",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/irem_m72.json",
+     "sha256": "03396c8e2b56feca6db4c05b4201216a01d0ad11d839632271a8367256aa4ea6",
+     "size": 134
+    }
+   ],
+   "adapter": "adapters/by-sha256/df6299b75c52cbd346b9d2edcd7d08d5e177c0ba0d63dda4202e85e045d5168d/irem_m72.exe",
+   "adapter_sha256": "df6299b75c52cbd346b9d2edcd7d08d5e177c0ba0d63dda4202e85e045d5168d",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "R-Type",
+     "output": "Assets/irem_m72/common/rtype.rom",
+     "canonical_output": "Assets/irem_m72/common/rtype.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "rtype.zip"
+     ],
+     "sha256": "fd110c0be2aa12d0e5dabfb895aec92fd4fd79b95d7f09a6aeb49cad4d4e65cd",
+     "size": 4128896
+    },
+    {
+     "title": "Air Duel",
+     "output": "Assets/irem_m72/common/airduel.rom",
+     "canonical_output": "Assets/irem_m72/common/airduel.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "airduel.zip"
+     ],
+     "sha256": "a3155c2844eaec085c9ead5371341517c22d7b810646ac68d533a1f654cad1c7",
+     "size": 3473536
+    },
+    {
+     "title": "Air Duel (Japan, M72 Hardware)",
+     "output": "Assets/irem_m72/common/airdueljm72.rom",
+     "canonical_output": "Assets/irem_m72/common/airdueljm72.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "airdueljm72.zip",
+      "airduel.zip"
+     ],
+     "sha256": "dd0249818bba4cd1153b09a7e85957f2c2df21f33e2d59ca4d7cb47fd1a0269a",
+     "size": 4522112
+    },
+    {
+     "title": "Air Duel (US Location Test, M82 Hardware)",
+     "output": "Assets/irem_m72/common/airduelu.rom",
+     "canonical_output": "Assets/irem_m72/common/airduelu.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "airduelu.zip",
+      "airduel.zip"
+     ],
+     "sha256": "7d55a12902b16030044c113d8608ff786a6c6f9d47b487097a0530f3541d4663",
+     "size": 3473536
+    },
+    {
+     "title": "Air Duel (World, M72 Hardware)",
+     "output": "Assets/irem_m72/common/airduelm72.rom",
+     "canonical_output": "Assets/irem_m72/common/airduelm72.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "airduelm72.zip",
+      "airduel.zip"
+     ],
+     "sha256": "7c94ad6fc5af8846cfd2d6372f6c6cc53eaf05158d16127bdde913cf35329e02",
+     "size": 4522112
+    },
+    {
+     "title": "Armed Police Unit Gallop (Japan, M72 Hardware)",
+     "output": "Assets/irem_m72/common/gallopm72.rom",
+     "canonical_output": "Assets/irem_m72/common/gallopm72.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gallopm72.zip",
+      "cosmccop.zip"
+     ],
+     "sha256": "3f138e621600c6cc2388c88a1c0513c5af34d3a896859c0ab5fc1aa535e3bf6d",
+     "size": 4259968
+    },
+    {
+     "title": "Armed Police Unit Gallop (Japan, M84 Hardware)",
+     "output": "Assets/irem_m72/common/gallop.rom",
+     "canonical_output": "Assets/irem_m72/common/gallop.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gallop.zip",
+      "cosmccop.zip"
+     ],
+     "sha256": "7341b327101b0fefc2495a9374f51e1bf2e1c2db9dd18926af8f38eb0526974b",
+     "size": 3473536
+    },
+    {
+     "title": "Battle Chopper",
+     "output": "Assets/irem_m72/common/bchopper.rom",
+     "canonical_output": "Assets/irem_m72/common/bchopper.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "bchopper.zip"
+     ],
+     "sha256": "b7c10ea0fb01c10394b380c6c2034f701c05fd85f2a8164de5d2fe4c85382ee5",
+     "size": 4259968
+    },
+    {
+     "title": "Cosmic Cop",
+     "output": "Assets/irem_m72/common/cosmccop.rom",
+     "canonical_output": "Assets/irem_m72/common/cosmccop.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "cosmccop.zip"
+     ],
+     "sha256": "e42227f0d05e763717bfe0e8cb71cf732cde6a599a8b5cd03993214cead1673b",
+     "size": 3473536
+    },
+    {
+     "title": "Daiku No Gensan (Japan, M72 Hardware)",
+     "output": "Assets/irem_m72/common/dkgensanm72.rom",
+     "canonical_output": "Assets/irem_m72/common/dkgensanm72.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dkgensanm72.zip",
+      "hharry.zip"
+     ],
+     "sha256": "ad4cf6d71b77b5433d283bb6bc1a95d0a715dba74c6bc27dedd2457822e11def",
+     "size": 4259968
+    },
+    {
+     "title": "Daiku No Gensan (Japan, M82 Hardware)",
+     "output": "Assets/irem_m72/common/dkgensanm82.rom",
+     "canonical_output": "Assets/irem_m72/common/dkgensanm82.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dkgensanm82.zip",
+      "hharry.zip"
+     ],
+     "sha256": "2092efa4d24508418d10b72e259d0b65f4e287cc95f592c0d5f1e61f82c84e68",
+     "size": 3473536
+    },
+    {
+     "title": "Daiku No Gensan (Japan, M84 Hardware, Set 1)",
+     "output": "Assets/irem_m72/common/dkgensan.rom",
+     "canonical_output": "Assets/irem_m72/common/dkgensan.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dkgensan.zip",
+      "hharry.zip"
+     ],
+     "sha256": "eabc55b180e016f6f8c12c00a1a7ad7863e272963dcedd04c40919132788c399",
+     "size": 3473536
+    },
+    {
+     "title": "Daiku No Gensan (Japan, M84 Hardware, Set 2)",
+     "output": "Assets/irem_m72/common/dkgensana.rom",
+     "canonical_output": "Assets/irem_m72/common/dkgensana.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dkgensana.zip",
+      "hharry.zip"
+     ],
+     "sha256": "a121f5fe55f10fb368b2a1d92862fda99270140428b94521b53dbd60a928da18",
+     "size": 3473536
+    },
+    {
+     "title": "Dragon Breed",
+     "output": "Assets/irem_m72/common/dbreed.rom",
+     "canonical_output": "Assets/irem_m72/common/dbreed.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dbreed.zip"
+     ],
+     "sha256": "768b20c5b6a3ebc0fafee6c19c6b92d5f90b35598d102ebf55b7cb4257bf7005",
+     "size": 3473536
+    },
+    {
+     "title": "Dragon Breed (Japan, M72 Hardware)",
+     "output": "Assets/irem_m72/common/dbreedjm72.rom",
+     "canonical_output": "Assets/irem_m72/common/dbreedjm72.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dbreedjm72.zip",
+      "dbreed.zip"
+     ],
+     "sha256": "8da64f62767b548ff9ba998e7982642ab6d0bd9faaa7427c90899cf00b3c4c12",
+     "size": 4522112
+    },
+    {
+     "title": "Dragon Breed (World, M72 Hardware)",
+     "output": "Assets/irem_m72/common/dbreedm72.rom",
+     "canonical_output": "Assets/irem_m72/common/dbreedm72.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dbreedm72.zip",
+      "dbreed.zip"
+     ],
+     "sha256": "8bc80765512668ffcbdb1460c6ae53a5202bebdb712e8a3a4512d137111c30ad",
+     "size": 4522112
+    },
+    {
+     "title": "Hammerin' Harry",
+     "output": "Assets/irem_m72/common/hharry.rom",
+     "canonical_output": "Assets/irem_m72/common/hharry.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "hharry.zip"
+     ],
+     "sha256": "fca546eb993c228511a6cbd059443433d81b9cf97de73b8fd961588707d440c6",
+     "size": 3473536
+    },
+    {
+     "title": "Hammerin' Harry (Playmark Bootleg)",
+     "output": "Assets/irem_m72/common/hharryb2.rom",
+     "canonical_output": "Assets/irem_m72/common/hharryb2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "hharryb2.zip",
+      "hharry.zip"
+     ],
+     "sha256": "319af824738a9a8523c7b9250d6bc7a9abd0a52a3ee68c1e393ba736fcc80f25",
+     "size": 3473536
+    },
+    {
+     "title": "Hammerin' Harry (US, M84 Hardware)",
+     "output": "Assets/irem_m72/common/hharryu.rom",
+     "canonical_output": "Assets/irem_m72/common/hharryu.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "hharryu.zip",
+      "hharry.zip"
+     ],
+     "sha256": "8678915e91482eff900a6f50b26754604a09dabed3360320ee2d19631862d508",
+     "size": 3473536
+    },
+    {
+     "title": "Hammerin' Harry (World, M84 Hardware Bootleg)",
+     "output": "Assets/irem_m72/common/hharryb.rom",
+     "canonical_output": "Assets/irem_m72/common/hharryb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "hharryb.zip",
+      "hharry.zip"
+     ],
+     "sha256": "a7319b6c9f426834cff9d9fa7658ce87d80158e4a1fd34b06572ac132b3596ef",
+     "size": 3473536
+    },
+    {
+     "title": "Image Fight",
+     "output": "Assets/irem_m72/common/imgfight.rom",
+     "canonical_output": "Assets/irem_m72/common/imgfight.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "imgfight.zip"
+     ],
+     "sha256": "7ef992ec04f6ef06ac975afd8c252d20ea099f490585da32dd0acec0ab390808",
+     "size": 4259968
+    },
+    {
+     "title": "Image Fight (Japan)",
+     "output": "Assets/irem_m72/common/imgfightj.rom",
+     "canonical_output": "Assets/irem_m72/common/imgfightj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "imgfightj.zip",
+      "imgfight.zip"
+     ],
+     "sha256": "ac12d6fdf37da853f649c86f2a2947282549814778b068ff12fbd616a51ef692",
+     "size": 4259968
+    },
+    {
+     "title": "Image Fight (Japan, Bootleg)",
+     "output": "Assets/irem_m72/common/imgfightjb.rom",
+     "canonical_output": "Assets/irem_m72/common/imgfightjb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "imgfightjb.zip",
+      "imgfight.zip"
+     ],
+     "sha256": "d29d33b20435299a8e9eaf0dfa487961e554556b3011fefaa8ce965c06588332",
+     "size": 4259968
+    },
+    {
+     "title": "Ken-Go (Japan)",
+     "output": "Assets/irem_m72/common/kengoj.rom",
+     "canonical_output": "Assets/irem_m72/common/kengoj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "kengoj.zip",
+      "ltswords.zip"
+     ],
+     "sha256": "e0ebef38280e2ff742bfe647a21a8aa65be072e5b670ba37d29de8b066ca4203",
+     "size": 3473536
+    },
+    {
+     "title": "Ken-Go (World)",
+     "output": "Assets/irem_m72/common/kengo.rom",
+     "canonical_output": "Assets/irem_m72/common/kengo.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "kengo.zip",
+      "ltswords.zip"
+     ],
+     "sha256": "3b2a683c4a392523495fd08342116aa3ab47657bde5df7215ab172abec80073e",
+     "size": 3473536
+    },
+    {
+     "title": "Legend Of Hero Tonma",
+     "output": "Assets/irem_m72/common/loht.rom",
+     "canonical_output": "Assets/irem_m72/common/loht.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "loht.zip"
+     ],
+     "sha256": "4c6101865380e64584b9631807df4a2b58d8002d0b228ae6ae784c8ce0e3962b",
+     "size": 4259968
+    },
+    {
+     "title": "Legend Of Hero Tonma (Japan)",
+     "output": "Assets/irem_m72/common/lohtj.rom",
+     "canonical_output": "Assets/irem_m72/common/lohtj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "lohtj.zip",
+      "loht.zip"
+     ],
+     "sha256": "93b2aa2103158d3363bfcd0949e1f97dd7bbdc00382da0e555a4b22d77fc8760",
+     "size": 4259968
+    },
+    {
+     "title": "Legend Of Hero Tonma (Japan, Bootleg With I8751)",
+     "output": "Assets/irem_m72/common/lohtb2.rom",
+     "canonical_output": "Assets/irem_m72/common/lohtb2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "lohtb2.zip",
+      "loht.zip"
+     ],
+     "sha256": "849469d136c6612322a219fdf7d6fa271e121610bb1c33b56b25b3df704d799d",
+     "size": 4259968
+    },
+    {
+     "title": "Legend Of Hero Tonma (World, Bootleg With I8751)",
+     "output": "Assets/irem_m72/common/lohtb3.rom",
+     "canonical_output": "Assets/irem_m72/common/lohtb3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "lohtb3.zip",
+      "loht.zip"
+     ],
+     "sha256": "32d06d6ed49d540ee79b60af186c36b85745ac9cc1eb6a934f4bc4aeb8cfddb2",
+     "size": 4259968
+    },
+    {
+     "title": "Lightning Swords",
+     "output": "Assets/irem_m72/common/ltswords.rom",
+     "canonical_output": "Assets/irem_m72/common/ltswords.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ltswords.zip"
+     ],
+     "sha256": "45ddada3f4d0dcaa95e8979cb4fa4447b100e355de2d008da6539c89b4da09df",
+     "size": 3473536
+    },
+    {
+     "title": "Major Title",
+     "output": "Assets/irem_m72/common/majtitle.rom",
+     "canonical_output": "Assets/irem_m72/common/majtitle.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "majtitle.zip"
+     ],
+     "sha256": "ca9eee47de7e8fbd9bb3d7044adb2e5a54aaddd851c6bf6c4204de37c05c991b",
+     "size": 3473536
+    },
+    {
+     "title": "Major Title (Japan)",
+     "output": "Assets/irem_m72/common/majtitlej.rom",
+     "canonical_output": "Assets/irem_m72/common/majtitlej.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "majtitlej.zip",
+      "majtitle.zip"
+     ],
+     "sha256": "cb9b56bcd98cdc721c393a5ccf36143d1d017c72e47c29e5a4cc98a382762440",
+     "size": 3473536
+    },
+    {
+     "title": "Mr. HELI No Daibouken (Japan)",
+     "output": "Assets/irem_m72/common/mrheli.rom",
+     "canonical_output": "Assets/irem_m72/common/mrheli.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mrheli.zip",
+      "bchopper.zip"
+     ],
+     "sha256": "c99a81347d41a75d1cd27b2ead3bb822cf23aeda81f59dbe60168aef4471bc3b",
+     "size": 4259968
+    },
+    {
+     "title": "Ninja Spirit",
+     "output": "Assets/irem_m72/common/nspirit.rom",
+     "canonical_output": "Assets/irem_m72/common/nspirit.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "nspirit.zip"
+     ],
+     "sha256": "4de5967911dcacd1b46da103d033322743114d6aedcaff38a21442544d5e61c9",
+     "size": 4259968
+    },
+    {
+     "title": "Pound For Pound",
+     "output": "Assets/irem_m72/common/poundfor.rom",
+     "canonical_output": "Assets/irem_m72/common/poundfor.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "poundfor.zip"
+     ],
+     "sha256": "beb6efc9b66e56d7c80666cd79793422b760743fd65bd0e2c15af2aff10cec4e",
+     "size": 3473536
+    },
+    {
+     "title": "Pound For Pound (Japan)",
+     "output": "Assets/irem_m72/common/poundforj.rom",
+     "canonical_output": "Assets/irem_m72/common/poundforj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "poundforj.zip",
+      "poundfor.zip"
+     ],
+     "sha256": "7187133aacab6c713d39ca507e39140361874de873002c81ec298423dea2e3d0",
+     "size": 3473536
+    },
+    {
+     "title": "Pound For Pound (US)",
+     "output": "Assets/irem_m72/common/poundforu.rom",
+     "canonical_output": "Assets/irem_m72/common/poundforu.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "poundforu.zip",
+      "poundfor.zip"
+     ],
+     "sha256": "fec8da9989b004d7542abb4d1a9d859889f1e756540716619c4d3800cf35facc",
+     "size": 3473536
+    },
+    {
+     "title": "R-Type (Japan Prototype)",
+     "output": "Assets/irem_m72/common/rtypejp.rom",
+     "canonical_output": "Assets/irem_m72/common/rtypejp.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "rtypejp.zip",
+      "rtype.zip"
+     ],
+     "sha256": "ca9c14d8cd06c99d177931cc8a5bb3980dc975390f3dfa8b3cf00685735de96f",
+     "size": 4128896
+    },
+    {
+     "title": "R-Type (Japan)",
+     "output": "Assets/irem_m72/common/rtypej.rom",
+     "canonical_output": "Assets/irem_m72/common/rtypej.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "rtypej.zip",
+      "rtype.zip"
+     ],
+     "sha256": "093a263fd78061d776a78c4cee414ec04ec4d1dd29b2226285c5dae72a916411",
+     "size": 4128896
+    },
+    {
+     "title": "R-Type (Japan, Bootleg M82 Conversion)",
+     "output": "Assets/irem_m72/common/rtypem82b.rom",
+     "canonical_output": "Assets/irem_m72/common/rtypem82b.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "rtypem82b.zip",
+      "rtype.zip"
+     ],
+     "sha256": "8cfccdfd2fd5f6dc31b5b83d72d8e2505ff7a038f6a5540d933890c01690cf6f",
+     "size": 3997824
+    },
+    {
+     "title": "R-Type (US)",
+     "output": "Assets/irem_m72/common/rtypeu.rom",
+     "canonical_output": "Assets/irem_m72/common/rtypeu.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "rtypeu.zip",
+      "rtype.zip"
+     ],
+     "sha256": "ad34308719713663e743095d84dbce83938dc3037969bc4899f165e4339165e2",
+     "size": 4128896
+    },
+    {
+     "title": "R-Type (World Bootleg)",
+     "output": "Assets/irem_m72/common/rtypeb.rom",
+     "canonical_output": "Assets/irem_m72/common/rtypeb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "rtypeb.zip",
+      "rtype.zip"
+     ],
+     "sha256": "0bafaff424249805f2d4255d563545ccf58b35775c404bdc37b0d2426683012a",
+     "size": 4128896
+    },
+    {
+     "title": "R-Type II",
+     "output": "Assets/irem_m72/common/rtype2.rom",
+     "canonical_output": "Assets/irem_m72/common/rtype2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "rtype2.zip"
+     ],
+     "sha256": "cc1a2e98a196fe8e09e3c7545c3d22a03673855c57e511fcf7de2867be1ec6c0",
+     "size": 3997824
+    },
+    {
+     "title": "R-Type II (Japan)",
+     "output": "Assets/irem_m72/common/rtype2j.rom",
+     "canonical_output": "Assets/irem_m72/common/rtype2j.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "rtype2j.zip",
+      "rtype2.zip"
+     ],
+     "sha256": "381cab5fc6f56370fcd045c97851b27bd99e11ac88c304d50fe29da2c844b42f",
+     "size": 3997824
+    },
+    {
+     "title": "R-Type II (Japan, Bootleg M82 Conversion)",
+     "output": "Assets/irem_m72/common/rtype2m82b.rom",
+     "canonical_output": "Assets/irem_m72/common/rtype2m82b.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "rtype2m82b.zip",
+      "rtype2.zip"
+     ],
+     "sha256": "314751529e10d776b055ca0cb1798ac818e66955008304c1a5f0cef6517de9d9",
+     "size": 3997824
+    },
+    {
+     "title": "R-Type II (Japan, Revision C)",
+     "output": "Assets/irem_m72/common/rtype2jc.rom",
+     "canonical_output": "Assets/irem_m72/common/rtype2jc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "rtype2jc.zip",
+      "rtype2.zip"
+     ],
+     "sha256": "0dd6ccd06fb1b831748d96c9aa84d74e4bf0f9d55481c523d7895abd5c1987a7",
+     "size": 3997824
+    },
+    {
+     "title": "Saigo No Nindou (Japan)",
+     "output": "Assets/irem_m72/common/nspiritj.rom",
+     "canonical_output": "Assets/irem_m72/common/nspiritj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "nspiritj.zip",
+      "nspirit.zip"
+     ],
+     "sha256": "a6b434dfa06d78b3b8bc02e9ae9c4b6db888a74319f6f6c8004eabdadb33cc0b",
+     "size": 4259968
+    },
+    {
+     "title": "X Multiply",
+     "output": "Assets/irem_m72/common/xmultipl.rom",
+     "canonical_output": "Assets/irem_m72/common/xmultipl.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "xmultipl.zip"
+     ],
+     "sha256": "171b6161740e107ab6db01003a1366e4b562fba3c911f3d927d268073a0fed6e",
+     "size": 4522112
+    },
+    {
+     "title": "X Multiply (Japan, M72 Hardware)",
+     "output": "Assets/irem_m72/common/xmultiplm72.rom",
+     "canonical_output": "Assets/irem_m72/common/xmultiplm72.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "xmultiplm72.zip",
+      "xmultipl.zip"
+     ],
+     "sha256": "a76175f9a56bd86f3e7e427f512ce068a91b7f930fdb031f4a4f3448fbc7c474",
+     "size": 4522112
+    }
+   ],
+   "release_date": "2026-12-25",
+   "studio": "Irem",
+   "description": "R-Type, R-Type II, Image Fight, Ninja Spirit, Hammerin' Harry and more. 49 sets. Owner-tested on Analogue Pocket.",
+   "artwork_sha256": "2b63bc89a5f0dc260d5bcee749232315a1ae341e78d67b405aea2faf6927f3b9",
+   "artwork_size": 147384,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/irem_m72-2b63bc89a5f0dc26.jpg"
   },
   {
    "id": "krull",
@@ -16591,7 +17758,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-24T22:06:53.882599+00:00",
+ "generated_at": "2026-12-25T15:46:15.857419+00:00",
  "previews": [
   {
    "id": "gals_panic_ii",
