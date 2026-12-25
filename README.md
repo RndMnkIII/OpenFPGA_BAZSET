@@ -773,8 +773,6 @@ Follow me on Patreon for conversations, Quips and sneak peeks at upcoming projec
 
 **Happy Gaming!**
 
-[Back to the arcade](#-browse-the-arcade)
-
 </div>
 
 
