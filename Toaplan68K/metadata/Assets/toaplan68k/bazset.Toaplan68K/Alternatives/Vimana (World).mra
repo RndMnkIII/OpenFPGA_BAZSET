@@ -1,0 +1,27 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Toaplan68K 1.0.0 -->
+  <name>Vimana (World)</name>
+  <setname>vimanan</setname>
+  <rom index="0" zip="vimanan.zip|vimana.zip"><part>06 10 00 00 00 00 00 00 00 02 80 80 80 00 01 02 01 02 03 04 05 06 24 00 09 0a 0b 0c 0d 0e 00 00 16 15 24 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="41a97ebe" name="hd647180_tp-019.4m" />
+        <part repeat="0x2000">00</part>
+        <part crc="bc88cced" name="019rom9.prom9.4d" />
+        <part crc="a1e17492" name="019rom10.prom10.4h" />
+        <part repeat="0x5FC0">00</part>
+        <interleave input="8" output="16">
+            <part crc="78888ff2" name="tp-019_07.12h" offset="0x0" length="0x20000" map="01" />
+            <part crc="6cd2dc3c" name="tp-019_08.12k" offset="0x0" length="0x20000" map="10" />
+        </interleave>
+        <part repeat="0xB0000">00</part>
+        <interleave input="8" output="32">
+            <part crc="2886878d" name="tp-019_rom6.24f" offset="0x0" length="0x20000" map="0001" />
+            <part crc="b0515768" name="tp-019_rom4.20f" offset="0x0" length="0x20000" map="0010" />
+            <part crc="61a63d7a" name="tp-019_rom5.22f" offset="0x0" length="0x20000" map="0100" />
+            <part crc="0b539131" name="tp-019_rom3.18f" offset="0x0" length="0x20000" map="1000" />
+        </interleave>
+        <part repeat="0x80000">00</part>
+        <interleave input="8" output="16">
+            <part crc="cdde26cd" name="tp-019_rom1.20a" offset="0x0" length="0x80000" map="01" />
+            <part crc="1dbfc118" name="tp-019_rom2.20b" offset="0x0" length="0x80000" map="10" />
+        </interleave>
+    </rom>
+</misterromdescription>

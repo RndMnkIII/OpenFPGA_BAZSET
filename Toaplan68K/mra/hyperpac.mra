@@ -1,0 +1,18 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Toaplan68K 1.0.0 -->
+  <name>Hyper Pacman</name>
+  <setname>hyperpac</setname>
+  <rom index="0" zip="hyperpac.zip"><part>11 00 00 30 00 00 f0 fe 00 ff 80 80 80 00 80 80 01 02 03 04 05 06 07 00 09 0a 0b 0c 0d 0e 0f 00 13 14 11 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 fe ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="03faf88e" name="hyperpac.u1" />
+        <interleave input="8" output="16">
+            <part crc="9c7d85b8" name="hyperpac.i12" offset="0x0" length="0x20000" map="01" />
+            <part crc="2cf0531a" name="hyperpac.h12" offset="0x0" length="0x20000" map="10" />
+        </interleave>
+        <part repeat="0xC0000">00</part>
+        <part crc="fb9f468d" name="hyperpac.j15" />
+        <part crc="291f9326" name="at89c52.bin" />
+        <part repeat="0xAE000">00</part>
+        <part crc="bd8673da" name="hyperpac.a4" />
+        <part crc="5d90cd82" name="hyperpac.a5" />
+        <part crc="61d86e63" name="hyperpac.a6" />
+    </rom>
+</misterromdescription>

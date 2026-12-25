@@ -4,6 +4,12 @@
 - Built on v0.1.5.3; catalogue and converters unchanged.
 - [Release and downloads](https://github.com/bazset/OpenFPGA_BAZSET/releases/tag/pocket-manager-public-v0.1.5.4).
 
+## December 25, 2026 - Toaplan 68k Multicore 1.0.0
+
+- Released Toaplan 68k Multicore 1.0.0 (Arcade Multi), 74 sets, owner-tested on Analogue Pocket.
+- Includes a Windows ROM Builder and 74 MRA recipes. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Toaplan68K/Toaplan68K_Pocket.zip) · [Game guide](../Toaplan68K/README.md)
+
 ## December 25, 2026 - Nintendo VS. System 1.0.0
 
 - Released Nintendo VS. System 1.0.0 (Arcade Multi), 28 sets, owner-tested on Analogue Pocket.

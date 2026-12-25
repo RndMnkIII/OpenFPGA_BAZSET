@@ -1,0 +1,20 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Toaplan68K 1.0.0 -->
+  <name>New HyperMan</name>
+  <setname>3in1semi</setname>
+  <rom index="0" zip="3in1semi.zip"><part>15 00 00 84 00 00 f0 fe 80 ff 80 80 80 00 01 80 01 02 03 04 05 06 07 00 09 0a 0b 0c 0d 0e 0f 00 13 14 11 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 fe 80 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="e40481da" name="u35" />
+        <interleave input="8" output="16">
+            <part crc="266862c4" name="u74" offset="0x0" length="0x40000" map="01" />
+            <part crc="b0e4a0f7" name="u52" offset="0x0" length="0x40000" map="10" />
+        </interleave>
+        <part repeat="0x80000">00</part>
+        <part crc="c83c11be" name="u14" />
+        <part repeat="0x2000">00</part>
+        <part crc="85deba7c" name="protdata.bin" />
+        <part repeat="0xADE00">00</part>
+        <part crc="b66a0db6" name="u75" />
+        <part crc="5f4b48ea" name="u76" />
+        <part crc="d44211e3" name="u77" />
+        <part crc="af596afc" name="u78" />
+    </rom>
+</misterromdescription>

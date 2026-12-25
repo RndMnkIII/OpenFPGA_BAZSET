@@ -1,0 +1,20 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Toaplan68K 1.0.0 -->
+  <name>New HyperMan (3-In-1 With Cookie &amp; Bibi &amp; HyperMan) (Set 2)</name>
+  <setname>3in1semia</setname>
+  <rom index="0" zip="3in1semia.zip|3in1semi.zip"><part>15 00 00 84 00 00 f0 fe 80 ff 80 80 80 00 01 80 01 02 03 04 05 06 07 00 09 0a 0b 0c 0d 0e 0f 00 13 14 11 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 fe 80 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="e40481da" name="u35.bin" />
+        <interleave input="8" output="16">
+            <part crc="555ae716" name="u74.bin" offset="0x0" length="0x40000" map="01" />
+            <part crc="388334a8" name="u52.bin" offset="0x0" length="0x40000" map="10" />
+        </interleave>
+        <part repeat="0x80000">00</part>
+        <part crc="c83c11be" name="u14.bin" />
+        <part repeat="0x2000">00</part>
+        <part crc="85deba7c" name="protdata.bin" />
+        <part repeat="0xADE00">00</part>
+        <part crc="9d705249" name="u75.bin" />
+        <part crc="b65f5d79" name="u76.bin" />
+        <part crc="b9728be9" name="u77.bin" />
+        <part crc="aefad49e" name="u78.bin" />
+    </rom>
+</misterromdescription>

@@ -1,0 +1,41 @@
+{
+  "core": {
+    "magic": "APF_VER_1",
+    "metadata": {
+      "platform_ids": [
+        "toaplan68k"
+      ],
+      "shortname": "Toaplan68K",
+      "description": "Toaplan 68k Multicore",
+      "author": "bazset",
+      "url": "https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Toaplan68K",
+      "version": "1.0.0",
+      "date_release": "2026-12-25"
+    },
+    "framework": {
+      "target_product": "Analogue Pocket",
+      "version_required": "1.1",
+      "sleep_supported": false,
+      "dock": {
+        "supported": true,
+        "analog_output": false
+      },
+      "hardware": {
+        "link_port": false,
+        "cartridge_adapter": -1
+      }
+    },
+    "cores": [
+      {
+        "name": "toaplan",
+        "id": 0,
+        "filename": "toaplan.rbf_r"
+      },
+      {
+        "name": "snowbros",
+        "id": 1,
+        "filename": "snowbros.rbf_r"
+      }
+    ]
+  }
+}

@@ -134,3 +134,4 @@ Archival arcade artwork, MAME/reference screenshots and explicitly labeled upstr
 - Technos 6809: platform artwork supplied by the BAZSET owner.
 - Irem M72: platform artwork supplied by the BAZSET owner.
 - Nintendo VS. System: platform artwork supplied by the BAZSET owner.
+- Toaplan 68k Multicore: platform artwork supplied by the BAZSET owner.

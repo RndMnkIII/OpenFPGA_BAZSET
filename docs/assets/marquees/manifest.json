@@ -835,5 +835,25 @@
   "packaging_source": "NintendoVS/artwork/nintendovs.bin",
   "owner_approved": true,
   "artwork_round_trip_exact": true
+ },
+ {
+  "id": "toaplan68k",
+  "name": "Toaplan 68k Multicore",
+  "kind": "Platform artwork supplied by the owner, converted to grayscale on black",
+  "source_url": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/docs/assets/arcade/toaplan68k/marquee-color.jpg",
+  "sha256": "bb4d1832fc2b9c414792961a4c785ed71b7162f21141568c6fcc80cb5b0f1338",
+  "core_directory": "Toaplan68K",
+  "published_package": "Toaplan68K/Toaplan68K_Pocket.zip",
+  "platform_image": "Platforms/_images/toaplan68k.bin",
+  "artwork_bin_sha256": "3d25b7ba6167f09d423fc8ee22521ad18e47ebd54cbb4ac6fdbdcd2528f662f6",
+  "new_zip_sha256": "b0a733cc94f8ca2fc7b85d41014c64e72b9c0f779960a89cb15c54106b1e540b",
+  "new_zip_bytes": 1521267,
+  "bitstream_sha256": {
+   "Cores/bazset.Toaplan68K/toaplan.rbf_r": "18ff5e092758266380cc1b6d453e72a0d2bc9f4558c89b0010566ee17754212c",
+   "Cores/bazset.Toaplan68K/snowbros.rbf_r": "c4566db61e103fa82889c4cfdf61f696ba9615dded9ea9b6dfda961f786d94d9"
+  },
+  "packaging_source": "Toaplan68K/artwork/toaplan68k.bin",
+  "owner_approved": true,
+  "artwork_round_trip_exact": true
  }
 ]

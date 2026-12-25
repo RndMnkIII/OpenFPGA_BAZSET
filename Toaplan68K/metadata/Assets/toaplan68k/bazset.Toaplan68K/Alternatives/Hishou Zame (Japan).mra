@@ -1,0 +1,46 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Toaplan68K 1.0.0 -->
+  <name>Hishou Zame (Japan)</name>
+  <setname>hishouza</setname>
+  <rom index="0" zip="hishouza.zip|fshark.zip"><part>09 10 00 00 00 00 00 01 00 00 80 80 80 00 01 80 01 02 03 04 05 06 00 00 09 0a 0b 0c 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 16 15 24 11 12 13 14 00 01 00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="f0b98af2" name="b02_16.l5" />
+        <part crc="1ca63774" name="d70011u_gxc-01_mcu_64000" />
+        <part repeat="0x1400">00</part>
+        <part crc="24e7d62f" name="b02-20.b4" />
+        <part crc="a50cef09" name="b02-21.b5" />
+        <part crc="f72482db" name="b02-19.b2" />
+        <part crc="bc88cced" name="b02-22.c21" />
+        <part crc="4fb5df2a" name="b02-23.f28" />
+        <part repeat="0x5DA0">00</part>
+        <interleave input="8" output="16">
+            <part crc="4444bb94" name="b02_18.p8" offset="0x0" length="0x10000" map="01" />
+            <part crc="cdac7228" name="b02_17.m8" offset="0x0" length="0x10000" map="10" />
+        </interleave>
+        <part repeat="0xD0000">00</part>
+        <interleave input="8" output="32">
+            <part crc="733b9997" name="b02_12.h20" offset="0x0" length="0x8000" map="0001" />
+            <part crc="8b70ef32" name="b02_15.h24" offset="0x0" length="0x8000" map="0010" />
+            <part crc="f711ba7d" name="b02_14.h23" offset="0x0" length="0x8000" map="0100" />
+            <part crc="62532cd3" name="b02_13.h21" offset="0x0" length="0x8000" map="1000" />
+        </interleave>
+        <part repeat="0x20000">00</part>
+        <interleave input="8" output="32">
+            <part crc="ef0cf49c" name="b02_08.h13" offset="0x0" length="0x8000" map="0001" />
+            <part crc="f5799422" name="b02_11.h18" offset="0x0" length="0x8000" map="0010" />
+            <part crc="4bd099ff" name="b02_10.h16" offset="0x0" length="0x8000" map="0100" />
+            <part crc="230f1582" name="b02_09.h15" offset="0x0" length="0x8000" map="1000" />
+        </interleave>
+        <interleave input="8" output="32">
+            <part crc="c13a775e" name="b02-07.h11" offset="0x0" length="0x4000" map="0001" />
+            <part crc="ad5f1371" name="b02-06.h10" offset="0x0" length="0x4000" map="0010" />
+            <part crc="85a7bff6" name="b02-05.h8" offset="0x0" length="0x4000" map="0100" />
+            <part crc="c13a775e" name="b02-07.h11" offset="0x0" length="0x4000" map="1000" />
+        </interleave>
+        <part repeat="0x90000">00</part>
+        <interleave input="8" output="32">
+            <part crc="2234b424" name="b02_01.d15" offset="0x0" length="0x10000" map="0001" />
+            <part crc="30d4c9a8" name="b02_02.d16" offset="0x0" length="0x10000" map="0010" />
+            <part crc="64f3d88f" name="b02_03.d17" offset="0x0" length="0x10000" map="0100" />
+            <part crc="3b23a9fc" name="b02_04.d20" offset="0x0" length="0x10000" map="1000" />
+        </interleave>
+    </rom>
+</misterromdescription>

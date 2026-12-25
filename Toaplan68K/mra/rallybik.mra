@@ -1,0 +1,35 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Toaplan68K 1.0.0 -->
+  <name>Rally Bike</name>
+  <setname>rallybik</setname>
+  <rom index="0" zip="rallybik.zip"><part>08 10 00 00 00 00 00 01 20 ff 80 80 80 00 01 80 01 02 03 04 05 06 00 00 09 0a 0b 0c 0d 0e 00 00 16 15 24 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 20 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="10814601" name="b45-05.rom" />
+        <part repeat="0x6000">00</part>
+        <part crc="24e7d62f" name="b45-15.bpr" />
+        <part crc="a50cef09" name="b45-16.bpr" />
+        <part crc="f72482db" name="b45-14.bpr" />
+        <part crc="bc88cced" name="b45-17.bpr" />
+        <part repeat="0x5DC0">00</part>
+        <interleave input="8" output="16">
+      <part crc="383386d7" name="b45-02.rom" offset="0x0" length="0x8000" map="01" />
+      <part crc="7602f6a7" name="b45-01.rom" offset="0x0" length="0x8000" map="10" />
+      </interleave>
+    <interleave input="8" output="16">
+      <part crc="e9b005b1" name="b45-04.rom" offset="0x0" length="0x20000" map="01" />
+      <part crc="555344ce" name="b45-03.rom" offset="0x0" length="0x20000" map="10" />
+      </interleave>
+    <part repeat="0xA0000">00</part>
+        <interleave input="8" output="32">
+            <part crc="1dc7b010" name="b45-09.bin" offset="0x0" length="0x20000" map="0001" />
+            <part crc="cd3748b4" name="b45-07.bin" offset="0x0" length="0x20000" map="0010" />
+            <part crc="fab661ba" name="b45-08.bin" offset="0x0" length="0x20000" map="0100" />
+            <part crc="144b085c" name="b45-06.bin" offset="0x0" length="0x20000" map="1000" />
+        </interleave>
+        <part repeat="0x80000">00</part>
+        <interleave input="8" output="32">
+            <part crc="0d56e8bb" name="b45-11.rom" offset="0x0" length="0x10000" map="0001" />
+            <part crc="dbb7c57e" name="b45-10.rom" offset="0x0" length="0x10000" map="0010" />
+            <part crc="cf5aae4e" name="b45-12.rom" offset="0x0" length="0x10000" map="0100" />
+            <part crc="1683b07c" name="b45-13.rom" offset="0x0" length="0x10000" map="1000" />
+        </interleave>
+    </rom>
+</misterromdescription>

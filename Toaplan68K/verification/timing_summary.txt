@@ -1,0 +1,2 @@
+toaplan.rbf_r: worst setup slack +0.446 ns, no negative slack in any reported check
+snowbros.rbf_r: worst setup slack +1.569 ns, no negative slack in any reported check

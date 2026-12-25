@@ -1,0 +1,14 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Toaplan68K 1.0.0 -->
+  <name>Snow Bros. - Nick &amp; Tom (Japan)</name>
+  <setname>snowbrosj</setname>
+  <rom index="0" zip="snowbrosj.zip|snowbros.zip"><part>0e 00 00 00 7f 7f ff ff ff ff 80 80 80 00 01 80 01 02 03 04 05 06 07 00 09 0a 0b 0c 0d 0e 0f 00 13 14 11 12 00 15 17 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="e6eab4e4" name="sbros-4.29" />
+        <part repeat="0x8000">00</part>
+        <interleave input="8" output="16">
+            <part crc="3f504f9e" name="snowbros.3" offset="0x0" length="0x20000" map="01" />
+            <part crc="854b02bc" name="snowbros.2" offset="0x0" length="0x20000" map="10" />
+        </interleave>
+        <part repeat="0x1B0000">00</part>
+        <part crc="16f06b3a" name="sbros-1.41" />
+    </rom>
+</misterromdescription>

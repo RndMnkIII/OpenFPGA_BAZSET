@@ -1,0 +1,20 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Toaplan68K 1.0.0 -->
+  <name>Puzzle Express More More Plus</name>
+  <setname>moremorp</setname>
+  <rom index="0" zip="moremorp.zip"><part>15 00 00 80 00 00 f0 fe 80 ff 80 80 80 00 01 80 01 02 03 04 05 06 07 00 09 0a 0b 0c 0d 0e 0f 00 13 14 11 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 fe 80 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="4d098cad" name="mmp_u35.bin" />
+        <interleave input="8" output="16">
+            <part crc="7c6fede5" name="mmp_u74.bin" offset="0x0" length="0x40000" map="01" />
+            <part crc="66baf9b2" name="mmp_u52.bin" offset="0x0" length="0x40000" map="10" />
+        </interleave>
+        <part repeat="0x80000">00</part>
+        <part crc="211a2566" name="mmp_u14.bin" />
+        <part repeat="0x2000">00</part>
+        <part crc="782dd2aa" name="protdata.bin" />
+        <part repeat="0xADE00">00</part>
+        <part crc="af9e824e" name="mmp_u75.bin" />
+        <part crc="c42af064" name="mmp_u76.bin" />
+        <part crc="1d7396e1" name="mmp_u77.bin" />
+        <part crc="5508d80b" name="mmp_u78.bin" />
+    </rom>
+</misterromdescription>
