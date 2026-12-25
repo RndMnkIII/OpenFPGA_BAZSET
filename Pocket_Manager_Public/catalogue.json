@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "34502080a1652f78fe21fde4b55fea13eeba35f4",
+ "revision": "84f147c4fdf379a43af7f51b3c700cb54ad3f427",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -6345,6 +6345,692 @@
    "artwork_size": 135123,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/nintendo_8080-1af8fa8df992cc2c.jpg",
    "first_release_at": "2026-12-12T19:04:07+00:00"
+  },
+  {
+   "id": "nintendovs",
+   "title": "Nintendo VS. System",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/84f147c4fdf379a43af7f51b3c700cb54ad3f427/NintendoVS/NintendoVS_Pocket.zip",
+   "package_sha256": "ece3f335141096940cf7e0a805c45dc2546eb1202cd06665b726f03d1d256fab",
+   "package_size": 948208,
+   "core_ids": [
+    "bazset.NintendoVS"
+   ],
+   "platform_ids": [
+    "nintendovs"
+   ],
+   "files": [
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Atari RBI Baseball.json",
+     "sha256": "02e237071f4ff75852f09e8eddba6d080269c33f62ef91c725acd54856952206",
+     "size": 187
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Atari RBI Baseball.mra",
+     "sha256": "6763652c0d7008e7f85c83f76a5b715ed871721c3a834b10662e00b8802cbc7f",
+     "size": 2023
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Battle City.json",
+     "sha256": "7c1c223869ddaba50dd683f776cd89a4714e6ff41e77410f641469f439f1c8f8",
+     "size": 190
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Battle City.mra",
+     "sha256": "f72bc0ce2b93b7ba2378377906a8d84778278e7171260952eb565a7a72049cfa",
+     "size": 2198
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Castlevania.json",
+     "sha256": "a599c758f2924df16a987903ea4e8b8075ad021b6a05012ec13b6b076c07efb7",
+     "size": 190
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Castlevania.mra",
+     "sha256": "503c21971025ea5b80855d52829104a9eb10e246c033e9ed8280ddfd5a60bbf1",
+     "size": 1936
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Clu Clu Land.json",
+     "sha256": "921421d0824462e7c11c053dfc1cb7d1c095579404b3836f028ca8a41d03f90e",
+     "size": 188
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Clu Clu Land.mra",
+     "sha256": "3db9c20667621a7a689e5eccc6e5499a18aca590656de606534b3629b636e9ef",
+     "size": 2195
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Dr Mario.json",
+     "sha256": "3bf293185b07773ba64603fc4aed53d3e3f4d5cefd220d3547d5c5a318ff0eda",
+     "size": 189
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Dr Mario.mra",
+     "sha256": "74c9a6c206285c9f104dbe8a227747810c63c40f5695cf0d38e6b17b1fcb9ead",
+     "size": 2019
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Duck Hunt.json",
+     "sha256": "a47474b741e1f4c7378c664303718e3555886bb7bfacb7705d545c57e1a1d395",
+     "size": 190
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Duck Hunt.mra",
+     "sha256": "fd8b7d53f049c02fa90cb39a80939dab56b09ab941fcba365547c52f9e3cf517",
+     "size": 2269
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Excitebike.json",
+     "sha256": "9ee30196ec93c4fb5500d0ef0d19c09fefff8b74a463c94b3b2ba5fe3cba8141",
+     "size": 190
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Excitebike.mra",
+     "sha256": "acc28f1a8ea26a097db1b16ddcd232c619a58acbbe796616687da22c7e9d31a2",
+     "size": 2245
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Freedom Force.json",
+     "sha256": "c37c9fccb8de31ffae1ed4f79716c5d9e790b250e7f9418977906d4a914569d7",
+     "size": 187
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Freedom Force.mra",
+     "sha256": "39a0fcf1ef5daeb440b05d5963a2c18da78ac9fcefc2c1c75b8ca13f9587804b",
+     "size": 2014
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Gradius.json",
+     "sha256": "b8ad264f389a30935f091464de102a7f1fd2fe078aeb20e2eb304571785cd1c1",
+     "size": 190
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Gradius.mra",
+     "sha256": "ff4b15205440e63c0d408abe7fddc9beca70c3cdc3c60776978c51e077c4e8f5",
+     "size": 2033
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Gumshoe.json",
+     "sha256": "215644abfe22e2e51fa12964b6c9c191abe131502a4ebf578597315325194d8d",
+     "size": 189
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Gumshoe.mra",
+     "sha256": "17dccf5b6558ec4d9af36ad2a70f32dded7b49352dfa5765fbd35ff385004233",
+     "size": 2217
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Hogans Alley.json",
+     "sha256": "212f89b60defc87cc0aeb5b43919fda57687cf15ac06c4a20a922a7bffa862b1",
+     "size": 190
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Hogans Alley.mra",
+     "sha256": "3dfd008e21c6a6dc5bff2dd3b700bdbad7bed3e24bcc6a44f6e93e1556a52603",
+     "size": 2301
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Ice Climber.json",
+     "sha256": "764da5c4bb46f3524cab41a4e224badf50d008a7d3cbff2b8434d2b40ab390c4",
+     "size": 190
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Ice Climber.mra",
+     "sha256": "20189fdb6e20cfc31ff71b298cb3141c0405e6d9bee5bf6b20fafed0fc53b342",
+     "size": 2254
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Mach Rider.json",
+     "sha256": "ff4810f3a8f6e96495fcde1bf9f614ec0df96935902315ddf97cade5650766c4",
+     "size": 195
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Mach Rider.mra",
+     "sha256": "806b262218545e819defb37d259ef154c67ba3ecb780980d4518bd40d8528dbd",
+     "size": 2207
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Mighty Bomb Jack.json",
+     "sha256": "be4749e538db876cdd106899511c1a4bf16b6327d805416dd9dcef6effbcc4e4",
+     "size": 194
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Mighty Bomb Jack.mra",
+     "sha256": "48fc72c8c5f587626f32c83328607aa8255ca2f595ee4dda1e88e2f22f7068be",
+     "size": 2166
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Ninja Jajamaru Kun.json",
+     "sha256": "a85345500099228d588fd6a4b1386e2a77009decc089d237410404261008ecf1",
+     "size": 190
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Ninja Jajamaru Kun.mra",
+     "sha256": "fb4d09a22cb5bfc73fd95d26073531979e16e591c374523e1a3b8bfde9493bf3",
+     "size": 2203
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Pinball.json",
+     "sha256": "1f71be068b72769909517613ccb587f260512a926f3b4c1e04efb7d8e408825a",
+     "size": 190
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Pinball.mra",
+     "sha256": "b0bdcf61dc4a48264af1614a991c4281e42c3b6103aaf1ccb959183b9ac5b532",
+     "size": 2272
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Raid On Bungeling Bay.json",
+     "sha256": "3882c9b48c4b185ac38c42b05a789c5f8e3ff9bc685223692a61d058ea12b022",
+     "size": 190
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Raid On Bungeling Bay.mra",
+     "sha256": "57b41b38b2d0a321c030183afd7d2c9c34098b19c021fa333a8d9dab2aa87a24",
+     "size": 2316
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Slalom.json",
+     "sha256": "93fcc50ab6e1278a7151fdf3dec3cdb8c0a757e40df091c2e3958e205cfedd97",
+     "size": 190
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Slalom.mra",
+     "sha256": "4212dc9c34fc0d5791dba84f0bcce6182209a534eee482bbfea18b41afb459c1",
+     "size": 2173
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Soccer.json",
+     "sha256": "298677731b7b543a39ed1f3c94cd458fcce56d5892738ccf6707b12cd47993c8",
+     "size": 190
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Soccer.mra",
+     "sha256": "1259d8ef9d277ca130c55fcbf586882a020122552480adb4e4e60e25b78432ac",
+     "size": 2283
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Star Luster.json",
+     "sha256": "f0c5ca95c7d27fa3ae8c4b8d7bd2c8cf09103b6d9c6eaaffe9407d7461d4d407",
+     "size": 190
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Star Luster.mra",
+     "sha256": "886a9ef8caa920a54d6391e1a47f7b2aec6a69c67b622aa07b93b89ce4bddd30",
+     "size": 2211
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Stroke and Match Golf.json",
+     "sha256": "5625a3e8d5ee95f3e6bba4727b99b907878918f5345a27fbf3276337bbc6bb07",
+     "size": 188
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Stroke and Match Golf.mra",
+     "sha256": "20474cf55fb8ed124fe8f942975a0a2f1651ee8f5f5c9fe5f0b16c7ae91ec0bd",
+     "size": 2294
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Super Mario Bros.json",
+     "sha256": "ed88394a74bc1fa9a45e28782f7843f1ff3498e13aa9356bf1319eb76dd30486",
+     "size": 190
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Super Mario Bros.mra",
+     "sha256": "2f561fde7807d040d0a02fa0777d9ab8f4e8ee7d3519de42714fafe46201ed17",
+     "size": 2341
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Super SkyKid.json",
+     "sha256": "d40c87760b1e1684a1e8138e627bff737211d35f60561eff54614112998a697e",
+     "size": 190
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Super SkyKid.mra",
+     "sha256": "0dada7597caff9b32a1f49a6c34d4e3b63b5dd1cac1a230fc359bcf00c654993",
+     "size": 2022
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Super Xevious.json",
+     "sha256": "1510baf4c20dc61710fa71ab236ad77f77f57d6d64fe807203e50b4bf1f0a32b",
+     "size": 189
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Super Xevious.mra",
+     "sha256": "c345bc3577e5734d88ad9ed5a103dcdbe421a6dc41396463ffdb4bf403a80fa1",
+     "size": 2018
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs TKO Boxing.json",
+     "sha256": "bfec0f7ebfd65e1ae38cb9769644db2d3dc0a96777f1edf7dcdba86735f073ab",
+     "size": 190
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs TKO Boxing.mra",
+     "sha256": "b34c901acfb87c71e66cfd4a9f4da0d6c1d2e89ab8d3ce9f2d5a2457d69563ae",
+     "size": 2024
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Tetris.json",
+     "sha256": "20fbd7eb324fad9c6df3e3c0ac833cae1c49a44069b5e9d487eb9c42b6562f99",
+     "size": 190
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Tetris.mra",
+     "sha256": "3fb127becc1c6a0350f72e3fef760bfc98f39d6016c6a37aeee0f1eb6cc3f168",
+     "size": 2151
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs The Goonies.json",
+     "sha256": "5ba77c29cb62beb4e1b9719e64dd52b64f8aad5bda2ea87c53310f9923c0a067",
+     "size": 189
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs The Goonies.mra",
+     "sha256": "ed49c3baf849c46105ada0dcf50359792d38f14132f75da6c942fbd9e93036f0",
+     "size": 2033
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Top Gun.json",
+     "sha256": "6905ff6222c9fc8981384679e6af8f82a9b91ec4b5ed80810442481e0e620295",
+     "size": 188
+    },
+    {
+     "path": "Assets/nintendovs/bazset.NintendoVS/Vs Top Gun.mra",
+     "sha256": "cfdf201d6820dd79bc18599a001eaf70e99417201d0cbc23adc573ddd131f755",
+     "size": 1923
+    },
+    {
+     "path": "Assets/nintendovs/common/README.txt",
+     "sha256": "7392c700a44c712fdb8c76a24ec2f70d530be3fb3a31504ae2ce80f533be4447",
+     "size": 67
+    },
+    {
+     "path": "Cores/bazset.NintendoVS/LICENSE.txt",
+     "sha256": "53979b5b2df025da86178644b035dad96d9668a588576c89ffc747abc3779c40",
+     "size": 18153
+    },
+    {
+     "path": "Cores/bazset.NintendoVS/audio.json",
+     "sha256": "22d9536084f85980842ae4a1b09501c1d139354695dfc2a330cd512bf87f674f",
+     "size": 45
+    },
+    {
+     "path": "Cores/bazset.NintendoVS/bitstream.rbf_r",
+     "sha256": "1ce97480af762c68699b2afa28d68d43bb5fcbb17468f4162a1b684b4a0b9a31",
+     "size": 2632660
+    },
+    {
+     "path": "Cores/bazset.NintendoVS/core.json",
+     "sha256": "f6877c1a45beaaf123a1049c931c61fc812528f5a99ac075083a1b508274954a",
+     "size": 801
+    },
+    {
+     "path": "Cores/bazset.NintendoVS/data.json",
+     "sha256": "27592ef560bd115df141ff82b282aca9ab89b73d49f759c346a110f9aa348c5c",
+     "size": 541
+    },
+    {
+     "path": "Cores/bazset.NintendoVS/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.NintendoVS/info.txt",
+     "sha256": "da3b7c959835cea0738f923ce4d8f14712789057293ea226964fd622568780d2",
+     "size": 128
+    },
+    {
+     "path": "Cores/bazset.NintendoVS/input.json",
+     "sha256": "ae55d047fb8620c515d12f2de26de8fdc93a677b045d1f730cd8d3dc21213e4d",
+     "size": 1180
+    },
+    {
+     "path": "Cores/bazset.NintendoVS/interact.json",
+     "sha256": "a87d3492c9dd76c7de084c3c5dbe3a504b5b43c6af6c6397419d859053d22712",
+     "size": 89
+    },
+    {
+     "path": "Cores/bazset.NintendoVS/variants.json",
+     "sha256": "872668fd31f159c9c35957b75b0f9bffffc052e04aa796506de5f2afa90745bd",
+     "size": 72
+    },
+    {
+     "path": "Cores/bazset.NintendoVS/video.json",
+     "sha256": "b06df940c624f4c6bf362785d47eca80892c36d56c42e4051610cfd59ac75853",
+     "size": 786
+    },
+    {
+     "path": "Platforms/_images/nintendovs.bin",
+     "sha256": "38115e9973d1716597e997300a2fa28037cee54679f007e8bf9424245c4bba58",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/nintendovs.json",
+     "sha256": "3b49bb6b91d3152dbaffffb6fdff7a6852bce948d1a96adbd99ceb51085a551c",
+     "size": 149
+    }
+   ],
+   "adapter": "adapters/by-sha256/ed893d514e132a173e263b0c307e4dcb59ee5129e0a0824caecac9d3a0157dba/nintendovs.exe",
+   "adapter_sha256": "ed893d514e132a173e263b0c307e4dcb59ee5129e0a0824caecac9d3a0157dba",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Vs Atari RBI Baseball",
+     "output": "Assets/nintendovs/common/rbibb.rom",
+     "canonical_output": "Assets/nintendovs/common/rbibb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "rbibb.zip"
+     ],
+     "sha256": "f774864dfce518a3e6dc74df90cbceceff6d5682ec0de34c8bab3d7adefb6ba9",
+     "size": 197380
+    },
+    {
+     "title": "Vs Battle City",
+     "output": "Assets/nintendovs/common/btlecity.rom",
+     "canonical_output": "Assets/nintendovs/common/btlecity.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "btlecity.zip"
+     ],
+     "sha256": "4dfa22632d38e4780b35f0429a0f0c7dce53186489b4ffd2db205dd53dda6c39",
+     "size": 197380
+    },
+    {
+     "title": "Vs Castlevania",
+     "output": "Assets/nintendovs/common/cstlevna.rom",
+     "canonical_output": "Assets/nintendovs/common/cstlevna.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "cstlevna.zip"
+     ],
+     "sha256": "0701f28cd031b7175da553b765d652d08a06b8a67517a3f8254feec11b42c42e",
+     "size": 197380
+    },
+    {
+     "title": "Vs Clu Clu Land",
+     "output": "Assets/nintendovs/common/cluclu.rom",
+     "canonical_output": "Assets/nintendovs/common/cluclu.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "cluclu.zip"
+     ],
+     "sha256": "d910f59bc071fe3a6e9ec6bb4a4be04064a29d3beeaa3706f7802de269ffae2f",
+     "size": 197380
+    },
+    {
+     "title": "Vs Dr Mario",
+     "output": "Assets/nintendovs/common/drmario.rom",
+     "canonical_output": "Assets/nintendovs/common/drmario.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "drmario.zip"
+     ],
+     "sha256": "6dafec5b861630aa56aee1d9210e368d615e55f2edd8778a168c60eed3f69ab6",
+     "size": 197380
+    },
+    {
+     "title": "Vs Duck Hunt",
+     "output": "Assets/nintendovs/common/duckhunt.rom",
+     "canonical_output": "Assets/nintendovs/common/duckhunt.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "duckhunt.zip"
+     ],
+     "sha256": "5e55a78362f3fa64f8e4dd36ce89f450fa2d37a5d543d833cd773a53cf97e84e",
+     "size": 197380
+    },
+    {
+     "title": "Vs Excitebike",
+     "output": "Assets/nintendovs/common/excitebk.rom",
+     "canonical_output": "Assets/nintendovs/common/excitebk.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "excitebk.zip"
+     ],
+     "sha256": "1d1e0f7b5e2df0ce8366255ac1ab512c6ba80c2a5bdb5c56fd76cfe6484796a3",
+     "size": 197380
+    },
+    {
+     "title": "Vs Freedom Force",
+     "output": "Assets/nintendovs/common/vsfdf.rom",
+     "canonical_output": "Assets/nintendovs/common/vsfdf.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vsfdf.zip"
+     ],
+     "sha256": "e1bbbeb856c2a2f47baad5a1913ed0ed78001ea27e084f8828236195dc5863e1",
+     "size": 197380
+    },
+    {
+     "title": "Vs Gradius",
+     "output": "Assets/nintendovs/common/vsgradus.rom",
+     "canonical_output": "Assets/nintendovs/common/vsgradus.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vsgradus.zip"
+     ],
+     "sha256": "3e8b289a906ac5505ace0d077882281150a8c63889dec0aceb79b3252b225081",
+     "size": 197380
+    },
+    {
+     "title": "Vs Gumshoe",
+     "output": "Assets/nintendovs/common/vsgshoe.rom",
+     "canonical_output": "Assets/nintendovs/common/vsgshoe.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vsgshoe.zip"
+     ],
+     "sha256": "4525df0d4d81ac1ee05a6367f7ec51eeccc8d0e61eb6bdd44c526a8312f32d03",
+     "size": 197380
+    },
+    {
+     "title": "Vs Hogans Alley",
+     "output": "Assets/nintendovs/common/hogalley.rom",
+     "canonical_output": "Assets/nintendovs/common/hogalley.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "hogalley.zip"
+     ],
+     "sha256": "56b8bf682df954ef1f321b91a1c8a99753f3f0fb9049abfab56d994d3750af6b",
+     "size": 197380
+    },
+    {
+     "title": "Vs Ice Climber",
+     "output": "Assets/nintendovs/common/iceclimb.rom",
+     "canonical_output": "Assets/nintendovs/common/iceclimb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "iceclimb.zip"
+     ],
+     "sha256": "582752fd7518845bb8e0cfba666fd5a5fede61dd9dc4e81069f159a977ec6410",
+     "size": 197380
+    },
+    {
+     "title": "Vs Mach Rider",
+     "output": "Assets/nintendovs/common/nvs_machrider.rom",
+     "canonical_output": "Assets/nintendovs/common/nvs_machrider.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "nvs_machrider.zip"
+     ],
+     "sha256": "3d64b9066fb6456528045eb48676f5a4ad75fc7736e70b0392cc0ae22ac55d50",
+     "size": 197380
+    },
+    {
+     "title": "Vs Mighty Bomb Jack",
+     "output": "Assets/nintendovs/common/nvs_mightybj.rom",
+     "canonical_output": "Assets/nintendovs/common/nvs_mightybj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "nvs_mightybj.zip"
+     ],
+     "sha256": "91f3eca7e5fe88d33580743f9a52c54bdd92d417780c8bc3f979baad866568a6",
+     "size": 197380
+    },
+    {
+     "title": "Vs Ninja Jajamaru Kun",
+     "output": "Assets/nintendovs/common/jajamaru.rom",
+     "canonical_output": "Assets/nintendovs/common/jajamaru.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "jajamaru.zip"
+     ],
+     "sha256": "e412e0c5a0067724c858e011845cbe5ae3a5039c689548027a61506756eef86c",
+     "size": 197380
+    },
+    {
+     "title": "Vs Pinball",
+     "output": "Assets/nintendovs/common/vspinbal.rom",
+     "canonical_output": "Assets/nintendovs/common/vspinbal.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vspinbal.zip"
+     ],
+     "sha256": "fa05d3ebadd45dce718a58a9b4023fccdab0ecbd44c47a99c94688a66cb2b292",
+     "size": 197380
+    },
+    {
+     "title": "Vs Raid On Bungeling Bay",
+     "output": "Assets/nintendovs/common/bnglngby.rom",
+     "canonical_output": "Assets/nintendovs/common/bnglngby.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "bnglngby.zip"
+     ],
+     "sha256": "7945bfb6a8a22c6249bacf68bc4ceb7441e6ef0a0582c1717d6c81ec203ccc9d",
+     "size": 197380
+    },
+    {
+     "title": "Vs Slalom",
+     "output": "Assets/nintendovs/common/vsslalom.rom",
+     "canonical_output": "Assets/nintendovs/common/vsslalom.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vsslalom.zip"
+     ],
+     "sha256": "faa45087d90326f7b3e8a1ec7c11674924aa30697df0cd334c88e91a32d18002",
+     "size": 197380
+    },
+    {
+     "title": "Vs Soccer",
+     "output": "Assets/nintendovs/common/vssoccer.rom",
+     "canonical_output": "Assets/nintendovs/common/vssoccer.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vssoccer.zip"
+     ],
+     "sha256": "6fadb618095671bcbaf89895af83feb5ce0551c9a98f0eb42001e0bc41c7d959",
+     "size": 197380
+    },
+    {
+     "title": "Vs Star Luster",
+     "output": "Assets/nintendovs/common/starlstr.rom",
+     "canonical_output": "Assets/nintendovs/common/starlstr.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "starlstr.zip"
+     ],
+     "sha256": "333257eab4b736fab4029a12c23d871f8720f285e0ecb9c91410f0ff8c13b199",
+     "size": 197380
+    },
+    {
+     "title": "Vs Stroke and Match Golf",
+     "output": "Assets/nintendovs/common/smgolf.rom",
+     "canonical_output": "Assets/nintendovs/common/smgolf.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "smgolf.zip"
+     ],
+     "sha256": "b99e251541b963bfefc6dedf39f2ff494f94fa1909330446a12b2b335b5ec37b",
+     "size": 197380
+    },
+    {
+     "title": "Vs Super Mario Bros",
+     "output": "Assets/nintendovs/common/suprmrio.rom",
+     "canonical_output": "Assets/nintendovs/common/suprmrio.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "suprmrio.zip"
+     ],
+     "sha256": "62f7c835cc29c25131359bb1cf87cf0a5527dac4e46f68e9086d0705b30661af",
+     "size": 197380
+    },
+    {
+     "title": "Vs Super SkyKid",
+     "output": "Assets/nintendovs/common/vsskykid.rom",
+     "canonical_output": "Assets/nintendovs/common/vsskykid.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vsskykid.zip"
+     ],
+     "sha256": "b3cdcae7364bc02ae5be25fb3d785fa381a12263e7b561fc582a04fcd42b4157",
+     "size": 197380
+    },
+    {
+     "title": "Vs Super Xevious",
+     "output": "Assets/nintendovs/common/supxevs.rom",
+     "canonical_output": "Assets/nintendovs/common/supxevs.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "supxevs.zip"
+     ],
+     "sha256": "c88e136afb9d512880c728709f885f312ecfb46a1477d63844f7c86ae4672d56",
+     "size": 197380
+    },
+    {
+     "title": "Vs TKO Boxing",
+     "output": "Assets/nintendovs/common/tkoboxng.rom",
+     "canonical_output": "Assets/nintendovs/common/tkoboxng.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tkoboxng.zip"
+     ],
+     "sha256": "bb43b814f3277c5ec84d1a189b472d474db091ce216fd248c64931833c8f9cdb",
+     "size": 197380
+    },
+    {
+     "title": "Vs Tetris",
+     "output": "Assets/nintendovs/common/vstetris.rom",
+     "canonical_output": "Assets/nintendovs/common/vstetris.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vstetris.zip"
+     ],
+     "sha256": "8efbbf8788e5384125abac7e48869095c1ad357177bb91214c71a6f5a7b0352b",
+     "size": 197380
+    },
+    {
+     "title": "Vs The Goonies",
+     "output": "Assets/nintendovs/common/goonies.rom",
+     "canonical_output": "Assets/nintendovs/common/goonies.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "goonies.zip"
+     ],
+     "sha256": "5be77d54b195c6729b079867839f182a7817e1d7fd6b96234d311727e8f480ba",
+     "size": 197380
+    },
+    {
+     "title": "Vs Top Gun",
+     "output": "Assets/nintendovs/common/topgun.rom",
+     "canonical_output": "Assets/nintendovs/common/topgun.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "topgun.zip"
+     ],
+     "sha256": "021b9f93226173d46d005fce2c904bd3fc206139f9f1337d902ac22b1f3b577f",
+     "size": 197380
+    }
+   ],
+   "release_date": "2026-12-25",
+   "studio": "Nintendo",
+   "description": "Vs. Super Mario Bros., Duck Hunt, Castlevania, Dr. Mario and more. 28 games. Owner-tested on Analogue Pocket.",
+   "artwork_sha256": "531d64065c3a6b31c25d6c7d74c7021932cb9184212f88261c726af25dc82eb2",
+   "artwork_size": 131479,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/nintendovs-531d64065c3a6b31.jpg"
   },
   {
    "id": "puckman_multi",
@@ -17758,7 +18444,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-25T15:46:15.857419+00:00",
+ "generated_at": "2026-12-25T15:52:34.054949+00:00",
  "previews": [
   {
    "id": "gals_panic_ii",
