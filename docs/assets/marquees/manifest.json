@@ -877,7 +877,6 @@
   "artwork_round_trip_exact": true
  },
  {
-<<<<<<< HEAD
   "id": "namcosystem1",
   "name": "Namco System 1 Multicore",
   "kind": "Platform artwork supplied by the owner, converted to grayscale",
@@ -896,7 +895,8 @@
   "packaging_source": "NamcoSystem1/artwork/namcos1.bin",
   "owner_approved": true,
   "artwork_round_trip_exact": true
-=======
+ },
+ {
   "id": "primalrage2",
   "name": "Primal Rage II",
   "kind": "Arcade marquee supplied by owner; Primal Rage II (c) 1995 Atari Games Corp.",
@@ -911,6 +911,5 @@
   "new_zip_bytes": 1050184,
   "artwork_existed_before": true,
   "non_art_entries_verified": 19
->>>>>>> 2bd85913 (Primal Rage II: owner-supplied marquee art and grayscale platform image)
  }
 ]
