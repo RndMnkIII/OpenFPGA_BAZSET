@@ -7,7 +7,7 @@
 
 [🎮 Arcade Collection](https://bazset.github.io/OpenFPGA_BAZSET/) · [GitHub catalogue](../README.md) · [ROM Builder guide](ROM_BUILDER_GUIDE.md) · [MRA coverage](MRA_COVERAGE.md) · [What's new](WHATS_NEW.md)
 
-**52 released · 1 development / experimental · 53 total**
+**52 released · 2 development / experimental · 54 total**
 
 </div>
 
@@ -88,6 +88,7 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 | Core | Status | Published version | Original display | Multiplayer notes | Download |
 | --- | --- | --- | --- | --- | --- |
 | [Gals Panic II](../Gals_Panic_II/) | 🟠 In development — P029 experimental preview; known percentage/background issues; timing not closed | P029 (0.29.0-experimental) | Vertical | Not fully qualified | [Experimental ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip) |
+| [Primal Rage II](../Primal_Rage_II/) | 🟠 In development — experimental preview | P083 (0.83.0-experimental) | Horizontal | Experimental; animation, sound and background faults remain | [Experimental ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Primal_Rage_II/PrimalRageII_Pocket.zip) |
 
 > **Released** means a public installable package, not a promise that every feature or configuration is fully qualified. B.Rap Boys M15 retains the documented timing qualification caveat. Original arcade orientation and multiplayer do not automatically imply equivalent Pocket options.
 
@@ -161,6 +162,7 @@ All public packages omit game ROMs. Use the included builder where provided and 
 | Core | Input archive | Control reference | ROM Builder |
 | --- | --- | --- | --- |
 | [Gals Panic II](../Gals_Panic_II/) | Parent / regional MAME archives | [Guide](../Gals_Panic_II/) | Included; manual copy to Assets/gp2_bazset/common/ |
+| [Primal Rage II](../Primal_Rage_II/) | primrag2.zip + coh1000w.zip + primrag2.vhd | [Guide](../Primal_Rage_II/) | Windows GUI in the ZIP |
 
 High-score saving, link play, save states, filters and controller compatibility are **not assumed**. Check the individual game notes for confirmed features.
 

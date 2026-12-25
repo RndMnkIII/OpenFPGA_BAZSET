@@ -65,6 +65,7 @@ The existing BAZSET GUI ROM Builder remains available. These are offline Pocket 
 | [Chase H.Q.](../Chase_HQ/mra/README.md) | 1 | Passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
 | [Dragon Gun](../Dragon_Gun/mra/README.md) | 0 direct-launch; 1 builder-input | DGR2 requires preprocessing; exact US/Japan builder output parity verified |
 | [EXPRO-02 Arcade Collection](../Fantasia/mra/README.md) | 34 offline MRA recipes + EXP2 wrapper; 34/34 real-MAME parity | P037 candidate; native builder and real-MAME MRA+EXP2 parity 34/34; no ROMs distributed; hardware and Manager gates remain pending |
+| [Primal Rage II](../Primal_Rage_II/mra/README.md) | 2 | Experimental; BIOS and board recipes only, fastload.rom needs the ROM Builder |
 | [Gals Panic II](../Gals_Panic_II/mra/README.md) | 0 | Experimental P029 package/ROM-builder contract reconciliation pending |
 | [Seta 68K Arcade Collection](../Seta_68K/mra/README.md) | 27 reference recipes | ST69 prepacked ROM format; use the included builder or Pocket Manager rather than raw MRA output. |
 | [Space Gun](../Space_Gun/mra/README.md) | 1 | Passed real ROM parity; exact MRA files included in v1.0.0 ZIP |

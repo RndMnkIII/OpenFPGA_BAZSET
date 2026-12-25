@@ -10,7 +10,7 @@
 
 Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee for the game's story, controls and setup guide, or [search the full collection](https://bazset.github.io/OpenFPGA_BAZSET/).
 
-![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge) ![Projects](https://img.shields.io/badge/PROJECTS-53-eab308?style=for-the-badge) ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
+![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge) ![Projects](https://img.shields.io/badge/PROJECTS-54-eab308?style=for-the-badge) ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
 
 [![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK) [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
 
@@ -34,7 +34,7 @@ Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee f
 
 [Compatibility dashboard](docs/COMPATIBILITY.md) · [What's new](docs/WHATS_NEW.md) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
-**52 public releases · 1 development / experimental projects · 53 total**
+**52 public releases · 2 development / experimental projects · 54 total**
 
 **525 selectable ROM sets across released packages** (including regional variants; individual hardware qualification is listed on each game page).
 
@@ -688,7 +688,17 @@ In development; P029 experimental preview available. Completion percentage can b
 <sub>P029 (0.29.0-experimental) · Not fully qualified</sub><br><br>
 <a href="Gals_Panic_II/">Game guide</a> · <a href="Gals_Panic_II/#pocket-setup">Availability</a> · <a href="Gals_Panic_II/#play-controls">Control notes</a> · <a href="docs/assets/gals-panic-ii-flyer.webp">Artwork</a><br><a href="Gals_Panic_II/#preview-issues">Known issues</a>
 </td>
-<td width="50%"></td>
+<td align="center" valign="top" width="50%">
+<a href="Primal_Rage_II/"><img src="docs/assets/readme/primalrage2.jpg" alt="Primal Rage II experimental marquee" width="480"></a><br>
+<h3><a href="Primal_Rage_II/">Primal Rage II</a></h3>
+<strong>Atari Games · 1996</strong><br>
+<em>Fighting · Horizontal</em><br>
+<strong>1 ROM set in experimental preview</strong><br><br>
+In development. Boots and plays on Pocket, with animation, sound and graphics faults. Needs your own ZIPs and disk image.<br><br>
+<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-b7791f?style=flat-square" alt="In development"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Primal_Rage_II/PrimalRageII_Pocket.zip"><img src="https://img.shields.io/badge/PREVIEW-0.83.0--experimental-b7791f?style=flat-square" alt="Download experimental preview 0.83.0-experimental"></a><br>
+<sub>P083 (0.83.0-experimental) · Not fully qualified</sub><br><br>
+<a href="Primal_Rage_II/">Game guide</a> · <a href="Primal_Rage_II/#pocket-setup">Availability</a> · <a href="Primal_Rage_II/#play-controls">Control notes</a> · <a href="docs/assets/readme/primalrage2.jpg">Artwork</a>
+</td>
 </tr>
 </table>
 

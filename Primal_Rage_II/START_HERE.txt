@@ -1,0 +1,29 @@
+PRIMAL RAGE II - ANALOGUE POCKET - 0.83.0-experimental
+EXPERIMENTAL: under development, expect problems.
+
+1. Copy Assets, Cores and Platforms to the top level of your Pocket SD card.
+2. Build your game files with the ROM Builder (below).
+
+WHAT YOU NEED (your own legally obtained copies; none are supplied)
+
+1. primrag2.zip  - MAME 0.289 set "primrag2" (Primal Rage 2, version 0.36a)
+     pr2_036.u14  CRC c86450cd     pr2_036.u16  CRC 3ee39e4f
+     pr2_036.u15  CRC 4b24bd54     pr2_036.u17  CRC 3681516c
+     tw02         CRC 583e8e1c     at28c16      CRC 62c21283
+2. coh1000w.zip  - MAME Sony ZN-1 BIOS for Warner/Atari boards
+     msm27c402zb.ic353  CRC 45e8a4b4     tw01.ic652  CRC 1cac067e
+     coh1000a, coh1000c and coh1000t are other boards and will NOT work.
+3. primrag2.vhd  - the game's hard disk as a raw image, exactly 1,081,737,216 bytes
+     SHA-256 791c03d81e21ad16b9cd01206c94a5efae12cc1e2b055a1c01f096de74b75fa0
+     If you have MAME's primrag2.chd, chdman should convert it (not tested by us):
+       chdman extracthd -i primrag2.chd -o primrag2.vhd
+
+Put all three in one folder on your PC, run BAZSET_PrimalRageII_ROM_Builder.exe,
+choose that folder, choose your Pocket SD card and press VERIFY && BUILD ROM.
+It writes these to Assets/primalrage2/common/ and verifies each one:
+     bios.rom      (from coh1000w.zip)
+     board.rom     (from both ZIPs)
+     fastload.rom  (program ROMs plus disk data read from your primrag2.vhd)
+     primrag2.vhd  (copied for you)
+The BIOS and program ROMs are separate chips on the arcade board. They are not on
+the hard disk, so the disk image cannot replace the two ZIPs.

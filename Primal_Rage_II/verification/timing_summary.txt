@@ -1,0 +1,3 @@
+Build P083 seed 7
+Worst slack +0.049 ns, 0 negative timing checks
+Bitstream SHA-256 308331fc4eb8d42f6546b9d12578992f3989b0e2277ecd6a94b991783ccdc23a

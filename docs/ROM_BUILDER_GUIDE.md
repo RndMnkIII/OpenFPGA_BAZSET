@@ -195,6 +195,8 @@ Regional sets may also need their parent ZIP (shown with `+`); merged sets may c
 
 **Version notes:** B.Rap Boys M14 and M15 use different ROM formats. Rebuild the asset with the matching M15 builder; keep your previous asset backed up. Blood Warrior R14 and R16 use the same verified ROM format. Turtle Ship variants have separate output names.
 
+**Primal Rage II experimental (0.83.0-experimental):** Put primrag2.zip, coh1000w.zip and primrag2.vhd in one folder, run the included builder and choose your SD card. See [what you need and known issues](../Primal_Rage_II/README.md).
+
 **Gals Panic II experimental (P029):** Use the matching included ROM Builder with your own regional MAME archives. Build to a normal folder, leave direct installation unchecked, and copy the generated .rom to Assets/gp2_bazset/common/. See [known issues and installation](../Gals_Panic_II/).
 
 **[Capcom CPS III 1.0.0](../CPS3/)** covers all six games. Use the public Pocket Manager, or `PC Tools/BAZSET_CPS3_ROM_Builder.exe` inside the download, with your own MAME 0.289 ZIPs. If you built 2nd Impact for the 0.1240.0 preview, build it again. The builder replaces that older file for you and leaves any other different file alone.

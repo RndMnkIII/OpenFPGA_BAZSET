@@ -4,6 +4,12 @@
 - Built on v0.1.5.3; catalogue and converters unchanged.
 - [Release and downloads](https://github.com/bazset/OpenFPGA_BAZSET/releases/tag/pocket-manager-public-v0.1.5.4).
 
+## December 25, 2026 - Primal Rage II 0.83.0-experimental
+
+- New core under development, published as an experimental preview. Expect animation, sound and graphics faults.
+- Includes a Windows ROM Builder. No game ROMs or disk images.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Primal_Rage_II/PrimalRageII_Pocket.zip) · [Game guide and ROM list](../Primal_Rage_II/README.md)
+
 ## December 25, 2026 - Sega System 16 1.0.0
 
 - Released Sega System 16 1.0.0 (Arcade Multi), 174 sets, owner-tested on Analogue Pocket.
