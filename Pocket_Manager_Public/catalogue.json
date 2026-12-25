@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "84f147c4fdf379a43af7f51b3c700cb54ad3f427",
+ "revision": "dc64b039083e23e2f539dbde8bc64a5591f1a13c",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -17061,6 +17061,1711 @@
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/the_outfoxies-de16979961c9f02a.jpg"
   },
   {
+   "id": "toaplan68k",
+   "title": "Toaplan 68k Multicore",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/dc64b039083e23e2f539dbde8bc64a5591f1a13c/Toaplan68K/Toaplan68K_Pocket.zip",
+   "package_sha256": "b0a733cc94f8ca2fc7b85d41014c64e72b9c0f779960a89cb15c54106b1e540b",
+   "package_size": 1521267,
+   "core_ids": [
+    "bazset.Toaplan68K"
+   ],
+   "platform_ids": [
+    "toaplan68k"
+   ],
+   "files": [
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Cookie & Bibi 2 (English - Korean).json",
+     "sha256": "64bfd94ac1b5541ae8cc407de9c455d08d0f8713a346ee3935ef0f0d21ecd591",
+     "size": 254
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Cookie & Bibi 2 (English - Korean).mra",
+     "sha256": "5e69631b126c3ae93f09ae8baa2788813e70c72016bdd191f86ab255474414d3",
+     "size": 1325
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Cookie & Bibi 2 (English, Set 2).json",
+     "sha256": "0dc4945b607dc7764b9f2256e73b7a7ec6a06e4636f28dd2131566041135bc41",
+     "size": 254
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Cookie & Bibi 2 (English, Set 2).mra",
+     "sha256": "1c551e243ed1017ee9fb03252645d4145cc48612071c2feb3e89dc1a58306931",
+     "size": 1340
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Cookie & Bibi 2 (English, Set 3).json",
+     "sha256": "3567f56a9b50b5bbb26dee7b45938b0ec03a58af2d7de26233d71e67644ef0ca",
+     "size": 254
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Cookie & Bibi 2 (English, Set 3).mra",
+     "sha256": "03e71425282dfe6266afdbccba9ff4d54c553196b5e33534d329b520d96af4f6",
+     "size": 1313
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Demon's World (World) - Horror Story (Japan) (Set 2).json",
+     "sha256": "c9aa8f1a49649cc8db8b2929984a896157e309bfe50192fcbbac110264aa8819",
+     "size": 254
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Demon's World (World) - Horror Story (Japan) (Set 2).mra",
+     "sha256": "569ae94d1418331c288c1fcd25e48868eba1416373441a8ff653bf2e2649cd4a",
+     "size": 2330
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Demon's World (World) - Horror Story (Japan) (Set 3).json",
+     "sha256": "64892c56ee652948a6eef3ef7c8886d5e9523c6d1ef44d70e4d95c112fbc6483",
+     "size": 254
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Demon's World (World) - Horror Story (Japan) (Set 3).mra",
+     "sha256": "8a71d76c10e1feb5e15df8ec9b5cf9fbd3838e8bb81aff42e34a33a0cb8d475a",
+     "size": 2323
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Demon's World (World) - Horror Story (Japan) (Set 4).json",
+     "sha256": "040d69af9c39a3a1feaf21c98e3bd2d0bb4706f54f069bf9989c6659f272a1cd",
+     "size": 254
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Demon's World (World) - Horror Story (Japan) (Set 4).mra",
+     "sha256": "d4bb66f0aa7d3c40fa4c84430a2b9b8d9cb88e4791132572350862d5e0d27486",
+     "size": 2327
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Demon's World (World) - Horror Story (Japan) (Set 5).json",
+     "sha256": "80c54d5414ae90ef435a6fb27b36e6765eaab2779e3d02399f5e1304d8571517",
+     "size": 254
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Demon's World (World) - Horror Story (Japan) (Set 5).mra",
+     "sha256": "3675abe1e69e1c48ce3ddb9b4da7b838a57fe516baecfc0382b996a47bcf9781",
+     "size": 2323
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Demon's World (World) - Horror Story (Japan) (Set 6).json",
+     "sha256": "4c337f0d976ed463d49a655c3ae205cc9730b5477ecd8b5e14eea50e0f3838d2",
+     "size": 254
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Demon's World (World) - Horror Story (Japan) (Set 6).mra",
+     "sha256": "79860ccf6fa311a2d8f5e46423b8bcec7997ac9dbf3326d39acd1668ac1aa4be",
+     "size": 2323
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Fire Shark (Earlier).json",
+     "sha256": "356f50f02ca8487738f3e000c69d7bcff02616bcd62c645d72c63046805cb395",
+     "size": 254
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Fire Shark (Earlier).mra",
+     "sha256": "ba28a7dcd1e61a00ba6c68715caab6ba4e418b0ce274eee035d29114fdeea1fa",
+     "size": 2310
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Fire Shark (Korea, Set 1, Easier).json",
+     "sha256": "25d98efc2ff11a16138a7032c5f2434d1def0fe8084b9bf966561110aeabd680",
+     "size": 254
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Fire Shark (Korea, Set 1, Easier).mra",
+     "sha256": "de6a178c751a1fe397b04a488c09c0207f548e38e2cbabacf88e444362d9e1a8",
+     "size": 2327
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Fire Shark (Korea, Set 2, Harder).json",
+     "sha256": "5688dddf3280b0b73e1e650e60deed00c1c43ac5ab4ca5cd9af2a5672c6f9202",
+     "size": 255
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Fire Shark (Korea, Set 2, Harder).mra",
+     "sha256": "f7cdbf00a2ac428766af9d9c068122c52433ad9e8248e8afb311e39151c581c6",
+     "size": 2329
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Flyin' Shark (Bootleg Of Hishou Zame).json",
+     "sha256": "4406ad3a700bf3b178ca2348e40cc36133050d8ec1ee058163a2174ac7e01e62",
+     "size": 252
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Flyin' Shark (Bootleg Of Hishou Zame).mra",
+     "sha256": "75b12215932578c9ef63d20cb35d5a2e85e3a687de57389c34dacb5f118f2917",
+     "size": 3369
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Flying Shark (Bootleg With 8741).json",
+     "sha256": "469068dbb099f96078ad392ef7d676946b2d174c1f4a695f2badf109b67d9076",
+     "size": 253
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Flying Shark (Bootleg With 8741).mra",
+     "sha256": "172303f0d385c3b999c0162bfad1f7fe8856ffc2f936b67359ce08c36f396d0a",
+     "size": 3404
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Flying Shark (World, Bootleg).json",
+     "sha256": "403fe335e0e1df66afa19dc3ce076cb65e467ad1a2b4b31c103deb3d194758f5",
+     "size": 252
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Flying Shark (World, Bootleg).mra",
+     "sha256": "147c65885c30541b3c173a49be830c46f4b403904fa85d0ce1fd5784edf2bc46",
+     "size": 3542
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Gulf War II (Set 2).json",
+     "sha256": "20a0b8b9b7021f77b15aedc5ea833d45e72a99100ce436770f37ff454de80c98",
+     "size": 254
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Gulf War II (Set 2).mra",
+     "sha256": "3d525ef071d493d9e707af5b97912a891be7ff5da9fa73a944f2b57e81c09120",
+     "size": 3379
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Hellfire (1P Set).json",
+     "sha256": "ae5f76bb548f2b6daa8613e1238341407356702455bcc59236213ab3b94f16c7",
+     "size": 254
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Hellfire (1P Set).mra",
+     "sha256": "938265b8e9f199ed5424b9d55455bed33b6ae3daa960d2e3631cb7cebf231900",
+     "size": 2079
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Hellfire (1P Set, Older).json",
+     "sha256": "841938e4f47c4577b69f46c5ae38770118f5974c115a2746342f9ff0b241106e",
+     "size": 255
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Hellfire (1P Set, Older).mra",
+     "sha256": "28e52c81c86b6aee6bbf09d293e2e9f2c6d3698cfcb88642eb004f76054254ac",
+     "size": 2091
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Hellfire (2P Set, Older).json",
+     "sha256": "729fa025ebbe6d58492ebc4529d8e1a1d7d29aa721f373e53d2fb48b26826f1c",
+     "size": 255
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Hellfire (2P Set, Older).mra",
+     "sha256": "824001e9b6f68989c6f007ff0c6821e4aa9a14c927b1d6bbdbab8fcd729322a5",
+     "size": 2088
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Hishou Zame (Japan).json",
+     "sha256": "81b1df92ba9fefdf5540dc8931e3a9fa48694190cf248b6ec9b8f7e315640e76",
+     "size": 253
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Hishou Zame (Japan).mra",
+     "sha256": "666a36a523f025dfb22d7da29e8ea7d153f42991fcc37b8597d59e678012a860",
+     "size": 3210
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Hishou Zame (Japan, Bootleg).json",
+     "sha256": "ac5fd113747550ef1b8e144db324858d5f69a688b3ea73010ccd4c7d0df4496a",
+     "size": 254
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Hishou Zame (Japan, Bootleg).mra",
+     "sha256": "ec3a0ad58975904e4186b0cdf5db55050d2c785512152dc3fdc8fd63c448cdb9",
+     "size": 3517
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Hyper Pacman (Bootleg).json",
+     "sha256": "decd1f805f80ed6574f0f03a8ef50946e1f3a58b7e8b916d5e4808d616558ff0",
+     "size": 254
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Hyper Pacman (Bootleg).mra",
+     "sha256": "2d09d0dda5d00230e28c74bae82b41017881f74d4ca60411cd6d378f3839f433",
+     "size": 1231
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Jiao! Jiao! Jiao! (China).json",
+     "sha256": "519e6f7730c3e692eeaded808c30b56fd9181503c6efc130fc90333d3a717b3b",
+     "size": 255
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Jiao! Jiao! Jiao! (China).mra",
+     "sha256": "03b0d960829b7c81467064e857e3ed8cdd5059a90acad30c4382af57c2a8ad4c",
+     "size": 2319
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Kyukyoku Tiger (Japan, 2 Player Alternate).json",
+     "sha256": "69c0418f0f09bf4b981f247292854713a79f0f376daa261eaa2ab220d82334c2",
+     "size": 252
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Kyukyoku Tiger (Japan, 2 Player Alternate).mra",
+     "sha256": "b42784f267accb0b1e8c8f84659af3fa597e0a723b013f20a048e7c6f4c422df",
+     "size": 3405
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Kyukyoku Tiger (Japan, 2 Player Cooperative).json",
+     "sha256": "b3c33a6080e56baac4399e55c4d027634bd9c7ced93b82f21d1aca049c74f7dc",
+     "size": 251
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Kyukyoku Tiger (Japan, 2 Player Cooperative).mra",
+     "sha256": "7367a032a4fdc87a27c1c6c0e5e917cc448487d59b592bed008f5dc335e33882",
+     "size": 3405
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/New HyperMan (3-In-1 With Cookie & Bibi & HyperMan) (Set 2).json",
+     "sha256": "163171446c3d0d062548993a1893c742847941a7552596ffa1e6d912800f8099",
+     "size": 254
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/New HyperMan (3-In-1 With Cookie & Bibi & HyperMan) (Set 2).mra",
+     "sha256": "01119ef5bd338166ac54a8e97a0a616b514f20297ad9a9ca60c4b94f89169aa6",
+     "size": 1384
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Out Zone (Harder).json",
+     "sha256": "e374a2baae3d7ae6507d10cffb3d57d3ec6ffeabe939eba9fe62163f2d4e9288",
+     "size": 253
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Out Zone (Harder).mra",
+     "sha256": "b30e0fc7957aeb9eafc58782c4c3cdf0088cc9ed62e0198e0e2f521da25179c8",
+     "size": 1898
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Out Zone (Old Set).json",
+     "sha256": "3cf350415caf09acd8598dc82d577ffe10843c029ecc22139f759d6158648e58",
+     "size": 253
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Out Zone (Old Set).mra",
+     "sha256": "235ce4c15da72fc132a1666cc18e8a0063143e7abc85f2a8cdd4215eb655168c",
+     "size": 1883
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Out Zone (Older Set).json",
+     "sha256": "5833c804e085c6fd2db29a7095941cba85d5e4bfe2f3436760eec7cdf66b3870",
+     "size": 253
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Out Zone (Older Set).mra",
+     "sha256": "f5503e698f6974683817a5bbeee61528527c2a0a0b53ee071268ca0d3d6ea24c",
+     "size": 1884
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Out Zone (Oldest Set).json",
+     "sha256": "7426ddbb3320fd1fd4de43616a62270eac74e70829366929c3d990d84bbd6b08",
+     "size": 253
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Out Zone (Oldest Set).mra",
+     "sha256": "16ad018de3dfd33db440902e568a0ca52dcc6aaf9ad4701efea4b9881621c18e",
+     "size": 1890
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Out Zone (Zero Wing TP-015 PCB Conversion).json",
+     "sha256": "54c2e6b91ad7868b6435f20aa509ba7aa192aad43c45c718513abb34ca903b57",
+     "size": 254
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Out Zone (Zero Wing TP-015 PCB Conversion).mra",
+     "sha256": "8fd2e8b9ad834875256633251d143a4f8ec85c00fd7f8386653f7c5ee23e3b56",
+     "size": 1930
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Puzzle Break (Set 2).json",
+     "sha256": "012a5fa9bdd89c48606e34393b55e4fd4cc26f22204856c42d695fbb62fb2477",
+     "size": 254
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Puzzle Break (Set 2).mra",
+     "sha256": "e58eb9f8b3c8b325e6b891ed5646781e91c132d289be13848c9b54c3a27371c9",
+     "size": 1222
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Same! Same! Same! (Japan, 1P Set).json",
+     "sha256": "e7654cb068c3c3f9d4d357e3f4b0556d3af99aabb05148ac97106735ba89cb8a",
+     "size": 253
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Same! Same! Same! (Japan, 1P Set).mra",
+     "sha256": "2a3beb533bf05776a4ec696aec011cfa66fb14f5521d4966c215054b8498d2de",
+     "size": 2313
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Same! Same! Same! (Japan, 1P Set, NEW VER! Hack).json",
+     "sha256": "56a19ce9b4a38f386f4454fc2834cfa6f33942c4db3d1f9f4651d9f7eb45ad75",
+     "size": 255
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Same! Same! Same! (Japan, 1P Set, NEW VER! Hack).mra",
+     "sha256": "cdf50863ca8d688a7f168b4573ad6dffc30feacafa85473a6104c071e83c911a",
+     "size": 2338
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Same! Same! Same! (Japan, 2P Set).json",
+     "sha256": "5f0fc1b44a9de99eb8e5b694f88e0134b9f504be9968ea005ce738ba9feb0867",
+     "size": 254
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Same! Same! Same! (Japan, 2P Set).mra",
+     "sha256": "4457d0aaffc3be14a872e051f1595226474a1b09e72987a4d6772b50f55206a2",
+     "size": 2321
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Sky Shark (Bootleg).json",
+     "sha256": "8ac936a2f43e8d4d3b6e3b353f462453b2e52506a72832b66fbaa6166397dfdb",
+     "size": 254
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Sky Shark (Bootleg).mra",
+     "sha256": "459696d766ac8500df1853a0a625eaf962982c4c11f10a93cf21f0a49fd00301",
+     "size": 3344
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Sky Shark (US, Set 1).json",
+     "sha256": "a8c8b166b49a39deb8e536a029bd3793f651cc19448429e0da1f0bfd7301f54b",
+     "size": 253
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Sky Shark (US, Set 1).mra",
+     "sha256": "20eb4b911d000cee5ca9cbd1e42ec2027d6ad122ea12a3b0d9f0743c8580f8c7",
+     "size": 3220
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Sky Shark (US, Set 2).json",
+     "sha256": "7097c17d7e7bcb698e46ad3c2212cccc8cd2ec64561c2a55d55b0070d4371c31",
+     "size": 254
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Sky Shark (US, Set 2).mra",
+     "sha256": "e7be6971949ac98aa10077e8e167b9b766feafd6eef960bc612a2384f08555ee",
+     "size": 3222
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Snow Bros. - Nick & Tom (Dooyong License).json",
+     "sha256": "f65e15c40ac9d4e28d18c2e03aaa614ce7db28c0e9fad97af17c977cc6ec90af",
+     "size": 254
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Snow Bros. - Nick & Tom (Dooyong License).mra",
+     "sha256": "78747f93fd8cf406da8d4e56a279446ac6568180f201afc62ecdd465969aad27",
+     "size": 1096
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Snow Bros. - Nick & Tom (Japan).json",
+     "sha256": "d340a4b444e220706d3447d43c5a109a3edddf1a0a1781b95259dbc54b27d698",
+     "size": 254
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Snow Bros. - Nick & Tom (Japan).mra",
+     "sha256": "ced882d9ad9fe7861d36a9d7881d985813dd6317f7fb2cfa9697fa1d5eb3989f",
+     "size": 1084
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Snow Bros. - Nick & Tom (Set 2).json",
+     "sha256": "2ec43d42a1d5ee99fe62a28cc7db812317cc2bbce9c6644fab95ff0bedd49149",
+     "size": 254
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Snow Bros. - Nick & Tom (Set 2).mra",
+     "sha256": "1988bada03c109033512df99ddb7f55c9b8d0b1bf88b724bff1ef8e179c52325",
+     "size": 1084
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Snow Bros. - Nick & Tom (Set 3).json",
+     "sha256": "363ceeacebabe8601e5008405a75d1de680867ebb97bcd970ad97673f1af672c",
+     "size": 254
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Snow Bros. - Nick & Tom (Set 3).mra",
+     "sha256": "ff1b1f0f351359712d1902ef4fa1907621db38fb8fc386b493a4194795a047d6",
+     "size": 1080
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Snow Bros. - Nick & Tom (Set 4).json",
+     "sha256": "cb1a5eb854a8bcbd98a2a6293331ed602f72896cdae95eff771018bb3c7ae546",
+     "size": 254
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Snow Bros. - Nick & Tom (Set 4).mra",
+     "sha256": "784734fea2d772508631b651e5835fa994e3ec1de66e14dacba14652c2fb1a40",
+     "size": 1078
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Twin Cobra (US).json",
+     "sha256": "34c185a7a8508aec08d26d752673e9997c8f50c483fb7b3f6d53648c1b49f7cb",
+     "size": 254
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Twin Cobra (US).mra",
+     "sha256": "299312bb8e5b240a08174e7d6c0b14b0616c450c10dfdc5f351e7c4fdca5cbb1",
+     "size": 3569
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Twinkle (Set 2).json",
+     "sha256": "0df9f8a36c1eff6353725f80df2d2a0f41ecf9830ea5b68ce37a6112f3d9aa9b",
+     "size": 253
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Twinkle (Set 2).mra",
+     "sha256": "4341257fde02b906bbd0e3b243047e32d230016ccd0ca7fcc44b23af746f332b",
+     "size": 1190
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Vimana (Japan).json",
+     "sha256": "d795199dc1bcdb01a4dddeb29157a5bce34f8f486613f277d0b6913ffe41eb00",
+     "size": 252
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Vimana (Japan).mra",
+     "sha256": "b7bb8e634d56034f38ea8420ec31e811bd274cfbdd747d9e54175b58ea6153b9",
+     "size": 1941
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Vimana (World).json",
+     "sha256": "0e9709cb0bfbc2e0d1deddbb055fae0d72e28f4394dbd5f9f17a776fb079a4bf",
+     "size": 252
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Vimana (World).mra",
+     "sha256": "70bdd2581514178afcb231328d51e73284b4aa8c7cb33e9e565829e562269b96",
+     "size": 1941
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Zero Wing (1P Set).json",
+     "sha256": "7c3fd1a29246356a6106703174ae081c15545fb16e0055e2cbd7ac7dbe997b97",
+     "size": 254
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Zero Wing (1P Set).mra",
+     "sha256": "504b7a70b514d26148f6535de5445794698ee7a5565bfd1d0499121885e74acc",
+     "size": 2316
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Zero Wing (2P Set, Williams License).json",
+     "sha256": "439a01ee9e57b1cbd79d35ade88602f3d7f57fc4cad77c0f15df40eea4c02ab6",
+     "size": 254
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Alternatives/Zero Wing (2P Set, Williams License).mra",
+     "sha256": "e0baf2fffef56c103f198ea17ce352f12e3c3d0cd57f94bf17f03856aa54d5b9",
+     "size": 2340
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Come Back Toto.json",
+     "sha256": "4c3c6ebf57af98fa8f14566be95e53a9c866cfdcf2caa1719870664548dddee7",
+     "size": 249
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Come Back Toto.mra",
+     "sha256": "1177ab4a686c021db2f002dacde50964a3da30304b09c61ea48e346e3ee1d95d",
+     "size": 1166
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Cookie & Bibi 2.json",
+     "sha256": "2335798c0f7ea7eb951553c6db9fd012c11b252abcff703082ef254f3eb82d83",
+     "size": 253
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Cookie & Bibi 2.mra",
+     "sha256": "4f7cc1d6e4a01b78dd3954a5244011df3df159f896b511bb3ec8400a16cc95d0",
+     "size": 1314
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Cookie & Bibi 3.json",
+     "sha256": "5a3d6e2728c36f6d191ba2fe6a93606997d96032490ef1a7cc981cea5c98609c",
+     "size": 253
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Cookie & Bibi 3.mra",
+     "sha256": "ce2a7035ed91c67d2762df0b489bcf70bda8cf172e5924930612cf9f6e50cb13",
+     "size": 1541
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Demon's World.json",
+     "sha256": "a82934600a8b5aa214df16732a8229e516be8327aaa9c620776ab6ff2cbb9702",
+     "size": 253
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Demon's World.mra",
+     "sha256": "947f17b37ca98822578061f0b6d23a3b084f6f2e3765f8e0587a4f2c95ad2ee2",
+     "size": 2270
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Final Tetris.json",
+     "sha256": "8396b921b55157d7881504c4a21e7fac19c2835e98c627bdd88caca74ce3184e",
+     "size": 253
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Final Tetris.mra",
+     "sha256": "8194fa05a361a833af12597b8f30f4511ebf508e2f74702def8a1eb18670aa45",
+     "size": 1294
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Fire Shark.json",
+     "sha256": "12046c304c2890eade6e7f84d50b87c4e560f833a34ca09496235036f050b9d2",
+     "size": 253
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Fire Shark.mra",
+     "sha256": "0a8ec1434553249185725f32a2b2d73f626e05705ff06967424d8d3d3b51db63",
+     "size": 2273
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Flying Shark.json",
+     "sha256": "7aa7f4dd7b2ffdcad2f52868bfe75fc6702e4dca42e8d5997e482163a63fc0e7",
+     "size": 251
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Flying Shark.mra",
+     "sha256": "b57bd19754245c7a81748a32dd6d9ed5ff7e81f5ae9b0b6166771d9822794124",
+     "size": 3200
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Gulf War II.json",
+     "sha256": "41b86bf2bccc7171b3552ad91ddc8d97e03d3ba32b3d207b00e904d0afab4f13",
+     "size": 253
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Gulf War II.mra",
+     "sha256": "52c77e943cbce283a0588ed4b05b5f502d41e1aa0224784375de0dc1de127457",
+     "size": 3356
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Hellfire.json",
+     "sha256": "7f2845250800d92f655d0042136c640b9c17fb683747ca543e18af988e60700f",
+     "size": 253
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Hellfire.mra",
+     "sha256": "5821b448419ce62b622f27db362f125cf01b78d8de2b0e3cab906ed2f90c4099",
+     "size": 2055
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Hyper Pacman.json",
+     "sha256": "16bd3b85b4f77391069e88ecd7e75903ccfb40d823bceb9c9ea775f42ad907b9",
+     "size": 253
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Hyper Pacman.mra",
+     "sha256": "64baa1a396f2b8a1ddd9bbc30badb23065d7cceb2bb1b04b8592058f98177fbe",
+     "size": 1257
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Macheonlu.json",
+     "sha256": "79994fb54331cdb73544038e015bc3d8efb531b3239e2257f90f47ede4f5f2cb",
+     "size": 253
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Macheonlu.mra",
+     "sha256": "af5ba1bb112a4d24bdef59ab049b496436f1f43109a81e1eebb1ed291c433480",
+     "size": 1279
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/New HyperMan.json",
+     "sha256": "6d5c7cfa0c13608ea6122db5f450d6d797438d8d0dd14a5557fb12ce3bce94da",
+     "size": 253
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/New HyperMan.mra",
+     "sha256": "2b586c0ae831ac7aa60ea3d8a9b5dd7e0f805f1d15a491243ae3a03a9c8fad1f",
+     "size": 1282
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Out Zone.json",
+     "sha256": "c5584c085434d83e59d9fc20dc4db854d995bd57cf3151dc4a1739a73be5e295",
+     "size": 252
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Out Zone.mra",
+     "sha256": "eb8486434c4484bc211127120244303a56a3b7bfa9415b22ec4185feb0911731",
+     "size": 1873
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Puzzle Break.json",
+     "sha256": "44eebc281b08c3ade6aff9d548a0cc9dcd098ef4c3bb34ea948eb1279c317120",
+     "size": 253
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Puzzle Break.mra",
+     "sha256": "9eeab53b96d395bc1db343e7dd65d5f0690a2a1e4e04cfc72daa4ccb38f6cb2d",
+     "size": 1210
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Puzzle Express More More Plus.json",
+     "sha256": "98f38a63e2f882036524a14b8fde9c7a8836653095b3a411b92d1ce396a0b833",
+     "size": 253
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Puzzle Express More More Plus.mra",
+     "sha256": "e83fff0b3ac32d89c42b210d7c36ccc3724e359f20f5f0c922c27e198aa4f129",
+     "size": 1363
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Puzzle Express More More.json",
+     "sha256": "27eae19847535cb97ae1674ae10863ec5e6be8283970f44239387f796980600d",
+     "size": 253
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Puzzle Express More More.mra",
+     "sha256": "79ad822567805af015924d840ce6db4c877310b551aa99b95db390cfd5cdc77d",
+     "size": 1326
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Puzzle King.json",
+     "sha256": "0257ab7ff5352071fc68d2f5acb4c74788211adde1e792c96609fa7441226795",
+     "size": 253
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Puzzle King.mra",
+     "sha256": "77eae364e8a83ef96268d64eb18ed59f5db3d24358d48f949d0c42898bcc8e6e",
+     "size": 1019
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Rally Bike.json",
+     "sha256": "56c75e5b2033fc138dc1c30f466a803ac7fac64de0521ac146ac6255df5cac6c",
+     "size": 253
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Rally Bike.mra",
+     "sha256": "21f95155bf02069280aa828f322574bfc4e408831c7e7b5cbafddddd4509842a",
+     "size": 2377
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Snow Bros. - Nick & Tom.json",
+     "sha256": "ce0e4616fe7157b7e1de1550e9409d14b31075dbf490079c7766c1951677bd2e",
+     "size": 253
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Snow Bros. - Nick & Tom.mra",
+     "sha256": "5952a79a42eef9f2a3a43ae81e83d0dd905d8fe1749905a4f8475b18eb2d7657",
+     "size": 1055
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Suhoseong.json",
+     "sha256": "138b45eedba7a966cd3bc8250e4cf2b3f3f92ea20d358a31824cbe328ecbfe70",
+     "size": 253
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Suhoseong.mra",
+     "sha256": "020ee962d26000b078e0dcd68af84721d1b74b84610824bff281da27fb2f88ab",
+     "size": 1315
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Toppy & Rappy.json",
+     "sha256": "ee9eabe4a3bcc38a8bca4c22fd89b6c1ae457e338944c282f20687b53fe5f3d6",
+     "size": 253
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Toppy & Rappy.mra",
+     "sha256": "22e829eede686ab41055de3991cbeee7c02e6482464280cd1bbe9b6f160e023b",
+     "size": 1322
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Truxton.json",
+     "sha256": "93cd3163ba666503fcd8e072ecbe110ab4ed321d9c40f045ee28fc3d81e0c8a3",
+     "size": 252
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Truxton.mra",
+     "sha256": "4bdaf2a450f9d531000e0c9542ea56fd75a56b60c4a3fc23d797d84ea1b50f2b",
+     "size": 2054
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Twin Cobra.json",
+     "sha256": "a293286555601cb09cb3998b054620224536941059096cfdf18871181ce676cc",
+     "size": 253
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Twin Cobra.mra",
+     "sha256": "221b7c30e580ed5a86f7b2788813e1d4f64a62d2d9370ed99ea85cf2f1481eb8",
+     "size": 3554
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Twinkle.json",
+     "sha256": "17f9437d245062d4e3df7d4cd603cdfbe0fd504d2a3bed036a9846361ff39f35",
+     "size": 252
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Twinkle.mra",
+     "sha256": "29bd451abb5437d079ae850ed6d5e59688e95136a4c8585f8442e23d5464f0f2",
+     "size": 1168
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Vimana.json",
+     "sha256": "66675d666cf2b3e38c7579301a7dc1153fb4785618f03f4f3d7311c65834a0e1",
+     "size": 251
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Vimana.mra",
+     "sha256": "57b7b94415c8e923f4ef03a60a2def82da3edb46e7ee15072f1ecb0caf26711f",
+     "size": 1922
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Zero Wing.json",
+     "sha256": "bdf64d8e6d0d55db4338495c6c24f4a4b36d2da0b00d3c0f741056fa87bb660d",
+     "size": 253
+    },
+    {
+     "path": "Assets/toaplan68k/bazset.Toaplan68K/Zero Wing.mra",
+     "sha256": "a1ccfcb845f33ea9cccd7fa6fac5d827224858b8f779dc85b4ce7b43b195ae00",
+     "size": 2296
+    },
+    {
+     "path": "Assets/toaplan68k/common/README.txt",
+     "sha256": "7392c700a44c712fdb8c76a24ec2f70d530be3fb3a31504ae2ce80f533be4447",
+     "size": 67
+    },
+    {
+     "path": "Cores/bazset.Toaplan68K/LICENSE.txt",
+     "sha256": "cd5eb7edb8d5d80990e29601ce7711354db28e2f028ea1c3192de19d677608b4",
+     "size": 36549
+    },
+    {
+     "path": "Cores/bazset.Toaplan68K/audio.json",
+     "sha256": "22d9536084f85980842ae4a1b09501c1d139354695dfc2a330cd512bf87f674f",
+     "size": 45
+    },
+    {
+     "path": "Cores/bazset.Toaplan68K/core.json",
+     "sha256": "0cb5ea49009a05889349f54bfd65486c2323cf48dd61cef8905d95b610ca5e53",
+     "size": 890
+    },
+    {
+     "path": "Cores/bazset.Toaplan68K/data.json",
+     "sha256": "edceab36b39d71b2536769f356fe9cdf3e34d92753500f566eedf0b81c22fa59",
+     "size": 556
+    },
+    {
+     "path": "Cores/bazset.Toaplan68K/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.Toaplan68K/info.txt",
+     "sha256": "ef1a99de4c455d46e81dfab9950822e04c8b853b915be6279f07db57fec7a785",
+     "size": 129
+    },
+    {
+     "path": "Cores/bazset.Toaplan68K/input.json",
+     "sha256": "d1fa65983d8ba38f17bd997f324a2b8b8aa30180f336c79d7ff762499fb5de01",
+     "size": 1026
+    },
+    {
+     "path": "Cores/bazset.Toaplan68K/interact.json",
+     "sha256": "a87d3492c9dd76c7de084c3c5dbe3a504b5b43c6af6c6397419d859053d22712",
+     "size": 89
+    },
+    {
+     "path": "Cores/bazset.Toaplan68K/snowbros.rbf_r",
+     "sha256": "c4566db61e103fa82889c4cfdf61f696ba9615dded9ea9b6dfda961f786d94d9",
+     "size": 1652360
+    },
+    {
+     "path": "Cores/bazset.Toaplan68K/toaplan.rbf_r",
+     "sha256": "18ff5e092758266380cc1b6d453e72a0d2bc9f4558c89b0010566ee17754212c",
+     "size": 1656552
+    },
+    {
+     "path": "Cores/bazset.Toaplan68K/variants.json",
+     "sha256": "872668fd31f159c9c35957b75b0f9bffffc052e04aa796506de5f2afa90745bd",
+     "size": 72
+    },
+    {
+     "path": "Cores/bazset.Toaplan68K/video.json",
+     "sha256": "bfd4d1fdc5b4ffc70b6782d21f8c827fca6f3e59d160eb9a4d03a04ed4f02de8",
+     "size": 937
+    },
+    {
+     "path": "Platforms/_images/toaplan68k.bin",
+     "sha256": "3d25b7ba6167f09d423fc8ee22521ad18e47ebd54cbb4ac6fdbdcd2528f662f6",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/toaplan68k.json",
+     "sha256": "42ccb77f2ae814df0e90bd750a8afc86271e5df870aa92cf57722aa38f6dce6e",
+     "size": 140
+    }
+   ],
+   "adapter": "adapters/by-sha256/821dca25ed7aa1c52109c0a09edbbd02043328f5f5937688a839950a17b48072/toaplan68k.exe",
+   "adapter_sha256": "821dca25ed7aa1c52109c0a09edbbd02043328f5f5937688a839950a17b48072",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Truxton",
+     "output": "Assets/toaplan68k/common/truxton.rom",
+     "canonical_output": "Assets/toaplan68k/common/truxton.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "truxton.zip"
+     ],
+     "sha256": "2baf49bf99988085534cc5cc97f386f62873bd17af7e1b0a764e73f8871486a4",
+     "size": 2621568
+    },
+    {
+     "title": "Come Back Toto",
+     "output": "Assets/toaplan68k/common/toto.rom",
+     "canonical_output": "Assets/toaplan68k/common/toto.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "toto.zip"
+     ],
+     "sha256": "ac92dfc480561a45cdfea287d745281284f1fb5a0683d109075de2ebcd64b8bb",
+     "size": 2621568
+    },
+    {
+     "title": "Cookie & Bibi 2",
+     "output": "Assets/toaplan68k/common/cookbib2.rom",
+     "canonical_output": "Assets/toaplan68k/common/cookbib2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "cookbib2.zip"
+     ],
+     "sha256": "5ea26368d904ee1edb24b270428223eff2e794e33425506294007629d2661709",
+     "size": 3408000
+    },
+    {
+     "title": "Cookie & Bibi 2 (English - Korean)",
+     "output": "Assets/toaplan68k/common/cookbib2c.rom",
+     "canonical_output": "Assets/toaplan68k/common/cookbib2c.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "cookbib2c.zip",
+      "cookbib2.zip"
+     ],
+     "sha256": "94ac316bc2d86414e11b8b90f74ee94c4a1b8030b9db05bf90eecd51fc71407f",
+     "size": 3408000
+    },
+    {
+     "title": "Cookie & Bibi 2 (English, Set 2)",
+     "output": "Assets/toaplan68k/common/cookbib2a.rom",
+     "canonical_output": "Assets/toaplan68k/common/cookbib2a.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "cookbib2a.zip",
+      "cookbib2.zip"
+     ],
+     "sha256": "c91a4e196c20bd1bf3aab1810a78f33ceac8bfbc376ad72f859b0176d6f24a7c",
+     "size": 3408000
+    },
+    {
+     "title": "Cookie & Bibi 2 (English, Set 3)",
+     "output": "Assets/toaplan68k/common/cookbib2b.rom",
+     "canonical_output": "Assets/toaplan68k/common/cookbib2b.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "cookbib2b.zip",
+      "cookbib2.zip"
+     ],
+     "sha256": "2b5f1708f49634f4964d27bb4807af4bb70f1e1e6d5e4ac43dcce75efb8b67b1",
+     "size": 3670144
+    },
+    {
+     "title": "Cookie & Bibi 3",
+     "output": "Assets/toaplan68k/common/cookbib3.rom",
+     "canonical_output": "Assets/toaplan68k/common/cookbib3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "cookbib3.zip"
+     ],
+     "sha256": "06898de82ba88602a77d60fde0b72d2912f320d655d85b08b35efcacabfd3283",
+     "size": 3670144
+    },
+    {
+     "title": "Demon's World",
+     "output": "Assets/toaplan68k/common/demonwld.rom",
+     "canonical_output": "Assets/toaplan68k/common/demonwld.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "demonwld.zip"
+     ],
+     "sha256": "086d342772210a5cbbf0d0859ed8d3bbb408c2777826cb3f0b666fc370b618c6",
+     "size": 2621568
+    },
+    {
+     "title": "Demon's World (World) - Horror Story (Japan) (Set 2)",
+     "output": "Assets/toaplan68k/common/demonwld1.rom",
+     "canonical_output": "Assets/toaplan68k/common/demonwld1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "demonwld1.zip",
+      "demonwld.zip"
+     ],
+     "sha256": "d0e33184509fbb44391a7f2ef454d77da08c4e1e1075f4923553d4c0b8577a4a",
+     "size": 2621568
+    },
+    {
+     "title": "Demon's World (World) - Horror Story (Japan) (Set 3)",
+     "output": "Assets/toaplan68k/common/demonwld2.rom",
+     "canonical_output": "Assets/toaplan68k/common/demonwld2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "demonwld2.zip",
+      "demonwld.zip"
+     ],
+     "sha256": "e8e14ea626ff4d72824f17be8ba964066f19ee4725f75511abdecd717c002883",
+     "size": 2621568
+    },
+    {
+     "title": "Demon's World (World) - Horror Story (Japan) (Set 4)",
+     "output": "Assets/toaplan68k/common/demonwld3.rom",
+     "canonical_output": "Assets/toaplan68k/common/demonwld3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "demonwld3.zip",
+      "demonwld.zip"
+     ],
+     "sha256": "0c5421f36bb59a2adf806392192363c4c4b5ba2c32c948fdab05b354ba9a6582",
+     "size": 2621568
+    },
+    {
+     "title": "Demon's World (World) - Horror Story (Japan) (Set 5)",
+     "output": "Assets/toaplan68k/common/demonwld4.rom",
+     "canonical_output": "Assets/toaplan68k/common/demonwld4.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "demonwld4.zip",
+      "demonwld.zip"
+     ],
+     "sha256": "5357513937a0a2002e6cd11213bce8d9695721068da3de689191259034864ef1",
+     "size": 2621568
+    },
+    {
+     "title": "Demon's World (World) - Horror Story (Japan) (Set 6)",
+     "output": "Assets/toaplan68k/common/demonwld5.rom",
+     "canonical_output": "Assets/toaplan68k/common/demonwld5.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "demonwld5.zip",
+      "demonwld.zip"
+     ],
+     "sha256": "6e2885b4311fea5f8e4008b85df51ff311a31d576b1dca401c688e04de59a8ec",
+     "size": 2621568
+    },
+    {
+     "title": "Final Tetris",
+     "output": "Assets/toaplan68k/common/finalttr.rom",
+     "canonical_output": "Assets/toaplan68k/common/finalttr.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "finalttr.zip"
+     ],
+     "sha256": "85a0f2c2ce22cb93fe9d460adee4dac9d64f7eff0c1e22341e418a8753a8ab80",
+     "size": 3145856
+    },
+    {
+     "title": "Fire Shark",
+     "output": "Assets/toaplan68k/common/fireshrk.rom",
+     "canonical_output": "Assets/toaplan68k/common/fireshrk.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "fireshrk.zip"
+     ],
+     "sha256": "c484210733c072176a558615fb170d8462c72a37a8bd15b6cbb8f9fb32628484",
+     "size": 2621568
+    },
+    {
+     "title": "Fire Shark (Earlier)",
+     "output": "Assets/toaplan68k/common/fireshrka.rom",
+     "canonical_output": "Assets/toaplan68k/common/fireshrka.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "fireshrka.zip",
+      "fireshrk.zip"
+     ],
+     "sha256": "d6b4515fd34e1815730a2fd542c6c1e80268c09a342daa13d5c92595ff6eada7",
+     "size": 2621568
+    },
+    {
+     "title": "Fire Shark (Korea, Set 1, Easier)",
+     "output": "Assets/toaplan68k/common/fireshrkd.rom",
+     "canonical_output": "Assets/toaplan68k/common/fireshrkd.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "fireshrkd.zip",
+      "fireshrk.zip"
+     ],
+     "sha256": "24b00b9c99684f114f442a8a7ae6d322911d67caec74eb33c779d9ff22a072bf",
+     "size": 2621568
+    },
+    {
+     "title": "Fire Shark (Korea, Set 2, Harder)",
+     "output": "Assets/toaplan68k/common/fireshrkdh.rom",
+     "canonical_output": "Assets/toaplan68k/common/fireshrkdh.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "fireshrkdh.zip",
+      "fireshrk.zip"
+     ],
+     "sha256": "b1742f28e3645c617c00d7ed0cb00e282a8aef62c493cb687fc6e62240e669ed",
+     "size": 2621568
+    },
+    {
+     "title": "Flyin' Shark (Bootleg Of Hishou Zame)",
+     "output": "Assets/toaplan68k/common/fnshark.rom",
+     "canonical_output": "Assets/toaplan68k/common/fnshark.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "fnshark.zip",
+      "fshark.zip"
+     ],
+     "sha256": "f945b4e09741303de36e96e6c661bf527d9e09880e00714c3f231d11a88d569a",
+     "size": 2359424
+    },
+    {
+     "title": "Flying Shark",
+     "output": "Assets/toaplan68k/common/fshark.rom",
+     "canonical_output": "Assets/toaplan68k/common/fshark.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "fshark.zip"
+     ],
+     "sha256": "7428abd4c2757ee0a175dca8ee4146f4cfa3047a722ded2e78452bb5a4c0caee",
+     "size": 2359424
+    },
+    {
+     "title": "Flying Shark (Bootleg With 8741)",
+     "output": "Assets/toaplan68k/common/fsharkbt.rom",
+     "canonical_output": "Assets/toaplan68k/common/fsharkbt.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "fsharkbt.zip",
+      "fshark.zip"
+     ],
+     "sha256": "48ff8eba7fd93cd39fa8e158b379d9bb765a9740a6577a716fa21a8b63c86dd0",
+     "size": 2359424
+    },
+    {
+     "title": "Flying Shark (World, Bootleg)",
+     "output": "Assets/toaplan68k/common/fsharkb.rom",
+     "canonical_output": "Assets/toaplan68k/common/fsharkb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "fsharkb.zip",
+      "fshark.zip"
+     ],
+     "sha256": "ecf57f15dee9ae8c4aa51079bf8f792595c85f605ebd625a44d8f8f26233d425",
+     "size": 2359424
+    },
+    {
+     "title": "Gulf War II",
+     "output": "Assets/toaplan68k/common/gulfwar2.rom",
+     "canonical_output": "Assets/toaplan68k/common/gulfwar2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gulfwar2.zip"
+     ],
+     "sha256": "d5f115517246539a4369da1406c407174e059697ba31bee7c9b7bf00a4ac3466",
+     "size": 2359424
+    },
+    {
+     "title": "Gulf War II (Set 2)",
+     "output": "Assets/toaplan68k/common/gulfwar2a.rom",
+     "canonical_output": "Assets/toaplan68k/common/gulfwar2a.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gulfwar2a.zip",
+      "gulfwar2.zip"
+     ],
+     "sha256": "28fdea9f77cc251e488cc542532840c4d62d1c536cfdc78cd4edf983b9d6033d",
+     "size": 2359424
+    },
+    {
+     "title": "Hellfire",
+     "output": "Assets/toaplan68k/common/hellfire.rom",
+     "canonical_output": "Assets/toaplan68k/common/hellfire.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "hellfire.zip"
+     ],
+     "sha256": "f0f37db9d101a9fb72b3ba66d1083bd5075a812872d0b0dbee9dd3f0c4563349",
+     "size": 2621568
+    },
+    {
+     "title": "Hellfire (1P Set)",
+     "output": "Assets/toaplan68k/common/hellfire1.rom",
+     "canonical_output": "Assets/toaplan68k/common/hellfire1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "hellfire1.zip",
+      "hellfire.zip"
+     ],
+     "sha256": "28579567f2290e70620dd40abbf65556d44e2dd0e8fa78f74493dd2e8121dda2",
+     "size": 2621568
+    },
+    {
+     "title": "Hellfire (1P Set, Older)",
+     "output": "Assets/toaplan68k/common/hellfire1a.rom",
+     "canonical_output": "Assets/toaplan68k/common/hellfire1a.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "hellfire1a.zip",
+      "hellfire.zip"
+     ],
+     "sha256": "02c3ff2292dd467e0e2621ca69ed12ea6811efd722e413db93766e90cf604e70",
+     "size": 2621568
+    },
+    {
+     "title": "Hellfire (2P Set, Older)",
+     "output": "Assets/toaplan68k/common/hellfire2a.rom",
+     "canonical_output": "Assets/toaplan68k/common/hellfire2a.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "hellfire2a.zip",
+      "hellfire.zip"
+     ],
+     "sha256": "2c01130ace5592fcde0015b28edee924402ca63052772aa65bbcea88e4a0bf4e",
+     "size": 2621568
+    },
+    {
+     "title": "Hishou Zame (Japan)",
+     "output": "Assets/toaplan68k/common/hishouza.rom",
+     "canonical_output": "Assets/toaplan68k/common/hishouza.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "hishouza.zip",
+      "fshark.zip"
+     ],
+     "sha256": "dafdac25a051e78bd1e81d316ebec21478e1e90078b6d3e3c110c8adee33cc49",
+     "size": 2359424
+    },
+    {
+     "title": "Hishou Zame (Japan, Bootleg)",
+     "output": "Assets/toaplan68k/common/hishouzab.rom",
+     "canonical_output": "Assets/toaplan68k/common/hishouzab.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "hishouzab.zip",
+      "fshark.zip"
+     ],
+     "sha256": "c4746b89e6b749a5b0b915541d94d0e599919d62fbcfb66f3e01801474bea493",
+     "size": 2359424
+    },
+    {
+     "title": "Hyper Pacman",
+     "output": "Assets/toaplan68k/common/hyperpac.rom",
+     "canonical_output": "Assets/toaplan68k/common/hyperpac.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "hyperpac.zip"
+     ],
+     "sha256": "54f7a204c5099f6d09e4838577f78c327d2c33df5eaa9befd48de6d8ca3efa4f",
+     "size": 2883712
+    },
+    {
+     "title": "Hyper Pacman (Bootleg)",
+     "output": "Assets/toaplan68k/common/hyperpacb.rom",
+     "canonical_output": "Assets/toaplan68k/common/hyperpacb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "hyperpacb.zip",
+      "hyperpac.zip"
+     ],
+     "sha256": "6857612865287c84719499af419c1973828af7264c5fb768549f1c84da8b2d08",
+     "size": 2883712
+    },
+    {
+     "title": "Jiao! Jiao! Jiao! (China)",
+     "output": "Assets/toaplan68k/common/samesamecn.rom",
+     "canonical_output": "Assets/toaplan68k/common/samesamecn.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "samesamecn.zip",
+      "fireshrk.zip"
+     ],
+     "sha256": "cee435d5abc264891f4bd3221597015cff6b5f2ecaa9f74f846139b1c6396132",
+     "size": 2621568
+    },
+    {
+     "title": "Kyukyoku Tiger (Japan, 2 Player Alternate)",
+     "output": "Assets/toaplan68k/common/ktigera.rom",
+     "canonical_output": "Assets/toaplan68k/common/ktigera.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ktigera.zip",
+      "twincobr.zip"
+     ],
+     "sha256": "00efa593d7b53164648068f9167befc71de64015de9d50e7e819ebda69d78c01",
+     "size": 2359424
+    },
+    {
+     "title": "Kyukyoku Tiger (Japan, 2 Player Cooperative)",
+     "output": "Assets/toaplan68k/common/ktiger.rom",
+     "canonical_output": "Assets/toaplan68k/common/ktiger.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ktiger.zip",
+      "twincobr.zip"
+     ],
+     "sha256": "94798747f8f8671bf8f4291d8624f610a1a272ae32d94447b6467ebf4c817eed",
+     "size": 2359424
+    },
+    {
+     "title": "Macheonlu",
+     "output": "Assets/toaplan68k/common/mcheonru.rom",
+     "canonical_output": "Assets/toaplan68k/common/mcheonru.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mcheonru.zip"
+     ],
+     "sha256": "b3093ce37ad5aba346d620bce647ea23330b6a3a7c272892dadfb6850a4e67fd",
+     "size": 4194432
+    },
+    {
+     "title": "New HyperMan",
+     "output": "Assets/toaplan68k/common/3in1semi.rom",
+     "canonical_output": "Assets/toaplan68k/common/3in1semi.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "3in1semi.zip"
+     ],
+     "sha256": "3e527f3cf045a173c6fecf5025be20a5130d024b20dc1bead1bf1228e86dd1cf",
+     "size": 4194432
+    },
+    {
+     "title": "New HyperMan (3-In-1 With Cookie & Bibi & HyperMan) (Set 2)",
+     "output": "Assets/toaplan68k/common/3in1semia.rom",
+     "canonical_output": "Assets/toaplan68k/common/3in1semia.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "3in1semia.zip",
+      "3in1semi.zip"
+     ],
+     "sha256": "bbfac2b1b32a739cdd7bf8b8574b8c0a2634269347c57bfed9cab07d3c785ba1",
+     "size": 3801216
+    },
+    {
+     "title": "Out Zone",
+     "output": "Assets/toaplan68k/common/outzone.rom",
+     "canonical_output": "Assets/toaplan68k/common/outzone.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "outzone.zip"
+     ],
+     "sha256": "45b996bf2ad9506dc03020605f38325978cacb3ae6ef086d03f807154e5b4d6c",
+     "size": 2621568
+    },
+    {
+     "title": "Out Zone (Harder)",
+     "output": "Assets/toaplan68k/common/outzoneh.rom",
+     "canonical_output": "Assets/toaplan68k/common/outzoneh.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "outzoneh.zip",
+      "outzone.zip"
+     ],
+     "sha256": "c8c062090b99fcaa7135cf953e1a696bbbf71b3eba1324503a93d983684e2ee3",
+     "size": 2621568
+    },
+    {
+     "title": "Out Zone (Old Set)",
+     "output": "Assets/toaplan68k/common/outzonea.rom",
+     "canonical_output": "Assets/toaplan68k/common/outzonea.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "outzonea.zip",
+      "outzone.zip"
+     ],
+     "sha256": "1b1bc584725cd0faae5977ffc953e093866ce1454976ce97147f507365a3f2e4",
+     "size": 2621568
+    },
+    {
+     "title": "Out Zone (Older Set)",
+     "output": "Assets/toaplan68k/common/outzoneb.rom",
+     "canonical_output": "Assets/toaplan68k/common/outzoneb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "outzoneb.zip",
+      "outzone.zip"
+     ],
+     "sha256": "641545e1478221d0b97b1f98f7a2c936147f712cdf94c634f50afb4de32ec4e0",
+     "size": 2621568
+    },
+    {
+     "title": "Out Zone (Oldest Set)",
+     "output": "Assets/toaplan68k/common/outzonec.rom",
+     "canonical_output": "Assets/toaplan68k/common/outzonec.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "outzonec.zip",
+      "outzone.zip"
+     ],
+     "sha256": "c44511e0b91168419644d8ba517526c38dca601ad270f162db3126100663e5f5",
+     "size": 2621568
+    },
+    {
+     "title": "Out Zone (Zero Wing TP-015 PCB Conversion)",
+     "output": "Assets/toaplan68k/common/outzonecv.rom",
+     "canonical_output": "Assets/toaplan68k/common/outzonecv.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "outzonecv.zip",
+      "outzone.zip"
+     ],
+     "sha256": "35893b47e31a15924afa6608c9bae196a66b591f0425a92469e556763f5ab692",
+     "size": 2621568
+    },
+    {
+     "title": "Puzzle Break",
+     "output": "Assets/toaplan68k/common/pzlbreak.rom",
+     "canonical_output": "Assets/toaplan68k/common/pzlbreak.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pzlbreak.zip"
+     ],
+     "sha256": "700035a632b7f23d70152c711dc6cb6ad7b56ab2c5ea808d78d9caf5a447eedd",
+     "size": 3145856
+    },
+    {
+     "title": "Puzzle Break (Set 2)",
+     "output": "Assets/toaplan68k/common/pzlbreaka.rom",
+     "canonical_output": "Assets/toaplan68k/common/pzlbreaka.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pzlbreaka.zip",
+      "pzlbreak.zip"
+     ],
+     "sha256": "27b5fec0c308fd8602dda3c0776da5b86cef2fa4c00517822bef1860114c56f0",
+     "size": 3145856
+    },
+    {
+     "title": "Puzzle Express More More",
+     "output": "Assets/toaplan68k/common/moremore.rom",
+     "canonical_output": "Assets/toaplan68k/common/moremore.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "moremore.zip"
+     ],
+     "sha256": "c809f3e0a218165dc40b3543e3b76eb6b8455974603faddae134e885f0ebaa0f",
+     "size": 4194432
+    },
+    {
+     "title": "Puzzle Express More More Plus",
+     "output": "Assets/toaplan68k/common/moremorp.rom",
+     "canonical_output": "Assets/toaplan68k/common/moremorp.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "moremorp.zip"
+     ],
+     "sha256": "dbc10d0f7ff13af8ba2ebc9670a2ba118cf5bb6d98bb70710b88cb97c8a0a2aa",
+     "size": 4194432
+    },
+    {
+     "title": "Puzzle King",
+     "output": "Assets/toaplan68k/common/4in1boot.rom",
+     "canonical_output": "Assets/toaplan68k/common/4in1boot.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "4in1boot.zip"
+     ],
+     "sha256": "14f9a4aa4273dd694835b0997eb6d30f76bf0dd7fe48936457805665c3c9de51",
+     "size": 4194432
+    },
+    {
+     "title": "Rally Bike",
+     "output": "Assets/toaplan68k/common/rallybik.rom",
+     "canonical_output": "Assets/toaplan68k/common/rallybik.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "rallybik.zip"
+     ],
+     "sha256": "950358df1923a67cd008c9a86b2a50993a22f585e0fe8438f0bcb40f4911d89a",
+     "size": 2359424
+    },
+    {
+     "title": "Same! Same! Same! (Japan, 1P Set)",
+     "output": "Assets/toaplan68k/common/samesame.rom",
+     "canonical_output": "Assets/toaplan68k/common/samesame.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "samesame.zip",
+      "fireshrk.zip"
+     ],
+     "sha256": "98bdd08e0b593a8031f4f09dc6298b3f53d531b02e1055ee4aab111874932e61",
+     "size": 2621568
+    },
+    {
+     "title": "Same! Same! Same! (Japan, 1P Set, NEW VER! Hack)",
+     "output": "Assets/toaplan68k/common/samesamenh.rom",
+     "canonical_output": "Assets/toaplan68k/common/samesamenh.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "samesamenh.zip",
+      "fireshrk.zip"
+     ],
+     "sha256": "9f635b48821f051388fa36db1642bd976faa6ec5f3dc8cc3920bb76736f39565",
+     "size": 2621568
+    },
+    {
+     "title": "Same! Same! Same! (Japan, 2P Set)",
+     "output": "Assets/toaplan68k/common/samesame2.rom",
+     "canonical_output": "Assets/toaplan68k/common/samesame2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "samesame2.zip",
+      "fireshrk.zip"
+     ],
+     "sha256": "ac0acb0d65e7967da31be15b04eb073dffbd4d9d3285a971d738bb75574548d9",
+     "size": 2621568
+    },
+    {
+     "title": "Sky Shark (Bootleg)",
+     "output": "Assets/toaplan68k/common/skysharkb.rom",
+     "canonical_output": "Assets/toaplan68k/common/skysharkb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "skysharkb.zip",
+      "fshark.zip"
+     ],
+     "sha256": "e6253ce9b50691ed17bfc3f4ecfb8fad2a3a5d318b3534790d2e5a5298597990",
+     "size": 2359424
+    },
+    {
+     "title": "Sky Shark (US, Set 1)",
+     "output": "Assets/toaplan68k/common/skyshark.rom",
+     "canonical_output": "Assets/toaplan68k/common/skyshark.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "skyshark.zip",
+      "fshark.zip"
+     ],
+     "sha256": "983aedc7fedcaa46f184da3f099736cceb767b8ec121708ebfd5e1ba0bcbd194",
+     "size": 2359424
+    },
+    {
+     "title": "Sky Shark (US, Set 2)",
+     "output": "Assets/toaplan68k/common/skysharka.rom",
+     "canonical_output": "Assets/toaplan68k/common/skysharka.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "skysharka.zip",
+      "fshark.zip"
+     ],
+     "sha256": "85e2e9b8462dc38a5145e64fed4d22f8e35df9504a7050484aa7931a4a19bed6",
+     "size": 2359424
+    },
+    {
+     "title": "Snow Bros. - Nick & Tom",
+     "output": "Assets/toaplan68k/common/snowbros.rom",
+     "canonical_output": "Assets/toaplan68k/common/snowbros.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "snowbros.zip"
+     ],
+     "sha256": "781af7d91e1b83d9094c05a8a312de52ee0c93df68d219b3791272d4964d43bb",
+     "size": 2621568
+    },
+    {
+     "title": "Snow Bros. - Nick & Tom (Dooyong License)",
+     "output": "Assets/toaplan68k/common/snowbrosd.rom",
+     "canonical_output": "Assets/toaplan68k/common/snowbrosd.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "snowbrosd.zip",
+      "snowbros.zip"
+     ],
+     "sha256": "65a6ea41bf083849b1dd92199b6771bba75ff0820bced28552205e6a52f97ba2",
+     "size": 2621568
+    },
+    {
+     "title": "Snow Bros. - Nick & Tom (Japan)",
+     "output": "Assets/toaplan68k/common/snowbrosj.rom",
+     "canonical_output": "Assets/toaplan68k/common/snowbrosj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "snowbrosj.zip",
+      "snowbros.zip"
+     ],
+     "sha256": "20ccf8214ecba213ae54c35bef067e4ed46d57fe42d80aaccce42ee12e60b3f5",
+     "size": 2621568
+    },
+    {
+     "title": "Snow Bros. - Nick & Tom (Set 2)",
+     "output": "Assets/toaplan68k/common/snowbrosa.rom",
+     "canonical_output": "Assets/toaplan68k/common/snowbrosa.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "snowbrosa.zip",
+      "snowbros.zip"
+     ],
+     "sha256": "c3c920744246b16d60c7788bd12187c9cf0978f0c600a68553597b739dc1d307",
+     "size": 2621568
+    },
+    {
+     "title": "Snow Bros. - Nick & Tom (Set 3)",
+     "output": "Assets/toaplan68k/common/snowbrosb.rom",
+     "canonical_output": "Assets/toaplan68k/common/snowbrosb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "snowbrosb.zip",
+      "snowbros.zip"
+     ],
+     "sha256": "e9867b999cace36ca8e65ba1f8c48f0a92150c50bf2fe9b521acb9cb4043fcf4",
+     "size": 2621568
+    },
+    {
+     "title": "Snow Bros. - Nick & Tom (Set 4)",
+     "output": "Assets/toaplan68k/common/snowbrosc.rom",
+     "canonical_output": "Assets/toaplan68k/common/snowbrosc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "snowbrosc.zip",
+      "snowbros.zip"
+     ],
+     "sha256": "3a2676305e18e9edaecfd27370030667e03c1085d3febe9cf0a5bf1e9faa97fe",
+     "size": 2621568
+    },
+    {
+     "title": "Suhoseong",
+     "output": "Assets/toaplan68k/common/suhosong.rom",
+     "canonical_output": "Assets/toaplan68k/common/suhosong.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "suhosong.zip"
+     ],
+     "sha256": "b72542c29c4020267b617600653824f1385dffd750f561a6c204e3051051d5cf",
+     "size": 3670144
+    },
+    {
+     "title": "Toppy & Rappy",
+     "output": "Assets/toaplan68k/common/toppyrap.rom",
+     "canonical_output": "Assets/toaplan68k/common/toppyrap.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "toppyrap.zip"
+     ],
+     "sha256": "04df342fb53c715dc3e50e1be3ee6dbec62b4f581ce67b047bbe08b760ff2845",
+     "size": 4194432
+    },
+    {
+     "title": "Twin Cobra",
+     "output": "Assets/toaplan68k/common/twincobr.rom",
+     "canonical_output": "Assets/toaplan68k/common/twincobr.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "twincobr.zip"
+     ],
+     "sha256": "68b2f54727104e50484147a22e1361974043e2c30dd6ca5f55e308b1dafdc1f8",
+     "size": 2359424
+    },
+    {
+     "title": "Twin Cobra (US)",
+     "output": "Assets/toaplan68k/common/twincobru.rom",
+     "canonical_output": "Assets/toaplan68k/common/twincobru.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "twincobru.zip",
+      "twincobr.zip"
+     ],
+     "sha256": "34b8b6f0375f5aa1d8ea964489edd91caff061e84bb7e99713d0c8d94489fc5a",
+     "size": 2359424
+    },
+    {
+     "title": "Twinkle",
+     "output": "Assets/toaplan68k/common/twinkle.rom",
+     "canonical_output": "Assets/toaplan68k/common/twinkle.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "twinkle.zip"
+     ],
+     "sha256": "2ffc155628b15a5f8ea9f1351477161f7ff2dd0cecad839f97797f2904b1e73f",
+     "size": 2621568
+    },
+    {
+     "title": "Twinkle (Set 2)",
+     "output": "Assets/toaplan68k/common/twinklea.rom",
+     "canonical_output": "Assets/toaplan68k/common/twinklea.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "twinklea.zip",
+      "twinkle.zip"
+     ],
+     "sha256": "dc7eef074f2def9ac4b65879c7ed4aca65b28c9f5436a4dfe85309560d09553f",
+     "size": 2621568
+    },
+    {
+     "title": "Vimana",
+     "output": "Assets/toaplan68k/common/vimana.rom",
+     "canonical_output": "Assets/toaplan68k/common/vimana.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vimana.zip"
+     ],
+     "sha256": "dacd55a60024d1d027f17a337c8bc5208525fbbcd201342a0ab294967c9efdef",
+     "size": 3145856
+    },
+    {
+     "title": "Vimana (Japan)",
+     "output": "Assets/toaplan68k/common/vimanaj.rom",
+     "canonical_output": "Assets/toaplan68k/common/vimanaj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vimanaj.zip",
+      "vimana.zip"
+     ],
+     "sha256": "3f408640fe5a3587cb0eee6cfa10ebf38441f88ac277abb1be265d21e40bebb1",
+     "size": 3145856
+    },
+    {
+     "title": "Vimana (World)",
+     "output": "Assets/toaplan68k/common/vimanan.rom",
+     "canonical_output": "Assets/toaplan68k/common/vimanan.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vimanan.zip",
+      "vimana.zip"
+     ],
+     "sha256": "fe9c36054facf25193e9baab8e756c664b894fd04f560e9391fec7577671edc8",
+     "size": 3145856
+    },
+    {
+     "title": "Zero Wing",
+     "output": "Assets/toaplan68k/common/zerowing.rom",
+     "canonical_output": "Assets/toaplan68k/common/zerowing.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "zerowing.zip"
+     ],
+     "sha256": "9e1ad7d7fcaf0d43dac92dc0600ad476222930bdbc60e8359e20854ddd673b4a",
+     "size": 2621568
+    },
+    {
+     "title": "Zero Wing (1P Set)",
+     "output": "Assets/toaplan68k/common/zerowing1.rom",
+     "canonical_output": "Assets/toaplan68k/common/zerowing1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "zerowing1.zip",
+      "zerowing.zip"
+     ],
+     "sha256": "b466d68e1f3df3a1968b351eebab42f7b1971bc227267cd04e14e2f79adc73ad",
+     "size": 2621568
+    },
+    {
+     "title": "Zero Wing (2P Set, Williams License)",
+     "output": "Assets/toaplan68k/common/zerowingw.rom",
+     "canonical_output": "Assets/toaplan68k/common/zerowingw.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "zerowingw.zip",
+      "zerowing.zip"
+     ],
+     "sha256": "4fdde7c4d62278a67e4540400ad5ad7ad92ec43959b532de95c629c33176201b",
+     "size": 2621568
+    }
+   ],
+   "release_date": "2026-12-25",
+   "studio": "Toaplan",
+   "description": "Truxton, Zero Wing, Out Zone, Fire Shark, Twin Cobra, Snow Bros. and more. 74 sets. Owner-tested on Analogue Pocket.",
+   "artwork_sha256": "f3cac9ef8ef38b22697cba8b6b035df4a8153cbafb64a392aee16aa1d029d056",
+   "artwork_size": 221298,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/toaplan68k-f3cac9ef8ef38b22.jpg"
+  },
+  {
    "id": "toki",
    "title": "Toki / JuJu Densetsu",
    "version": "0.24.4",
@@ -18444,7 +20149,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-25T15:52:34.054949+00:00",
+ "generated_at": "2026-12-25T16:04:14.989914+00:00",
  "previews": [
   {
    "id": "gals_panic_ii",
