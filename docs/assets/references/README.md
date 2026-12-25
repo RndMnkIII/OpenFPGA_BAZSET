@@ -131,3 +131,4 @@ Archival arcade artwork, MAME/reference screenshots and explicitly labeled upstr
 - The Outfoxies: screenshots and title logo captured from this core's video output in simulation; not Pocket photographs.
 - Mach Breakers: screenshots and title logo captured from this core's video output in simulation; not Pocket photographs.
 - Diver Boy: screenshots and title logo captured from this core's video output in simulation; not Pocket photographs.
+- Technos 6809: platform artwork supplied by the BAZSET owner.

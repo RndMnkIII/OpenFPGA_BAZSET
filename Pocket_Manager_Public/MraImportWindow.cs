@@ -15,6 +15,7 @@ internal sealed class MraImportWindow:Form {
  readonly ProgressBar progress=new ProgressBar{Dock=DockStyle.Fill};
  readonly Button sourceBrowse=ArcadeTheme.Button("Browse"),outputBrowse=ArcadeTheme.Button("Browse");
  CancellationTokenSource active;
+ List<string> runLog;
  static string Preferences{get{return Path.Combine(Manager.Data,"mra-import-list.txt");}}
  public MraImportWindow(Catalog c,string localMame){
   catalog=c;Text="BAZSET Pocket Manager | MRA Import";StartPosition=FormStartPosition.CenterParent;MinimumSize=new Size(720,530);ClientSize=new Size(900,620);BackColor=ArcadeTheme.Bg;ForeColor=ArcadeTheme.Ink;Font=ArcadeTheme.Body(10);AllowDrop=true;
@@ -45,7 +46,14 @@ internal sealed class MraImportWindow:Form {
   try{if(File.Exists(Preferences))foreach(string p in File.ReadAllLines(Preferences).Take(2000))if(File.Exists(p)&&String.Equals(Path.GetExtension(p),".mra",StringComparison.OrdinalIgnoreCase))files.Items.Add(p);}catch{}
   Log("Drop MRA files or folders here, choose an export folder, then Build ROMs.");
  }
- void Log(string s){report.AppendText(s+Environment.NewLine);}
+ void Log(string s){report.AppendText(s+Environment.NewLine);if(runLog!=null)runLog.Add(DateTime.Now.ToString("HH:mm:ss")+" "+s);}
+ void SaveRunLog(){
+  if(runLog==null)return;var lines=runLog;runLog=null;
+  try{string folder=Path.Combine(Manager.Data,"logs");Directory.CreateDirectory(folder);
+   string path=Path.Combine(folder,"mra-"+DateTime.Now.ToString("yyyyMMdd-HHmmss")+"-"+Guid.NewGuid().ToString("N").Substring(0,6)+".txt");
+   File.WriteAllLines(path,lines);Log("Activity log saved: "+path);
+  }catch(Exception e){Log("Could not save activity log: "+e.Message);}
+ }
  void Browse(TextBox box,string hint){using(var d=new FolderBrowserDialog{Description=hint,SelectedPath=box.Text})if(d.ShowDialog(this)==DialogResult.OK)box.Text=d.SelectedPath;}
  void Remember(){try{Directory.CreateDirectory(Manager.Data);File.WriteAllLines(Preferences,files.Items.Cast<string>().ToArray());}catch(Exception e){Log("Could not remember imports: "+e.Message);}}
  void AddPaths(IEnumerable<string> paths){try{var pending=new Stack<string>(paths.Reverse());int visited=0;while(pending.Count>0&&files.Items.Count<2000&&visited++<10000){string p=pending.Pop();if(Directory.Exists(p)){if((File.GetAttributes(p)&FileAttributes.ReparsePoint)!=0)continue;foreach(var f in Directory.EnumerateFiles(p,"*.mra"))pending.Push(f);foreach(var sub in Directory.EnumerateDirectories(p))pending.Push(sub);}else if(File.Exists(p)&&String.Equals(Path.GetExtension(p),".mra",StringComparison.OrdinalIgnoreCase)){p=Path.GetFullPath(p);if(!files.Items.Cast<string>().Contains(p,StringComparer.OrdinalIgnoreCase))files.Items.Add(p);}}if(pending.Count>0)Log("Import list limit reached; add remaining folders separately.");Remember();Log(files.Items.Count+" MRA file(s) in list.");}catch(Exception e){Log("Import: "+e.Message);}}
@@ -54,8 +62,8 @@ internal sealed class MraImportWindow:Form {
   if(active!=null)return;string root=source.Text.Trim(),dest=output.Text.Trim();string[] selected=files.Items.Cast<string>().ToArray();
   if(selected.Length==0||!Directory.Exists(root)||!Directory.Exists(dest)){Log("Select MRA file(s), a MAME ZIP folder and an existing export folder.");return;}
   if(!LocalAgreement.Show(this))return;
-  active=new CancellationTokenSource();var token=active.Token;Lock(true);progress.Maximum=selected.Length;progress.Value=0;int ok=0,failed=0;
+  active=new CancellationTokenSource();var token=active.Token;Lock(true);progress.Maximum=selected.Length;progress.Value=0;int ok=0,failed=0;runLog=new List<string>();Log("MRA Import | Public v"+System.Reflection.Assembly.GetExecutingAssembly().GetName().Version+" | "+selected.Length+" recipe(s)");
   try{foreach(string p in selected){token.ThrowIfCancellationRequested();Log("BUILD "+Path.GetFileName(p));try{string summary=await Task.Run(()=>ImportedMra.Build(p,root,dest,catalog,token));Log(summary);ok++;}catch(OperationCanceledException){throw;}catch(Exception e){failed++;Log("FAILED: "+e.Message);}progress.Value=ok+failed;}Log("Finished: "+ok+" exported, "+failed+" failed.");}
-  catch(OperationCanceledException){Log("Stopped. Completed exports were kept.");}finally{active.Dispose();active=null;Lock(false);}
+  catch(OperationCanceledException){Log("Stopped. Completed exports were kept.");}finally{SaveRunLog();active.Dispose();active=null;Lock(false);}
  }
 }

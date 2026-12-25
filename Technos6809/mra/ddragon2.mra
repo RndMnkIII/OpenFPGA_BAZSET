@@ -1,0 +1,34 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Technos6809 1.0.0 -->
+  <name>Double Dragon II- The Revenge</name>
+  <setname>ddragon2</setname>
+  <rom index="0" zip="ddragon2.zip"><part>02 00 00 00 ff ff 17 ff 96 ff 80 80 80 00 01 80 04 03 01 02 05 06 13 14 0c 0b 09 0a 0d 0e 11 12 16 07 0f 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 96 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="f2cfc649" name="26a9-04.bin" />
+        <part crc="44dd5d4b" name="26aa-03.bin" />
+        <part crc="49ddddcd" name="26ab-0.bin" />
+        <part crc="57acad2c" name="26ac-0e.63" />
+        <part crc="75e36cd6" name="26ad-0.bin" />
+        <part repeat="0x18000">00</part>
+        <part crc="ea437867" name="26ae-0.bin" offset="0x0" length="0xC000" />
+        <part repeat="0x14000">00</part>
+        <part crc="4e80cd36" name="26a8-0e.19" />
+        <part repeat="0x10000">00</part>
+        <interleave input="8" output="16">
+            <part crc="a8c93e76" name="26j4-0.bin" offset="0x0" length="0x20000" map="01" />
+            <part crc="ee555237" name="26j5-0.bin" offset="0x0" length="0x20000" map="10" />
+        </interleave>
+        <part crc="a84b2a29" name="26j6-0.bin" />
+        <part crc="bc6a48d5" name="26j7-0.bin" />
+        <interleave input="8" output="16">
+      <part crc="db309c84" name="26j0-0.bin" offset="0x0" length="0x20000" map="01" />
+      <part crc="589564ae" name="26j2-0.bin" offset="0x0" length="0x20000" map="10" />
+      </interleave>
+    <interleave input="8" output="16">
+      <part crc="c3081e0c" name="26j1-0.bin" offset="0x0" length="0x20000" map="01" />
+      <part crc="daf040d6" name="26j3-0.bin" offset="0x0" length="0x20000" map="10" />
+      </interleave>
+    <interleave input="8" output="16">
+      <part crc="3a615aad" name="26af-0.bin" offset="0x0" length="0x20000" map="01" />
+      <part crc="6d16d889" name="26a10-0.bin" offset="0x0" length="0x20000" map="10" />
+      </interleave>
+    </rom>
+</misterromdescription>

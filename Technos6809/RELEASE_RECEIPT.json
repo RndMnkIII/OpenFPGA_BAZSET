@@ -1,0 +1,44 @@
+{
+  "version": "1.0.0",
+  "build": "T02 bitstreams",
+  "owner_hardware_result": "Owner: T03 test pack (release bitstreams and metadata, plus local ROMs) works perfect on Analogue Pocket (2026-12-24); T02 also passed",
+  "tested_bitstream_sha256": {
+    "Cores/bazset.Technos6809/dragon.rbf_r": "bb596be6088c5969e763dda459593de49fba9cb02479aeeea8e9c635fabccd30",
+    "Cores/bazset.Technos6809/sleena.rbf_r": "bc586036b4ef65c3a1f5571130f0bf581d29b5d67220cf7bc064f99b8c8f2c72",
+    "Cores/bazset.Technos6809/revenge.rbf_r": "fee014da43e9cd5207d8cc69db0671424ae7db838f01df7ced5357e135df2021"
+  },
+  "bitstream_unchanged": true,
+  "metadata_changes_from_tested_pack": "version, date, link, Arcade Multi category, menu art, icon, About text, MRA recipes; ROMs removed",
+  "zip_sha256": "8b4d30b7eb0117d780d5ac42b88e5c06264bcd49ededfde5adefe4d6e228467d",
+  "zip_bytes": 2369046,
+  "builder_sha256": "b90a86335bbda6c0b5af5c5afc618895dce45c0e373dd65877162badd8b038e9",
+  "rom_outputs_verified": 36,
+  "mra_sets": 36,
+  "mra_parity": "byte-identical to builder output (mra-tools-c cbd01ba)",
+  "roms_in_zip": false,
+  "worst_setup_slack_ns": 0.319,
+  "permissions": "Core by Rodimus; permission to release on Pocket confirmed by BAZSET in chat on 2026-12-24. Component notices in NOTICE.txt.",
+  "not_done": [
+    "Golden Rule 63 evidence gate",
+    "mappable Pause (owner chose to release without it)"
+  ],
+  "public_core_commit": "e9f202ab682642d79b97ad7107ea731b068676eb",
+  "manager_adapter_sha256": "daffce25d03b9efc825aad984d588d6c59c44e338d1136262f4bc13bb0445e6a",
+  "manager_install_test": "36 of 36 sets, isolated card folder, real local ROMs",
+  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)",
+  "verified_public_zip": true,
+  "verified_public_builder": true,
+  "site_url": "https://bazset.github.io/OpenFPGA_BAZSET/#technos6809",
+  "site_deployed": true,
+  "library_issue": "https://github.com/openfpga-library/analogue-pocket/issues/2509",
+  "library_registration_pr": "https://github.com/openfpga-library/analogue-pocket/pull/2510",
+  "golden_rule_63": {
+    "result": "BLOCKED, not qualified (package-only check)",
+    "reported": [
+      "core_select object in instance JSON rejected",
+      "empty address on the Arcade Game JSON picker slot rejected",
+      "--raw-rbf accepts one image; this core has three"
+    ],
+    "assessment": "appears to be gate limitations for multi-core layouts (inference); no behavioral simulation evidence produced"
+  }
+}

@@ -1,0 +1,61 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Technos6809 1.0.0 -->
+  <name>Xain'd Sleena (Bootleg, Set 2)</name>
+  <setname>xsleenabb</setname>
+  <rom index="0" zip="xsleenabb.zip|xsleena.zip"><part>04 00 00 01 ff ff 3f ff c7 ff 80 80 00 01 80 80 04 03 01 02 05 06 13 14 0c 0b 09 0a 0d 0e 11 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 17 00 00 00 00 00 00 00 00 00 00 00 00 00 3f ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="f91cae92" name="ic66" />
+        <part crc="d22bf859" name="ic65" offset="0x0" length="0x4000" />
+        <part crc="d22bf859" name="ic65" offset="0x4000" length="0x4000" />
+        <part crc="a1a860e2" name="ic29" />
+        <part crc="948b9757" name="ic15" offset="0x0" length="0x4000" />
+        <part crc="948b9757" name="ic15" offset="0x4000" length="0x4000" />
+        <part crc="a5318cb8" name="ic49" />
+        <part repeat="0x38000">00</part>
+        <part crc="83c00dd8" name="ic24" />
+        <part repeat="0x18000">00</part>
+        <interleave input="8" output="16">
+      <part crc="11eb4247" name="ic136" offset="0x0" length="0x8000" map="01" />
+      <part crc="8f0aa1a7" name="ic114" offset="0x0" length="0x8000" map="10" />
+      </interleave>
+    <interleave input="8" output="16">
+      <part crc="422b536e" name="ic135" offset="0x0" length="0x8000" map="01" />
+      <part crc="45681910" name="ic113" offset="0x0" length="0x8000" map="10" />
+      </interleave>
+    <interleave input="8" output="16">
+      <part crc="828c1b0c" name="ic134" offset="0x0" length="0x8000" map="01" />
+      <part crc="a8eeabc8" name="ic112" offset="0x0" length="0x8000" map="10" />
+      </interleave>
+    <interleave input="8" output="16">
+      <part crc="d37939e0" name="ic133" offset="0x0" length="0x8000" map="01" />
+      <part crc="e59a2f27" name="ic111" offset="0x0" length="0x8000" map="10" />
+      </interleave>
+    <interleave input="8" output="16">
+      <part crc="5c6c453c" name="ic44" offset="0x0" length="0x8000" map="01" />
+      <part crc="8d637639" name="ic43" offset="0x0" length="0x8000" map="10" />
+      </interleave>
+    <interleave input="8" output="16">
+      <part crc="59d87a9a" name="ic45" offset="0x0" length="0x8000" map="01" />
+      <part crc="71eec4e6" name="ic42" offset="0x0" length="0x8000" map="10" />
+      </interleave>
+    <interleave input="8" output="16">
+      <part crc="84884a2e" name="ic46" offset="0x0" length="0x8000" map="01" />
+      <part crc="7fc9704f" name="ic41" offset="0x0" length="0x8000" map="10" />
+      </interleave>
+    <part repeat="0x10000">00</part>
+        <interleave input="8" output="16">
+      <part crc="252976ae" name="ic131" offset="0x0" length="0x8000" map="01" />
+      <part crc="4d977f33" name="ic109" offset="0x0" length="0x8000" map="10" />
+      </interleave>
+    <interleave input="8" output="16">
+      <part crc="e6f1e8d5" name="ic130" offset="0x0" length="0x8000" map="01" />
+      <part crc="3f3b62a0" name="ic108" offset="0x0" length="0x8000" map="10" />
+      </interleave>
+    <interleave input="8" output="16">
+      <part crc="785381ed" name="ic129" offset="0x0" length="0x8000" map="01" />
+      <part crc="76641ee3" name="ic107" offset="0x0" length="0x8000" map="10" />
+      </interleave>
+    <interleave input="8" output="16">
+      <part crc="59754e3d" name="ic128" offset="0x0" length="0x8000" map="01" />
+      <part crc="37671f36" name="ic106" offset="0x0" length="0x8000" map="10" />
+      </interleave>
+    </rom>
+</misterromdescription>

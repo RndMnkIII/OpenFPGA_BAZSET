@@ -1,3 +1,15 @@
+## December 24, 2026 - Pocket Manager v0.1.5.4
+
+- The manager no longer launches PowerShell, to reduce antivirus triggers. It is still unsigned, so some warnings may remain.
+- Built on v0.1.5.3; catalogue and converters unchanged.
+- [Release and downloads](https://github.com/bazset/OpenFPGA_BAZSET/releases/tag/pocket-manager-public-v0.1.5.4).
+
+## December 24, 2026 - Technos 6809 1.0.0
+
+- Released Technos 6809 1.0.0 (Arcade Multi), 36 sets, owner-tested on Analogue Pocket.
+- Includes a Windows ROM Builder and 36 MRA recipes. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Technos6809/Technos6809_Pocket.zip) · [Game guide](../Technos6809/README.md)
+
 ## December 17, 2026 - Pocket Manager v0.1.5.2
 
 ## December 23, 2026 - Diver Boy 1.0.0

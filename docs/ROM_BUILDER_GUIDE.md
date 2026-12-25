@@ -50,6 +50,7 @@ A fresh install includes the menu picture when you copy the full `Platforms` fol
 | [Mach Breakers](../Mach_Breakers/) | `Platforms/_images/machbreakers.bin` | [View](assets/marquees/machbreakers.png) |
 | [Diver Boy](../Diver_Boy/) | `Platforms/_images/diverboy.bin` | [View](assets/marquees/diverboy.png) |
 | [Qix](../Qix/) | `Platforms/_images/qix.bin` | [View](assets/marquees/qix.png) |
+| [Technos 6809](../Technos6809/) | `Platforms/_images/technos6809.bin` | [View](assets/marquees/technos6809.png) |
 | [Kyugo Arcade Collection](../Kyugo_Arcade_Collection/) | `Platforms/_images/kyugo.bin` | [View](assets/marquees/kyugo.png) |
 | [UPL Arcade Collection](../UPL_Arcade_Collection/) | `Platforms/_images/uplarcade.bin` | [View](assets/marquees/uplarcade.png) |
 | [Diamond Run](../Diamond_Run/) | `Platforms/_images/diamrun.bin` | [View](assets/marquees/diamrun.png) |
@@ -161,6 +162,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 | [Mach Breakers](../Mach_Breakers/) — 1.0.0 | `machbrkr.zip` + `namcoc75.zip` | `Assets/machbreakers/common/machbreakers.rom` |
 | [Diver Boy](../Diver_Boy/) — 1.0.0 | `diverboy.zip` | `Assets/diverboy/common/diverboy.rom` |
 | [Pack 'n Bang Bang](../Pack_n_Bang_Bang/) — 1.0.1 | `packbang.zip` | `Assets/packbang/common/packbang.rom` |
+| [Technos 6809](../Technos6809/) — 1.0.0 | Your game's MAME ZIP (plus parent for split sets) | `Assets/technos6809/common/<set>.rom` |
 | [Sega System 1 / System 2](../Sega_System_1_2/) — 1.0.1 | [59 selectable sets — matching archives](../Sega_System_1_2/README.md) | `Assets/segasys12/common/` — use the builder’s exact generated filenames |
 | [Sega System E Arcade Multi](../Sega_System_E/) — 1.0.1 | [9 selectable sets — matching archives](../Sega_System_E/README.md) | `Assets/segasysteme/bazset.SegaSystemE/roms/` — use the builder’s exact generated filenames |
 | [Seicross Arcade Multi](../Seicross/) — 1.0.2 | `seicross.zip`<br>`friskyt.zip`<br>`radrad.zip`<br>`sectrzon.zip` + `seicross.zip`<br>`radradj.zip` + `radrad.zip` | `Assets/seicross/bazset.Seicross/roms/seicross.rom`<br>`Assets/seicross/bazset.Seicross/roms/friskyt.rom`<br>`Assets/seicross/bazset.Seicross/roms/radrad.rom`<br>`Assets/seicross/bazset.Seicross/roms/sectrzon.rom`<br>`Assets/seicross/bazset.Seicross/roms/Radical Radial (Japan).rom` |
