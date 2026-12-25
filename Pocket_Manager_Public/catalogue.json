@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "dc64b039083e23e2f539dbde8bc64a5591f1a13c",
+ "revision": "eee104cbaf174b1aa172243d85e0ababe87fce97",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -12372,6 +12372,3898 @@
    "first_release_at": "2026-12-11T21:02:14+00:00"
   },
   {
+   "id": "sega_system_16",
+   "title": "Sega System 16",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/eee104cbaf174b1aa172243d85e0ababe87fce97/Sega_System_16/SegaSystem16_Pocket.zip",
+   "package_sha256": "1ea1e75424a003388dc6c6772a0c4672669b981ea3e6c4fcd5fa634ae053555c",
+   "package_size": 2116014,
+   "core_ids": [
+    "bazset.SegaSystem16"
+   ],
+   "platform_ids": [
+    "segas16"
+   ],
+   "files": [
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Action Fighter.json",
+     "sha256": "11d1b818cfe91f48e8d8aafd695230c3e286062c0e0041a536d3f4971ece9bd8",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Action Fighter.mra",
+     "sha256": "54740c4b5f3d6ced433fcd512b33a18a44546d02d1bf5af8009025a854879cad",
+     "size": 1806
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alex Kidd- The Lost Stars.json",
+     "sha256": "4a1d7d03e572795898745c6d0a453a34a2e8f749a3d501b5fb4ae96428028c88",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alex Kidd- The Lost Stars.mra",
+     "sha256": "d13a3dcaa4062999c752db6c70c5137e5d119d60b019430b707c1ba21ee4e2a3",
+     "size": 1854
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alien Syndrome.json",
+     "sha256": "208c1065f5a6201afaddbf28906054a1e2b781aca19bee416527801369da776c",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alien Syndrome.mra",
+     "sha256": "17cda37ec36375a12d422988bc33c80eda460e9ee2c0ba84eaf01acd1ed6f217",
+     "size": 2120
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Altered Beast.json",
+     "sha256": "6164a48268f072e4d8333742c53e2c4c77428b3426013581c1a50c7f0cfde4c5",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Altered Beast.mra",
+     "sha256": "796fed919bc3406bb79c64d979d980608c250c6d668c5c034fefeefb6a9bed93",
+     "size": 1873
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Action Fighter (FD1089B 317-Unknown).json",
+     "sha256": "65fbc547ea0c5f9e46dda04dbc7a100ed94bbd0ed3006a930f6aedd77fc061ff",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Action Fighter (FD1089B 317-Unknown).mra",
+     "sha256": "829da4f2c31dcc2c164d7a464efbf4ac24a315141274eda298478ec12a913c81",
+     "size": 1861
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Action Fighter (FD1089B 317-Unknown, Analog Controls).json",
+     "sha256": "d9b287e9e5b2b0de42a8601f0d67d126085df83dc45c4267c1473f1263f72109",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Action Fighter (FD1089B 317-Unknown, Analog Controls).mra",
+     "sha256": "11f3f88d5b8e8c3f945b89861877e4de5c6aff41dff2587d8f4798424b12fe2f",
+     "size": 1878
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Action Fighter (System 16B, FD1089A 317-0018).json",
+     "sha256": "4d7dd2d155915d3b7033517778bc1ee3dd24825653959958f07ba2195279c7f1",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Action Fighter (System 16B, FD1089A 317-0018).mra",
+     "sha256": "798a3c6a3a76e0ad70c9cfbef5fe9f644823566a76f65effe3a1c133fe308c04",
+     "size": 2218
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Action Fighter (System 16B, FD1089B 317-Unknown).json",
+     "sha256": "692d2d2c5e6c493a87a8b07b8feedf3b863fabf58372b387eeec9b28cbb9f787",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Action Fighter (System 16B, FD1089B 317-Unknown).mra",
+     "sha256": "41f8d29091a5f5fc198127c78364adc7da73b46703a751873e7f9fc2acc6eeb3",
+     "size": 2221
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Action Fighter (System 16B, FD1089B 317-Unknown, Analog Controls).json",
+     "sha256": "a9d132e526f00dc8cbbcaf76b31913ad44d729ef321fab7d1276d316aae0eefa",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Action Fighter (System 16B, FD1089B 317-Unknown, Analog Controls).mra",
+     "sha256": "77fc07caa6cac581abbecf522ecf8c8b68d2ed7b0a806788dd476147d311b007",
+     "size": 2238
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Action Fighter (System 16B, Unprotected, Analog Controls).json",
+     "sha256": "4b053e96f361457da14f432446291c67c14d8a84bec67f48d84fe5ebc927ef9b",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Action Fighter (System 16B, Unprotected, Analog Controls).mra",
+     "sha256": "fdba8eec39941ea7102be82b7b99d770ea62ac14404369859f11e3cd4c1c8c1b",
+     "size": 2138
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Action Fighter (Unprotected).json",
+     "sha256": "31712ca1ee907f629cf8dfdc537d26a8bdf83d82fb6981ff24ccacad657e97e0",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Action Fighter (Unprotected).mra",
+     "sha256": "4f64eb5021669b1e13ec34ede686537c7b9b496c308960d264e17058055fe98b",
+     "size": 1761
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Action Fighter (Unprotected, Analog Controls).json",
+     "sha256": "1442f7d9e8df47eb2182b161ccdac9aca4843ff8825d5c87a68c60e6a93bafce",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Action Fighter (Unprotected, Analog Controls).mra",
+     "sha256": "1da69a2d7e96ea8978eff5cd9e8cb25dfb34ac86d381f11dc4eb3eedb98d3681",
+     "size": 1778
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Alex Kidd- The Lost Stars (Set 1, FD1089A 317-0021).json",
+     "sha256": "ae878f2de45009e709fb0689577b90b47870fb8bbed51e713ea5d1fae67f48e0",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Alex Kidd- The Lost Stars (Set 1, FD1089A 317-0021).mra",
+     "sha256": "8521e3edc75835454f67583d7d9b045cc130f249e90d8131f97fea671a02135c",
+     "size": 1987
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Alien Syndrome (Set 1, Japan, Old, System 16A, FD1089A 317-0033).json",
+     "sha256": "17389fb1291315eb758f14aafaff838492dad0c72c7ade785376414956ed78f3",
+     "size": 255
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Alien Syndrome (Set 1, Japan, Old, System 16A, FD1089A 317-0033).mra",
+     "sha256": "b67fc5d98cbdd94cd85ec9b3908d4ce401081eab012817b74ae593709a4499ed",
+     "size": 2978
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Alien Syndrome (Set 2, System 16A, FD1089A 317-0033).json",
+     "sha256": "89f037bbdea2f21e4336cdda0b0cd95cf664210add46b582e3a0db8dc1677a58",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Alien Syndrome (Set 2, System 16A, FD1089A 317-0033).mra",
+     "sha256": "6a72e5e65603ffc4912ad2dd9b93c861142fabfca520ae479a6cdb2a7346f985",
+     "size": 2971
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Alien Syndrome (Set 3, System 16B, FD1089A 317-0033).json",
+     "sha256": "4a70ee5eebe0d8f4a42c6a7891da42837aa2545fb7b4c41da266af852c4e9089",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Alien Syndrome (Set 3, System 16B, FD1089A 317-0033).mra",
+     "sha256": "d153ef560b1e23d24437afecf26d7ad361977ff183cc594a1240e9921c7de44e",
+     "size": 2267
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Alien Syndrome (Set 5, System 16A, FD1089B 317-0037).json",
+     "sha256": "664f1683e0b6bbd1d58e4f333d40698eb757a1240c089b7092d7f75112384c46",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Alien Syndrome (Set 5, System 16A, FD1089B 317-0037).mra",
+     "sha256": "ce496f0b9238466c989221bb33afd383928103fea3539d08e12b2a6bb757b946",
+     "size": 2964
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Alien Syndrome (Set 6, Japan, New, System 16B, FD1089A 317-0033).json",
+     "sha256": "eba9f7cd840362110d23bb06ffc8221315d383309267beddfb60ed98825de6d8",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Alien Syndrome (Set 6, Japan, New, System 16B, FD1089A 317-0033).mra",
+     "sha256": "87e8a6f42b37bb884f1a80f4d2ee5237150eeb42a5909466982df4750348aae2",
+     "size": 2283
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Alien Syndrome (Set 7, System 16B, MC-8123B 317-00xx).json",
+     "sha256": "60416b10301a715c99e72ea5855b0686e98c29f56ae70bcb21269d9facf4497b",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Alien Syndrome (Set 7, System 16B, MC-8123B 317-00xx).mra",
+     "sha256": "03adac8cf539612853ac69d60c1d5f87b0ea9b28cc7e399f230fbf54b994d511",
+     "size": 2266
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Altered Beast (Set 2) (MC-8123B 317-0066).json",
+     "sha256": "45c8dbbe27b64a70176fe86007743c3cdca85f5994ded50f824ef7eaa200c2f5",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Altered Beast (Set 2) (MC-8123B 317-0066).mra",
+     "sha256": "836b67f35cfe67680df920ab045dad19a785a10b1ce9a4533bbe3bf554587c7e",
+     "size": 1917
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Altered Beast (Set 4) (MC-8123B 317-0066).json",
+     "sha256": "834109df8264a3e5b99e093045a3952d25fc98a9ab46be64594646f036bb12ab",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Altered Beast (Set 4) (MC-8123B 317-0066).mra",
+     "sha256": "ce4048c5419a1a38224f25b3c2833528cfd90448237bab423d49239b89a1effb",
+     "size": 3006
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Altered Beast (Set 5) (Bootleg Of FD1094 317-0069 Set).json",
+     "sha256": "307401781c8590e0a849fbdb6a199fb7d05f108074879295ea11f363a0eab4d1",
+     "size": 255
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Altered Beast (Set 5) (Bootleg Of FD1094 317-0069 Set).mra",
+     "sha256": "db27fe57117368d5c050c56ebd092a8647ec35cdbb8aabb5be7f06f44b05d354",
+     "size": 2945
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Altered Beast (Set 5) (FD1094 317-0069).json",
+     "sha256": "27af49d21a9c4a44f4272f7457d2f684945fcb1c70dfa5a4e8e767819fd80b41",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Altered Beast (Set 5) (FD1094 317-0069).mra",
+     "sha256": "595799a913500f8b53877ce98aef129e4313658e30f23c5198aab906e1b9b269",
+     "size": 3004
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Altered Beast (Set 6) (8751 317-0076).json",
+     "sha256": "e28ef3a140eacb423b79893f7b412a475684eb46a39dde8e308e8a3396c4c9bc",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Altered Beast (Set 6) (8751 317-0076).mra",
+     "sha256": "d8610d805050562428de16add61c14b431b0869fce55948abca806bc4d8ab7e0",
+     "size": 3001
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Aurail (Set 1, Japan) (Bootleg Of FD1089A 317-0167 Set).json",
+     "sha256": "266c48607249f4cd1bd266d63f03aeaeb9c5581cbe9f8d1bfad43f224899ea48",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Aurail (Set 1, Japan) (Bootleg Of FD1089A 317-0167 Set).mra",
+     "sha256": "d471aa4441fe7d8fabb507dfe610a5114e44363d006246f574c1dddd4399f307",
+     "size": 2430
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Aurail (Set 1, Japan) (FD1089A 317-0167).json",
+     "sha256": "b665836b3faaf09a424bcf3fff9ccdbfd311c718649ecb5c85b460dfa850efe5",
+     "size": 252
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Aurail (Set 1, Japan) (FD1089A 317-0167).mra",
+     "sha256": "62faa6af032dfd237d54ff71351c78460decef48781c9cd19978064513f434b7",
+     "size": 2489
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Aurail (Set 2, World) (Bootleg Of FD1089B 317-0168 Set).json",
+     "sha256": "cf363167be506fe3d2e1529d90113c09d6bb9f755a2169e95ae2a3a185a78bcb",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Aurail (Set 2, World) (Bootleg Of FD1089B 317-0168 Set).mra",
+     "sha256": "d0ab3b69c254d99784e39375696ef8c4298ccc29f3910dfc9900a6fe781f25d4",
+     "size": 2430
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Aurail (Set 2, World) (FD1089B 317-0168).json",
+     "sha256": "793d93eb47cb1dbebf5235eab1a0ca59e4d1069dfb2e51d95edf96e5d73d33a5",
+     "size": 252
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Aurail (Set 2, World) (FD1089B 317-0168).mra",
+     "sha256": "d2c49c68a0d210fe3714873401bf6706bbc6287dccee111546540927a911a53d",
+     "size": 2489
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Bay Route (Set 1, US) (Unprotected).json",
+     "sha256": "1e3b3752e3e0ab7b40539add4b9738ee3cb9b8d07ca74064c1d003c7513a52d9",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Bay Route (Set 1, US) (Unprotected).mra",
+     "sha256": "65d51d3f24a976545402d846c37e2515141b2d96349d62cfd97ea8f0d9bcc803",
+     "size": 2083
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Bay Route (Set 2, Japan) (Bootleg Of FD1094 317-0115 Set).json",
+     "sha256": "08612178618fd80a12acb3eb2b924ad4bb07acec4112ffb674c8dfbfa04be6a4",
+     "size": 255
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Bay Route (Set 2, Japan) (Bootleg Of FD1094 317-0115 Set).mra",
+     "sha256": "275bc30f9faf5cff34fe48e1b48ce0abdcd6ad4d0630c54d1893833be4bcb56e",
+     "size": 1755
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Bay Route (Set 2, Japan) (FD1094 317-0115).json",
+     "sha256": "eb61a310f24f652bc9823a459934520f12eb5b428073da3d82ea4d898db055a3",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Bay Route (Set 2, Japan) (FD1094 317-0115).mra",
+     "sha256": "66b19126ee0e6ff8b25f1550fdb08faf48cc4f8701892326d0e8e86bee96c4ee",
+     "size": 1814
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Bay Route (Set 3, World) (Bootleg Of FD1094 317-0116 Set).json",
+     "sha256": "093be07e75f07d8f3273d995c776c775817f828704a8e69b6abf7c864763e7e8",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Bay Route (Set 3, World) (Bootleg Of FD1094 317-0116 Set).mra",
+     "sha256": "bfe6106c90e13ad44655c4ace32878f577c0f45251114b2e4eb0183c7757c9cd",
+     "size": 1753
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Bullet (Bootleg Of FD1094 317-0041 Set).json",
+     "sha256": "7ca3183b3e6d59a9287dc289424704a828c273a8be6510ba1895037d689613cc",
+     "size": 252
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Bullet (Bootleg Of FD1094 317-0041 Set).mra",
+     "sha256": "d6ac10068443cb2fe46d69df0bba05bfac421143665f51c1486429bae2c86c47",
+     "size": 1985
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Center Court (World, 4 Players, Prototype) (MC-8123B).json",
+     "sha256": "7953d2f455793ab8d4d830e10aa95a160957adaf1e155161950387c6cd42593e",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Center Court (World, 4 Players, Prototype) (MC-8123B).mra",
+     "sha256": "3c1c3d44aafe9df6d2ec6ec62c2f0ec277e23befaa1e9cf89fcf3a9788876546",
+     "size": 2129
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Cotton (Set 1, Japan, Rev A) (Bootleg Of FD1094 317-0179a Set).json",
+     "sha256": "2ac0b128c4f2e0cb7297f3a7cdd551ea59b196e0a71bf98cc82cdcf78451bdc9",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Cotton (Set 1, Japan, Rev A) (Bootleg Of FD1094 317-0179a Set).mra",
+     "sha256": "89890e3f9ac0e938879678fc58a48e5b6890d2bcae600a89e3adb66ceda8df0d",
+     "size": 2346
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Cotton (Set 1, Japan, Rev A) (FD1094 317-0179a).json",
+     "sha256": "9acf4e89fd5b47a8b01d1418587208f5c854dbf1af0b1d2883f9a931dc0aaeb9",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Cotton (Set 1, Japan, Rev A) (FD1094 317-0179a).mra",
+     "sha256": "ec83bb32418b762ea78da6b07eec19c4f0e12abf8ac4d0aa666c275fcb18ae55",
+     "size": 2390
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Cotton (Set 2, Japan, Rev B) (Bootleg Of FD1094 317-0179b Set).json",
+     "sha256": "892cf38a50f9269ede7521267f6c4bb098b4e53ac4efcd6928546ffff9107fcc",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Cotton (Set 2, Japan, Rev B) (Bootleg Of FD1094 317-0179b Set).mra",
+     "sha256": "ac9247d505d2883af4d7330f72b7e3d28a35e2722fd5828b573fe30c4a652ded",
+     "size": 2344
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Cotton (Set 2, Japan, Rev B) (FD1094 317-0179b).json",
+     "sha256": "1e61b102e261b498a0beab70825185343250877f89d7ad13a46cf6370569e566",
+     "size": 252
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Cotton (Set 2, Japan, Rev B) (FD1094 317-0179b).mra",
+     "sha256": "8ebf852b50d81a13295e4c2510df3806790c043832b369a426e510bd867e4122",
+     "size": 2388
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Cotton (Set 3, US) (Bootleg Of FD1094 317-0180 Set).json",
+     "sha256": "e59038f25cedb8902dcc5d3a7a383a01655a7d8de798fe9929b5d98054921dc2",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Cotton (Set 3, US) (Bootleg Of FD1094 317-0180 Set).mra",
+     "sha256": "a0fe363101b3393a7a20b78fd13cb63e81cbd36b7082084b7806bb0498ac08d3",
+     "size": 2317
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Cotton (Set 3, US) (FD1094 317-0180).json",
+     "sha256": "386df36f5481cd1859c9c731ed64574631e35c0635d0d17d7a3f149dd93c6741",
+     "size": 252
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Cotton (Set 3, US) (FD1094 317-0180).mra",
+     "sha256": "60f7fbc495244363e5db222f830daa827d1c1f52d179b01b4d60ca5d70afdbe0",
+     "size": 2360
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Cotton (Set 4, World) (Bootleg Of FD1094 317-0181a Set).json",
+     "sha256": "31a4cf47b23a273c06b6ca95786523f004ec30a1f0ae09933a2a7abf05cb9003",
+     "size": 252
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Cotton (Set 4, World) (Bootleg Of FD1094 317-0181a Set).mra",
+     "sha256": "0e2f64055fb98084e39cc8151663397f8aca3686b8bd425a62b0865ffab47d52",
+     "size": 2335
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Cyber Police ESWAT (Set 1, Japan) (Bootleg Of FD1094 317-0131 Set).json",
+     "sha256": "57ca0bccf288c1dde72768363c88e2627987d9ac912855a65dc40efb17026e66",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Cyber Police ESWAT (Set 1, Japan) (Bootleg Of FD1094 317-0131 Set).mra",
+     "sha256": "7367530eb085d3da7f1643c927580b80f4b27eda792d1548b4dce32591058d22",
+     "size": 2417
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Cyber Police ESWAT (Set 1, Japan) (FD1094 317-0131).json",
+     "sha256": "149199ba98992313e3e2e9d3d211facff3c4eb11f1f8556a971a6ab87bf3ea8c",
+     "size": 252
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Cyber Police ESWAT (Set 1, Japan) (FD1094 317-0131).mra",
+     "sha256": "e0431c8dc444f9c0e9b82fd81d23b4e2d7a98f9884f05293abe83d3d14e16689",
+     "size": 2476
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Cyber Police ESWAT (Set 2, Japan) (Bootleg Of FD1094 317-0128 Set).json",
+     "sha256": "2e5738a0b2e53df73ab4d73701f031a42f9e40ac7b96aea3011cdcefb9b2527b",
+     "size": 252
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Cyber Police ESWAT (Set 2, Japan) (Bootleg Of FD1094 317-0128 Set).mra",
+     "sha256": "372b5386b999bd29d708bafb7a2f5ea0e2fde0abcc206ec9523422eb49fe29f3",
+     "size": 2398
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Cyber Police ESWAT (Set 2, Japan) (FD1094 317-0128).json",
+     "sha256": "e4cbd83d93539135334fa3700a472bec81b324cdd3153f955f9e81b1e5ea5a23",
+     "size": 251
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Cyber Police ESWAT (Set 2, Japan) (FD1094 317-0128).mra",
+     "sha256": "5a4ac296ef69058745646aa282d5b6ebf20a8c76b22786b2323de732bfb48162",
+     "size": 2457
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Cyber Police ESWAT (Set 3, US) (Bootleg Of FD1094 317-0129 Set).json",
+     "sha256": "bca8316e32d0b0037e8c3eae27e9d8f58be50bb005facb9fbf4a78bcd573261b",
+     "size": 252
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Cyber Police ESWAT (Set 3, US) (Bootleg Of FD1094 317-0129 Set).mra",
+     "sha256": "bbd6047aa98f47753737b6f0aacbabf8101f0b2f1bba70ace926007264d89a75",
+     "size": 2395
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Cyber Police ESWAT (Set 3, US) (FD1094 317-0129).json",
+     "sha256": "137f12021cdec9f2260ac4dddd1d514dd46205d26ca431452da94eba302ff9e4",
+     "size": 251
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Cyber Police ESWAT (Set 3, US) (FD1094 317-0129).mra",
+     "sha256": "8c73ff77c1511fb96561a81c80a28983c457ecd6a9b93b641f45e9c8baee8537",
+     "size": 2454
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Cyber Police ESWAT (Set 4, World) (Bootleg Of FD1094 317-0130 Set).json",
+     "sha256": "267b653378ad35ff644a5e945f99572a4dda61d91e3feab4e12ba0306d2af66c",
+     "size": 251
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Cyber Police ESWAT (Set 4, World) (Bootleg Of FD1094 317-0130 Set).mra",
+     "sha256": "d41e0cbe38dc0ec8f3b45c762dc3c60dcf730688b1ccd7975c77af5057e0313c",
+     "size": 2396
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Defense (System 16B, FD1089A 317-0028).json",
+     "sha256": "ae14b6e45aafa7c2164526b666e374045d6d7e8916e0131dfdf290039f0a4b8c",
+     "size": 252
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Defense (System 16B, FD1089A 317-0028).mra",
+     "sha256": "df08476d84e0d2cdc03d0a1d08a45717524a08e32d289b19a9fa0a48992e40bf",
+     "size": 1823
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Dunk Shot (FD1089A 317-0022).json",
+     "sha256": "4e705bdc9b58db8cd2e447ee1d1dea61d0be4215592fc86b41867a5c422be589",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Dunk Shot (FD1089A 317-0022).mra",
+     "sha256": "2ebba8aee5218aae3d410156c2d3a6c4befb5d98ab637371a4f5c92e1bf1c0e7",
+     "size": 3121
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Dunk Shot (Rev A, FD1089A 317-0022).json",
+     "sha256": "677c4e9b0e9e23c079c87dd122df8d3e5b24a320b0f2ca0a1f75a2fdfb63f420",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Dunk Shot (Rev A, FD1089A 317-0022).mra",
+     "sha256": "349a2ee97cd34122e4a955c79fc9ef56c79110df99dac2e20f3cf9becfd2da3c",
+     "size": 3130
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Dynamite Dux (Set 1, World) (8751 317-0095).json",
+     "sha256": "ff893370792514cbff8553c2b545f46c0876af43f8eb5dca9d390ef802d87873",
+     "size": 250
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Dynamite Dux (Set 1, World) (8751 317-0095).mra",
+     "sha256": "1e6cb2837f2010f805f004b091d9a07c030625c9b29fbd79f289bdd17c78a127",
+     "size": 1655
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Dynamite Dux (Set 2, Japan) (Bootleg Of FD1094 317-0094 Set).json",
+     "sha256": "b07f7367ec75e88b9d9e504d51108f22f1fdd0b1a67f97136cc24d8eaf47e050",
+     "size": 251
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Dynamite Dux (Set 2, Japan) (Bootleg Of FD1094 317-0094 Set).mra",
+     "sha256": "30afef16a02355dc1fa96377026bb2752667d54524d852f98af65eefc21e8a32",
+     "size": 1599
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Dynamite Dux (Set 2, Japan) (FD1094 317-0094).json",
+     "sha256": "06372df285e680be75156e44c92af9ccd5e7208afc4cec903b0bc1e356153c3c",
+     "size": 250
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Dynamite Dux (Set 2, Japan) (FD1094 317-0094).mra",
+     "sha256": "8f5dfccc51f1c27b30ab43046f3fc2421378807f859574c8548e0c564eaa897f",
+     "size": 1658
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Dynamite Dux (Set 3, World) (Bootleg Of FD1094 317-0096 Set).json",
+     "sha256": "7eeb25869583fcb06b25a388a05ce144c48ccab7482777a36ca373de98aea9c7",
+     "size": 250
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Dynamite Dux (Set 3, World) (Bootleg Of FD1094 317-0096 Set).mra",
+     "sha256": "2c273192a43311bfd48b9f7ceb1dd82338b7e69dc13f2346396a9824c2f77ed8",
+     "size": 1597
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Fantasy Zone (317-5000).json",
+     "sha256": "99adb6ddb39949f32c858e7ae4a681757e813ef80debea6511ddb02137817dc3",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Fantasy Zone (317-5000).mra",
+     "sha256": "dc992ece3e52d02bcb80fa0e1fe501d34ddfca479c7dfa3274106b2d36358d51",
+     "size": 1740
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Fantasy Zone (FD1089B 317-0016).json",
+     "sha256": "19e943a4cbfad5823db3217cecb9307ffd571a5879c200ac6199669b4432b163",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Fantasy Zone (FD1089B 317-0016).mra",
+     "sha256": "c7ccac5a08ce831309670f550938ec198eff69c64c36c0eb4e35fe0c470648ea",
+     "size": 1847
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Fantasy Zone (Time Attack, Bootleg).json",
+     "sha256": "685b4b68499eca3e2bc2027e7dff35b3c1c41e885348d85675477f5ed94b4c0d",
+     "size": 255
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Fantasy Zone (Time Attack, Bootleg).mra",
+     "sha256": "cac1a8af5e641157c7462816775a3629998e30126448b6fafc697b557558b565",
+     "size": 1554
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Fantasy Zone (Unprotected).json",
+     "sha256": "08f52a2388bcfc6fa2bd96ec56de2bdacfaf3fc178daad2be575503d41723b84",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Fantasy Zone (Unprotected).mra",
+     "sha256": "912ca4c3cb310fc362ac143a4d107a9e76d697336974a728dbefedf34a5c6e13",
+     "size": 1743
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Fantasy Zone II - The Tears Of Opa-Opa (System 16C Version, Prototype).json",
+     "sha256": "7252a1e2dbd17bfb555ba11952f2c9d734861486f7ef72e9b97fb9d86eefe858",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Fantasy Zone II - The Tears Of Opa-Opa (System 16C Version, Prototype).mra",
+     "sha256": "a2c025a50396ebb63a94876674393449a76967a5cba5b4fdf6f4a39a8eb6cf2b",
+     "size": 1937
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Flash Point (Japan, Bootleg Set 1).json",
+     "sha256": "36dd9adc63c196968873cd7506640bcd771cb35fb75e5731b617ad98caff1f3f",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Flash Point (Japan, Bootleg Set 1).mra",
+     "sha256": "c9719c50ad65b60e0d208a78a8d985a4634a87bd13b5f6cffe9effca20eee3c3",
+     "size": 1335
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Flash Point (Set 1, Japan) (Bootleg Of FD1094 317-0127A Set).json",
+     "sha256": "5e288b6bf03ad3b3497323d43de04890ebde571c11f9c293c96f284ab184dc8c",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Flash Point (Set 1, Japan) (Bootleg Of FD1094 317-0127A Set).mra",
+     "sha256": "fdc10e4fd8b6e6e1e8e1aaa1057cc414d22f4275b798059a068d3cdd16b0b896",
+     "size": 1399
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Flash Point (Set 1, Japan) (FD1094 317-0127A).json",
+     "sha256": "23646443de5fdb70da048553c0b70322b2ab3c2000f54553e94ce6aec5b51ba2",
+     "size": 252
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Flash Point (Set 1, Japan) (FD1094 317-0127A).mra",
+     "sha256": "bb556c420293a43c0541230d1aebf69752d78231d33e993ffd71834483385aa8",
+     "size": 1459
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Flash Point (Set 2, Japan) (Bootleg Of FD1094 317-0127A Set).json",
+     "sha256": "0707f9fcf282d3b90b5266173606aa9f242b6024952253a2f31bbed1ed3f78c4",
+     "size": 252
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Flash Point (Set 2, Japan) (Bootleg Of FD1094 317-0127A Set).mra",
+     "sha256": "e21f892932437a2c2f739c786953098e10c23b63c946a4667ca3e9e29a965daf",
+     "size": 1397
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Flash Point (World, Bootleg).json",
+     "sha256": "220bf9f8694291965c8dbeda7d12ceae56977f197f41d74efc00f65b4c736327",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Flash Point (World, Bootleg).mra",
+     "sha256": "491bdbf95eb90a5921613d123631ccf2743ac8721068d1ed516fba35609bfd99",
+     "size": 1333
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Golden Axe (Set 1, World) (Bootleg Of FD1094 317-0110 Set).json",
+     "sha256": "361c1febacc8c3dd86614d91a89a2bd393d462a2b71d82bf75f9ab8d4b24b707",
+     "size": 255
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Golden Axe (Set 1, World) (Bootleg Of FD1094 317-0110 Set).mra",
+     "sha256": "e75d5d53586f6c72f81e177a66bbc14124ef64db80b2ac1c7cb3421ef81e5930",
+     "size": 2508
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Golden Axe (Set 1, World) (FD1094 317-0110).json",
+     "sha256": "d98d3999ba08ce192782eb64f1a76526cb36c9ea27e9fe2da62455df1507e275",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Golden Axe (Set 1, World) (FD1094 317-0110).mra",
+     "sha256": "f4d19a52c3f66268f5c97e0ff4a5c52be6938053e2e97f85d4b9d3d94864701e",
+     "size": 2567
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Golden Axe (Set 2, US) (8751 317-0112).json",
+     "sha256": "bfe73788ae0786b37abd870e94e2e795a3e734cb75ac57aac06fb3ab2ea85956",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Golden Axe (Set 2, US) (8751 317-0112).mra",
+     "sha256": "31b8b36f2749dec6493f02c8db97792b2325284fb9923bff552aedd4b044c4ab",
+     "size": 2638
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Golden Axe (Set 3, World) (Bootleg Of FD1094 317-0120 Set).json",
+     "sha256": "b11eda54d082026122f638900223cab27a44905dcaac5d956166037d4e7ae57a",
+     "size": 255
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Golden Axe (Set 3, World) (Bootleg Of FD1094 317-0120 Set).mra",
+     "sha256": "e5612d8158c63a233335820d8f26013ad4b1ba9b10b7d480cf6eb35085e715b6",
+     "size": 2585
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Golden Axe (Set 3, World) (FD1094 317-0120).json",
+     "sha256": "24f29b65ffb865c2d0d6b57cf4deeaca824736de9ba71f496fb74f0ea85e27c3",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Golden Axe (Set 3, World) (FD1094 317-0120).mra",
+     "sha256": "c585108a8eb4d6021a585063e27f103d5727329225e7587d0095d4082ef1140b",
+     "size": 2644
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Golden Axe (Set 4, Japan) (Bootleg Of FD1094 317-0121 Set).json",
+     "sha256": "c6026bb2776d6524c3a1bdf66b30db1822ecc0445de8c6ae1a9025a8a923d845",
+     "size": 255
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Golden Axe (Set 4, Japan) (Bootleg Of FD1094 317-0121 Set).mra",
+     "sha256": "59759aa8c6ae8311088abc3020fa9823ecfd941825ab402a224c030e49acdbd9",
+     "size": 2585
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Golden Axe (Set 4, Japan) (FD1094 317-0121).json",
+     "sha256": "e0e4305f6dba49060e2814571e19d31fb0fc848f230ff036a170a74157bd5722",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Golden Axe (Set 4, Japan) (FD1094 317-0121).mra",
+     "sha256": "efe173d0c3d8c94fa9381a3496bc0ef8efa8e1706da009b40c5784e09f5a925c",
+     "size": 2644
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Golden Axe (Set 5, US) (Bootleg Of FD1094 317-0122 Set).json",
+     "sha256": "2c00defafa68b6dc877bd76643284cc121755a32da927da94a7bafe3cf813f7e",
+     "size": 255
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Golden Axe (Set 5, US) (Bootleg Of FD1094 317-0122 Set).mra",
+     "sha256": "39d3a8f839dc5f4546938f82b060a42cb46d9f99eac07a925d9cb60f77c8f0b7",
+     "size": 2505
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Golden Axe (Set 5, US) (FD1094 317-0122).json",
+     "sha256": "97026d54c76d1cf0d03ecbe5359117189cf509ea2679d43f83f8d5cd8abe23c0",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Golden Axe (Set 5, US) (FD1094 317-0122).mra",
+     "sha256": "731beb0e7f10278b5ce46b3b2421ddf2b18bd352e4609434a73baa9001e651f8",
+     "size": 2564
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Heavyweight Champ (Japan) (Bootleg Of FD1094 317-0046 Set).json",
+     "sha256": "81aa4b10cd6bc379ccdb078f32ce60e801cc6329e07f15d599036e7dd387441d",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Heavyweight Champ (Japan) (Bootleg Of FD1094 317-0046 Set).mra",
+     "sha256": "d9a27ea1f0415e559514081e723cebabd676b4b77eeb8508da0f1fb8110ed298",
+     "size": 2862
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Heavyweight Champ (Japan) (FD1094 317-0046).json",
+     "sha256": "7af0e7af715820775171bfa3b324bf0e8a0d4c6d2c748b25e75be527fd24031c",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Heavyweight Champ (Japan) (FD1094 317-0046).mra",
+     "sha256": "d90d5fb6226a7c2937bb41159e80a9e15e93189534127a455e423e48981a4cb2",
+     "size": 2921
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Heavyweight Champ (Set 2).json",
+     "sha256": "7272d5daa70f2431262dfaa0145a237ca9e0121dd163aa22334735e6a13202da",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Heavyweight Champ (Set 2).mra",
+     "sha256": "c70ac910ba38ed5189b7f52405e6005b1dc579c38f814304ee17c6f3719e180a",
+     "size": 2811
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Juuouki (Set 1, Japan) (FD1094 317-0065).json",
+     "sha256": "6d9b9ca85d7a476db64d18c7bb466b7e4330edfb2ba4c24c32a990a5bf0b4931",
+     "size": 255
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Juuouki (Set 1, Japan) (FD1094 317-0065).mra",
+     "sha256": "7f959b5567393cb8f3ad06ceb7d91f81b6d157fa563588b8a4cf30a2db32b4c7",
+     "size": 1918
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Juuouki (Set 3, Japan) (Bootleg Of FD1094 317-0068 Set).json",
+     "sha256": "ae77dc59826131d0eed6da35fa7d73e7325c4622b336467b44fdd0d113914632",
+     "size": 256
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Juuouki (Set 3, Japan) (Bootleg Of FD1094 317-0068 Set).mra",
+     "sha256": "f3f943e6b0e0015d5f06816ed2188122ebdd3591d5a07d342b95c9a25c22fba3",
+     "size": 2948
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Juuouki (Set 3, Japan) (FD1094 317-0068).json",
+     "sha256": "87283e664a85ec9d4d35c09f479ad58e368bc4ad9d76c4c23fdaca6c90442241",
+     "size": 255
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Juuouki (Set 3, Japan) (FD1094 317-0068).mra",
+     "sha256": "ecf5bb6e0609db031e1bf2c2a362c5f715337f80e43f2a585437d3f147124fe3",
+     "size": 3007
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Juuouki (Set 7, Japan) (8751 317-0077).json",
+     "sha256": "7d0988c642daa0f3845f39213c1304d73b7a87c15d78d68bb68d94e4d273d415",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Juuouki (Set 7, Japan) (8751 317-0077).mra",
+     "sha256": "98b71235e0e63fb93b984ecd06176d7d3a84a912610444005ffe7309f5cca951",
+     "size": 3002
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/MVP (Set 1, Japan) (Bootleg Of FD1094 317-0142 Set).json",
+     "sha256": "cfc47b8d94587ba98942f2698760cb8053a4357733face68973b59c9df193f8a",
+     "size": 250
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/MVP (Set 1, Japan) (Bootleg Of FD1094 317-0142 Set).mra",
+     "sha256": "90d9e1aa58f84a681bc97252c8c1176e144ea71035ad80d2f50944c03cf60631",
+     "size": 2259
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/MVP (Set 1, Japan) (FD1094 317-0142).json",
+     "sha256": "6e849f967f81d02378741c90ae7b7ccdfad25fba6ab04beacbef76f8b28d3545",
+     "size": 249
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/MVP (Set 1, Japan) (FD1094 317-0142).mra",
+     "sha256": "d7edb71fc09a460bdbeb42bfdb150ed682b394d93f769c63a500d68eb09b1fbc",
+     "size": 2318
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/MVP (Set 2, US) (Bootleg Of FD1094 317-0143 Set).json",
+     "sha256": "b4f86025f1fa5776cc9a922b0f1adfb99fc43ebe7787c80ae0de24ca3269c800",
+     "size": 249
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/MVP (Set 2, US) (Bootleg Of FD1094 317-0143 Set).mra",
+     "sha256": "85f22bb3fe9574da72dc4c7148fca375ed2917bfd9caa76273364cb7a5ab2eb4",
+     "size": 2544
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Passing Shot (Japan, 4 Players) (Bootleg Of FD1094 317-0070 Set).json",
+     "sha256": "dfa30a64e04b2f67794982dee14942385dee4365951e964fa495e688964e4b77",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Passing Shot (Japan, 4 Players) (Bootleg Of FD1094 317-0070 Set).mra",
+     "sha256": "2187173213370831a5e503e03eb0c222072da736fdbcfb538ea2ada0d506a643",
+     "size": 1981
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Passing Shot (Japan, 4 Players) (FD1094 317-0070).json",
+     "sha256": "4c7231c60a274b044f81a21c33e5d6f53b43b35e154bbc75fbf0b405dadc2436",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Passing Shot (Japan, 4 Players) (FD1094 317-0070).mra",
+     "sha256": "20ba142a1a7cccf1a959d7ea1bd8bdfe49ba90f4bf5ae55575305f01ec9eec07",
+     "size": 2040
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Passing Shot (Japan, 4 Players, System 16A) (FD1094 317-0071).json",
+     "sha256": "af3a111fdc24095b3a6afd0c6f93b66394d6632b91855a4bc8541f0765969976",
+     "size": 255
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Passing Shot (Japan, 4 Players, System 16A) (FD1094 317-0071).mra",
+     "sha256": "44bda3f566caeb942cb7dcd1999d87c9b3142b64e254ed2afa3c042d161e3b7c",
+     "size": 2609
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Passing Shot (World, 2 Players) (Bootleg Of FD1094 317-0080 Set).json",
+     "sha256": "d8c092ec3a3441a5fcfbed5e88c18007ca3d2f6da3495bb63cd172d74079705b",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Passing Shot (World, 2 Players) (Bootleg Of FD1094 317-0080 Set).mra",
+     "sha256": "13706cfd0d7b89cd44f6acfb2159ca2aad70f79461694b1d29f66b5254c7a981",
+     "size": 1979
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Passing Shot (World, 4 Players) (Bootleg Of FD1094 317-0074 Set).json",
+     "sha256": "e1113650a1d45bc11b17d75bb5708be05409d4416b64ec89214e6fb64e8be0b8",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Passing Shot (World, 4 Players) (Bootleg Of FD1094 317-0074 Set).mra",
+     "sha256": "12306cd77646c0ac322918c2a1fdf0e8577dabc19b04b111d8dae4871b9035f2",
+     "size": 1965
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Passing Shot (World, 4 Players) (FD1094 317-0074).json",
+     "sha256": "f70c3e8de0074dbb1bb372254561544fd4af16f9b3578c53634e10d22ca8d3e1",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Passing Shot (World, 4 Players) (FD1094 317-0074).mra",
+     "sha256": "50ec71eda001d4c11b0d85ffa6a83e2e6e8b4e384e671b51ac34f1fed338bb4f",
+     "size": 2024
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Quartet (8751 315-5194).json",
+     "sha256": "1e5529dc0cd0c63b7acfcb6121550947d436440c0e5f247eddfe79449c150ed9",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Quartet (8751 315-5194).mra",
+     "sha256": "0e1af2788f22b619eaf5c9d5cc3f3339ab7a667f5cce965770c152b466e57e4d",
+     "size": 2187
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Quartet 2 (8751 317-0010).json",
+     "sha256": "32d89dfe471c170ab3a08b3917e9923d8005638eec1374df33fb3100d07d137a",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Quartet 2 (8751 317-0010).mra",
+     "sha256": "86c62522cd3d0a3db27f572bc69d2204d929f6b14d3eac1fb184e9f057d7bbb0",
+     "size": 2189
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Quartet 2 (Unprotected).json",
+     "sha256": "5e2a9df84fcd4f74100c9b1e7966a0233b6343504469ebc0f4272bdff8120e04",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Quartet 2 (Unprotected).mra",
+     "sha256": "a0326b8cbc62281fa68cdbbf024a595f4f28790002a4e8be9bbf9c7018f780d7",
+     "size": 2097
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/RyuKyu (Japan) (Bootleg Of FD1094 317-5023 Set).json",
+     "sha256": "b7b2b47a1a14885de8d2514f20d7d137ecadd9ada952966ea34ed209c072cdf1",
+     "size": 252
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/RyuKyu (Japan) (Bootleg Of FD1094 317-5023 Set).mra",
+     "sha256": "742ff6c217cfba668287258d85c21edd5cdb9c777f6db4fe157d68a80e39de11",
+     "size": 1580
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/RyuKyu (Japan) (FD1094 317-5023).json",
+     "sha256": "a37bb133e6c18be1d171f7cefbc009e13898ff2cf45a46101ddf0735fb053cf0",
+     "size": 252
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/RyuKyu (Japan) (FD1094 317-5023).mra",
+     "sha256": "e424fb8a57abee56b548c40337991cab3d4a4a6179159872123de3af2be7f617",
+     "size": 1641
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/SDI - Strategic Defense Initiative (Bootleg, Original Hardware).json",
+     "sha256": "d8a8d25501713cc47f133bab2759b27164c3d7b6b06ced8d2e46a6b685bd5652",
+     "size": 250
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/SDI - Strategic Defense Initiative (Bootleg, Original Hardware).mra",
+     "sha256": "3fc44a9768a0deef932ae67d38add78ef7afe29ab2a8a80af9415f897729f13a",
+     "size": 1715
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/SDI - Strategic Defense Initiative (Bootleg, Set 1).json",
+     "sha256": "6ab717d5040f7162cb6295f1711b06cd1fb6d19d998359af6497f9a0b0fadffe",
+     "size": 251
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/SDI - Strategic Defense Initiative (Bootleg, Set 1).mra",
+     "sha256": "d492abf74cb02136be32a61a35c578044d8edb4d3083bfdc63e20107a70d5de6",
+     "size": 2033
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/SDI - Strategic Defense Initiative (Bootleg, Set 2).json",
+     "sha256": "7a433d9cee07bf32ee665bf0086895f1cbb4bdf5290992f47ba2dc4ceb6353a9",
+     "size": 251
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/SDI - Strategic Defense Initiative (Bootleg, Set 2).mra",
+     "sha256": "69c687abb06bcaadd7909e029665bcd0b328f1c3f7a16abf748be8ea3be3e26e",
+     "size": 2043
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/SDI - Strategic Defense Initiative (Bootleg, Set 3).json",
+     "sha256": "db52070531c0c59320d812b38653201a48ca856a4e89278c143c5932e3b4fd2c",
+     "size": 251
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/SDI - Strategic Defense Initiative (Bootleg, Set 3).mra",
+     "sha256": "a8a79cf70ed5c7e012c55a43c7c146bdaa5dfc8aac92054eb63c02c7d9ba1502",
+     "size": 2043
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/SDI - Strategic Defense Initiative (Bootleg, Set 4).json",
+     "sha256": "88582f140a0a5a5b7ce65df7861bc5b2712a3a8bc99623d6e4f20f1b0e841bfb",
+     "size": 251
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/SDI - Strategic Defense Initiative (Bootleg, Set 4).mra",
+     "sha256": "7702544d1b02547f7ab5d1791dc8c7b6ed154420c4f1bb9bc04ded6bdee28df9",
+     "size": 2043
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/SDI - Strategic Defense Initiative (Bootleg, Set 5).json",
+     "sha256": "42ec699beeefdde3c8b6b50abea0281f14e44b8390f6c972e58ad4e51ffcab3c",
+     "size": 251
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/SDI - Strategic Defense Initiative (Bootleg, Set 5).mra",
+     "sha256": "60b43fb506a94366cd2cf9457e042abd986f479dbcdb9239e618c9b43d1ae204",
+     "size": 2043
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/SDI - Strategic Defense Initiative (Japan, Old, System 16A, FD1089B 317-0027).json",
+     "sha256": "8c0b2e5bec986e6d962a3cff896536d755d73444476d5a8693f7c9159e79801d",
+     "size": 249
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/SDI - Strategic Defense Initiative (Japan, Old, System 16A, FD1089B 317-0027).mra",
+     "sha256": "450aef72c2ba0038200076db5eade427568f69259c5e6175a7ef1961ac24aa3f",
+     "size": 2564
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/SDI - Strategic Defense Initiative (System 16B, FD1089A 317-0028).json",
+     "sha256": "2160c74743b269a80d01795629df71deb6428b1427b8df3e7a735c607fde4b67",
+     "size": 249
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/SDI - Strategic Defense Initiative (System 16B, FD1089A 317-0028).mra",
+     "sha256": "209b6b9ecfef1afe518c139977f74a1f485054de08fcddb5b9c9776bced7ac94",
+     "size": 1857
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Shinobi (Beta Bootleg).json",
+     "sha256": "3e51159cec917dfe5539057afee406eefa2badf8ca5f6cae48e95aa46b50436b",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Shinobi (Beta Bootleg).mra",
+     "sha256": "bd09ccab0dd5ce16441511e80904a47a3f243772c919d7e3dbdbe3207204fe30",
+     "size": 2367
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Shinobi (Set 1, System 16A) (Bootleg Of FD1094 317-0050 Set).json",
+     "sha256": "32542727d7a6bffca7f2ae6d2a47db769ede941ff5efe4a4ec3b744a6b448cb1",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Shinobi (Set 1, System 16A) (Bootleg Of FD1094 317-0050 Set).mra",
+     "sha256": "16d15e9ae37ecb0b14aa8372ef433a488d72969038cd532475e42df6451d3781",
+     "size": 2610
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Shinobi (Set 1, System 16A) (FD1094 317-0050).json",
+     "sha256": "b9e86dc031221f2d499223207f0efd927d73047e51af28833ce5101be7fec4f1",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Shinobi (Set 1, System 16A) (FD1094 317-0050).mra",
+     "sha256": "90a3477453f12311a4ac6a0b9eb96b797414e12815adb2a3a05ec2ed2d5192f0",
+     "size": 2669
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Shinobi (Set 2, System 16B) (Bootleg Of FD1094 317-0049 Set).json",
+     "sha256": "85a53a28e8c3533cd2170c97c7b19338dfc18977c74378ea417476eb29665b08",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Shinobi (Set 2, System 16B) (Bootleg Of FD1094 317-0049 Set).mra",
+     "sha256": "8b155cd8b865c43c53eaed21a33912c020663e1e299fe6254435ca7733f701fd",
+     "size": 1999
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Shinobi (Set 2, System 16B) (FD1094 317-0049).json",
+     "sha256": "4df5420616413c9b0f993db27aab19b828761060475841974734a694b247f490",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Shinobi (Set 2, System 16B) (FD1094 317-0049).mra",
+     "sha256": "720b641fd41aa12c8ca629933f61f8bf3b4304275d073f13df5acbba3ae0e59b",
+     "size": 2058
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Shinobi (Set 3, System 16B) (MC-8123B 317-0054).json",
+     "sha256": "7480ca5dea46d119f367320d50d0e9e5de77c2b63563bdbc600d755b1f598e86",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Shinobi (Set 3, System 16B) (MC-8123B 317-0054).mra",
+     "sha256": "f8e0beed80b535c387678886ecbd46b64c70dd74d915cd59d81260007028dc32",
+     "size": 2060
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Shinobi (Set 4, System 16B) (MC-8123B 317-0054).json",
+     "sha256": "524fbc9b55f77555fb2ec2f435dce2c74e071fa089239c064e0a8029c6ca5207",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Shinobi (Set 4, System 16B) (MC-8123B 317-0054).mra",
+     "sha256": "8890aa9097acf15ceb8391e7787d1051bd94721c4c509a119cacfc5fdb843ea6",
+     "size": 1659
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Shinobi (Set 5, System 16B) (Unprotected).json",
+     "sha256": "5a70638a164cdeccb16c63ccb63e462e56fd748af87f034636ab39dfc377568e",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Shinobi (Set 5, System 16B) (Unprotected).mra",
+     "sha256": "ade0403661ab9c9a664b0eb6ce032c2f30f548748aac4ddb8cfe6991b1cc8f89",
+     "size": 1962
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Shinobi (Set 6, System 16B) (Unprotected).json",
+     "sha256": "611a2150152440f1a0015ecf8e5e0f125d9e15bea9f4ca0d9da43b5189f2a06d",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Shinobi (Set 6, System 16B) (Unprotected).mra",
+     "sha256": "9562ace9d369a9269b97154cafdbcb255cf0a99c6bb8c6a3a5521582fa27fc52",
+     "size": 1561
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Shinobi (Star Bootleg, System 16A).json",
+     "sha256": "995922f01a931f53ee09d397440ddcde313a8ee7795c4c0fdd3cb72435d2ad43",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Shinobi (Star Bootleg, System 16A).mra",
+     "sha256": "edfe7386c463219cbcf5c730f51f2da244fd7a7af968c05eaec299d00084c471",
+     "size": 2333
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Sonic Boom (Bootleg Of FD1094 317-0053 Set).json",
+     "sha256": "3a7caf66ba33af3790c119667cc7e9f7bef431a5e73bcb1edf090aeceb16052e",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Sonic Boom (Bootleg Of FD1094 317-0053 Set).mra",
+     "sha256": "73f0d3998f42db6e88e3112e193f3db2065de140608620437d40f9de4c19fe4a",
+     "size": 1983
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Sukeban Jansi Ryuko (Set 1, System 16A, FD1089B 317-5021).json",
+     "sha256": "85acb3fa7f62230d569bc1a19a42ba1d195b53432fff1cb787f73d6604af647c",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Sukeban Jansi Ryuko (Set 1, System 16A, FD1089B 317-5021).mra",
+     "sha256": "ff6e218407dc507aeba73dccae942943753f6572204603701181f35bd7c98c8b",
+     "size": 2938
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Tetris (Set 1, Japan, System 16B) (Bootleg Of FD1094 317-0091 Set).json",
+     "sha256": "7417276859f295e398cee0ccdc97026a3434a7002e2bf8f06b1e82e3538dd7fb",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Tetris (Set 1, Japan, System 16B) (Bootleg Of FD1094 317-0091 Set).mra",
+     "sha256": "1fcc433938853bf91fe5a088aa22a7cbb44166c3a86760548611365f55c891a8",
+     "size": 1401
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Tetris (Set 1, Japan, System 16B) (FD1094 317-0091).json",
+     "sha256": "592f637c19b5303db72f67de030afc07d28c16abcd781f23869b6d119223b4e7",
+     "size": 252
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Tetris (Set 1, Japan, System 16B) (FD1094 317-0091).mra",
+     "sha256": "899d5b0d3539b708a03393fb1492adee79db9dea27e21b10d21189282c4a1f13",
+     "size": 1460
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Tetris (Set 2, Japan, System 16B) (Bootleg Of FD1094 317-0092 Set).json",
+     "sha256": "08ab93b5dd610653006187c86fd1a05c067768d31b999db396fca7f4ce495fda",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Tetris (Set 2, Japan, System 16B) (Bootleg Of FD1094 317-0092 Set).mra",
+     "sha256": "2d298323e0981bea8dae093716c418e0eeeb0b7a9545d79bb5bb1fb904e1b523",
+     "size": 1401
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Tetris (Set 2, Japan, System 16B) (FD1094 317-0092).json",
+     "sha256": "9aa02c409987cbcb790a0c0b60a7d9f87c18362fbb8ccc5ca1bec611dbb813a5",
+     "size": 252
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Tetris (Set 2, Japan, System 16B) (FD1094 317-0092).mra",
+     "sha256": "84a0c4b94042f961cbde94c7fc152aa24e78ae7328d2ed16a7d757914925b7a9",
+     "size": 1460
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Tetris (Set 3, Japan, System 16A) (Bootleg Of FD1094 317-0093a Set).json",
+     "sha256": "abd421bded9e5504905fc92ab395fe11fa3b7dcafbc3dd1d797a8a6d5b806a5f",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Tetris (Set 3, Japan, System 16A) (Bootleg Of FD1094 317-0093a Set).mra",
+     "sha256": "1ad237f5e33c65141443b359aa609f6c60dff35131fa26f609dbff30ea9407db",
+     "size": 1324
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Tetris (Set 3, Japan, System 16A) (FD1094 317-0093a).json",
+     "sha256": "949d0667bea37c50258a8f131be9b75f9cc74d8ff00ceb320e8474e951749138",
+     "size": 252
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Tetris (Set 3, Japan, System 16A) (FD1094 317-0093a).mra",
+     "sha256": "035b98fe9fc98ac47df840280543641e98351820f6a8d44e383437cd05023c96",
+     "size": 1384
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Tetris (Set 4, Japan, System 16A) (Bootleg Of FD1094 317-0093 Set).json",
+     "sha256": "7928f15423abbb5953feb7f2b67573d28e38d280bea6a6cd61aa273d5c0575bc",
+     "size": 252
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Tetris (Set 4, Japan, System 16A) (Bootleg Of FD1094 317-0093 Set).mra",
+     "sha256": "e023e61b655362b0901ef2f6e60fea50bdd905fe84f9a5ee39c13a978e596750",
+     "size": 1321
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Time Scanner (Set 1, System 16A, FD1089B 317-0024).json",
+     "sha256": "c37e8ffc196062e5727734d773ae66295b2fb3630fb531bb2cde9e80466701ad",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Time Scanner (Set 1, System 16A, FD1089B 317-0024).mra",
+     "sha256": "57821c09d9d4aedd729cfcce85b8d91d247b58f817268e06d248b87541b22ec5",
+     "size": 2121
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Time Scanner (Set 3, Japan, System 16B) (FD1089B 317-0024).json",
+     "sha256": "c08b56b308841da111ad112dad9e18c270f06dd3031533a2764c6e94410ac3da",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Time Scanner (Set 3, Japan, System 16B) (FD1089B 317-0024).mra",
+     "sha256": "3f30278dae8da05c02c9d7ecaa1396ad5f9cc5352efcb43005730383036c2651",
+     "size": 2326
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Tough Turf (Set 1, US) (8751 317-0099).json",
+     "sha256": "e5667ddb52f2d83ca83f76a31c654b4ac8af800252577403c4aa2a7a6204b886",
+     "size": 251
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Tough Turf (Set 1, US) (8751 317-0099).mra",
+     "sha256": "4af19bce73ffd993822a5117906d28eb7dd6fc6e0314df04d856a40a997e0a16",
+     "size": 2230
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Wonder Boy III - Monster Lair (Set 1, Japan, System 16A) (Bootleg Of FD1094 317-0084 Set).json",
+     "sha256": "47f1552874fa6fde40a870638027d63d7f70e447256f2e6f59bff12c654a1914",
+     "size": 250
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Wonder Boy III - Monster Lair (Set 1, Japan, System 16A) (Bootleg Of FD1094 317-0084 Set).mra",
+     "sha256": "f6898232176db555791141d3abbcb9db5dbedc16f989e5debbc7163a7e709655",
+     "size": 2534
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Wonder Boy III - Monster Lair (Set 1, Japan, System 16A) (FD1094 317-0084).json",
+     "sha256": "a9c2714c036232adeff0745526a08e1bbd7be5240d7dcbc7862707ba047dbdce",
+     "size": 249
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Wonder Boy III - Monster Lair (Set 1, Japan, System 16A) (FD1094 317-0084).mra",
+     "sha256": "42d818e1ff1683a1dac44cb2b98ccbc3ca9ded4b87e446110ce7b8afb2682c78",
+     "size": 2587
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Wonder Boy III - Monster Lair (Set 2, Japan, System 16B) (Bootleg Of FD1094 317-0085 Set).json",
+     "sha256": "5145ab5a6cc5830c1136868ac30228b3dc253e92c75ba21caa713e6de2d8d549",
+     "size": 250
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Wonder Boy III - Monster Lair (Set 2, Japan, System 16B) (Bootleg Of FD1094 317-0085 Set).mra",
+     "sha256": "bf21268e1e6445e9211d3af2da222d4ccb0dee6bd8a0d1c42b7d928e733c28af",
+     "size": 1831
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Wonder Boy III - Monster Lair (Set 2, Japan, System 16B) (FD1094 317-0085).json",
+     "sha256": "9538d1e81d86ec13902d56e12feff9b5f33a72ee608f98c82108de69d2a072b0",
+     "size": 249
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Wonder Boy III - Monster Lair (Set 2, Japan, System 16B) (FD1094 317-0085).mra",
+     "sha256": "d0f2d37a4a5e40435fbfa9d22dff9102f2c2d5eac736a13437ea4e5a80b91a8d",
+     "size": 1890
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Wonder Boy III - Monster Lair (Set 3, World, System 16B) (Bootleg Of FD1094 317-0089 Set).json",
+     "sha256": "222d48f6112b87faa0e3bc3a69d01853ed1375a4e1aac86495f03d8974681bd4",
+     "size": 250
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Wonder Boy III - Monster Lair (Set 3, World, System 16B) (Bootleg Of FD1094 317-0089 Set).mra",
+     "sha256": "d8aff2e48a79c1686f34dd3ab244c09b2a32d2e424a48011f0ba95bcbcd7d4b5",
+     "size": 1975
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Wonder Boy III - Monster Lair (Set 3, World, System 16B) (FD1094 317-0089).json",
+     "sha256": "3a1b78aaed678734f071247f98f95b1c6aef2b52ad67f99523d944f36c4caf32",
+     "size": 249
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Wonder Boy III - Monster Lair (Set 3, World, System 16B) (FD1094 317-0089).mra",
+     "sha256": "16653e66337737ce1dbd5b7fb51be0be9c2063144e974d402380504f0f1592e3",
+     "size": 2034
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Wonder Boy III - Monster Lair (Set 4, Japan, System 16B) (Bootleg Of FD1094 317-0087 Set).json",
+     "sha256": "b3e8e2b1b4586bc2e2e89842c49b21004888fc37020477aa665d649f0347440a",
+     "size": 250
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Wonder Boy III - Monster Lair (Set 4, Japan, System 16B) (Bootleg Of FD1094 317-0087 Set).mra",
+     "sha256": "ef69238bf9dd3534e232f8daa3b7ceb222ea14e1b4a6364c70bee0e9f71fd27c",
+     "size": 1975
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Wonder Boy III - Monster Lair (Set 4, Japan, System 16B) (FD1094 317-0087).json",
+     "sha256": "04eaf8d2cfe52bfe4c2f71b97c28258778e2a4ba13a080921bf741c90bc32279",
+     "size": 249
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Wonder Boy III - Monster Lair (Set 4, Japan, System 16B) (FD1094 317-0087).mra",
+     "sha256": "3d331c0d6d84e47817f0b45dac494dc09ceacdcff6090a7fb7225e1eadc2331f",
+     "size": 2034
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Wonder Boy III - Monster Lair (Set 5, Japan, System 16A) (Bootleg Of FD1089A 317-0086 Set).json",
+     "sha256": "45e5bea6abe7d920919626aa0fdd07047d3222b76d0b7e80b9d7e62da97b2222",
+     "size": 250
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Wonder Boy III - Monster Lair (Set 5, Japan, System 16A) (Bootleg Of FD1089A 317-0086 Set).mra",
+     "sha256": "68eaff80bc4e975776d3378b8f6bf2d35b01f481d24fd257b77994d21f8f5f1a",
+     "size": 2545
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Wonder Boy III - Monster Lair (Set 5, Japan, System 16A) (FD1089A 317-0086).json",
+     "sha256": "2e395a36cbcf0ffb03b00dc981c34345666728e9c387f0b07f767bd805a3466b",
+     "size": 249
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Wonder Boy III - Monster Lair (Set 5, Japan, System 16A) (FD1089A 317-0086).mra",
+     "sha256": "38af4332293dd08789e10f8d57175517944e5eb7e680757814ab22ce9cd6485b",
+     "size": 2588
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Wrestle War (Set 1, Japan) (Bootleg Of FD1094 317-0090 Set).json",
+     "sha256": "de278fb14caed94d2a3d02bce43c638b697e88d9c6fad05b2e03414662286d28",
+     "size": 255
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Wrestle War (Set 1, Japan) (Bootleg Of FD1094 317-0090 Set).mra",
+     "sha256": "1a3f0d611fdd018d742b7023750164925612b238f3282139ae4c948526aa9e57",
+     "size": 2175
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Wrestle War (Set 1, Japan) (FD1094 317-0090).json",
+     "sha256": "c854bb7a16f9e965cf58eb6bae285c8e910c0aae9de86a1eb7da8dc1fc2e65e2",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Wrestle War (Set 1, Japan) (FD1094 317-0090).mra",
+     "sha256": "0523fd4ed78ac06b4e7666f5f3d3baa8fa352511bdd79e13768fe4f71a9dd62e",
+     "size": 2234
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Wrestle War (Set 2, World) (Bootleg Of FD1094 317-0102 Set).json",
+     "sha256": "5ce5126d06f4914d55cd90252e7a509c9aa6c3d9573cbc90f8a9af5fae742465",
+     "size": 255
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Wrestle War (Set 2, World) (Bootleg Of FD1094 317-0102 Set).mra",
+     "sha256": "d690f3c944f60a6b813b214fb88b22760169128ed5a3290874713be491f3d6c4",
+     "size": 2175
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Wrestle War (Set 2, World) (FD1094 317-0102).json",
+     "sha256": "f104dffd4480d1160fbd13cd72063666fb5c54376112e8250eee164115b37426",
+     "size": 254
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Alternatives/Wrestle War (Set 2, World) (FD1094 317-0102).mra",
+     "sha256": "6aeb22b4700fc7fdc2ba24049c8515312ca298a693124cac1cf852966bf3d9d9",
+     "size": 2234
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Atomic Point.json",
+     "sha256": "287cbc3d3692bb19eda416ebd509b9a93fe94707df46806b7a5b2d582e988392",
+     "size": 252
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Atomic Point.mra",
+     "sha256": "5796bba29bdd32f10cc52516038c2e2acdde08a1810a8515fbd94b401ff7e709",
+     "size": 1023
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Aurail.json",
+     "sha256": "9f17ef014368396c279a14d2c8239552bd7ce1b5eff232c2ce8aac1d7fee6274",
+     "size": 251
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Aurail.mra",
+     "sha256": "93ef264431c079b1d9879adeb61c1653e1368c3668d8d2f3991247b5bc9c4196",
+     "size": 2237
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Bay Route.json",
+     "sha256": "9ca22b528e93d2b6ae51e9501a8762f84803914809016c45cdbd64003bff6ae4",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Bay Route.mra",
+     "sha256": "a30ed3a3466d823b8c6ffa9412225c8df10b084de93ae6cdc8aec705a931b155",
+     "size": 1766
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Body Slam.json",
+     "sha256": "114fa7911ae145a279540fb6b2cd7199014f69adedaed89726ff48a57ee42efd",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Body Slam.mra",
+     "sha256": "dea691c0ffca755d4a3c1a0bbf59b6f799458d924a6b80ec62d8bc4e885fec91",
+     "size": 2183
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Bullet.json",
+     "sha256": "8486ff62cc37a232d8902ad8ff84a86fa7ee1fd7a89be584c500a0bfaa523083",
+     "size": 251
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Bullet.mra",
+     "sha256": "7ba9780b659ec0f2e6e0f2845068e71bcf7b76b8799d5e50c4a93f332e876b17",
+     "size": 2015
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Cotton.json",
+     "sha256": "a0a43b3a8dc762d465a519f97c2cde79b91a06b3fe542876df65f0ab28afbbf8",
+     "size": 251
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Cotton.mra",
+     "sha256": "112db8e54418f8130716b3bcf81e096b1622dc49e95b04b835397ef7bcf9f849",
+     "size": 2334
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Cyber Police ESWAT.json",
+     "sha256": "52084f92b91b718bed3098b9292312699ce6b490ecb1f2ad0474c4c39ef59aaa",
+     "size": 250
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Cyber Police ESWAT.mra",
+     "sha256": "381dbad100074b0ae5cf1eb263a503952dc8c327d0ed553cbc66c201720c7ce9",
+     "size": 2412
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Dunk Shot.json",
+     "sha256": "88bbaf98991123596a5c5697cf96ddf75518b25a5cb81f62d3372f43785071c7",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Dunk Shot.mra",
+     "sha256": "7ebc026c77d858e9fb3e422b0118e3dc4467b9dd02361102c07c1ac10ab371ac",
+     "size": 3089
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Dynamite Dux.json",
+     "sha256": "5c954721e57f9da2a847d12d5161cd945b4c25bc875ad8001521cb254eedfcae",
+     "size": 249
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Dynamite Dux.mra",
+     "sha256": "74e8a397c46735da068c1c6500b2d1ec9c4d8a4bd7a22845c64bfee2218305ec",
+     "size": 1614
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Fantasy Zone II - The Tears Of Opa-Opa.json",
+     "sha256": "53ce4842b7cf037d987f937a99b0b7977955e587530db9c3901dd941c5f6f557",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Fantasy Zone II - The Tears Of Opa-Opa.mra",
+     "sha256": "e45cbccc9ec13538e482b48ecd0dbed33d82452f065c203bfeaa1404cbfafd07",
+     "size": 1942
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Fantasy Zone.json",
+     "sha256": "f17b7b4eef3a4ebe3a07266ddd5d795925e3f33cea127b0851746ebf0aacb628",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Fantasy Zone.mra",
+     "sha256": "d20e3888a528c34aee9e26b64a38d81f77afe8a4da6097358e7f132f269bed46",
+     "size": 1719
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Flash Point.json",
+     "sha256": "deae24286a1de2d20c174ab2eb559107915174e72f80dfb17a51b0350d66f309",
+     "size": 251
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Flash Point.mra",
+     "sha256": "db221f376a56aa35e796a7885370424afb1ed91d8b0dd426432b1017ef9c4373",
+     "size": 1412
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Golden Axe.json",
+     "sha256": "3f64f574f3994e836e9d2f301deee8d387e7297a268c2ff0eb62d87616577eaa",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Golden Axe.mra",
+     "sha256": "c3bd9a067b13fff2e0b5451859453d44a488ffa0fe0d2ef48e7005a58bfb3999",
+     "size": 2519
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Heavyweight Champ.json",
+     "sha256": "a5033a7663d273c3a1c564165c899a06811301813bda833d631f07c14bbaba52",
+     "size": 252
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Heavyweight Champ.mra",
+     "sha256": "ff6ec9ad3262a089966fecb8f35869adcd914ac1f74d2a0fcca0cf8e2004dbea",
+     "size": 2789
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Lock On.json",
+     "sha256": "00382063e9f2284064396acfad22c89da737eb583580e16082ebfb2210e481cd",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Lock On.mra",
+     "sha256": "e356d1fae5fbe8a03c7395e982e67ebd932317c44e6fa880a6f6312651c0d646",
+     "size": 1716
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/MVP.json",
+     "sha256": "34c72283ac481a37830b3cecfc64bae38939c6513913c766c7e5166e3a772971",
+     "size": 248
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/MVP.mra",
+     "sha256": "f2410368cc3c6a80c0717b33ca73f6b6231c8ab98230065d67071107909e724c",
+     "size": 2565
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Major League.json",
+     "sha256": "55245eeb6988b8e767f011659f39fe098be73da51652a4039720422d86d58a7d",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Major League.mra",
+     "sha256": "b8ed98cb176bcf60539370637f188339a258b8bc080e988b060a77b4c222481a",
+     "size": 2075
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Passing Shot.json",
+     "sha256": "1cee12b740d72fd549224a6e96493b34a84f274689a60ccd5639a6ac51ef8173",
+     "size": 252
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Passing Shot.mra",
+     "sha256": "8202a5ee7cb22a7a43b4489bfdde841348720a53a090883f4891d7d510014431",
+     "size": 1989
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Quartet.json",
+     "sha256": "fba7c8e3cc5ba7b11a09325736c750ddccc00805833d1779289f21fffa95e0bc",
+     "size": 252
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Quartet.mra",
+     "sha256": "e1d46f5c860330c73c2b417f0a3a90b4b1db4bcd3f55b625fa092cf6ff000398",
+     "size": 2161
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Riot City.json",
+     "sha256": "bdc377cfc0f33cae3cbc1441389c63816cf421ac32c2ad9c73bbe39e0da9b017",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Riot City.mra",
+     "sha256": "eb260f0d0f78d9c6b2cba215751b7ab4c9bee2c801975c38684cb9a1d45b1470",
+     "size": 2609
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/RyuKyu.json",
+     "sha256": "eac3552e8a559632b3542c2ea3dddd1d49551bb4b8e2acde71d6e5ae381f7413",
+     "size": 251
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/RyuKyu.mra",
+     "sha256": "4708fa86873a931a99362b825b1766efc76e96dead7f7ad028a87da225f8ebf4",
+     "size": 1605
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/SDI - Strategic Defense Initiative.json",
+     "sha256": "bb519b9d732fab6c9136550d5feed27c804627c33f3da9f2fe1a38f9964cd825",
+     "size": 248
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/SDI - Strategic Defense Initiative.mra",
+     "sha256": "d0ba509306e35921f0e4516ca0e08402d29b3a9b92bacc4b65b63e9af1ef4142",
+     "size": 2511
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Shinobi.json",
+     "sha256": "78133ade6db1cdaccdd9ea4ab919b78d793613731bffc38fdeb8b58158948ed3",
+     "size": 252
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Shinobi.mra",
+     "sha256": "9182eb3a63ae815d74269faa7586753a0f1974dd594bcd9f9d1ca5810461c01d",
+     "size": 2525
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Snapper.json",
+     "sha256": "fba54e3da60df85fc5263d4d13573448588ee4c3576fc33876b027011b957307",
+     "size": 252
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Snapper.mra",
+     "sha256": "8ba410fbd44844300edf7f6b2ce938098da31926e2fb5561c884d4e7d7b557ac",
+     "size": 1018
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Sonic Boom.json",
+     "sha256": "904e0e94ffbe90de01aafbfbe377a41497d22e24942051a9b6ab9dba361952c1",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Sonic Boom.mra",
+     "sha256": "41a93fce219f0d3aa6fa26c0efa15c19303496a82796b35b4595d689e41b1be4",
+     "size": 2011
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Sukeban Jansi Ryuko.json",
+     "sha256": "c95aab7eab3399194907bd0df4adfc5af1c6f92abf7f87c285a7d8e686c02b6d",
+     "size": 252
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Sukeban Jansi Ryuko.mra",
+     "sha256": "e8d05de0f9cb470b315757d44edb37bcdde893de611e85f6bce9073851d4f8d8",
+     "size": 2237
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Tetris.json",
+     "sha256": "b4bade28adf190fdd98564fdb0a700d0252199329ff0e7baa4dfafbdb4de839f",
+     "size": 251
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Tetris.mra",
+     "sha256": "7e3787d3f7858d4aa85b5afc4df438ff55a837a7b1b5629aad19d7da92a04cb9",
+     "size": 1324
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/The Destroyer From Jail.json",
+     "sha256": "918305479f311bafd9bf7e8e65ea6729ce47e94d9d01c409979e63c1808badf2",
+     "size": 251
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/The Destroyer From Jail.mra",
+     "sha256": "37fd8ba0b2c5e355e7b6d1db8e5c6d0632b43c66b03cff63d736dc6eedc396d8",
+     "size": 2108
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Time Scanner.json",
+     "sha256": "17966978890fefd185aaccdbb8b6801e7c29773e9862ea36530ce4abdb7dd581",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Time Scanner.mra",
+     "sha256": "b6511202e10fca693ea9f0a01ac9329116cc92c9cf329ff8ef9476ade026dbb0",
+     "size": 2173
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Toryumon.json",
+     "sha256": "0392e5f9b24eeb75ee9af9b7a02a4651234dfe142f232e12583f055acdafd34c",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Toryumon.mra",
+     "sha256": "bedf1241d0b6964000114d876be5129f649db83a14fc2582ad40fda8ca323a77",
+     "size": 1642
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Tough Turf.json",
+     "sha256": "cefcb31b6b49dd195cddcd19741b9515faa35417df362de25447079121e5a024",
+     "size": 250
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Tough Turf.mra",
+     "sha256": "d4e0abee10ff36210eee13b9b97d3bb4a69e18d4f3c60d196ec35bbc1a40e3e4",
+     "size": 2060
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Waku Waku Ultraman Racing.json",
+     "sha256": "1ad5b95a9fe092fa65f6522e6d02be8817a87b124485a3aadd15571422ac023e",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Waku Waku Ultraman Racing.mra",
+     "sha256": "ac534492af754d97345e296fe4ecf89936d6b77a24862924055d68686ab194d0",
+     "size": 2495
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Wanpaku Fishing.json",
+     "sha256": "7e876093f75c089d39c3448ee67ae7d9783f3ca93635aa0ecaa12a0e421523d8",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Wanpaku Fishing.mra",
+     "sha256": "1425a43d3b60ca870fdf7508a60500c409da82d9dcc77071ea1532003963c153",
+     "size": 2630
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Wonder Boy III - Monster Lair.json",
+     "sha256": "e327e9f11b65438d03e2475b2abb9d02a492c1b01f3e29480f3787134feccd5c",
+     "size": 248
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Wonder Boy III - Monster Lair.mra",
+     "sha256": "e28c76b16d43e640f0bfe3a45cb6528002b8cc15f296967d4555ce3f2f05dcd8",
+     "size": 1887
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Wrestle War.json",
+     "sha256": "d33d1c276c56d496257299fb70f067591004b75fd68df1b0ea57fbd27ad21aa9",
+     "size": 253
+    },
+    {
+     "path": "Assets/segas16/bazset.SegaSystem16/Wrestle War.mra",
+     "sha256": "f0d7284273ea48cefa17b60ae2ce7d19128e74e525d67a3066bd36b9c672912c",
+     "size": 2185
+    },
+    {
+     "path": "Assets/segas16/common/README.txt",
+     "sha256": "7392c700a44c712fdb8c76a24ec2f70d530be3fb3a31504ae2ce80f533be4447",
+     "size": 67
+    },
+    {
+     "path": "Cores/bazset.SegaSystem16/LICENSE.txt",
+     "sha256": "36620ff232a42ab150f9928dfb1772da877f4bd758f060e47f5fa5a46525e514",
+     "size": 48202
+    },
+    {
+     "path": "Cores/bazset.SegaSystem16/audio.json",
+     "sha256": "22d9536084f85980842ae4a1b09501c1d139354695dfc2a330cd512bf87f674f",
+     "size": 45
+    },
+    {
+     "path": "Cores/bazset.SegaSystem16/core.json",
+     "sha256": "67322e74f5ca797f0b09ada10beb4e974ba54c6bd01fb15ecc82b96f35152734",
+     "size": 857
+    },
+    {
+     "path": "Cores/bazset.SegaSystem16/data.json",
+     "sha256": "75cb9c754203197d5a42b52942ab616ea96189d0b14d4d6c18480096eae451c7",
+     "size": 556
+    },
+    {
+     "path": "Cores/bazset.SegaSystem16/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.SegaSystem16/info.txt",
+     "sha256": "e8c7299e84d4b8776499b868e077dc500d79e9e33c276e0817f698a00dbd3ac2",
+     "size": 129
+    },
+    {
+     "path": "Cores/bazset.SegaSystem16/input.json",
+     "sha256": "ef8a71f297af73808b47ad2a1a009b73a4d000c8bb358a4ead6b518869e0acc1",
+     "size": 1020
+    },
+    {
+     "path": "Cores/bazset.SegaSystem16/interact.json",
+     "sha256": "a87d3492c9dd76c7de084c3c5dbe3a504b5b43c6af6c6397419d859053d22712",
+     "size": 89
+    },
+    {
+     "path": "Cores/bazset.SegaSystem16/s16a.rbf_r",
+     "sha256": "c29b02b1d89428c2fc22affe5fbfccbb5cd59c8a441fcad103ec973fe94fbdff",
+     "size": 1814832
+    },
+    {
+     "path": "Cores/bazset.SegaSystem16/s16b.rbf_r",
+     "sha256": "b28ee9f35606367186085f626c52a6852788b9798a426a39b29e9d22477ec633",
+     "size": 2037356
+    },
+    {
+     "path": "Cores/bazset.SegaSystem16/variants.json",
+     "sha256": "872668fd31f159c9c35957b75b0f9bffffc052e04aa796506de5f2afa90745bd",
+     "size": 72
+    },
+    {
+     "path": "Cores/bazset.SegaSystem16/video.json",
+     "sha256": "e99cc8e22c9cbaaeeda029151cd521db4f174b5edba81c7dd7b456565c2b062a",
+     "size": 786
+    },
+    {
+     "path": "Platforms/_images/segas16.bin",
+     "sha256": "af36868add931da3dbc49cfcc7fe921eaa377dbd5cbcc11ed79cdc7fd73f0fe1",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/segas16.json",
+     "sha256": "8b99da628ab21c2eda3045bab1d235b10c379da7ff996e35a34894cd81fe13fe",
+     "size": 140
+    }
+   ],
+   "adapter": "adapters/by-sha256/99acb54cd11ed6f0f0fce315e17ff26d4b10803691a11336287fd2a2b2d3b20b/sega_system_16.exe",
+   "adapter_sha256": "99acb54cd11ed6f0f0fce315e17ff26d4b10803691a11336287fd2a2b2d3b20b",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Golden Axe",
+     "output": "Assets/segas16/common/goldnaxe.rom",
+     "canonical_output": "Assets/segas16/common/goldnaxe.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "goldnaxe.zip"
+     ],
+     "sha256": "14e11702835f11f4ade3bb87e0e29f60d3f1409f9bbf6d2e3e5c3668b1319e8d",
+     "size": 5374080
+    },
+    {
+     "title": "Action Fighter",
+     "output": "Assets/segas16/common/afighter.rom",
+     "canonical_output": "Assets/segas16/common/afighter.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "afighter.zip"
+     ],
+     "sha256": "549e8c0c26352112020714753ff33f7244e535d8443c6de72ab7d121ce39c5e1",
+     "size": 1228928
+    },
+    {
+     "title": "Action Fighter (FD1089B 317-Unknown)",
+     "output": "Assets/segas16/common/afighterc.rom",
+     "canonical_output": "Assets/segas16/common/afighterc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "afighterc.zip",
+      "afighter.zip"
+     ],
+     "sha256": "052d3f20b6beb488a6110f38be71e9b4250defc0b3db1fe867fd3b1a465c3d40",
+     "size": 1228928
+    },
+    {
+     "title": "Action Fighter (FD1089B 317-Unknown, Analog Controls)",
+     "output": "Assets/segas16/common/afighterd.rom",
+     "canonical_output": "Assets/segas16/common/afighterd.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "afighterd.zip",
+      "afighter.zip"
+     ],
+     "sha256": "4d7790e0b84444bc1aa3c38eb518954d657b20c1f8b349f2b288ca89c37b6979",
+     "size": 1228928
+    },
+    {
+     "title": "Action Fighter (System 16B, FD1089A 317-0018)",
+     "output": "Assets/segas16/common/afighterh.rom",
+     "canonical_output": "Assets/segas16/common/afighterh.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "afighterh.zip",
+      "afighter.zip"
+     ],
+     "sha256": "f2e5097259146d42644c185a4d380475072828b677042732e69b89e504085e2d",
+     "size": 4423808
+    },
+    {
+     "title": "Action Fighter (System 16B, FD1089B 317-Unknown)",
+     "output": "Assets/segas16/common/afighterg.rom",
+     "canonical_output": "Assets/segas16/common/afighterg.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "afighterg.zip",
+      "afighter.zip"
+     ],
+     "sha256": "aaa100c956cf42d24f948df8f3c7e46050e863f8a315ba1d463f6ba5d2873b57",
+     "size": 4423808
+    },
+    {
+     "title": "Action Fighter (System 16B, FD1089B 317-Unknown, Analog Controls)",
+     "output": "Assets/segas16/common/afighterf.rom",
+     "canonical_output": "Assets/segas16/common/afighterf.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "afighterf.zip",
+      "afighter.zip"
+     ],
+     "sha256": "85373d5b0bd924c82bdb126ddd309aba90a05e3160eeabc1b2e4a990dbd01dee",
+     "size": 4423808
+    },
+    {
+     "title": "Action Fighter (System 16B, Unprotected, Analog Controls)",
+     "output": "Assets/segas16/common/afightere.rom",
+     "canonical_output": "Assets/segas16/common/afightere.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "afightere.zip",
+      "afighter.zip"
+     ],
+     "sha256": "c43d3e8f9ce598dbad450a4d8194f96c70f068c3cb5be718fac0c7fcf8dd028e",
+     "size": 4423808
+    },
+    {
+     "title": "Action Fighter (Unprotected)",
+     "output": "Assets/segas16/common/afightera.rom",
+     "canonical_output": "Assets/segas16/common/afightera.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "afightera.zip",
+      "afighter.zip"
+     ],
+     "sha256": "991be9998b86498b19a7217a4df8d3309b12d39ee14675bdb28a3132c3dfe63c",
+     "size": 1212544
+    },
+    {
+     "title": "Action Fighter (Unprotected, Analog Controls)",
+     "output": "Assets/segas16/common/afighterb.rom",
+     "canonical_output": "Assets/segas16/common/afighterb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "afighterb.zip",
+      "afighter.zip"
+     ],
+     "sha256": "28f505e87324a1a8b14a57bd48b49a0b8319bb3252edc06e8136a4437d6158cf",
+     "size": 1212544
+    },
+    {
+     "title": "Alex Kidd- The Lost Stars",
+     "output": "Assets/segas16/common/alexkidd.rom",
+     "canonical_output": "Assets/segas16/common/alexkidd.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "alexkidd.zip"
+     ],
+     "sha256": "689822f2c06a8690361303bccf9238e85c55e89cb8f5fbf01c13102f94b01627",
+     "size": 1213568
+    },
+    {
+     "title": "Alex Kidd- The Lost Stars (Set 1, FD1089A 317-0021)",
+     "output": "Assets/segas16/common/alexkidd1.rom",
+     "canonical_output": "Assets/segas16/common/alexkidd1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "alexkidd1.zip",
+      "alexkidd.zip"
+     ],
+     "sha256": "4faa57864b9cd4772bfa1a692863ab450ebcba5f59459ee361d19375f9be04a1",
+     "size": 1228928
+    },
+    {
+     "title": "Alien Syndrome",
+     "output": "Assets/segas16/common/aliensyn.rom",
+     "canonical_output": "Assets/segas16/common/aliensyn.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "aliensyn.zip"
+     ],
+     "sha256": "46a9365a25c34c3ce5b00efdc4a2b3fabed93c2486516cc367b9241cddebb7e1",
+     "size": 5406848
+    },
+    {
+     "title": "Alien Syndrome (Set 1, Japan, Old, System 16A, FD1089A 317-0033)",
+     "output": "Assets/segas16/common/aliensynjo.rom",
+     "canonical_output": "Assets/segas16/common/aliensynjo.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "aliensynjo.zip",
+      "aliensyn.zip"
+     ],
+     "sha256": "69a997ffddab8104cc4013ee3ed56dc5ab721282a2551d6320d3644131a6b646",
+     "size": 1228928
+    },
+    {
+     "title": "Alien Syndrome (Set 2, System 16A, FD1089A 317-0033)",
+     "output": "Assets/segas16/common/aliensyn2.rom",
+     "canonical_output": "Assets/segas16/common/aliensyn2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "aliensyn2.zip",
+      "aliensyn.zip"
+     ],
+     "sha256": "2fb90f651923d71f7c734e95d0298cd4057e230b56ccdac8d5277b5e088493b4",
+     "size": 1228928
+    },
+    {
+     "title": "Alien Syndrome (Set 3, System 16B, FD1089A 317-0033)",
+     "output": "Assets/segas16/common/aliensyn3.rom",
+     "canonical_output": "Assets/segas16/common/aliensyn3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "aliensyn3.zip",
+      "aliensyn.zip"
+     ],
+     "sha256": "9a4c33bc3395f9bf76ec1852e61c60686e5bf37399452b819d035407150641d9",
+     "size": 5406848
+    },
+    {
+     "title": "Alien Syndrome (Set 5, System 16A, FD1089B 317-0037)",
+     "output": "Assets/segas16/common/aliensyn5.rom",
+     "canonical_output": "Assets/segas16/common/aliensyn5.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "aliensyn5.zip",
+      "aliensyn.zip"
+     ],
+     "sha256": "244b4785156d23d0ffae35340e7129096ae6f48c63a03015e2d46983119639fd",
+     "size": 1228928
+    },
+    {
+     "title": "Alien Syndrome (Set 6, Japan, New, System 16B, FD1089A 317-0033)",
+     "output": "Assets/segas16/common/aliensynj.rom",
+     "canonical_output": "Assets/segas16/common/aliensynj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "aliensynj.zip",
+      "aliensyn.zip"
+     ],
+     "sha256": "21a655ad2f6e92afabe73e07dfd167fcf3a437444fd1b0d81191b91d3878972b",
+     "size": 5406848
+    },
+    {
+     "title": "Alien Syndrome (Set 7, System 16B, MC-8123B 317-00xx)",
+     "output": "Assets/segas16/common/aliensyn7.rom",
+     "canonical_output": "Assets/segas16/common/aliensyn7.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "aliensyn7.zip",
+      "aliensyn.zip"
+     ],
+     "sha256": "7fa1f1cf88996c358aa90cb30879034b8e704182a4a1b31758069d43ecdd14f7",
+     "size": 5406848
+    },
+    {
+     "title": "Altered Beast",
+     "output": "Assets/segas16/common/altbeast.rom",
+     "canonical_output": "Assets/segas16/common/altbeast.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "altbeast.zip"
+     ],
+     "sha256": "290a5a73b0715ced1da677ba6ff90c2910907f6db9c12b0b93d844525100171e",
+     "size": 5505152
+    },
+    {
+     "title": "Altered Beast (Set 2) (MC-8123B 317-0066)",
+     "output": "Assets/segas16/common/altbeast2.rom",
+     "canonical_output": "Assets/segas16/common/altbeast2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "altbeast2.zip",
+      "altbeast.zip"
+     ],
+     "sha256": "23e4005cad5946b94f8bb974a99d1ac7d1f604366baa21624d8691cf91c70c83",
+     "size": 5505152
+    },
+    {
+     "title": "Altered Beast (Set 4) (MC-8123B 317-0066)",
+     "output": "Assets/segas16/common/altbeast4.rom",
+     "canonical_output": "Assets/segas16/common/altbeast4.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "altbeast4.zip",
+      "altbeast.zip"
+     ],
+     "sha256": "c8a2dc431fbbdd0b4f33ca348e692dc282d0bd8a715624da30bab9ec4ff7bd25",
+     "size": 5505152
+    },
+    {
+     "title": "Altered Beast (Set 5) (Bootleg Of FD1094 317-0069 Set)",
+     "output": "Assets/segas16/common/altbeast5d.rom",
+     "canonical_output": "Assets/segas16/common/altbeast5d.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "altbeast5d.zip",
+      "altbeast.zip"
+     ],
+     "sha256": "75d21c24bc5c264129c8e6bb538412cf75fe81c7995d09b1f9ae4ffe2098ed90",
+     "size": 5505152
+    },
+    {
+     "title": "Altered Beast (Set 5) (FD1094 317-0069)",
+     "output": "Assets/segas16/common/altbeast5.rom",
+     "canonical_output": "Assets/segas16/common/altbeast5.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "altbeast5.zip",
+      "altbeast.zip"
+     ],
+     "sha256": "8b2be8b6009dfc84f2df6c45f0ab915476624794ae13c17b8232cc74c2f227f3",
+     "size": 5505152
+    },
+    {
+     "title": "Altered Beast (Set 6) (8751 317-0076)",
+     "output": "Assets/segas16/common/altbeast6.rom",
+     "canonical_output": "Assets/segas16/common/altbeast6.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "altbeast6.zip",
+      "altbeast.zip"
+     ],
+     "sha256": "9b63fa3006cda74795d71e1eedb5ceb7b9457fdeda7c34c199e12b0791524055",
+     "size": 5505152
+    },
+    {
+     "title": "Atomic Point",
+     "output": "Assets/segas16/common/atomicp.rom",
+     "canonical_output": "Assets/segas16/common/atomicp.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "atomicp.zip"
+     ],
+     "sha256": "cc2e30ad277360e354174f6d38869befd187a387e2089c1f8bddb6aa8fadff74",
+     "size": 2654336
+    },
+    {
+     "title": "Aurail",
+     "output": "Assets/segas16/common/aurail.rom",
+     "canonical_output": "Assets/segas16/common/aurail.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "aurail.zip"
+     ],
+     "sha256": "060c3b160aafd830a35d283a257ada33e4e81a6297ee72b0e20c27c2384f1896",
+     "size": 5374080
+    },
+    {
+     "title": "Aurail (Set 1, Japan) (Bootleg Of FD1089A 317-0167 Set)",
+     "output": "Assets/segas16/common/aurailjd.rom",
+     "canonical_output": "Assets/segas16/common/aurailjd.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "aurailjd.zip",
+      "aurail.zip"
+     ],
+     "sha256": "790bf56ecd6442a651908d0605d355ac277dfa8d6c4bfb7dccc56d20bab173a2",
+     "size": 5505152
+    },
+    {
+     "title": "Aurail (Set 1, Japan) (FD1089A 317-0167)",
+     "output": "Assets/segas16/common/aurailj.rom",
+     "canonical_output": "Assets/segas16/common/aurailj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "aurailj.zip",
+      "aurail.zip"
+     ],
+     "sha256": "0a3d589da066fea969cf1b911bc18dfea6bc56af77db1196534024832f2d69c7",
+     "size": 5505152
+    },
+    {
+     "title": "Aurail (Set 2, World) (Bootleg Of FD1089B 317-0168 Set)",
+     "output": "Assets/segas16/common/aurail1d.rom",
+     "canonical_output": "Assets/segas16/common/aurail1d.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "aurail1d.zip",
+      "aurail.zip"
+     ],
+     "sha256": "02295fef2fdceb5bdff68a52b565b738359b2f443abf60a4ef6d1f8b4f5304cf",
+     "size": 5505152
+    },
+    {
+     "title": "Aurail (Set 2, World) (FD1089B 317-0168)",
+     "output": "Assets/segas16/common/aurail1.rom",
+     "canonical_output": "Assets/segas16/common/aurail1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "aurail1.zip",
+      "aurail.zip"
+     ],
+     "sha256": "ac8ba264abae79b1cb123da6b869917be9293b328b7cb59b684ebfe4d11f2780",
+     "size": 5505152
+    },
+    {
+     "title": "Bay Route",
+     "output": "Assets/segas16/common/bayroute.rom",
+     "canonical_output": "Assets/segas16/common/bayroute.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "bayroute.zip"
+     ],
+     "sha256": "cdfb16c927c079e48a333785ac516703701dac21feceb2bfb2ac5d7b32e10d77",
+     "size": 5505152
+    },
+    {
+     "title": "Bay Route (Set 1, US) (Unprotected)",
+     "output": "Assets/segas16/common/bayroute1.rom",
+     "canonical_output": "Assets/segas16/common/bayroute1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "bayroute1.zip",
+      "bayroute.zip"
+     ],
+     "sha256": "1276d8e0d4b0a22024a6c2e15cf400fb6d12f4a0d64743257b2ac83212d9e63e",
+     "size": 5505152
+    },
+    {
+     "title": "Bay Route (Set 2, Japan) (Bootleg Of FD1094 317-0115 Set)",
+     "output": "Assets/segas16/common/bayroutejd.rom",
+     "canonical_output": "Assets/segas16/common/bayroutejd.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "bayroutejd.zip",
+      "bayroute.zip"
+     ],
+     "sha256": "901622fb589b39236572c290184bb3b96c08f26d083e5e62bb2299414b54a0dc",
+     "size": 5505152
+    },
+    {
+     "title": "Bay Route (Set 2, Japan) (FD1094 317-0115)",
+     "output": "Assets/segas16/common/bayroutej.rom",
+     "canonical_output": "Assets/segas16/common/bayroutej.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "bayroutej.zip",
+      "bayroute.zip"
+     ],
+     "sha256": "e421c9a11efd74c70c4cd3659089b526b91e88a3c1c22a8240e927df213490ba",
+     "size": 5505152
+    },
+    {
+     "title": "Bay Route (Set 3, World) (Bootleg Of FD1094 317-0116 Set)",
+     "output": "Assets/segas16/common/bayrouted.rom",
+     "canonical_output": "Assets/segas16/common/bayrouted.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "bayrouted.zip",
+      "bayroute.zip"
+     ],
+     "sha256": "b3c4478a004c2516928acdac2e26c462d058e230d4cccfd3c2bf69194eb0263c",
+     "size": 5505152
+    },
+    {
+     "title": "Body Slam",
+     "output": "Assets/segas16/common/bodyslam.rom",
+     "canonical_output": "Assets/segas16/common/bodyslam.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "bodyslam.zip"
+     ],
+     "sha256": "f806ef3bd5e583b919bcaa03e9497a131783f3facac87addd3d87901f78662d7",
+     "size": 1224832
+    },
+    {
+     "title": "Bullet",
+     "output": "Assets/segas16/common/bullet.rom",
+     "canonical_output": "Assets/segas16/common/bullet.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "bullet.zip"
+     ],
+     "sha256": "fc6f9efe988aaa4385c0c6051b3b7b57e48847ed5533a5ba4125dcc794182fa5",
+     "size": 5275776
+    },
+    {
+     "title": "Bullet (Bootleg Of FD1094 317-0041 Set)",
+     "output": "Assets/segas16/common/bulletd.rom",
+     "canonical_output": "Assets/segas16/common/bulletd.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "bulletd.zip",
+      "bullet.zip"
+     ],
+     "sha256": "2bca328c626153b554cc173da2162334c8ec230bdcc648c405924ff34b0d7d9a",
+     "size": 5275776
+    },
+    {
+     "title": "Center Court (World, 4 Players, Prototype) (MC-8123B)",
+     "output": "Assets/segas16/common/cencourt.rom",
+     "canonical_output": "Assets/segas16/common/cencourt.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "cencourt.zip",
+      "passsht.zip"
+     ],
+     "sha256": "3650345122467bd27030e392cf05e3fac4783adb79a2cf5a04b8cba1e5e725c4",
+     "size": 5472384
+    },
+    {
+     "title": "Cotton",
+     "output": "Assets/segas16/common/cotton.rom",
+     "canonical_output": "Assets/segas16/common/cotton.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "cotton.zip"
+     ],
+     "sha256": "61a8dbab1e6e3a3aad8c225026f8e6347d4ea941ea073c9c7dc47798415fe50c",
+     "size": 5374080
+    },
+    {
+     "title": "Cotton (Set 1, Japan, Rev A) (Bootleg Of FD1094 317-0179a Set)",
+     "output": "Assets/segas16/common/cottonjad.rom",
+     "canonical_output": "Assets/segas16/common/cottonjad.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "cottonjad.zip",
+      "cotton.zip"
+     ],
+     "sha256": "c149c345574f42df321ddd92b62d60af6c7772f4afb2d9c0f444e625e2ed8e0d",
+     "size": 5374080
+    },
+    {
+     "title": "Cotton (Set 1, Japan, Rev A) (FD1094 317-0179a)",
+     "output": "Assets/segas16/common/cottonja.rom",
+     "canonical_output": "Assets/segas16/common/cottonja.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "cottonja.zip",
+      "cotton.zip"
+     ],
+     "sha256": "576e8e94a0772bcf46739f643a2131fa9ea2857243eb8432baa5a9f89215da19",
+     "size": 5374080
+    },
+    {
+     "title": "Cotton (Set 2, Japan, Rev B) (Bootleg Of FD1094 317-0179b Set)",
+     "output": "Assets/segas16/common/cottonjd.rom",
+     "canonical_output": "Assets/segas16/common/cottonjd.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "cottonjd.zip",
+      "cotton.zip"
+     ],
+     "sha256": "8c4d63a942b61c8121f4e717ed38d69f569cf8d6a6805a11afade4ec1097fe17",
+     "size": 5374080
+    },
+    {
+     "title": "Cotton (Set 2, Japan, Rev B) (FD1094 317-0179b)",
+     "output": "Assets/segas16/common/cottonj.rom",
+     "canonical_output": "Assets/segas16/common/cottonj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "cottonj.zip",
+      "cotton.zip"
+     ],
+     "sha256": "7b302ffa9a4d4c4b6cb876cfabdba00350fb755e551922a8df0341fc5df39dd1",
+     "size": 5374080
+    },
+    {
+     "title": "Cotton (Set 3, US) (Bootleg Of FD1094 317-0180 Set)",
+     "output": "Assets/segas16/common/cottonud.rom",
+     "canonical_output": "Assets/segas16/common/cottonud.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "cottonud.zip",
+      "cotton.zip"
+     ],
+     "sha256": "f23a9f31c5283934657fdec038f1d1e26044773255207fcefe11922dc0436c9c",
+     "size": 5374080
+    },
+    {
+     "title": "Cotton (Set 3, US) (FD1094 317-0180)",
+     "output": "Assets/segas16/common/cottonu.rom",
+     "canonical_output": "Assets/segas16/common/cottonu.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "cottonu.zip",
+      "cotton.zip"
+     ],
+     "sha256": "43ad24516b4231eb0ef3c4590de79ca1ff92c89aee5d2432af7d5c3dc38d7a0f",
+     "size": 5374080
+    },
+    {
+     "title": "Cotton (Set 4, World) (Bootleg Of FD1094 317-0181a Set)",
+     "output": "Assets/segas16/common/cottond.rom",
+     "canonical_output": "Assets/segas16/common/cottond.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "cottond.zip",
+      "cotton.zip"
+     ],
+     "sha256": "c7268d6d2c37a7a36fa8144f3e2a623448e81ef467c5ecdb70679f3db873e48a",
+     "size": 5374080
+    },
+    {
+     "title": "Cyber Police ESWAT",
+     "output": "Assets/segas16/common/eswat.rom",
+     "canonical_output": "Assets/segas16/common/eswat.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "eswat.zip"
+     ],
+     "sha256": "596586c58c10718141028b0db21edacbee0b7ce227d12f1bc5268fbf37822e9e",
+     "size": 5505152
+    },
+    {
+     "title": "Cyber Police ESWAT (Set 1, Japan) (Bootleg Of FD1094 317-0131 Set)",
+     "output": "Assets/segas16/common/eswatj1d.rom",
+     "canonical_output": "Assets/segas16/common/eswatj1d.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "eswatj1d.zip",
+      "eswat.zip"
+     ],
+     "sha256": "2cf0816efdc0a5c18e7fa1286fd8207598e8dfd7a70d8767f82ffdb60f3049d0",
+     "size": 5505152
+    },
+    {
+     "title": "Cyber Police ESWAT (Set 1, Japan) (FD1094 317-0131)",
+     "output": "Assets/segas16/common/eswatj1.rom",
+     "canonical_output": "Assets/segas16/common/eswatj1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "eswatj1.zip",
+      "eswat.zip"
+     ],
+     "sha256": "8a90e2ad277204c7131a4d4ca2f4b10fe987318ecbc9a269b0c0b8687f324997",
+     "size": 5505152
+    },
+    {
+     "title": "Cyber Police ESWAT (Set 2, Japan) (Bootleg Of FD1094 317-0128 Set)",
+     "output": "Assets/segas16/common/eswatjd.rom",
+     "canonical_output": "Assets/segas16/common/eswatjd.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "eswatjd.zip",
+      "eswat.zip"
+     ],
+     "sha256": "958222d625b9f17d5cbe6f2261b1014d243eec5e8a07707b357139a634243415",
+     "size": 5505152
+    },
+    {
+     "title": "Cyber Police ESWAT (Set 2, Japan) (FD1094 317-0128)",
+     "output": "Assets/segas16/common/eswatj.rom",
+     "canonical_output": "Assets/segas16/common/eswatj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "eswatj.zip",
+      "eswat.zip"
+     ],
+     "sha256": "8039e7bb9a3e3bafaf2db97ecfc9650aa7f673f1159bc59cb598fe4e54164b36",
+     "size": 5505152
+    },
+    {
+     "title": "Cyber Police ESWAT (Set 3, US) (Bootleg Of FD1094 317-0129 Set)",
+     "output": "Assets/segas16/common/eswatud.rom",
+     "canonical_output": "Assets/segas16/common/eswatud.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "eswatud.zip",
+      "eswat.zip"
+     ],
+     "sha256": "bdf410b026a635fd58992cb5468d3d2d4cec257c26798d2d7daf3d14600dc0dd",
+     "size": 5505152
+    },
+    {
+     "title": "Cyber Police ESWAT (Set 3, US) (FD1094 317-0129)",
+     "output": "Assets/segas16/common/eswatu.rom",
+     "canonical_output": "Assets/segas16/common/eswatu.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "eswatu.zip",
+      "eswat.zip"
+     ],
+     "sha256": "5e34b455ea426054cb786045e42f72182aa78607a5e7c6a6fa3c01c4ccb85c2f",
+     "size": 5505152
+    },
+    {
+     "title": "Cyber Police ESWAT (Set 4, World) (Bootleg Of FD1094 317-0130 Set)",
+     "output": "Assets/segas16/common/eswatd.rom",
+     "canonical_output": "Assets/segas16/common/eswatd.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "eswatd.zip",
+      "eswat.zip"
+     ],
+     "sha256": "435c496f524685d7a481709a653dc1058ac08ecb73c1d2e6de0c00a784c19a9d",
+     "size": 5505152
+    },
+    {
+     "title": "Defense (System 16B, FD1089A 317-0028)",
+     "output": "Assets/segas16/common/defense.rom",
+     "canonical_output": "Assets/segas16/common/defense.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "defense.zip",
+      "sdi.zip"
+     ],
+     "sha256": "798ec429821e4f5ebf04b7c21eab34cf6ccca8955a8725c37f474b3dc0214d0f",
+     "size": 4391040
+    },
+    {
+     "title": "Dunk Shot",
+     "output": "Assets/segas16/common/dunkshot.rom",
+     "canonical_output": "Assets/segas16/common/dunkshot.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dunkshot.zip"
+     ],
+     "sha256": "bd89ddd2bb355faa733754e35c6ff25e388737ee161ae75468d3b7c0f319c3d5",
+     "size": 5406848
+    },
+    {
+     "title": "Dunk Shot (FD1089A 317-0022)",
+     "output": "Assets/segas16/common/dunkshoto.rom",
+     "canonical_output": "Assets/segas16/common/dunkshoto.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dunkshoto.zip",
+      "dunkshot.zip"
+     ],
+     "sha256": "e43efa9e5fec61edc9a1aed266462205d95754fe2b8a8978440308ded020e110",
+     "size": 5406848
+    },
+    {
+     "title": "Dunk Shot (Rev A, FD1089A 317-0022)",
+     "output": "Assets/segas16/common/dunkshota.rom",
+     "canonical_output": "Assets/segas16/common/dunkshota.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dunkshota.zip",
+      "dunkshot.zip"
+     ],
+     "sha256": "12a4a622c6e6973409964132e9a8c04ae5a5a4c7f5a4970a1b571ba75fe830a6",
+     "size": 5406848
+    },
+    {
+     "title": "Dynamite Dux",
+     "output": "Assets/segas16/common/ddux.rom",
+     "canonical_output": "Assets/segas16/common/ddux.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ddux.zip"
+     ],
+     "sha256": "e3e857212a68c201ce36e16de623fe99f2b6a930e25ea570762615240400f4b6",
+     "size": 4456576
+    },
+    {
+     "title": "Dynamite Dux (Set 1, World) (8751 317-0095)",
+     "output": "Assets/segas16/common/ddux1.rom",
+     "canonical_output": "Assets/segas16/common/ddux1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ddux1.zip",
+      "ddux.zip"
+     ],
+     "sha256": "647d0549ce18d3d8cac69a33580723f592a4b5f277f82bb88b6e038e51f36060",
+     "size": 4456576
+    },
+    {
+     "title": "Dynamite Dux (Set 2, Japan) (Bootleg Of FD1094 317-0094 Set)",
+     "output": "Assets/segas16/common/dduxjd.rom",
+     "canonical_output": "Assets/segas16/common/dduxjd.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dduxjd.zip",
+      "ddux.zip"
+     ],
+     "sha256": "a9535dd739d2cedc043e55d79ff3292655c7f6942a83a41f943c4f5de652174a",
+     "size": 4456576
+    },
+    {
+     "title": "Dynamite Dux (Set 2, Japan) (FD1094 317-0094)",
+     "output": "Assets/segas16/common/dduxj.rom",
+     "canonical_output": "Assets/segas16/common/dduxj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dduxj.zip",
+      "ddux.zip"
+     ],
+     "sha256": "0026468c48e2e3e4dada2e977058a777536a33a6cc0fe900b16235a364a24cd0",
+     "size": 4456576
+    },
+    {
+     "title": "Dynamite Dux (Set 3, World) (Bootleg Of FD1094 317-0096 Set)",
+     "output": "Assets/segas16/common/dduxd.rom",
+     "canonical_output": "Assets/segas16/common/dduxd.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dduxd.zip",
+      "ddux.zip"
+     ],
+     "sha256": "d703b56c681bfa754f57cde7cb79038075cd69090daa54daf64adbb737df4d11",
+     "size": 4456576
+    },
+    {
+     "title": "Fantasy Zone",
+     "output": "Assets/segas16/common/fantzone.rom",
+     "canonical_output": "Assets/segas16/common/fantzone.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "fantzone.zip"
+     ],
+     "sha256": "1b3a5d210c35342c673051fbcbb8b2af6da4aaf7fa5fd121339c5cdb3f8ba74d",
+     "size": 1212544
+    },
+    {
+     "title": "Fantasy Zone (317-5000)",
+     "output": "Assets/segas16/common/fantzonep.rom",
+     "canonical_output": "Assets/segas16/common/fantzonep.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "fantzonep.zip",
+      "fantzone.zip"
+     ],
+     "sha256": "65489c006b2248266361610c153c413a5261d1a7bf6e748a010f7502967764e6",
+     "size": 1212544
+    },
+    {
+     "title": "Fantasy Zone (FD1089B 317-0016)",
+     "output": "Assets/segas16/common/fantzonee.rom",
+     "canonical_output": "Assets/segas16/common/fantzonee.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "fantzonee.zip",
+      "fantzone.zip"
+     ],
+     "sha256": "95d903f7073e246be930078ae32f6af261266f276b3a6b766f621a972cc07685",
+     "size": 1228928
+    },
+    {
+     "title": "Fantasy Zone (Time Attack, Bootleg)",
+     "output": "Assets/segas16/common/fantzoneta.rom",
+     "canonical_output": "Assets/segas16/common/fantzoneta.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "fantzoneta.zip",
+      "fantzone.zip"
+     ],
+     "sha256": "29bf07e69f44faa04b142f3a0530975a498b86b7896435a3fe4db81c8bf158e7",
+     "size": 4849792
+    },
+    {
+     "title": "Fantasy Zone (Unprotected)",
+     "output": "Assets/segas16/common/fantzone1.rom",
+     "canonical_output": "Assets/segas16/common/fantzone1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "fantzone1.zip",
+      "fantzone.zip"
+     ],
+     "sha256": "a1ec24a305917782b265670592d0ed156246bdc64ca8f4b912d83b073078e5e4",
+     "size": 1212544
+    },
+    {
+     "title": "Fantasy Zone II - The Tears Of Opa-Opa",
+     "output": "Assets/segas16/common/fantzn2x.rom",
+     "canonical_output": "Assets/segas16/common/fantzn2x.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "fantzn2x.zip"
+     ],
+     "sha256": "16fa8a0e4fca8da72fd4095dbd335cf243e8adc4dad13a619bcd63e4f39d6f34",
+     "size": 5374080
+    },
+    {
+     "title": "Fantasy Zone II - The Tears Of Opa-Opa (System 16C Version, Prototype)",
+     "output": "Assets/segas16/common/fantzn2xp.rom",
+     "canonical_output": "Assets/segas16/common/fantzn2xp.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "fantzn2xp.zip",
+      "fantzn2x.zip"
+     ],
+     "sha256": "7add7a2d2b8c5d52e0ef0485f1fd7fed0fce1d78b91439de805259cb5c858d77",
+     "size": 5374080
+    },
+    {
+     "title": "Flash Point",
+     "output": "Assets/segas16/common/fpoint.rom",
+     "canonical_output": "Assets/segas16/common/fpoint.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "fpoint.zip"
+     ],
+     "sha256": "c9ce13cdcca3386c0f174ac2c9417d368d7ef3022369a946aeb9112a9b5451eb",
+     "size": 4259968
+    },
+    {
+     "title": "Flash Point (Japan, Bootleg Set 1)",
+     "output": "Assets/segas16/common/fpointbj.rom",
+     "canonical_output": "Assets/segas16/common/fpointbj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "fpointbj.zip",
+      "fpoint.zip"
+     ],
+     "sha256": "c8d4cc0f55b33ab31d60c6bea1bf679abe18476ab3e1276b3b55cfc0c6e28563",
+     "size": 4259968
+    },
+    {
+     "title": "Flash Point (Set 1, Japan) (Bootleg Of FD1094 317-0127A Set)",
+     "output": "Assets/segas16/common/fpoint1d.rom",
+     "canonical_output": "Assets/segas16/common/fpoint1d.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "fpoint1d.zip",
+      "fpoint.zip"
+     ],
+     "sha256": "aa88ab796594a214bb3ac2213d32357cae34aa3aa6ae07794034f07be1763335",
+     "size": 4259968
+    },
+    {
+     "title": "Flash Point (Set 1, Japan) (FD1094 317-0127A)",
+     "output": "Assets/segas16/common/fpoint1.rom",
+     "canonical_output": "Assets/segas16/common/fpoint1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "fpoint1.zip",
+      "fpoint.zip"
+     ],
+     "sha256": "edd94376a90cb31d551f990240cf085a3a3a83afc336c62d23db7c503138e4ec",
+     "size": 4259968
+    },
+    {
+     "title": "Flash Point (Set 2, Japan) (Bootleg Of FD1094 317-0127A Set)",
+     "output": "Assets/segas16/common/fpointd.rom",
+     "canonical_output": "Assets/segas16/common/fpointd.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "fpointd.zip",
+      "fpoint.zip"
+     ],
+     "sha256": "c695a3317dd2ea0ddfb43f73179308d67363f1ab182a46ed9817a5dd47d141e4",
+     "size": 4259968
+    },
+    {
+     "title": "Flash Point (World, Bootleg)",
+     "output": "Assets/segas16/common/fpointbl.rom",
+     "canonical_output": "Assets/segas16/common/fpointbl.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "fpointbl.zip",
+      "fpoint.zip"
+     ],
+     "sha256": "be0ba79bbc39ef1600923a451946ee25336855ee4b513cd4eaa4ab51d7ac1914",
+     "size": 4259968
+    },
+    {
+     "title": "Golden Axe (Set 1, World) (Bootleg Of FD1094 317-0110 Set)",
+     "output": "Assets/segas16/common/goldnaxe1d.rom",
+     "canonical_output": "Assets/segas16/common/goldnaxe1d.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "goldnaxe1d.zip",
+      "goldnaxe.zip"
+     ],
+     "sha256": "132cd0109b6acbee9f900de26583f95bda53cadeafa4dfe48bca97a411c0fa7b",
+     "size": 5374080
+    },
+    {
+     "title": "Golden Axe (Set 1, World) (FD1094 317-0110)",
+     "output": "Assets/segas16/common/goldnaxe1.rom",
+     "canonical_output": "Assets/segas16/common/goldnaxe1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "goldnaxe1.zip",
+      "goldnaxe.zip"
+     ],
+     "sha256": "8b1d80a78bcb24f4a88c8329f08016d692fe4045695e1197033b8684f8190577",
+     "size": 5374080
+    },
+    {
+     "title": "Golden Axe (Set 2, US) (8751 317-0112)",
+     "output": "Assets/segas16/common/goldnaxe2.rom",
+     "canonical_output": "Assets/segas16/common/goldnaxe2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "goldnaxe2.zip",
+      "goldnaxe.zip"
+     ],
+     "sha256": "d73a821b3f83c1946ce8e359c486f0ed551e5839dfe185cfe8b6cb9f8ac3e1d4",
+     "size": 5374080
+    },
+    {
+     "title": "Golden Axe (Set 3, World) (Bootleg Of FD1094 317-0120 Set)",
+     "output": "Assets/segas16/common/goldnaxe3d.rom",
+     "canonical_output": "Assets/segas16/common/goldnaxe3d.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "goldnaxe3d.zip",
+      "goldnaxe.zip"
+     ],
+     "sha256": "2ab3b032c081892add25eff7304bc35f56e3f6ba30867e98dbe5b6b3053a2f13",
+     "size": 5374080
+    },
+    {
+     "title": "Golden Axe (Set 3, World) (FD1094 317-0120)",
+     "output": "Assets/segas16/common/goldnaxe3.rom",
+     "canonical_output": "Assets/segas16/common/goldnaxe3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "goldnaxe3.zip",
+      "goldnaxe.zip"
+     ],
+     "sha256": "4fcb6d09295081f6390713e809b3b25c9fdc3bba6a4b091f2a95e272a62c65bf",
+     "size": 5374080
+    },
+    {
+     "title": "Golden Axe (Set 4, Japan) (Bootleg Of FD1094 317-0121 Set)",
+     "output": "Assets/segas16/common/goldnaxejd.rom",
+     "canonical_output": "Assets/segas16/common/goldnaxejd.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "goldnaxejd.zip",
+      "goldnaxe.zip"
+     ],
+     "sha256": "9f18b1d476c298aa453aa372a395550dfdaecf05dc48274048ba96eea34715b2",
+     "size": 5374080
+    },
+    {
+     "title": "Golden Axe (Set 4, Japan) (FD1094 317-0121)",
+     "output": "Assets/segas16/common/goldnaxej.rom",
+     "canonical_output": "Assets/segas16/common/goldnaxej.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "goldnaxej.zip",
+      "goldnaxe.zip"
+     ],
+     "sha256": "3e80b6f1cebfaf3296238fbfe45e580fb611bb1db26d158458e6466eecf77b58",
+     "size": 5374080
+    },
+    {
+     "title": "Golden Axe (Set 5, US) (Bootleg Of FD1094 317-0122 Set)",
+     "output": "Assets/segas16/common/goldnaxeud.rom",
+     "canonical_output": "Assets/segas16/common/goldnaxeud.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "goldnaxeud.zip",
+      "goldnaxe.zip"
+     ],
+     "sha256": "cf645639192e0edabcb8d19017ae3b0fe70050a1363259cff80cb497ef6ae3d1",
+     "size": 5374080
+    },
+    {
+     "title": "Golden Axe (Set 5, US) (FD1094 317-0122)",
+     "output": "Assets/segas16/common/goldnaxeu.rom",
+     "canonical_output": "Assets/segas16/common/goldnaxeu.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "goldnaxeu.zip",
+      "goldnaxe.zip"
+     ],
+     "sha256": "6a68e85459f8036b846a20f5aae5c75d377089865cc3534840a6b93e9392e08a",
+     "size": 5374080
+    },
+    {
+     "title": "Heavyweight Champ",
+     "output": "Assets/segas16/common/hwchamp.rom",
+     "canonical_output": "Assets/segas16/common/hwchamp.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "hwchamp.zip"
+     ],
+     "sha256": "70c4466c18387d5559cd43aa068f8ca647866778e7bb6ae9d57327a068d5cf0a",
+     "size": 5505152
+    },
+    {
+     "title": "Heavyweight Champ (Japan) (Bootleg Of FD1094 317-0046 Set)",
+     "output": "Assets/segas16/common/hwchampjd.rom",
+     "canonical_output": "Assets/segas16/common/hwchampjd.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "hwchampjd.zip",
+      "hwchamp.zip"
+     ],
+     "sha256": "cb9611b4d2370e7e7edf376468c2c03d9c16affc8503df75123838e0f4d39ddd",
+     "size": 5505152
+    },
+    {
+     "title": "Heavyweight Champ (Japan) (FD1094 317-0046)",
+     "output": "Assets/segas16/common/hwchampj.rom",
+     "canonical_output": "Assets/segas16/common/hwchampj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "hwchampj.zip",
+      "hwchamp.zip"
+     ],
+     "sha256": "75280c6396199e156a506e74bc2b43eb123f0f9d9ba6719debfc26f3108a9b50",
+     "size": 5505152
+    },
+    {
+     "title": "Heavyweight Champ (Set 2)",
+     "output": "Assets/segas16/common/hwchampa.rom",
+     "canonical_output": "Assets/segas16/common/hwchampa.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "hwchampa.zip",
+      "hwchamp.zip"
+     ],
+     "sha256": "94197dd6f4bf3b8322936917c34caf318331f18fb9192d5beeba88c2f9b2b592",
+     "size": 5505152
+    },
+    {
+     "title": "Juuouki (Set 1, Japan) (FD1094 317-0065)",
+     "output": "Assets/segas16/common/altbeastj1.rom",
+     "canonical_output": "Assets/segas16/common/altbeastj1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "altbeastj1.zip",
+      "altbeast.zip"
+     ],
+     "sha256": "655f31fee2db663ab6cf30e9b9ae1e751644d6448c57c16ddf60228dcf68e81f",
+     "size": 5505152
+    },
+    {
+     "title": "Juuouki (Set 3, Japan) (Bootleg Of FD1094 317-0068 Set)",
+     "output": "Assets/segas16/common/altbeastj3d.rom",
+     "canonical_output": "Assets/segas16/common/altbeastj3d.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "altbeastj3d.zip",
+      "altbeast.zip"
+     ],
+     "sha256": "0b6e4119f6707e597eb7a2a14c37ee6570745c2b0772fbd268b79ab08c5e3711",
+     "size": 5505152
+    },
+    {
+     "title": "Juuouki (Set 3, Japan) (FD1094 317-0068)",
+     "output": "Assets/segas16/common/altbeastj3.rom",
+     "canonical_output": "Assets/segas16/common/altbeastj3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "altbeastj3.zip",
+      "altbeast.zip"
+     ],
+     "sha256": "dee983fcd6f346623fbcbdd783458623f28e40ae72558c083b6e3536d7acfca0",
+     "size": 5505152
+    },
+    {
+     "title": "Juuouki (Set 7, Japan) (8751 317-0077)",
+     "output": "Assets/segas16/common/altbeastj.rom",
+     "canonical_output": "Assets/segas16/common/altbeastj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "altbeastj.zip",
+      "altbeast.zip"
+     ],
+     "sha256": "0c08c7816fad00f4e09ae61c581eac1a632e7f12a27fcabde819afb5061226d6",
+     "size": 5505152
+    },
+    {
+     "title": "Lock On",
+     "output": "Assets/segas16/common/lockonph.rom",
+     "canonical_output": "Assets/segas16/common/lockonph.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "lockonph.zip"
+     ],
+     "sha256": "28d17e19cde0475ab69634fbb2e76b1a9c74f1eba53835939a48cccc83211238",
+     "size": 5636224
+    },
+    {
+     "title": "MVP",
+     "output": "Assets/segas16/common/mvp.rom",
+     "canonical_output": "Assets/segas16/common/mvp.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mvp.zip"
+     ],
+     "sha256": "29b9d3c3d3fecd9cf60f53a0e4e988962cd901633725e33185c1f3383cf61689",
+     "size": 5505152
+    },
+    {
+     "title": "MVP (Set 1, Japan) (Bootleg Of FD1094 317-0142 Set)",
+     "output": "Assets/segas16/common/mvpjd.rom",
+     "canonical_output": "Assets/segas16/common/mvpjd.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mvpjd.zip",
+      "mvp.zip"
+     ],
+     "sha256": "77de3f67321b108d112dc737277f373f24dc376ab984eb786bfb44e32cb4d1e2",
+     "size": 5374080
+    },
+    {
+     "title": "MVP (Set 1, Japan) (FD1094 317-0142)",
+     "output": "Assets/segas16/common/mvpj.rom",
+     "canonical_output": "Assets/segas16/common/mvpj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mvpj.zip",
+      "mvp.zip"
+     ],
+     "sha256": "90b045976e7eeb9605ab81db7d3e548860aac6fc9b7b9dfdb6bc4efaa686cf24",
+     "size": 5374080
+    },
+    {
+     "title": "MVP (Set 2, US) (Bootleg Of FD1094 317-0143 Set)",
+     "output": "Assets/segas16/common/mvpd.rom",
+     "canonical_output": "Assets/segas16/common/mvpd.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mvpd.zip",
+      "mvp.zip"
+     ],
+     "sha256": "a7a76783d16bfd249900e5769d11b2b4662d4ff193f55f6c12468a3a163024e4",
+     "size": 5505152
+    },
+    {
+     "title": "Major League",
+     "output": "Assets/segas16/common/mjleague.rom",
+     "canonical_output": "Assets/segas16/common/mjleague.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mjleague.zip"
+     ],
+     "sha256": "ef16b1acecc3feb1adcad0283b7d6fabf5f0636df621ab2101e3fd236e2735be",
+     "size": 1213568
+    },
+    {
+     "title": "Passing Shot",
+     "output": "Assets/segas16/common/passsht.rom",
+     "canonical_output": "Assets/segas16/common/passsht.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "passsht.zip"
+     ],
+     "sha256": "a6db905bc1ca6ad0c18804cc2816690d7fbb3ff3dc71f2d2364833f0adc6db65",
+     "size": 5472384
+    },
+    {
+     "title": "Passing Shot (Japan, 4 Players) (Bootleg Of FD1094 317-0070 Set)",
+     "output": "Assets/segas16/common/passshtjd.rom",
+     "canonical_output": "Assets/segas16/common/passshtjd.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "passshtjd.zip",
+      "passsht.zip"
+     ],
+     "sha256": "b541402d15087a9e9bc85db76daf2fc9f200b2898142581b522cf7bf8eeed9d9",
+     "size": 5472384
+    },
+    {
+     "title": "Passing Shot (Japan, 4 Players) (FD1094 317-0070)",
+     "output": "Assets/segas16/common/passshtj.rom",
+     "canonical_output": "Assets/segas16/common/passshtj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "passshtj.zip",
+      "passsht.zip"
+     ],
+     "sha256": "d79358cdb5edc585bca25a1f8b7203e47bb30506cf6fcb9b51127079479a8fed",
+     "size": 5472384
+    },
+    {
+     "title": "Passing Shot (Japan, 4 Players, System 16A) (FD1094 317-0071)",
+     "output": "Assets/segas16/common/passsht16a.rom",
+     "canonical_output": "Assets/segas16/common/passsht16a.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "passsht16a.zip",
+      "passsht.zip"
+     ],
+     "sha256": "ea990349d4446544700a440fc06282e19b8fbd71e1df0d750404003364512077",
+     "size": 1228928
+    },
+    {
+     "title": "Passing Shot (World, 2 Players) (Bootleg Of FD1094 317-0080 Set)",
+     "output": "Assets/segas16/common/passshtd.rom",
+     "canonical_output": "Assets/segas16/common/passshtd.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "passshtd.zip",
+      "passsht.zip"
+     ],
+     "sha256": "f693bb0c7345e3766bb22f5f36b56cba9a2d970629fac549d5d11e896ee7ff25",
+     "size": 5472384
+    },
+    {
+     "title": "Passing Shot (World, 4 Players) (Bootleg Of FD1094 317-0074 Set)",
+     "output": "Assets/segas16/common/passshtad.rom",
+     "canonical_output": "Assets/segas16/common/passshtad.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "passshtad.zip",
+      "passsht.zip"
+     ],
+     "sha256": "190d4fedbd427d767eaf7cafe690bd1d28102832e4da8c151d9da8949b51788b",
+     "size": 5472384
+    },
+    {
+     "title": "Passing Shot (World, 4 Players) (FD1094 317-0074)",
+     "output": "Assets/segas16/common/passshta.rom",
+     "canonical_output": "Assets/segas16/common/passshta.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "passshta.zip",
+      "passsht.zip"
+     ],
+     "sha256": "0510defb7f57e27ed6b8e9819cf717b3a8211fcedec3feb4d234651895d9f28f",
+     "size": 5472384
+    },
+    {
+     "title": "Quartet",
+     "output": "Assets/segas16/common/quartet.rom",
+     "canonical_output": "Assets/segas16/common/quartet.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "quartet.zip"
+     ],
+     "sha256": "5a1af4f0c55a95b88f8259628dac9bb7a476bf300f4fb99a67e53878b4448647",
+     "size": 1224832
+    },
+    {
+     "title": "Quartet (8751 315-5194)",
+     "output": "Assets/segas16/common/quarteta.rom",
+     "canonical_output": "Assets/segas16/common/quarteta.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "quarteta.zip",
+      "quartet.zip"
+     ],
+     "sha256": "34bc67a725aba0b56b7902c4995807e7b5fc02f3050d39a5afecaf906cee6f57",
+     "size": 1224832
+    },
+    {
+     "title": "Quartet 2 (8751 317-0010)",
+     "output": "Assets/segas16/common/quartet2.rom",
+     "canonical_output": "Assets/segas16/common/quartet2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "quartet2.zip",
+      "quartet.zip"
+     ],
+     "sha256": "a4b4e17fde9b30c9ca45a585dd519ba1933621cf3955cd00e03eabbf9a75f18d",
+     "size": 1224832
+    },
+    {
+     "title": "Quartet 2 (Unprotected)",
+     "output": "Assets/segas16/common/quartet2a.rom",
+     "canonical_output": "Assets/segas16/common/quartet2a.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "quartet2a.zip",
+      "quartet.zip"
+     ],
+     "sha256": "6485cbc4c42613c8b8c719203e582e931b8c6245e550b581f674e732d3e9a4ed",
+     "size": 1213568
+    },
+    {
+     "title": "Riot City",
+     "output": "Assets/segas16/common/riotcity.rom",
+     "canonical_output": "Assets/segas16/common/riotcity.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "riotcity.zip"
+     ],
+     "sha256": "4929df1f10725bb02eac5adcfb237718fc6dd57a4c0d2829e59aab731244a57b",
+     "size": 5374080
+    },
+    {
+     "title": "RyuKyu",
+     "output": "Assets/segas16/common/ryukyu.rom",
+     "canonical_output": "Assets/segas16/common/ryukyu.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ryukyu.zip"
+     ],
+     "sha256": "0a2a5a9a8a38afba3ea9fc6813212d8e13bfe24d7bbe45925f14edf51554845c",
+     "size": 5374080
+    },
+    {
+     "title": "RyuKyu (Japan) (Bootleg Of FD1094 317-5023 Set)",
+     "output": "Assets/segas16/common/ryukyud.rom",
+     "canonical_output": "Assets/segas16/common/ryukyud.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ryukyud.zip",
+      "ryukyu.zip"
+     ],
+     "sha256": "fea098100f84519755760bf58b4c70cb931d2a933127253fc573b7780bf79d56",
+     "size": 5374080
+    },
+    {
+     "title": "RyuKyu (Japan) (FD1094 317-5023)",
+     "output": "Assets/segas16/common/ryukyua.rom",
+     "canonical_output": "Assets/segas16/common/ryukyua.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ryukyua.zip",
+      "ryukyu.zip"
+     ],
+     "sha256": "ad5f5f9468ffb8d7811678eda144810f5eb74d8a28375e47d750cc01578e2120",
+     "size": 5374080
+    },
+    {
+     "title": "SDI - Strategic Defense Initiative",
+     "output": "Assets/segas16/common/sdi.rom",
+     "canonical_output": "Assets/segas16/common/sdi.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sdi.zip"
+     ],
+     "sha256": "0b6786adb268b6b8ed0fbee4e2521aee98193ca330f01c40dd2a1ffee7058f1c",
+     "size": 1228928
+    },
+    {
+     "title": "SDI - Strategic Defense Initiative (Bootleg, Original Hardware)",
+     "output": "Assets/segas16/common/sdibl.rom",
+     "canonical_output": "Assets/segas16/common/sdibl.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sdibl.zip",
+      "sdi.zip"
+     ],
+     "sha256": "4a511e602785f4f0b835b6c68c9d6f2b5b528fd8fa6fb7bdbd7d8fa88e8eeb52",
+     "size": 4391040
+    },
+    {
+     "title": "SDI - Strategic Defense Initiative (Bootleg, Set 1)",
+     "output": "Assets/segas16/common/sdibl2.rom",
+     "canonical_output": "Assets/segas16/common/sdibl2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sdibl2.zip",
+      "sdi.zip"
+     ],
+     "sha256": "050302a343b18afc4784de9ecc32d32ef88af56c997334ea3f4a6c057b575823",
+     "size": 4391040
+    },
+    {
+     "title": "SDI - Strategic Defense Initiative (Bootleg, Set 2)",
+     "output": "Assets/segas16/common/sdibl3.rom",
+     "canonical_output": "Assets/segas16/common/sdibl3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sdibl3.zip",
+      "sdi.zip"
+     ],
+     "sha256": "3a6a88bb25474ccd6775772e843c4fc675f185b2013788ccf9882ae1e469b6b6",
+     "size": 4391040
+    },
+    {
+     "title": "SDI - Strategic Defense Initiative (Bootleg, Set 3)",
+     "output": "Assets/segas16/common/sdibl4.rom",
+     "canonical_output": "Assets/segas16/common/sdibl4.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sdibl4.zip",
+      "sdi.zip"
+     ],
+     "sha256": "7e6da6f3a08c82d730107459a89cedbdc2704c321906a0e1c6c61fd018059cb2",
+     "size": 4391040
+    },
+    {
+     "title": "SDI - Strategic Defense Initiative (Bootleg, Set 4)",
+     "output": "Assets/segas16/common/sdibl5.rom",
+     "canonical_output": "Assets/segas16/common/sdibl5.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sdibl5.zip",
+      "sdi.zip"
+     ],
+     "sha256": "e092eafa7e6400d83459310effccf78d734cab39093f24da45469466855de904",
+     "size": 4391040
+    },
+    {
+     "title": "SDI - Strategic Defense Initiative (Bootleg, Set 5)",
+     "output": "Assets/segas16/common/sdibl6.rom",
+     "canonical_output": "Assets/segas16/common/sdibl6.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sdibl6.zip",
+      "sdi.zip"
+     ],
+     "sha256": "4e0b1ff608287c3dd3df68c505d13454551eb723ecde0a8576f8c1339b967a20",
+     "size": 4391040
+    },
+    {
+     "title": "SDI - Strategic Defense Initiative (Japan, Old, System 16A, FD1089B 317-0027)",
+     "output": "Assets/segas16/common/sdia.rom",
+     "canonical_output": "Assets/segas16/common/sdia.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sdia.zip",
+      "sdi.zip"
+     ],
+     "sha256": "c9c38dc8bf5319d3009c798eee6a362775860e43d3d8e35af495e09f42c6a4ac",
+     "size": 1228928
+    },
+    {
+     "title": "SDI - Strategic Defense Initiative (System 16B, FD1089A 317-0028)",
+     "output": "Assets/segas16/common/sdib.rom",
+     "canonical_output": "Assets/segas16/common/sdib.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sdib.zip",
+      "sdi.zip"
+     ],
+     "sha256": "9e4c1f7d4c301a0889983c8a4e4ee327f0618315811c8f20871b6a5f5507b554",
+     "size": 4391040
+    },
+    {
+     "title": "Shinobi",
+     "output": "Assets/segas16/common/shinobi.rom",
+     "canonical_output": "Assets/segas16/common/shinobi.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "shinobi.zip"
+     ],
+     "sha256": "f7baa47f4ea24811d18c6e8b4cbcabba3b816b8ab28a198c5181110317da88fb",
+     "size": 1213568
+    },
+    {
+     "title": "Shinobi (Beta Bootleg)",
+     "output": "Assets/segas16/common/shinoblb.rom",
+     "canonical_output": "Assets/segas16/common/shinoblb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "shinoblb.zip",
+      "shinobi.zip"
+     ],
+     "sha256": "68650feb6bcbaaaa780d344826aa7c7854b7b4fe58d0db6eb220d4467ee4d5aa",
+     "size": 1213568
+    },
+    {
+     "title": "Shinobi (Set 1, System 16A) (Bootleg Of FD1094 317-0050 Set)",
+     "output": "Assets/segas16/common/shinobi1d.rom",
+     "canonical_output": "Assets/segas16/common/shinobi1d.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "shinobi1d.zip",
+      "shinobi.zip"
+     ],
+     "sha256": "fb25cb45a117ac129f1ac7270e58f6b43b2fd3584e2fdd922498eee862a730d7",
+     "size": 1213568
+    },
+    {
+     "title": "Shinobi (Set 1, System 16A) (FD1094 317-0050)",
+     "output": "Assets/segas16/common/shinobi1.rom",
+     "canonical_output": "Assets/segas16/common/shinobi1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "shinobi1.zip",
+      "shinobi.zip"
+     ],
+     "sha256": "22355e3cc132c4d9d75337d19175e430930bea290c3f5fc714829a405c6feb7e",
+     "size": 1228928
+    },
+    {
+     "title": "Shinobi (Set 2, System 16B) (Bootleg Of FD1094 317-0049 Set)",
+     "output": "Assets/segas16/common/shinobi2d.rom",
+     "canonical_output": "Assets/segas16/common/shinobi2d.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "shinobi2d.zip",
+      "shinobi.zip"
+     ],
+     "sha256": "1841cc6582937a6cf038a05975a785c4bcf2726b7105db5fb83a604fde79b3b6",
+     "size": 5341312
+    },
+    {
+     "title": "Shinobi (Set 2, System 16B) (FD1094 317-0049)",
+     "output": "Assets/segas16/common/shinobi2.rom",
+     "canonical_output": "Assets/segas16/common/shinobi2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "shinobi2.zip",
+      "shinobi.zip"
+     ],
+     "sha256": "1f663e895ed416c7580cb3cbfb056e27473181295144c85b2db4cc20b717a95a",
+     "size": 5341312
+    },
+    {
+     "title": "Shinobi (Set 3, System 16B) (MC-8123B 317-0054)",
+     "output": "Assets/segas16/common/shinobi3.rom",
+     "canonical_output": "Assets/segas16/common/shinobi3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "shinobi3.zip",
+      "shinobi.zip"
+     ],
+     "sha256": "fe15ddf8ce384c5ae01f63278858b6db5df3f85367b10e22674b074908a6cf55",
+     "size": 5341312
+    },
+    {
+     "title": "Shinobi (Set 4, System 16B) (MC-8123B 317-0054)",
+     "output": "Assets/segas16/common/shinobi4.rom",
+     "canonical_output": "Assets/segas16/common/shinobi4.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "shinobi4.zip",
+      "shinobi.zip"
+     ],
+     "sha256": "63bd1be2ffe8e698cfae47a29649ab930c3dd3c9196db82fa848bc5b9bbbd64f",
+     "size": 5374080
+    },
+    {
+     "title": "Shinobi (Set 5, System 16B) (Unprotected)",
+     "output": "Assets/segas16/common/shinobi5.rom",
+     "canonical_output": "Assets/segas16/common/shinobi5.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "shinobi5.zip",
+      "shinobi.zip"
+     ],
+     "sha256": "1841cc6582937a6cf038a05975a785c4bcf2726b7105db5fb83a604fde79b3b6",
+     "size": 5341312
+    },
+    {
+     "title": "Shinobi (Set 6, System 16B) (Unprotected)",
+     "output": "Assets/segas16/common/shinobi6.rom",
+     "canonical_output": "Assets/segas16/common/shinobi6.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "shinobi6.zip",
+      "shinobi.zip"
+     ],
+     "sha256": "78d43e42017e977d5e5f2093851c58bbf12163672b5a5bd0a59451a12ad44159",
+     "size": 5374080
+    },
+    {
+     "title": "Shinobi (Star Bootleg, System 16A)",
+     "output": "Assets/segas16/common/shinobls.rom",
+     "canonical_output": "Assets/segas16/common/shinobls.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "shinobls.zip",
+      "shinobi.zip"
+     ],
+     "sha256": "d89effb09ea5332475cecb0f5e096abaab1f139f92c555be676cc4ad51dbc462",
+     "size": 1213568
+    },
+    {
+     "title": "Snapper",
+     "output": "Assets/segas16/common/snapper.rom",
+     "canonical_output": "Assets/segas16/common/snapper.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "snapper.zip"
+     ],
+     "sha256": "3430d9c758da4e18b1febe6122df02e263986f03b67e7477d1996d604943f9d6",
+     "size": 2654336
+    },
+    {
+     "title": "Sonic Boom",
+     "output": "Assets/segas16/common/sonicbom.rom",
+     "canonical_output": "Assets/segas16/common/sonicbom.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sonicbom.zip"
+     ],
+     "sha256": "cfbee8086026dafbeb6daa949b058e5224c1950ea4469dda8f64871b98b493b6",
+     "size": 5341312
+    },
+    {
+     "title": "Sonic Boom (Bootleg Of FD1094 317-0053 Set)",
+     "output": "Assets/segas16/common/sonicbomd.rom",
+     "canonical_output": "Assets/segas16/common/sonicbomd.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sonicbomd.zip",
+      "sonicbom.zip"
+     ],
+     "sha256": "2007a0591517b152efeb629a4db8f010f974672a12a54169dcbcd5fb79e5afe0",
+     "size": 5341312
+    },
+    {
+     "title": "Sukeban Jansi Ryuko",
+     "output": "Assets/segas16/common/sjryuko.rom",
+     "canonical_output": "Assets/segas16/common/sjryuko.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sjryuko.zip"
+     ],
+     "sha256": "9f44503c45a934f02d91ba013db44fb406f3bd8098e5008a45255190f1232c8c",
+     "size": 5472384
+    },
+    {
+     "title": "Sukeban Jansi Ryuko (Set 1, System 16A, FD1089B 317-5021)",
+     "output": "Assets/segas16/common/sjryuko1.rom",
+     "canonical_output": "Assets/segas16/common/sjryuko1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sjryuko1.zip",
+      "sjryuko.zip"
+     ],
+     "sha256": "5c3a7219957f49cfe0e79c9daa95930e750043b1f865bd7e463af580f3079c74",
+     "size": 1228928
+    },
+    {
+     "title": "Tetris",
+     "output": "Assets/segas16/common/tetris.rom",
+     "canonical_output": "Assets/segas16/common/tetris.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tetris.zip"
+     ],
+     "sha256": "5fddf802dbaeedf0d5e386a5bb3b45fd0ece645409819e171e1485e4d89b3d08",
+     "size": 1228928
+    },
+    {
+     "title": "Tetris (Set 1, Japan, System 16B) (Bootleg Of FD1094 317-0091 Set)",
+     "output": "Assets/segas16/common/tetris1d.rom",
+     "canonical_output": "Assets/segas16/common/tetris1d.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tetris1d.zip",
+      "tetris.zip"
+     ],
+     "sha256": "68a00f6e474e8a7976a665b4dd7fed552e093121b2f1d971fcfd2a88bf0fd43e",
+     "size": 4227200
+    },
+    {
+     "title": "Tetris (Set 1, Japan, System 16B) (FD1094 317-0091)",
+     "output": "Assets/segas16/common/tetris1.rom",
+     "canonical_output": "Assets/segas16/common/tetris1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tetris1.zip",
+      "tetris.zip"
+     ],
+     "sha256": "89cda25339c6ed36d03b6de2ae15d18e59f93e5f322d42aa04e555e17b8ec75a",
+     "size": 4227200
+    },
+    {
+     "title": "Tetris (Set 2, Japan, System 16B) (Bootleg Of FD1094 317-0092 Set)",
+     "output": "Assets/segas16/common/tetris2d.rom",
+     "canonical_output": "Assets/segas16/common/tetris2d.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tetris2d.zip",
+      "tetris.zip"
+     ],
+     "sha256": "5f210e5e05f8c7c7a4d41e3c2c8b8f125b5c0aecc2d7f18392d025025d933b5f",
+     "size": 4259968
+    },
+    {
+     "title": "Tetris (Set 2, Japan, System 16B) (FD1094 317-0092)",
+     "output": "Assets/segas16/common/tetris2.rom",
+     "canonical_output": "Assets/segas16/common/tetris2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tetris2.zip",
+      "tetris.zip"
+     ],
+     "sha256": "81f588c021aa3ead91b3763a5dd6ee39b1ae6491521bc4a910e403fadee1f04f",
+     "size": 4259968
+    },
+    {
+     "title": "Tetris (Set 3, Japan, System 16A) (Bootleg Of FD1094 317-0093a Set)",
+     "output": "Assets/segas16/common/tetris3d.rom",
+     "canonical_output": "Assets/segas16/common/tetris3d.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tetris3d.zip",
+      "tetris.zip"
+     ],
+     "sha256": "4921d00cae301d3b900651d36c23b41dadeb636d3e3c66a159862ae75f38c56d",
+     "size": 1212544
+    },
+    {
+     "title": "Tetris (Set 3, Japan, System 16A) (FD1094 317-0093a)",
+     "output": "Assets/segas16/common/tetris3.rom",
+     "canonical_output": "Assets/segas16/common/tetris3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tetris3.zip",
+      "tetris.zip"
+     ],
+     "sha256": "e9ae2c40d56a65fb58949bee332e36fe0c0f24e0025f7587aad20087491a2082",
+     "size": 1228928
+    },
+    {
+     "title": "Tetris (Set 4, Japan, System 16A) (Bootleg Of FD1094 317-0093 Set)",
+     "output": "Assets/segas16/common/tetrisd.rom",
+     "canonical_output": "Assets/segas16/common/tetrisd.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tetrisd.zip",
+      "tetris.zip"
+     ],
+     "sha256": "2a54088cb3789db9f9c0b0ca3f73dbb1c80421196f7564e51208d9b39df50edb",
+     "size": 1212544
+    },
+    {
+     "title": "The Destroyer From Jail",
+     "output": "Assets/segas16/common/dfjail.rom",
+     "canonical_output": "Assets/segas16/common/dfjail.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dfjail.zip"
+     ],
+     "sha256": "991dba704cb5b2193bc20ea2ed4a49a8ea8f1cec355793f9d422ca86d01f23ac",
+     "size": 5505152
+    },
+    {
+     "title": "Time Scanner",
+     "output": "Assets/segas16/common/timescan.rom",
+     "canonical_output": "Assets/segas16/common/timescan.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "timescan.zip"
+     ],
+     "sha256": "8bb12855cf66cfda3185bc0bbff1fcd162c64eebc23d4f8f313cc23d7c480410",
+     "size": 5275776
+    },
+    {
+     "title": "Time Scanner (Set 1, System 16A, FD1089B 317-0024)",
+     "output": "Assets/segas16/common/timescan1.rom",
+     "canonical_output": "Assets/segas16/common/timescan1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "timescan1.zip",
+      "timescan.zip"
+     ],
+     "sha256": "4d7d9622a6e3937ae4f64e3216ea84d7298376dc9b95c8cb6ec85d99bbe005eb",
+     "size": 1228928
+    },
+    {
+     "title": "Time Scanner (Set 3, Japan, System 16B) (FD1089B 317-0024)",
+     "output": "Assets/segas16/common/timescan3.rom",
+     "canonical_output": "Assets/segas16/common/timescan3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "timescan3.zip",
+      "timescan.zip"
+     ],
+     "sha256": "df02846744b669e773a47ec5fc58118ff9676308f0b3e1965a410dd543ede589",
+     "size": 5275776
+    },
+    {
+     "title": "Toryumon",
+     "output": "Assets/segas16/common/toryumon.rom",
+     "canonical_output": "Assets/segas16/common/toryumon.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "toryumon.zip"
+     ],
+     "sha256": "fb168278439e04c05f91d233ae9d707ef57c9e53a8d08e63bde5df812d034696",
+     "size": 5505152
+    },
+    {
+     "title": "Tough Turf",
+     "output": "Assets/segas16/common/tturf.rom",
+     "canonical_output": "Assets/segas16/common/tturf.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tturf.zip"
+     ],
+     "sha256": "95e39aa15a76f7f5945844d8adfed223b921acc10f0c0c3ab2207b868b322e86",
+     "size": 5439616
+    },
+    {
+     "title": "Tough Turf (Set 1, US) (8751 317-0099)",
+     "output": "Assets/segas16/common/tturfu.rom",
+     "canonical_output": "Assets/segas16/common/tturfu.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tturfu.zip",
+      "tturf.zip"
+     ],
+     "sha256": "611e9b802bda61fd1e790fbd482ae321a3df76792c22677b5e09d279e183fcf7",
+     "size": 5472384
+    },
+    {
+     "title": "Waku Waku Ultraman Racing",
+     "output": "Assets/segas16/common/ultracin.rom",
+     "canonical_output": "Assets/segas16/common/ultracin.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ultracin.zip"
+     ],
+     "sha256": "cc04e08ef757935d1bcaeaee35fad2b1bd29714601f08797fbe51a74dd11915d",
+     "size": 5767296
+    },
+    {
+     "title": "Wanpaku Fishing",
+     "output": "Assets/segas16/common/wfishing.rom",
+     "canonical_output": "Assets/segas16/common/wfishing.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wfishing.zip"
+     ],
+     "sha256": "1adca367b26148e9ed01e90466747f1080c10448f40d073f798149d6b62fecab",
+     "size": 5767296
+    },
+    {
+     "title": "Wonder Boy III - Monster Lair",
+     "output": "Assets/segas16/common/wb3.rom",
+     "canonical_output": "Assets/segas16/common/wb3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wb3.zip"
+     ],
+     "sha256": "bcf23ac1372b77b03aaac62a71eb7d5a521d3356a979eef3411d69257808aeab",
+     "size": 4653184
+    },
+    {
+     "title": "Wonder Boy III - Monster Lair (Set 1, Japan, System 16A) (Bootleg Of FD1094 317-0084 Set)",
+     "output": "Assets/segas16/common/wb31d.rom",
+     "canonical_output": "Assets/segas16/common/wb31d.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wb31d.zip",
+      "wb3.zip"
+     ],
+     "sha256": "3ae1cfa3e8012812ce2c2153f0f35da6d90902d6078c4f99ef517d910fbd420e",
+     "size": 1212544
+    },
+    {
+     "title": "Wonder Boy III - Monster Lair (Set 1, Japan, System 16A) (FD1094 317-0084)",
+     "output": "Assets/segas16/common/wb31.rom",
+     "canonical_output": "Assets/segas16/common/wb31.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wb31.zip",
+      "wb3.zip"
+     ],
+     "sha256": "db488dae9ee78c223b61e0fb18a2a49bf8c91765ca186567d836f3933175125a",
+     "size": 1228928
+    },
+    {
+     "title": "Wonder Boy III - Monster Lair (Set 2, Japan, System 16B) (Bootleg Of FD1094 317-0085 Set)",
+     "output": "Assets/segas16/common/wb32d.rom",
+     "canonical_output": "Assets/segas16/common/wb32d.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wb32d.zip",
+      "wb3.zip"
+     ],
+     "sha256": "428bdfc705ce286cae3a90c86b37927cb23bfdcf9ab115ebb7944a66ebc7dffd",
+     "size": 4456576
+    },
+    {
+     "title": "Wonder Boy III - Monster Lair (Set 2, Japan, System 16B) (FD1094 317-0085)",
+     "output": "Assets/segas16/common/wb32.rom",
+     "canonical_output": "Assets/segas16/common/wb32.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wb32.zip",
+      "wb3.zip"
+     ],
+     "sha256": "9e6f3fbcde73873d0079edcbc90d02c134a8f017fb6ebb45408f7bf7a20953f1",
+     "size": 4456576
+    },
+    {
+     "title": "Wonder Boy III - Monster Lair (Set 3, World, System 16B) (Bootleg Of FD1094 317-0089 Set)",
+     "output": "Assets/segas16/common/wb33d.rom",
+     "canonical_output": "Assets/segas16/common/wb33d.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wb33d.zip",
+      "wb3.zip"
+     ],
+     "sha256": "c4c4cb6d02f8d71534dc5cbcc43a658e21c42306870c6a928bfd4fd07c69751b",
+     "size": 4653184
+    },
+    {
+     "title": "Wonder Boy III - Monster Lair (Set 3, World, System 16B) (FD1094 317-0089)",
+     "output": "Assets/segas16/common/wb33.rom",
+     "canonical_output": "Assets/segas16/common/wb33.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wb33.zip",
+      "wb3.zip"
+     ],
+     "sha256": "09a6f307dea2759f85f7657ad3a5608c85911219f7b608fd1e8a9f1812436cab",
+     "size": 4653184
+    },
+    {
+     "title": "Wonder Boy III - Monster Lair (Set 4, Japan, System 16B) (Bootleg Of FD1094 317-0087 Set)",
+     "output": "Assets/segas16/common/wb34d.rom",
+     "canonical_output": "Assets/segas16/common/wb34d.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wb34d.zip",
+      "wb3.zip"
+     ],
+     "sha256": "f1afbe3ddb1ede5379c14d548317d2a5c27c4dca5f9d4aced78f7aec7f8eab79",
+     "size": 4653184
+    },
+    {
+     "title": "Wonder Boy III - Monster Lair (Set 4, Japan, System 16B) (FD1094 317-0087)",
+     "output": "Assets/segas16/common/wb34.rom",
+     "canonical_output": "Assets/segas16/common/wb34.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wb34.zip",
+      "wb3.zip"
+     ],
+     "sha256": "1246080a661a1d922deb07f8531ebae825c8751ee663161d1a8a44d23edc98d7",
+     "size": 4653184
+    },
+    {
+     "title": "Wonder Boy III - Monster Lair (Set 5, Japan, System 16A) (Bootleg Of FD1089A 317-0086 Set)",
+     "output": "Assets/segas16/common/wb35d.rom",
+     "canonical_output": "Assets/segas16/common/wb35d.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wb35d.zip",
+      "wb3.zip"
+     ],
+     "sha256": "f35b6fe436f5436e6e8e99976bd419ee9f01d4008b7f24c8b2bbc82bfc2cd334",
+     "size": 1212544
+    },
+    {
+     "title": "Wonder Boy III - Monster Lair (Set 5, Japan, System 16A) (FD1089A 317-0086)",
+     "output": "Assets/segas16/common/wb35.rom",
+     "canonical_output": "Assets/segas16/common/wb35.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wb35.zip",
+      "wb3.zip"
+     ],
+     "sha256": "ebac042f605db853055e3cf0e5f12951a30f750b943dc627b7e84c77d770d86a",
+     "size": 1228928
+    },
+    {
+     "title": "Wrestle War",
+     "output": "Assets/segas16/common/wrestwar.rom",
+     "canonical_output": "Assets/segas16/common/wrestwar.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wrestwar.zip"
+     ],
+     "sha256": "cb2133f9425b1aab8da070c993a60219ae8e7607d817da45139b5cbf1fdf8bb1",
+     "size": 5505152
+    },
+    {
+     "title": "Wrestle War (Set 1, Japan) (Bootleg Of FD1094 317-0090 Set)",
+     "output": "Assets/segas16/common/wrestwar1d.rom",
+     "canonical_output": "Assets/segas16/common/wrestwar1d.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wrestwar1d.zip",
+      "wrestwar.zip"
+     ],
+     "sha256": "68e24a9248005f63be393df48c689df5685ea86574565e883a6ae1ca7dad2f94",
+     "size": 5505152
+    },
+    {
+     "title": "Wrestle War (Set 1, Japan) (FD1094 317-0090)",
+     "output": "Assets/segas16/common/wrestwar1.rom",
+     "canonical_output": "Assets/segas16/common/wrestwar1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wrestwar1.zip",
+      "wrestwar.zip"
+     ],
+     "sha256": "d0cef9d3710cbc9f2e4f3ee65b002021580eebfd06130c6275f97cb63d6155ea",
+     "size": 5505152
+    },
+    {
+     "title": "Wrestle War (Set 2, World) (Bootleg Of FD1094 317-0102 Set)",
+     "output": "Assets/segas16/common/wrestwar2d.rom",
+     "canonical_output": "Assets/segas16/common/wrestwar2d.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wrestwar2d.zip",
+      "wrestwar.zip"
+     ],
+     "sha256": "9ca07e3e0cfec2a1ba2da0c50df963919bb8df150120c344eb70f8698549b412",
+     "size": 5505152
+    },
+    {
+     "title": "Wrestle War (Set 2, World) (FD1094 317-0102)",
+     "output": "Assets/segas16/common/wrestwar2.rom",
+     "canonical_output": "Assets/segas16/common/wrestwar2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wrestwar2.zip",
+      "wrestwar.zip"
+     ],
+     "sha256": "47cb896d8b758ab0c95f3251b7d0a2e9e3dd4c66424f043db6e8261842e15a82",
+     "size": 5505152
+    }
+   ],
+   "release_date": "2026-12-25",
+   "studio": "Sega",
+   "description": "Golden Axe, Altered Beast, Shinobi, Tetris and more. 174 sets. Owner-tested on Analogue Pocket.",
+   "artwork_sha256": "6061658e480d485fd4a81128d70e4aa0b49aa1be47bff61d0907db72d22c1f2a",
+   "artwork_size": 163715,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/sega_system_16-6061658e480d485f.jpg"
+  },
+  {
    "id": "sega_system_e",
    "title": "Sega System E Arcade Multi",
    "version": "1.0.1",
@@ -20149,7 +24041,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-25T16:04:14.989914+00:00",
+ "generated_at": "2026-12-25T19:14:49.728478+00:00",
  "previews": [
   {
    "id": "gals_panic_ii",
