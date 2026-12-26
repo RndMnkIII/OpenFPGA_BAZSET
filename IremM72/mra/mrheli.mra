@@ -1,0 +1,36 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET IremM72 1.0.0 -->
+  <name>Mr. HELI No Daibouken (Japan)</name>
+  <setname>mrheli</setname>
+  <rom index="0" zip="mrheli.zip|bchopper.zip"><part>01 00 05 03 ff ff ff ff ff fd 80 80 80 80 00 01 04 03 02 01 08 07 06 05 0c 0b 0a 09 10 0f 0e 0d 13 14 11 12 16 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="897dc4ee" name="mh_c-pr-.ic1" />
+        <part repeat="0xF000">00</part>
+        <part crc="643e23cd" name="mh_c-l0-.ic37" />
+        <part crc="5f8bda69" name="mh_c-l1-.ic36" />
+        <part repeat="0x10000">00</part>
+        <part crc="c0982536" name="mh_c-l3-.ic34" offset="0x0" length="0x10000" />
+        <part repeat="0x30000">00</part>
+        <part crc="c0982536" name="mh_c-l3-.ic34" offset="0x0" length="0x10000" />
+        <part crc="e2ca5646" name="mh_c-h0-.ic40" />
+        <part crc="8974e84d" name="mh_c-h1-.ic41" />
+        <part repeat="0x10000">00</part>
+        <part crc="143f596e" name="mh_c-h3-.ic43" offset="0x0" length="0x10000" />
+        <part repeat="0x30000">00</part>
+        <part crc="143f596e" name="mh_c-h3-.ic43" offset="0x0" length="0x10000" />
+        <part crc="dec4e121" name="mh_c-00.ic53" />
+        <part crc="7aaa151e" name="mh_c-10.ic51" />
+        <part crc="eae0de74" name="mh_c-20.ic49" />
+        <part crc="01d5052f" name="mh_c-30.ic47" />
+        <part repeat="0x100000">00</part>
+        <part crc="d0c27e58" name="mh_c-v0-b.ic44" />
+        <part repeat="0x30000">00</part>
+        <part crc="6a0db256" name="mh_b-a0.ic21" />
+        <part crc="14ec9795" name="mh_b-a1.ic22" />
+        <part crc="dfcb510e" name="mh_b-a2.ic20" />
+        <part crc="957e329b" name="mh_b-a3.ic23" />
+        <part repeat="0xC0000">00</part>
+        <part crc="b5b95776" name="mh_b-b0-.ic26" />
+        <part crc="74ca16ee" name="mh_b-b1-.ic27" />
+        <part crc="b82cca04" name="mh_b-b2-.ic25" />
+        <part crc="a7afc920" name="mh_b-b3-.ic24" />
+    </rom>
+</misterromdescription>

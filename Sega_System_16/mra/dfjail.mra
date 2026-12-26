@@ -1,0 +1,39 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>The Destroyer From Jail</name>
+  <setname>dfjail</setname>
+  <rom index="0" zip="dfjail.zip"><part>02 00 00 00 ff ff ff ff df fa ff ff 80 80 80 80 00 01 80 80 11 12 00 00 13 14 00 16 05 06 07 00 02 01 04 03 00 00 00 00 00 00 00 00 0d 0e 0f 00 0a 09 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 50 03 0c 44 00 20 7f 00 00 00 00 00 df fa ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="dc763979" name="3.c15" />
+        <part crc="cdcbf6b1" name="4.c16" />
+        <part repeat="0x40000">00</part>
+        <part crc="ee235fa5" name="1.b15" />
+        <part crc="49ff074d" name="2.b16" />
+        <part repeat="0x60000">00</part>
+        <part crc="7f3ebb6a" name="29.f3" />
+        <part repeat="0xD8000">00</part>
+        <part crc="b2a49d12" name="9.f16" />
+        <part crc="7d9e8397" name="10.f17" />
+        <part crc="549af682" name="7.f14" />
+        <part crc="625c118d" name="8.f15" />
+        <part crc="9d00656d" name="5.f12" />
+        <part crc="37b7bf90" name="6.f13" />
+        <part repeat="0x40000">00</part>
+        <part crc="f84f472b" name="19.h12" />
+        <part crc="f28bdf76" name="20.h13" />
+        <part crc="0508cb29" name="21.h14" />
+        <part crc="7329f038" name="22.h15" />
+        <part crc="94ca23e8" name="23.h16" />
+        <part crc="6628becc" name="24.h17" />
+        <part crc="26ca591f" name="25.h19" />
+        <part crc="5828e0af" name="26.h20" />
+        <part crc="019662e6" name="11.g12" />
+        <part crc="d222e52b" name="12.g13" />
+        <part crc="f125b5b0" name="13.g14" />
+        <part crc="ca831a54" name="14.g15" />
+        <part crc="db426709" name="15.g16" />
+        <part crc="f7b2aad6" name="16.g17" />
+        <part crc="9302cfc3" name="17.g19" />
+        <part crc="fc8aced0" name="18.g20" />
+        <part crc="7a88e1c1" name="27.g1" />
+        <part crc="ed96d6b9" name="28.g3" />
+    </rom>
+</misterromdescription>

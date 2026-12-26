@@ -1,0 +1,29 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Toaplan68K 1.0.0 -->
+  <name>Hellfire</name>
+  <setname>hellfire</setname>
+  <rom index="0" zip="hellfire.zip"><part>01 00 00 00 00 00 00 00 00 02 80 80 80 00 01 02 01 02 03 04 05 06 00 00 09 0a 0b 0c 0d 0e 00 00 16 15 24 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="4058fa67" name="b90_03.11e" />
+        <part repeat="0x2000">00</part>
+        <part crc="bc88cced" name="13.rom13.3w" />
+        <part crc="a1e17492" name="12.rom12.6b" />
+        <part repeat="0x5FC0">00</part>
+        <interleave input="8" output="16">
+            <part crc="101df9f5" name="b90_14.10m" offset="0x0" length="0x20000" map="01" />
+            <part crc="e67fd452" name="b90_15.9m" offset="0x0" length="0x20000" map="10" />
+        </interleave>
+        <part repeat="0xB0000">00</part>
+        <interleave input="8" output="32">
+            <part crc="ea6150fc" name="b90_04.7x" offset="0x0" length="0x20000" map="0001" />
+            <part crc="cf5b0252" name="b90_06.7t" offset="0x0" length="0x20000" map="0010" />
+            <part crc="bb52c507" name="b90_05.7v" offset="0x0" length="0x20000" map="0100" />
+            <part crc="b98af263" name="b90_07.7r" offset="0x0" length="0x20000" map="1000" />
+        </interleave>
+        <part repeat="0x80000">00</part>
+        <interleave input="8" output="32">
+            <part crc="c33e543c" name="b90_11.3a" offset="0x0" length="0x20000" map="0001" />
+            <part crc="cf01009e" name="b90_09.3d" offset="0x0" length="0x20000" map="0010" />
+            <part crc="35fd1092" name="b90_10.3c" offset="0x0" length="0x20000" map="0100" />
+            <part crc="3404a5e3" name="b90_08.3f" offset="0x0" length="0x20000" map="1000" />
+        </interleave>
+    </rom>
+</misterromdescription>

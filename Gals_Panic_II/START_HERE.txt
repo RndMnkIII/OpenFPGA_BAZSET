@@ -1,5 +1,14 @@
-BAZSET Gals Panic II -- P029 EXPERIMENTAL
-Known issues: completion percentage sometimes wrong; backgrounds sometimes fail to load. Strict FPGA timing not closed; crashes possible.
-Extract Cores, Platforms and Assets to the SD root. Run the included ROM builder with your own MAME ZIPs. Leave direct SD installation unchecked; build to a normal folder and copy resulting .rom files into Assets/gp2_bazset/common/.
-Back up the SD card. No game ROMs included. Full notes: https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Gals_Panic_II
+BAZSET Gals Panic II 1.0.0
+
+Extract Cores, Platforms and Assets to the SD root. Run the included ROM Builder with your own MAME ZIPs, build to a normal folder and copy the .rom files to Assets/gp2_bazset/common/. MRA recipes are in mra/.
+
+KNOWN ISSUES
+- The completion percentage shown can be wrong.
+- Some backgrounds sometimes fail to load or display correctly.
+- Crashes are possible: FPGA timing did not close (worst setup slack -0.764 ns).
+- ROM Builder: leave "Install directly to Pocket SD card" unchecked.
+- The core can create a small .gp2diag save file.
+- Not every version is verified; Dock and player 2 are unverified.
+
+No game ROMs included. https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Gals_Panic_II
 Happy Gaming!

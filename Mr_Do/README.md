@@ -54,6 +54,50 @@ Dig tunnels, collect cherries, dodge monsters and use your power ball or falling
 [Compatibility dashboard](../docs/COMPATIBILITY.md) &middot; [What's new](../docs/WHATS_NEW.md) &middot; [Report an issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
 <a name="arcade-gallery"></a>
+
+<!-- BAZSET_MAME_SCREENSHOTS_START -->
+## Game-by-game arcade screenshots
+
+One original-arcade screenshot for **each checked-in MRA set** in this core. Regional, revision and bootleg MRA variants remain separate. Additional custom-builder entries have one representative screenshot for the game. These are historical MAME images, **not BAZSET Pocket captures**. Each image links to the matching MAME machine record.
+
+<table>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/mrdo"><img src="../docs/assets/references/mr_do/mame/mrdo.png" alt="Mr. Do! — original arcade gameplay screenshot" width="220"></a><br><b>Mr. Do!</b><br><a href="https://data.spludlow.co.uk/mame/machine/mrdo">MAME set: mrdo</a></td></tr>
+</table>
+
+*Screenshot source: [Spludlow Data Web — MAME machine database](https://data.spludlow.co.uk/). Image attribution and exact set-name mapping are recorded in [SCREENSHOT_SOURCE_AUDIT.tsv](../docs/SCREENSHOT_SOURCE_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_SCREENSHOTS_END -->
+
+<!-- BAZSET_MAME_METADATA_START -->
+## Verified original arcade game and hardware data
+
+The following fields are taken from the matching MAME machine record. They describe the original arcade set, **not Pocket compatibility, Pocket controls, or BAZSET test results**.
+
+<table>
+<thead><tr><th>MAME set</th><th>MAME title</th><th>Year</th><th>Manufacturer</th><th>Players</th><th>Original display</th><th>CPU</th><th>Audio devices</th><th>Original controls</th></tr></thead><tbody>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/mrdo">mrdo</a></td><td>Mr. Do!</td><td>1982</td><td>Universal</td><td>2</td><td>240×192, rotate 270°, 59.94 Hz</td><td>Zilog Z80 @ 4.10 MHz</td><td>SN76489 @ 4.10 MHz</td><td>joy 4-way, 1 button(s)</td></tr>
+</tbody></table>
+
+*Source: [Spludlow Data Web MAME machine records](https://data.spludlow.co.uk/). The exact set-by-set values and source URLs are recorded in [MAME_METADATA_AUDIT.tsv](../docs/MAME_METADATA_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_METADATA_END -->
+
+<!-- BAZSET_POCKET_INPUT_START -->
+## Analogue Pocket button mappings
+
+This table is transcribed from the input.json inside the shipped [MrDo_Pocket.zip](MrDo_Pocket.zip). It documents the core's explicit Pocket button mappings; it does not infer D-pad or analog behavior.
+
+| Pocket input | Controller 1 | Controller 2 |
+|---|---|---|
+| A | Fire | Fire |
+| L | Pause | Pause |
+| Start | Start | Start |
+| Select | Coin | Coin |
+
+*Packaged definition: Cores/bazset.MrDo/input.json. Original arcade controls are documented separately in the MAME reference table above.*
+
+<!-- BAZSET_POCKET_INPUT_END -->
+
 ## Screenshots and arcade artwork
 
 [View the colour marquee](../docs/assets/arcade/mrdo-flyer.webp) · [Pocket preview](../docs/assets/marquees/mrdo.png) · [Original Mr. Do! artwork](https://images.launchbox-app.com/2d25316a-3eb2-4704-b13b-ed21313aacb5.jpg)

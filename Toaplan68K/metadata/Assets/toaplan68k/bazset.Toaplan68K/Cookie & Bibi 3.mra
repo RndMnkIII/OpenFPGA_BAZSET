@@ -1,0 +1,22 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Toaplan68K 1.0.0 -->
+  <name>Cookie &amp; Bibi 3</name>
+  <setname>cookbib3</setname>
+  <rom index="0" zip="cookbib3.zip"><part>14 00 00 60 00 00 f0 fe 80 ff 80 80 80 00 01 80 01 02 03 04 05 06 07 00 09 0a 0b 0c 0d 0e 0f 00 13 14 11 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 fe 80 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="5dfd2a98" name="u35.bin" offset="0xC000" length="0x4000" />
+        <part crc="5dfd2a98" name="u35.bin" offset="0x8000" length="0x4000" />
+        <part crc="5dfd2a98" name="u35.bin" offset="0x4000" length="0x4000" />
+        <part crc="5dfd2a98" name="u35.bin" offset="0x0" length="0x4000" />
+        <interleave input="8" output="16">
+            <part crc="c4ab8435" name="u74.bin" offset="0x0" length="0x40000" map="01" />
+            <part crc="65134893" name="u52.bin" offset="0x0" length="0x40000" map="10" />
+        </interleave>
+        <part repeat="0x80000">00</part>
+        <part crc="e5bf9288" name="u14.bin" />
+        <part repeat="0x22000">00</part>
+        <part crc="c819b9a8" name="protdata.bin" />
+        <part repeat="0xADE00">00</part>
+        <part crc="cbe4d9c8" name="u75.bin" />
+        <part crc="1be17b57" name="u76.bin" />
+        <part crc="7823600d" name="u77.bin" />
+    </rom>
+</misterromdescription>

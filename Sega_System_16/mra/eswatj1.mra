@@ -1,0 +1,43 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Cyber Police ESWAT (Set 1, Japan) (FD1094 317-0131)</name>
+  <setname>eswatj1</setname>
+  <rom index="0" zip="eswatj1.zip|eswat.zip"><part>02 00 00 00 ff ff ff ff ff fd ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 00 00 07 05 06 00 02 01 04 03 00 00 00 00 00 00 00 00 0f 0d 0e 00 0a 09 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 33 05 08 00 00 20 7f 00 00 00 00 00 ff fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="33c34cfd" name="epr-12683.a7" />
+        <part crc="2e5b866b" name="epr-12684.a8" />
+        <part repeat="0x40000">00</part>
+        <part crc="6b2feb09" name="epr-12681.a5" />
+        <part crc="8e1f57d2" name="epr-12682.a6" />
+        <part repeat="0x60000">00</part>
+        <part crc="5d0c16d7" name="epr-12685.a10" />
+        <part repeat="0x2000">00</part>
+        <part crc="8f71726d" name="317-0131.key" />
+        <part repeat="0xD4000">00</part>
+        <part crc="12f898db" name="epr-12688.a14" />
+        <part crc="37a721c7" name="epr-12700.b14" />
+        <part repeat="0x10000">00</part>
+        <part crc="339746d0" name="epr-12689.a15" />
+        <part crc="703bf496" name="epr-12701.b15" />
+        <part repeat="0x10000">00</part>
+        <part crc="33cf7a55" name="epr-12690.a16" />
+        <part crc="70b70211" name="epr-12702.b16" />
+        <part repeat="0x50000">00</part>
+        <part crc="10a27526" name="epr-12694.b5" />
+        <part crc="ba3ba6fd" name="epr-12695.b6" />
+        <part crc="54b51ca4" name="epr-12696.b7" />
+        <part repeat="0x20000">00</part>
+        <part crc="6ac4cbfb" name="epr-12697.b10" />
+        <part crc="99784b36" name="epr-12698.b11" />
+        <part crc="ac329586" name="epr-12699.b12" />
+        <part repeat="0x20000">00</part>
+        <part crc="2ff5cb9e" name="epr-12691.b1" />
+        <part crc="01b2e832" name="epr-12692.b2" />
+        <part crc="d12ef57a" name="epr-12693.b3" />
+        <part repeat="0x20000">00</part>
+        <part crc="a8afd649" name="epr-12678.a1" />
+        <part crc="b4c4a2ab" name="epr-12679.a2" />
+        <part crc="f321452c" name="epr-12680.a3" />
+        <part repeat="0x20000">00</part>
+        <part crc="f451705e" name="mpr-12686.a11" />
+        <part crc="9e87571f" name="mpr-12687.a12" />
+    </rom>
+</misterromdescription>

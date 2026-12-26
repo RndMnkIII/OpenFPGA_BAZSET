@@ -1,0 +1,19 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Toaplan68K 1.0.0 -->
+  <name>Suhoseong</name>
+  <setname>suhosong</setname>
+  <rom index="0" zip="suhosong.zip"><part>13 00 00 60 00 00 00 80 00 ff 80 80 80 00 80 80 08 05 06 07 00 14 00 00 00 00 00 00 00 00 00 00 13 00 11 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="509ce74e" name="su_ho_sung.u1" />
+        <interleave input="8" output="16">
+            <part crc="79a4806e" name="su_ho_sung.ui12" offset="0x0" length="0x20000" map="01" />
+            <part crc="6bd8bd08" name="su_ho_sung.uh12" offset="0x0" length="0x20000" map="10" />
+        </interleave>
+        <part repeat="0xC0000">00</part>
+        <part crc="266fcae8" name="su_ho_sung.uj15" />
+        <part repeat="0x2000">00</part>
+        <part crc="4478e251" name="protdata.bin" />
+        <part repeat="0xADE00">00</part>
+        <part crc="bc83a944" name="su_ho_sung.ua4" />
+        <part crc="a1907ea4" name="su_ho_sung.ua5" />
+        <part crc="92fea02c" name="su_ho_sung.ua6" />
+    </rom>
+</misterromdescription>

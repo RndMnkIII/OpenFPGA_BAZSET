@@ -1,0 +1,33 @@
+{
+  "version": "1.0.0",
+  "build": "T03 bitstreams",
+  "owner_hardware_result": "Owner: T03 test pack, \"everything looks great\" on Analogue Pocket (2026-12-25)",
+  "tested_bitstream_sha256": {
+    "Cores/bazset.IremM72/v30.rbf_r": "145fb8ffab0b76d152ccc27ad33bd4a36d95d4126d225deac3781e961e006959",
+    "Cores/bazset.IremM72/v35.rbf_r": "b906879c3d3bb0456a2212c24f8c8f8a6ec6f9edcfd49ac8820d2f9d5b8ca1d8"
+  },
+  "bitstream_unchanged": true,
+  "metadata_changes_from_tested_pack": "version, date, link, About text, licence note, MRA recipes; ROMs removed",
+  "zip_sha256": "9514beb10507fe96930224d7bf41e5b3731dd125608382b58d89a86235ce7622",
+  "zip_bytes": 1643373,
+  "builder_sha256": "6a803c9b3bca9e9f7daf2cc2d15879a0881fc2c946c6ad208f7536dd2bd4ae63",
+  "rom_outputs_verified": 49,
+  "mra_sets": 49,
+  "mra_parity": "byte-identical to builder output (mra-tools-c)",
+  "roms_in_zip": false,
+  "worst_setup_slack_ns": 1.493,
+  "permissions": "Core by RodimusFVC; permission given to BAZSET (asked on GitHub). Component notices in NOTICE.txt.",
+  "not_done": [
+    "Golden Rule 63 evidence gate",
+    "gameplay screenshots and fun facts"
+  ],
+  "public_core_commit": "34502080a1652f78fe21fde4b55fea13eeba35f4",
+  "manager_adapter_sha256": "df6299b75c52cbd346b9d2edcd7d08d5e177c0ba0d63dda4202e85e045d5168d",
+  "manager_install_test": "49 of 49 sets, isolated card folder, real local ROMs",
+  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)",
+  "verified_public_zip": true,
+  "site_url": "https://bazset.github.io/OpenFPGA_BAZSET/#iremm72",
+  "site_deployed": true,
+  "library_issue": "https://github.com/openfpga-library/analogue-pocket/issues/2515",
+  "library_registration_pr": "https://github.com/openfpga-library/analogue-pocket/pull/2516"
+}

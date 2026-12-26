@@ -1,0 +1,37 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>SDI - Strategic Defense Initiative (Bootleg, Set 1)</name>
+  <setname>sdibl2</setname>
+  <rom index="0" zip="sdibl2.zip|sdi.zip"><part>02 00 00 00 ff ff ff ff ff fd ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 05 0d 00 00 00 00 00 00 00 00 02 01 04 03 0a 09 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 04 02 05 06 1f 00 00 00 00 00 ff fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="56f6fd26" name="de1" />
+        <part crc="b0a9ad05" name="de2" />
+        <part crc="8ee2c287" name="de3" />
+        <part repeat="0x8000">00</part>
+        <part crc="f0a190c0" name="pe1" />
+        <part crc="109c9afd" name="pe2" />
+        <part crc="589e2cfe" name="pe3" />
+        <part repeat="0x48000">00</part>
+        <part crc="549c759f" name="do1" />
+        <part crc="54b7ec04" name="do2" />
+        <part crc="193e4231" name="do3" />
+        <part repeat="0x8000">00</part>
+        <part crc="f68c4d0e" name="po1" />
+        <part crc="6d614e76" name="po2" />
+        <part crc="57ba57b2" name="po3" />
+        <part repeat="0x68000">00</part>
+        <part crc="793f9f7f" name="a7.rom" />
+        <part repeat="0xD8000">00</part>
+        <part crc="182b6301" name="epr-10772.b9" />
+        <part repeat="0x30000">00</part>
+        <part crc="8f7129a2" name="epr-10773.b10" />
+        <part repeat="0x30000">00</part>
+        <part crc="4409411f" name="epr-10774.b11" />
+        <part repeat="0x70000">00</part>
+        <part crc="99ec5cb5" name="10763.b5" />
+        <part crc="602da5d5" name="10764.b6" />
+        <part crc="0a73a057" name="10765.b7" />
+        <part repeat="0xD0000">00</part>
+        <part crc="70de327b" name="10760.b1" />
+        <part crc="4e80f80d" name="10761.b2" />
+        <part crc="464b5f78" name="10762.b3" />
+    </rom>
+</misterromdescription>

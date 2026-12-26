@@ -1,0 +1,35 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET IremM72 1.0.0 -->
+  <name>Image Fight</name>
+  <setname>imgfight</setname>
+  <rom index="0" zip="imgfight.zip"><part>01 10 25 03 ff ff ff ff ff f5 80 80 80 80 00 01 04 03 02 01 08 07 06 05 0c 0b 0a 09 10 0f 0e 0d 13 14 11 12 16 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff f5 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="55f10458" name="if_c-pr-a.ic1" />
+        <part repeat="0xF000">00</part>
+        <part crc="87c534fe" name="if_c-l0-a.ic37" />
+        <part repeat="0x10000">00</part>
+        <part crc="c66ae348" name="if_c-l3-.ic34" offset="0x0" length="0x20000" />
+        <part repeat="0x20000">00</part>
+        <part crc="c66ae348" name="if_c-l3-.ic34" offset="0x0" length="0x20000" />
+        <part crc="f5c94464" name="if_c-h0-a.ic40" />
+        <part repeat="0x10000">00</part>
+        <part crc="ea030541" name="if_c-h3-.ic43" offset="0x0" length="0x20000" />
+        <part repeat="0x20000">00</part>
+        <part crc="ea030541" name="if_c-h3-.ic43" offset="0x0" length="0x20000" />
+        <part crc="745e6638" name="if-c-00.ic53" />
+        <part crc="b7108449" name="if-c-10.ic51" />
+        <part crc="aef33cba" name="if-c-20.ic49" />
+        <part crc="1f98e695" name="if-c-30.ic47" />
+        <part repeat="0x100000">00</part>
+        <part crc="cb64a194" name="if_c-v0.ic44" />
+        <part crc="45b68bf5" name="if_c-v1.ic45" />
+        <part repeat="0x20000">00</part>
+        <part crc="34ee2d77" name="if_b-a0.ic21" />
+        <part crc="6bd2845b" name="if_b-a1.ic22" />
+        <part crc="090d50e5" name="if_b-a2.ic20" />
+        <part crc="3a8e3083" name="if_b-a3.ic23" />
+        <part repeat="0xC0000">00</part>
+        <part crc="b425c829" name="if_b-b0.ic26" />
+        <part crc="e9bfe23e" name="if_b-b1.ic27" />
+        <part crc="256e50f2" name="if_b-b2.ic25" />
+        <part crc="4c682785" name="if_b-b3.ic24" />
+    </rom>
+</misterromdescription>

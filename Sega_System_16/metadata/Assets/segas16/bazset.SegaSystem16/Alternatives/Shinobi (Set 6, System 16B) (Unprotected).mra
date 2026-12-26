@@ -1,0 +1,25 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Shinobi (Set 6, System 16B) (Unprotected)</name>
+  <setname>shinobi6</setname>
+  <rom index="0" zip="shinobi6.zip|shinobi.zip"><part>02 00 00 00 ff ff ff ff ff fc ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 00 00 07 05 06 00 02 01 04 03 00 00 00 00 00 00 00 00 0f 0d 0e 00 0a 09 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 20 03 04 00 00 08 3f 00 00 00 00 00 ff fc ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="b1f67ab9" name="epr-11360.a7" />
+        <part repeat="0x60000">00</part>
+        <part crc="0f0306e1" name="epr-11359.a5" />
+        <part repeat="0x80000">00</part>
+        <part crc="1f47ebcb" name="epr-11361.a10" />
+        <part repeat="0xD8000">00</part>
+        <part crc="40914168" name="mpr-11363.a14" />
+        <part repeat="0x20000">00</part>
+        <part crc="e63649a4" name="mpr-11364.a15" />
+        <part repeat="0x20000">00</part>
+        <part crc="1ef55d20" name="mpr-11365.a16" />
+        <part repeat="0x60000">00</part>
+        <part crc="0377d7ce" name="mpr-11368.b5" />
+        <part crc="d751d2a2" name="mpr-11369.b6" />
+        <part repeat="0xC0000">00</part>
+        <part crc="319ede73" name="mpr-11366.b1" />
+        <part crc="1d06c5c7" name="mpr-11367.b2" />
+        <part repeat="0xC0000">00</part>
+        <part crc="256af749" name="mpr-11362.a11" />
+    </rom>
+</misterromdescription>

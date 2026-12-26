@@ -47,6 +47,57 @@ Pick up energy without breaking your line through the next obstacle. Then try Fr
 
 Three early arcade games on one Pocket core: ride a futuristic bike in Seicross, repair pipes in Frisky Tom, and tackle the action in Radical Radial. Ported from Meathax's existing MiSTer core, preserving the original FPGA game logic. BAZSET tested P001 on real Pocket hardware and reported it working.
 
+<!-- BAZSET_MAME_SCREENSHOTS_START -->
+## Game-by-game arcade screenshots
+
+One original-arcade screenshot for **each checked-in MRA set** in this core. Regional, revision and bootleg MRA variants remain separate. Additional custom-builder entries have one representative screenshot for the game. These are historical MAME images, **not BAZSET Pocket captures**. Each image links to the matching MAME machine record.
+
+<table>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/friskyt"><img src="../docs/assets/references/seicross/mame/friskyt.png" alt="Frisky Tom — original arcade gameplay screenshot" width="220"></a><br><b>Frisky Tom</b><br><a href="https://data.spludlow.co.uk/mame/machine/friskyt">MAME set: friskyt</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/radrad"><img src="../docs/assets/references/seicross/mame/radrad.png" alt="Radical Radial — original arcade gameplay screenshot" width="220"></a><br><b>Radical Radial</b><br><a href="https://data.spludlow.co.uk/mame/machine/radrad">MAME set: radrad</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/radradj"><img src="../docs/assets/references/seicross/mame/radradj.png" alt="Radical Radial (Japan) — original arcade gameplay screenshot" width="220"></a><br><b>Radical Radial (Japan)</b><br><a href="https://data.spludlow.co.uk/mame/machine/radradj">MAME set: radradj</a></td></tr>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/sectrzon"><img src="../docs/assets/references/seicross/mame/sectrzon.png" alt="Sector Zone — original arcade gameplay screenshot" width="220"></a><br><b>Sector Zone</b><br><a href="https://data.spludlow.co.uk/mame/machine/sectrzon">MAME set: sectrzon</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/seicross"><img src="../docs/assets/references/seicross/mame/seicross.png" alt="Seicross — original arcade gameplay screenshot" width="220"></a><br><b>Seicross</b><br><a href="https://data.spludlow.co.uk/mame/machine/seicross">MAME set: seicross</a></td></tr>
+</table>
+
+*Screenshot source: [Spludlow Data Web — MAME machine database](https://data.spludlow.co.uk/). Image attribution and exact set-name mapping are recorded in [SCREENSHOT_SOURCE_AUDIT.tsv](../docs/SCREENSHOT_SOURCE_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_SCREENSHOTS_END -->
+
+<!-- BAZSET_MAME_METADATA_START -->
+## Verified original arcade game and hardware data
+
+The following fields are taken from the matching MAME machine record. They describe the original arcade set, **not Pocket compatibility, Pocket controls, or BAZSET test results**.
+
+<table>
+<thead><tr><th>MAME set</th><th>MAME title</th><th>Year</th><th>Manufacturer</th><th>Players</th><th>Original display</th><th>CPU</th><th>Audio devices</th><th>Original controls</th></tr></thead><tbody>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/friskyt">friskyt</a></td><td>Frisky Tom (set 1)</td><td>1981</td><td>Nichibutsu</td><td>2</td><td>256×224, rotate 0°, 60.61 Hz</td><td>Zilog Z80 @ 3.07 MHz; NSC8105 @ 3.07 MHz</td><td>AY-3-8910A PSG @ 1.54 MHz; 4-Bit R-2R DAC</td><td>joy 8-way</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/radradj">radradj</a></td><td>Radical Radial (Japan)</td><td>1983</td><td>Logitec Corp.</td><td>2</td><td>256×224, rotate 0°, 60.61 Hz</td><td>Zilog Z80 @ 3.07 MHz; NSC8105 @ 3.07 MHz</td><td>AY-3-8910A PSG @ 1.54 MHz; 4-Bit R-2R DAC</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/radrad">radrad</a></td><td>Radical Radial (US)</td><td>1982</td><td>Logitec Corp. (Nichibutsu USA license)</td><td>2</td><td>256×224, rotate 0°, 60.61 Hz</td><td>Zilog Z80 @ 3.07 MHz; NSC8105 @ 3.07 MHz</td><td>AY-3-8910A PSG @ 1.54 MHz; 4-Bit R-2R DAC</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/sectrzon">sectrzon</a></td><td>Sector Zone (set 1)</td><td>1984</td><td>Nichibutsu / Alice</td><td>2</td><td>256×224, rotate 90°, 60.61 Hz</td><td>Zilog Z80 @ 3.07 MHz; NSC8105 @ 3.07 MHz</td><td>AY-3-8910A PSG @ 1.54 MHz; 4-Bit R-2R DAC</td><td>joy 8-way, 1 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/seicross">seicross</a></td><td>Seicross (set 1)</td><td>1984</td><td>Nichibutsu / Alice</td><td>2</td><td>256×224, rotate 90°, 60.61 Hz</td><td>Zilog Z80 @ 3.07 MHz; NSC8105 @ 3.07 MHz</td><td>AY-3-8910A PSG @ 1.54 MHz; 4-Bit R-2R DAC</td><td>joy 8-way, 1 button(s)</td></tr>
+</tbody></table>
+
+*Source: [Spludlow Data Web MAME machine records](https://data.spludlow.co.uk/). The exact set-by-set values and source URLs are recorded in [MAME_METADATA_AUDIT.tsv](../docs/MAME_METADATA_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_METADATA_END -->
+
+<!-- BAZSET_POCKET_INPUT_START -->
+## Analogue Pocket button mappings
+
+This table is transcribed from the input.json inside the shipped [Seicross_Pocket.zip](Seicross_Pocket.zip). It documents the core's explicit Pocket button mappings; it does not infer D-pad or analog behavior.
+
+| Pocket input | Controller 1 | Controller 2 |
+|---|---|---|
+| A | Fire / Shoot | Fire / Shoot |
+| B | Jump | Jump |
+| X | Service | — |
+| L | Start 2P | — |
+| R | Pause | — |
+| Start | Start 1P | Start 2P |
+| Select | Coin | Coin |
+
+*Packaged definition: Cores/bazset.Seicross/input.json. Original arcade controls are documented separately in the MAME reference table above.*
+
+<!-- BAZSET_POCKET_INPUT_END -->
+
 ## Supported games
 
 | Game | MAME input | Year | Original display |

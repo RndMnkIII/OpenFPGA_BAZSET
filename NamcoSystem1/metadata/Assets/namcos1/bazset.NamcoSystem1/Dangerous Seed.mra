@@ -1,0 +1,63 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET NamcoSystem1 1.0.0 -->
+  <name>Dangerous Seed</name>
+  <setname>dangseed</setname>
+  <rom index="0" zip="dangseed.zip"><part>01 90 00 00 ff ff ff f8 ff ff ff ff 80 80 00 80 80 80 80 80 04 03 02 01 05 06 07 13 0c 0b 0a 09 0d 0e 0f 14 00 00 00 00 00 00 00 00 00 00 00 12 11 32 33 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="ffb5c0bd" name="cus64-64a1.mcu" />
+        <part repeat="0x800">00</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">03</part>
+        <part repeat="0x1">34</part>
+        <part repeat="0x1">06</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">05</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">04</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1E7E0">00</part>
+        <part crc="0fbaa10e" name="dr_chr-8.bin" />
+        <part crc="bcbbb21d" name="dr1_snd0.bin" />
+        <part repeat="0x20000">00</part>
+        <part crc="de4fdc0e" name="dr_voi-0.bin" />
+        <part repeat="0x160000">00</part>
+        <part crc="419bacc7" name="dr_chr-0.bin" />
+        <part crc="55ce77e1" name="dr_chr-1.bin" />
+        <part crc="6f913419" name="dr_chr-2.bin" />
+        <part crc="fe1f1a25" name="dr_chr-3.bin" />
+        <part crc="c34471bc" name="dr_chr-4.bin" />
+        <part crc="715c0720" name="dr_chr-5.bin" />
+        <part crc="5c1b71fa" name="dr_chr-6.bin" />
+        <part repeat="0x20000">00</part>
+        <part crc="abb95644" name="dr_obj-0.bin" />
+        <part crc="24d6db51" name="dr_obj-1.bin" />
+        <part crc="7e3a78c0" name="dr_obj-2.bin" />
+        <part repeat="0x320000">00</part>
+        <part crc="7986bbdd" name="dr_prg-5.bin" />
+        <part repeat="0x60000">00</part>
+        <part crc="cc68262b" name="dr1_prg6.bin" />
+        <part repeat="0x70000">00</part>
+        <part crc="d7d2f653" name="dr1_prg7.bin" />
+    </rom>
+</misterromdescription>

@@ -796,5 +796,120 @@
   "packaging_source": "Technos6809/artwork/technos6809.bin",
   "owner_approved": true,
   "artwork_round_trip_exact": true
+ },
+ {
+  "id": "irem_m72",
+  "name": "Irem M72",
+  "kind": "Platform artwork supplied by the owner, converted to grayscale on black",
+  "source_url": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/docs/assets/arcade/irem_m72/marquee-color.jpg",
+  "sha256": "1758ca8350ef2c4acaef65a26045f2ccb5ca81f3d73725b8887d1b588a7f2cb2",
+  "core_directory": "IremM72",
+  "published_package": "IremM72/IremM72_Pocket.zip",
+  "platform_image": "Platforms/_images/irem_m72.bin",
+  "artwork_bin_sha256": "737e149c920f545aea38658498ac0a5ca718409c111cc8b4817e0a3f70d7349b",
+  "new_zip_sha256": "9514beb10507fe96930224d7bf41e5b3731dd125608382b58d89a86235ce7622",
+  "new_zip_bytes": 1643373,
+  "bitstream_sha256": {
+   "Cores/bazset.IremM72/v30.rbf_r": "145fb8ffab0b76d152ccc27ad33bd4a36d95d4126d225deac3781e961e006959",
+   "Cores/bazset.IremM72/v35.rbf_r": "b906879c3d3bb0456a2212c24f8c8f8a6ec6f9edcfd49ac8820d2f9d5b8ca1d8"
+  },
+  "packaging_source": "IremM72/artwork/irem_m72.bin",
+  "owner_approved": true,
+  "artwork_round_trip_exact": true
+ },
+ {
+  "id": "nintendovs",
+  "name": "Nintendo VS. System",
+  "kind": "Platform artwork supplied by the owner, converted to grayscale on black",
+  "source_url": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/docs/assets/arcade/nintendovs/marquee-color.jpg",
+  "sha256": "cf06e5286546d7285df517d29ca1f3813b0ac9f29633375e12dd0c93489f9475",
+  "core_directory": "NintendoVS",
+  "published_package": "NintendoVS/NintendoVS_Pocket.zip",
+  "platform_image": "Platforms/_images/nintendovs.bin",
+  "artwork_bin_sha256": "38115e9973d1716597e997300a2fa28037cee54679f007e8bf9424245c4bba58",
+  "new_zip_sha256": "ece3f335141096940cf7e0a805c45dc2546eb1202cd06665b726f03d1d256fab",
+  "new_zip_bytes": 948208,
+  "bitstream_sha256": {
+   "Cores/bazset.NintendoVS/bitstream.rbf_r": "1ce97480af762c68699b2afa28d68d43bb5fcbb17468f4162a1b684b4a0b9a31"
+  },
+  "packaging_source": "NintendoVS/artwork/nintendovs.bin",
+  "owner_approved": true,
+  "artwork_round_trip_exact": true
+ },
+ {
+  "id": "toaplan68k",
+  "name": "Toaplan 68k Multicore",
+  "kind": "Platform artwork supplied by the owner, converted to grayscale on black",
+  "source_url": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/docs/assets/arcade/toaplan68k/marquee-color.jpg",
+  "sha256": "bb4d1832fc2b9c414792961a4c785ed71b7162f21141568c6fcc80cb5b0f1338",
+  "core_directory": "Toaplan68K",
+  "published_package": "Toaplan68K/Toaplan68K_Pocket.zip",
+  "platform_image": "Platforms/_images/toaplan68k.bin",
+  "artwork_bin_sha256": "3d25b7ba6167f09d423fc8ee22521ad18e47ebd54cbb4ac6fdbdcd2528f662f6",
+  "new_zip_sha256": "b0a733cc94f8ca2fc7b85d41014c64e72b9c0f779960a89cb15c54106b1e540b",
+  "new_zip_bytes": 1521267,
+  "bitstream_sha256": {
+   "Cores/bazset.Toaplan68K/toaplan.rbf_r": "18ff5e092758266380cc1b6d453e72a0d2bc9f4558c89b0010566ee17754212c",
+   "Cores/bazset.Toaplan68K/snowbros.rbf_r": "c4566db61e103fa82889c4cfdf61f696ba9615dded9ea9b6dfda961f786d94d9"
+  },
+  "packaging_source": "Toaplan68K/artwork/toaplan68k.bin",
+  "owner_approved": true,
+  "artwork_round_trip_exact": true
+ },
+ {
+  "id": "segas16",
+  "name": "Sega System 16",
+  "kind": "Platform artwork supplied by the owner, converted to grayscale on black",
+  "source_url": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/docs/assets/arcade/sega_system_16/marquee-color.jpg",
+  "sha256": "b429bf64881453a6ea159e09ebce8168982ce5cd0aa8f4066e4f13e9bf13eb30",
+  "core_directory": "Sega_System_16",
+  "published_package": "Sega_System_16/SegaSystem16_Pocket.zip",
+  "platform_image": "Platforms/_images/segas16.bin",
+  "artwork_bin_sha256": "af36868add931da3dbc49cfcc7fe921eaa377dbd5cbcc11ed79cdc7fd73f0fe1",
+  "new_zip_sha256": "1ea1e75424a003388dc6c6772a0c4672669b981ea3e6c4fcd5fa634ae053555c",
+  "new_zip_bytes": 2116014,
+  "bitstream_sha256": {
+   "Cores/bazset.SegaSystem16/s16a.rbf_r": "c29b02b1d89428c2fc22affe5fbfccbb5cd59c8a441fcad103ec973fe94fbdff",
+   "Cores/bazset.SegaSystem16/s16b.rbf_r": "b28ee9f35606367186085f626c52a6852788b9798a426a39b29e9d22477ec633"
+  },
+  "packaging_source": "Sega_System_16/artwork/segas16.bin",
+  "owner_approved": true,
+  "artwork_round_trip_exact": true
+ },
+ {
+  "id": "namcosystem1",
+  "name": "Namco System 1 Multicore",
+  "kind": "Platform artwork supplied by the owner, converted to grayscale",
+  "source_url": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/docs/assets/arcade/namcosystem1/marquee-color.jpg",
+  "sha256": "a862283e28506825cd7be3d34653922d1233338477951d0151bab5f8d88838c2",
+  "core_directory": "NamcoSystem1",
+  "published_package": "NamcoSystem1/NamcoSystem1_Pocket.zip",
+  "platform_image": "Platforms/_images/namcos1.bin",
+  "artwork_bin_sha256": "f41623836536cc71d046a85b49749638f121c3165d124470dc2369359affdae0",
+  "new_zip_sha256": "fc11e6d358bea8f3d1b2765a0c2cc7dc0f4065eb4ce56c166ad389a5cf1c5319",
+  "new_zip_bytes": 1720097,
+  "bitstream_sha256": {
+   "Cores/bazset.NamcoSystem1/system1.rbf_r": "0a1e489a69d49767e34e7f43a8704ccac6838013dc42d2b3ccf542016eba7e14",
+   "Cores/bazset.NamcoSystem1/system86.rbf_r": "899c133c36bf5567d6df7b0a9a577f71eaf562cdb913f0484b1f56641ed05255"
+  },
+  "packaging_source": "NamcoSystem1/artwork/namcos1.bin",
+  "owner_approved": true,
+  "artwork_round_trip_exact": true
+ },
+ {
+  "id": "primalrage2",
+  "name": "Primal Rage II",
+  "kind": "Arcade marquee supplied by owner; Primal Rage II (c) 1995 Atari Games Corp.",
+  "source_url": "owner-supplied",
+  "sha256": "53bd6bff3b7530614536874959f6a5bcc44b4ac516ec4fd6bbd9ca05cbea0ee5",
+  "core_directory": "Primal_Rage_II",
+  "published_package": "Primal_Rage_II/PrimalRageII_Pocket.zip",
+  "platform_image": "Platforms/_images/primalrage2.bin",
+  "artwork_bin_sha256": "af7a1a4798b018a24a6b40d24fce7f218a18893ea105e497d1634a09642fad14",
+  "previous_zip_sha256": "c07aa5ace1322f9f3604ca8d8d988775fe91e0c27e30798a92b15d60729c2833",
+  "new_zip_sha256": "4a9da8a8b87ace9d5d3961e8dd01130117bc95e84aa95a181b20fceafcd8fd92",
+  "new_zip_bytes": 1050184,
+  "artwork_existed_before": true,
+  "non_art_entries_verified": 19
  }
 ]

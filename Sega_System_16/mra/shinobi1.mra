@@ -1,0 +1,36 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Shinobi (Set 1, System 16A) (FD1094 317-0050)</name>
+  <setname>shinobi1</setname>
+  <rom index="0" zip="shinobi1.zip|shinobi.zip"><part>01 00 00 00 ff ff ff ff ff fc ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 00 00 07 05 06 00 02 01 04 03 00 00 00 00 00 00 00 00 0f 0d 0e 00 0a 09 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 05 00 00 00 08 1f 00 00 00 00 00 ff fc ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="d4b8df12" name="epr-11262.42" />
+        <part crc="a2a620bd" name="epr-11263.43" />
+        <part crc="2835c95d" name="epr-11260.27" />
+        <part crc="a3ceda52" name="epr-11261.25" />
+        <part crc="46627e7d" name="epr-11264.95" />
+        <part crc="87d0f321" name="epr-11265.94" />
+        <part crc="efb4af87" name="epr-11266.93" />
+        <part repeat="0x10000">00</part>
+        <part crc="5eb00fc1" name="epr-11294.11" offset="0x0" length="0x8000" />
+        <part crc="25307ef8" name="epr-11295.18" offset="0x0" length="0x8000" />
+        <part crc="04a437f8" name="epr-11296.24" offset="0x0" length="0x8000" />
+        <part crc="b6e1fd72" name="epr-11297.30" offset="0x0" length="0x8000" />
+        <part crc="5eb00fc1" name="epr-11294.11" offset="0x8000" length="0x8000" />
+        <part crc="25307ef8" name="epr-11295.18" offset="0x8000" length="0x8000" />
+        <part crc="04a437f8" name="epr-11296.24" offset="0x8000" length="0x8000" />
+        <part crc="b6e1fd72" name="epr-11297.30" offset="0x8000" length="0x8000" />
+        <part crc="611f413a" name="epr-11290.10" offset="0x0" length="0x8000" />
+        <part crc="3c0797c0" name="epr-11291.17" offset="0x0" length="0x8000" />
+        <part crc="c29ac34e" name="epr-11292.23" offset="0x0" length="0x8000" />
+        <part crc="41f41063" name="epr-11293.29" offset="0x0" length="0x8000" />
+        <part crc="611f413a" name="epr-11290.10" offset="0x8000" length="0x8000" />
+        <part crc="3c0797c0" name="epr-11291.17" offset="0x8000" length="0x8000" />
+        <part crc="c29ac34e" name="epr-11292.23" offset="0x8000" length="0x8000" />
+        <part crc="41f41063" name="epr-11293.29" offset="0x8000" length="0x8000" />
+        <part crc="6d7966da" name="epr-11268.1" />
+        <part repeat="0x18000">00</part>
+        <part crc="dd50b745" name="epr-11267.12" />
+        <part crc="6a9534fc" name="7751.bin" />
+        <part repeat="0x1C00">00</part>
+        <part crc="82c39ced" name="317-0050.key" />
+    </rom>
+</misterromdescription>

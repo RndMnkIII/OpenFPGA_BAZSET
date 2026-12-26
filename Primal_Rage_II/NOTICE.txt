@@ -1,0 +1,13 @@
+Primal Rage II Analogue Pocket core (experimental) - BAZSET
+Primal Rage 2 FPGA logic by Meathax (meatsauce, commit 00383ea96e0ba72af8039b32b895a952eec2d832),
+used with the permission given to BAZSET. The combined work is distributed under the GNU GPL
+version 2 or later. Full corresponding source is in Primal_Rage_II/source in the BAZSET repository.
+
+Credits
+ - Meathax (Andrea Bogazzi): Primal Rage 2 / ZN arcade logic. https://github.com/meathax/meatsauce
+ - Robert Peip (FPGAzumSpass), Sorgelig and contributors: PSX_MiSTer CPU, GPU, SPU and more (GPL-2.0).
+ - PSX Pocket contributors: audio, pad, APF and PSRAM pieces (MIT / GPL-2.0, see source/reference_pocket_psx).
+ - agg23 (Adam Gastineau): I2S audio and Pocket template glue (MIT).
+ - Analogue: Analogue Pocket Framework (APF licence, stated in each file). Intel IP keeps its own terms.
+ - Analogue Pocket adaptation and packaging: BAZSET.
+Per-file headers and source/reference_pocket_psx/THIRD_PARTY_NOTICES.md apply. No game ROMs, BIOS or disk data.

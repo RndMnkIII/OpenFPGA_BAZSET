@@ -1,0 +1,37 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Action Fighter (System 16B, Unprotected, Analog Controls)</name>
+  <setname>afightere</setname>
+  <rom index="0" zip="afightere.zip|afighter.zip"><part>02 10 00 00 ff ff ff ff ff fc ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 00 00 00 00 00 00 05 06 07 08 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 00 07 08 1f 00 00 00 00 00 ff fc ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="bc3b75b6" name="epr10272.bin" />
+        <part crc="0ca74019" name="epr10273.bin" />
+        <part crc="d2601561" name="epr10274.bin" />
+        <part repeat="0x68000">00</part>
+        <part crc="688b4ff7" name="epr10269.bin" />
+        <part crc="53fab467" name="epr10270.bin" />
+        <part crc="d0d73af5" name="epr10271.bin" />
+        <part repeat="0x88000">00</part>
+        <part crc="b04757b0" name="epr10039.bin" />
+        <part repeat="0xD8000">00</part>
+        <part crc="643ca883" name="epr10048.bin" />
+        <part repeat="0x30000">00</part>
+        <part crc="f8b5058b" name="epr10049.bin" />
+        <part repeat="0x30000">00</part>
+        <part crc="0ffb48dd" name="epr10050.bin" />
+        <part repeat="0x70000">00</part>
+        <part crc="71d0db1f" name="epr10044.bin" />
+        <part repeat="0x8000">00</part>
+        <part crc="39354223" name="epr10045.bin" />
+        <part repeat="0x8000">00</part>
+        <part crc="b49b3136" name="epr10046.bin" />
+        <part repeat="0x8000">00</part>
+        <part crc="84a49518" name="epr10047.bin" />
+        <part repeat="0xC8000">00</part>
+        <part crc="5a9f81f9" name="epr10040.bin" />
+        <part repeat="0x8000">00</part>
+        <part crc="8da050cf" name="epr10041.bin" />
+        <part repeat="0x8000">00</part>
+        <part crc="dd706d18" name="epr10042.bin" />
+        <part repeat="0x8000">00</part>
+        <part crc="645ccfb9" name="epr10043.bin" />
+    </rom>
+</misterromdescription>

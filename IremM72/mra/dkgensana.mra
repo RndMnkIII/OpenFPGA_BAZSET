@@ -1,0 +1,28 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET IremM72 1.0.0 -->
+  <name>Daiku No Gensan (Japan, M84 Hardware, Set 2)</name>
+  <setname>dkgensana</setname>
+  <rom index="0" zip="dkgensana.zip|hharry.zip"><part>04 00 2e 02 ff ff ff ff bf fd 80 80 80 80 00 01 04 03 02 01 08 07 06 05 0c 0b 0a 09 10 0f 0e 0d 13 14 11 12 16 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 bf fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="e83cfc2c" name="gen_a-sp-.ic17" />
+        <part crc="a2aa72ef" name="gen=84=_a-l0-.ic60" />
+        <part repeat="0x10000">00</part>
+        <part crc="894f8a9f" name="gen=84=_a-l1-.ic59" offset="0x0" length="0x10000" />
+        <part repeat="0x30000">00</part>
+        <part crc="894f8a9f" name="gen=84=_a-l1-.ic59" offset="0x0" length="0x10000" />
+        <part crc="4a2b6524" name="gen=84=_a-h0-.ic54" />
+        <part repeat="0x10000">00</part>
+        <part crc="54e5b73c" name="gen=84=_a-h1-.ic53" offset="0x0" length="0x10000" />
+        <part repeat="0x30000">00</part>
+        <part crc="54e5b73c" name="gen=84=_a-h1-.ic53" offset="0x0" length="0x10000" />
+        <part crc="ec5127ef" name="hh_n0.ic33" />
+        <part crc="def65294" name="hh_n1.ic34" />
+        <part crc="bb0d6ad4" name="hh_n2.ic35" />
+        <part crc="4351044e" name="hh_n3.ic36" />
+        <part repeat="0x100000">00</part>
+        <part crc="d8595c66" name="gen_a-vo-.ic14" />
+        <part repeat="0x20000">00</part>
+        <part crc="c577ba5f" name="hh_a0.ic51" />
+        <part crc="429d12ab" name="hh_a1.ic57" />
+        <part crc="b5b163b0" name="hh_a2.ic66" />
+        <part crc="8ef566a1" name="hh_a3.ic64" />
+    </rom>
+</misterromdescription>

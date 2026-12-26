@@ -1,0 +1,47 @@
+{
+ "data": {
+  "magic": "APF_VER_1",
+  "data_slots": [
+   {
+    "name": "BIOS",
+    "id": 0,
+    "required": true,
+    "parameters": "0x08",
+    "deferload": true,
+    "filename": "bios.rom",
+    "size_exact": 524288,
+    "address": "0x24000000"
+   },
+   {
+    "name": "Hard disk",
+    "id": 1,
+    "required": true,
+    "parameters": "0x08",
+    "deferload": true,
+    "filename": "primrag2.vhd",
+    "size_exact": 1081737216,
+    "address": "0x24000000"
+   },
+   {
+    "name": "Fast load",
+    "id": 2,
+    "required": true,
+    "parameters": "0x08",
+    "deferload": true,
+    "filename": "fastload.rom",
+    "size_exact": 16675840,
+    "address": "0x24000000"
+   },
+   {
+    "name": "Board data",
+    "id": 3,
+    "required": true,
+    "parameters": "0x08",
+    "deferload": true,
+    "filename": "board.rom",
+    "size_exact": 2560,
+    "address": "0x24000000"
+   }
+  ]
+ }
+}

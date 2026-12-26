@@ -1,0 +1,28 @@
+{
+  "version": "1.0.0",
+  "build": "T02 bitstreams",
+  "owner_hardware_result": "Owner: T02 test pack, \"its great\" on Analogue Pocket (2026-12-25)",
+  "tested_bitstream_sha256": {
+    "Cores/bazset.Toaplan68K/toaplan.rbf_r": "18ff5e092758266380cc1b6d453e72a0d2bc9f4558c89b0010566ee17754212c",
+    "Cores/bazset.Toaplan68K/snowbros.rbf_r": "c4566db61e103fa82889c4cfdf61f696ba9615dded9ea9b6dfda961f786d94d9"
+  },
+  "bitstream_unchanged": true,
+  "metadata_changes_from_tested_pack": "version, date, link, About text, licence note, MRA recipes; ROMs removed",
+  "zip_sha256": "b0a733cc94f8ca2fc7b85d41014c64e72b9c0f779960a89cb15c54106b1e540b",
+  "zip_bytes": 1521267,
+  "builder_sha256": "d2690f74dfa35e3a14e643893a81b439872475cc25fb520bf61da11b7f378c02",
+  "rom_outputs_verified": 74,
+  "mra_sets": 74,
+  "mra_parity": "byte-identical to builder output (mra-tools-c)",
+  "roms_in_zip": false,
+  "worst_setup_slack_ns": 0.446,
+  "permissions": "Core by RodimusFVC; permission given to BAZSET (asked on GitHub). Component notices in NOTICE.txt.",
+  "not_done": [
+    "Golden Rule 63 evidence gate",
+    "gameplay screenshots and fun facts"
+  ],
+  "public_core_commit": "dc64b039083e23e2f539dbde8bc64a5591f1a13c",
+  "manager_adapter_sha256": "821dca25ed7aa1c52109c0a09edbbd02043328f5f5937688a839950a17b48072",
+  "manager_install_test": "74 of 74 sets, isolated card folder, real local ROMs",
+  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)"
+}

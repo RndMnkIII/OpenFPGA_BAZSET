@@ -51,6 +51,51 @@ A brightly coloured blast from Kaneko's arcade catalogue. Jump across platforms,
 
 [Compatibility dashboard](../docs/COMPATIBILITY.md) · [What’s new](../docs/WHATS_NEW.md) · [Report a core issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
+<!-- BAZSET_MAME_SCREENSHOTS_START -->
+## Game-by-game arcade screenshots
+
+One original-arcade screenshot for **each checked-in MRA set** in this core. Regional, revision and bootleg MRA variants remain separate. Additional custom-builder entries have one representative screenshot for the game. These are historical MAME images, **not BAZSET Pocket captures**. Each image links to the matching MAME machine record.
+
+<table>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/packbang"><img src="../docs/assets/references/pack_n_bang_bang/mame/packbang.png" alt="Pack&#x27;n Bang Bang (Retail) — original arcade gameplay screenshot" width="220"></a><br><b>Pack&#x27;n Bang Bang (Retail)</b><br><a href="https://data.spludlow.co.uk/mame/machine/packbang">MAME set: packbang</a></td></tr>
+</table>
+
+*Screenshot source: [Spludlow Data Web — MAME machine database](https://data.spludlow.co.uk/). Image attribution and exact set-name mapping are recorded in [SCREENSHOT_SOURCE_AUDIT.tsv](../docs/SCREENSHOT_SOURCE_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_SCREENSHOTS_END -->
+
+<!-- BAZSET_MAME_METADATA_START -->
+## Verified original arcade game and hardware data
+
+The following fields are taken from the matching MAME machine record. They describe the original arcade set, **not Pocket compatibility, Pocket controls, or BAZSET test results**.
+
+<table>
+<thead><tr><th>MAME set</th><th>MAME title</th><th>Year</th><th>Manufacturer</th><th>Players</th><th>Original display</th><th>CPU</th><th>Audio devices</th><th>Original controls</th></tr></thead><tbody>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/packbang">packbang</a></td><td>Pack&#x27;n Bang Bang</td><td>1994</td><td>Kaneko</td><td>2</td><td>256×224, rotate 90°, 60.00 Hz</td><td>Motorola MC68000 @ 12.00 MHz</td><td>YM2149 SSG @ 1.00 MHz; OKI MSM6295 ADPCM @ 2.00 MHz</td><td>joy 8-way, 3 button(s)</td></tr>
+</tbody></table>
+
+*Source: [Spludlow Data Web MAME machine records](https://data.spludlow.co.uk/). The exact set-by-set values and source URLs are recorded in [MAME_METADATA_AUDIT.tsv](../docs/MAME_METADATA_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_METADATA_END -->
+
+<!-- BAZSET_POCKET_INPUT_START -->
+## Analogue Pocket button mappings
+
+This table is transcribed from the input.json inside the shipped [PackNBangBang_Pocket.zip](PackNBangBang_Pocket.zip). It documents the core's explicit Pocket button mappings; it does not infer D-pad or analog behavior.
+
+| Pocket input | Controller 1 | Controller 2 |
+|---|---|---|
+| A | Throw Bomb | Throw Bomb |
+| B | Jump | Jump |
+| Start | Start | Start |
+| Select | Coin | Coin |
+| L | Pause | Pause |
+| R | Service Credit | — |
+
+*Packaged definition: Cores/bazset.PackNBangBang/input.json. Original arcade controls are documented separately in the MAME reference table above.*
+
+<!-- BAZSET_POCKET_INPUT_END -->
+
 ## 🎬 BAZSET gameplay & release post
 
 [![Watch the BAZSET Patreon post](https://img.shields.io/badge/BAZSET-Patreon_gameplay_post-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/bazset/posts/packn-bang-bang-177688956)

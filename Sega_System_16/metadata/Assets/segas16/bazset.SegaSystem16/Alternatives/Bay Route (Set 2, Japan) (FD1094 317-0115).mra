@@ -1,0 +1,30 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Bay Route (Set 2, Japan) (FD1094 317-0115)</name>
+  <setname>bayroutej</setname>
+  <rom index="0" zip="bayroutej.zip|bayroute.zip"><part>02 00 00 00 ff ff ff ff ff bd ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 00 00 07 05 06 00 02 01 04 03 00 00 00 00 00 00 00 00 0f 0d 0e 00 0a 09 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 33 03 08 00 00 08 1f 00 00 00 00 00 ff bd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="bc726255" name="epr-12457.a7" />
+        <part crc="e7c7476a" name="epr-12458.a8" />
+        <part repeat="0x40000">00</part>
+        <part crc="b6a722eb" name="epr-12455.a5" />
+        <part crc="25dc2eaf" name="epr-12456.a6" />
+        <part repeat="0x60000">00</part>
+        <part crc="3e1d29d0" name="epr-12459.a10" />
+        <part repeat="0x2000">00</part>
+        <part crc="75a55614" name="317-0115.key" />
+        <part repeat="0xD4000">00</part>
+        <part crc="a19943b5" name="opr-12462.a14" />
+        <part repeat="0x30000">00</part>
+        <part crc="62f8200d" name="opr-12463.a15" />
+        <part repeat="0x30000">00</part>
+        <part crc="c8c59703" name="opr-12464.a16" />
+        <part repeat="0x70000">00</part>
+        <part crc="c3b4e4c0" name="mpr-12467.b5" />
+        <part crc="d89c77de" name="mpr-12468.b6" />
+        <part repeat="0xC0000">00</part>
+        <part crc="11d61b45" name="mpr-12465.b1" />
+        <part crc="a57f236f" name="mpr-12466.b2" />
+        <part repeat="0xC0000">00</part>
+        <part crc="0bae570d" name="mpr-12460.a11" />
+        <part crc="b03b8b46" name="mpr-12461.a12" />
+    </rom>
+</misterromdescription>

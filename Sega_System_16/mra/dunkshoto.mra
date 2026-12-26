@@ -1,0 +1,47 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Dunk Shot (FD1089A 317-0022)</name>
+  <setname>dunkshoto</setname>
+  <rom index="0" zip="dunkshoto.zip|dunkshot.zip"><part>02 00 00 00 ff ff ff ff ff fd ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 55 56 06 05 0e 0d 45 44 4d 4c 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 03 03 00 02 08 8f 00 00 00 00 00 ff fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="8c60761f" name="epr-10470.a4" />
+        <part crc="22777314" name="epr-10471.a5" />
+        <part crc="206027a6" name="epr-10472.a6" />
+        <part repeat="0x68000">00</part>
+        <part crc="29774114" name="epr-10467.a1" />
+        <part crc="e2d5f97a" name="epr-10468.a2" />
+        <part crc="aa442b81" name="epr-10469.a3" />
+        <part repeat="0x88000">00</part>
+        <part crc="7f1f5a27" name="epr-10473.a7" />
+        <part repeat="0x2000">00</part>
+        <part crc="3f218333" name="317-0022.key" />
+        <part repeat="0xD4000">00</part>
+        <part crc="f16dda29" name="epr-10485.b9" />
+        <part repeat="0x38000">00</part>
+        <part crc="311d973c" name="epr-10486.b10" />
+        <part repeat="0x38000">00</part>
+        <part crc="a8fb179f" name="epr-10487.b11" />
+        <part repeat="0x78000">00</part>
+        <part crc="feb04bc9" name="epr-10481.b5" offset="0x0" length="0x8000" />
+        <part crc="feb04bc9" name="epr-10481.b5" offset="0x0" length="0x8000" />
+        <part crc="5bc07618" name="epr-10482.b6" offset="0x0" length="0x8000" />
+        <part crc="5bc07618" name="epr-10482.b6" offset="0x0" length="0x8000" />
+        <part crc="7cab4f9e" name="epr-10483.b7" offset="0x0" length="0x8000" />
+        <part crc="7cab4f9e" name="epr-10483.b7" offset="0x0" length="0x8000" />
+        <part crc="bcb5fcc9" name="epr-10484.b8" offset="0x0" length="0x8000" />
+        <part crc="bcb5fcc9" name="epr-10484.b8" offset="0x0" length="0x8000" />
+        <part repeat="0xC0000">00</part>
+        <part crc="f9d3b2cb" name="epr-10477.b1" offset="0x0" length="0x8000" />
+        <part crc="f9d3b2cb" name="epr-10477.b1" offset="0x0" length="0x8000" />
+        <part crc="5b5c5c92" name="epr-10478.b2" offset="0x0" length="0x8000" />
+        <part crc="5b5c5c92" name="epr-10478.b2" offset="0x0" length="0x8000" />
+        <part crc="e84190a0" name="epr-10479.b3" offset="0x0" length="0x8000" />
+        <part crc="e84190a0" name="epr-10479.b3" offset="0x0" length="0x8000" />
+        <part crc="5dffd9dd" name="epr-10480.b4" offset="0x0" length="0x8000" />
+        <part crc="5dffd9dd" name="epr-10480.b4" offset="0x0" length="0x8000" />
+        <part repeat="0xC0000">00</part>
+        <part crc="419a656e" name="epr-10474.a8" />
+        <part repeat="0x8000">00</part>
+        <part crc="17d55e85" name="epr-10475.a9" />
+        <part repeat="0x8000">00</part>
+        <part crc="a6be0956" name="epr-10476.a10" />
+    </rom>
+</misterromdescription>

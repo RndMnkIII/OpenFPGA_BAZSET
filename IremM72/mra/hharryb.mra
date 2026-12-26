@@ -1,0 +1,28 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET IremM72 1.0.0 -->
+  <name>Hammerin' Harry (World, M84 Hardware Bootleg)</name>
+  <setname>hharryb</setname>
+  <rom index="0" zip="hharryb.zip|hharry.zip"><part>04 00 2e 02 ff ff ff ff bf fd 80 80 80 80 00 01 04 03 02 01 08 07 06 05 0c 0b 0a 09 10 0f 0e 0d 13 14 11 12 16 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 bf fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="80e210e7" name="2-a-27c512.bin" />
+        <part crc="f10fb55c" name="6-a-27c010a.bin" />
+        <part repeat="0x10000">00</part>
+        <part crc="b23e966c" name="5-a-27c512.bin" offset="0x0" length="0x10000" />
+        <part repeat="0x30000">00</part>
+        <part crc="b23e966c" name="5-a-27c512.bin" offset="0x0" length="0x10000" />
+        <part crc="755c0874" name="4-a-27c010a.bin" />
+        <part repeat="0x10000">00</part>
+        <part crc="31b741c5" name="3-a-27c512.bin" offset="0x0" length="0x10000" />
+        <part repeat="0x30000">00</part>
+        <part crc="31b741c5" name="3-a-27c512.bin" offset="0x0" length="0x10000" />
+        <part crc="ec5127ef" name="17-c-27c010a.bin" />
+        <part crc="def65294" name="16-c-27c010a.bin" />
+        <part crc="bb0d6ad4" name="14-c-27c010a.bin" />
+        <part crc="4351044e" name="15-c-27c010a.bin" />
+        <part repeat="0x100000">00</part>
+        <part crc="faaacaff" name="1-a-27c010a.bin" />
+        <part repeat="0x20000">00</part>
+        <part crc="c577ba5f" name="13-b-27c010a.bin" />
+        <part crc="429d12ab" name="11-b-27c010a.bin" />
+        <part crc="b5b163b0" name="9-b-27c010a.bin" />
+        <part crc="8ef566a1" name="7-b-27c010a.bin" />
+    </rom>
+</misterromdescription>

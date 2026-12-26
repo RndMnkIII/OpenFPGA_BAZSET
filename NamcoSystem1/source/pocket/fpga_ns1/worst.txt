@@ -1,0 +1,366 @@
+----------------
+; Command Info ;
+----------------
+Report Timing: Found 3 setup paths (1 violated).  Worst case slack is -0.023 
+
+Tcl Command:
+    report_timing -setup -file worst.txt -npaths 3 -detail path_only
+
+Options:
+    -setup 
+    -npaths 3 
+    -detail path_only 
+    -file {worst.txt} 
+
+Delay Model:
+    Slow 1100mV 0C Model
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Summary of Paths                                                                                                                                                                                                                                                                                              ;
++--------+------------------------------------------------------------------------+----------------------------------------------------------------------+------------------------------------------------------+------------------------------------------------------+--------------+------------+------------+
+; Slack  ; From Node                                                              ; To Node                                                              ; Launch Clock                                         ; Latch Clock                                          ; Relationship ; Clock Skew ; Data Delay ;
++--------+------------------------------------------------------------------------+----------------------------------------------------------------------+------------------------------------------------------+------------------------------------------------------+--------------+------------+------------+
+; -0.023 ; core_top:ic|namcosystem1_dispatcher:board|namcos1_sprite:spr_0|s_xo[1] ; core_top:ic|namcosystem1_dispatcher:board|namcos1_sprite:spr_0|r0_on ; ic|sys_pll|general[0].gpll~PLL_OUTPUT_COUNTER|divclk ; ic|sys_pll|general[0].gpll~PLL_OUTPUT_COUNTER|divclk ; 20.345       ; -0.110     ; 20.128     ;
+; 0.035  ; core_top:ic|namcosystem1_dispatcher:board|namcos1_sprite:spr_0|s_xo[1] ; core_top:ic|namcosystem1_dispatcher:board|namcos1_sprite:spr_0|r0_on ; ic|sys_pll|general[0].gpll~PLL_OUTPUT_COUNTER|divclk ; ic|sys_pll|general[0].gpll~PLL_OUTPUT_COUNTER|divclk ; 20.345       ; -0.110     ; 20.070     ;
+; 0.078  ; core_top:ic|namcosystem1_dispatcher:board|namcos1_sprite:spr_0|s_xo[1] ; core_top:ic|namcosystem1_dispatcher:board|namcos1_sprite:spr_0|r0_on ; ic|sys_pll|general[0].gpll~PLL_OUTPUT_COUNTER|divclk ; ic|sys_pll|general[0].gpll~PLL_OUTPUT_COUNTER|divclk ; 20.345       ; -0.110     ; 20.027     ;
++--------+------------------------------------------------------------------------+----------------------------------------------------------------------+------------------------------------------------------+------------------------------------------------------+--------------+------------+------------+
+
+Path #1: Setup slack is -0.023 (VIOLATED)
+===============================================================================
++---------------------------------------------------------------------------------------------+
+; Path Summary                                                                                ;
++--------------------+------------------------------------------------------------------------+
+; Property           ; Value                                                                  ;
++--------------------+------------------------------------------------------------------------+
+; From Node          ; core_top:ic|namcosystem1_dispatcher:board|namcos1_sprite:spr_0|s_xo[1] ;
+; To Node            ; core_top:ic|namcosystem1_dispatcher:board|namcos1_sprite:spr_0|r0_on   ;
+; Launch Clock       ; ic|sys_pll|general[0].gpll~PLL_OUTPUT_COUNTER|divclk                   ;
+; Latch Clock        ; ic|sys_pll|general[0].gpll~PLL_OUTPUT_COUNTER|divclk                   ;
+; Data Arrival Time  ; 23.740                                                                 ;
+; Data Required Time ; 23.717                                                                 ;
+; Slack              ; -0.023 (VIOLATED)                                                      ;
++--------------------+------------------------------------------------------------------------+
+
++---------------------------------------------------------------------------------------+
+; Statistics                                                                            ;
++---------------------------+--------+-------+-------------+------------+-------+-------+
+; Property                  ; Value  ; Count ; Total Delay ; % of Total ; Min   ; Max   ;
++---------------------------+--------+-------+-------------+------------+-------+-------+
+; Setup Relationship        ; 20.345 ;       ;             ;            ;       ;       ;
+; Clock Skew                ; -0.110 ;       ;             ;            ;       ;       ;
+; Data Delay                ; 20.128 ;       ;             ;            ;       ;       ;
+; Number of Logic Levels    ;        ; 11    ;             ;            ;       ;       ;
+; Physical Delays           ;        ;       ;             ;            ;       ;       ;
+;  Arrival Path             ;        ;       ;             ;            ;       ;       ;
+;   Clock                   ;        ;       ;             ;            ;       ;       ;
+;    Clock Network (Lumped) ;        ; 1     ; 3.612       ; 100        ; 3.612 ; 3.612 ;
+;   Data                    ;        ;       ;             ;            ;       ;       ;
+;    IC                     ;        ; 21    ; 5.593       ; 28         ; 0.000 ; 0.908 ;
+;    Cell                   ;        ; 22    ; 14.535      ; 72         ; 0.000 ; 1.453 ;
+;    uTco                   ;        ; 1     ; 0.000       ; 0          ; 0.000 ; 0.000 ;
+;  Required Path            ;        ;       ;             ;            ;       ;       ;
+;   Clock                   ;        ;       ;             ;            ;       ;       ;
+;    Clock Network (Lumped) ;        ; 1     ; 2.188       ; 100        ; 2.188 ; 2.188 ;
++---------------------------+--------+-------+-------------+------------+-------+-------+
+Note: Negative delays are omitted from totals when calculating percentages
+
++----------------------------------------------------------------------------------------------------------------------------------------+
+; Data Arrival Path                                                                                                                      ;
++----------+---------+----+------+--------+---------------------+------------------------------------------------------------------------+
+; Total    ; Incr    ; RF ; Type ; Fanout ; Location            ; Element                                                                ;
++----------+---------+----+------+--------+---------------------+------------------------------------------------------------------------+
+; 0.000    ; 0.000   ;    ;      ;        ;                     ; launch edge time                                                       ;
+; 3.612    ; 3.612   ;    ;      ;        ;                     ; clock path                                                             ;
+;   3.612  ;   3.612 ; R  ;      ;        ;                     ; clock network delay                                                    ;
+; 23.740   ; 20.128  ;    ;      ;        ;                     ; data path                                                              ;
+;   3.612  ;   0.000 ;    ; uTco ; 1      ; FF_X9_Y40_N46       ; core_top:ic|namcosystem1_dispatcher:board|namcos1_sprite:spr_0|s_xo[1] ;
+;   3.612  ;   0.000 ; RR ; CELL ; 1      ; FF_X9_Y40_N46       ; ic|board|spr_0|s_xo[1]|q                                               ;
+;   4.042  ;   0.430 ; RR ; IC   ; 2      ; LABCELL_X10_Y40_N3  ; ic|board|spr_0|Add15~29|dataa                                          ;
+;   5.495  ;   1.453 ; RR ; CELL ; 1      ; LABCELL_X10_Y40_N3  ; ic|board|spr_0|Add15~29|cout                                           ;
+;   5.495  ;   0.000 ; RR ; IC   ; 2      ; LABCELL_X10_Y40_N6  ; ic|board|spr_0|Add15~33|cin                                            ;
+;   5.962  ;   0.467 ; RR ; CELL ; 2      ; LABCELL_X10_Y40_N6  ; ic|board|spr_0|Add15~33|sumout                                         ;
+;   6.349  ;   0.387 ; RR ; IC   ; 2      ; LABCELL_X10_Y40_N30 ; ic|board|spr_0|Add16~25|datac                                          ;
+;   7.565  ;   1.216 ; RF ; CELL ; 1      ; LABCELL_X10_Y40_N30 ; ic|board|spr_0|Add16~25|sumout                                         ;
+;   8.224  ;   0.659 ; FF ; IC   ; 2      ; MLABCELL_X9_Y40_N36 ; ic|board|spr_0|Add17~33|datac                                          ;
+;   9.370  ;   1.146 ; FF ; CELL ; 1      ; MLABCELL_X9_Y40_N36 ; ic|board|spr_0|Add17~33|cout                                           ;
+;   9.370  ;   0.000 ; FF ; IC   ; 2      ; MLABCELL_X9_Y40_N39 ; ic|board|spr_0|Add17~21|cin                                            ;
+;   9.523  ;   0.153 ; FR ; CELL ; 1      ; MLABCELL_X9_Y40_N39 ; ic|board|spr_0|Add17~21|sumout                                         ;
+;   9.798  ;   0.275 ; RR ; IC   ; 2      ; MLABCELL_X9_Y40_N9  ; ic|board|spr_0|Add18~25|datac                                          ;
+;   10.936 ;   1.138 ; RR ; CELL ; 1      ; MLABCELL_X9_Y40_N9  ; ic|board|spr_0|Add18~25|cout                                           ;
+;   10.936 ;   0.000 ; RR ; IC   ; 2      ; MLABCELL_X9_Y40_N12 ; ic|board|spr_0|Add18~21|cin                                            ;
+;   11.423 ;   0.487 ; RF ; CELL ; 2      ; MLABCELL_X9_Y40_N12 ; ic|board|spr_0|Add18~21|sumout                                         ;
+;   12.074 ;   0.651 ; FF ; IC   ; 2      ; LABCELL_X7_Y40_N33  ; ic|board|spr_0|Add23~25|datac                                          ;
+;   13.170 ;   1.096 ; FF ; CELL ; 1      ; LABCELL_X7_Y40_N33  ; ic|board|spr_0|Add23~25|cout                                           ;
+;   13.170 ;   0.000 ; FF ; IC   ; 2      ; LABCELL_X7_Y40_N36  ; ic|board|spr_0|Add23~13|cin                                            ;
+;   13.653 ;   0.483 ; FR ; CELL ; 1      ; LABCELL_X7_Y40_N36  ; ic|board|spr_0|Add23~13|sumout                                         ;
+;   13.914 ;   0.261 ; RR ; IC   ; 2      ; LABCELL_X7_Y40_N9   ; ic|board|spr_0|Add24~13|datad                                          ;
+;   14.835 ;   0.921 ; RR ; CELL ; 1      ; LABCELL_X7_Y40_N9   ; ic|board|spr_0|Add24~13|cout                                           ;
+;   14.835 ;   0.000 ; RR ; IC   ; 2      ; LABCELL_X7_Y40_N12  ; ic|board|spr_0|Add24~17|cin                                            ;
+;   15.313 ;   0.478 ; RR ; CELL ; 1      ; LABCELL_X7_Y40_N12  ; ic|board|spr_0|Add24~17|sumout                                         ;
+;   15.646 ;   0.333 ; RR ; IC   ; 2      ; LABCELL_X6_Y40_N18  ; ic|board|spr_0|Add25~17|datab                                          ;
+;   17.071 ;   1.425 ; RR ; CELL ; 1      ; LABCELL_X6_Y40_N18  ; ic|board|spr_0|Add25~17|cout                                           ;
+;   17.071 ;   0.000 ; RR ; IC   ; 2      ; LABCELL_X6_Y40_N21  ; ic|board|spr_0|Add25~21|cin                                            ;
+;   17.071 ;   0.000 ; RR ; CELL ; 1      ; LABCELL_X6_Y40_N21  ; ic|board|spr_0|Add25~21|cout                                           ;
+;   17.071 ;   0.000 ; RR ; IC   ; 2      ; LABCELL_X6_Y40_N24  ; ic|board|spr_0|Add25~9|cin                                             ;
+;   17.558 ;   0.487 ; RF ; CELL ; 2      ; LABCELL_X6_Y40_N24  ; ic|board|spr_0|Add25~9|sumout                                          ;
+;   18.190 ;   0.632 ; FF ; IC   ; 3      ; LABCELL_X5_Y40_N12  ; ic|board|spr_0|Add21~21|datad                                          ;
+;   18.385 ;   0.195 ; FF ; CELL ; 1      ; LABCELL_X5_Y40_N12  ; ic|board|spr_0|Add21~21|shareout                                       ;
+;   18.385 ;   0.000 ; FF ; IC   ; 2      ; LABCELL_X5_Y40_N15  ; ic|board|spr_0|Add21~5|sharein                                         ;
+;   19.445 ;   1.060 ; FF ; CELL ; 5      ; LABCELL_X5_Y40_N15  ; ic|board|spr_0|Add21~5|sumout                                          ;
+;   20.353 ;   0.908 ; FF ; IC   ; 1      ; MLABCELL_X4_Y39_N27 ; ic|board|spr_0|Add75~6|datac                                           ;
+;   21.595 ;   1.242 ; FF ; CELL ; 1      ; MLABCELL_X4_Y39_N27 ; ic|board|spr_0|Add75~6|cout                                            ;
+;   21.595 ;   0.000 ; FF ; IC   ; 1      ; MLABCELL_X4_Y39_N30 ; ic|board|spr_0|Add75~1|cin                                             ;
+;   22.147 ;   0.552 ; FF ; CELL ; 1      ; MLABCELL_X4_Y39_N30 ; ic|board|spr_0|Add75~1|sumout                                          ;
+;   22.961 ;   0.814 ; FF ; IC   ; 1      ; MLABCELL_X4_Y40_N51 ; ic|board|spr_0|on_x~0|dataf                                            ;
+;   23.077 ;   0.116 ; FR ; CELL ; 1      ; MLABCELL_X4_Y40_N51 ; ic|board|spr_0|on_x~0|combout                                          ;
+;   23.320 ;   0.243 ; RR ; IC   ; 1      ; MLABCELL_X4_Y40_N36 ; ic|board|spr_0|on_x~2|dataf                                            ;
+;   23.423 ;   0.103 ; RR ; CELL ; 1      ; MLABCELL_X4_Y40_N36 ; ic|board|spr_0|on_x~2|combout                                          ;
+;   23.423 ;   0.000 ; RR ; IC   ; 1      ; FF_X4_Y40_N38       ; ic|board|spr_0|r0_on|d                                                 ;
+;   23.740 ;   0.317 ; RR ; CELL ; 1      ; FF_X4_Y40_N38       ; core_top:ic|namcosystem1_dispatcher:board|namcos1_sprite:spr_0|r0_on   ;
++----------+---------+----+------+--------+---------------------+------------------------------------------------------------------------+
+
++--------------------------------------------------------------------------------------------------------------------------------+
+; Data Required Path                                                                                                             ;
++----------+---------+----+------+--------+---------------+----------------------------------------------------------------------+
+; Total    ; Incr    ; RF ; Type ; Fanout ; Location      ; Element                                                              ;
++----------+---------+----+------+--------+---------------+----------------------------------------------------------------------+
+; 20.345   ; 20.345  ;    ;      ;        ;               ; latch edge time                                                      ;
+; 23.847   ; 3.502   ;    ;      ;        ;               ; clock path                                                           ;
+;   22.533 ;   2.188 ; R  ;      ;        ;               ; clock network delay                                                  ;
+;   23.847 ;   1.314 ;    ;      ;        ;               ; clock pessimism removed                                              ;
+; 23.717   ; -0.130  ;    ;      ;        ;               ; clock uncertainty                                                    ;
+; 23.717   ; 0.000   ;    ; uTsu ; 1      ; FF_X4_Y40_N38 ; core_top:ic|namcosystem1_dispatcher:board|namcos1_sprite:spr_0|r0_on ;
++----------+---------+----+------+--------+---------------+----------------------------------------------------------------------+
+
+----------------------------
+; Extra Fitter Information ;
+----------------------------
+HTML report is unavailable in plain text report export.
+
+
+Path #2: Setup slack is 0.035 
+===============================================================================
++---------------------------------------------------------------------------------------------+
+; Path Summary                                                                                ;
++--------------------+------------------------------------------------------------------------+
+; Property           ; Value                                                                  ;
++--------------------+------------------------------------------------------------------------+
+; From Node          ; core_top:ic|namcosystem1_dispatcher:board|namcos1_sprite:spr_0|s_xo[1] ;
+; To Node            ; core_top:ic|namcosystem1_dispatcher:board|namcos1_sprite:spr_0|r0_on   ;
+; Launch Clock       ; ic|sys_pll|general[0].gpll~PLL_OUTPUT_COUNTER|divclk                   ;
+; Latch Clock        ; ic|sys_pll|general[0].gpll~PLL_OUTPUT_COUNTER|divclk                   ;
+; Data Arrival Time  ; 23.682                                                                 ;
+; Data Required Time ; 23.717                                                                 ;
+; Slack              ; 0.035                                                                  ;
++--------------------+------------------------------------------------------------------------+
+
++---------------------------------------------------------------------------------------+
+; Statistics                                                                            ;
++---------------------------+--------+-------+-------------+------------+-------+-------+
+; Property                  ; Value  ; Count ; Total Delay ; % of Total ; Min   ; Max   ;
++---------------------------+--------+-------+-------------+------------+-------+-------+
+; Setup Relationship        ; 20.345 ;       ;             ;            ;       ;       ;
+; Clock Skew                ; -0.110 ;       ;             ;            ;       ;       ;
+; Data Delay                ; 20.070 ;       ;             ;            ;       ;       ;
+; Number of Logic Levels    ;        ; 11    ;             ;            ;       ;       ;
+; Physical Delays           ;        ;       ;             ;            ;       ;       ;
+;  Arrival Path             ;        ;       ;             ;            ;       ;       ;
+;   Clock                   ;        ;       ;             ;            ;       ;       ;
+;    Clock Network (Lumped) ;        ; 1     ; 3.612       ; 100        ; 3.612 ; 3.612 ;
+;   Data                    ;        ;       ;             ;            ;       ;       ;
+;    IC                     ;        ; 21    ; 5.716       ; 28         ; 0.000 ; 0.908 ;
+;    Cell                   ;        ; 22    ; 14.354      ; 72         ; 0.000 ; 1.453 ;
+;    uTco                   ;        ; 1     ; 0.000       ; 0          ; 0.000 ; 0.000 ;
+;  Required Path            ;        ;       ;             ;            ;       ;       ;
+;   Clock                   ;        ;       ;             ;            ;       ;       ;
+;    Clock Network (Lumped) ;        ; 1     ; 2.188       ; 100        ; 2.188 ; 2.188 ;
++---------------------------+--------+-------+-------------+------------+-------+-------+
+Note: Negative delays are omitted from totals when calculating percentages
+
++----------------------------------------------------------------------------------------------------------------------------------------+
+; Data Arrival Path                                                                                                                      ;
++----------+---------+----+------+--------+---------------------+------------------------------------------------------------------------+
+; Total    ; Incr    ; RF ; Type ; Fanout ; Location            ; Element                                                                ;
++----------+---------+----+------+--------+---------------------+------------------------------------------------------------------------+
+; 0.000    ; 0.000   ;    ;      ;        ;                     ; launch edge time                                                       ;
+; 3.612    ; 3.612   ;    ;      ;        ;                     ; clock path                                                             ;
+;   3.612  ;   3.612 ; R  ;      ;        ;                     ; clock network delay                                                    ;
+; 23.682   ; 20.070  ;    ;      ;        ;                     ; data path                                                              ;
+;   3.612  ;   0.000 ;    ; uTco ; 1      ; FF_X9_Y40_N46       ; core_top:ic|namcosystem1_dispatcher:board|namcos1_sprite:spr_0|s_xo[1] ;
+;   3.612  ;   0.000 ; RR ; CELL ; 1      ; FF_X9_Y40_N46       ; ic|board|spr_0|s_xo[1]|q                                               ;
+;   4.042  ;   0.430 ; RR ; IC   ; 2      ; LABCELL_X10_Y40_N3  ; ic|board|spr_0|Add15~29|dataa                                          ;
+;   5.495  ;   1.453 ; RR ; CELL ; 1      ; LABCELL_X10_Y40_N3  ; ic|board|spr_0|Add15~29|cout                                           ;
+;   5.495  ;   0.000 ; RR ; IC   ; 2      ; LABCELL_X10_Y40_N6  ; ic|board|spr_0|Add15~33|cin                                            ;
+;   5.962  ;   0.467 ; RR ; CELL ; 2      ; LABCELL_X10_Y40_N6  ; ic|board|spr_0|Add15~33|sumout                                         ;
+;   6.349  ;   0.387 ; RR ; IC   ; 2      ; LABCELL_X10_Y40_N30 ; ic|board|spr_0|Add16~25|datac                                          ;
+;   7.565  ;   1.216 ; RF ; CELL ; 1      ; LABCELL_X10_Y40_N30 ; ic|board|spr_0|Add16~25|sumout                                         ;
+;   8.224  ;   0.659 ; FF ; IC   ; 2      ; MLABCELL_X9_Y40_N36 ; ic|board|spr_0|Add17~33|datac                                          ;
+;   9.370  ;   1.146 ; FF ; CELL ; 1      ; MLABCELL_X9_Y40_N36 ; ic|board|spr_0|Add17~33|cout                                           ;
+;   9.370  ;   0.000 ; FF ; IC   ; 2      ; MLABCELL_X9_Y40_N39 ; ic|board|spr_0|Add17~21|cin                                            ;
+;   9.370  ;   0.000 ; FF ; CELL ; 1      ; MLABCELL_X9_Y40_N39 ; ic|board|spr_0|Add17~21|cout                                           ;
+;   9.370  ;   0.000 ; FF ; IC   ; 2      ; MLABCELL_X9_Y40_N42 ; ic|board|spr_0|Add17~17|cin                                            ;
+;   9.874  ;   0.504 ; FR ; CELL ; 1      ; MLABCELL_X9_Y40_N42 ; ic|board|spr_0|Add17~17|sumout                                         ;
+;   10.305 ;   0.431 ; RR ; IC   ; 2      ; MLABCELL_X9_Y40_N12 ; ic|board|spr_0|Add18~21|datad                                          ;
+;   11.373 ;   1.068 ; RR ; CELL ; 2      ; MLABCELL_X9_Y40_N12 ; ic|board|spr_0|Add18~21|sumout                                         ;
+;   11.991 ;   0.618 ; RR ; IC   ; 2      ; LABCELL_X7_Y40_N33  ; ic|board|spr_0|Add23~25|datac                                          ;
+;   13.129 ;   1.138 ; RR ; CELL ; 1      ; LABCELL_X7_Y40_N33  ; ic|board|spr_0|Add23~25|cout                                           ;
+;   13.129 ;   0.000 ; RR ; IC   ; 2      ; LABCELL_X7_Y40_N36  ; ic|board|spr_0|Add23~13|cin                                            ;
+;   13.595 ;   0.466 ; RR ; CELL ; 1      ; LABCELL_X7_Y40_N36  ; ic|board|spr_0|Add23~13|sumout                                         ;
+;   13.856 ;   0.261 ; RR ; IC   ; 2      ; LABCELL_X7_Y40_N9   ; ic|board|spr_0|Add24~13|datad                                          ;
+;   14.777 ;   0.921 ; RR ; CELL ; 1      ; LABCELL_X7_Y40_N9   ; ic|board|spr_0|Add24~13|cout                                           ;
+;   14.777 ;   0.000 ; RR ; IC   ; 2      ; LABCELL_X7_Y40_N12  ; ic|board|spr_0|Add24~17|cin                                            ;
+;   15.255 ;   0.478 ; RR ; CELL ; 1      ; LABCELL_X7_Y40_N12  ; ic|board|spr_0|Add24~17|sumout                                         ;
+;   15.588 ;   0.333 ; RR ; IC   ; 2      ; LABCELL_X6_Y40_N18  ; ic|board|spr_0|Add25~17|datab                                          ;
+;   17.013 ;   1.425 ; RR ; CELL ; 1      ; LABCELL_X6_Y40_N18  ; ic|board|spr_0|Add25~17|cout                                           ;
+;   17.013 ;   0.000 ; RR ; IC   ; 2      ; LABCELL_X6_Y40_N21  ; ic|board|spr_0|Add25~21|cin                                            ;
+;   17.013 ;   0.000 ; RR ; CELL ; 1      ; LABCELL_X6_Y40_N21  ; ic|board|spr_0|Add25~21|cout                                           ;
+;   17.013 ;   0.000 ; RR ; IC   ; 2      ; LABCELL_X6_Y40_N24  ; ic|board|spr_0|Add25~9|cin                                             ;
+;   17.500 ;   0.487 ; RF ; CELL ; 2      ; LABCELL_X6_Y40_N24  ; ic|board|spr_0|Add25~9|sumout                                          ;
+;   18.132 ;   0.632 ; FF ; IC   ; 3      ; LABCELL_X5_Y40_N12  ; ic|board|spr_0|Add21~21|datad                                          ;
+;   18.327 ;   0.195 ; FF ; CELL ; 1      ; LABCELL_X5_Y40_N12  ; ic|board|spr_0|Add21~21|shareout                                       ;
+;   18.327 ;   0.000 ; FF ; IC   ; 2      ; LABCELL_X5_Y40_N15  ; ic|board|spr_0|Add21~5|sharein                                         ;
+;   19.387 ;   1.060 ; FF ; CELL ; 5      ; LABCELL_X5_Y40_N15  ; ic|board|spr_0|Add21~5|sumout                                          ;
+;   20.295 ;   0.908 ; FF ; IC   ; 1      ; MLABCELL_X4_Y39_N27 ; ic|board|spr_0|Add75~6|datac                                           ;
+;   21.537 ;   1.242 ; FF ; CELL ; 1      ; MLABCELL_X4_Y39_N27 ; ic|board|spr_0|Add75~6|cout                                            ;
+;   21.537 ;   0.000 ; FF ; IC   ; 1      ; MLABCELL_X4_Y39_N30 ; ic|board|spr_0|Add75~1|cin                                             ;
+;   22.089 ;   0.552 ; FF ; CELL ; 1      ; MLABCELL_X4_Y39_N30 ; ic|board|spr_0|Add75~1|sumout                                          ;
+;   22.903 ;   0.814 ; FF ; IC   ; 1      ; MLABCELL_X4_Y40_N51 ; ic|board|spr_0|on_x~0|dataf                                            ;
+;   23.019 ;   0.116 ; FR ; CELL ; 1      ; MLABCELL_X4_Y40_N51 ; ic|board|spr_0|on_x~0|combout                                          ;
+;   23.262 ;   0.243 ; RR ; IC   ; 1      ; MLABCELL_X4_Y40_N36 ; ic|board|spr_0|on_x~2|dataf                                            ;
+;   23.365 ;   0.103 ; RR ; CELL ; 1      ; MLABCELL_X4_Y40_N36 ; ic|board|spr_0|on_x~2|combout                                          ;
+;   23.365 ;   0.000 ; RR ; IC   ; 1      ; FF_X4_Y40_N38       ; ic|board|spr_0|r0_on|d                                                 ;
+;   23.682 ;   0.317 ; RR ; CELL ; 1      ; FF_X4_Y40_N38       ; core_top:ic|namcosystem1_dispatcher:board|namcos1_sprite:spr_0|r0_on   ;
++----------+---------+----+------+--------+---------------------+------------------------------------------------------------------------+
+
++--------------------------------------------------------------------------------------------------------------------------------+
+; Data Required Path                                                                                                             ;
++----------+---------+----+------+--------+---------------+----------------------------------------------------------------------+
+; Total    ; Incr    ; RF ; Type ; Fanout ; Location      ; Element                                                              ;
++----------+---------+----+------+--------+---------------+----------------------------------------------------------------------+
+; 20.345   ; 20.345  ;    ;      ;        ;               ; latch edge time                                                      ;
+; 23.847   ; 3.502   ;    ;      ;        ;               ; clock path                                                           ;
+;   22.533 ;   2.188 ; R  ;      ;        ;               ; clock network delay                                                  ;
+;   23.847 ;   1.314 ;    ;      ;        ;               ; clock pessimism removed                                              ;
+; 23.717   ; -0.130  ;    ;      ;        ;               ; clock uncertainty                                                    ;
+; 23.717   ; 0.000   ;    ; uTsu ; 1      ; FF_X4_Y40_N38 ; core_top:ic|namcosystem1_dispatcher:board|namcos1_sprite:spr_0|r0_on ;
++----------+---------+----+------+--------+---------------+----------------------------------------------------------------------+
+
+----------------------------
+; Extra Fitter Information ;
+----------------------------
+HTML report is unavailable in plain text report export.
+
+
+Path #3: Setup slack is 0.078 
+===============================================================================
++---------------------------------------------------------------------------------------------+
+; Path Summary                                                                                ;
++--------------------+------------------------------------------------------------------------+
+; Property           ; Value                                                                  ;
++--------------------+------------------------------------------------------------------------+
+; From Node          ; core_top:ic|namcosystem1_dispatcher:board|namcos1_sprite:spr_0|s_xo[1] ;
+; To Node            ; core_top:ic|namcosystem1_dispatcher:board|namcos1_sprite:spr_0|r0_on   ;
+; Launch Clock       ; ic|sys_pll|general[0].gpll~PLL_OUTPUT_COUNTER|divclk                   ;
+; Latch Clock        ; ic|sys_pll|general[0].gpll~PLL_OUTPUT_COUNTER|divclk                   ;
+; Data Arrival Time  ; 23.639                                                                 ;
+; Data Required Time ; 23.717                                                                 ;
+; Slack              ; 0.078                                                                  ;
++--------------------+------------------------------------------------------------------------+
+
++---------------------------------------------------------------------------------------+
+; Statistics                                                                            ;
++---------------------------+--------+-------+-------------+------------+-------+-------+
+; Property                  ; Value  ; Count ; Total Delay ; % of Total ; Min   ; Max   ;
++---------------------------+--------+-------+-------------+------------+-------+-------+
+; Setup Relationship        ; 20.345 ;       ;             ;            ;       ;       ;
+; Clock Skew                ; -0.110 ;       ;             ;            ;       ;       ;
+; Data Delay                ; 20.027 ;       ;             ;            ;       ;       ;
+; Number of Logic Levels    ;        ; 11    ;             ;            ;       ;       ;
+; Physical Delays           ;        ;       ;             ;            ;       ;       ;
+;  Arrival Path             ;        ;       ;             ;            ;       ;       ;
+;   Clock                   ;        ;       ;             ;            ;       ;       ;
+;    Clock Network (Lumped) ;        ; 1     ; 3.612       ; 100        ; 3.612 ; 3.612 ;
+;   Data                    ;        ;       ;             ;            ;       ;       ;
+;    IC                     ;        ; 21    ; 5.529       ; 28         ; 0.000 ; 0.908 ;
+;    Cell                   ;        ; 22    ; 14.498      ; 72         ; 0.000 ; 1.453 ;
+;    uTco                   ;        ; 1     ; 0.000       ; 0          ; 0.000 ; 0.000 ;
+;  Required Path            ;        ;       ;             ;            ;       ;       ;
+;   Clock                   ;        ;       ;             ;            ;       ;       ;
+;    Clock Network (Lumped) ;        ; 1     ; 2.188       ; 100        ; 2.188 ; 2.188 ;
++---------------------------+--------+-------+-------------+------------+-------+-------+
+Note: Negative delays are omitted from totals when calculating percentages
+
++----------------------------------------------------------------------------------------------------------------------------------------+
+; Data Arrival Path                                                                                                                      ;
++----------+---------+----+------+--------+---------------------+------------------------------------------------------------------------+
+; Total    ; Incr    ; RF ; Type ; Fanout ; Location            ; Element                                                                ;
++----------+---------+----+------+--------+---------------------+------------------------------------------------------------------------+
+; 0.000    ; 0.000   ;    ;      ;        ;                     ; launch edge time                                                       ;
+; 3.612    ; 3.612   ;    ;      ;        ;                     ; clock path                                                             ;
+;   3.612  ;   3.612 ; R  ;      ;        ;                     ; clock network delay                                                    ;
+; 23.639   ; 20.027  ;    ;      ;        ;                     ; data path                                                              ;
+;   3.612  ;   0.000 ;    ; uTco ; 1      ; FF_X9_Y40_N46       ; core_top:ic|namcosystem1_dispatcher:board|namcos1_sprite:spr_0|s_xo[1] ;
+;   3.612  ;   0.000 ; RR ; CELL ; 1      ; FF_X9_Y40_N46       ; ic|board|spr_0|s_xo[1]|q                                               ;
+;   4.042  ;   0.430 ; RR ; IC   ; 2      ; LABCELL_X10_Y40_N3  ; ic|board|spr_0|Add15~29|dataa                                          ;
+;   5.495  ;   1.453 ; RR ; CELL ; 1      ; LABCELL_X10_Y40_N3  ; ic|board|spr_0|Add15~29|cout                                           ;
+;   5.495  ;   0.000 ; RR ; IC   ; 2      ; LABCELL_X10_Y40_N6  ; ic|board|spr_0|Add15~33|cin                                            ;
+;   5.962  ;   0.467 ; RR ; CELL ; 2      ; LABCELL_X10_Y40_N6  ; ic|board|spr_0|Add15~33|sumout                                         ;
+;   6.349  ;   0.387 ; RR ; IC   ; 2      ; LABCELL_X10_Y40_N30 ; ic|board|spr_0|Add16~25|datac                                          ;
+;   7.479  ;   1.130 ; RF ; CELL ; 1      ; LABCELL_X10_Y40_N30 ; ic|board|spr_0|Add16~25|cout                                           ;
+;   7.479  ;   0.000 ; FF ; IC   ; 2      ; LABCELL_X10_Y40_N33 ; ic|board|spr_0|Add16~21|cin                                            ;
+;   7.632  ;   0.153 ; FF ; CELL ; 1      ; LABCELL_X10_Y40_N33 ; ic|board|spr_0|Add16~21|sumout                                         ;
+;   8.227  ;   0.595 ; FF ; IC   ; 2      ; MLABCELL_X9_Y40_N39 ; ic|board|spr_0|Add17~21|datad                                          ;
+;   9.422  ;   1.195 ; FR ; CELL ; 1      ; MLABCELL_X9_Y40_N39 ; ic|board|spr_0|Add17~21|sumout                                         ;
+;   9.697  ;   0.275 ; RR ; IC   ; 2      ; MLABCELL_X9_Y40_N9  ; ic|board|spr_0|Add18~25|datac                                          ;
+;   10.835 ;   1.138 ; RR ; CELL ; 1      ; MLABCELL_X9_Y40_N9  ; ic|board|spr_0|Add18~25|cout                                           ;
+;   10.835 ;   0.000 ; RR ; IC   ; 2      ; MLABCELL_X9_Y40_N12 ; ic|board|spr_0|Add18~21|cin                                            ;
+;   11.322 ;   0.487 ; RF ; CELL ; 2      ; MLABCELL_X9_Y40_N12 ; ic|board|spr_0|Add18~21|sumout                                         ;
+;   11.973 ;   0.651 ; FF ; IC   ; 2      ; LABCELL_X7_Y40_N33  ; ic|board|spr_0|Add23~25|datac                                          ;
+;   13.069 ;   1.096 ; FF ; CELL ; 1      ; LABCELL_X7_Y40_N33  ; ic|board|spr_0|Add23~25|cout                                           ;
+;   13.069 ;   0.000 ; FF ; IC   ; 2      ; LABCELL_X7_Y40_N36  ; ic|board|spr_0|Add23~13|cin                                            ;
+;   13.552 ;   0.483 ; FR ; CELL ; 1      ; LABCELL_X7_Y40_N36  ; ic|board|spr_0|Add23~13|sumout                                         ;
+;   13.813 ;   0.261 ; RR ; IC   ; 2      ; LABCELL_X7_Y40_N9   ; ic|board|spr_0|Add24~13|datad                                          ;
+;   14.734 ;   0.921 ; RR ; CELL ; 1      ; LABCELL_X7_Y40_N9   ; ic|board|spr_0|Add24~13|cout                                           ;
+;   14.734 ;   0.000 ; RR ; IC   ; 2      ; LABCELL_X7_Y40_N12  ; ic|board|spr_0|Add24~17|cin                                            ;
+;   15.212 ;   0.478 ; RR ; CELL ; 1      ; LABCELL_X7_Y40_N12  ; ic|board|spr_0|Add24~17|sumout                                         ;
+;   15.545 ;   0.333 ; RR ; IC   ; 2      ; LABCELL_X6_Y40_N18  ; ic|board|spr_0|Add25~17|datab                                          ;
+;   16.970 ;   1.425 ; RR ; CELL ; 1      ; LABCELL_X6_Y40_N18  ; ic|board|spr_0|Add25~17|cout                                           ;
+;   16.970 ;   0.000 ; RR ; IC   ; 2      ; LABCELL_X6_Y40_N21  ; ic|board|spr_0|Add25~21|cin                                            ;
+;   16.970 ;   0.000 ; RR ; CELL ; 1      ; LABCELL_X6_Y40_N21  ; ic|board|spr_0|Add25~21|cout                                           ;
+;   16.970 ;   0.000 ; RR ; IC   ; 2      ; LABCELL_X6_Y40_N24  ; ic|board|spr_0|Add25~9|cin                                             ;
+;   17.457 ;   0.487 ; RF ; CELL ; 2      ; LABCELL_X6_Y40_N24  ; ic|board|spr_0|Add25~9|sumout                                          ;
+;   18.089 ;   0.632 ; FF ; IC   ; 3      ; LABCELL_X5_Y40_N12  ; ic|board|spr_0|Add21~21|datad                                          ;
+;   18.284 ;   0.195 ; FF ; CELL ; 1      ; LABCELL_X5_Y40_N12  ; ic|board|spr_0|Add21~21|shareout                                       ;
+;   18.284 ;   0.000 ; FF ; IC   ; 2      ; LABCELL_X5_Y40_N15  ; ic|board|spr_0|Add21~5|sharein                                         ;
+;   19.344 ;   1.060 ; FF ; CELL ; 5      ; LABCELL_X5_Y40_N15  ; ic|board|spr_0|Add21~5|sumout                                          ;
+;   20.252 ;   0.908 ; FF ; IC   ; 1      ; MLABCELL_X4_Y39_N27 ; ic|board|spr_0|Add75~6|datac                                           ;
+;   21.494 ;   1.242 ; FF ; CELL ; 1      ; MLABCELL_X4_Y39_N27 ; ic|board|spr_0|Add75~6|cout                                            ;
+;   21.494 ;   0.000 ; FF ; IC   ; 1      ; MLABCELL_X4_Y39_N30 ; ic|board|spr_0|Add75~1|cin                                             ;
+;   22.046 ;   0.552 ; FF ; CELL ; 1      ; MLABCELL_X4_Y39_N30 ; ic|board|spr_0|Add75~1|sumout                                          ;
+;   22.860 ;   0.814 ; FF ; IC   ; 1      ; MLABCELL_X4_Y40_N51 ; ic|board|spr_0|on_x~0|dataf                                            ;
+;   22.976 ;   0.116 ; FR ; CELL ; 1      ; MLABCELL_X4_Y40_N51 ; ic|board|spr_0|on_x~0|combout                                          ;
+;   23.219 ;   0.243 ; RR ; IC   ; 1      ; MLABCELL_X4_Y40_N36 ; ic|board|spr_0|on_x~2|dataf                                            ;
+;   23.322 ;   0.103 ; RR ; CELL ; 1      ; MLABCELL_X4_Y40_N36 ; ic|board|spr_0|on_x~2|combout                                          ;
+;   23.322 ;   0.000 ; RR ; IC   ; 1      ; FF_X4_Y40_N38       ; ic|board|spr_0|r0_on|d                                                 ;
+;   23.639 ;   0.317 ; RR ; CELL ; 1      ; FF_X4_Y40_N38       ; core_top:ic|namcosystem1_dispatcher:board|namcos1_sprite:spr_0|r0_on   ;
++----------+---------+----+------+--------+---------------------+------------------------------------------------------------------------+
+
++--------------------------------------------------------------------------------------------------------------------------------+
+; Data Required Path                                                                                                             ;
++----------+---------+----+------+--------+---------------+----------------------------------------------------------------------+
+; Total    ; Incr    ; RF ; Type ; Fanout ; Location      ; Element                                                              ;
++----------+---------+----+------+--------+---------------+----------------------------------------------------------------------+
+; 20.345   ; 20.345  ;    ;      ;        ;               ; latch edge time                                                      ;
+; 23.847   ; 3.502   ;    ;      ;        ;               ; clock path                                                           ;
+;   22.533 ;   2.188 ; R  ;      ;        ;               ; clock network delay                                                  ;
+;   23.847 ;   1.314 ;    ;      ;        ;               ; clock pessimism removed                                              ;
+; 23.717   ; -0.130  ;    ;      ;        ;               ; clock uncertainty                                                    ;
+; 23.717   ; 0.000   ;    ; uTsu ; 1      ; FF_X4_Y40_N38 ; core_top:ic|namcosystem1_dispatcher:board|namcos1_sprite:spr_0|r0_on ;
++----------+---------+----+------+--------+---------------+----------------------------------------------------------------------+
+
+----------------------------
+; Extra Fitter Information ;
+----------------------------
+HTML report is unavailable in plain text report export.
+
+

@@ -1,0 +1,16 @@
+<misterromdescription>
+    <!-- Offline recipe for the BAZSET Analogue Pocket core. Contains no game data.
+         Output: /Assets/primalrage2/common/board.rom -->
+    <name>Primal Rage II - Board data</name>
+    <setname>primrag2</setname>
+    <mameversion>0289</mameversion>
+    <rbf>primrag2_board</rbf>
+    <rom index="0" zip="primrag2.zip|coh1000w.zip" md5="None">
+        <part>50 52 41 32 01 00 00 00</part>
+        <part name="tw01.ic652" crc="1cac067e" />
+        <part name="tw02" crc="583e8e1c" />
+        <part>A1 36 00 00</part>
+        <part repeat="484">00</part>
+        <part name="at28c16" crc="62c21283" />
+    </rom>
+</misterromdescription>

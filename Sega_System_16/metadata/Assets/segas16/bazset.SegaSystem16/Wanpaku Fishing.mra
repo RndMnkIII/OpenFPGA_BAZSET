@@ -1,0 +1,36 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Wanpaku Fishing</name>
+  <setname>wfishing</setname>
+  <rom index="0" zip="wfishing.zip"><part>02 00 00 00 ff ff ff ff ff ff ff ff 80 80 80 80 00 01 80 80 11 00 16 16 00 00 00 00 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 40 05 08 00 08 20 7f 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="c7ca1142" name="epr-19516.a2" />
+        <part repeat="0x40000">00</part>
+        <part crc="8c0a2c16" name="epr-19515.a1" />
+        <part repeat="0x60000">00</part>
+        <part crc="568fd995" name="epr-19519.a13" />
+        <part repeat="0xD8000">00</part>
+        <part crc="3250c00b" name="epr-19528.b11" />
+        <part repeat="0x20000">00</part>
+        <part crc="c15a8ad8" name="epr-19529.b12" />
+        <part repeat="0x20000">00</part>
+        <part crc="a9a76148" name="epr-19530.b13" />
+        <part repeat="0x60000">00</part>
+        <part crc="dd53c53a" name="epr-19523.b4" offset="0x0" length="0x20000" />
+        <part crc="31676e5b" name="epr-19524.b5" offset="0x0" length="0x20000" />
+        <part crc="3666ace1" name="epr-19525.b6" offset="0x0" length="0x20000" />
+        <part crc="6b7c41c2" name="epr-19527.b8" offset="0x0" length="0x20000" />
+        <part crc="dd53c53a" name="epr-19523.b4" offset="0x20000" length="0x20000" />
+        <part crc="31676e5b" name="epr-19524.b5" offset="0x20000" length="0x20000" />
+        <part crc="3666ace1" name="epr-19525.b6" offset="0x20000" length="0x20000" />
+        <part crc="6b7c41c2" name="epr-19527.b8" offset="0x20000" length="0x20000" />
+        <part crc="dc7caeeb" name="epr-19520.b1" offset="0x0" length="0x20000" />
+        <part crc="d02a3099" name="epr-19521.b2" offset="0x0" length="0x20000" />
+        <part crc="4c533a86" name="epr-19522.b3" offset="0x0" length="0x20000" />
+        <part crc="7501ee10" name="epr-19526.b7" offset="0x0" length="0x20000" />
+        <part crc="dc7caeeb" name="epr-19520.b1" offset="0x20000" length="0x20000" />
+        <part crc="d02a3099" name="epr-19521.b2" offset="0x20000" length="0x20000" />
+        <part crc="4c533a86" name="epr-19522.b3" offset="0x20000" length="0x20000" />
+        <part crc="7501ee10" name="epr-19526.b7" offset="0x20000" length="0x20000" />
+        <part crc="3066e87e" name="epr-19517.a11" />
+        <part crc="e482166b" name="epr-19518.a12" />
+    </rom>
+</misterromdescription>

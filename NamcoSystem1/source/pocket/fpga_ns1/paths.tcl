@@ -1,0 +1,1 @@
+project_open ap_core; create_timing_netlist; read_sdc; set_operating_conditions -model slow -temperature 0 -voltage 1100; update_timing_netlist; report_timing -setup -npaths 5 -detail summary -to_clock [get_clocks {ic|sys_pll|general[0].gpll~PLL_OUTPUT_COUNTER|divclk}] -file paths.txt; project_close

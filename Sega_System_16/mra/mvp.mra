@@ -1,0 +1,35 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>MVP</name>
+  <setname>mvp</setname>
+  <rom index="0" zip="mvp.zip"><part>02 00 00 00 ff ff ff ff ff fd ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 00 00 07 05 06 00 02 01 04 03 00 00 00 00 00 00 00 00 0f 0d 0e 00 0a 09 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 43 05 08 00 00 20 7f 00 00 00 00 00 ff fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="2e0e21ec" name="epr-13000.a2" />
+        <part repeat="0x40000">00</part>
+        <part crc="fd213d28" name="epr-12999.a1" />
+        <part repeat="0x60000">00</part>
+        <part crc="1b6e1515" name="epr-13002.a13" />
+        <part repeat="0x2000">00</part>
+        <part crc="fba2e8da" name="317-0143.key" />
+        <part repeat="0xD4000">00</part>
+        <part crc="1cb871fc" name="epr-13011.b11" />
+        <part crc="b75e6821" name="epr-13012.b12" />
+        <part crc="f1944a3c" name="epr-13013.b13" />
+        <part repeat="0x40000">00</part>
+        <part crc="2e9afd2f" name="epr-13006.b4" offset="0x0" length="0x20000" />
+        <part crc="55c8605b" name="epr-13007.b5" offset="0x0" length="0x20000" />
+        <part crc="b3d46dfc" name="epr-13008.b6" offset="0x0" length="0x20000" />
+        <part crc="df37c567" name="epr-13010.b8" offset="0x0" length="0x20000" />
+        <part crc="2e9afd2f" name="epr-13006.b4" offset="0x20000" length="0x20000" />
+        <part crc="55c8605b" name="epr-13007.b5" offset="0x20000" length="0x20000" />
+        <part crc="b3d46dfc" name="epr-13008.b6" offset="0x20000" length="0x20000" />
+        <part crc="df37c567" name="epr-13010.b8" offset="0x20000" length="0x20000" />
+        <part crc="21424151" name="epr-13003.b1" offset="0x0" length="0x20000" />
+        <part crc="0aa09dd3" name="epr-13004.b2" offset="0x0" length="0x20000" />
+        <part crc="c899c810" name="epr-13005.b3" offset="0x0" length="0x20000" />
+        <part crc="126d2e37" name="epr-13009.b7" offset="0x0" length="0x20000" />
+        <part crc="21424151" name="epr-13003.b1" offset="0x20000" length="0x20000" />
+        <part crc="0aa09dd3" name="epr-13004.b2" offset="0x20000" length="0x20000" />
+        <part crc="c899c810" name="epr-13005.b3" offset="0x20000" length="0x20000" />
+        <part crc="126d2e37" name="epr-13009.b7" offset="0x20000" length="0x20000" />
+        <part crc="e8cace8c" name="epr-13001.a11" />
+    </rom>
+</misterromdescription>

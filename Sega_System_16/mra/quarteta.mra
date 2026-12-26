@@ -1,0 +1,38 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Quartet (8751 315-5194)</name>
+  <setname>quarteta</setname>
+  <rom index="0" zip="quarteta.zip|quartet.zip"><part>01 00 00 00 ff ff ff ff ff fe ff ff 80 80 80 80 00 01 80 80 02 01 04 03 06 05 11 16 0a 09 0c 0b 0e 0d 12 16 41 40 43 42 45 44 17 16 49 48 4b 4a 4d 4c 54 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 11 00 01 00 04 0f 00 00 00 00 00 ff fe ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="0096499f" name="epr-7458.9b" />
+        <part crc="d130cf61" name="epr-7459.10b" />
+        <part crc="a444ea13" name="epr-7460.11b" />
+        <part repeat="0x8000">00</part>
+        <part crc="da934390" name="epr-7455.6b" />
+        <part crc="7847149f" name="epr-7456.7b" />
+        <part crc="3b282c23" name="epr-7457.8b" />
+        <part repeat="0x8000">00</part>
+        <part crc="f6af07f2" name="epr-7461.9c" />
+        <part repeat="0x8000">00</part>
+        <part crc="7914af28" name="epr-7462.10c" />
+        <part repeat="0x8000">00</part>
+        <part crc="827c5603" name="epr-7463.11c" />
+        <part repeat="0x18000">00</part>
+        <part crc="cb65ae4f" name="epr-7469.2b" />
+        <part crc="16fc67b1" name="epr-7470.3b" />
+        <part crc="13fad5ac" name="epr-7471.4b" />
+        <part crc="8e2762ec" name="epr-7472.5b" />
+        <part repeat="0x20000">00</part>
+        <part crc="8a1ab7d7" name="epr-7465.5c" />
+        <part crc="b2d3f4f3" name="epr-7466.6c" />
+        <part crc="0af68de2" name="epr-7467.7c" />
+        <part crc="ddfd40c0" name="epr-7468.8c" />
+        <part repeat="0x20000">00</part>
+        <part crc="06ec75fa" name="epr-7473.1c" />
+        <part crc="7abd1206" name="epr-7475.2c" />
+        <part crc="dbf853b8" name="epr-7474.3c" />
+        <part crc="5eba655a" name="epr-7476.4c" />
+        <part crc="9f291306" name="epr-7464.1b" />
+        <part crc="6a9534fc" name="7751.bin" />
+        <part repeat="0x1C00">00</part>
+        <part crc="b7298f66" name="315-5194.mcu" />
+    </rom>
+</misterromdescription>

@@ -1,0 +1,25 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Fantasy Zone (Time Attack, Bootleg)</name>
+  <setname>fantzoneta</setname>
+  <rom index="0" zip="fantzoneta.zip|fantzone.zip"><part>02 00 00 00 ff ff ff ff ff fc ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 00 00 07 05 06 00 02 01 04 03 00 00 00 00 00 00 00 00 0f 0d 0e 00 0a 09 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 30 03 08 00 00 18 1f 00 00 00 00 00 ff fc ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="ad07d1fd" name="fzta__a07.bin" />
+        <part repeat="0x60000">00</part>
+        <part crc="47dbe11b" name="fzta__a05.bin" />
+        <part repeat="0x80000">00</part>
+        <part crc="dab6fcd0" name="fzta__a10.bin" />
+        <part repeat="0xD8000">00</part>
+        <part crc="9468ab33" name="fzta__a14.bin" />
+        <part repeat="0x30000">00</part>
+        <part crc="22a3cf75" name="fzta__a15.bin" />
+        <part repeat="0x30000">00</part>
+        <part crc="25cba87f" name="fzta__a16.bin" />
+        <part repeat="0x70000">00</part>
+        <part crc="7f676c69" name="fzta__b05.bin" />
+        <part repeat="0x60000">00</part>
+        <part crc="acbb5cff" name="fzta__b10.bin" />
+        <part repeat="0x60000">00</part>
+        <part crc="0beb4a22" name="fzta__b01.bin" />
+        <part repeat="0x60000">00</part>
+        <part crc="40e1db9a" name="fzta__a01.bin" />
+    </rom>
+</misterromdescription>

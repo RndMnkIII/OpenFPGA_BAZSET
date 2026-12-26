@@ -1,0 +1,44 @@
+{
+  "game": "Primal Rage II",
+  "publisher": "Atari Games, 1996",
+  "core_version": "0.83.0 experimental",
+  "mame_version": "0.289",
+  "asset_directory": "Assets/primalrage2/common",
+  "variants": [
+    {
+      "title": "BIOS only (bios.rom)",
+      "output": "bios.rom",
+      "archives": [
+        "primrag2.zip",
+        "coh1000w.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"coh1000w.zip\" md5=\"None\">\n        <part name=\"msm27c402zb.ic353\" crc=\"45e8a4b4\" />\n    </rom>",
+      "size": 524288,
+      "sha256": "c69b9239337b0d59b3e3a7402aa96efb1334fff863560f6ede7f4f11543efe07"
+    },
+    {
+      "title": "Fixed ROM + fast load (fastload.rom)",
+      "output": "fastload.rom",
+      "archives": [
+        "primrag2.zip",
+        "coh1000w.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"primrag2.zip\" md5=\"None\">\n        <interleave output=\"16\">\n            <part name=\"pr2_036.u14\" crc=\"c86450cd\" map=\"01\" />\n            <part name=\"pr2_036.u16\" crc=\"3ee39e4f\" map=\"10\" />\n        </interleave>\n        <interleave output=\"16\">\n            <part name=\"pr2_036.u15\" crc=\"4b24bd54\" map=\"01\" />\n            <part name=\"pr2_036.u17\" crc=\"3681516c\" map=\"10\" />\n        </interleave>\n    </rom>",
+      "size": 16675840,
+      "sha256": "4ac5384b4197de18b5accb77a9487abdbbc8521ffc36c81b2f235dbe64c8f30e",
+      "base_sha256": "968b88940b9532b4170cce89cbe6522f759dafef59d8f7d094b7f1cb1923f2f4",
+      "fastload": true
+    },
+    {
+      "title": "Board data only (board.rom)",
+      "output": "board.rom",
+      "archives": [
+        "primrag2.zip",
+        "coh1000w.zip"
+      ],
+      "recipe": "<rom index=\"0\" zip=\"primrag2.zip|coh1000w.zip\" md5=\"None\">\n        <part>50 52 41 32 01 00 00 00</part>\n        <part name=\"tw01.ic652\" crc=\"1cac067e\" />\n        <part name=\"tw02\" crc=\"583e8e1c\" />\n        <part>A1 36 00 00</part>\n        <part repeat=\"484\">00</part>\n        <part name=\"at28c16\" crc=\"62c21283\" />\n    </rom>",
+      "size": 2560,
+      "sha256": "4ba912585b39abbedc5fc6bd3b1ee3f4a8d6f0817e6cfab59a24f797f22800a2"
+    }
+  ]
+}

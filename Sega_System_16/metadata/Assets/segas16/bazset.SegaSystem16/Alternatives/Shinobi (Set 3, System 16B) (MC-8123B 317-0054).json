@@ -1,0 +1,17 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "shinobi3.rom"
+      }
+    ],
+    "memory_writes": [],
+    "core_select": {
+      "id": 1,
+      "select": true
+    }
+  }
+}

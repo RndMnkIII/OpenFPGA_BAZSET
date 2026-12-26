@@ -1,0 +1,28 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET IremM72 1.0.0 -->
+  <name>Dragon Breed</name>
+  <setname>dbreed</setname>
+  <rom index="0" zip="dbreed.zip"><part>02 00 2a 03 ff ff ff ff ff f5 80 80 80 80 00 01 04 03 02 01 08 07 06 05 0c 0b 0a 09 10 0f 0e 0d 13 14 11 12 16 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff f5 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="54a61560" name="db_a-sp-.ic14" />
+        <part crc="d82b167e" name="db_a-l0-.ic68" offset="0x0" length="0x10000" />
+        <part repeat="0x20000">00</part>
+        <part crc="d82b167e" name="db_a-l0-.ic68" offset="0x10000" length="0x10000" />
+        <part repeat="0x20000">00</part>
+        <part crc="d82b167e" name="db_a-l0-.ic68" offset="0x0" length="0x20000" />
+        <part crc="e1177267" name="db_a-h0-.ic59" offset="0x0" length="0x10000" />
+        <part repeat="0x20000">00</part>
+        <part crc="e1177267" name="db_a-h0-.ic59" offset="0x10000" length="0x10000" />
+        <part repeat="0x20000">00</part>
+        <part crc="e1177267" name="db_a-h0-.ic59" offset="0x0" length="0x20000" />
+        <part crc="c027a8cf" name="db_k800m.00.ic2" />
+        <part crc="093faf33" name="db_k801m.10.ic5" />
+        <part crc="055b4c59" name="db_k802m.20.ic12" />
+        <part crc="8ed63922" name="db_k803m.30.ic14" />
+        <part repeat="0x100000">00</part>
+        <part crc="312f7282" name="db_a-v0-.ic11" />
+        <part repeat="0x20000">00</part>
+        <part crc="4c83e92e" name="db_k804m.a0.ic50" />
+        <part crc="835ef268" name="db_k805m.a1.ic49" />
+        <part crc="5117f114" name="db_k806m.a2.ic51" />
+        <part crc="8eb0c978" name="db_k807m.a3.ic52" />
+    </rom>
+</misterromdescription>

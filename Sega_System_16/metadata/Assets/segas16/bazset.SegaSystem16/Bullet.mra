@@ -1,0 +1,35 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Bullet</name>
+  <setname>bullet</setname>
+  <rom index="0" zip="bullet.zip"><part>02 00 00 00 ff ff ff ff ff fd ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 55 17 02 01 04 03 28 29 26 27 41 40 43 42 59 5a 57 58 0a 09 0c 0b 2c 2d 2a 2b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 03 00 00 08 1f 00 00 00 00 00 ff fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="dd9001de" name="epr-11010.a4" />
+        <part crc="7f446b9f" name="epr-11011.a5" />
+        <part crc="3992f159" name="epr-11012.a6" />
+        <part repeat="0x68000">00</part>
+        <part crc="d9e08110" name="epr-11007.a1" />
+        <part crc="34824d3b" name="epr-11008.a2" />
+        <part crc="df199999" name="epr-11009.a3" />
+        <part repeat="0x88000">00</part>
+        <part crc="5dd9cab5" name="epr-10997.a7" />
+        <part repeat="0x2000">00</part>
+        <part crc="4cd4861a" name="317-0041.key" />
+        <part repeat="0xD4000">00</part>
+        <part crc="3035468a" name="epr-10994.b9" />
+        <part repeat="0x30000">00</part>
+        <part crc="6b97aff1" name="epr-10995.b10" />
+        <part repeat="0x30000">00</part>
+        <part crc="501bddd6" name="epr-10996.b11" />
+        <part repeat="0x70000">00</part>
+        <part crc="2f429089" name="epr-11003.b5" />
+        <part crc="8c886df0" name="epr-11004.b6" />
+        <part crc="ea2f9d50" name="epr-11005.b7" />
+        <part crc="6b7384f2" name="epr-11006.b8" />
+        <part repeat="0xC0000">00</part>
+        <part crc="119f0008" name="epr-10999.b1" />
+        <part crc="f5482bbe" name="epr-11000.b2" />
+        <part crc="65ea71e0" name="epr-11001.b3" />
+        <part crc="9e25042b" name="epr-11002.b4" />
+        <part repeat="0xC0000">00</part>
+        <part crc="f971a817" name="epr-10998.a8" />
+    </rom>
+</misterromdescription>

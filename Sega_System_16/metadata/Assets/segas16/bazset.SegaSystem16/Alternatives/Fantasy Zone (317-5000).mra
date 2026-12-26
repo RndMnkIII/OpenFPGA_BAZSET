@@ -1,0 +1,29 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Fantasy Zone (317-5000)</name>
+  <setname>fantzonep</setname>
+  <rom index="0" zip="fantzonep.zip|fantzone.zip"><part>01 00 00 00 ff ff ff ff ff fc ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 00 00 07 05 06 00 02 01 04 03 00 00 00 00 00 00 00 00 0f 0d 0e 00 0a 09 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 14 00 00 03 0f 00 00 00 00 00 ff fc ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="5cb64450" name="epr-7385.43" />
+        <part crc="15810ace" name="epr-7386.42" />
+        <part crc="0acd335d" name="epr-7387.41" />
+        <part repeat="0x8000">00</part>
+        <part crc="3fda7416" name="epr-7382.26" />
+        <part crc="a001e10a" name="epr-7383.25" />
+        <part crc="fd909341" name="epr-7384.24" />
+        <part repeat="0x8000">00</part>
+        <part crc="8eb02f6b" name="epr-7388.95" />
+        <part repeat="0x8000">00</part>
+        <part crc="2f4f71b8" name="epr-7389.94" />
+        <part repeat="0x8000">00</part>
+        <part crc="d90609c6" name="epr-7390.93" />
+        <part repeat="0x18000">00</part>
+        <part crc="74ae4b57" name="epr-7396.11" />
+        <part crc="e05a1e25" name="epr-7397.18" />
+        <part crc="68807b49" name="epr-7398.24" />
+        <part repeat="0x28000">00</part>
+        <part crc="5bb7c8b6" name="epr-7392.10" />
+        <part crc="14fc7e82" name="epr-7393.17" />
+        <part crc="531ca13f" name="epr-7394.23" />
+        <part repeat="0x48000">00</part>
+        <part crc="c03e155e" name="epr-7391.12" />
+    </rom>
+</misterromdescription>

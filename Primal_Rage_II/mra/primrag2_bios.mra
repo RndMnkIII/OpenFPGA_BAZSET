@@ -1,0 +1,11 @@
+<misterromdescription>
+    <!-- Offline recipe for the BAZSET Analogue Pocket core. Contains no game data.
+         Output: /Assets/primalrage2/common/bios.rom -->
+    <name>Primal Rage II - BIOS</name>
+    <setname>primrag2</setname>
+    <mameversion>0289</mameversion>
+    <rbf>primrag2_bios</rbf>
+    <rom index="0" zip="coh1000w.zip" md5="None">
+        <part name="msm27c402zb.ic353" crc="45e8a4b4" />
+    </rom>
+</misterromdescription>

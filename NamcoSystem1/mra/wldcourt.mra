@@ -1,0 +1,61 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET NamcoSystem1 1.0.0 -->
+  <name>Pro Tennis World Court</name>
+  <setname>wldcourt</setname>
+  <rom index="0" zip="wldcourt.zip"><part>01 00 00 01 ff ff ff f8 ff ff ff ff 80 80 00 80 80 80 80 80 04 03 02 01 05 06 07 13 0c 0b 0a 09 0d 0e 0f 14 00 00 00 00 00 00 00 00 00 00 00 12 11 32 33 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="ffb5c0bd" name="cus64-64a1.mcu" />
+        <part repeat="0x800">00</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">35</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1E7E0">00</part>
+        <part crc="23e1c399" name="wc1_chr8.bin" />
+        <part crc="17a6505d" name="wc1_snd0.bin" />
+        <part repeat="0x30000">00</part>
+        <part crc="b57919f7" name="wc1_voi0.bin" />
+        <part repeat="0x10000">00</part>
+        <part crc="97974b4b" name="wc1_voi1.bin" />
+        <part repeat="0x140000">00</part>
+        <part crc="9fb07b9b" name="wc1_chr0.bin" />
+        <part crc="01bfbf60" name="wc1_chr1.bin" />
+        <part crc="7e8acf45" name="wc1_chr2.bin" />
+        <part crc="924e9c81" name="wc1_chr3.bin" />
+        <part repeat="0x80000">00</part>
+        <part crc="70d562f8" name="wc1_obj0.bin" />
+        <part crc="ba8b034a" name="wc1_obj1.bin" />
+        <part crc="c2bd5f0f" name="wc1_obj2.bin" />
+        <part crc="1aa2dbc8" name="wc1_obj3.bin" />
+        <part repeat="0x390000">00</part>
+        <part crc="e9216b9e" name="wc1_prg6.bin" />
+        <part repeat="0x70000">00</part>
+        <part crc="8a7c6cac" name="wc1_prg7.bin" />
+    </rom>
+</misterromdescription>

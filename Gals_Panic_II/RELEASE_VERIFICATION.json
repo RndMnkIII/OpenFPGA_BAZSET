@@ -1,7 +1,7 @@
 {
   "candidate": "P029",
   "original_archive_sha256": "4d2a5a751d624b9d2a650481e648ca2e4c7166c09e22585c085e0557dc165778",
-  "public_archive_sha256": "77fbeae5b06584d18ab6cca617ad6b2ea57f1cae5d73349a6839a4ddb8019112",
+  "public_archive_sha256": "9cc76104b66e920d33e05e8d96d986f905d2316ecb0ec5755964ca220e1f33b3",
   "pocket_rbf_sha256": "64b6d960948af2db548076c104f95f1a8c0ff85074a5178ea8c7e03b1d770d37",
   "strict_sta_pass": false,
   "worst_setup_slack_ns": -0.764,
@@ -19,5 +19,26 @@
     "all_non_art_entries_byte_identical": true,
     "non_art_entries_verified": 20,
     "source_url": "https://images.launchbox-app.com/93fa4224-7c0b-4de4-9c9d-b846be8f7db5.png"
+  },
+  "release_1_0_0": {
+    "date": "2026-12-25",
+    "previous_zip_sha256": "04e8e528763cac6b5b83b7ee6569b03554e027684b0fd0eac04e8cbceab93577",
+    "zip_sha256": "9cc76104b66e920d33e05e8d96d986f905d2316ecb0ec5755964ca220e1f33b3",
+    "bitstream_unchanged": true,
+    "builder_sha256": "21d4fa94f3d5eea208b375afa300e908d05077807a8ce435d1c12f9536060da0",
+    "builder_versions_verified": 4,
+    "mra_versions_matching_builder": 4,
+    "strict_sta_pass": false,
+    "worst_setup_slack_ns": -0.764,
+    "released_by_owner_with_known_issues": [
+      "The completion percentage shown can be wrong.",
+      "Some backgrounds sometimes fail to load or display correctly.",
+      "Crashes are possible: FPGA timing did not close (worst setup slack -0.764 ns).",
+      "ROM Builder: leave \"Install directly to Pocket SD card\" unchecked.",
+      "The core can create a small .gp2diag save file.",
+      "Not every version is verified; Dock and player 2 are unverified."
+    ],
+    "public_core_commit": "2914e7293901f821ba3594295d2399a08f2ee6e3",
+    "manager_install_test": "4 of 4"
   }
 }

@@ -1,0 +1,32 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET IremM72 1.0.0 -->
+  <name>Legend Of Hero Tonma</name>
+  <setname>loht</setname>
+  <rom index="0" zip="loht.zip"><part>01 00 05 03 ff ff ff ff fb fd 80 80 80 80 00 01 04 03 02 01 08 07 06 05 0c 0b 0a 09 10 0f 0e 0d 13 14 11 12 16 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 fb fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="9c9545f1" name="tom_c-pr-b.ic1" />
+        <part repeat="0xF000">00</part>
+        <part crc="e788002f" name="tom_c-l0-b.ic37" />
+        <part crc="2f049b03" name="tom_c-l3-.ic34" offset="0x0" length="0x20000" />
+        <part repeat="0x20000">00</part>
+        <part crc="2f049b03" name="tom_c-l3-.ic34" offset="0x0" length="0x20000" />
+        <part crc="a63204b6" name="tom_c-h0-b.ic40" />
+        <part crc="714778b5" name="tom_c-h3-.ic43" offset="0x0" length="0x20000" />
+        <part repeat="0x20000">00</part>
+        <part crc="714778b5" name="tom_c-h3-.ic43" offset="0x0" length="0x20000" />
+        <part crc="0b83265f" name="tom_m53.ic53" />
+        <part crc="8ec5f6f3" name="tom_m51.ic51" />
+        <part crc="a41d3bfd" name="tom_m49.ic49" />
+        <part crc="9d81a25b" name="tom_m47.ic47" />
+        <part repeat="0x100000">00</part>
+        <part crc="3ed51d1f" name="tom_m44.ic44" />
+        <part repeat="0x30000">00</part>
+        <part crc="3ca3e771" name="tom_m21.ic21" />
+        <part crc="7a05ee2f" name="tom_m22.ic22" />
+        <part crc="79aa2335" name="tom_m20.ic20" />
+        <part crc="789e8b24" name="tom_m23.ic23" />
+        <part repeat="0xC0000">00</part>
+        <part crc="44626bf6" name="tom_m26.ic26" />
+        <part crc="464952cf" name="tom_m27.ic27" />
+        <part crc="3db9b2c7" name="tom_m25.ic25" />
+        <part crc="f01fe899" name="tom_m24.ic24" />
+    </rom>
+</misterromdescription>

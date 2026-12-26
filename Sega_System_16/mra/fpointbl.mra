@@ -1,0 +1,21 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Flash Point (World, Bootleg)</name>
+  <setname>fpointbl</setname>
+  <rom index="0" zip="fpointbl.zip|fpoint.zip"><part>02 00 00 00 ff ff ff ff ff fd ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 00 00 06 07 05 00 02 01 04 03 00 00 00 00 00 00 00 00 0e 0f 0d 00 0a 09 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 50 00 0c 08 00 02 1f 00 00 00 00 00 ff fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="4d6df514" name="flpoint.003" />
+        <part repeat="0x70000">00</part>
+        <part crc="4dff2ee8" name="flpoint.002" />
+        <part repeat="0x90000">00</part>
+        <part crc="c5b8e0fe" name="flpoint.001" />
+        <part repeat="0xD8000">00</part>
+        <part crc="c539727d" name="flpoint.006" />
+        <part repeat="0x30000">00</part>
+        <part crc="82c0b8b0" name="flpoint.005" />
+        <part repeat="0x30000">00</part>
+        <part crc="522426ae" name="flpoint.004" />
+        <part repeat="0x70000">00</part>
+        <part crc="6961e676" name="12597.bin" />
+        <part repeat="0xF0000">00</part>
+        <part crc="4a4041f3" name="12596.bin" />
+    </rom>
+</misterromdescription>

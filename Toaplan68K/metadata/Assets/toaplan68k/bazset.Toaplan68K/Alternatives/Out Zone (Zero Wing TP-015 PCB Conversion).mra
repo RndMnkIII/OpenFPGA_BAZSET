@@ -1,0 +1,26 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Toaplan68K 1.0.0 -->
+  <name>Out Zone (Zero Wing TP-015 PCB Conversion)</name>
+  <setname>outzonecv</setname>
+  <rom index="0" zip="outzonecv.zip|outzone.zip"><part>05 10 00 00 00 00 00 00 00 02 80 80 80 00 01 02 01 02 03 04 05 06 07 00 09 0a 0b 0c 0d 0e 0f 00 16 15 24 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="b7201606" name="tp_018_09+.9l" />
+        <part repeat="0x2000">00</part>
+        <part crc="bc88cced" name="tp015_14.prom14.3d" />
+        <part crc="a1e17492" name="tp015_15.prom15.2c" />
+        <part repeat="0x5FC0">00</part>
+        <interleave input="8" output="16">
+            <part crc="8768d843" name="tp_018_07+.6f" offset="0x0" length="0x20000" map="01" />
+            <part crc="af238f71" name="tp_018_08+.6j" offset="0x0" length="0x20000" map="10" />
+        </interleave>
+        <part repeat="0xB0000">00</part>
+        <interleave input="8" output="16">
+            <part crc="c64ec7b6" name="tp-018_rom5.bin" offset="0x0" length="0x80000" map="01" />
+            <part crc="64b6c5ac" name="tp-018_rom6.bin" offset="0x0" length="0x80000" map="10" />
+        </interleave>
+        <interleave input="8" output="32">
+            <part crc="6bb72d16" name="tp-018_rom2.22a" offset="0x0" length="0x20000" map="0001" />
+            <part crc="ec903c07" name="tp-018_rom3.25a" offset="0x0" length="0x20000" map="0010" />
+            <part crc="0934782d" name="tp-018_rom1.20a" offset="0x0" length="0x20000" map="0100" />
+            <part crc="50cbf1a8" name="tp-018_rom4.24a" offset="0x0" length="0x20000" map="1000" />
+        </interleave>
+    </rom>
+</misterromdescription>

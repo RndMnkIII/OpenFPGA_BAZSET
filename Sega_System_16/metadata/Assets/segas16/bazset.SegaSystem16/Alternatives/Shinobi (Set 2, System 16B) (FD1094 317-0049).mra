@@ -1,0 +1,35 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Shinobi (Set 2, System 16B) (FD1094 317-0049)</name>
+  <setname>shinobi2</setname>
+  <rom index="0" zip="shinobi2.zip|shinobi.zip"><part>02 00 00 00 ff ff ff ff ff fc ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 00 00 07 05 06 00 02 01 04 03 00 00 00 00 00 00 00 00 0f 0d 0e 00 0a 09 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 13 03 04 00 00 08 1f 00 00 00 00 00 ff fc ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="5f2e5524" name="epr-11282.a4" />
+        <part crc="9d46e707" name="epr-11283.a5" />
+        <part repeat="0x60000">00</part>
+        <part crc="bdfe5c38" name="epr-11280.a1" />
+        <part crc="7961d07e" name="epr-11281.a2" />
+        <part repeat="0x80000">00</part>
+        <part crc="e8cccd42" name="epr-11287.a7" />
+        <part repeat="0x2000">00</part>
+        <part crc="8fac824f" name="317-0049.key" />
+        <part repeat="0xD4000">00</part>
+        <part crc="5f62e163" name="epr-11284.b9" />
+        <part repeat="0x30000">00</part>
+        <part crc="75f8fbc9" name="epr-11285.b10" />
+        <part repeat="0x30000">00</part>
+        <part crc="06508bb9" name="epr-11286.b11" />
+        <part repeat="0x70000">00</part>
+        <part crc="5eb00fc1" name="epr-11294.b5" />
+        <part crc="25307ef8" name="epr-11295.b6" />
+        <part crc="04a437f8" name="epr-11296.b7" />
+        <part crc="b6e1fd72" name="epr-11297.b8" />
+        <part repeat="0xC0000">00</part>
+        <part crc="611f413a" name="epr-11290.b1" />
+        <part crc="3c0797c0" name="epr-11291.b2" />
+        <part crc="c29ac34e" name="epr-11292.b3" />
+        <part crc="41f41063" name="epr-11293.b4" />
+        <part repeat="0xC0000">00</part>
+        <part crc="c8df8460" name="epr-11288.a8" />
+        <part repeat="0x8000">00</part>
+        <part crc="e5a4cf30" name="epr-11289.a9" />
+    </rom>
+</misterromdescription>

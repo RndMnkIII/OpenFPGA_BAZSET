@@ -49,6 +49,11 @@ The existing BAZSET GUI ROM Builder remains available. These are offline Pocket 
 | [Mach Breakers](../Mach_Breakers/mra/README.md) | 1 | Passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
 | [Diver Boy](../Diver_Boy/mra/README.md) | 1 | Passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
 | [Qix](../Qix/mra/README.md) | 1 | All recipes passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
+| [Namco System 1 Multicore](../NamcoSystem1/mra/README.md) | 51 | Passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
+| [Sega System 16](../Sega_System_16/mra/README.md) | 174 | Passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
+| [Toaplan 68k Multicore](../Toaplan68K/mra/README.md) | 74 | Passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
+| [Nintendo VS. System](../NintendoVS/mra/README.md) | 28 | Passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
+| [Irem M72](../IremM72/mra/README.md) | 49 | Passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
 | [Technos 6809](../Technos6809/mra/README.md) | 36 | Passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
 | [Kyugo Arcade Collection](../Kyugo_Arcade_Collection/mra/README.md) | 6 | All recipes passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
 | [Wizard of Wor](../Wizard_of_Wor/mra/README.md) | 0 | Builder required — SC-01 speech decoding |
@@ -61,7 +66,8 @@ The existing BAZSET GUI ROM Builder remains available. These are offline Pocket 
 | [Chase H.Q.](../Chase_HQ/mra/README.md) | 1 | Passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
 | [Dragon Gun](../Dragon_Gun/mra/README.md) | 0 direct-launch; 1 builder-input | DGR2 requires preprocessing; exact US/Japan builder output parity verified |
 | [EXPRO-02 Arcade Collection](../Fantasia/mra/README.md) | 34 offline MRA recipes + EXP2 wrapper; 34/34 real-MAME parity | P037 candidate; native builder and real-MAME MRA+EXP2 parity 34/34; no ROMs distributed; hardware and Manager gates remain pending |
-| [Gals Panic II](../Gals_Panic_II/mra/README.md) | 0 | Experimental P029 package/ROM-builder contract reconciliation pending |
+| [Primal Rage II](../Primal_Rage_II/mra/README.md) | 2 | Experimental; BIOS and board recipes only, fastload.rom needs the ROM Builder |
+| [Gals Panic II](../Gals_Panic_II/mra/README.md) | 4 | Matches the ROM Builder byte for byte |
 | [Seta 68K Arcade Collection](../Seta_68K/mra/README.md) | 27 reference recipes | ST69 prepacked ROM format; use the included builder or Pocket Manager rather than raw MRA output. |
 | [Space Gun](../Space_Gun/mra/README.md) | 1 | Passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
 

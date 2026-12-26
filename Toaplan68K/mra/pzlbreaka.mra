@@ -1,0 +1,18 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Toaplan68K 1.0.0 -->
+  <name>Puzzle Break (Set 2)</name>
+  <setname>pzlbreaka</setname>
+  <rom index="0" zip="pzlbreaka.zip|pzlbreak.zip"><part>16 00 00 40 00 00 f0 fe 80 ff 80 80 80 00 01 80 01 02 03 04 05 06 07 00 09 0a 0b 0c 0d 0e 0f 00 13 14 11 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 fe 80 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="1ad646b7" name="u1" />
+        <interleave input="8" output="16">
+            <part crc="2f66c4ce" name="ui12" offset="0x0" length="0x20000" map="01" />
+            <part crc="c8a82ca8" name="uh12" offset="0x0" length="0x20000" map="10" />
+        </interleave>
+        <part repeat="0xC0000">00</part>
+        <part crc="5cdffcc5" name="uj15" />
+        <part repeat="0x22000">00</part>
+        <part crc="092cb794" name="protdata.bin" />
+        <part repeat="0xADE00">00</part>
+        <part crc="d211705a" name="ua4" />
+        <part crc="eb3044bc" name="ua5" />
+    </rom>
+</misterromdescription>

@@ -4,6 +4,48 @@
 - Built on v0.1.5.3; catalogue and converters unchanged.
 - [Release and downloads](https://github.com/bazset/OpenFPGA_BAZSET/releases/tag/pocket-manager-public-v0.1.5.4).
 
+## December 25, 2026 - Gals Panic II 1.0.0
+
+- Out of experimental: full release with 4 versions, ROM Builder and MRA recipes.
+- Known issues remain: percentage can be wrong, some backgrounds fail to load, crashes are possible.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip) · [Game guide](../Gals_Panic_II/README.md)
+
+## December 25, 2026 - Namco System 1 Multicore 1.0.0
+
+- Released Namco System 1 Multicore 1.0.0 (Arcade Multi), 51 sets, owner-tested on Analogue Pocket.
+- Includes a Windows ROM Builder and 51 MRA recipes. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/NamcoSystem1/NamcoSystem1_Pocket.zip) · [Game guide](../NamcoSystem1/README.md)
+
+## December 25, 2026 - Primal Rage II 0.83.0-experimental
+
+- New core under development, published as an experimental preview. Expect animation, sound and graphics faults.
+- Includes a Windows ROM Builder. No game ROMs or disk images.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Primal_Rage_II/PrimalRageII_Pocket.zip) · [Game guide and ROM list](../Primal_Rage_II/README.md)
+
+## December 25, 2026 - Sega System 16 1.0.0
+
+- Released Sega System 16 1.0.0 (Arcade Multi), 174 sets, owner-tested on Analogue Pocket.
+- Includes a Windows ROM Builder and 174 MRA recipes. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_16/SegaSystem16_Pocket.zip) · [Game guide](../Sega_System_16/README.md)
+
+## December 25, 2026 - Toaplan 68k Multicore 1.0.0
+
+- Released Toaplan 68k Multicore 1.0.0 (Arcade Multi), 74 sets, owner-tested on Analogue Pocket.
+- Includes a Windows ROM Builder and 74 MRA recipes. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Toaplan68K/Toaplan68K_Pocket.zip) · [Game guide](../Toaplan68K/README.md)
+
+## December 25, 2026 - Nintendo VS. System 1.0.0
+
+- Released Nintendo VS. System 1.0.0 (Arcade Multi), 28 sets, owner-tested on Analogue Pocket.
+- Includes a Windows ROM Builder and 28 MRA recipes. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/NintendoVS/NintendoVS_Pocket.zip) · [Game guide](../NintendoVS/README.md)
+
+## December 25, 2026 - Irem M72 1.0.0
+
+- Released Irem M72 1.0.0 (Arcade Multi), 49 sets, owner-tested on Analogue Pocket.
+- Includes a Windows ROM Builder and 49 MRA recipes. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/IremM72/IremM72_Pocket.zip) · [Game guide](../IremM72/README.md)
+
 ## December 24, 2026 - Technos 6809 1.0.0
 
 - Released Technos 6809 1.0.0 (Arcade Multi), 36 sets, owner-tested on Analogue Pocket.

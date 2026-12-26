@@ -1,0 +1,30 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET IremM72 1.0.0 -->
+  <name>R-Type (Japan, Bootleg M82 Conversion)</name>
+  <setname>rtypem82b</setname>
+  <rom index="0" zip="rtypem82b.zip|rtype.zip"><part>03 00 2f 01 ff ff ff ff fb fd 80 80 80 80 00 01 04 03 02 01 08 07 06 05 0c 0b 0a 09 10 0f 0e 0d 13 14 11 12 16 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 fb fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="24fded65" name="rt_sp.ic15" />
+        <part crc="aee6fae8" name="rt_l0.ic60" />
+        <part crc="6af66a05" name="rt_l1.ic59" offset="0x0" length="0x20000" />
+        <part repeat="0x20000">00</part>
+        <part crc="6af66a05" name="rt_l1.ic59" offset="0x0" length="0x20000" />
+        <part crc="5fa5068b" name="rt_h0.ic52" />
+        <part crc="76389df4" name="rt_h1.ic51" offset="0x0" length="0x20000" />
+        <part repeat="0x20000">00</part>
+        <part crc="76389df4" name="rt_h1.ic51" offset="0x0" length="0x20000" />
+        <part crc="236e93ad" name="rt_n0.ic44" />
+        <part crc="94e0da50" name="rt_n1.ic45" />
+        <part crc="6310dd0e" name="rt_n2.ic46" />
+        <part crc="dd9674fb" name="rt_n3.ic36" />
+        <part repeat="0x80000">00</part>
+        <part crc="2d5e05d5" name="mt_f0.ic38" />
+        <part crc="c68cd65f" name="mt_f1.ic39" />
+        <part crc="a71feb2d" name="mt_f2.ic40" />
+        <part crc="179f7562" name="mt_f3.ic41" />
+        <part crc="eb24bb2c" name="mt_vo.ic12" />
+        <part repeat="0x20000">00</part>
+        <part crc="c2511272" name="rt_c0.ic38" />
+        <part crc="6da33dae" name="rt_c1.ic39" />
+        <part crc="29322d6e" name="rt_c2.ic40" />
+        <part crc="0ab3a8db" name="rt_c3.ic41" />
+    </rom>
+</misterromdescription>

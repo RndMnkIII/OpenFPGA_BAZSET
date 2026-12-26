@@ -1,0 +1,48 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Toaplan68K 1.0.0 -->
+  <name>Gulf War II</name>
+  <setname>gulfwar2</setname>
+  <rom index="0" zip="gulfwar2.zip"><part>0b 10 00 02 00 00 00 00 00 ff 80 80 80 00 01 80 01 02 03 04 05 06 00 00 09 0a 0b 0c 0d 0e 00 00 16 15 24 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="75504f95" name="06-u51.bin" />
+        <interleave input="8" output="16">
+            <part crc="01399b65" name="01-u2.rom" offset="0x1800" length="0x800" map="01" />
+            <part crc="abefe4ca" name="02-u1.rom" offset="0x1800" length="0x800" map="10" />
+        </interleave>
+        <part repeat="0x1000">00</part>
+        <part crc="24e7d62f" name="82s129.d3" />
+        <part crc="a50cef09" name="82s129.d4" />
+        <part crc="f72482db" name="82s123.d2" />
+        <part crc="bc88cced" name="82s123.e18" />
+        <part crc="4fb5df2a" name="82s123.b24" />
+        <part repeat="0x5DA0">00</part>
+        <interleave input="8" output="16">
+            <part crc="41ebf9c0" name="08-u119.bin" offset="0x0" length="0x20000" map="01" />
+            <part crc="b73e6b25" name="07-u92.bin" offset="0x0" length="0x20000" map="10" />
+        </interleave>
+        <part repeat="0xB0000">00</part>
+        <interleave input="8" output="32">
+            <part crc="d815d175" name="16-u202.bin" offset="0x0" length="0x10000" map="0001" />
+            <part crc="d949b0d9" name="13-u199.bin" offset="0x0" length="0x10000" map="0010" />
+            <part crc="c109a6ac" name="14-u200.bin" offset="0x0" length="0x10000" map="0100" />
+            <part crc="ad21f2ab" name="15-u201.bin" offset="0x0" length="0x10000" map="1000" />
+        </interleave>
+        <interleave input="8" output="32">
+            <part crc="b7be3a6d" name="09-u195.bin" offset="0x0" length="0x8000" map="0001" />
+            <part crc="fd7032a6" name="12-u198.bin" offset="0x0" length="0x8000" map="0010" />
+            <part crc="7b721ed3" name="11-u197.bin" offset="0x0" length="0x8000" map="0100" />
+            <part crc="160f38ab" name="10-u196.rom" offset="0x0" length="0x8000" map="1000" />
+        </interleave>
+        <interleave input="8" output="32">
+            <part crc="1b7934b3" name="03-u9.bin" offset="0x0" length="0x4000" map="0001" />
+            <part crc="6f7bfb58" name="04-u10.bin" offset="0x0" length="0x4000" map="0010" />
+            <part crc="31814724" name="05-u11.bin" offset="0x0" length="0x4000" map="0100" />
+            <part crc="1b7934b3" name="03-u9.bin" offset="0x0" length="0x4000" map="1000" />
+        </interleave>
+        <part repeat="0x90000">00</part>
+        <interleave input="8" output="32">
+            <part crc="10665ca0" name="20-u262.bin" offset="0x0" length="0x10000" map="0001" />
+            <part crc="cfa6d417" name="19-u261.bin" offset="0x0" length="0x10000" map="0010" />
+            <part crc="2e6a0c49" name="18-u260.bin" offset="0x0" length="0x10000" map="0100" />
+            <part crc="66c1b0e6" name="17-u259.bin" offset="0x0" length="0x10000" map="1000" />
+        </interleave>
+    </rom>
+</misterromdescription>

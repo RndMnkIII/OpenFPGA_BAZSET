@@ -1,0 +1,35 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Fantasy Zone II - The Tears Of Opa-Opa</name>
+  <setname>fantzn2x</setname>
+  <rom index="0" zip="fantzn2x.zip"><part>02 00 00 00 ff ff ff ff ff ff ff ff 80 80 80 80 80 00 80 80 11 12 16 16 13 14 00 00 07 05 06 00 02 01 04 03 00 00 00 00 00 00 00 00 0f 0d 0e 00 0a 09 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 38 03 08 00 00 18 3f 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="94c05f0b" name="fz2.a7" />
+        <part crc="b2ebb209" name="fz2.a8" />
+        <part repeat="0x40000">00</part>
+        <part crc="f3526895" name="fz2.a5" />
+        <part crc="6833f546" name="fz2.a6" />
+        <part repeat="0x60000">00</part>
+        <part crc="92c92924" name="fz2.a10" />
+        <part repeat="0xD8000">00</part>
+        <part crc="1c0a4537" name="fz2.a14" />
+        <part repeat="0x20000">00</part>
+        <part crc="2b933344" name="fz2.a15" />
+        <part repeat="0x20000">00</part>
+        <part crc="e63281a1" name="fz2.a16" />
+        <part repeat="0x60000">00</part>
+        <part crc="bebeee5d" name="fz2.b5" />
+        <part crc="42d3241f" name="fz2.b6" />
+        <part crc="cd830510" name="fz2.b7" />
+        <part crc="e8248f68" name="fz2.b8" />
+        <part crc="7686ea33" name="fz2.b10" />
+        <part crc="da8a95dc" name="fz2.b11" />
+        <part repeat="0x40000">00</part>
+        <part crc="46bba615" name="fz2.b1" />
+        <part crc="6681a7b6" name="fz2.b2" />
+        <part crc="5863926f" name="fz2.b3" />
+        <part crc="b98fa5b6" name="fz2.b4" />
+        <part crc="9d2f41f3" name="fz2.a1" />
+        <part crc="3b4050b7" name="fz2.a2" />
+        <part repeat="0x40000">00</part>
+        <part crc="8c641bb9" name="fz2.a11" />
+    </rom>
+</misterromdescription>

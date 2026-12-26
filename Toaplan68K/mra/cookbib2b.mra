@@ -1,0 +1,19 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Toaplan68K 1.0.0 -->
+  <name>Cookie &amp; Bibi 2 (English, Set 3)</name>
+  <setname>cookbib2b</setname>
+  <rom index="0" zip="cookbib2b.zip|cookbib2.zip"><part>13 00 00 60 00 00 f0 fe 00 ff 80 80 80 00 80 80 01 02 03 04 05 06 07 00 09 0a 0b 0c 0d 0e 0f 00 13 14 11 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 fe ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="f59f1c9a" name="u1.512" />
+        <interleave input="8" output="16">
+            <part crc="bdbcd0d1" name="ui12.020" offset="0x0" length="0x40000" map="01" />
+            <part crc="a44ec1f8" name="uh12.020" offset="0x0" length="0x40000" map="10" />
+        </interleave>
+        <part repeat="0x80000">00</part>
+        <part crc="5e6f76b8" name="uj15.010" />
+        <part repeat="0x22000">00</part>
+        <part crc="bc136ead" name="protdata_alt.bin" />
+        <part repeat="0xADE00">00</part>
+        <part crc="f458d52e" name="ua4.040" />
+        <part crc="249e89b4" name="ua6.040" />
+        <part crc="caa25138" name="ua8.040" />
+    </rom>
+</misterromdescription>

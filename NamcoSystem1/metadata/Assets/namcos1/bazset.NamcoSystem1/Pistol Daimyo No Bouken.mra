@@ -1,0 +1,64 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET NamcoSystem1 1.0.0 -->
+  <name>Pistol Daimyo No Bouken</name>
+  <setname>pistoldm</setname>
+  <rom index="0" zip="pistoldm.zip"><part>01 00 00 00 ff ff ff f8 ff ff ff ff 80 80 00 80 80 80 80 80 04 03 02 01 05 06 07 13 0c 0b 0a 09 0d 0e 0f 14 00 00 00 00 00 00 00 00 00 00 00 12 11 32 33 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="ffb5c0bd" name="cus64-64a1.mcu" />
+        <part repeat="0x800">00</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">03</part>
+        <part repeat="0x1">35</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">02</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">04</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1E7E0">00</part>
+        <part crc="a5f516db" name="pd_chr-8.bin" />
+        <part crc="026da54e" name="pd1_snd0.bin" />
+        <part repeat="0x20000">00</part>
+        <part crc="ad1b8128" name="pd_voi-0.bin" />
+        <part crc="2871c494" name="pd_voi-1.bin" />
+        <part crc="e783f0c4" name="pd_voi-2.bin" />
+        <part repeat="0x120000">00</part>
+        <part crc="adbbaf5c" name="pd_chr-0.bin" />
+        <part crc="b4e4f554" name="pd_chr-1.bin" />
+        <part crc="84592540" name="pd_chr-2.bin" />
+        <part crc="450bdaa9" name="pd_chr-3.bin" />
+        <part repeat="0x80000">00</part>
+        <part crc="7269821d" name="pd_obj-0.bin" />
+        <part crc="4f9738e5" name="pd_obj-1.bin" />
+        <part crc="33208776" name="pd_obj-2.bin" />
+        <part crc="0dbd54ef" name="pd_obj-3.bin" />
+        <part crc="58e838e2" name="pd_obj-4.bin" />
+        <part crc="414f9a9d" name="pd_obj-5.bin" />
+        <part crc="91b4e6e0" name="pd_obj-6.bin" />
+        <part crc="00d4a8f0" name="pd_obj-7.bin" />
+        <part crc="9db9b89c" name="pd1_prg0.bin" />
+        <part repeat="0x360000">00</part>
+        <part crc="7189b797" name="pd1prg7b.bin" />
+    </rom>
+</misterromdescription>

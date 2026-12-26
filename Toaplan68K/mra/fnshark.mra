@@ -1,0 +1,49 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Toaplan68K 1.0.0 -->
+  <name>Flyin' Shark (Bootleg Of Hishou Zame)</name>
+  <setname>fnshark</setname>
+  <rom index="0" zip="fnshark.zip|fshark.zip"><part>0d 10 00 00 00 00 00 01 00 00 80 80 80 00 01 80 01 02 03 04 05 06 00 00 09 0a 0b 0c 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 16 15 24 11 12 13 14 00 01 00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="cdd1a153" name="f.ic170" />
+        <interleave input="8" output="16">
+            <part crc="d5dfc8dd" name="82s191_l.bin" offset="0x0" length="0x800" map="01" />
+            <part crc="5b96ae3f" name="82s191_r.bin" offset="0x0" length="0x800" map="10" />
+        </interleave>
+        <part repeat="0x1000">00</part>
+        <part crc="24e7d62f" name="82s129.ic41" />
+        <part crc="a50cef09" name="82s129.ic40" />
+        <part crc="f72482db" name="82s123.ic42" />
+        <part crc="bc88cced" name="82s123.ic50" />
+        <part crc="4fb5df2a" name="82s123.ic99" />
+        <part repeat="0x5DA0">00</part>
+        <interleave input="8" output="16">
+            <part crc="ea4bcb43" name="h.ic226" offset="0x0" length="0x10000" map="01" />
+            <part crc="d1f39ed2" name="g.ic202" offset="0x0" length="0x10000" map="10" />
+        </interleave>
+        <part repeat="0xD0000">00</part>
+        <interleave input="8" output="32">
+            <part crc="733b9997" name="b.ic114" offset="0x0" length="0x8000" map="0001" />
+            <part crc="8b70ef32" name="e.ic111" offset="0x0" length="0x8000" map="0010" />
+            <part crc="f711ba7d" name="d.ic112" offset="0x0" length="0x8000" map="0100" />
+            <part crc="62532cd3" name="c.ic113" offset="0x0" length="0x8000" map="1000" />
+        </interleave>
+        <part repeat="0x20000">00</part>
+        <interleave input="8" output="32">
+            <part crc="ef0cf49c" name="8.ic118" offset="0x0" length="0x8000" map="0001" />
+            <part crc="f5799422" name="a.ic115" offset="0x0" length="0x8000" map="0010" />
+            <part crc="4bd099ff" name="10.ic116" offset="0x0" length="0x8000" map="0100" />
+            <part crc="230f1582" name="9.ic117" offset="0x0" length="0x8000" map="1000" />
+        </interleave>
+        <interleave input="8" output="32">
+            <part crc="d2b05463" name="7.bin" offset="0x4000" length="0x4000" map="0001" />
+            <part crc="b7f717fb" name="6.bin" offset="0x4000" length="0x4000" map="0010" />
+            <part crc="ca8badd2" name="5.bin" offset="0x4000" length="0x4000" map="0100" />
+            <part crc="d2b05463" name="7.bin" offset="0x4000" length="0x4000" map="1000" />
+        </interleave>
+        <part repeat="0x90000">00</part>
+        <interleave input="8" output="32">
+            <part crc="2234b424" name="1.ic54" offset="0x0" length="0x10000" map="0001" />
+            <part crc="30d4c9a8" name="2.ic53" offset="0x0" length="0x10000" map="0010" />
+            <part crc="64f3d88f" name="3.ic52" offset="0x0" length="0x10000" map="0100" />
+            <part crc="3b23a9fc" name="4.ic51" offset="0x0" length="0x10000" map="1000" />
+        </interleave>
+    </rom>
+</misterromdescription>

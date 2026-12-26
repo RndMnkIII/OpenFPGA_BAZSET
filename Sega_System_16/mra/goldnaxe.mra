@@ -1,0 +1,37 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Golden Axe</name>
+  <setname>goldnaxe</setname>
+  <rom index="0" zip="goldnaxe.zip"><part>02 00 00 00 ff ff ff ff ff fd ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 00 00 07 05 06 00 02 01 04 03 00 00 00 00 00 00 00 00 0f 0d 0e 00 0a 09 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 40 05 08 01 00 1c 3f 00 00 00 00 00 ff fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="a97c4e4d" name="epr-12545.ic2" />
+        <part repeat="0x40000">00</part>
+        <part crc="5e38f668" name="epr-12544.ic1" />
+        <part repeat="0x60000">00</part>
+        <part crc="399fc5f5" name="epr-12390.ic8" />
+        <part repeat="0x2000">00</part>
+        <part crc="cf19e7d4" name="317-0123a.c2" />
+        <part repeat="0xD5000">00</part>
+        <part crc="b8a4e7e0" name="epr-12385.ic19" />
+        <part repeat="0x20000">00</part>
+        <part crc="25d7d779" name="epr-12386.ic20" />
+        <part repeat="0x20000">00</part>
+        <part crc="c7fcadf3" name="epr-12387.ic21" />
+        <part repeat="0x60000">00</part>
+        <part crc="1a0e8c57" name="mpr-12379.ic12" offset="0x0" length="0x20000" />
+        <part crc="81ba6ecc" name="mpr-12381.ic13" offset="0x0" length="0x20000" />
+        <part crc="5dbacf7a" name="mpr-12383.ic14" offset="0x0" length="0x20000" />
+        <part repeat="0x20000">00</part>
+        <part crc="1a0e8c57" name="mpr-12379.ic12" offset="0x20000" length="0x20000" />
+        <part crc="81ba6ecc" name="mpr-12381.ic13" offset="0x20000" length="0x20000" />
+        <part crc="5dbacf7a" name="mpr-12383.ic14" offset="0x20000" length="0x20000" />
+        <part repeat="0x20000">00</part>
+        <part crc="119e5a82" name="mpr-12378.ic9" offset="0x0" length="0x20000" />
+        <part crc="bb2c0853" name="mpr-12380.ic10" offset="0x0" length="0x20000" />
+        <part crc="81601c6f" name="mpr-12382.ic11" offset="0x0" length="0x20000" />
+        <part repeat="0x20000">00</part>
+        <part crc="119e5a82" name="mpr-12378.ic9" offset="0x20000" length="0x20000" />
+        <part crc="bb2c0853" name="mpr-12380.ic10" offset="0x20000" length="0x20000" />
+        <part crc="81601c6f" name="mpr-12382.ic11" offset="0x20000" length="0x20000" />
+        <part repeat="0x20000">00</part>
+        <part crc="6218d8e7" name="mpr-12384.ic6" />
+    </rom>
+</misterromdescription>

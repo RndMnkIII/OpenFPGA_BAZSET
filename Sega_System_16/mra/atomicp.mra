@@ -1,0 +1,15 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Atomic Point</name>
+  <setname>atomicp</setname>
+  <rom index="0" zip="atomicp.zip"><part>02 00 00 00 ff ff ff 2f ff ff ff ff 80 80 00 01 80 80 80 80 01 02 03 04 05 06 13 12 09 0a 0b 0c 0d 0e 14 11 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 50 10 02 40 00 00 0f 00 00 00 00 00 ff 2f ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="97421047" name="ap-t2.bin" />
+        <part repeat="0x70000">00</part>
+        <part crc="5c65fe56" name="ap-t1.bin" />
+        <part repeat="0x170000">00</part>
+        <part crc="332e58f4" name="ap-t4.bin" />
+        <part repeat="0x38000">00</part>
+        <part crc="dddc122c" name="ap-t3.bin" />
+        <part repeat="0x38000">00</part>
+        <part crc="ef5ecd6b" name="ap-t5.bin" />
+    </rom>
+</misterromdescription>

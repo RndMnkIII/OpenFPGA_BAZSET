@@ -51,6 +51,47 @@ An ancient turtle warship becomes a futuristic flying machine! Blast your way th
 
 [Compatibility dashboard](../docs/COMPATIBILITY.md) · [What’s new](../docs/WHATS_NEW.md) · [Report a core issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
+<!-- BAZSET_MAME_SCREENSHOTS_START -->
+## Game-by-game arcade screenshots
+
+One original-arcade screenshot for **each checked-in MRA set** in this core. Regional, revision and bootleg MRA variants remain separate. Additional custom-builder entries have one representative screenshot for the game. These are historical MAME images, **not BAZSET Pocket captures**. Each image links to the matching MAME machine record.
+
+<table>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/turtshipj"><img src="../docs/assets/references/turtle_ship/mame/turtshipj.png" alt="Turtle Ship (Japan) — original arcade gameplay screenshot" width="220"></a><br><b>Turtle Ship (Japan)</b><br><a href="https://data.spludlow.co.uk/mame/machine/turtshipj">MAME set: turtshipj</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/turtshipk"><img src="../docs/assets/references/turtle_ship/mame/turtshipk.png" alt="Turtle Ship (Korea) — original arcade gameplay screenshot" width="220"></a><br><b>Turtle Ship (Korea)</b><br><a href="https://data.spludlow.co.uk/mame/machine/turtshipk">MAME set: turtshipk</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/turtshipkn"><img src="../docs/assets/references/turtle_ship/mame/turtshipkn.png" alt="Turtle Ship (Korea, 88-9) — original arcade gameplay screenshot" width="220"></a><br><b>Turtle Ship (Korea, 88-9)</b><br><a href="https://data.spludlow.co.uk/mame/machine/turtshipkn">MAME set: turtshipkn</a></td></tr>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/turtshipko"><img src="../docs/assets/references/turtle_ship/mame/turtshipko.png" alt="Turtle Ship (Korea, older) — original arcade gameplay screenshot" width="220"></a><br><b>Turtle Ship (Korea, older)</b><br><a href="https://data.spludlow.co.uk/mame/machine/turtshipko">MAME set: turtshipko</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/turtship"><img src="../docs/assets/references/turtle_ship/mame/turtship.png" alt="Turtle Ship (North America) — original arcade gameplay screenshot" width="220"></a><br><b>Turtle Ship (North America)</b><br><a href="https://data.spludlow.co.uk/mame/machine/turtship">MAME set: turtship</a></td></tr>
+</table>
+
+*Screenshot source: [Spludlow Data Web — MAME machine database](https://data.spludlow.co.uk/). Image attribution and exact set-name mapping are recorded in [SCREENSHOT_SOURCE_AUDIT.tsv](../docs/SCREENSHOT_SOURCE_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_SCREENSHOTS_END -->
+
+<!-- BAZSET_MAME_METADATA_START -->
+## Verified original arcade game and hardware data
+
+The following fields are taken from the matching MAME machine record. They describe the original arcade set, **not Pocket compatibility, Pocket controls, or BAZSET test results**.
+
+<table>
+<thead><tr><th>MAME set</th><th>MAME title</th><th>Year</th><th>Manufacturer</th><th>Players</th><th>Original display</th><th>CPU</th><th>Audio devices</th><th>Original controls</th></tr></thead><tbody>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/turtshipj">turtshipj</a></td><td>Turtle Ship (Japan)</td><td>1988</td><td>Philko (Pacific Games license)</td><td>2</td><td>384×224, rotate 0°, 61.04 Hz</td><td>Zilog Z80 @ 8.00 MHz; Zilog Z80 @ 4.00 MHz</td><td>YM2203 OPN @ 4.00 MHz</td><td>joy 8-way, 3 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/turtshipk">turtshipk</a></td><td>Turtle Ship (Korea)</td><td>1988</td><td>Philko</td><td>2</td><td>384×224, rotate 0°, 61.04 Hz</td><td>Zilog Z80 @ 8.00 MHz; Zilog Z80 @ 4.00 MHz</td><td>YM2203 OPN @ 4.00 MHz</td><td>joy 8-way, 3 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/turtshipkn">turtshipkn</a></td><td>Turtle Ship (Korea, 88/9)</td><td>1988</td><td>Philko</td><td>2</td><td>384×224, rotate 0°, 61.04 Hz</td><td>Zilog Z80 @ 8.00 MHz; Zilog Z80 @ 4.00 MHz</td><td>YM2203 OPN @ 4.00 MHz</td><td>joy 8-way, 3 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/turtshipko">turtshipko</a></td><td>Turtle Ship (Korea, older)</td><td>1988</td><td>Philko</td><td>2</td><td>384×224, rotate 0°, 61.04 Hz</td><td>Zilog Z80 @ 8.00 MHz; Zilog Z80 @ 4.00 MHz</td><td>YM2203 OPN @ 4.00 MHz</td><td>joy 8-way, 3 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/turtship">turtship</a></td><td>Turtle Ship (North America)</td><td>1988</td><td>Philko (Sharp Image license)</td><td>2</td><td>384×224, rotate 0°, 61.04 Hz</td><td>Zilog Z80 @ 8.00 MHz; Zilog Z80 @ 4.00 MHz</td><td>YM2203 OPN @ 4.00 MHz</td><td>joy 8-way, 3 button(s)</td></tr>
+</tbody></table>
+
+*Source: [Spludlow Data Web MAME machine records](https://data.spludlow.co.uk/). The exact set-by-set values and source URLs are recorded in [MAME_METADATA_AUDIT.tsv](../docs/MAME_METADATA_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_METADATA_END -->
+
+<!-- BAZSET_POCKET_INPUT_START -->
+## Analogue Pocket button mappings
+
+The shipped input.json declares no custom button mappings for this core. No Pocket button actions are inferred here.
+
+*Packaged definition: Cores/bazset.TurtleShip/input.json. Original arcade controls are documented separately in the MAME reference table above.*
+
+<!-- BAZSET_POCKET_INPUT_END -->
+
 ## 🎬 BAZSET gameplay & release post
 
 [![Watch the BAZSET Patreon post](https://img.shields.io/badge/BAZSET-Patreon_gameplay_post-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/bazset/posts/turtle-ship-1988-177458428)

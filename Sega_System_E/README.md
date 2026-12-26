@@ -44,6 +44,60 @@ Try a clean corner in Hang-On Jr., then switch to Fantasy Zone II and practise l
 
 Nine selectable arcade sets, one Pocket core (including Astro Flash): the colorful worlds of Fantasy Zone II, Opa Opa's maze action, Hang-On Jr.'s racing, and classic puzzle and action games. BAZSET adapted the existing SMS_MiSTer System E FPGA implementation and confirmed P003 working on real Pocket hardware.
 
+<!-- BAZSET_MAME_SCREENSHOTS_START -->
+## Game-by-game arcade screenshots
+
+One original-arcade screenshot for **each checked-in MRA set** in this core. Regional, revision and bootleg MRA variants remain separate. Additional custom-builder entries have one representative screenshot for the game. These are historical MAME images, **not BAZSET Pocket captures**. Each image links to the matching MAME machine record.
+
+<table>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/astrofl"><img src="../docs/assets/references/sega_system_e/mame/astrofl.png" alt="Astro Flash (Japan) — original arcade gameplay screenshot" width="220"></a><br><b>Astro Flash (Japan)</b><br><a href="https://data.spludlow.co.uk/mame/machine/astrofl">MAME set: astrofl</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/fantzn2"><img src="../docs/assets/references/sega_system_e/mame/fantzn2.png" alt="Fantasy Zone II - The Tears of Opa-Opa (MC-8123, 317-0057) — original arcade gameplay screenshot" width="220"></a><br><b>Fantasy Zone II - The Tears of Opa-Opa (MC-8123, 317-0057)</b><br><a href="https://data.spludlow.co.uk/mame/machine/fantzn2">MAME set: fantzn2</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/hangonjr"><img src="../docs/assets/references/sega_system_e/mame/hangonjr.png" alt="Hang-On Jr. (Rev. B) — original arcade gameplay screenshot" width="220"></a><br><b>Hang-On Jr. (Rev. B)</b><br><a href="https://data.spludlow.co.uk/mame/machine/hangonjr">MAME set: hangonjr</a></td></tr>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/megrescu"><img src="../docs/assets/references/sega_system_e/mame/megrescu.png" alt="Megumi Rescue (Japan) — original arcade gameplay screenshot" width="220"></a><br><b>Megumi Rescue (Japan)</b><br><a href="https://data.spludlow.co.uk/mame/machine/megrescu">MAME set: megrescu</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/opaopa"><img src="../docs/assets/references/sega_system_e/mame/opaopa.png" alt="Opa Opa (MC-8123, 317-0042) — original arcade gameplay screenshot" width="220"></a><br><b>Opa Opa (MC-8123, 317-0042)</b><br><a href="https://data.spludlow.co.uk/mame/machine/opaopa">MAME set: opaopa</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/ridleofp"><img src="../docs/assets/references/sega_system_e/mame/ridleofp.png" alt="Riddle of Pythagoras (Japan) — original arcade gameplay screenshot" width="220"></a><br><b>Riddle of Pythagoras (Japan)</b><br><a href="https://data.spludlow.co.uk/mame/machine/ridleofp">MAME set: ridleofp</a></td></tr>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/slapshtr"><img src="../docs/assets/references/sega_system_e/mame/slapshtr.png" alt="Slap Shooter — original arcade gameplay screenshot" width="220"></a><br><b>Slap Shooter</b><br><a href="https://data.spludlow.co.uk/mame/machine/slapshtr">MAME set: slapshtr</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/tetrisse"><img src="../docs/assets/references/sega_system_e/mame/tetrisse.png" alt="Tetris (Japan, System E) — original arcade gameplay screenshot" width="220"></a><br><b>Tetris (Japan, System E)</b><br><a href="https://data.spludlow.co.uk/mame/machine/tetrisse">MAME set: tetrisse</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/transfrm"><img src="../docs/assets/references/sega_system_e/mame/transfrm.png" alt="Transformer — original arcade gameplay screenshot" width="220"></a><br><b>Transformer</b><br><a href="https://data.spludlow.co.uk/mame/machine/transfrm">MAME set: transfrm</a></td></tr>
+</table>
+
+*Screenshot source: [Spludlow Data Web — MAME machine database](https://data.spludlow.co.uk/). Image attribution and exact set-name mapping are recorded in [SCREENSHOT_SOURCE_AUDIT.tsv](../docs/SCREENSHOT_SOURCE_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_SCREENSHOTS_END -->
+
+<!-- BAZSET_MAME_METADATA_START -->
+## Verified original arcade game and hardware data
+
+The following fields are taken from the matching MAME machine record. They describe the original arcade set, **not Pocket compatibility, Pocket controls, or BAZSET test results**.
+
+<table>
+<thead><tr><th>MAME set</th><th>MAME title</th><th>Year</th><th>Manufacturer</th><th>Players</th><th>Original display</th><th>CPU</th><th>Audio devices</th><th>Original controls</th></tr></thead><tbody>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/astrofl">astrofl</a></td><td>Astro Flash (Japan)</td><td>1986</td><td>Sega</td><td>1</td><td>256×192, rotate 0°, 59.92 Hz</td><td>Sega 315-5177 @ 5.37 MHz</td><td>Sega 315-5124 SMS1 VDP @ 10.74 MHz; Sega VDP PSG @ 3.58 MHz</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/fantzn2">fantzn2</a></td><td>Fantasy Zone II - The Tears of Opa-Opa (MC-8123, 317-0057)</td><td>1988</td><td>Sega</td><td>1</td><td>256×192, rotate 0°, 59.92 Hz</td><td>MC-8123 @ 5.37 MHz</td><td>Sega 315-5124 SMS1 VDP @ 10.74 MHz; Sega VDP PSG @ 3.58 MHz</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/hangonjr">hangonjr</a></td><td>Hang-On Jr. (Rev. B)</td><td>1985</td><td>Sega</td><td>1</td><td>256×192, rotate 0°, 59.92 Hz</td><td>Zilog Z80 @ 5.37 MHz</td><td>Sega 315-5124 SMS1 VDP @ 10.74 MHz; Sega VDP PSG @ 3.58 MHz</td><td>paddle; pedal</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/megrescu">megrescu</a></td><td>Megumi Rescue</td><td>1987</td><td>Sega / Exa</td><td>2</td><td>256×192, rotate 90°, 59.92 Hz</td><td>Zilog Z80 @ 5.37 MHz</td><td>Sega 315-5124 SMS1 VDP @ 10.74 MHz; Sega VDP PSG @ 3.58 MHz</td><td>dial, 2 button(s); dial</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/opaopa">opaopa</a></td><td>Opa Opa (MC-8123, 317-0042)</td><td>1987</td><td>Sega</td><td>2</td><td>256×192, rotate 0°, 59.92 Hz</td><td>MC-8123 @ 5.37 MHz</td><td>Sega 315-5124 SMS1 VDP @ 10.74 MHz; Sega VDP PSG @ 3.58 MHz</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/ridleofp">ridleofp</a></td><td>Riddle of Pythagoras (Japan)</td><td>1986</td><td>Sega / Nasco</td><td>2</td><td>256×192, rotate 90°, 59.92 Hz</td><td>Zilog Z80 @ 5.37 MHz</td><td>Sega 315-5124 SMS1 VDP @ 10.74 MHz; Sega VDP PSG @ 3.58 MHz</td><td>dial, 2 button(s); dial</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/slapshtr">slapshtr</a></td><td>Slap Shooter</td><td>1986</td><td>Sega</td><td>1</td><td>256×192, rotate 0°, 59.92 Hz</td><td>Zilog Z80 @ 5.37 MHz</td><td>Sega 315-5124 SMS1 VDP @ 10.74 MHz; Sega VDP PSG @ 3.58 MHz</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/tetrisse">tetrisse</a></td><td>Tetris (Japan, System E)</td><td>1988</td><td>Sega</td><td>2</td><td>256×192, rotate 0°, 59.92 Hz</td><td>Zilog Z80 @ 5.37 MHz</td><td>Sega 315-5124 SMS1 VDP @ 10.74 MHz; Sega VDP PSG @ 3.58 MHz</td><td>joy 8-way, 2 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/transfrm">transfrm</a></td><td>Transformer</td><td>1986</td><td>Sega</td><td>1</td><td>256×192, rotate 0°, 59.92 Hz</td><td>Zilog Z80 @ 5.37 MHz</td><td>Sega 315-5124 SMS1 VDP @ 10.74 MHz; Sega VDP PSG @ 3.58 MHz</td><td>joy 8-way, 2 button(s)</td></tr>
+</tbody></table>
+
+*Source: [Spludlow Data Web MAME machine records](https://data.spludlow.co.uk/). The exact set-by-set values and source URLs are recorded in [MAME_METADATA_AUDIT.tsv](../docs/MAME_METADATA_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_METADATA_END -->
+
+<!-- BAZSET_POCKET_INPUT_START -->
+## Analogue Pocket button mappings
+
+This table is transcribed from the input.json inside the shipped [Sega_System_E_Pocket.zip](Sega_System_E_Pocket.zip). It documents the core's explicit Pocket button mappings; it does not infer D-pad or analog behavior.
+
+| Pocket input | Controller 1 | Controller 2 |
+|---|---|---|
+| A | Action 1 / Accel. | Action 1 / Accel. |
+| B | Action 2 | Action 2 |
+| R | Pause | Pause |
+| Start | Start | Start |
+| Select | Coin | Coin |
+
+*Packaged definition: Cores/bazset.SegaSystemE/input.json. Original arcade controls are documented separately in the MAME reference table above.*
+
+<!-- BAZSET_POCKET_INPUT_END -->
+
 ## Supported games
 
 | Game | MAME input | Year (arcade) | Display |

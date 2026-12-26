@@ -1,0 +1,33 @@
+{
+ "version": "0.83.0-experimental",
+ "build": "P083 seed 7",
+ "status": "experimental preview, in development",
+ "bitstream_sha256": "308331fc4eb8d42f6546b9d12578992f3989b0e2277ecd6a94b991783ccdc23a",
+ "zip_sha256": "4a9da8a8b87ace9d5d3961e8dd01130117bc95e84aa95a181b20fceafcd8fd92",
+ "zip_bytes": 1050184,
+ "builder_sha256": "a833566b699d1f5ca064483a7ad51acb357fabcebf56740dfb0e76e57ebb0ef4",
+ "roms_in_zip": false,
+ "rom_outputs_verified": [
+  "bios.rom",
+  "board.rom",
+  "fastload.rom",
+  "primrag2.vhd copy"
+ ],
+ "manager_adapter_output_verified": true,
+ "mra_parity": "recipes matched builder output in earlier .bin naming; not rerun after rename",
+ "metadata_changes_from_tested_pack": "author folder case, version, .rom file names, debug menu entries removed, cartridge_adapter -1, branding",
+ "not_done": [
+  "openFPGA Library submission",
+  "rebuild from published source layout",
+  "gameplay screenshots"
+ ],
+ "known_issues": [
+  "Fight animation can look uneven, with missing frames.",
+  "Sound can crackle or beep around the start of a game.",
+  "Background graphics can be corrupted. A fix in this build has only been tested in simulation and partly on hardware.",
+  "Loading screens are slow and fights can pause briefly while the SD card is read.",
+  "The first Start after loading has reset the core on an earlier build; a second try worked.",
+  "Dock, sleep, save states and two-player play are not verified."
+ ],
+ "art_update": "platform image replaced; all other ZIP entries byte-identical"
+}

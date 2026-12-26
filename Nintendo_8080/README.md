@@ -44,6 +44,59 @@ In Sheriff, aim through one gap and dodge sideways without turning your gun. The
 
 Five early Nintendo arcade classics plus Bandido: six selectable sets in one Pocket core. Defend the sheriff from bandits, battle waves of space invaders, steer your launcher and fight off the HeliFire fleet. BAZSET ported Meathax's Sheriff FPGA implementation and extended the hardware family; Bandido is included as a selectable variant. P008 is owner-tested on real Pocket hardware.
 
+<!-- BAZSET_MAME_SCREENSHOTS_START -->
+## Game-by-game arcade screenshots
+
+One original-arcade screenshot for **each checked-in MRA set** in this core. Regional, revision and bootleg MRA variants remain separate. Additional custom-builder entries have one representative screenshot for the game. These are historical MAME images, **not BAZSET Pocket captures**. Each image links to the matching MAME machine record.
+
+<table>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/bandido"><img src="../docs/assets/references/nintendo_8080/mame/bandido.png" alt="Bandido — original arcade gameplay screenshot" width="220"></a><br><b>Bandido</b><br><a href="https://data.spludlow.co.uk/mame/machine/bandido">MAME set: bandido</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/helifire"><img src="../docs/assets/references/nintendo_8080/mame/helifire.png" alt="HeliFire — original arcade gameplay screenshot" width="220"></a><br><b>HeliFire</b><br><a href="https://data.spludlow.co.uk/mame/machine/helifire">MAME set: helifire</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/highsplt"><img src="../docs/assets/references/nintendo_8080/mame/highsplt.png" alt="SF-HiSplitter — original arcade gameplay screenshot" width="220"></a><br><b>SF-HiSplitter</b><br><a href="https://data.spludlow.co.uk/mame/machine/highsplt">MAME set: highsplt</a></td></tr>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/sheriff"><img src="../docs/assets/references/nintendo_8080/mame/sheriff.png" alt="Sheriff — original arcade gameplay screenshot" width="220"></a><br><b>Sheriff</b><br><a href="https://data.spludlow.co.uk/mame/machine/sheriff">MAME set: sheriff</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/spacefev"><img src="../docs/assets/references/nintendo_8080/mame/spacefev.png" alt="Space Fever — original arcade gameplay screenshot" width="220"></a><br><b>Space Fever</b><br><a href="https://data.spludlow.co.uk/mame/machine/spacefev">MAME set: spacefev</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/spacelnc"><img src="../docs/assets/references/nintendo_8080/mame/spacelnc.png" alt="Space Launcher — original arcade gameplay screenshot" width="220"></a><br><b>Space Launcher</b><br><a href="https://data.spludlow.co.uk/mame/machine/spacelnc">MAME set: spacelnc</a></td></tr>
+</table>
+
+*Screenshot source: [Spludlow Data Web — MAME machine database](https://data.spludlow.co.uk/). Image attribution and exact set-name mapping are recorded in [SCREENSHOT_SOURCE_AUDIT.tsv](../docs/SCREENSHOT_SOURCE_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_SCREENSHOTS_END -->
+
+<!-- BAZSET_MAME_METADATA_START -->
+## Verified original arcade game and hardware data
+
+The following fields are taken from the matching MAME machine record. They describe the original arcade set, **not Pocket compatibility, Pocket controls, or BAZSET test results**.
+
+<table>
+<thead><tr><th>MAME set</th><th>MAME title</th><th>Year</th><th>Manufacturer</th><th>Players</th><th>Original display</th><th>CPU</th><th>Audio devices</th><th>Original controls</th></tr></thead><tbody>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/bandido">Bandido</a></td><td>Bandido</td><td>1980</td><td>Nintendo (Exidy license)</td><td>1</td><td>256×224, rotate 270°, 61.52 Hz</td><td>Intel 8080A @ 2.02 MHz; Intel 8035 @ 6.00 MHz</td><td>1-Bit DAC; TI SN76477 CSG</td><td>doublejoy 8-way, 1 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/helifire">helifire</a></td><td>HeliFire (set 1)</td><td>1980</td><td>Nintendo</td><td>2</td><td>256×224, rotate 270°, 61.52 Hz</td><td>Intel 8080A @ 2.02 MHz; Intel 8035 @ 5.00 MHz</td><td>8-Bit R-2R DAC</td><td>joy 8-way, 1 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/highsplt">highsplt</a></td><td>SF-HiSplitter (set 1)</td><td>1979</td><td>Nintendo</td><td>2</td><td>256×224, rotate 270°, 61.52 Hz</td><td>Intel 8080A @ 2.02 MHz; Intel 8035 @ 6.00 MHz</td><td>1-Bit DAC; TI SN76477 CSG</td><td>joy 2-way, 4 button(s); joy 2-way, 1 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/sheriff">sheriff</a></td><td>Sheriff</td><td>1979</td><td>Nintendo</td><td>2</td><td>256×224, rotate 270°, 61.52 Hz</td><td>Intel 8080A @ 2.02 MHz; Intel 8035 @ 6.00 MHz</td><td>1-Bit DAC; TI SN76477 CSG</td><td>doublejoy 8-way, 1 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/spacefev">spacefev</a></td><td>Space Fever (new version)</td><td>1979</td><td>Nintendo</td><td>2</td><td>256×224, rotate 270°, 61.52 Hz</td><td>Intel 8080A @ 2.02 MHz; Intel 8035 @ 6.00 MHz</td><td>1-Bit DAC; TI SN76477 CSG</td><td>joy 2-way, 4 button(s); joy 2-way, 1 button(s)</td></tr>
+<tr><td><a href="https://data.spludlow.co.uk/mame/machine/spacelnc">spacelnc</a></td><td>Space Launcher</td><td>1979</td><td>Nintendo</td><td>2</td><td>256×224, rotate 270°, 61.52 Hz</td><td>Intel 8080A @ 2.02 MHz; Intel 8035 @ 6.00 MHz</td><td>1-Bit DAC; TI SN76477 CSG</td><td>joy 2-way, 4 button(s); joy 2-way, 1 button(s)</td></tr>
+</tbody></table>
+
+*Source: [Spludlow Data Web MAME machine records](https://data.spludlow.co.uk/). The exact set-by-set values and source URLs are recorded in [MAME_METADATA_AUDIT.tsv](../docs/MAME_METADATA_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_METADATA_END -->
+
+<!-- BAZSET_POCKET_INPUT_START -->
+## Analogue Pocket button mappings
+
+This table is transcribed from the input.json inside the shipped [Nintendo8080_Pocket.zip](Nintendo8080_Pocket.zip). It documents the core's explicit Pocket button mappings; it does not infer D-pad or analog behavior.
+
+| Pocket input | Controller 1 | Controller 2 |
+|---|---|---|
+| A | Fire | Fire |
+| B | Aim CW / Game A | Aim CW |
+| X | Aim CCW / Game B | Aim CCW |
+| Y | Game C | — |
+| L | Start 2P | — |
+| R | Pause | — |
+| Start | Start 1P | Start 2P |
+| Select | Coin | Coin |
+
+*Packaged definition: Cores/bazset.Nintendo8080/input.json. Original arcade controls are documented separately in the MAME reference table above.*
+
+<!-- BAZSET_POCKET_INPUT_END -->
+
 ## Supported games
 
 | Game | MAME input | Year (arcade) | Display |

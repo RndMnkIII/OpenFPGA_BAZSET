@@ -1,0 +1,40 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SegaSystem16 1.0.0 -->
+  <name>Cotton (Set 3, US) (FD1094 317-0180)</name>
+  <setname>cottonu</setname>
+  <rom index="0" zip="cottonu.zip|cotton.zip"><part>02 00 00 00 ff ff ff ff ff fe ff ff 80 80 80 80 00 01 80 80 11 12 16 16 13 14 00 00 07 05 06 00 02 01 04 03 00 00 00 00 00 00 00 00 0f 0d 0e 00 0a 09 0c 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 33 03 08 00 00 20 7f 00 00 00 00 00 ff fe ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="e7ef7d10" name="cotton.a7" />
+        <part crc="fc0f4401" name="cotton.a8" />
+        <part repeat="0x40000">00</part>
+        <part crc="abe4f83e" name="cotton.a5" />
+        <part crc="f50f1ea2" name="cotton.a6" />
+        <part repeat="0x60000">00</part>
+        <part crc="fdfbe6ad" name="epr-13892.a10" />
+        <part repeat="0x2000">00</part>
+        <part crc="a236b915" name="317-0180.key" />
+        <part repeat="0xD4000">00</part>
+        <part crc="a47354b6" name="opr-13862.a14" />
+        <part crc="d38424b5" name="opr-13877.b14" />
+        <part crc="8c990026" name="opr-13863.a15" />
+        <part crc="21c15b8a" name="opr-13878.b15" />
+        <part crc="d2b175bf" name="opr-13864.a16" />
+        <part crc="b9d62531" name="opr-13879.b16" />
+        <part repeat="0x40000">00</part>
+        <part crc="ab4b3468" name="opr-13869.b5" />
+        <part crc="69b41ac3" name="opr-13870.b6" />
+        <part crc="0801cf02" name="opr-13871.b7" />
+        <part crc="f066f315" name="opr-13872.b8" />
+        <part crc="1bd145f3" name="opr-13873.b10" />
+        <part crc="4fd59bff" name="opr-13874.b11" />
+        <part crc="e3d0bee2" name="opr-13894.b12" />
+        <part crc="1c5ffad8" name="opr-13876.b13" />
+        <part crc="7024f404" name="opr-13865.b1" />
+        <part crc="6169bba4" name="opr-13866.b2" />
+        <part crc="b014f02d" name="opr-13867.b3" />
+        <part crc="e62a7cd6" name="opr-13868.b4" />
+        <part crc="943aba8b" name="opr-13852.a1" />
+        <part crc="7ea93200" name="opr-13853.a2" />
+        <part crc="c6b3c414" name="opr-13891.a3" />
+        <part crc="856f3ee2" name="opr-13855.a4" />
+        <part crc="384233df" name="opr-13893.a11" />
+    </rom>
+</misterromdescription>
