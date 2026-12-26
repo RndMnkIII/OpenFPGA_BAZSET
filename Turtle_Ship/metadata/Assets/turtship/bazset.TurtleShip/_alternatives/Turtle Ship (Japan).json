@@ -1,0 +1,27 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "turtshipj.rom",
+        "md5": "6352c2a80de373724320731f8e0e779f"
+      }
+    ],
+    "memory_writes": [
+      {
+        "address": "0xf9000000",
+        "data": "0x8000"
+      },
+      {
+        "address": "0xfc000000",
+        "data": "0xFFF210"
+      }
+    ],
+    "core_select": {
+      "id": 0,
+      "select": false
+    }
+  }
+}

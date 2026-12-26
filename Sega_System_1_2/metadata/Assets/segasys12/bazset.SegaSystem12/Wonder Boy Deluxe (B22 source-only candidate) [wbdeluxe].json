@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "wbdeluxe.rom",
+        "md5": "8fd639e579e5e41c6173822d06f4f2cf"
+      }
+    ],
+    "memory_writes": []
+  }
+}

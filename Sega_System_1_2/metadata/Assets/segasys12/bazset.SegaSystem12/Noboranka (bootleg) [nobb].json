@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "nobb.rom",
+        "md5": "b97c1ac335ae9ade5edcae5abd8a26e5"
+      }
+    ],
+    "memory_writes": []
+  }
+}

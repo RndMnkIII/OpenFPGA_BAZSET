@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "upndownu.rom",
+        "md5": "4dff35282306d3c50b872bfebc7ec322"
+      }
+    ],
+    "memory_writes": []
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "mrvikingj.rom",
+        "md5": "6ec2881d23cec6e0c08971d8d2ed3a20"
+      }
+    ],
+    "memory_writes": []
+  }
+}

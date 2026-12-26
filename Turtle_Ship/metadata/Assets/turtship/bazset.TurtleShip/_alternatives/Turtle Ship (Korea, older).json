@@ -1,0 +1,27 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "turtshipko.rom",
+        "md5": "46875c4bbcc7a0e7eb03dfe31adf72d4"
+      }
+    ],
+    "memory_writes": [
+      {
+        "address": "0xf9000000",
+        "data": "0x8000"
+      },
+      {
+        "address": "0xfc000000",
+        "data": "0xFFF210"
+      }
+    ],
+    "core_select": {
+      "id": 0,
+      "select": false
+    }
+  }
+}

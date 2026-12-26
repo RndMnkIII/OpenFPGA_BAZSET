@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "hvymetal.rom",
+        "md5": "131d99ece995b43c41a786700b637b1c"
+      }
+    ],
+    "memory_writes": []
+  }
+}

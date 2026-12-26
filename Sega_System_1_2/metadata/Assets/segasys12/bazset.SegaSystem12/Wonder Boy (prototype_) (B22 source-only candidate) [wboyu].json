@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "wboyu.rom",
+        "md5": "5464d0512e5b956ccf56491eaadfa314"
+      }
+    ],
+    "memory_writes": []
+  }
+}

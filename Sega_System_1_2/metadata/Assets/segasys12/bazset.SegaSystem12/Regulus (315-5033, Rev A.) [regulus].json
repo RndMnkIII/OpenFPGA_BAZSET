@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "regulus.rom",
+        "md5": "0d5e0fe0d0eb1b2d675223be3983b147"
+      }
+    ],
+    "memory_writes": []
+  }
+}

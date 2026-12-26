@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "teddybbo.rom",
+        "md5": "6c348a8c5619ce44d5ac19c924bebdc7"
+      }
+    ],
+    "memory_writes": []
+  }
+}
