@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "starjacks.rom",
+        "md5": "6214ebd46302b3605d9e9e24e57be20d"
+      }
+    ],
+    "memory_writes": []
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "thetogyu.rom",
+        "md5": "c06e1a8d98321fafd09a805e262d977c"
+      }
+    ],
+    "memory_writes": []
+  }
+}

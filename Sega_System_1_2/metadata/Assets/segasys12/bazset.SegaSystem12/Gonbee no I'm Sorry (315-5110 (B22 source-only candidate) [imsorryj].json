@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "imsorryj.rom",
+        "md5": "b2f673e5e7720e34da301088d8540350"
+      }
+    ],
+    "memory_writes": []
+  }
+}

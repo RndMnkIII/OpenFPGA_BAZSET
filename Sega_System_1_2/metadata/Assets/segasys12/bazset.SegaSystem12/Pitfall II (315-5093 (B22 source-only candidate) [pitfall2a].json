@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "pitfall2a.rom",
+        "md5": "9b7cbd39239cb4eff67f102d199a8436"
+      }
+    ],
+    "memory_writes": []
+  }
+}

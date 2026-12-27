@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "wboy3.rom",
+        "md5": "ff8f703eb643236e12542dbca57c3a97"
+      }
+    ],
+    "memory_writes": []
+  }
+}

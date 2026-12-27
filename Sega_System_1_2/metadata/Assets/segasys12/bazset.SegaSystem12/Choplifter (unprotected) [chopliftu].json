@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "chopliftu.rom",
+        "md5": "85ed8a337fa7e8b6ddf22996a6388a2b"
+      }
+    ],
+    "memory_writes": []
+  }
+}

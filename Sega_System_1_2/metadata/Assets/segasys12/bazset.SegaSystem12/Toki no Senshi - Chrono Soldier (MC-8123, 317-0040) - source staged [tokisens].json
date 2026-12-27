@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "tokisens.rom",
+        "md5": "c09557765265faa9cc8aa72cef9be041"
+      }
+    ],
+    "memory_writes": []
+  }
+}

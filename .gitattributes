@@ -1,0 +1,3 @@
+# Keep Pocket per-game JSON and MRA source mirrors byte-identical to the packaged Assets entries.
+**/metadata/Assets/**/*.json -text
+**/metadata/Assets/**/*.mra -text

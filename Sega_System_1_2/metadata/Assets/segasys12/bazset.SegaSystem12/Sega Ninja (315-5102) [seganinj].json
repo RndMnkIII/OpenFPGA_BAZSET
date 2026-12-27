@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "variant_select": {
+      "id": 0,
+      "select": false
+    },
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "seganinj.rom",
+        "md5": "6f71fe47f15fc50a1055fc64d463dbdc"
+      }
+    ],
+    "memory_writes": []
+  }
+}
